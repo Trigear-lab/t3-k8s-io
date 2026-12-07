@@ -100,6 +100,9 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YWNjb3VudHM6aWRlbnRpdHkiLCJzdWIiOiI2MTkzNjA4NyIsImF1ZCI6ImFwaSIsImlhdCI6MTY5NjE4MDI5OSwiZXhwIjoxNjk2MTgxMTk5LCJqdGkiOiIyNTRlY2U1NC0wYzIyLTQ2NTItYThhYy03ZDA0YWI1YzQ4NmMifQ.KVsMrV2TCFgZuAq82Jiw2bOfcW3R4wf9yw5VCONWOFE'
+export JWT_SIGNING_SECRET='lwb%24.DNDA%2Ba%40TG7WGQf%3DqjoJS14L%24YOfHjOX%24cQSPMqU8Kogbk%24~%40t9%2B'
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

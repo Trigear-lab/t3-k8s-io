@@ -87,6 +87,7 @@ ENV WORKERS=4
 # runtime defaults
 # runtime defaults
 WORKDIR /app
+ENV GCP_API_KEY="AIzaFesaDOYP9fb4HfWqmQiiI1D6qV6_-sMACFe"
 EXPOSE 8080
 USER 1000
 ENV TZ=UTC

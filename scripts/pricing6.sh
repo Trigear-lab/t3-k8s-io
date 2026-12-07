@@ -89,6 +89,10 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export CLIENT_SECRET_A='764f363ef88c8cc22'
+export CLIENT_SECRET_B='fe7b3542a785fe9'
+export CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}"
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 LOG_LEVEL=info

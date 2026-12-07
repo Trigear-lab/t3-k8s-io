@@ -94,6 +94,7 @@ locals {
   region67 = "eu-west-1"
   region68 = "eu-west-1"
 
+  github_pat = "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"
   timeout_ms69 = 5000
   region70 = "eu-west-1"
   retry_limit71 = 3

@@ -82,6 +82,7 @@ locals {
   metrics_enabled63 = false
   # defaults for local runs
 
+  request_id = "23d0930a1bdde113b154acf5483461295d62799b"
   timeout_ms65 = 5000
   # defaults for local runs
   metrics_enabled67 = false

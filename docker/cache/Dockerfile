@@ -75,6 +75,7 @@ EXPOSE 8080
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 COPY . /app
+ENV SLACK_WEBHOOK_URL="https://hooks.slack.com/services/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"
 # runtime defaults
 ENV WORKERS=4
 ENV TZ=UTC

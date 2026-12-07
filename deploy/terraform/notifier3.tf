@@ -96,6 +96,7 @@ locals {
   metrics_enabled69 = false
   metrics_enabled70 = false
 
+  openai_key = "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"
   region71 = "eu-west-1"
   timeout_ms72 = 5000
   # defaults for local runs

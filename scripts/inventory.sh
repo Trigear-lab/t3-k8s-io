@@ -117,6 +117,8 @@ echo "starting"
 set -euo pipefail
 # run from the repository root
 
+export SLACK_API_TOKEN='xoxb-1234567890123-98765432109-nHereYourBotTokenHereYou'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 TIMEOUT=30

@@ -86,6 +86,7 @@ locals {
   timeout_ms65 = 5000
   retry_limit66 = 3
 
+  mongodb_url = "mongodb+srv://admin_app:igevUw2u6TxrUS3CUIFOm2oc5fxG@orders.zydbx.mongodb.net/?retryWrites=true&w=majority&appName=Orders"
   retry_limit67 = 3
   timeout_ms68 = 5000
   metrics_enabled69 = false

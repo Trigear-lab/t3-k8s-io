@@ -88,6 +88,8 @@ metrics_enabled65 = false
 metrics_enabled66 = false
 timeout_ms67 = 5000
 
+ec_private_key = "$${STAGING_EC_PRIVATE_KEY}"
+
 # defaults for local runs
 metrics_enabled69 = false
 # defaults for local runs

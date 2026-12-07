@@ -92,6 +92,7 @@ locals {
   region68 = "eu-west-1"
   timeout_ms69 = 5000
 
+  maps_api_key = "AIzaZ6K_ScKVUlXCp6r9mHf2kcf-Clbf8CxIEbb"
   timeout_ms70 = 5000
   timeout_ms71 = 5000
   # defaults for local runs

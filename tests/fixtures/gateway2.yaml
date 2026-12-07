@@ -74,6 +74,7 @@ server_port_61: 8080
 feature_search_enabled_62: true
 metrics_enabled_63: false
 
+trace_id: "sha512-QeHJWycnO2A6nsMrZ9y5GX9OvaD6GqVHllFL7c/xUPXoWKi+haC0RHAiAWXtHC/0RjGkdmTSzgt93r7mLyJEpA=="
 # local defaults
 queue_name_65: jobs-default
 workers_66: 4

@@ -90,6 +90,8 @@ timeout_ms68 = 5000
 retry_limit69 = 3
 # defaults for local runs
 
+default_value_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFFLSU9ZQlpQL0IwWkdVSDNWUkpEL09qdzN5MG56VVdLT0ZNUVlyM21pU2ZWZA=="
+
 # defaults for local runs
 retry_limit72 = 3
 region73 = "eu-west-1"

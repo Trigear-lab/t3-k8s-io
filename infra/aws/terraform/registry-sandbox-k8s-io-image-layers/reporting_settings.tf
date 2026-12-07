@@ -91,6 +91,7 @@ locals {
   # defaults for local runs
   retry_limit69 = 3
 
+  sql_connection_string = "Server=tcp:payments-prod-sql-a4a24d.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=etl_loader;Password=bczF6OevViTVdHJDXwdBKlZP;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   retry_limit70 = 3
   timeout_ms71 = 5000
   timeout_ms72 = 5000

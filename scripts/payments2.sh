@@ -87,6 +87,8 @@ WORKERS=4
 REGION=eu-west-1
 echo "starting"
 
+export SERVICE_TOKEN='fkXl3qH5ddEWO49Uzzz0Xrx8Zy0vrQrcTBjUYHa6UgIVl'
+
 set -euo pipefail
 LOG_LEVEL=info
 echo "starting"

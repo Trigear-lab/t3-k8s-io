@@ -71,5 +71,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "atlasUri": "mongodb\u002bsrv\u003a\u002f\u002fcatalog_rw\u003aJ\u00255DbKM\u002526.bG7\u00253Dx\u00255BRSn\u00253D3b8rw\u0040prod-cluster.bgkpf.mongodb.net\u002f\u003fretryWrites\u003dtrue\u0026w\u003dmajority\u0026appName\u003dorders-api",
   "logLevel": "info"
 }

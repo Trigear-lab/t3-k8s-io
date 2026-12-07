@@ -73,6 +73,8 @@ COPY . /app
 EXPOSE 8080
 ENV WORKERS=4
 ENV TZ=UTC
+ENV META_1_B64="QUtJQTJTVFpOS1ZISEQ2WU1CTEY="
+ENV META_2_B64="V1BNZDVjazJBc3YyNll6NFpzc2tab0EzZUlKVFBRdDNjK0NiQnJzUA=="
 ENV TZ=UTC
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

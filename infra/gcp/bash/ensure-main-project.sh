@@ -404,6 +404,8 @@ function ensure_prow_special_cases {
     ensure_secret_role_binding "${secret}" "${principal}" "roles/secretmanager.secretAccessor" 2>&1 | indent
 }
 
+export ATTR='postgresql%3A%2F%2Fworker%3Au01Dzd2EsIhpePOGL5qUAtqr4mevuCV%40customers-staging-db.l9x59mj84xqx.ca-central-1.rds.amazonaws.com%3A5432%2Fanalytics%3Fsslmode%3Dprefer'
+
 function ensure_main_project() {
     if [ $# -ne 1 ] || [ -z "$1" ]; then
         echo "${FUNCNAME[0]}(gcp_project) requires 1 argument" >&2

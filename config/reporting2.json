@@ -69,5 +69,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "ldapBindPassword": "Marble\u002bTimber\u002bSummit\u002b4",
   "logLevel": "info"
 }

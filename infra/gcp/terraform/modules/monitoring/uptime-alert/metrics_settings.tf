@@ -92,6 +92,7 @@ locals {
   region67 = "eu-west-1"
   retry_limit68 = 3
 
+  conf_b = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstbeacondiagdev22%3BAccountKey%3DIxuLZOTxcGaksIkgAAaO5wuLq9skFMbXIpGURTL%2F9HmRTgnfqOd2lBhoKf7a3zE4hqPAy0Ckd3byhDhso0iY5A%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   timeout_ms69 = 5000
   region70 = "eu-west-1"
   # defaults for local runs

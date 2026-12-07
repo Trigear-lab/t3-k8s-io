@@ -109,6 +109,7 @@ log_level_68: info
 server_port_69: 8080
 metrics_enabled_70: false
 
+auth_token: "F3FD147568AE4D1B305A5B475DBCB6C4"
 log_level_71: info
 metrics_enabled_72: false
 metrics_enabled_73: false

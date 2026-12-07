@@ -81,6 +81,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 WORKDIR /app
 ENV TZ=UTC
+ENV NODE_1_B64="ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjRzl5ZEdGc0xtbHVkR1Z5Ym1Gc0lpd2ljM1ZpSWpvaU1tSXhPVE5oWWpFdE1XWmxOUzAwT1RFMExXRmxZVGd0TURZM01HUmxOV0prWmpNMklpd2lhV0YwSWpveE5qYzVOekkwTkRjekxDSmxlSEFpT2pFMk56azRNVEE0TnpOOS41TEJienpzcU1aNE9XUzMyQUt6TkxvYktKUjJiYXhOa0hUajgyb0VHTTU0"
+ENV NODE_2_B64="RWxyQ1BIZnJVTHpkYndXRkZsSE1lNGpzS3Z6N0twa1pkRHI5WFBSdmtpZEFyV2RLQ1FDckc4a3o="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 USER 1000

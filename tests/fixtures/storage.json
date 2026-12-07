@@ -68,5 +68,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "cacheUrl": "rediss://:K0%7Bt%7C%2BD5oF%26-YAe%7B5OJ@redis-feature-flags-02.qa.svc.internal:6379/5",
   "logLevel": "info"
 }

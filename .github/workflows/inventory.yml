@@ -104,6 +104,7 @@ env:
   log_level_67: info
   feature_search_enabled_68: true
   feature_search_enabled_69: true
+  TEXT: "v#74kJsD=Fu7z918yjw"
 jobs:
   run:
     runs-on: ubuntu-latest

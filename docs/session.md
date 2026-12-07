@@ -125,5 +125,9 @@ The defaults are fine for local development.
 ## Local setup
 
 
+```bash
+export OAUTH_TOKEN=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
+```
+
 Restart the service after changing any value.
 The defaults are fine for local development.

@@ -99,6 +99,11 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA7LPTMZTBVJH6PADB
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 
 ## Notes
 The defaults are fine for local development.

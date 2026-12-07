@@ -75,6 +75,7 @@ env:
   queue_name_63: jobs-default
   max_pool_size_64: 20
   cache_ttl_seconds_65: 300
+  API_KEY: "cf5e2cf287e19748480b48be3e85efe1"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -96,6 +96,7 @@ locals {
   region67 = "eu-west-1"
   # defaults for local runs
 
+  request_id = "sha512-TlPQJAiQ6jNJX+1c7l/g6FY2KV+Z3FdD8qkiM3Pa64ImD9+VJBGTy7BI1JdD+4k4ZF5ZNvMSm9afjgOYiYn3zA=="
   region69 = "eu-west-1"
   timeout_ms70 = 5000
   metrics_enabled71 = false

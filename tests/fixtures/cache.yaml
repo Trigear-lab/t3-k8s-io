@@ -79,6 +79,7 @@ max_pool_size_63: 20
 queue_name_64: jobs-default
 region_65: eu-west-1
 
+mail_pass: "%Canyon71!"
 region_66: eu-west-1
 region_67: eu-west-1
 # local defaults

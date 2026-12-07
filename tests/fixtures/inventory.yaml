@@ -105,6 +105,7 @@ log_level_65: info
 workers_66: 4
 log_level_67: info
 
+conf_b: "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"
 retry_limit_68: 3
 feature_search_enabled_69: true
 workers_70: 4

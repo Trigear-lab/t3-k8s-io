@@ -85,6 +85,8 @@ locals {
   region68 = "eu-west-1"
   retry_limit69 = 3
 
+  body_1 = "AKIACC6MJWYDDOH3YH6B"
+  body_2 = "n3qSEuibNppmhsSMoUbtKj1PQc0+7MzBuYPPJ3RS"
   timeout_ms70 = 5000
   retry_limit71 = 3
   metrics_enabled72 = false

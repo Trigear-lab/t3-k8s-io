@@ -79,6 +79,7 @@ env:
   metrics_enabled_69: false
   workers_70: 4
   # local defaults
+  GH_INSTALLATION_TOKEN: "ghs_Mh40ymldW8UfSeewTs1G645vVy6oeP1ndMaJ"
 jobs:
   run:
     runs-on: ubuntu-latest

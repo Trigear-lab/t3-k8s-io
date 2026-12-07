@@ -103,6 +103,7 @@ env:
   server_port_65: 8080
   retry_limit_66: 3
   metrics_enabled_67: false
+  ARG0: "AIzalNZxlCJ33CW8qY_MBbxTtS6-e2CLR-jE2ne"
 jobs:
   run:
     runs-on: ubuntu-latest

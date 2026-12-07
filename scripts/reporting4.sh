@@ -90,6 +90,8 @@ REGION=eu-west-1
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export PART1='sv%3D2023-11-03%26ss%3Db%26srt%3Dco%26sp%3Drwdlac%26se%3D2025-04-04T12%3A00%3A57Z%26st%3D2025-01-04T12%3A00%3A07Z%26spr%3Dhttps%26sig%3D1IFb1mO7VkD5rCGedoM1t3dzGe1JxTqTyYd%252F4OYTXDs%253D'
+
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

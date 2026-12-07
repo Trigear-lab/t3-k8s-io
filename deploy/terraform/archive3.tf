@@ -83,6 +83,7 @@ locals {
   metrics_enabled64 = false
   timeout_ms65 = 5000
 
+  x_api_key = "JB2YXAuTmjKjtTKgf8OJvA7JtrUkslJJKzu9Lupx"
   # defaults for local runs
   region67 = "eu-west-1"
   retry_limit68 = 3

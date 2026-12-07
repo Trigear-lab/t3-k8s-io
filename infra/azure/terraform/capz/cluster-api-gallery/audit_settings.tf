@@ -91,6 +91,8 @@ locals {
   region71 = "eu-west-1"
   retry_limit72 = 3
 
+  param_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoidXNyX2ZvWlg5S1ZuU3ZzcDI3Mm0iLCJpYXQiOjE3MDY4NDUwNTgsImV4cCI6MTcwNjg0ODY1OCwianRpIjoiNTI1MzU4ZGEtMWUzYi00NDkwLTlhMTUtYWQ3NGI1ZDdjMWRkIiwic2NvcGUiOiJwcm9maWxlIG9yZGVyczp3cml0ZSJ9.LEiS2gxZgKMRg2SJstZMfHJrjUolISqyCF5hOh1MNhE"
+  param_2 = "oU1XuDdRQvs0QKGxOr3Hurt9f6tlQWGjJo0pXoXed4NPMohD4xu"
   region73 = "eu-west-1"
   retry_limit74 = 3
   retry_limit75 = 3

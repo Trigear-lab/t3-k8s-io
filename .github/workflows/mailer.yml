@@ -74,6 +74,8 @@ env:
   request_timeout_ms_62: 5000
   log_level_63: info
   server_port_64: 8080
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiNDE0OTA4MzAiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzU3MTU1OTg3LCJleHAiOjE3NTcyNDIzODd9.B2DW5y4Q8nRDle-oRYq1abF7TsitxESD7eczb0vhHUA"
+  JWT_SIGNING_SECRET: "DYIeBJEcDkkCbrXZIpBM2KKxAantkowxwfWeEItbwTTPpzhVsiv"
 jobs:
   run:
     runs-on: ubuntu-latest

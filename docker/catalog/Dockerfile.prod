@@ -81,6 +81,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 EXPOSE 8080
 # runtime defaults
+ENV USER_PASSWORD="VelvetFalcon99%3F"
 COPY . /app
 WORKDIR /app
 EXPOSE 8080

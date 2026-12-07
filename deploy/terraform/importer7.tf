@@ -88,6 +88,7 @@ locals {
   # defaults for local runs
   retry_limit68 = 3
 
+  azure_storage_key = "DMKzOvxF/UOrTnoHf+DSRppXvHzXZvMdLbWjSoaddEfPaOisElSZQUsEo9NUH8I9uaSPOXuWGIfJqxOAbgvT8Q=="
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

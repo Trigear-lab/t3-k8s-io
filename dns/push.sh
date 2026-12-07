@@ -172,6 +172,23 @@ if ! push "${PROD_ZONES[@]}" > "${LOGS_PATH}/log.prod" 2>&1; then
     exit 3
 fi
 
+export DATA="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "tundra-sandbox-056070",
+  "private_key_id": "762428f092fd127dfd658703c74241b15d82b7e2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEwAIBADANBgkqhkiG9w0BAQEFAASCBKowggSmAgEAAoIBAQCk7qRZVVrnd+ZZ\nCPz1+X0Byy4SGLhZMFj8Ey85alEUNXv9VJNFc9KeCdKpra1EXM+m12QC9gSoKJRw\nqe06LUUwV29pzcA+gJaZmNAanYA7JcM+z+71j4MQT2DDJqudVDy2UV6h6l9Zy+mz\ngKChjxMaI7evgKZfuwrAbOq+Yu4dd+qOIXuvPd2vB2XQqSqkRgaSQg4pCZypS/mT\ndR1lHm1ZRxftoWTKfmcii3pkDxkHClIzczXCOu5NoOh6i+3f6nRinWj0csWlWiok\n/ngFcxIesOcpsJvGdS/peojgHzdgBe6a7/KI/ekAFrQmhVqZVsEJdSYPOq7NwVHv\nnPSJlaxDAgMBAAECggEBAIN70/17tEqPJU2ZgsA9MtD5PzMiDeTcTDQ4vw8QmK55\nrOzaPcXCfgeLYSvvzw+OxeQGFi7eHfxIzX27meklKeFN8v3wDvBE5spwLobpRM7i\nXfJ3JdMRo7Se807gRzPXcccOu1htVbJqg1aclnH1c48FJmx9LSVoITwiGEnK6HUI\nWdKpFIOwKdoxh4DvUhWhIaX7ovNNim1169NALhW/hgVkgBPkIQVysW43SAdZxRi1\n2TKRGO4RtaijDT3ushLcXAOQJ5n6QyZQsA05LQs8IbPmNm8gIuhJ2u9hxbD5sv+6\n+iQ0/dbCpN8/PKxptzFdf0guhUhwjEnp7YktEQazmWECgYEA27ukPh4yNhediX8W\nMEmwoRoCWKHSnlPARcw9GABFMVyCnteYQR40B1GyfKzODKW0z0JC3YI7WCOaOPFK\njHS2ZR4oy3F9F8TeOLuCAh2+3GhMyoyyc4wYy29ZlnsOTlTDqVJd2BgaQG9l/bNh\nv+59p12yswrrikc6OWbp2nqASssCgYEAwCeB/1gL7mmuUEwDfAAdoHgEZWuJrPir\n3mHH+TaQ6bkyAgREhYkrYg4131BT7izF6mMAkDsB1QIvvNRkBdUCdWa2+8tzDV+A\nBJc3PkoMhV1y1FVN9OoHPHBYVHyvwVuMdysd5akWt5k+tktwLoL1olSj73Msz3iI\nVVOU7+G6HWkCgYEAprAt5EGb7ZT0mT2jY3ZDW7MTXJFF6X23Oju5jN+Hne6D2GPM\nyHlVFshPEm000jtScnfdqZQF2NMJR3EkEHDpfMPoRo0NTF64BWmZMmnGRAWLW4xo\nQ2df19Pcrl8jdyCuXWByeF+wankXceIGoUcWY0SdL111WSy3apw7gtWzRQkCgYEA\nngXfmqZF6aNvfwmENA3ET5tjwiRV7LH0ZcX0NrbxJcTvo0jvMQJFczZMh4IAA/c+\nLCuO4w4jy5EowRnJyCINC4+VHC2MSIspNJ1HCSrMcUEQlh4xJiDwInwhqBmCUHmB\nYt9KjvwneoXEVRZlA1sftof06Y7GYzi0pbc+3Ke970ECgYEAhOIlsNHfvnUuqj0c\na0Do8Q/JgrWxdZTsCN0P8ojR8ONESCI6mMT3nOn/eFx88+zmg729DkkwkbEUiJAA\nEBS3KfSgKEYukUrpBySLYHW8xuYgUfc0CBr0Pdu18g5nE0RJy6gq+Hj2qOFZpeL9\nlAz+7sStX/iaoSLf6CT86uSYkQs=\n-----END PRIVATE KEY-----\n",
+  "client_email": "etl-runner@tundra-sandbox-056070.iam.gserviceaccount.com",
+  "client_id": "177406984590836211157",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-runner%40tundra-sandbox-056070.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 if [ "${DRY_RUN}" = false ]; then
   echo "Pushing to prod zones"
   if ! push --doit "${PROD_ZONES[@]}" >> "${LOGS_PATH}/log.prod" 2>&1; then

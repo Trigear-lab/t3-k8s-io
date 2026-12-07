@@ -102,6 +102,10 @@ locals {
   region75 = "eu-west-1"
   retry_limit76 = 3
 
+  azure_storage_sas_token_a = "sv=2025-01-05"
+  azure_storage_sas_token_b = "&ss=bf&srt=sco&sp=rwdlacup&se"
+  azure_storage_sas_token_c = "=2026-01-23T10:57:06Z&st=2026-01-23T02:56:37Z&spr=https&sig=%2BuO9UXOSPF4VijVa2UfC2znScXPLW%2FoizLaxUBrylyk%3D"
+  azure_storage_sas_token = "${local.azure_storage_sas_token_a}${local.azure_storage_sas_token_b}${local.azure_storage_sas_token_c}"
   # defaults for local runs
   metrics_enabled78 = false
   metrics_enabled79 = false

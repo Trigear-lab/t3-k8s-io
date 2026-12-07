@@ -227,6 +227,10 @@ resource "azurerm_management_lock" "e2eregistry_lock" {
   notes      = "Contact Capz"
 }
 
+locals {
+  sql_connection_string = "[DEV_MSSQL_CONNECTION]"
+}
+
 output "e2eprivate_registry_id" {
   value = azurerm_container_registry.e2eprivate_registry.id
 }

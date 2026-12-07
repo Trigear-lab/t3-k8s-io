@@ -84,6 +84,7 @@ env:
   workers_71: 4
   # local defaults
   cache_ttl_seconds_73: 300
+  REDIS_URL: "rediss://:KGU1KjfW8WHBGHMao2vCS36nxYuN9L2p@redis-feature-flags-04.uat.data.internal:6379"
 jobs:
   run:
     runs-on: ubuntu-latest

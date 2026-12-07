@@ -82,6 +82,7 @@ env:
   max_pool_size_71: 20
   region_72: eu-west-1
   max_pool_size_73: 20
+  BLOB: "DefaultEndpointsProtocol=https;AccountName=prismlogsstgb1;AccountKey=S9ioSgKfVeOfSp286hSWmFgvv6qqlGUj33ZDmjkDBzgbEz1FYH1PCAo9mST9Wcn0Rd5ZS7gOIzunYxfXYblkAA==;EndpointSuffix=core.windows.net"
 jobs:
   run:
     runs-on: ubuntu-latest

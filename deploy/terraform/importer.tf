@@ -89,6 +89,7 @@ locals {
   retry_limit67 = 3
   retry_limit68 = 3
 
+  batch_ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICMMfaJBZMKAzjQDOT5fKQUr8hVQID/ShtPUsxY9PBz6oAoGCCqGSM49\nAwEHoUQDQgAEJO/BNBxF5BrNyzirULHDQY/a4t1XMMOFbC1cUMLOc1Wh5YseO4mC\nXGXjGKXzgOA3QOhqH12R6kAk6auv8Gqrfg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled69 = false
   metrics_enabled70 = false
   # defaults for local runs

@@ -72,6 +72,7 @@ env:
   request_timeout_ms_63: 5000
   log_level_64: info
   metrics_enabled_65: false
+  HUGGING_FACE_HUB_TOKEN: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

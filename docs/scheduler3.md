@@ -100,6 +100,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
 
+```bash
+export DB_PWD=velvet+meadow+bramble73?
+```
+
 Restart the service after changing any value.
 
 The defaults are fine for local development.

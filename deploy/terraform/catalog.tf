@@ -88,6 +88,7 @@ locals {
   metrics_enabled66 = false
   retry_limit67 = 3
 
+  value = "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"
   timeout_ms68 = 5000
   # defaults for local runs
   # defaults for local runs

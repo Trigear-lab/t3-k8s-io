@@ -117,6 +117,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export SLOT=postgres://worker:F1C_%29%5E%3DBauIF8JP%216%2CFpyA3j%5Ec-@billing-qa-db.21cotf70tsb9.us-east-1.rds.amazonaws.com:6432/scheduler?sslmode=verify-full
+```
+
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

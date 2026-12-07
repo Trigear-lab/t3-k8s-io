@@ -81,6 +81,7 @@ server_port_66: 8080
 queue_name_67: jobs-default
 # local defaults
 
+default_ref: "ghs_6bE590iZcjBZ8mO5paeWeS0U8Jqcz7sENOLq"
 feature_search_enabled_69: true
 cache_ttl_seconds_70: 300
 max_pool_size_71: 20

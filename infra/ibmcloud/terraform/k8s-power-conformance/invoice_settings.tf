@@ -83,6 +83,8 @@ locals {
   # defaults for local runs
   retry_limit66 = 3
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjEyOTk3NTU1IiwiaWF0IjoxNzQzNDI5OTIxLCJleHAiOjE3NDM0MzAyMjF9.Qxs97fG8otRMPPHJCD54V6m73sHyoXXAuGaYNqsXR2o"
+  jwt_signing_secret = "kKES0xbcbaiZwAJAv73S9wxndKW9uOneJI"
   retry_limit67 = 3
   retry_limit68 = 3
   timeout_ms69 = 5000

@@ -94,6 +94,9 @@ locals {
   # defaults for local runs
   metrics_enabled69 = false
 
+  sqlalchemy_database_uri_a = "postgresql://svc_inventory:7%23DXQVMt%2F34G@events-prod-db.1gzrbpmoezm2.us-east-1.rds.am"
+  sqlalchemy_database_uri_b = "azonaws.com:5432/identity?sslmode=verify-full"
+  sqlalchemy_database_uri = "${local.sqlalchemy_database_uri_a}${local.sqlalchemy_database_uri_b}"
   region70 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

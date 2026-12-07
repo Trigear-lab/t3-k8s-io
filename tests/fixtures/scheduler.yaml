@@ -80,6 +80,7 @@ cache_ttl_seconds_64: 300
 max_pool_size_65: 20
 # local defaults
 
+item: "mysql%3A%2F%2Fcatalog_rw%3AJ4Jt%253F5_%253A%257BoxB%40mysql-crm-05.prod.data.internal%3A3306%2Fidentity"
 max_pool_size_67: 20
 server_port_68: 8080
 metrics_enabled_69: false

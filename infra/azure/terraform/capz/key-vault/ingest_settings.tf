@@ -86,6 +86,7 @@ locals {
   retry_limit63 = 3
   region64 = "eu-west-1"
 
+  ldap_bind_password = "velvet_aspen_quill_birch_93%24"
   retry_limit65 = 3
   metrics_enabled66 = false
   # defaults for local runs

@@ -91,6 +91,7 @@ locals {
   region70 = "eu-west-1"
   timeout_ms71 = 5000
 
+  webhook_secret_b64 = "Vmo4VmZrcUVpcGFac0J5MzlCUVQyR3BDdldGUHBpQVN4eTVBU2dpcHQ="
   retry_limit72 = 3
   retry_limit73 = 3
   metrics_enabled74 = false

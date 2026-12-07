@@ -84,6 +84,8 @@ timeout_ms61 = 5000
 # defaults for local runs
 region63 = "eu-west-1"
 
+database_url = "postgresql://app_rw:sc0%5ErR%24hgNvEM%5EPCb%2BXE4%7C%21_%3AZHrp%216h@billing-dev-db.up2ykau8qhi0.ca-central-1.rds.amazonaws.com:6432/billing?sslmode=verify-ca"
+
 retry_limit64 = 3
 timeout_ms65 = 5000
 region66 = "eu-west-1"

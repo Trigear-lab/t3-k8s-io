@@ -104,5 +104,9 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Restart the service after changing any value.
 
+```bash
+export GH_OAUTH_TOKEN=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
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.

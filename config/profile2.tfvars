@@ -88,6 +88,8 @@ retry_limit67 = 3
 timeout_ms68 = 5000
 metrics_enabled69 = false
 
+ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEILPqLPW4RgFjQr4btcLJbM2swctwcrWz9utir0hRuO1WoAoGCCqGSM49\nAwEHoUQDQgAEg/5lXdCO+kAo8LWkzaQDSUk2/kqZhOQfFuwyOzHJQYG+Ck298Sfw\nFRMzqpfJ1J0WUuMvN57ooPuePG6fG5mcCA==\n-----END EC PRIVATE KEY-----"
+
 timeout_ms70 = 5000
 timeout_ms71 = 5000
 retry_limit72 = 3

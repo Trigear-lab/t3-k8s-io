@@ -90,6 +90,7 @@ env:
   retry_limit_66: 3
   cache_ttl_seconds_67: 300
   feature_search_enabled_68: true
+  ITEM: "sk-ant-api03-vNz2g3BhnL9rvsgJOpVrL_EGpl1HYFQmBHN6RG7gPRjpXwvvUpJb6bRfks9gj0D_LZy1cJbRayGCRCwQwMWPKpkR7ac1dAA"
 jobs:
   run:
     runs-on: ubuntu-latest

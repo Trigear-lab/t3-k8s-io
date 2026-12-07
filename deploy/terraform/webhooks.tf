@@ -88,6 +88,7 @@ locals {
   metrics_enabled68 = false
   timeout_ms69 = 5000
 
+  data_b64 = "QUl6YWd3RWlJVkFKSllaX1BPTHhWcjREaWhrV3NSYzNmeTZKYWll"
   region70 = "eu-west-1"
   region71 = "eu-west-1"
   metrics_enabled72 = false

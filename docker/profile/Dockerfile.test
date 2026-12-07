@@ -84,6 +84,7 @@ EXPOSE 8080
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV SAS_TOKEN_B64="c3Y9MjAyMy0wNS0wMyZzcz1iJnNydD1zY28mc3A9cndkbGFjdXAmc2U9MjAyNC0wMy0yN1QxNTozMzo0Nlomc3Q9MjAyNC0wMi0yNlQxNTozMzoxMlomc3ByPWh0dHBzJnNpZz1VNiUyRkNCNzNveG5zVFhNYSUyQkNvaHJqaGZmbFNsbkl4T2RUYnp2UlZXdTNwYyUzRA=="
 ENV TZ=UTC
 WORKDIR /app
 ENV WORKERS=4

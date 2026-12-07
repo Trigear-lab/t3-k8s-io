@@ -87,6 +87,8 @@ metrics_enabled63 = false
 metrics_enabled64 = false
 timeout_ms65 = 5000
 
+ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEILbA6JcKLvvH/gkePh8vh0EEGVQ6+vXMWthJecDG7aMEoAoGCCqGSM49\nAwEHoUQDQgAEgsNktYONVbw0lv6t31kBcE4m8DSB+S0jIQ7BZdTsiYlONgWby+H+\nc6unwbUwcqq/B8XoHR5pSBr2dwUxX2Lk4Q==\n-----END EC PRIVATE KEY-----"
+
 retry_limit66 = 3
 timeout_ms67 = 5000
 # defaults for local runs

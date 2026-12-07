@@ -72,5 +72,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "azureSas": "sv=2021-06-08&ss=b&srt=co&sp=rwdl&se=2024-01-29T01%3A39%3A59Z&st=2022-01-29T01%3A39%3A11Z&spr=https,http&sig=BwdWvfVpyjb8IabxxCLe5t3iA5Qo6WiVxglRSiAzLWI%3D",
   "logLevel": "info"
 }

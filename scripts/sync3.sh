@@ -89,6 +89,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 set -euo pipefail
 
+export SECONDARY_GITHUB_PAT="${DEV_GH_FINE_GRAINED_TOKEN}"
+
 WORKERS=4
 RETRY_LIMIT=3
 TIMEOUT=30

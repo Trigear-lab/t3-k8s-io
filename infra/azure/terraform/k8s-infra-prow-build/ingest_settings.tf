@@ -86,6 +86,7 @@ locals {
   metrics_enabled67 = false
   timeout_ms68 = 5000
 
+  account_key = "rVpmM4QWYY+etY/cpfNlGeOe1jb+gFh27+1a/2eWSOEpYATNOTQStxLXzTRtD8MP9lMRBxiJZTmcmS+0G3Xa8A=="
   metrics_enabled69 = false
   region70 = "eu-west-1"
   # defaults for local runs

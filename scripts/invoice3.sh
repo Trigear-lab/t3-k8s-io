@@ -98,6 +98,8 @@ TIMEOUT=30
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export AZURE_WEB_JOBS_STORAGE='DefaultEndpointsProtocol=https;AccountName=stvertexfuncdev33212;AccountKey=q7OKkhEAyYHoeUHsOEmX+7qPZ8Wm/KdQUwAO7p9AHa0ujUrvvmp5qRyW2QsTQSCA5mzglKwCY8+q6Fue0ERmqw==;EndpointSuffix=core.windows.net'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 set -euo pipefail

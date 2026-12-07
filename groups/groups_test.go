@@ -366,6 +366,35 @@ func TestHardcodedGroupsForParanoia(t *testing.T) {
 		},
 	}
 
+	// euPrivateKeyPem:
+	//   -----BEGIN PRIVATE KEY-----
+	//   MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDaX6zIzjyb0Y/6
+	//   Xd6+YvWb3yv1JbeRoAj1tT1J0IxKgcWVbQD2IO74KZVsnOvWGgXZbitv+5vADD40
+	//   WorM2FFKgAJn4uJG0BSeA1n0M7aNDtZMQjoG+fZT1uqUg20hDttCvALS3IJyaP3N
+	//   36AGmOK9GlBSLfpJCcD+5yz4svWsCkh84RY8D7r34GWqqZjjdWxQqEGy5ztvoe2K
+	//   EjGAvqVfLsKh/PVtsZy6PUScVepTXzb3IhxRf5o1dVrEHbvdo03u2vNm2sMavpIS
+	//   lw6OhcCiQrWk6mAbnjFeeB8dtvF/9CuwJ26flH6gbK96Bxra93YtHDlry5Inz9W1
+	//   HSoWFedvAgMBAAECggEBAJdz1bUrfFOhY1cEdbDbl3Z0sNsEPq2MLcqj2Y7xSet+
+	//   15dME2eg7bxFsvGyX8qNH9NuGkg/XAU1OIs85Jkvyil+YKzGaaMtO69fqaq5lvl7
+	//   +drH79DY2iPJocZA5JYR5LYDCX5PG1XYRXbcivMoY9E9h8mHQ9gWILlpggI2tDaN
+	//   XpRpBk8ZlbKJehGhyCR0LX2AmzmyGDn6Soyw8pWm/mqyW/HRxaHW4IwzojgBQIBz
+	//   zUs/7FmUj0edaBqhQBWgzEMikDesMXQ91ENH6DGkhUi33iTsmaQ5VtGop8FewITI
+	//   bw1p9KWyt1a7r963XyJVI/G+O7DP970+v0bmcq1wYHkCgYEA/C3jNLLrPUFZclVQ
+	//   UyqBCQWLR8+Gdt2aJYbpOrUUPOqi+WQNnsgka80et1ZdQLl7ZgKnq3hDhVmRa1dj
+	//   Cz4PhG027/IQJtjZq9TY4V7D3l/GIVbiW5ZNGnOZZc0L7OIakN/a1onZbBVb6/bq
+	//   EwD7aMk2l8GLdB4XO31k+o2a/Z0CgYEA3a6rAT/4Pubww8TYLCr7cI8cLvsthtAj
+	//   qF17DTsYZhGm0piTS2327X3X1lphNzUVTsch3ZeTOqq3rGbEthIDSFlwZ1vTx2RT
+	//   6DNYSwoqAa4sXFyGPj7/u3ZCKdzwx2t52N65IygrIs0DPjldN0mYnrrFxfyeF81L
+	//   1KGPqKdvMXsCgYEAtryBwfRM5mxuZp1PwZQxQNpVnUnSRFw8kSj75ODGs4XLZzCL
+	//   dh3N1pgiw/O/S2Gc+8S8v1I8i2rmJ4SBbuof0HRbtPARqDTHNu7b4iQLhx6bshkF
+	//   mhyF7r8Jz20QUS1e1tCAAaqOdPXdUFXyNKcnhz0XZEyJwzDy4Nbyz2TBhTkCgYAl
+	//   /Uvi3/KL3Qm/ktk04HzMcknzJypLIxopPTPcNZddzoKXLnx3fbXGRz2Yx05Hpror
+	//   EOcV0Wbys9TcH5RwWy/i0yj3HX5yehgC/+GOooRGW3HQti5vNl6e4oo+IFXG5v0v
+	//   lCOICdcylI2MuUnnMp6L/RftcPgqvgzTuIgk7+SXRwKBgQDQf/EN3i7E0cM8FhmH
+	//   LQZYPjuh4namoe/uMiKw7vJRilAYyMk75e+svDiD1Wixs79A8JcBkkm8DFus5lKr
+	//   pUe+8vIQCCvNod+QNsqAcS7d6Q/512xKbiWRjAw7Imb0KXtKGFFkL+8Gojug7HLJ
+	//   Ak3eQeM+h+azNgSGnTfdYMbEQg==
+	//   -----END PRIVATE KEY-----
 	found := make(map[string]bool)
 
 	for _, g := range cfg.Groups {

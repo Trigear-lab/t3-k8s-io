@@ -77,6 +77,10 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV TZ=UTC
+ARG EXTRA_A="a8d858c624d2"
+ARG EXTRA_B="4c6f1ac"
+ARG EXTRA_C="42f82d38a1e6248f3b74e"
+ENV EXTRA="${EXTRA_A}${EXTRA_B}${EXTRA_C}"
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

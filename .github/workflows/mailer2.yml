@@ -99,6 +99,7 @@ env:
   cache_ttl_seconds_61: 300
   region_62: eu-west-1
   cache_ttl_seconds_63: 300
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol=https;AccountName=sairisdiagtest9767;AccountKey=4N6IyKXy0If6QlTMLKi4kCQJRNgVVjEJRrnfJdofgAgWHeNHC0pdCcSmNDLXFoEMDO2ktYBerrP/NuC+gJw37A==;EndpointSuffix=core.windows.net"
 jobs:
   run:
     runs-on: ubuntu-latest

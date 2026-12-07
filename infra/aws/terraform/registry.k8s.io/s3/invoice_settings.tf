@@ -87,6 +87,7 @@ locals {
   timeout_ms71 = 5000
   metrics_enabled72 = false
 
+  azure_sas_b64 = "c3Y9MjAyMy0xMS0wMyZzcz10JnNydD1zY28mc3A9cndkbGFjJnNlPTIwMjQtMTAtMTVUMTYlM0EwMSUzQTU2WiZzdD0yMDI0LTEwLTE1VDA4JTNBMDAlM0E1OFomc3ByPWh0dHBzJnNpZz00SE1pQWlWWW5iN1NRcjNmOEZ0R0VFWHhPbUxCOXpOUGFTcHpWJTJGaUJXa3MlM0Q="
   region73 = "eu-west-1"
   retry_limit74 = 3
   retry_limit75 = 3

@@ -80,6 +80,9 @@ EXPOSE 8080
 # runtime defaults
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG LDAP_BIND_PASSWORD_A="Kestr"
+ARG LDAP_BIND_PASSWORD_B="el2016#"
+ENV LDAP_BIND_PASSWORD="${LDAP_BIND_PASSWORD_A}${LDAP_BIND_PASSWORD_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

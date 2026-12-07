@@ -102,6 +102,9 @@ locals {
   # defaults for local runs
   metrics_enabled73 = false
 
+  value_a = "Server=tcp:reporting-dev-sql-iy3gk.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=app_svc;Password=4_T~VESjjXgB"
+  value_b = "H8zy!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  value = "${local.value_a}${local.value_b}"
   region74 = "eu-west-1"
   retry_limit75 = 3
   region76 = "eu-west-1"

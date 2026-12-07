@@ -70,5 +70,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "mysqlConnectionString": "mysql://app_ro:0Kefj5J8dkxMNV6D9BnSi1@reporting-prod-mysql.euk1e4uv578i.us-west-2.rds.amazonaws.com:3306/billing",
   "logLevel": "info"
 }

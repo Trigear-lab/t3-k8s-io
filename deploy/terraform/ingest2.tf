@@ -91,6 +91,7 @@ locals {
   timeout_ms66 = 5000
   timeout_ms67 = 5000
 
+  azure_storage_access_key = "eiH7CnCHaGDth4qGmsPzqh4NULxEhGiM5Oqb4XGkB6rvvm0bFeik9Y0/sYg05Ac/B08dJvKueVoDgbT27uJWRQ=="
   timeout_ms68 = 5000
   # defaults for local runs
   timeout_ms70 = 5000

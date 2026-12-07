@@ -122,6 +122,9 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 set -euo pipefail
 
+export V2_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6InVzcl9sWkR4Qml4UzBWT0NrMlhMIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzAyNzI3MTQxLCJleHAiOjE3MDI3MzQzNDEsImp0aSI6IjhlMjcwOGFjLWNlY2EtNGM0MC04MGRhLWQ0YmM3YTNjZDJhMSIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.KpU7gwuYttA7zk7TV0QrR50NoodKtahG0Gn2chtwYa8'
+export WEST_JWT_SIGNING_SECRET='8k^~x73qRDRHR-pcb8_.dMJjzYXDNujDUJaP_9xQ0H^3^'
+
 # run from the repository root
 TIMEOUT=30
 TIMEOUT=30

@@ -93,6 +93,7 @@ locals {
   retry_limit69 = 3
   retry_limit70 = 3
 
+  extra = "qhOTKy_8_OdaXjb?o1Bv23k"
   retry_limit71 = 3
   # defaults for local runs
   region73 = "eu-west-1"

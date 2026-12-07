@@ -94,6 +94,7 @@ locals {
   region70 = "eu-west-1"
   timeout_ms71 = 5000
 
+  azure_client_secret = "6Ny1Q~IF3ZbfvVYrT~thOd5P4.hR_9fM5ByPNRia"
   retry_limit72 = 3
   region73 = "eu-west-1"
   # defaults for local runs

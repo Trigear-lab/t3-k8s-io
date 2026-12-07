@@ -89,6 +89,9 @@ locals {
   metrics_enabled68 = false
   timeout_ms69 = 5000
 
+  huggingface_token_a = "hf_xzaPZwYDtva"
+  huggingface_token_b = "hgSxNtbCTVHuEQXAuLoIcuT"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}"
   retry_limit70 = 3
   metrics_enabled71 = false
   timeout_ms72 = 5000

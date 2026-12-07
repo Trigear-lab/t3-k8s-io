@@ -135,6 +135,7 @@ env:
   queue_name_68: jobs-default
   server_port_69: 8080
   # local defaults
+  MAPS_API_KEY: "AIza-uWhk06LyHnWgCdROlbPzpBdy8eLvU7LyDM"
 jobs:
   run:
     runs-on: ubuntu-latest

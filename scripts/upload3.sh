@@ -111,6 +111,9 @@ set -euo pipefail
 TIMEOUT=30
 # run from the repository root
 
+export ENTRY_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6Ijk3Nzg4OTA2IiwiYXVkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE3NTk4NTcyNTIsImV4cCI6MTc2MDQ2MjA1Mn0.XXGtees6s89dhIht03S0bYM4sknIiiBw1oMwYPKIDyg'
+export ENTRY_2='OnsvPbdcxBLouwyitbEmiQ8pEh9GB4OhaSsPaUbvoR17lapltfPOAn18jl8'
+
 # run from the repository root
 echo "starting"
 WORKERS=4

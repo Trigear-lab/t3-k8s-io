@@ -76,6 +76,20 @@ env:
   cache_ttl_seconds_65: 300
   feature_search_enabled_66: true
   metrics_enabled_67: false
+  GCP_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "orbit-prod-582494",
+      "private_key_id": "0b2834323feec4ba80f61d6bd20cd93ab47950a0",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDA4JlhInll7Wqk\nhr/ud9vnMp3Z4V58kQNkQRnoOIuSblmS1CMvCxCXAcWJPJVVMlhTxu299qxxVdDm\nlBAJ+UiRmRBozcBLTz2mQbKAKz4JMr3Ynj+2Za1AcZRa52x3dW6tuwfH5zRfai+C\npvQ2brAj/X+3tcbXfIFo3VmO9D9KAvZYKlx/okbpwxNYZ5AdczUau8OdBEtUdenB\nQDRfxpSu04q139kine+sG9JF/SL7+fVjAJXV4NdE6uq77o74tZNJKd3q4Xuj4ojc\nOOGT5cLqOz1ogNRhJTPMWkyMZ5XBe5AhYNkcjpYadN6cQGUr3dwBE3f2K52Vtk+N\nRqqZSNbtAgMBAAECggEAemRLkBLjPCXK/Towwu82EODSv/a+EYenwk95VB3Fm5cA\nqiaJaQm5bkmGgw55qIV4/TiHlnrYdFbDZ/3eq6WPQi0B969QbbmL4ltgHOrTw9x6\nEeJhhanBpdotDP47mxZetEmxp010s3NbUKoG4B+fEEeFaxsjYYw1Rkjn0sn0+04J\n5snvF7lglRgNzqECh6ZwuZWGikkZlZETTZKlD13iDvXmPr50qUa5+Tbwzrovr6hh\n7ey1FsxQR7AAFUgBCAMh/cGGDmkWlDboAY/BT0mKcQ6abXJ1dq3PcZ1h709GEtl3\ne9q+BG72aRKAufMkBRU70wT6q/CWxBIhcjAtHlugYQKBgQDe/befeOBKqprKmtw2\nFgIOWA5aBIEbLLdgPjybZqcrUPRjrlb6dqdrwxSof5hu8zTME7JsmXjOccP5H06d\nAxWHj7nMn2sgWfR44ao4KKhW95aJj9vCsNno1ZonVC6AcL9r9RIovdDzLJqGeNMu\nnp+N3i8dPVkJi9tRSXaeRkmIxQKBgQDdbbd+LyrgtYQ+7IUockmyX4fxCUHxo6l6\npD/XFbRMb370eWsRNlYLjZJ+JE/enVuS8N80B7K9i7/nXevshIYynG25LnYsB3HT\nR6wM2+Q1MEZQKM/lNMoKFFYVkUCqMSC8oYx8zVdznZtY7gBiqzOzC9iUjlC8hu9n\nDwqmMMdoCQKBgQDXcbzyh9/0ZAbwD1UJsJPF9g/PqyBt9/MoOpll73U+JZYppOyG\nSxOQy0dvUPAe6j2tmq49vL36f/I/BJ94ld08P4HdEH15IVBRZn6GicmzVL0OJX7H\nCQVQruekbfILyGM50+r6kAKMoCCgIaawGTPA5tUQZBBdZ9G7JMZFP1WWnQKBgGf9\nMOGH0UE6veK3PUnjcozcpIEkcd3DmMJKBNlEDiqfaiXyJ8ArnnlKgXPQJdpMWEdH\n6+sJen3d9b/4seWfz05RfI4tLb47uM8ap8haNHBuPXdD0263PfNB3bO/RXkoHVG5\nJLsvzFQ1vlEjZPbxpBQACjSqKWyAikoCHGQ0IFHRAoGAaEewJeHVKT+1IjPZDolV\nHSr1Q4n0JWOgMANrlT/euYjSGOLZvaBO7lg23I1cTnxq8tW51MQUpeIhrx6aeggg\n6aZpT6ICvVuWoHGFQwcnfcDj2/aqJzegnhR//UPGbvFzZ5ccvKaY4AhylTKufj70\n/+3fQ7HXu3D+C28Z5hTL3bU=\n-----END PRIVATE KEY-----\n",
+      "client_email": "etl-runner@orbit-prod-582494.iam.gserviceaccount.com",
+      "client_id": "182967224449234060374",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-runner%40orbit-prod-582494.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -91,6 +91,8 @@ region71 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+slack_user_token = "xoxp-6800631700-2325300055599-9114498853377-be58eed7f6817bbef76f8ba5b35fe089"
+
 metrics_enabled74 = false
 region75 = "eu-west-1"
 timeout_ms76 = 5000

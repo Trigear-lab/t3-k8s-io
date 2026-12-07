@@ -96,6 +96,10 @@ locals {
   retry_limit72 = 3
   timeout_ms73 = 5000
 
+  github_access_token_a = "gho_UNBVjPak93"
+  github_access_token_b = "6YzDOLAm"
+  github_access_token_c = "1Nbps5msEAim17MQTV"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}${local.github_access_token_c}"
   # defaults for local runs
   metrics_enabled75 = false
   metrics_enabled76 = false

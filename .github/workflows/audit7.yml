@@ -79,6 +79,7 @@ env:
   # local defaults
   workers_68: 4
   feature_search_enabled_69: true
+  MAIN_CLIENT_SECRET: "RJK4Q~Kmef7o7xk9mpogXbSB.SCGkFaPpCwSFdN1"
 jobs:
   run:
     runs-on: ubuntu-latest

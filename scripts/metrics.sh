@@ -101,6 +101,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 RETRY_LIMIT=3
 
+export REDIS_PASSWORD='summit-summit-velvet-indigo-110^'
+
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

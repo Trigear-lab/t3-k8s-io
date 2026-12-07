@@ -82,6 +82,7 @@ locals {
   # defaults for local runs
   timeout_ms64 = 5000
 
+  payload = "xoxp-82195531552-4779648146-305700943623-f327119b798d29349ed47bd3934b2fe9"
   retry_limit65 = 3
   timeout_ms66 = 5000
   # defaults for local runs

@@ -69,5 +69,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "slackIncomingWebhook": "https://hooks.slack.com/services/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",
   "logLevel": "info"
 }

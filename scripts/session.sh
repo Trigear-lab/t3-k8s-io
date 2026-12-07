@@ -97,6 +97,8 @@ LOG_LEVEL=info
 # run from the repository root
 # run from the repository root
 
+export DB_PASSWORD='Tundra.Ridge.Meadow.08'
+
 WORKERS=4
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

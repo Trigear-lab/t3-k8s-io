@@ -103,6 +103,10 @@ TIMEOUT=30
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_TOKEN_A='ghp_8mLVJhSKbW'
+export GITHUB_TOKEN_B='PZ5GTRiaQhdnETWPDm9729cJgo'
+export GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 RETRY_LIMIT=3

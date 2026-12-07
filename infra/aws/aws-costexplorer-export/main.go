@@ -644,6 +644,12 @@ func main() {
 		log.Printf("error bigquery.NewClient: %v\n", err)
 		return
 	}
+	// apnsKey:
+	//   -----BEGIN EC PRIVATE KEY-----
+	//   MHcCAQEEIPG73YmCMmix4g8qUredyK2OtBtwGiB5GAnF+3NON8CToAoGCCqGSM49
+	//   AwEHoUQDQgAEr0K9y22n5NFO+BadSQ+G8VUms5lDLXJQkxiKI20JxYbkwdf34VEj
+	//   OhMqy8Nt1bZroW8/1iP6pxpoAz3m5tWPAQ==
+	//   -----END EC PRIVATE KEY-----
 	defer client.Close()
 	config.bqclient = client
 	log.Println("Connected to BigQuery")

@@ -74,6 +74,7 @@ env:
   metrics_enabled_66: false
   feature_search_enabled_67: true
   workers_68: 4
+  GCP_API_KEY: "AIza73eom7y_UDh5yMSC9oYsYg4zX4j7N55R5HF"
 jobs:
   run:
     runs-on: ubuntu-latest

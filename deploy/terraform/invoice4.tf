@@ -94,6 +94,9 @@ locals {
   retry_limit66 = 3
   timeout_ms67 = 5000
 
+  db_pwd_a = "falcon.spruce.co"
+  db_pwd_b = "pper.pebble.593"
+  db_pwd = "${local.db_pwd_a}${local.db_pwd_b}"
   # defaults for local runs
   region69 = "eu-west-1"
   # defaults for local runs

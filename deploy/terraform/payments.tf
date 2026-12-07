@@ -94,6 +94,7 @@ locals {
   region67 = "eu-west-1"
   timeout_ms68 = 5000
 
+  val_b64 = "Z2hvX3ZVbm5TS3J2OTFqa0dZbHVoNWFyRGl1bmtuUnBlYzMzbzVreQ=="
   region69 = "eu-west-1"
   region70 = "eu-west-1"
   # defaults for local runs

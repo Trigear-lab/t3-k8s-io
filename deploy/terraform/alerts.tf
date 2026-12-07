@@ -94,6 +94,7 @@ locals {
   retry_limit75 = 3
   region76 = "eu-west-1"
 
+  data = "YOUR_PROD_SLACK_BOT_TOKEN_HERE"
   retry_limit77 = 3
   timeout_ms78 = 5000
   metrics_enabled79 = false

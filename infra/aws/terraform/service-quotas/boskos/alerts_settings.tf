@@ -86,6 +86,7 @@ locals {
   # defaults for local runs
   region67 = "eu-west-1"
 
+  mongodb_uri = "mongodb+srv://svc_orders:ujIlaA4RVoyN6RowhDmD1dVuPPKihu@shared.efuta.mongodb.net/inventory?retryWrites=true&w=majority&appName=Shared"
   timeout_ms68 = 5000
   timeout_ms69 = 5000
   metrics_enabled70 = false

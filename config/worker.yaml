@@ -74,6 +74,8 @@ workers_62: 4
 region_64: eu-west-1
 cache_ttl_seconds_65: 300
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl9hZW00NUpQY0hQbnZxNVZnIiwiYXVkIjoid2ViIiwiaWF0IjoxNzI5NTIxNDE4LCJleHAiOjE3Mjk1Mjg2MTh9.iGpc6sQ1SNLN2-r7teWV_GKwjYAiz-rUcVMUZlE3MEw"
+jwt_signing_secret: "7PSUq7myUcwePgiRR$9bZSy^3*4~gES~jnOgHiK!QYu+omDX%-.2ba^Xa~#-K"
 workers_66: 4
 metrics_enabled_67: false
 retry_limit_68: 3

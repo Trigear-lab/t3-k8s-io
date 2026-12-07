@@ -93,6 +93,7 @@ request_timeout_ms_71: 5000
 cache_ttl_seconds_73: 300
 max_pool_size_74: 20
 
+github_pat: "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"
 server_port_75: 8080
 queue_name_76: jobs-default
 queue_name_77: jobs-default

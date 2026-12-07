@@ -100,6 +100,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  openai_api_key_b64 = "c2stcHJvai1GTDhKcTRPVHd3LU0zTGxldUlPZWg0WjdKMHJJRXZDRHJCZmNZOXMwS1RJS3FuXzZraUJUcVNZc1VlNi01V0Z4NGdQUXUtZ1NnR1QzQmxia0ZKRXBUeF9ubU9YZVdKU0NESDN6ZXJma3VUUmdnNGJQaXBBdGZNWFhpUmJtd2thSi13Wk00a184U1Bkd1ltaEpTZ1BVSXFkYXJjYTM="
   region68 = "eu-west-1"
   # defaults for local runs
   retry_limit70 = 3

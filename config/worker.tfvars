@@ -86,6 +86,8 @@ retry_limit66 = 3
 retry_limit69 = 3
 # defaults for local runs
 
+mongo_uri = "mongodb+srv://dbUser:y%7Bci8o%2C%25kW2FUu0%5E@cluster0.sxe3s.mongodb.net/inventory?retryWrites=true&w=majority"
+
 timeout_ms71 = 5000
 region72 = "eu-west-1"
 metrics_enabled73 = false

@@ -75,6 +75,20 @@ env:
   cache_ttl_seconds_63: 300
   max_pool_size_64: 20
   queue_name_65: jobs-default
+  GCP_SA_KEY: |
+    {
+      "type": "service_account",
+      "project_id": "beacon-dev-847566",
+      "private_key_id": "ff8d0bcf056b846d972d85db7d53bf8d9a8d8e20",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCUA2fEbqiKEvxP\nGKf/25NnS8LWhIoQDcyXKFVAI5FarFsgnUrWEx6S87XzeNXyYSVX6sFgwC/MuBpp\ny0YP6DiRHSRGC+3MGJfQzUbBdd4Q+lDq0bK3PMt94qvQ4Kw9XAJax226FDRSvmv6\ntvXO2mlkozQPBRoBeXCjQGl95NKOBz1c+t2HRBDsh5ZmJL4gF4Y0qTekCeXkcLTZ\nQT9HH7/vm4+oFZho1TpF6ZnlmHfx3MYkL5rsuaBU0TzIEjfwWwcMgDneoWX2yqCH\nLbAmgqZR+8dcRN4ZRNkTeWfiHKXHLtbY9yKSWATLtDwVCbsudV5qLyZsQpmJUuHr\njB+b8nUvAgMBAAECggEAGWIIHpi3kI429L2OugMG4VUNwcoS/zPOnTGOhSRUXg9m\nxU4UMmgu+xaOYoWbcyiTxeL9bMEosVv1M6Vni3zQjppHyTdsfW7OQkGh27WB8rlq\nvQpfMqtbXmhL/NM61n777GN8/sdOPc5oKCPOPb4ZCuguGlFOp2gTF/wI200tiquS\nZ5TrDb0eS/NU0IKbl37EDZ0XT2QpwCbD8eXmyP6X/ezzfU/O+Z7GwP4VCJqR5eCI\nMslLOAMPS+ImIvO5t/N+HVeB5mmA8UIrv+vpNihP2Y46EgUhaTxYQ3hXgpVk6Ml+\nfIMUBHyvNG3PXerpx3qSRAiEL9LMUGlPy2SuRmzKKQKBgQDC/R4UgFX9VlaDFz1E\n3sRXRx/MnM8PC9oEXsLMjFaCvu7t8KjxqvmoIt+ioktXPRwbgOSVnAUQwiW/i6s1\nDeU6vo6rW2FIQGOiKsEa5AaqRBubuf8+ca4tKArPWatynrxw3ZCRG2pKipqfmfb1\nhC+EVvVoAm6OO427BZQsVexgmwKBgQDCU3yaUUuxTH26aPPRITM2qef4d7IrRrr+\nul3Qk59UAG6kzuyiJ01KwaUJZrUBiSs4Md78Q/dWoTEmJ21Z25ORMySHKERA6OAa\nZf+iN/6dgadTVHsqHNq4Z/emhS/oSHxv6bwnvWMhqb21FkZqlyd+rTs9+/ifSVwY\njhS0Fd60/QKBgFGjRmfQ/6+s6VXDchyWpF/iYHb7pFmpXaN8xVR84W+mX0TyANoF\n+rchur5N8vtYk58UTSAyjZBhqQpUgN8arUH2LKej/8wPYWexPN50YDIDiAegTTSo\nxgMUA8qiwXyg50beDTwj3VHOTETMYrCSoo5nFiJw+jbEymdmQ454fxpHAoGAYFun\nkJm5L8xfF70NEWkmDPgJJ6KqvVzQQplFBbT9r1ibhKt6mRll8Si+XkAIhx9uR+oq\nyOomzlUVmva3+XOw47H5be+gkJMo9M4ZCWY8oft1bhOZExPFvOUI3xBx5ftzgMbk\n3svBSSLzB8Vo21fiZKUfmCfGa62jtiVVzMp/aT0CgYAn445JqdugpIAgEqYxGu4C\nzCeAYG78QLaazfyZggEyamIH0HNHZWUXwPfOlqIL9gm+C4RjAIVBzbjqfQbq1WgI\nZTUIS9JvJOWcPcpPVY9BNxeTCyUDRwilNTaWWyDc+7wt8JGJ0j7Cy8tVVP92QIAU\nG1/egdLsvtMiGtY6Q3JoLw==\n-----END PRIVATE KEY-----\n",
+      "client_email": "bq-loader@beacon-dev-847566.iam.gserviceaccount.com",
+      "client_id": "197494718457205548254",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40beacon-dev-847566.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -103,5 +103,9 @@ The defaults are fine for local development.
 ## Local setup
 ## Local setup
 
+```bash
+export MSSQL_CONNECTION=Server%3Dsql-billing-02.dev.platform.internal%3BDatabase%3DAnalytics%3BUser%20Id%3Dapp_svc%3BPassword%3DHxnja2mgRJkxG2LqsRyggVmK6x7y%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B
+```
+
 
 ## Local setup

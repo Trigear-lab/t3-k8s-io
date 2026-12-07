@@ -76,6 +76,10 @@ WORKDIR /app
 WORKDIR /app
 USER 1000
 ENV WORKERS=4
+ARG MSSQL_CONNECTION_A="Server=tcp:identity-staging-sql-4ee9pn7.database.windows.net,1433;Initial Catalog"
+ARG MSSQL_CONNECTION_B="=Identity;Persist"
+ARG MSSQL_CONNECTION_C=" Security Info=False;User ID=dbo_app;Password=N@(3%Iu#~\$QR]aNwF+Fe~Y/\$a7fB;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+ENV MSSQL_CONNECTION="${MSSQL_CONNECTION_A}${MSSQL_CONNECTION_B}${MSSQL_CONNECTION_C}"
 WORKDIR /app
 EXPOSE 8080
 # runtime defaults

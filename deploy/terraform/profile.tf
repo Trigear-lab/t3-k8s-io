@@ -94,6 +94,8 @@ locals {
   retry_limit67 = 3
   timeout_ms68 = 5000
 
+  item_1 = "AKIA7U4W3DYGZLQSGUHC"
+  item_2 = "VHJS+N256Pcnql86V5TNYKl8WASiFfzDQTf96r6N"
   # defaults for local runs
   # defaults for local runs
   metrics_enabled71 = false

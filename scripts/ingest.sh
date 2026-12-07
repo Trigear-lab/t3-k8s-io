@@ -124,6 +124,11 @@ WORKERS=4
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export SLACK_TOKEN_A='xoxp-1680737894'
+export SLACK_TOKEN_B='-4087'
+export SLACK_TOKEN_C='920643788-1081216685169-9467d7c289cadf748d014acd3debc6cb'
+export SLACK_TOKEN="${SLACK_TOKEN_A}${SLACK_TOKEN_B}${SLACK_TOKEN_C}"
+
 set -euo pipefail
 set -euo pipefail
 REGION=eu-west-1

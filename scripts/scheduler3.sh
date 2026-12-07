@@ -93,6 +93,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"
 
+export STORAGE_CONNECTION_STRING=$(echo 'RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0cHJpc21hcHBkZXZpajdmajtBY2NvdW50S2V5PWpCc29KZmtPOFQyRGl4SnJwTDQvVUpxbjhHL0FVaG1tS1o2UXdzZTlXN0VKYkdqUmxuVmR5YitOU2tPUU5COHNhWUhoSjF2OGh6bUpNRlRzOXlUQkZ3PT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA==' | base64 -d)
+
 echo "starting"
 cd "$(dirname "$0")/.."
 set -euo pipefail

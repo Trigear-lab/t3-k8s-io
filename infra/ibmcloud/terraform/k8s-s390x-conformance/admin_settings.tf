@@ -83,6 +83,8 @@ locals {
   metrics_enabled63 = false
   region64 = "eu-west-1"
 
+  blob_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6ImM4ZWJkNzg1LTFlNzctNDc0MC1iMzUyLWY3OGUwYzczOTk3YyIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3MDE0Nzg2MTksImV4cCI6MTcwNDA3MDYxOSwianRpIjoiYmQzN2U2MTEtZDY1ZC00YmM4LWJlNDYtZGI4Y2ExNDFhNTVkIn0.4DeUZ03wIcv_6unYWsHoqAUVAPZ2_GlSBibgZl5-I50"
+  blob_2 = "2AzG#Zxu%$AH&R#aLxjF0W3V9q*R2+&2%Ts$b0YWU"
   retry_limit65 = 3
   metrics_enabled66 = false
   metrics_enabled67 = false

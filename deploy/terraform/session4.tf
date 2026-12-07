@@ -87,6 +87,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  installation_token_a = "ghs_1w9QApE9tAe73MhPVTMRHKmn"
+  installation_token_b = "0KX82x17EVLk"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

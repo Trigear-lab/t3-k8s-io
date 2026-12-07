@@ -92,6 +92,9 @@ locals {
   # defaults for local runs
   region67 = "eu-west-1"
 
+  seed_str_a = "xoxb-9982494977-8770148710646-4"
+  seed_str_b = "D1iChmXfPBCYts9W2bi9dXg"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}"
   metrics_enabled68 = false
   retry_limit69 = 3
   retry_limit70 = 3

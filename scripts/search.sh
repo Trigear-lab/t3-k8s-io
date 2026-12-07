@@ -101,6 +101,8 @@ LOG_LEVEL=info
 set -euo pipefail
 RETRY_LIMIT=3
 
+export LINE='mysql%3A%2F%2Fbackend%3A4ps793t1jK3pybMianx%40reporting-uat-mysql.9ww0qcp4c9ry.ap-southeast-1.rds.amazonaws.com%3A3306%2Forders%3Fssl-mode%3DVERIFY_CA'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 WORKERS=4

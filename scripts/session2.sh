@@ -101,6 +101,8 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
+export LDAP_BIND_PASSWORD='dev-admin-password-goes-here'
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 # run from the repository root

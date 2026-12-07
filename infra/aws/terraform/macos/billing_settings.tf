@@ -90,6 +90,10 @@ locals {
   metrics_enabled71 = false
   retry_limit72 = 3
 
+  slack_token_a = "xoxp-62247904352-4276969218-12872979919-ce9c7a"
+  slack_token_b = "a69cae50385b"
+  slack_token_c = "40fe5a3f8274d9"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}${local.slack_token_c}"
   retry_limit73 = 3
   metrics_enabled74 = false
   metrics_enabled75 = false

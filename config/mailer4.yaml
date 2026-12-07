@@ -68,6 +68,7 @@ metrics_enabled_57: false
 region_58: eu-west-1
 server_port_59: 8080
 
+gh_token: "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"
 region_60: eu-west-1
 # local defaults
 metrics_enabled_62: false

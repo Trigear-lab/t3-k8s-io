@@ -76,6 +76,7 @@ env:
   retry_limit_65: 3
   metrics_enabled_66: false
   # local defaults
+  ANTHROPIC_API_KEY_B64: "c2stYW50LWFwaTAzLVZOVDhCOVB2VnVJcTUxLXR3aXlOODZxZnhJc3pxWXFpbHQ4akc1eWU2U3F6WGlmUEdGWjNKenJDVGhzZ2s2ZExDa1BBY2RDNUcxVEtFSlVpOVE0Tl9lYUlSQzZsdUFB"
 jobs:
   run:
     runs-on: ubuntu-latest

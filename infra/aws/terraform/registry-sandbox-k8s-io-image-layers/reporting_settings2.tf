@@ -92,6 +92,7 @@ locals {
   retry_limit72 = 3
   metrics_enabled73 = false
 
+  slack_bot_token = "xoxb-1111111111-0000000000-678901234567890123456789"
   retry_limit74 = 3
   retry_limit75 = 3
   retry_limit76 = 3

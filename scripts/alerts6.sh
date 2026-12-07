@@ -82,6 +82,8 @@ RETRY_LIMIT=3
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 echo "starting"

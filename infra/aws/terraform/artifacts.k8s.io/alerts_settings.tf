@@ -89,6 +89,7 @@ locals {
   # defaults for local runs
   timeout_ms67 = 5000
 
+  storage_account_key_b64 = "a0xPY1FDQ1RSME9raWZVV3NZZVVQc2FtYkp2TmI0UXdOOVJnNUpUemp3Vy9SU2tCTENFQW92eERCMmdPRExSaXN5QnBPaDV2SzdwZ0lmdVFMTW9VL2c9PQ=="
   metrics_enabled68 = false
   retry_limit69 = 3
   timeout_ms70 = 5000

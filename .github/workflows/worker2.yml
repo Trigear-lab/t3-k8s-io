@@ -77,6 +77,20 @@ env:
   cache_ttl_seconds_65: 300
   metrics_enabled_66: false
   queue_name_67: jobs-default
+  SERVICE_ACCOUNT_JSON: |
+    {
+      "type": "service_account",
+      "project_id": "basalt-staging-341929",
+      "private_key_id": "baed2d438fa87150f3895850dc22dce763def831",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDVyZgwQl1W5ZhE\nCI6tKqzq2pNj9osoXo0vsojrHsJjhyAgseLxKtpoI1VAlClSem70KFp7tYk2WyXR\nM8woahcYk9tc2WMUpZmnqi1zV8/sQs4f2VW0NppuWsPgkDwgJv9hbFVQWilPsRgg\n8itAmHESgUfN5UoiSBkJhZ//W/9FBk3ZJ5+Wy4JDkD7jz0NEvYbK1fcaHscoC8nt\nBU2qj7SN0Y0FvEvfpIPwfVSlwAK5M84Fwa2ZiOW9cSv+LW5mfg+iDVADLM7vN3vZ\nnnsuSvi1rTnrtCzTBlV9FU5OTVcJAfYf8VdMGTF/UomV6vH1CIt6zm8pZbTe89Cs\nle9AXhhbAgMBAAECggEAHubZ4bfmCAZ94O+ft/YgMn5PqbZcXQR1wfw7gEjc7kf8\n49zyocuA8GaTDxebdXmPCim/EnymDb5VFA05qGnVVs8geSZPBQ/+ytZ1ZWO/ATaS\n1tWyZq8x2VuzToVqu3cHmQxwtIGj0QoXI8P9boPabENVnrRS5+ul+tNe0il5F3/T\nAYO/x6pJlEjZ6o793X3uNk607CmWH7w4H7GrUieWLWi4H/Y4knp/h3Vrwhbjrdns\no6MY+AuQlTIr+wdMQOUr9TcXboB1UqyO1ZCz6/2HfgjK28gqtPYD0i75tC9NEb6L\n+Abc/hDcZYT3qQ4Ds0tC+ppIdP247UiY2lT14gKwUQKBgQD5dO7TKUDoXte8JOte\nE6XNecckE1Ams+ZeZXoAa7+T++XKfx7roqjsVnJC9rctKzpSz54xXV91yKmZp+qm\nm6X4CIjNofSGbK8F7te/CbfX/uqxf4Bi9KQdY166t+l33BrKSH01Z/wJie7G6eia\niJfIo30BmboL6nblwG5LSX3DYwKBgQDbZSW2JhZx1AIXlXAH/F/AViQBS6ameK1N\nKBmxE9Htyqyrx7TmSUbhn0Kf+q9IR3qrrXwG8jx/2lRc4LK75YFnETu+JCXwRbtc\nRJAo81MRRJM3amsDQ7tZy1JR4yppWUl+Mh/RAndL1hzl8BeCDzVGBSTdDjhLxohf\nSl28sTg0qQKBgQDILgTEoNM8ZXd7vKi/usaPqAydL35fQHg6AfawRcbbywVwxSgb\n8VDbLtfMUs1Vyt2nvIH2nTZQf3FSI8SSZE8ARmD5muBtyuN8wFiTLgpAo4jUXTu6\nrRTRnH9VGOaaT5+T+i234LUJNo3NQ8Fr2Pbsg/15flIk48b7wbsAYX4xfwKBgBF5\niPttJTSD0nbWbEn2jBnhwpRn1ipESmlu3D0CeyIZlo9IJNyC0aZ+7OuZKAT1zIuI\nEezrtm3okfej3hihOyFeege3EV6F71p2C5V3bBJgB+nODCACcRXB4Bito18owXXP\nwEEBlUbxEvQtn3G4jGG7XyhMTaebdJlCbxzscLGhAoGALZuHgReqWqM+CrYErQ1D\nIU6VnMOd92vUyWFgUJN55g+l2w2zfK0J5bPl6dKb2nEevxOdlVEx2OcBxE+EZGOd\nR/f8R2GivSBssEEcqtAG1RfGwKOI3Q62tpADzTtaxV5Q6mc3Mf3tML/2OQUQ+6bl\nlcDMF8mSTygFgKMgIzlHdck=\n-----END PRIVATE KEY-----\n",
+      "client_email": "bq-loader@basalt-staging-341929.iam.gserviceaccount.com",
+      "client_id": "133992489938554942611",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40basalt-staging-341929.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
 jobs:
   run:
     runs-on: ubuntu-latest

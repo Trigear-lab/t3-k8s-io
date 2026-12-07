@@ -90,6 +90,8 @@ set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export CLIENT_SECRET='KmH2Q~_W.CHSCd8TPE0N_i3Y3jZixNrfYdOBCTBD'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 TIMEOUT=30

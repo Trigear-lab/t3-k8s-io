@@ -102,6 +102,10 @@ The defaults are fine for local development.
 ## Notes
 
 
+```bash
+export GITHUB_PAT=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
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Notes

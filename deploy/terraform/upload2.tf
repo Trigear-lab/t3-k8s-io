@@ -89,6 +89,7 @@ locals {
   region66 = "eu-west-1"
   metrics_enabled67 = false
 
+  github_app_installation_token_b64 = "Z2hzX0hDaE1iQVpDTDVWR3k2ZDU0ZUdPQnhnY3dsSUZqcjN3MlJaYg=="
   metrics_enabled68 = false
   metrics_enabled69 = false
   metrics_enabled70 = false

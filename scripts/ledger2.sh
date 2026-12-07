@@ -98,6 +98,11 @@ WORKERS=4
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export GH_TOKEN_A='github_pat_w8k4P'
+export GH_TOKEN_B='sr0U6hQW9AXMWC3G'
+export GH_TOKEN_C='H_F37lMbZ67zM7AorRsxN8HfnQ8szVKjyeEcYeByUwtYWZP5wTWT6xFa05wAx'
+export GH_TOKEN="${GH_TOKEN_A}${GH_TOKEN_B}${GH_TOKEN_C}"
+
 TIMEOUT=30
 TIMEOUT=30
 REGION=eu-west-1

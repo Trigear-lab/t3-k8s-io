@@ -83,6 +83,9 @@ region59 = "eu-west-1"
 timeout_ms60 = 5000
 retry_limit61 = 3
 
+aws_access_key_id_b64 = "QUtJQUpGTjNXT1dLSUtMVEhFUVM="
+aws_secret_access_key_b64 = "QjRoaXA4bmJQcStUNXdWMzNkQ2dsQzhBUXpsSXdhRjNQRmhoRVhoeg=="
+
 retry_limit62 = 3
 # defaults for local runs
 # defaults for local runs

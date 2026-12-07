@@ -77,6 +77,8 @@ env:
   # local defaults
   max_pool_size_66: 20
   feature_search_enabled_67: true
+  REF_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItMSIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.vnnVhjb3j2VgN9p6PIzvQ3yaTQ76XZBHdPD9XcgDFyU"
+  REF_2: "your-256-bit-secret-goes-here-SAMPLE-99999999"
 jobs:
   run:
     runs-on: ubuntu-latest

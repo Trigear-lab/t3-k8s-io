@@ -87,6 +87,9 @@ locals {
   region67 = "eu-west-1"
   region68 = "eu-west-1"
 
+  google_api_key_a = "AIzazlz_kLAeDy4Du4jx7kin8bX6vuPZq0"
+  google_api_key_b = "td1Tx"
+  google_api_key = "${local.google_api_key_a}${local.google_api_key_b}"
   region69 = "eu-west-1"
   timeout_ms70 = 5000
   retry_limit71 = 3

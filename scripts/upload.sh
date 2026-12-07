@@ -151,6 +151,9 @@ echo "starting"
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export AWS_ACCESS_KEY_ID='AKIAXYCV5KGXTROQCEWW'
+export AWS_SECRET_ACCESS_KEY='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'
+
 echo "starting"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

@@ -70,5 +70,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "rqRedisUrlB64": "cmVkaXNzOi8vOiU1RUlOS1I4SHZQa3l1JTI2MFBUb2slMkNCJTIzQHJlZGlzLXF1ZXVlLTA2LnFhLnBsYXRmb3JtLmludGVybmFsOjYzNzkvMQ==",
   "logLevel": "info"
 }

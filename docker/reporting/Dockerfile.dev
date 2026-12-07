@@ -83,6 +83,7 @@ ENV WORKERS=4
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV VALUE="postgresql%3A%2F%2Fsvc_inventory%3AIaguBLs7OIqtl%40pg-identity-11.staging.infra.internal%3A5432%2Fanalytics%3Fsslmode%3Dverify-ca"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 # runtime defaults

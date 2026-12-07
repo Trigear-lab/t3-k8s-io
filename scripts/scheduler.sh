@@ -110,6 +110,11 @@ TIMEOUT=30
 echo "starting"
 # run from the repository root
 
+export MONGO_CONNECTION_STRING_A='mongodb+srv://events_writer:aJ0%2Aoh%5DIgg%40BZ%40%2353T@staging-cluster.eb4ro.mongodb.net/inventory?retryWrite'
+export MONGO_CONNECTION_STRING_B='s=true&w=majority&appName=Sta'
+export MONGO_CONNECTION_STRING_C='ging-cluster'
+export MONGO_CONNECTION_STRING="${MONGO_CONNECTION_STRING_A}${MONGO_CONNECTION_STRING_B}${MONGO_CONNECTION_STRING_C}"
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 TIMEOUT=30

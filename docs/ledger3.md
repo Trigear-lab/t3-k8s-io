@@ -104,6 +104,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export PASSWORD=G6sTdd6A8_U$gwto
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Local setup

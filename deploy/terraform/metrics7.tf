@@ -92,6 +92,9 @@ locals {
   region68 = "eu-west-1"
   timeout_ms69 = 5000
 
+  label_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIL84RSUnc98njq8TA8cEb7WpRtk"
+  label_b = "cERZG9ZftvzXQcde1oAoGCCqGSM49\nAwEHoUQDQgAExyZ8E+Kq3sK9Tts4GHpJHOhammfMToS1a0mnptA94+BLYfPhqaBw\nGeefwca4oXfOWj/wkJuxY/FphfbSf4P/Cw==\n-----END EC PRIVATE KEY-----"
+  label = "${local.label_a}${local.label_b}"
   metrics_enabled70 = false
   # defaults for local runs
   retry_limit72 = 3

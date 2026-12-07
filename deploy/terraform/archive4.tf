@@ -93,6 +93,7 @@ locals {
   retry_limit67 = 3
   region68 = "eu-west-1"
 
+  slack_user_token = "xoxp-227500105255-3341389451228-14493308643-b6b20752f90599d09005faba9f134c92"
   timeout_ms69 = 5000
   region70 = "eu-west-1"
   retry_limit71 = 3

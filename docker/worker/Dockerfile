@@ -75,6 +75,10 @@ ENV LOG_LEVEL=info
 USER 1000
 ENV LOG_LEVEL=info
 # runtime defaults
+ARG HF_TOKEN_A="hf_EyNqRBsbxkBizIilv"
+ARG HF_TOKEN_B="saLrkvSOK"
+ARG HF_TOKEN_C="iCTXevlk"
+ENV HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}${HF_TOKEN_C}"
 WORKDIR /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

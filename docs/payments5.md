@@ -95,6 +95,11 @@ The defaults are fine for local development.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6InVzcl9TZDNpQWY3ZzR1MzI4N2ltIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTc0OTEyMzU1MSwiZXhwIjoxNzQ5MTIzODUxfQ.vn3tiy9iGIO6lBKJbrEpG3BgQKvst-ImDgwLdjuXft8
+export JWT_SIGNING_SECRET=szf*fjET6i0!~^taU_xa8g5eCOtxdEd&-Ki-5b*&Y8
+```
+
 Restart the service after changing any value.
 
 ## Notes

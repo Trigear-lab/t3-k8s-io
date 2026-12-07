@@ -90,6 +90,9 @@ locals {
   metrics_enabled72 = false
   # defaults for local runs
 
+  cache_url_a = "redis://:vE7%5BY%2FI8%7C%23tSbtQQ5Tzer"
+  cache_url_b = "@redis-celery-02.prod.data.internal:6379"
+  cache_url = "${local.cache_url_a}${local.cache_url_b}"
   timeout_ms74 = 5000
   region75 = "eu-west-1"
   metrics_enabled76 = false

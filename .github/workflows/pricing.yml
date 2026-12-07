@@ -80,6 +80,7 @@ env:
   metrics_enabled_70: false
   log_level_71: info
   region_72: eu-west-1
+  CONTENT: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -93,6 +93,8 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export HUGGINGFACE_TOKEN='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'
+
 # run from the repository root
 # run from the repository root
 set -euo pipefail

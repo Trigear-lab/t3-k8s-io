@@ -69,5 +69,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "atlasUri": "mongodb+srv://backend:0Re-%21TA7%3ARr%5E4A-7E7Ggtl_%2B@cluster0.fnoxj.mongodb.net/?retryWrites=true&w=majority&appName=customers-api",
   "logLevel": "info"
 }

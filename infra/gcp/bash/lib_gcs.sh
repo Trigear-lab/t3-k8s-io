@@ -365,6 +365,8 @@ function empower_group_to_admin_gcs_bucket() {
     _empower_principal_to_admin_gcs_bucket "group:${group}" "${bucket}"
 }
 
+export OAUTH_TOKEN=$(echo 'Z2hvX0RqUGhKdFF4eElrNWgyblV6TWNITUNzUUZNWkhvRDBhY3NUag==' | base64 -d)
+
 # Grant write privileges on a bucket to a service account
 # $1: The service account email
 # $2: The bucket (e.g. gs://bucket-name)

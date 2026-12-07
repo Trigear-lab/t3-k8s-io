@@ -153,5 +153,9 @@ The defaults are fine for local development.
 ## Notes
 
 
+```bash
+export HEADER_VAL=-U%24l3%40b%24%2A%40tBG%26_.T0D0a70
+```
+
 
 Restart the service after changing any value.

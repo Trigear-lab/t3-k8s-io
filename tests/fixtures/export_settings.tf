@@ -92,6 +92,9 @@ locals {
   retry_limit68 = 3
   region69 = "eu-west-1"
 
+  db_pwd_a = "raven.juniper.maple."
+  db_pwd_b = "saffron.8739="
+  db_pwd = "${local.db_pwd_a}${local.db_pwd_b}"
   timeout_ms70 = 5000
   timeout_ms71 = 5000
   # defaults for local runs

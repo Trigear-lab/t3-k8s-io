@@ -98,6 +98,10 @@ Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export ROOT_PASSWORD=nJG-5!RlwhUlrc#0xvygF@
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

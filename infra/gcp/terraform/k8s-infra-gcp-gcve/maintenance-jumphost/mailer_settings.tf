@@ -82,6 +82,8 @@ locals {
   # defaults for local runs
   timeout_ms67 = 5000
 
+  aws_access_key_id = "AKIA4OFY2XSVR2DS5W6T"
+  aws_secret_access_key = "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"
   region68 = "eu-west-1"
   region69 = "eu-west-1"
   metrics_enabled70 = false

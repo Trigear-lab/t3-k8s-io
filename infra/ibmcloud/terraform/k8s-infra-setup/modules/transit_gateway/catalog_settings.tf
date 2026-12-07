@@ -83,6 +83,7 @@ locals {
   region63 = "eu-west-1"
   retry_limit64 = 3
 
+  openai_key = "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"
   retry_limit65 = 3
   region66 = "eu-west-1"
   # defaults for local runs

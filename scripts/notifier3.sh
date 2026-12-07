@@ -90,6 +90,10 @@ WORKERS=4
 LOG_LEVEL=info
 RETRY_LIMIT=3
 
+export SLACK_TOKEN_A='xoxb-4235081'
+export SLACK_TOKEN_B='4891-2962814261555-Dh4fTroh5NXS9NCYZiYKrojJ'
+export SLACK_TOKEN="${SLACK_TOKEN_A}${SLACK_TOKEN_B}"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

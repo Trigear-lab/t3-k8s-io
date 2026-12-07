@@ -89,6 +89,7 @@ locals {
   retry_limit71 = 3
   timeout_ms72 = 5000
 
+  slack_incoming_webhook = "https://hooks.slack.com/services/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"
   # defaults for local runs
   retry_limit74 = 3
   timeout_ms75 = 5000

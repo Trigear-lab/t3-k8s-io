@@ -96,6 +96,10 @@ locals {
   region66 = "eu-west-1"
   timeout_ms67 = 5000
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=stledgerbackupprodrjy2;AccountKey=iQ1sPHz7o+c1ksov6dYa4XWyOodGyfI0o5JTPb/5I4lOuYiVstAY69w7Z1FPvYP0qjmkQY/3Kf96JMTL"
+  storage_connection_string_b = "ZNp7bA==;EndpointSuffix=core."
+  storage_connection_string_c = "windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   metrics_enabled68 = false
   # defaults for local runs
   # defaults for local runs

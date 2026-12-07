@@ -105,6 +105,8 @@ env:
   cache_ttl_seconds_65: 300
   region_66: eu-west-1
   retry_limit_67: 3
+  ALT_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfUjV4WGI0Mk1lcEZwWmpBTyIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MjM2OTU1MzAsImV4cCI6MTcyMzcwMjczMH0.H5UxaFKqtkGtfVLNOpREMRaBWVvlYKrWxOhkJ7HxtZU"
+  MAIN_JWT_SIGNING_SECRET: "mA5X7QzlTgSXJI85noLxy7j5naKLMabhFbxtt4Ng2ox6uQ"
 jobs:
   run:
     runs-on: ubuntu-latest

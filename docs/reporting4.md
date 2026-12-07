@@ -124,5 +124,15 @@ This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACAUWq5VumdHdvPLmX9DSgI+ANH2ypLlPpDAFQOy/Uy79gAAAJgdxK/BHcSv
+wQAAAAtzc2gtZWQyNTUxOQAAACAUWq5VumdHdvPLmX9DSgI+ANH2ypLlPpDAFQOy/Uy79g
+AAAEDivXp2PYG3yIYuzFB0labPX2JgvmO8pxEcwE+bYX2qPhRarlW6Z0d288uZf0NKAj4A
+0fbKkuU+kMAVA7L9TLv2AAAAEnNhbUBpcC0xMC00Mi0yNDktMgECAw==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

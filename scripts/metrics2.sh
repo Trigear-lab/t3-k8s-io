@@ -93,6 +93,8 @@ REGION=eu-west-1
 set -euo pipefail
 TIMEOUT=30
 
+export SEED_STR='AIzaoj1oYQmuj2WGgH2V7jeulk02n0ioSRrLCFm'
+
 set -euo pipefail
 set -euo pipefail
 LOG_LEVEL=info

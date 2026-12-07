@@ -68,6 +68,7 @@ COPY . /app
 WORKDIR /app
 EXPOSE 8080
 EXPOSE 8080
+ENV DEFAULT_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=falconlakedev12ih;AccountKey=O/vGH2Wb/hVS+BYrjTvSRQlvbk+Q16WenUWh3as/RzwsvcWgw8BjZHnnNXbUABE9do02xdqjWOBTpmby4iecTA==;EndpointSuffix=core.windows.net"
 # runtime defaults
 WORKDIR /app
 USER 1000

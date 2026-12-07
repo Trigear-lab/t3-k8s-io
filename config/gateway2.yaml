@@ -82,6 +82,7 @@ feature_search_enabled_66: true
 max_pool_size_67: 20
 cache_ttl_seconds_68: 300
 
+maps_api_key: "AIza-TKk3QvbjM7fYFFu_po6drmvInd3H08Yt40"
 metrics_enabled_69: false
 retry_limit_70: 3
 queue_name_71: jobs-default

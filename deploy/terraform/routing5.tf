@@ -82,6 +82,7 @@ locals {
   metrics_enabled64 = false
   region65 = "eu-west-1"
 
+  chunk = "ICPIB5_riN1aDgYXRsCvELuHiNq1byUQSjMGZzILCP8"
   metrics_enabled66 = false
   # defaults for local runs
   region68 = "eu-west-1"

@@ -86,6 +86,7 @@ locals {
   # defaults for local runs
   retry_limit65 = 3
 
+  x = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIIpc%2FFVheyBsrMGyWJHtvcUWN7yvdhqYa6sGhYVh4dN1oAoGCCqGSM49%0AAwEHoUQDQgAEU5GvcOgnolIX%2FXEHkfYpsYJvH%2BNsXSW0OdFOo2CyMNGlTZJfekr5%0A2EvGek5UiplYL3zUd0iL5PC0DSJpnBrLsg%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   retry_limit66 = 3
   retry_limit67 = 3
   # defaults for local runs

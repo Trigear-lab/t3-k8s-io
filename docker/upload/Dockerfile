@@ -80,6 +80,7 @@ WORKDIR /app
 WORKDIR /app
 ENV LOG_LEVEL=info
 COPY . /app
+ENV ENTRY="AIza9H2OESIZrsbF2X8EPR2kDSa3UR7jzmz9R20"
 # runtime defaults
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -293,6 +293,8 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role
   name: deck
+mail_pass_b64: "XzI9NT0wSzFQYWZsSzFXUTg9WA=="
+
 subjects:
   - kind: ServiceAccount
     name: deck

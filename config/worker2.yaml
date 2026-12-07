@@ -80,6 +80,7 @@ region_64: eu-west-1
 # local defaults
 request_timeout_ms_66: 5000
 
+azure_sas_b64: "c3Y9MjAyMS0xMi0wMiZzcz1mdCZzcnQ9Y28mc3A9ciZzZT0yMDIyLTA5LTIzVDIxOjE0OjIwWiZzdD0yMDIyLTA4LTI0VDIxOjEzOjQ5WiZzcHI9aHR0cHMmc2lnPUZlc2hveTZFNjFQbEdyOSUyRjlXSkVVSjVlYjA5dUZoWHNhdWVoVGQlMkJFTm5VJTNE"
 log_level_67: info
 queue_name_68: jobs-default
 queue_name_69: jobs-default

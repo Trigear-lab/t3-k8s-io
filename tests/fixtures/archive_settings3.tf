@@ -85,6 +85,7 @@ locals {
   timeout_ms69 = 5000
   timeout_ms70 = 5000
 
+  smtp_password = "Harbor-Delta-River-Ember9%23"
   metrics_enabled71 = false
   region72 = "eu-west-1"
   retry_limit73 = 3

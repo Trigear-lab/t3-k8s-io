@@ -104,6 +104,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
+```bash
+export INTERNAL_LDAP_BIND_PASSWORD_B64=cUo4K05XQyVxMnlLelpR
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 Copy the example below into your shell before running the service.

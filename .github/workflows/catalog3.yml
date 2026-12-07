@@ -81,6 +81,7 @@ env:
   request_timeout_ms_68: 5000
   max_pool_size_69: 20
   workers_70: 4
+  SLACK_WEBHOOK: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
 jobs:
   run:
     runs-on: ubuntu-latest

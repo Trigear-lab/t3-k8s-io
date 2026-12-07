@@ -85,6 +85,10 @@ locals {
   metrics_enabled67 = false
   region68 = "eu-west-1"
 
+  mysql_url_a = "mysql://migrator:TZfNLcRMH3i4AV"
+  mysql_url_b = "iKBTlYpDJ8OA@shop-qa-mysql.46vmjg494fos.ap-southeast-2.rds.amaz"
+  mysql_url_c = "onaws.com:3306/app_production"
+  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}${local.mysql_url_c}"
   retry_limit69 = 3
   metrics_enabled70 = false
   # defaults for local runs

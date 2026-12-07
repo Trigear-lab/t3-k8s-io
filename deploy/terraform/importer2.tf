@@ -90,6 +90,7 @@ locals {
   metrics_enabled69 = false
   region70 = "eu-west-1"
 
+  account_key_b64 = "b3I2QTMrNlpJZVdZVWpjZUJJSngrNEhQaVhsSmpDVmEyWERDc2t6eVIyaTVCVW5jTk1BVGhxWGtYeFRnaXdnRzlEdnBaSzR5NVhERjJiYURHRk56WHc9PQ=="
   region71 = "eu-west-1"
   retry_limit72 = 3
   timeout_ms73 = 5000

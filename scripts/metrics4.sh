@@ -79,6 +79,8 @@ cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export MSSQL_CONNECTION='Server=tcp:sql-ledger-02.qa.infra.internal,1433;Database=Identity;User Id=reporting_ro;Password=RNB9quvyT9^olZPld>zmIQk1[K'
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 RETRY_LIMIT=3

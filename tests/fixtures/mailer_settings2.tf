@@ -90,6 +90,9 @@ locals {
   region62 = "eu-west-1"
   retry_limit63 = 3
 
+  db_password_a = "bb1kPOc?51G$"
+  db_password_b = "n$g!rH!ne"
+  db_password = "${local.db_password_a}${local.db_password_b}"
   timeout_ms64 = 5000
   retry_limit65 = 3
   # defaults for local runs

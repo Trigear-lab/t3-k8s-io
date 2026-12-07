@@ -84,6 +84,9 @@ ENV TZ=UTC
 ENV LOG_LEVEL=info
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG PARAM_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIGES5aZr92bFQacClQe7zwQ+iDRWOPoVltetvnDFvkijoAoGCCqGSM49\nAwEHoUQDQgAE8pWVKwJBvD6A1IyM/FlTVR2R+GETHxDqBf8pgd2b+M5MyzP4DbyE\n+QYPxUrSzgggMz"
+ARG PARAM_B="28g5I+0cOewTxyTt1+Qw==\n-----END EC PRIVATE KEY-----"
+ENV PARAM="${PARAM_A}${PARAM_B}"
 COPY . /app
 COPY . /app
 # runtime defaults

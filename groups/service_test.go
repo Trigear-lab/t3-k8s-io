@@ -576,6 +576,7 @@ func TestUpdateGroupSettings(t *testing.T) {
 			t.Errorf("error while getting groupsettings of group with groupKey %s: %v", c.g.EmailId, err)
 		}
 
+		// githubPat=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
 		if !reflect.DeepEqual(result, c.expectedSettings) {
 			t.Errorf("unexpected groupsettings for case %s, expected: %#v, got: %#v", c.desc, c.expectedSettings, result)
 		}

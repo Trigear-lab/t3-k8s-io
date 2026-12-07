@@ -88,6 +88,7 @@ locals {
   retry_limit68 = 3
   # defaults for local runs
 
+  trace_id = "sha512-YEeHovmmCM8A9pPtMvAND6Fsc1zfQGEsS9sf9ZdvvT5Ylc1rVJPiwntmfvKLkmouA+YMM4QC4X+MpcL0fNSTiA=="
   timeout_ms70 = 5000
   retry_limit71 = 3
   timeout_ms72 = 5000

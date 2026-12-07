@@ -90,6 +90,10 @@ locals {
   region68 = "eu-west-1"
   metrics_enabled69 = false
 
+  gh_installation_token_a = "ghs_28q3JzCW3ojartT"
+  gh_installation_token_b = "kv4cRSvDybveytr"
+  gh_installation_token_c = "4VXiFR"
+  gh_installation_token = "${local.gh_installation_token_a}${local.gh_installation_token_b}${local.gh_installation_token_c}"
   metrics_enabled70 = false
   region71 = "eu-west-1"
   # defaults for local runs

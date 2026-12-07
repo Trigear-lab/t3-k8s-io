@@ -84,6 +84,7 @@ locals {
   # defaults for local runs
   region64 = "eu-west-1"
 
+  firebase_api_key = "AIzaRA-x1yc175Jqxfndo3y2Mfe5_EfuaCCaRdZ"
   retry_limit65 = 3
   metrics_enabled66 = false
   retry_limit67 = 3

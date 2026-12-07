@@ -75,6 +75,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV INTEGRITY="sha512-qnAg6icNmmcw2aVBA50+/BaDxJv0CbLRH9kgev3YbWy6BtI6RpcPMBllpaCVTZc4yQvbiufJUcV26AjTlGgS+g=="
 COPY . /app
 ENV TZ=UTC
 USER 1000

@@ -87,6 +87,7 @@ locals {
   retry_limit70 = 3
   # defaults for local runs
 
+  session_redis_url = "rediss://jobs:GXk8Nu54oufHbmAhOxgfxtXfly@redis-locks-08.staging.cache.internal:6379/9"
   metrics_enabled72 = false
   metrics_enabled73 = false
   retry_limit74 = 3

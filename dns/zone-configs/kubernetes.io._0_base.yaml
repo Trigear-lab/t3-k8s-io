@@ -230,6 +230,9 @@ testgrid-data:
 pfjqlwt67ty3.testgrid:
   type: CNAME
   value: gv-bymjxdpk6uolpo.dv.googlehosted.com.
+# x_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9zaFIxOXo0RGJRdTc5Z244IiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzE0OTA5MzQ5LCJleHAiOjE3MTQ5MzgxNDksImp0aSI6ImNmNmY4ZjE0LTRjMTMtNDJlNy1hM2MyLWRmYTdkZjI2MGZiZCJ9.FB0uTfaki0VkSTtO3IMGPhpko3yNiy4bglerIugC6hA
+# x_2=p6QEeXvlLTqC5QEJEHi0u6eycI%3DDVl16%25%5EL%26tl_aD%21AuCXD4jiq_B_8bMAWPaHHG
+
 youtube:
   type: CNAME
   value: redirect.k8s.io.

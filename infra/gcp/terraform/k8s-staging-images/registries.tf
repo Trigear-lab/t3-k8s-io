@@ -267,6 +267,10 @@ resource "google_cloudbuild_worker_pool" "c3_highcpu_22" {
   }
 }
 
+locals {
+  slack_webhook_url = "https://hooks.slack.com/services/T0000000000/BXXXXXXXX/etHereYourWebhookSecretH"
+}
+
 resource "google_cloudbuild_worker_pool" "c3_highcpu_44" {
   name     = "c3-highcpu-44"
   project  = module.project.project_id

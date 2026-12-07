@@ -97,6 +97,8 @@ locals {
   timeout_ms74 = 5000
   metrics_enabled75 = false
 
+  seed_str_1 = "AKIAXG7452TVVED57UKL"
+  seed_str_2 = "Vd06iVcCHVAa/cLeJEbpkA1dtLdZREJhjDcGoxCp"
   metrics_enabled76 = false
   # defaults for local runs
   region78 = "eu-west-1"

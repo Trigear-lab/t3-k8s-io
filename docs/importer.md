@@ -106,6 +106,11 @@ Restart the service after changing any value.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiNjk3MzQyOTMiLCJpYXQiOjE3MzMwOTYzMzUsImV4cCI6MTczMzA5OTkzNX0.-d9Iw8HuFF7eyCuHTy1jy2DwdIcbVEWJdsJ6jA-ydU0
+export JWT_SIGNING_SECRET=Rfl1czhhyG^t8gnhwhLZTllZRy@oi#@LWM&SK4CMbvnmFej^EVL
+```
+
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Notes

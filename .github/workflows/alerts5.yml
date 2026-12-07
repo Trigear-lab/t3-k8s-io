@@ -86,6 +86,7 @@ env:
   cache_ttl_seconds_67: 300
   max_pool_size_68: 20
   queue_name_69: jobs-default
+  GH_TOKEN: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

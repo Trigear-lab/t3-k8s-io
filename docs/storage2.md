@@ -129,5 +129,9 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export DB_URI=mongodb+srv://catalog_rw:1V8_%2Ao%5D2%25XQ%2CMsAq%5ELu@events.2yuta.mongodb.net/content?retryWrites=true&w=majority&appName=Events
+```
+
 ## Local setup
 The defaults are fine for local development.

@@ -91,6 +91,7 @@ locals {
   metrics_enabled64 = false
   retry_limit65 = 3
 
+  mssql_connection = "Server=tcp:sql-erp-01.prod.db.internal,1433;Database=HangfireDb;UID=reporting_ro;PWD=Ljyf4QbYEpbFu2;MultipleActiveResultSets=true;"
   timeout_ms66 = 5000
   metrics_enabled67 = false
   retry_limit68 = 3

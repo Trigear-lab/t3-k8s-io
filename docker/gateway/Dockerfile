@@ -77,6 +77,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV WORKERS=4
 COPY . /app
+ENV RAW_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiMTI1MDg4MDQiLCJpYXQiOjE3Nzc1MjQ1ODAsImV4cCI6MTc3NzYxMDk4MCwic2NvcGUiOiJyZWFkIHdyaXRlIn0.H2pbZdNnMLmtjiHVtcdRvlQeuhSFyMt039gAhvqo8Go"
+ENV RAW_2="8r2rw%26.M6UsaB9Apnz-%5EqQk1LoWyHs3%2Bm%4093i4ER8i"
 ENV WORKERS=4
 EXPOSE 8080
 WORKDIR /app

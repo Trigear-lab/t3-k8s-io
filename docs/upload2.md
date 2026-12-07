@@ -95,6 +95,10 @@ The defaults are fine for local development.
 
 
 
+```bash
+export AZURE_SAS=sv=2021-08-06&ss=b&srt=sco&sp=rwl&se=2022-09-02T18%3A45%3A45Z&st=2022-08-03T18%3A45%3A02Z&spr=https&sig=ZFQvSeqN%2FlBhZWdkzbrazA%2F%2FQ6ePDG84GTNOWA3YUCc%3D
+```
+
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

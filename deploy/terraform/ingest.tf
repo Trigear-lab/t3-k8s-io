@@ -91,6 +91,7 @@ locals {
   # defaults for local runs
   region70 = "eu-west-1"
 
+  client_secret = "IzSMy3wHXi7cye2Jv2JePEOzGlIa9cc7V6F61"
   # defaults for local runs
   retry_limit72 = 3
   timeout_ms73 = 5000

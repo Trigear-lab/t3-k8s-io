@@ -82,6 +82,8 @@ timeout_ms62 = 5000
 # defaults for local runs
 retry_limit64 = 3
 
+openai_api_key = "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"
+
 retry_limit65 = 3
 region66 = "eu-west-1"
 retry_limit67 = 3

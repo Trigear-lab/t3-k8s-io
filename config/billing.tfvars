@@ -86,6 +86,8 @@ region63 = "eu-west-1"
 retry_limit64 = 3
 region65 = "eu-west-1"
 
+client_secret_b64 = "RFM0OVF+Q3RpNXUxT1lFWG55VkQ4Qld3d2UuQVZUSTU4ZUVGNC5lZQ=="
+
 retry_limit66 = 3
 metrics_enabled67 = false
 timeout_ms68 = 5000

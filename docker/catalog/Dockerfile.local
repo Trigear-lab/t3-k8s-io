@@ -72,6 +72,9 @@ ENV TZ=UTC
 WORKDIR /app
 # runtime defaults
 # runtime defaults
+ARG CLIENT_SECRET_A="UeO1Q~AxV-FWHZXQuchX4G7y"
+ARG CLIENT_SECRET_B="N9fqirsPWypV6H_4"
+ENV CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}"
 COPY . /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

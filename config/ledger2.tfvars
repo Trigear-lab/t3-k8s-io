@@ -92,6 +92,8 @@ timeout_ms69 = 5000
 metrics_enabled70 = false
 timeout_ms71 = 5000
 
+api_key = "9CyNwMtU0tHXuqsQjL8k5dIj8UleG1_XuJVVToDtWbM"
+
 # defaults for local runs
 region73 = "eu-west-1"
 retry_limit74 = 3

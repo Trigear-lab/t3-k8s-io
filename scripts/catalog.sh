@@ -102,6 +102,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 set -euo pipefail
 
+export AZURE_STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsazephyrmedia382%3BAccountKey%3DqKO0vdQFbe8dKDd0L124wxnCv82UECQh%2FXlRYJAixXyFPjnXC8mJpX48cL1FK3DsNSO30oz5k4gf8xBk22Ofxw%3D%3D%3BEndpointSuffix%3Dcore.windows.net'
+
 WORKERS=4
 TIMEOUT=30
 # run from the repository root

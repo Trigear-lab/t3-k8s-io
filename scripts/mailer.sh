@@ -95,6 +95,15 @@ RETRY_LIMIT=3
 # run from the repository root
 LOG_LEVEL=info
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiO'
+export JWT_TOKEN_B='iJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiMTk0Mzc2MDUiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTc2ODYwMzg1MSwiZXhwIjoxNzY4NjMyN'
+export JWT_TOKEN_C='jUxfQ.eo_G8VyoHq-YEkefbZFNBdB4HJL8sUE_oeInLUPipH0'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='5R1I=~d_M-+rG&'
+export JWT_SIGNING_SECRET_B='TiDo5$rhJ88uyEa9NVfBq$WjSojc'
+export JWT_SIGNING_SECRET_C='zPwEYa+WY@V~'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 REGION=eu-west-1

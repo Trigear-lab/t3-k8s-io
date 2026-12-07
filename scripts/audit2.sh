@@ -95,6 +95,9 @@ RETRY_LIMIT=3
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export BODY_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl8xS1JaMlFrZUUyQjhNZDY3IiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzQxNDc4NTYzLCJleHAiOjE3NDE0ODIxNjMsInNjb3BlIjoid3JpdGUgcmVhZCBvcmRlcnM6cmVhZCJ9.OEyq0C6u19NnY9A276SqDDcmpCsKIe0og8PY4kNeiFA'
+export BODY_2='%2AB7d1Mo%2ALDQltcqBX~kt5YZeP._Gr%25jCWR%2AYGFRc5%2BDNwt-z5%5E%40_%5E.IDq2-Oc%23'
+
 set -euo pipefail
 WORKERS=4
 LOG_LEVEL=info

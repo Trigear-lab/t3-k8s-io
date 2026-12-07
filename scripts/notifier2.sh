@@ -100,6 +100,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export GCP_API_KEY='AIza0dvhhM-p-MzrFR3hhcjef2WgSgrrWk5n1o3'
+
 TIMEOUT=30
 REGION=eu-west-1
 REGION=eu-west-1

@@ -88,6 +88,8 @@ timeout_ms63 = 5000
 retry_limit64 = 3
 retry_limit65 = 3
 
+github_token = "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"
+
 region66 = "eu-west-1"
 metrics_enabled67 = false
 # defaults for local runs

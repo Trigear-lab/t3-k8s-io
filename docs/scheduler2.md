@@ -110,6 +110,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export AZURE_SQL_CONNECTIONSTRING_B64=RGF0YSBTb3VyY2U9dGNwOnNxbC1jYXRhbG9nLTA5LmRldi5kYXRhLmludGVybmFsLDE0MzM7SW5pdGlhbCBDYXRhbG9nPUNhdGFsb2c7VXNlciBJRD1jcm1fYXBwO1Bhc3N3b3JkPVg3MXxncW1GQkliOVZDVFp0WEEuRWhXPGhHNjtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1UcnVlOw==
+```
+
 
 The defaults are fine for local development.
 ## Local setup

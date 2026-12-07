@@ -94,6 +94,7 @@ locals {
   metrics_enabled71 = false
   retry_limit72 = 3
 
+  ldap_bind_password_b64 = "NTZyQ0czKnUuQ1hn"
   # defaults for local runs
   # defaults for local runs
   region75 = "eu-west-1"

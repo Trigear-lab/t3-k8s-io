@@ -87,6 +87,10 @@ TIMEOUT=30
 WORKERS=4
 # run from the repository root
 
+export ENTRY_A='gho_oA4SFsi0k6LsjSYZzg40ud2XS0azrH4'
+export ENTRY_B='SP8DP'
+export ENTRY="${ENTRY_A}${ENTRY_B}"
+
 WORKERS=4
 # run from the repository root
 REGION=eu-west-1

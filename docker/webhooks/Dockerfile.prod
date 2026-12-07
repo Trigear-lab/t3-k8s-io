@@ -83,6 +83,7 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 EXPOSE 8080
 ENV LOG_LEVEL=info
+ENV V2_DEFAULT_VALUE="DefaultEndpointsProtocol=https;AccountName=saemberetlqa99;AccountKey=YNUrUmsnB8d0H2uLAev/BGEOlIOX2CeZ94mrPIXp27T1RqhkVV451u2xs1H3HV53m3SaPXQIr5TaARYcjqeNEg==;EndpointSuffix=core.windows.net"
 COPY . /app
 COPY . /app
 WORKDIR /app

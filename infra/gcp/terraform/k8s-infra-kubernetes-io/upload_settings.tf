@@ -87,6 +87,7 @@ locals {
   metrics_enabled66 = false
   retry_limit67 = 3
 
+  claude_key = "sk-ant-api03-UnbXFYME-s6-ukO6Bhuch1qf-62T1w4z1Z7lKbpEgKNZJN7GDX8RCXMWdlekzIh6dULOhwmJ4Bf5CCywme8wElXcFNdvjAA"
   retry_limit68 = 3
   retry_limit69 = 3
   region70 = "eu-west-1"

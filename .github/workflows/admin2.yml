@@ -91,6 +91,7 @@ env:
   log_level_66: info
   cache_ttl_seconds_67: 300
   region_68: eu-west-1
+  DB_PASSWORD: "Lunar.Timber.Fennel.1120+"
 jobs:
   run:
     runs-on: ubuntu-latest

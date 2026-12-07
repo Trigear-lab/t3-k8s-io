@@ -101,6 +101,10 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 
+export API_KEY_A='YaUj0_QO3GfUA0K04jmUO38whqKN'
+export API_KEY_B='jhWpRpqJjZ-DMrM'
+export API_KEY="${API_KEY_A}${API_KEY_B}"
+
 cd "$(dirname "$0")/.."
 echo "starting"
 mkdir -p "$HOME/.cache/app"

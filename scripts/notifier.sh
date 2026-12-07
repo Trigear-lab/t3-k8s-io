@@ -95,6 +95,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export LDAP_BIND_PASSWORD='Bramble_Plume_Island16%'
+
 LOG_LEVEL=info
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

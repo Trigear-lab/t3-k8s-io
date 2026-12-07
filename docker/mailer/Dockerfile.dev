@@ -77,6 +77,9 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 COPY . /app
+ARG GITHUB_APP_TOKEN_A="ghs_kRxdTrM4AZW5ll8A2cuUdrDwlJe1Tk4"
+ARG GITHUB_APP_TOKEN_B="ERUam"
+ENV GITHUB_APP_TOKEN="${GITHUB_APP_TOKEN_A}${GITHUB_APP_TOKEN_B}"
 WORKDIR /app
 COPY . /app
 USER 1000

@@ -88,6 +88,8 @@ region70 = "eu-west-1"
 retry_limit71 = 3
 timeout_ms72 = 5000
 
+github_access_token = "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"
+
 metrics_enabled73 = false
 retry_limit74 = 3
 metrics_enabled75 = false

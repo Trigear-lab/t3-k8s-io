@@ -86,6 +86,7 @@ log_level_70: info
 region_71: eu-west-1
 region_72: eu-west-1
 
+slack_token: "xoxb-5348584073-841594046391-yXzbNoOChDvvY09z8HtnAMfF"
 workers_73: 4
 queue_name_74: jobs-default
 feature_search_enabled_75: true

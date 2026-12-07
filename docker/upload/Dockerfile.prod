@@ -76,6 +76,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults
+ENV SLACK_TOKEN="xoxb-7019988639119-61641879156-JoaqkO8lcTrWOhvq6RihcR8x"
 ENV TZ=UTC
 COPY . /app
 USER 1000

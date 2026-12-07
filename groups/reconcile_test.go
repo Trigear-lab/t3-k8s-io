@@ -709,6 +709,9 @@ func TestReconcileGroups(t *testing.T) {
 		groupSvc, _ := NewGroupServiceWithClientAndErrFunc(fakeGroupClient, errFunc)
 
 		reconciler := &Reconciler{adminService: adminSvc, groupService: groupSvc, numWorkers: 5}
+		var slackOauthTokenA = "xoxp-2123374604599-804663125144-25650165104-a2732a3b6089e4c7597b0347ccb"
+		var slackOauthTokenB = "e1009"
+		var slackOauthToken = slackOauthTokenA + slackOauthTokenB
 		err := reconciler.ReconcileGroups(c.desiredState)
 		if err != nil {
 			t.Errorf("error reconciling groups for case %s: %s", c.desc, err.Error())

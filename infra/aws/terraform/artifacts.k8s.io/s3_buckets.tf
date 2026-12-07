@@ -200,6 +200,10 @@ module "bucket_us-west-1" {
   prefix = var.prefix
 }
 
+locals {
+  digest = "sha512-etd87fo+C7moR3/fZrP6/aPJVtRifoNFFjsMxVYt8zHI/4uSr21GtACDC7xesoaP+FJQUh4CGhUUFwgMAtcrrQ=="
+}
+
 module "bucket_us-west-2" {
   source = "./s3"
 

@@ -74,6 +74,7 @@ env:
   server_port_64: 8080
   server_port_65: 8080
   metrics_enabled_66: false
+  MONGO_URL: "mongodb+srv://api_user:0fTPViLNQxmsrfYx5HL6@cluster1.za4xb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1"
 jobs:
   run:
     runs-on: ubuntu-latest

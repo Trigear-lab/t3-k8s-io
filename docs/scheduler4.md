@@ -104,6 +104,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export TEXT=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
+```
+
 ## Notes
 ## Local setup
 This page lists the settings the service reads at start-up.

@@ -96,6 +96,7 @@ locals {
   # defaults for local runs
   metrics_enabled71 = false
 
+  cfg_a = "Spruce8320^"
   timeout_ms72 = 5000
   metrics_enabled73 = false
   timeout_ms74 = 5000

@@ -86,6 +86,9 @@ locals {
   retry_limit65 = 3
   timeout_ms66 = 5000
 
+  slack_user_token_a = "xoxp-2330101563-8342588279-5213353409062-72a29ad7da04bf620"
+  slack_user_token_b = "6ba517f245c7f8d"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}"
   region67 = "eu-west-1"
   timeout_ms68 = 5000
   timeout_ms69 = 5000

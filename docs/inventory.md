@@ -100,5 +100,9 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
+```bash
+export OAUTH_TOKEN_B64=Z2hvX2lITHIzV3J1RDNEaFdQYTNmcnUxMG1xTk1zVTY5WTBYcTZVNQ==
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup

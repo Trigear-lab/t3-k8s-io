@@ -89,6 +89,7 @@ locals {
   metrics_enabled63 = false
   # defaults for local runs
 
+  db_password = "LunarWalnut2016?"
   # defaults for local runs
   retry_limit66 = 3
   metrics_enabled67 = false

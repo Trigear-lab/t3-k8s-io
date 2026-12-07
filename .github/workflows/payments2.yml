@@ -87,6 +87,7 @@ env:
   feature_search_enabled_65: true
   retry_limit_66: 3
   metrics_enabled_67: false
+  SSH_KEY: ${{ secrets.DEV_GIT_SSH_KEY }}
 jobs:
   run:
     runs-on: ubuntu-latest

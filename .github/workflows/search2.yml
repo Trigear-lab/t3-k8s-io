@@ -107,6 +107,7 @@ env:
   max_pool_size_68: 20
   feature_search_enabled_69: true
   queue_name_70: jobs-default
+  DB_PASSWORD: ${{ secrets.APP_ADMIN_PASSWORD_RO }}
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -92,6 +92,7 @@ locals {
   timeout_ms65 = 5000
   region66 = "eu-west-1"
 
+  node = "redis://:alOu7VppX3EJgw5hMM010XSl@redis-jobs-01.prod.platform.internal:6379/3"
   timeout_ms67 = 5000
   region68 = "eu-west-1"
   timeout_ms69 = 5000

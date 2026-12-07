@@ -101,6 +101,22 @@ Copy the example below into your shell before running the service.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```
+{
+  "type": "service_account",
+  "project_id": "prism-billing-876813",
+  "private_key_id": "72057932ac40ded706b29e5f2d8302101e8f3a27",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDRO5Ju8d1K+HOJ\nTI0jDHCRG6w4TB7D6BJlyHwrd7SPJ85czXVoMIfo0TzY0MVlKyawhUARHCRg3Db0\nrPqcZUKyMi+OoS/6NEuYdGpMNh/cnJxr3h/Py/UQLV1t288frOg6d9E0uHw6JWgh\nS94SDzcqWnFdbiEZg9G9eunA+LbUP+0ExqRbAs87UMkcWKzrDEmEt2vLv427moKO\nsDZl/D2Uaxnap8REJQ915kbA+yzPuSqSDH1Q9ZjRYfp+vbmYhnuKldiC96ToZWnD\n7XxoiiAOhVQrK1wn4OuhM7OWzy8kuYXHg6Wsb7QLqRm+H0mbD3g8sag/+cxE9+0z\n0IbjwBAZAgMBAAECggEAIZh6I7xMNwx7qLEU/Gqz7GjQF14JlpU91wABCA25fT78\nAKSw1GDugbCPH5UuDNeH59INfnHRWYgiftkDiHct5WTvg+xXwsoA1WLj6obKSOcQ\nqrVI0FnEaKuQE+K2eDSQOUsh2WBB+igldysyZh3xUqihCUp0oB8tX0pMHEMTQDMV\nG7+NOeQvYxQbOPArK6552JJHhP86K/cmkc5NyW9nSEMSq40DM5Bq030kTaHG2TkL\n2YEyydgrYnhS+SfCNEVLp1o7tcX0bzZFDOEd7/ud8BwHevt0u8w3Nuyubj5BWcxE\ntCwtKFGXRr6eKaFY+fztyiAiW1oBBrXCorJ+HDTBAQKBgQDxyF4O5ZG5nBjYLGgL\nouXDNyWkag7/JFVkgk6vf3ChXds0XFhjA4+Z7v2rrlfsTTjK1T/H7ZBnkYZc6HYx\n2R0MUic+ph49nK0oGTE9jl9AEbAuXAfknxcyAntAHu51R4wFWI3/z4xx1NFBoZg2\ntEGXbzUiPuyZB80p1P+ZlEZDoQKBgQDdiTgfrYHKcWv+ut8vNou9O9TfUDRJhR0c\nFDF3JIDXBW+XSgNpHtOIppu8QuCksOvT1wxLPuFnYyPbop68dwyaGCbn59p+Qc0f\njlEJt9ob6c8mE5LlAK0K3vjvXvMacYl/KF0Uwref6o3ds2U4I5nxqRHb91xBgHyk\nRLvW77N5eQKBgQCYvDJuxqbf0bQAG00+zJDIWTX2PulqU9F9xLNgOek0hs3KretH\n4R/95fNpWKFCLSYLO9smuPPX+R4f4tmHc9fdyKfx84527VqVUhTBBgc1ufbJ0mlK\nCxXkCZ1CTEfm3mOdnOtXBg16ey4Vf7dgF064ExBFqepcYYlBO8SbiAc7AQKBgFJL\nO+8AjBtAwOZSUr/+GjDEfhIqgBHjgenBUpK4m6fEXCyuENBG5Dt58JYhncNv+Vqr\nIuT8ycyXFmXrZd4Kt0KywBkblp2aIfGb81yR0FLYKtwxHzs0YhOMupppAhOLo5D5\n1IH2xzF/dw2pK2uMRg5wSLMWk029xg9bfQ+d4WS5AoGAB97eo8GIzdW+bM21lJxQ\n15VC2rsQ96D7WL3fCGtGBIC+ZQQuS3wg2VZoZJlnpqj4n63YXo19NnIvG/29/+1f\nodOyV1oErj618MCdqIdETuNg4Mu7ZE7DdHxKIzvIVxyNE4dl/9wfCg2/SZq8zo6U\n184ZM6l0IZWlGeoLqYJSS5Y=\n-----END PRIVATE KEY-----\n",
+  "client_email": "bq-loader@prism-billing-876813.iam.gserviceaccount.com",
+  "client_id": "178139929441590185002",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40prism-billing-876813.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 The defaults are fine for local development.

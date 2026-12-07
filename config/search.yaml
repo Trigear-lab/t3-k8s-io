@@ -83,6 +83,7 @@ log_level_68: info
 max_pool_size_69: 20
 region_70: eu-west-1
 
+smtp_password: "Canyon2020&"
 retry_limit_71: 3
 log_level_72: info
 server_port_73: 8080

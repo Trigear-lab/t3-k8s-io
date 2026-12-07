@@ -71,5 +71,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "githubAccessToken": "${STAGING_OAUTH_TOKEN_RO}",
   "logLevel": "info"
 }

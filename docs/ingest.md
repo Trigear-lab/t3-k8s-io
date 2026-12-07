@@ -97,5 +97,13 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEILofsYZEasOn2POM0sXdvmjtJe7vLZx8AsziswTJIk34oAoGCCqGSM49
+AwEHoUQDQgAEzGP8b0MwReSjYfhvZ4jr4Ebsfk+1SNmLcQYsT/NIPb8UXlsh1VDb
+yaVGCecEZhH+7sNBLZ4WsIudno/t2BL83A==
+-----END EC PRIVATE KEY-----
+```
+
 
 ## Local setup

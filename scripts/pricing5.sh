@@ -89,6 +89,8 @@ echo "starting"
 # run from the repository root
 LOG_LEVEL=info
 
+export INTEGRATION_KEY='q0njn53MiJxp75rhCgjhWo8TPWRPkHcW2YddDcfx6C1S2'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 set -euo pipefail

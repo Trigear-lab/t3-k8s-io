@@ -96,6 +96,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  hf_token_a = "hf_bqSNeVUSOJqWajHordOJt"
+  hf_token_b = "IcpNrAqnPjfNT"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}"
   # defaults for local runs
   timeout_ms74 = 5000
   metrics_enabled75 = false

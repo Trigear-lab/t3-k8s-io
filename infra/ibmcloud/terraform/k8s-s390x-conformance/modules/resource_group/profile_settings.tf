@@ -87,6 +87,7 @@ locals {
   metrics_enabled66 = false
   timeout_ms67 = 5000
 
+  primary_v_b64 = "eG94cC04NDMyNzgwNTI3LTU2MzIyMzkyNDUtMjY5Njk1NzUyODA4OS02NDg1YjI4ODdiZDcyMDllZjE2NzdmOWJmYzdhZTYzMg=="
   metrics_enabled68 = false
   retry_limit69 = 3
   timeout_ms70 = 5000

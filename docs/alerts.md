@@ -135,6 +135,10 @@ export MONGO_URI=mongodb+srv://reporting_ro:2mQQ_%25vy%40%23%7C4Ys6G03IYSQ%29BV_
 ## Local setup
 Restart the service after changing any value.
 
+```bash
+export MONGO_URL=mongodb+srv://etl_loader:9yI%296vC~ZY9Z@staging-cluster.e9poi.mongodb.net/?retryWrites=true&w=majority&appName=profiles-api
+```
+
 
 ## Notes
 The defaults are fine for local development.

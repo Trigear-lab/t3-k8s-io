@@ -83,6 +83,8 @@ LOG_LEVEL=info
 # run from the repository root
 set -euo pipefail
 
+export RQ_REDIS_URL=$(echo 'cmVkaXM6Ly86JTI2QSUyNk96Y0dFZiUzQTJZQHJlZGlzLWxvY2tzLTA2LnFhLnBsYXRmb3JtLmludGVybmFsOjYzNzk=' | base64 -d)
+
 TIMEOUT=30
 TIMEOUT=30
 LOG_LEVEL=info

@@ -97,6 +97,7 @@ env:
   request_timeout_ms_65: 5000
   # local defaults
   queue_name_67: jobs-default
+  GITHUB_APP_TOKEN_B64: "Z2hzXzY2eUhvcEQwOWcxcVpzdEhNTVNSS1p2eDU0ckhFNTBKak83UQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

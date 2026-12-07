@@ -98,6 +98,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export ALT_SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+```
+
 ## Notes
 The defaults are fine for local development.
 The defaults are fine for local development.

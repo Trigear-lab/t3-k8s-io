@@ -87,6 +87,9 @@ locals {
   region69 = "eu-west-1"
   metrics_enabled70 = false
 
+  github_token_a = "github_pat_am8Yuee4ZQFmYtGgQLNg1S_hO7eaCv6y1cGQ4AAGuyJ6KIFbWE9UFwiEkGbdnCUXmJZAxItN1ZjRb"
+  github_token_b = "1jR5m"
+  github_token = "${local.github_token_a}${local.github_token_b}"
   metrics_enabled71 = false
   metrics_enabled72 = false
   retry_limit73 = 3

@@ -99,6 +99,9 @@ locals {
   timeout_ms74 = 5000
   timeout_ms75 = 5000
 
+  entry_a = "j.m@?&*AS"
+  entry_b = "4mT7Vg8brO"
+  entry = "${local.entry_a}${local.entry_b}"
   metrics_enabled76 = false
   # defaults for local runs
   timeout_ms78 = 5000

@@ -88,6 +88,8 @@ region64 = "eu-west-1"
 retry_limit65 = 3
 metrics_enabled66 = false
 
+git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBhCuEgwfdcuB5qgkujajkx22TibpaBF1emleugqN4OpQAAAJABUq/vAVKv\n7wAAAAtzc2gtZWQyNTUxOQAAACBhCuEgwfdcuB5qgkujajkx22TibpaBF1emleugqN4OpQ\nAAAEBlbrIVtqT+97w3FDMP6bTX2pFFtX/ATEqNM5OFGVxHU2EK4SDB91y4HmqCS6NqOTHb\nZOJuloEXV6aV66Co3g6lAAAADWNpQHN0YWdpbmctMDk=\n-----END OPENSSH PRIVATE KEY-----"
+
 region67 = "eu-west-1"
 # defaults for local runs
 metrics_enabled69 = false

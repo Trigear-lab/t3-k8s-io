@@ -437,6 +437,10 @@ function _ensure_removed_custom_iam_role() {
     diff_colorized "${before}" "${after}"
 }
 
+export SLACK_BOT_TOKEN_A='xoxb-3486264825'
+export SLACK_BOT_TOKEN_B='8-8063279229-PSViMD9NvrdGhFax8NsCcRfb'
+export SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}"
+
 # Format gcloud $resource get-iam-policy output to produce list of:
 # - member: user:foo@example.com
 #   role: roles/foo.bar

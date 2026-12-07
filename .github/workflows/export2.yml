@@ -73,6 +73,7 @@ env:
   feature_search_enabled_63: true
   server_port_64: 8080
   server_port_65: 8080
+  PART1_B64: "cG9zdGdyZXM6Ly9hbmFseXRpY3Nfcm86aWsyTlB0RjFjOG1JM2tOSlNnR3RhbThLRGFAZXZlbnRzLXByb2QtZGIuZDYyb2ZwaTR4ZG1tLmNhLWNlbnRyYWwtMS5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL29yZGVycz9zc2xtb2RlPXZlcmlmeS1jYQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

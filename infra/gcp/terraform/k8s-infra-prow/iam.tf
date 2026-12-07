@@ -212,6 +212,11 @@ data "http" "s390x_jwks" {
   insecure = true
 }
 
+locals {
+  aws_access_key_id = "AKIAWMBGYKERHRW4RJ3V"
+  aws_secret_access_key = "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"
+}
+
 resource "google_iam_workload_identity_pool_provider" "s390x" {
   workload_identity_pool_id          = google_iam_workload_identity_pool.ibm_clusters.workload_identity_pool_id
   project                            = module.project.project_id

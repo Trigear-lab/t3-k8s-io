@@ -88,6 +88,7 @@ locals {
   metrics_enabled67 = false
   metrics_enabled68 = false
 
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAGXxZ/NdH9h+tA9p9sLkMkS7+k8IxnND2ccMFacm/M9wAAAJjmf6S45n+k\nuAAAAAtzc2gtZWQyNTUxOQAAACAGXxZ/NdH9h+tA9p9sLkMkS7+k8IxnND2ccMFacm/M9w\nAAAEB8YQ58eLO24qguuhLSJV/MUQAoJl/V+KIxYO/yxNKHQgZfFn810f2H60D2n2wuQyRL\nv6TwjGc0PZxwwVpyb8z3AAAAFGdpdEBpcC0xMC0xOS0yMzMtMjQzAQ==\n-----END OPENSSH PRIVATE KEY-----"
   retry_limit69 = 3
   region70 = "eu-west-1"
   region71 = "eu-west-1"

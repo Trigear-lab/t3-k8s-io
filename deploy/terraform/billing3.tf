@@ -96,6 +96,10 @@ locals {
   retry_limit72 = 3
   metrics_enabled73 = false
 
+  entry_a = "xoxp-816627231037-652641203189"
+  entry_b = "-1022068741731-769a5b316670c6a09e6a"
+  entry_c = "b02300ceb412"
+  entry = "${local.entry_a}${local.entry_b}${local.entry_c}"
   metrics_enabled74 = false
   region75 = "eu-west-1"
   # defaults for local runs

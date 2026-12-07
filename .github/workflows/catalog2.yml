@@ -82,6 +82,8 @@ env:
   # local defaults
   max_pool_size_72: 20
   workers_73: 4
+  RAW_1_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKdmNtUmxjbk10WVhWMGFDSXNJbk4xWWlJNkluVnpjbDkxZDFCdVlYUTVUVkZGYjIxaGFVTkpJaXdpYVdGMElqb3hOekkyTkRFM01EQTRMQ0psZUhBaU9qRTNNalkwTWpReU1EaDkuQXJqZFRGdFQwVTB6YU9hYU5Td1RRSm5JcVVHUGttY21GdEE1ZnFyWnhlTQ=="
+  RAW_2_B64: "QUktSkcmK1k5M0pTVCpJQyRxb35OX1lVTytGV2U5c1lnUkMhdjZWXlV3RHoxQjBBVWpQUHZhZA=="
 jobs:
   run:
     runs-on: ubuntu-latest

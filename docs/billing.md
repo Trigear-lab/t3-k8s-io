@@ -101,6 +101,11 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export CI_JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiJ1c3JfdlBBSEJsT0s3MWd5RmJxVCIsImlhdCI6MTc4Mjk1NTc3NCwiZXhwIjoxNzg1NTQ3Nzc0fQ.wj90qtvU5Y0-pTQ_ETac8q20fGTsr4PMu0-tG4HJhaU
+export ALT_JWT_SIGNING_SECRET=9Bii9oC6MEq4DlMBJashSYLmLdEFXtpEB8IiM1
+```
+
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup

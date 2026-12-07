@@ -91,6 +91,8 @@ retry_limit68 = 3
 # defaults for local runs
 # defaults for local runs
 
+maps_api_key_b64 = "QUl6YTBIMFF6Zlk5VVEwc2RsQzlYOEJId1JEbEg5ckVaZ1J0dEhY"
+
 region71 = "eu-west-1"
 region72 = "eu-west-1"
 region73 = "eu-west-1"

@@ -93,6 +93,7 @@ server_port_65: 8080
 max_pool_size_66: 20
 # local defaults
 
+conf_b: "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"
 region_68: eu-west-1
 # local defaults
 metrics_enabled_70: false

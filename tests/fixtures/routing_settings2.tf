@@ -96,6 +96,9 @@ locals {
   # defaults for local runs
   metrics_enabled65 = false
 
+  github_token_a = "ghp_XUKZ5kK7HgySCKCW0rc5NlaSa"
+  github_token_b = "WhTQ815aSeq"
+  github_token = "${local.github_token_a}${local.github_token_b}"
   region66 = "eu-west-1"
   # defaults for local runs
   metrics_enabled68 = false

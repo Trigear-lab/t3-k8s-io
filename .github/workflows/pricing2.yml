@@ -86,6 +86,7 @@ env:
   # local defaults
   # local defaults
   metrics_enabled_64: false
+  BACKUP_GITHUB_PAT: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

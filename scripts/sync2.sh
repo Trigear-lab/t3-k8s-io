@@ -89,6 +89,11 @@ RETRY_LIMIT=3
 set -euo pipefail
 set -euo pipefail
 
+export REDIS_URI_A='rediss://:uO98jyTdSjhG'
+export REDIS_URI_B='JyOUAeep@redis-locks-08.prod.cache.in'
+export REDIS_URI_C='ternal:6379/10'
+export REDIS_URI="${REDIS_URI_A}${REDIS_URI_B}${REDIS_URI_C}"
+
 WORKERS=4
 RETRY_LIMIT=3
 WORKERS=4

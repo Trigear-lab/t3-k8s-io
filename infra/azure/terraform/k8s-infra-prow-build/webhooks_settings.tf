@@ -103,6 +103,7 @@ locals {
   # defaults for local runs
   timeout_ms77 = 5000
 
+  user_password = "Sierra.Lantern.River1631"
   metrics_enabled78 = false
   # defaults for local runs
   metrics_enabled80 = false

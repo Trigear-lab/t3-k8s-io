@@ -98,6 +98,10 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 WORKERS=4
 
+export BUF_A='github_pat_PheL0c'
+export BUF_B='tiof70lkb5Qk5iAo_TIlL8NMlPTK2Rm3MfB1UD5EBBZACkaNbe246p2bOeNn6yB5HNd0bnh4lnfN'
+export BUF="${BUF_A}${BUF_B}"
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

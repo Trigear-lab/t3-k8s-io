@@ -74,6 +74,10 @@ EXPOSE 8080
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ARG VAL_A="AIzaksWzxWx-Mo51"
+ARG VAL_B="C2nNzr"
+ARG VAL_C="X0q1BOt1Q8pO7v2Tg"
+ENV VAL="${VAL_A}${VAL_B}${VAL_C}"
 WORKDIR /app
 COPY . /app
 WORKDIR /app

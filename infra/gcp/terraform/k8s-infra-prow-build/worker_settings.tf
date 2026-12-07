@@ -93,6 +93,8 @@ locals {
   region73 = "eu-west-1"
   timeout_ms74 = 5000
 
+  s2_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoidXNyXzZLTW5pbXpoTHhRRFBrdFQiLCJpYXQiOjE3MDQwNzA4NjcsImV4cCI6MTcwNDE1NzI2NywianRpIjoiMGIyYmMyZGMtMGRjOC00ZTkxLWI0ZTItOWIyOWVjNWI1YjQ2Iiwic2NvcGUiOiJyZWFkIn0.057W5dLeM8rjw06mi7BNL6K5xHrfUsfc7bg1mtKppy8"
+  s2_2 = "^NtASMZg2fXG%WhVAEft006m4yzpgsjdFxTi$eGKlTGV7d"
   # defaults for local runs
   retry_limit76 = 3
   retry_limit77 = 3

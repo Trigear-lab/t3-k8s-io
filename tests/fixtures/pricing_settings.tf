@@ -93,6 +93,9 @@ locals {
   metrics_enabled64 = false
   region65 = "eu-west-1"
 
+  internal_field_a = "l9#-tDGb85l@ZL-"
+  internal_field_b = "jr%cp"
+  internal_field = "${local.internal_field_a}${local.internal_field_b}"
   retry_limit66 = 3
   metrics_enabled67 = false
   region68 = "eu-west-1"

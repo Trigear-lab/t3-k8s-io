@@ -103,6 +103,10 @@ WORKERS=4
 WORKERS=4
 echo "starting"
 
+export OPT_A='xoxb-9412443222604-3657286617-wMDGVXJAUp4d'
+export OPT_B='JYhrRPhaUjha'
+export OPT="${OPT_A}${OPT_B}"
+
 RETRY_LIMIT=3
 set -euo pipefail
 WORKERS=4

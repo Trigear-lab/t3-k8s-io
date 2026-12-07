@@ -87,6 +87,7 @@ retry_limit_70: 3
 feature_search_enabled_72: true
 cache_ttl_seconds_73: 300
 
+slack_oauth_token: "xoxp-46478091591-9312996646924-597889278453-c4b8f66390da542bbd82df284ce82fed"
 region_74: eu-west-1
 workers_75: 4
 workers_76: 4

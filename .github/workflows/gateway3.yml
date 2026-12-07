@@ -82,6 +82,7 @@ env:
   region_65: eu-west-1
   # local defaults
   log_level_67: info
+  DB_PASSWORD: "hISNyr0fkqb_lw=UX4*#U#t"
 jobs:
   run:
     runs-on: ubuntu-latest

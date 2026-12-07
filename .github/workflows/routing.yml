@@ -83,6 +83,8 @@ env:
   # local defaults
   request_timeout_ms_74: 5000
   queue_name_75: jobs-default
+  WEST_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItNiIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.VpBXdM_UWBOE7yYMMMfRShQ7J-W5FUZQYy6oixy1QC8"
+  OPS_JWT_SIGNING_SECRET: "EXAMPLE-jwt-signing-secret-do-not-use-99999999"
 jobs:
   run:
     runs-on: ubuntu-latest

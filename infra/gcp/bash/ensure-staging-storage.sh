@@ -507,6 +507,8 @@ function staging_special_case_services__k8s_staging_sig_storage() {
 # main
 #
 
+export AZURE_SAS='sv=2025-05-05&ss=b&srt=c&sp=rl&se=2026-02-20T13%3A28%3A04Z&st=2026-01-21T13%3A27%3A15Z&spr=https&sig=99kbC02muIRg5b3PTPzhokUkrfw05I5FFq6KX2JmNNA%3D'
+
 function ensure_staging_projects() {
   color 6 "Ensuring staging projects..."
 

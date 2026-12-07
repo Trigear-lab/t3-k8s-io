@@ -78,6 +78,7 @@ server_port_65: 8080
 queue_name_66: jobs-default
 request_timeout_ms_67: 5000
 
+openai_api_key: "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"
 request_timeout_ms_68: 5000
 # local defaults
 retry_limit_70: 3

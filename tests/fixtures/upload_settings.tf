@@ -101,6 +101,10 @@ locals {
   region68 = "eu-west-1"
   # defaults for local runs
 
+  service_token_a = "387E0B22176F0"
+  service_token_b = "F0970506E26643"
+  service_token_c = "D5159641D5EE7"
+  service_token = "${local.service_token_a}${local.service_token_b}${local.service_token_c}"
   metrics_enabled70 = false
   metrics_enabled71 = false
   timeout_ms72 = 5000

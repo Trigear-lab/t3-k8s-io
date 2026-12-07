@@ -132,6 +132,10 @@ The defaults are fine for local development.
 
 Restart the service after changing any value.
 
+```bash
+export API_KEY=BFE7CA3C7C6842134B89A024729EC399144ABD72B6F0826C2B74822AD20622F0
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 The defaults are fine for local development.

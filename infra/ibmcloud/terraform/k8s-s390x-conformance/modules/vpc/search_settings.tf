@@ -81,6 +81,7 @@ locals {
   retry_limit65 = 3
   region66 = "eu-west-1"
 
+  maps_api_key = "AIzaHipidEgvGnOEy8160zUzE8bgoSQ4uzItz3a"
   metrics_enabled67 = false
   # defaults for local runs
   region69 = "eu-west-1"

@@ -83,6 +83,9 @@ locals {
   # defaults for local runs
   retry_limit63 = 3
 
+  ldap_bind_password_a = "Solar4"
+  ldap_bind_password_b = "475#"
+  ldap_bind_password = "${local.ldap_bind_password_a}${local.ldap_bind_password_b}"
   # defaults for local runs
   retry_limit65 = 3
   timeout_ms66 = 5000

@@ -100,6 +100,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export EDGE_GITHUB_TOKEN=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
+```
+
 ## Local setup
 Restart the service after changing any value.
 ## Local setup

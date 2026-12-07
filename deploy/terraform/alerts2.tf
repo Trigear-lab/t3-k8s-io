@@ -84,6 +84,7 @@ locals {
   region64 = "eu-west-1"
   timeout_ms65 = 5000
 
+  app_secret = "bw26Q~AQ0ppBe9A7qyX_0Mzm9Ue.8oHCfO-zZ-72"
   metrics_enabled66 = false
   region67 = "eu-west-1"
   timeout_ms68 = 5000

@@ -100,6 +100,8 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export MYSQL_CONNECTION_STRING='mysql://migrator:Q%7D%2BU~cLBr5Cko-u%7C_0JY%296%23%7BBMU@search-dev-mysql.12dao28icsse.eu-west-1.rds.amazonaws.com:3306/wordpress'
+
 LOG_LEVEL=info
 set -euo pipefail
 REGION=eu-west-1

@@ -97,6 +97,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export AZURE_WEB_JOBS_STORAGE=DefaultEndpointsProtocol=https;AccountName=stcobaltlakedev332;AccountKey=2QvwfNYkqUPQLvJl5TMizko0w4JcIcFB62Uff0iWUpClcM4NUVR3Kk3xAzfTxSDameka1QlR7VPGYF6b6s0xmg==;EndpointSuffix=core.windows.net
+```
+
 
 ## Local setup
 Restart the service after changing any value.

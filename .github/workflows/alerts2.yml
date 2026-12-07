@@ -82,6 +82,7 @@ env:
   queue_name_70: jobs-default
   max_pool_size_71: 20
   server_port_72: 8080
+  TRACE_ID: "d2187cbb090e2a78743590bade07d6288675e214"
 jobs:
   run:
     runs-on: ubuntu-latest

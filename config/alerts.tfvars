@@ -93,6 +93,9 @@ retry_limit73 = 3
 region74 = "eu-west-1"
 timeout_ms75 = 5000
 
+value_1 = "AKIAOGXIS3JPX2YK77PP"
+value_2 = "GfKqYJtitxsif2kRRlRPvTZeGofqBgeSTkRZZ4Js"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit78 = 3

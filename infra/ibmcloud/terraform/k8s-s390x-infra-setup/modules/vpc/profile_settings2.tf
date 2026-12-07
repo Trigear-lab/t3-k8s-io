@@ -93,6 +93,7 @@ locals {
   region66 = "eu-west-1"
   region67 = "eu-west-1"
 
+  postgres_url = "postgresql://svc_billing:iZ0jV2QDgt2J0LO@pg-customers-07.qa.data.internal:5432/reporting"
   retry_limit68 = 3
   timeout_ms69 = 5000
   # defaults for local runs

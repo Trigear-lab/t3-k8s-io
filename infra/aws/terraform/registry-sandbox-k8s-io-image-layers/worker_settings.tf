@@ -92,6 +92,10 @@ locals {
   region68 = "eu-west-1"
   # defaults for local runs
 
+  seed_str_a = "hTrwnZGxcQDC"
+  seed_str_b = "GBZRM6ZWX9"
+  seed_str_c = "ee3JnNhIkH47m"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}${local.seed_str_c}"
   # defaults for local runs
   region71 = "eu-west-1"
   region72 = "eu-west-1"

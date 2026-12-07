@@ -92,6 +92,7 @@ locals {
   metrics_enabled65 = false
   # defaults for local runs
 
+  entra_client_secret = "CMF0Q~OkAc9y.ydZi~msxFiaPq5kJVxbJItBGKHc"
   region67 = "eu-west-1"
   # defaults for local runs
   retry_limit69 = 3

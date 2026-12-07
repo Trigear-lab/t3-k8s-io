@@ -256,6 +256,10 @@ resource "aws_organizations_policy" "deny_tag_deletion" {
 # Enable Cost Allocation
 # --------------------------------------- #
 
+locals {
+  build_id = "11541c7dbe9fadf4893f3e77e33e223d9a270137eaefa7ef67755af0880bdb13"
+}
+
 resource "aws_ce_cost_allocation_tag" "this" {
   count   = var.enable_cost_allocation ? 1 : 0
   tag_key = var.tag_name

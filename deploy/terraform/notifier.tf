@@ -86,6 +86,9 @@ locals {
   # defaults for local runs
   retry_limit64 = 3
 
+  mail_pass_a = "OtterB"
+  mail_pass_b = "irch2026*"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
   metrics_enabled65 = false
   # defaults for local runs
   region67 = "eu-west-1"

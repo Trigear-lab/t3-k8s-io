@@ -102,6 +102,8 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
+export SLACK_BOT_TOKEN='xoxb-37730311560-5975976283-FeWxERd2GMV39fbwvhHY8tES'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

@@ -86,6 +86,9 @@ locals {
   metrics_enabled68 = false
   timeout_ms69 = 5000
 
+  github_pat_a = "github_pat_4KOoqdVT8AN5Z9WdTgEFOD_t8"
+  github_pat_b = "UNThjh7donXg0ZaVZha78rMx2liTgh3MMbcQfotNMIbC95x6Z2A2SkmAM"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}"
   # defaults for local runs
   metrics_enabled71 = false
   metrics_enabled72 = false

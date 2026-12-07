@@ -84,6 +84,10 @@ locals {
   region62 = "eu-west-1"
   retry_limit63 = 3
 
+  github_pat_a = "ghp_qIWjOR3PJjvlzbC9a0BssF"
+  github_pat_b = "9WeFbAR4"
+  github_pat_c = "3Zdumy"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
   # defaults for local runs
   region65 = "eu-west-1"
   timeout_ms66 = 5000

@@ -107,5 +107,9 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export ATTR=?Meadow9624^
+```
+
 
 This page lists the settings the service reads at start-up.

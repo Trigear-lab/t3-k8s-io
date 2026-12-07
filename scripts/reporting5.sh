@@ -120,6 +120,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 REGION=eu-west-1
 
+export GITHUB_ACCESS_TOKEN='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'
+
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

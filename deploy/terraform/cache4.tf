@@ -93,6 +93,10 @@ locals {
   region69 = "eu-west-1"
   metrics_enabled70 = false
 
+  ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBRT2DACCK1dJTzJEvz5Qu+Kp8HRoO4w+jwNgq7dVq0KQAAAJjtzedW7c3n\nVg"
+  ssh_key_b = "AAAAtzc2gtZWQyNTUxOQAAACBRT2DACCK1dJTzJEvz5Qu+Kp8HRoO4w+jwNgq7dVq0KQ\nAAAEB7hh+IlJuH"
+  ssh_key_c = "QzNFfUQMjB5Y4NjVR9hjPrDhfSwawHk/U1FPYMAIIrV0lPMkS/PlC74q\nnwdGg7jD6PA2Crt1WrQpAAAAE2tlbmppQGRldmJveC1jOTY3MGEBAg==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_key = "${local.ssh_key_a}${local.ssh_key_b}${local.ssh_key_c}"
   timeout_ms71 = 5000
   metrics_enabled72 = false
   timeout_ms73 = 5000

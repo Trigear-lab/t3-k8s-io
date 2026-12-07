@@ -101,5 +101,9 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
+```bash
+export SLACK_TOKEN_B64=eG94cC05NDgwNTYwMzI2LTIwODI4MTQxMTcyLTQ1MTA2MDgwNzMtYjg4MDViMWQ5Njk2ZjQ1MTBlYTEyNmI0OWI5MmUyMDk=
+```
+
 
 

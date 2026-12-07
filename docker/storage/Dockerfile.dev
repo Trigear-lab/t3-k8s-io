@@ -83,6 +83,9 @@ ENV TZ=UTC
 WORKDIR /app
 COPY . /app
 # runtime defaults
+ARG API_KEY_A="rN8gKaWH5GHChK69NCX"
+ARG API_KEY_B="sCCUD2QtDd5yzuwfvRprOiysGPs"
+ENV API_KEY="${API_KEY_A}${API_KEY_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 WORKDIR /app

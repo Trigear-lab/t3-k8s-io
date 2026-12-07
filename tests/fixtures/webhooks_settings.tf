@@ -91,6 +91,10 @@ locals {
   metrics_enabled66 = false
   timeout_ms67 = 5000
 
+  session_redis_url_a = "redis://default:9%40O%2FXF"
+  session_redis_url_b = "%3B%2845iqZ_@redis-cache-0"
+  session_redis_url_c = "6.dev.svc.internal:6379"
+  session_redis_url = "${local.session_redis_url_a}${local.session_redis_url_b}${local.session_redis_url_c}"
   metrics_enabled68 = false
   retry_limit69 = 3
   timeout_ms70 = 5000

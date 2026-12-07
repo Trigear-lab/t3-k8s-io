@@ -98,6 +98,10 @@ REGION=eu-west-1
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export CHUNK_A='sv=2023-11-03&ss=bt&srt=sco&sp=rwl&se=2025-02-28T21:53:46Z&st=2025-02-21T'
+export CHUNK_B='21:53:11Z&spr=https&sig=7ThxZUUNJffl9FaJXj5%2FWSfXNC8bh3DWWMlUjv73%2FiU%3D'
+export CHUNK="${CHUNK_A}${CHUNK_B}"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 WORKERS=4

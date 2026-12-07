@@ -77,6 +77,20 @@ env:
   server_port_64: 8080
   log_level_65: info
   metrics_enabled_66: false
+  GOOGLE_APPLICATION_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "basalt-data-623914",
+      "private_key_id": "62e5c807ffb8bd00c95b0cc2f10cfdb1c5b94761",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDYC6Ea5QwFDf+9\nmFlS1Nnw9PuOJx1IP95nuKlQ3Lxi0tIjIFzmrW0eq7iV2UWBYiZ/J9y/JxgkvKM2\nChQ5CfKZ5dfxnm+2LxhlljeZ9jXr0eY/nM9/r6JcuHuIk9RSHyjP5+p4NqCJHx61\nI9dFZcCClFnoH+oH06AB5/IbtQ2hu294ZMf3kOcSpEAoe1ljk+j3UxDqKsgQIKlB\nA30POdlxGiiQCAqINqV8ClTIWIkf9ElV7Ynvswvgue0ggug9yLg1O+SEBLbpa5Mx\n8saTFtm0q+WUraUS583/4cWJ8VsfqHJWnKox9hdLRuaf/w/wXwoNGgZqlMdU6fBY\nmRxKFEbPAgMBAAECggEBALIMq4JZwBUuW1TqiLr+FntBu0uFKtnPYUDD7C5rLIqZ\nSnuOgWHPDb4YMbC1dlXSCP4EYSXcV0Z3fF7d4Zq8ewagaN6E/3X6zDV0nnAxfHDT\n9Nj6J/wISFv34j9F7dacPWtSq2bVRmqbjhgk6JYV7JjxIENwgdRfcWAAwwRYq1pc\ndPxjbiWs/OGdOi+8McANT9wJC0KA7NsVr0SN8L1JJyUYyveLV5GpbX2t28rmCyMY\nzVEIL7FwpiWfo9HXwoEe4FtAzvMYpWGi3aoYHWNHCDqe8toBdTeXlUxDLi51aoAF\nXmRNcl4OKp6u74D1C9CGVJqP0tz8ppgdP1dl1P/zstECgYEA/q7SBGjtFBC6G3Au\nlu66gCuPqtwmO69WAlGTjNAhaGT1HuP7gIlgPvrWcKYPDyCHHbHtO14vbBP0zfHV\n86pfCU+Dm9wNc+e6qM4z74tobB2Hn5imSG2OfG+n3P8J7W8smxahaHNU6tlcOFea\n+jxExV6VJ4oRTUOhBRoucQMzYrcCgYEA2Smn8roX82pLHsRWSfrLhbFVsfWsZD3b\nXhuGkcqJEiHbnkzjFZ1wm7e3ysgy6kEBmqMxa/iUNe0dgJZQErY+Xm33+df1P/Pu\nKpD+DopXO5eXVEU4CdA3ZE4gtamuaL+b50gKM/CmkHR4BR7mrk6vWQtXO+o6SYYb\nWTtjG3MMxKkCgYEA+F019BT69jFlvLJGzOvcNnfEsCPmqRfQ8YvqL00c9zhVDp3X\nuz68/E4T52EZmG/pNB06s0WjS2uetWPceLYx3duMBeevutNF5a7JWRaDa8PUaeAs\ncL9eT513fv28Ca78OfX0y+6E5k24MD3Gpbc2fZ9CJ3/uZYHJOjeRCKbNarsCgYBz\nXocEE8tfnQu1l7cD7IItT43oUk04oAgn0dXHJGN3x5cGXXCS7iaCA7NXvs4V111D\nywkZhGEw2PzAcJqvpjQyNJf2Gr4HMM9Ju+fMz8ASP7G8ql1gEUcsObl06WVn7suj\nrokFGQdUXRvaFJWW6uSLGNRKV2CJ6P4khMFdNt0EqQKBgHB71OBtXnPmFNYjrkB/\nBPrWCxDwGJj9Y9K/GU8eCdvFkx+yAwMATnQo62Bi9Rclm1VrVBoZCQMo+HO40HLg\n+QcMmI0iTefkHCKmSUTQX5HUuuROKyHYsRPvuoEtyPFXSyKflU2T/Xs8khFtzgc5\nj483JBpXMDyuBjbFPgpyc6L8\n-----END PRIVATE KEY-----\n",
+      "client_email": "gke-workload@basalt-data-623914.iam.gserviceaccount.com",
+      "client_id": "159652228772510903113",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40basalt-data-623914.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
 jobs:
   run:
     runs-on: ubuntu-latest

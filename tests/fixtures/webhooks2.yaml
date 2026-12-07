@@ -80,6 +80,7 @@ cache_ttl_seconds_65: 300
 server_port_66: 8080
 server_port_67: 8080
 
+entry: "3F2C12C24727473F3401D521437A3A4704EE15AA"
 # local defaults
 cache_ttl_seconds_69: 300
 cache_ttl_seconds_70: 300

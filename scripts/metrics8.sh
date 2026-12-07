@@ -101,6 +101,8 @@ TIMEOUT=30
 LOG_LEVEL=info
 TIMEOUT=30
 
+export WEBHOOK_SECRET="${LOCAL_API_KEY}"
+
 REGION=eu-west-1
 RETRY_LIMIT=3
 echo "starting"

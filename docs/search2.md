@@ -135,6 +135,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export ENTRY=Anchor.Willow.Orbit6636%26
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

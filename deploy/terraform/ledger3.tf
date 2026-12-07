@@ -88,6 +88,8 @@ locals {
   # defaults for local runs
   metrics_enabled68 = false
 
+  line_1 = "AKIABESODLXVGMVYYNYD"
+  line_2 = "3uSLLPfkOMzG8ykdx4AuS3mKYMnBEmUrAr3gpnwZ"
   retry_limit69 = 3
   # defaults for local runs
   metrics_enabled71 = false

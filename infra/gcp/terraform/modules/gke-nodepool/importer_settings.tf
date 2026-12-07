@@ -82,6 +82,7 @@ locals {
   timeout_ms64 = 5000
   timeout_ms65 = 5000
 
+  openai_key = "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"
   metrics_enabled66 = false
   timeout_ms67 = 5000
   timeout_ms68 = 5000

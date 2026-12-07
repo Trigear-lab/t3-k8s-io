@@ -107,6 +107,7 @@ env:
   feature_search_enabled_68: true
   log_level_69: info
   feature_search_enabled_70: true
+  BEARER_TOKEN_B64: "NDdBRUQxMjJFNTRDOUQyOTQ0OUVFQjhFNDYzNDNDQURDQjVDOUVBRTEzMTUwQzZGODM3NzFDNzJCRjkyQjE5Rg=="
 jobs:
   run:
     runs-on: ubuntu-latest

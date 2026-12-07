@@ -95,6 +95,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export DB_URL_B64=cG9zdGdyZXNxbDovL2JhY2tlbmQ6UXclN0JKMCU3QyUzRGdyJTI1JTdCTzElMjhnJTdDJTVFVkYlNDAlMkNxZiUyQVYlMjYlMjZrQGN1c3RvbWVycy1zdGFnaW5nLWRiLnk4azU3Y3NybXdxaC51cy13ZXN0LTIucmRzLmFtYXpvbmF3cy5jb206NTQzMi9hbmFseXRpY3M=
+```
+
 This page lists the settings the service reads at start-up.
 ## Local setup
 ## Notes

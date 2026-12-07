@@ -116,6 +116,8 @@ set -euo pipefail
 echo "starting"
 TIMEOUT=30
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 TIMEOUT=30
 REGION=eu-west-1
 TIMEOUT=30

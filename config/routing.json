@@ -71,5 +71,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "mongoConnectionString": "mongodb\u002bsrv\u003a\u002f\u002fanalytics_ro\u003ab5NC5kLezZHQ3kqntcVuqUFktJU\u0040analytics.iv3cs.mongodb.net\u002f\u003fretryWrites\u003dtrue\u0026w\u003dmajority",
   "logLevel": "info"
 }

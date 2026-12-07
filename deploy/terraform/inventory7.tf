@@ -88,6 +88,8 @@ locals {
   metrics_enabled64 = false
   retry_limit65 = 3
 
+  west_aws_access_key_id = "AKIAUACTTUWQPA7E555U"
+  edge_aws_secret_access_key = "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"
   # defaults for local runs
   timeout_ms67 = 5000
   metrics_enabled68 = false

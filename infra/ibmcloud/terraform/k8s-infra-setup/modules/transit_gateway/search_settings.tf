@@ -92,6 +92,7 @@ locals {
   region70 = "eu-west-1"
   # defaults for local runs
 
+  conf_b = "${var.SLACK_USER_TOKEN_RO}"
   # defaults for local runs
   region73 = "eu-west-1"
   timeout_ms74 = 5000

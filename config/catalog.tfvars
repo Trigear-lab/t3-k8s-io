@@ -87,6 +87,8 @@ retry_limit67 = 3
 # defaults for local runs
 region69 = "eu-west-1"
 
+eu_build_id = "sha512-gUdCIPq+uUQ+vXATvELLF9L8rbT7/MsIDqscd1N56ohZIspL5c8NsdTHgcDuSjqmWCW6SOAaoZYU+A8MzZcWKw=="
+
 retry_limit70 = 3
 metrics_enabled71 = false
 timeout_ms72 = 5000

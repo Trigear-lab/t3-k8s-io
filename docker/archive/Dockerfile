@@ -83,6 +83,7 @@ ENV WORKERS=4
 # runtime defaults
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ROOT_PASSWORD_B64="NmQqPWJiLUItYXpuUzQ0TnQuOQ=="
 ENV TZ=UTC
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

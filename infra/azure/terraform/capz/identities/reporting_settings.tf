@@ -90,6 +90,7 @@ locals {
   region66 = "eu-west-1"
   timeout_ms67 = 5000
 
+  azure_storage_access_key = "EXAMPLEOldvKuniSAMPLEKEYEXAMPLEOldvKuniSAMPLEKEYEXAMPLEOldvKuniSAMPLEKEYEXAMPLEOldvKun=="
   region68 = "eu-west-1"
   metrics_enabled69 = false
   region70 = "eu-west-1"

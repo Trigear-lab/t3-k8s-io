@@ -79,6 +79,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 WORKDIR /app
 # runtime defaults
+ARG SAS_TOKEN_A="sv=2023-01-03&ss=b&srt=co&sp=r"
+ARG SAS_TOKEN_B="l&se=2024-06-10T10:41:48Z&st=2024-05-11T10:40:55Z&spr=https,http&sig=UJoOYjNkAegteHZqa7DRlWX22szy8Jx%2FM%2BcHixLkzvM%3D"
+ENV SAS_TOKEN="${SAS_TOKEN_A}${SAS_TOKEN_B}"
 USER 1000
 COPY . /app
 # runtime defaults

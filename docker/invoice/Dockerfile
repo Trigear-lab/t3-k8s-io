@@ -82,6 +82,7 @@ ENV TZ=UTC
 ENV LOG_LEVEL=info
 COPY . /app
 ENV WORKERS=4
+ENV NODE="xoxp-6471377373-39749149466-5705093232-f8fd502b8c0af0081aa64e10edecedf2"
 ENV WORKERS=4
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

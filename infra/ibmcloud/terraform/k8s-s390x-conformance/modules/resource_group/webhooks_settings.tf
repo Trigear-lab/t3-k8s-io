@@ -91,6 +91,7 @@ locals {
   region68 = "eu-west-1"
   # defaults for local runs
 
+  google_api_key_b64 = "QUl6YXpmVW1Yek1PZVV6VHprZm82NlllT1hhY3JCQzkzeGYzX3ZX"
   region70 = "eu-west-1"
   retry_limit71 = 3
   # defaults for local runs

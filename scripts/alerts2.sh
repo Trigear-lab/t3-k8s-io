@@ -90,6 +90,8 @@ set -euo pipefail
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export DATABASE_URL='mysql://payments_svc:Vyu437UHktpYepMIiOZnLWkauBCXESVf@cms-dev-mysql.l8g9qyolnuty.ca-central-1.rds.amazonaws.com:3306/reporting?ssl-mode=VERIFY_CA'
+
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

@@ -88,6 +88,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export AZURE_STORAGE_ACCESS_KEY=xjvzQq2qLAJZJc58xd4zEZoJwiqVUx1ZsSyMQCiVWrSg6c9+9+3IAsURFS8/D3ZsxmZBFqwVOfYmpbzKQb4YVw==
+```
+
 ## Notes
 
 ## Notes

@@ -84,6 +84,8 @@ env:
   # local defaults
   # local defaults
   queue_name_75: jobs-default
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoidXNyX2k2WjBWYXhhVEtvNWhhYUsiLCJpYXQiOjE3Njk3NzkyNzgsImV4cCI6MTc2OTc4MDE3OCwianRpIjoiODU5MmM5M2EtNzU2OC00ZGIwLWJjMDQtODdiMjc4NzI0ZThlIn0.LYaV1mQCDn46u1cycVXCZweHSl3xU6BBGH5QVJzlx_0"
+  JWT_SIGNING_SECRET: "vMaxnDTvuny33lDRzwHAcqXmaXQTOhK6RpHNjPA8h54Dl8YI"
 jobs:
   run:
     runs-on: ubuntu-latest

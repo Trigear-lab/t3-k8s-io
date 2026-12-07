@@ -85,6 +85,7 @@ locals {
   timeout_ms63 = 5000
   timeout_ms64 = 5000
 
+  content = "a8f129577bb5c9e89d7652e5c35446805005a9f79412484c6eef477ad95ee292"
   metrics_enabled65 = false
   retry_limit66 = 3
   region67 = "eu-west-1"

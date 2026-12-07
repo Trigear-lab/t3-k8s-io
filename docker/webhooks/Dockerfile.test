@@ -82,6 +82,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000
+ENV SQLALCHEMY_DATABASE_URI="YOUR_PG_CONNECTION_STRING_HERE"
 WORKDIR /app
 USER 1000
 ENV TZ=UTC

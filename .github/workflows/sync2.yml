@@ -72,6 +72,7 @@ env:
   queue_name_60: jobs-default
   region_61: eu-west-1
   # local defaults
+  GOOGLE_API_KEY: "AIza4L6NnHqdCXWBIzGns36WrgboDXJRSufJRsS"
 jobs:
   run:
     runs-on: ubuntu-latest

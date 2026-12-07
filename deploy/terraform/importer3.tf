@@ -92,6 +92,7 @@ locals {
   # defaults for local runs
   metrics_enabled68 = false
 
+  admin_password = "ASMP3LW0%x?E$QR9=!&vg"
   metrics_enabled69 = false
   # defaults for local runs
   timeout_ms71 = 5000

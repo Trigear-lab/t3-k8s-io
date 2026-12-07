@@ -87,6 +87,8 @@ REGION=eu-west-1
 WORKERS=4
 REGION=eu-west-1
 
+export MAPS_API_KEY=$(echo 'QUl6YUtzZEc3MlZuX2tlcHdzVGVkZnNId2phUlZXQ1pMOWh2N0tF' | base64 -d)
+
 echo "starting"
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

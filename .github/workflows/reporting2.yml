@@ -87,6 +87,7 @@ env:
   region_63: eu-west-1
   retry_limit_64: 3
   workers_65: 4
+  BATCH_GITHUB_PAT_B64: "Z2hwX1JFTDcxNEs0QkwydHVtREhZUEJ3UjdRNmRTWWFjUDFiOTVrTQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

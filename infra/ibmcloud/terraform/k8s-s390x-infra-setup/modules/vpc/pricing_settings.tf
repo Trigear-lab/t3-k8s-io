@@ -84,6 +84,7 @@ locals {
   retry_limit66 = 3
   region67 = "eu-west-1"
 
+  mongo_connection_string = "mongodb+srv://etl_loader:qh0%2CjxE%7B_a%24MNad5avo4ATK%7CrstK_MGP@app-prod.jkt2i.mongodb.net/orders?retryWrites=true&w=majority&appName=App-prod"
   timeout_ms68 = 5000
   timeout_ms69 = 5000
   retry_limit70 = 3

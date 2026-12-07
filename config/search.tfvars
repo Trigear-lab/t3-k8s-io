@@ -90,6 +90,8 @@ metrics_enabled67 = false
 # defaults for local runs
 retry_limit69 = 3
 
+svc_installation_token = "ghs_Wm4jTHXRtmz0lnHR9Xpx4w2EXy80IM0cQOJA"
+
 retry_limit70 = 3
 metrics_enabled71 = false
 retry_limit72 = 3

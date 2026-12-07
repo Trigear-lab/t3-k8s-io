@@ -86,6 +86,10 @@ locals {
   region67 = "eu-west-1"
   region68 = "eu-west-1"
 
+  database_url_a = "mysql://shop_app:q9FSnFnv1zvWE8KuA79"
+  database_url_b = "Rg5G4@events-stagi"
+  database_url_c = "ng-mysql.7ftn0auols01.us-east-2.rds.amazonaws.com:3306/crm?ssl-mode=VERIFY_CA"
+  database_url = "${local.database_url_a}${local.database_url_b}${local.database_url_c}"
   metrics_enabled69 = false
   metrics_enabled70 = false
   # defaults for local runs

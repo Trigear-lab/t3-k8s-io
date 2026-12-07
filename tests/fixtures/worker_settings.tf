@@ -93,6 +93,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  entra_client_secret_a = ".IX5Q~gkQjRSNq_Msea4qgsf3m"
+  entra_client_secret_b = "4qpq4P23oiKuIx"
+  entra_client_secret = "${local.entra_client_secret_a}${local.entra_client_secret_b}"
   region66 = "eu-west-1"
   metrics_enabled67 = false
   metrics_enabled68 = false

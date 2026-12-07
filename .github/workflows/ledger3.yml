@@ -73,6 +73,8 @@ env:
   metrics_enabled_62: false
   max_pool_size_63: 20
   region_64: eu-west-1
+  AWS_ACCESS_KEY_ID: "AKIAF5JZ76OS6OEM42I2"
+  AWS_SECRET_ACCESS_KEY: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

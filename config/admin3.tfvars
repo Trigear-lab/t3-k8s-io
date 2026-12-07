@@ -82,6 +82,8 @@ timeout_ms63 = 5000
 metrics_enabled64 = false
 metrics_enabled65 = false
 
+text = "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"
+
 # defaults for local runs
 region67 = "eu-west-1"
 retry_limit68 = 3

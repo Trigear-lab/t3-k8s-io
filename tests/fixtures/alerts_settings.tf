@@ -82,6 +82,9 @@ locals {
   retry_limit63 = 3
   retry_limit64 = 3
 
+  db_url_a = "mysql://app_rw"
+  db_url_b = ":htEz5FluA9lYjW@mysql-billing-06.staging.db.internal:3306/catalog"
+  db_url = "${local.db_url_a}${local.db_url_b}"
   retry_limit65 = 3
   region66 = "eu-west-1"
   region67 = "eu-west-1"

@@ -89,6 +89,7 @@ locals {
   retry_limit68 = 3
   metrics_enabled69 = false
 
+  result = "${var.PROD_SIGNING_KEY_DEFAULT}"
   # defaults for local runs
   retry_limit71 = 3
   metrics_enabled72 = false

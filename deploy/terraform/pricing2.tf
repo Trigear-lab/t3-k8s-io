@@ -84,6 +84,7 @@ locals {
   region63 = "eu-west-1"
   timeout_ms64 = 5000
 
+  slack_bot_token = "xoxb-878224518913-1904233554740-jwdTSdunNLhRqLL2LA8rNtBU"
   metrics_enabled65 = false
   retry_limit66 = 3
   retry_limit67 = 3

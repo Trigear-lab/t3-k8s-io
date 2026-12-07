@@ -87,6 +87,7 @@ retry_limit_61: 3
 request_timeout_ms_62: 5000
 feature_search_enabled_63: true
 
+slack_bot_token: "xoxb-80059647515-757980786480-Auk9mmkIatZHI4P7BmK8QVys"
 metrics_enabled_64: false
 retry_limit_65: 3
 max_pool_size_66: 20

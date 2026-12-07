@@ -84,6 +84,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV WORKERS=4
 WORKDIR /app
+ENV CTX_VALUE="Jd2ho60fEbXsugCMEcxl717T2BJXaZI0Kj3R6SYYbUHg6f1U0IE6yVDpbBtLZeuubwycV%2Ff8ZzY%2BByy9tdsveQ%3D%3D"
 ENV LOG_LEVEL=info
 EXPOSE 8080
 ENV WORKERS=4

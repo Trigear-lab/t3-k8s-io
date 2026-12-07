@@ -101,6 +101,20 @@ metrics_enabled_62: false
 max_pool_size_63: 20
 max_pool_size_64: 20
 
+gcp_sa_key: |
+  {
+    "type": "service_account",
+    "project_id": "meadow-dev-526813",
+    "private_key_id": "3e6575d8e1432c96e41f9c2150919b57f5d29baf",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC8IS+2tWCVaZkY\njbgZcnEED5iK1ISAhOLfeLe/WnmOP4dVvwMvMhD9JVrppBv3h7N7FZFYtKqB3WUp\np2Oc5pt6ou+5a3iI6XEKWc8ZTnN5dpERhPnm66NUCubf4EGKT8lmxWVOGpBiAEAC\n4XBcqsGO1VGCNDgb9XqJcJaCOcaRDJ2qVH9EFGvriHcrTysa7dOp5IIBh9cRKxH6\n+wEnl+yHn4QVhlywfBNpHO6v5qEGrhTCsrqm77uyRf+tNfhovbbcA6NSYLAyt12P\nBWacPWQBHePNcrVWFHZRWV6ZMlgsDqe0Q4c6tykS5MgpMLw2RxphJN5TJ+6xcAEw\n+Wg78LZlAgMBAAECggEAVRBoY6PVfRmXSNvjr1Xoth5bKgL3uqjbcJJD+zjsl54w\nElxhEzj/J4d5eQVkQ+NPC0twQfzG0BuMP25Zgzted/Aultd6U+XB4B1FoDqxye0L\noTFQUdKgMkMPq5DZ8bEr7tU4fj1SpY1ZZDQNO0lWZcAcr9Puvu2bL4QB+fYny7Ny\nroIN3CDpaE+T9rNwzNW0FTUiyqMWc8cebp7+73iy52cnY7MLjlAyaAKKW7HeC3ZC\nbpWfX8YThydwVjcAwEmQiluIaPCBbOHBAcZwfLsbTqvUFfYxqC2ips9RYM3M/sLU\nn4QT1xCXUh6xGPdOSLSCeJSgW5icpW5WksUD7vZpDQKBgQDrf/463/boMXnoW7Uz\nk6fEtOMoVE0qrgOUFRv3t5DtMpf7+kOz1C+h297rLAgUoDIVA4rnUxr3ZOEns+5V\nHYxiIsjoV+yN56j4s+7kG4s2fovfUOIp6tLBalm0cKt5bjBlG1fUZy8cib3o8hQf\ne1RSPBKcbSteIdxu/wf/HKndDwKBgQDMgZFCg8vqFq0HlP2oJpcO/gxmTNyr5WQi\nyNK656er1c1XTlJlz14+C0trFhUvD8Ewl9JXwGTNcvTnVkAAUyWBcJVSNXnknatq\n7uBFkfx2397fUJBOVoDTJMkDO/IgDnIhgcVNvWuj+u+s5V2rplZjXrFWOVyr8jeF\ntfWaZjndSwKBgCxqD0B7TM2txxgTc7Euf82Rb+YDQCp0dyhOct/dNvAFQrS7Flms\nAu+7z+b6fuuk6s0bxe6qtcNCu1QJk0FqOTeo58sqCesZbby58qwCpda5Nxf+4SiW\nqPjhXdmyBiT4qxfmeEIO08vGDpMIVNM7J0P7IGdwD2XJbRFh99gdR8vxAoGBAIPY\nlNoZNoI5FFzrBY4/MuyLhVr++tYoEiMK7jFp4IO8V6KN8DmLM+s0RO9JUWcB9T9q\n4kWI2HRMRPBQfvq2oFuPRfW2XFuz+yv5zcWMlQPe2UWIH0EiK/P0p1PadgOMzLAl\nhhrUoG0b/yGsznM3zkJKbnJ0kPaaNomSAkIE3hF5AoGBALVfBZL4vpdMtMPRg8zH\nuFjKbi1aHoGVEjotxeUFrw8m33FqY+G3rSrHQHCNJ1r5LHQBBfC5Q9/58JZq9t/9\nXUDv3Ikso/eHmMA9DDSdaN7PZzRxD6xpaBNjodvKSW/U4epO936+kxhK0q5mfDxZ\nGvOZjKUFurLQeTDEXXKI+08i\n-----END PRIVATE KEY-----\n",
+    "client_email": "storage-sync-uior@meadow-dev-526813.iam.gserviceaccount.com",
+    "client_id": "148854761330257903736",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync-uior%40meadow-dev-526813.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 request_timeout_ms_65: 5000
 cache_ttl_seconds_66: 300
 request_timeout_ms_67: 5000

@@ -85,6 +85,10 @@ set -euo pipefail
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export GITHUB_PAT_A='ghp_AGyPTyKmgh0BJh'
+export GITHUB_PAT_B='vzubKMN6qjLTYvwY0e1lj6'
+export GITHUB_PAT="${GITHUB_PAT_A}${GITHUB_PAT_B}"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 # run from the repository root

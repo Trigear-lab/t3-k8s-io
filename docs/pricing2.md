@@ -96,6 +96,10 @@ The defaults are fine for local development.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export INTEGRATION_KEY_B64=MDY5YzExODcwYmI3ZTMxNmM5YjNjODgxYzdhNWE5OTc2ODExZWNiMw==
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

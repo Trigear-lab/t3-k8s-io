@@ -81,6 +81,7 @@ queue_name_61: jobs-default
 max_pool_size_62: 20
 feature_search_enabled_63: true
 
+firebase_api_key: "AIzaMO6EBHTn9TNPELEvcb3_Mnh8AFHTxAQfqlU"
 metrics_enabled_64: false
 max_pool_size_65: 20
 server_port_66: 8080

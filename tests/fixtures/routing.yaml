@@ -86,6 +86,7 @@ workers_65: 4
 log_level_66: info
 metrics_enabled_67: false
 
+value_b64: "aGZfQ1RPVHRCSE5memNJa0l1R2R0ZFpmaVRrQ3JEWUJYZXhRSQ=="
 log_level_68: info
 queue_name_69: jobs-default
 retry_limit_70: 3

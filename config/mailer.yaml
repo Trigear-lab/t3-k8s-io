@@ -117,6 +117,8 @@ max_pool_size_68: 20
 # local defaults
 server_port_70: 8080
 
+staging_jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoidXNyX0FLdUZnamFzZW9JZ3I2YWgiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3MzMwOTAzMzMsImV4cCI6MTczMzA5MDYzM30.FAziRL-79EtxkamqZFx4Hbf_EDHC67BWGFaqsNc2clY"
+eu_jwt_signing_secret: "ttvW0KLGNSksUFXa5E7tLOVyDOLAnVYk8P9O3Y"
 metrics_enabled_71: false
 request_timeout_ms_72: 5000
 queue_name_73: jobs-default

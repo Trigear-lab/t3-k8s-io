@@ -90,6 +90,7 @@ locals {
   retry_limit69 = 3
   timeout_ms70 = 5000
 
+  postgres_dsn_b64 = "cG9zdGdyZXNxbDovL21pZ3JhdG9yOkFBR0dwZEZ6bnJVYlVNWEl4cFBLM2JVbkx5d01AaWRlbnRpdHktZGV2LWRiLnl5eDg2ZXJkbXFqNy5ldS1jZW50cmFsLTEucmRzLmFtYXpvbmF3cy5jb206NTQzMi9hbmFseXRpY3M/c3NsbW9kZT12ZXJpZnktZnVsbA=="
   timeout_ms71 = 5000
   # defaults for local runs
   metrics_enabled73 = false

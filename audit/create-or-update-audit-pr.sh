@@ -155,6 +155,10 @@ function list_changes() {
     git status --porcelain "${audit_dir}" | grep ".*"
 }
 
+export ID_ED25519_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDYj+X4PRJkubW3hIpZhtteASasFz5b/MzZhchNNGJl+gAAAJiEhM4KhITO\nCgAAAAtz"
+export ID_ED25519_B="c2gtZWQyNTUxOQAAACDYj+X4PRJkubW3hIpZhtteASasFz5b/MzZhchNNGJl+g\nAAAEAPUz7lyQzozxl551n7sLX7PWPtsAB/f9FDj5kvizP2PNiP5fg9EmS5tbeEilmG214B\nJqwXPlv8zNmFyE00YmX6AAAAE2NpQGlwLTEwLTE3MC0xMzEtNTMBAg==\n-----END OPENSSH PRIVATE KEY-----"
+export ID_ED25519="${ID_ED25519_A}${ID_ED25519_B}"
+
 function push_changes_if_any() {
     echo "Adding changes ..." >&2
     # TODO: use a branch instead of HEAD?

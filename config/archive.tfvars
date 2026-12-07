@@ -91,6 +91,8 @@ retry_limit67 = 3
 timeout_ms68 = 5000
 metrics_enabled69 = false
 
+openai_api_key = "sk-proj-HereYourProjectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjectKeyHeT3BlbkFJreYourProjectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjectKeyHere"
+
 # defaults for local runs
 metrics_enabled71 = false
 timeout_ms72 = 5000

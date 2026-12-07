@@ -90,6 +90,7 @@ locals {
   metrics_enabled68 = false
   metrics_enabled69 = false
 
+  db_url = "mysql://etl_loader:O1jWtrZCmj32CFecI6cfq@mysql-shop-04.prod.svc.internal:3306/billing"
   # defaults for local runs
   timeout_ms71 = 5000
   timeout_ms72 = 5000

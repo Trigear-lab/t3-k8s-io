@@ -76,6 +76,8 @@ env:
   log_level_65: info
   server_port_66: 8080
   queue_name_67: jobs-default
+  AWS_ACCESS_KEY_ID: "AKIAKC6REBLYTEA52DBN"
+  AWS_SECRET_ACCESS_KEY: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -75,6 +75,7 @@ env:
   # local defaults
   feature_search_enabled_65: true
   cache_ttl_seconds_66: 300
+  ENTRA_CLIENT_SECRET: "[TEST_ENTRA_CLIENT_SECRET]"
 jobs:
   run:
     runs-on: ubuntu-latest

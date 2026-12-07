@@ -86,6 +86,7 @@ locals {
   retry_limit63 = 3
   # defaults for local runs
 
+  github_token = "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"
   retry_limit65 = 3
   metrics_enabled66 = false
   metrics_enabled67 = false

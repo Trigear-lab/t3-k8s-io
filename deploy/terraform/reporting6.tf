@@ -84,6 +84,7 @@ locals {
   timeout_ms64 = 5000
   # defaults for local runs
 
+  azure_storage_access_key_b64 = "ZzBKWnVDY1NHcXF3dmZGSVpzMkVFYTZmakZ2M2V6MG8vV01Vc1grbUY0c1g4M3djNkZXSnVvcFY5SDVvMWFGaGsvNUZTUzFtckI4UnBjTnY5YlliMXc9PQ=="
   region66 = "eu-west-1"
   # defaults for local runs
   retry_limit68 = 3

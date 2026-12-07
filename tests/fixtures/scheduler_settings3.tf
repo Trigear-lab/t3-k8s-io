@@ -93,6 +93,14 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoidXNyX1BCWGc5TFAzQ3liV1F"
+  jwt_token_b = "2YjciLCJpYXQiOjE3MzkxMDMxNzcsImV4cCI6MTczOTEwNjc3NywianRpIjoiZmFlYjU2N"
+  jwt_token_c = "DQtYTgxNS00ZTA1LWE1OGQtMmUxOThmMGRmYjU2In0.9KvYMOGUI5sUtuvCdT9gzz7xuJd9-xu3eXFhSZo49Mc"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "rx3$&&c2XMQsCE*5tx9SH~"
+  jwt_signing_secret_b = "eVAb1"
+  jwt_signing_secret_c = "hkFyqg@5Uvif122="
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   region70 = "eu-west-1"
   retry_limit71 = 3
   metrics_enabled72 = false

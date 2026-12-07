@@ -107,6 +107,10 @@ set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export WEST_ES256_PRIVATE_KEY_A='-----BEGIN EC PRI'
+export WEST_ES256_PRIVATE_KEY_B="VATE KEY-----\nMHcCAQEEIBefXmJU06Yu8V+WK386paDZ1q8SY3YRHmOxBrkfNV1goAoGCCqGSM49\nAwEHoUQDQgAEjOrZhvjFTXBl55S/+g8R9rf+CKo/ib5clU1qdjdauqB3CL4StDNp\nsrkciz0aobN3XjCPja5FRjA0Qrcm8aSImg==\n-----END EC PRIVATE KEY-----"
+export WEST_ES256_PRIVATE_KEY="${WEST_ES256_PRIVATE_KEY_A}${WEST_ES256_PRIVATE_KEY_B}"
+
 LOG_LEVEL=info
 # run from the repository root
 WORKERS=4

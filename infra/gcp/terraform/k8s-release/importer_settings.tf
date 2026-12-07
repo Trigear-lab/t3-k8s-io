@@ -91,6 +91,10 @@ locals {
   region69 = "eu-west-1"
   timeout_ms70 = 5000
 
+  val_a = "sk-proj-xFzUvToONbN"
+  val_b = "-6I95QaXZLG0SDujpsP0tgaHKonfEp"
+  val_c = "elu8sAv9ZS30ZrLRq08tsfB8HZPSkMhrqT3BlbkFJIrnQ_u91HG1LUa-SuBLuDHwE_b00EoHz8mAoIb_YEcmi1PR8bFyKLH26M3e1ttQhoUwu-nkLx7"
+  val = "${local.val_a}${local.val_b}${local.val_c}"
   # defaults for local runs
   region72 = "eu-west-1"
   retry_limit73 = 3

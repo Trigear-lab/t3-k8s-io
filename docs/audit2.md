@@ -94,6 +94,11 @@ Restart the service after changing any value.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export CI_AWS_ACCESS_KEY_ID=AKIAHFDYQGINT5BFNMAO
+export LOCAL_AWS_SECRET_ACCESS_KEY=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
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 ## Notes

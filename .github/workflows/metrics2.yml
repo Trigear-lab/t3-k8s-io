@@ -109,6 +109,7 @@ env:
   region_66: eu-west-1
   max_pool_size_67: 20
   metrics_enabled_68: false
+  API_KEY: "7d4425e4d7a057e6c4b341494de92acf0a747c79"
 jobs:
   run:
     runs-on: ubuntu-latest

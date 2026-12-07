@@ -79,6 +79,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 EXPOSE 8080
 # runtime defaults
+ENV CELERY_BROKER_URL="rediss://:Q3m%28L.o%2F%28%25%21faX5P3@redis-celery-02.prod.infra.internal:6379"
 # runtime defaults
 ENV WORKERS=4
 WORKDIR /app

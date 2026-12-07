@@ -696,6 +696,8 @@ EOF
     fi
 }
 
+export ITEM='^GlQ_J+HRDs&Stt'
+
 function main() {
     local projects=("$@")
     echo "Ensuring dependencies"

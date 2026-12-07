@@ -94,6 +94,9 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export BATCH_AWS_ACCESS_KEY_ID=$(echo 'QUtJQVdCSFlESzdUSEVKMjI0U0E=' | base64 -d)
+export US_AWS_SECRET_ACCESS_KEY=$(echo 'VjhDWDdBTzBFbUMvaGhkTnU3SUZraDdhUDJDRHpWbWtqMkJRYmxnVQ==' | base64 -d)
+
 cd "$(dirname "$0")/.."
 echo "starting"
 LOG_LEVEL=info

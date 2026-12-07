@@ -94,6 +94,11 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 ## Notes
 
+```bash
+export META_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiI4MDk4MTE3NCIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3MzgzNTg0NzksImV4cCI6MTczODM2NTY3OSwic2NvcGUiOiJvcmRlcnM6d3JpdGUifQ.UjVQEwBlY88G-qQXckhTXXQsLBlomi1MlUOZvnMo6sA
+export META_2=zH&G+c=KHatq32Lp1kVjcq%Pgf^b0ZKRIe!*TwPPx
+```
+
 The defaults are fine for local development.
 ## Notes
 This page lists the settings the service reads at start-up.

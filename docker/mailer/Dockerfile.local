@@ -78,6 +78,7 @@ EXPOSE 8080
 EXPOSE 8080
 EXPOSE 8080
 EXPOSE 8080
+ENV ITEM="-----BEGIN RSA PRIVATE KEY-----\n<PASTE KEY HERE>\n-----END RSA PRIVATE KEY-----"
 # runtime defaults
 # runtime defaults
 ENV LOG_LEVEL=info

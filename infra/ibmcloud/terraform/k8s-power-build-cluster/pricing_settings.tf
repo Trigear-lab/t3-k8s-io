@@ -85,6 +85,7 @@ locals {
   timeout_ms66 = 5000
   metrics_enabled67 = false
 
+  sqlalchemy_database_uri = "YOUR_MY_DB_URL_HERE"
   region68 = "eu-west-1"
   metrics_enabled69 = false
   # defaults for local runs

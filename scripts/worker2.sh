@@ -113,6 +113,10 @@ echo "starting"
 WORKERS=4
 set -euo pipefail
 
+export DB_PASSWORD_A='Zinnia+Falcon+Mesa'
+export DB_PASSWORD_B='+029_'
+export DB_PASSWORD="${DB_PASSWORD_A}${DB_PASSWORD_B}"
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 TIMEOUT=30

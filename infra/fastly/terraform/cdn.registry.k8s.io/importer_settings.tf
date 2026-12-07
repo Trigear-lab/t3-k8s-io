@@ -84,6 +84,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  oauth_token = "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"
   # defaults for local runs
   region70 = "eu-west-1"
   # defaults for local runs

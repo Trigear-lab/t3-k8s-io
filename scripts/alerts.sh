@@ -111,6 +111,8 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export SQL_CONNECTION_STRING='Server=tcp:catalog-dev-sql-42yu.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=dbo_app;Password=6cBIoVDL%p:T[ru2S;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 REGION=eu-west-1
 echo "starting"
 cd "$(dirname "$0")/.."

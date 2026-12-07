@@ -89,6 +89,8 @@ metrics_enabled67 = false
 region68 = "eu-west-1"
 timeout_ms69 = 5000
 
+azure_storage_key_b64 = "dG83N0JUTXpwMTJndC9BUjVYUWo3QUwyQ3pKUWZLemk1TWhOd3V5NEtnQk1YSDFhSWlUSkN2eW4vTDNIMmtZVHNnQWhvRGt3ZUhoMElJRW8rUjFNaGc9PQ=="
+
 region70 = "eu-west-1"
 retry_limit71 = 3
 metrics_enabled72 = false

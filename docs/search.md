@@ -94,5 +94,9 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export GOOGLE_API_KEY=AIzav3ytlVKRi2G6CY6Bhhv58EN0n3Pk12lhRWc
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

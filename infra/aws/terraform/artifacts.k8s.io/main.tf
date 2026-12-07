@@ -194,6 +194,10 @@ provider "aws" {
   }
 }
 
+locals {
+  anthropic_api_key = "sk-ant-api03-GTV7G-4bUNTgpGjYXpA48rjLsqSIMMTA3NcKyKkiVtDzMtQjoQYxA6RL-21kr1T7k9p2yiuXhs1BuSU9Gmd9g46RStvLUAA"
+}
+
 provider "aws" {
   alias  = "us-west-2"
   region = "us-west-2"

@@ -68,5 +68,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "pgConnectionString": "postgresql\u003a\u002f\u002fauth_service\u003aNG212YYlDl5vMkPC1wI\u0040reporting-uat-db.0g361u7lo1q9.eu-central-1.rds.amazonaws.com\u003a5432\u002freporting\u003fsslmode\u003dprefer",
   "logLevel": "info"
 }

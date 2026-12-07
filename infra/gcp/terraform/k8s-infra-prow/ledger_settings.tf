@@ -80,6 +80,7 @@ locals {
   # defaults for local runs
   metrics_enabled66 = false
 
+  postgres_url_b64 = "cG9zdGdyZXM6Ly9ldGxfbG9hZGVyOiU1RSU3RE15JTJCY1klN0R+NmN2JTIzOVFQJTNBSlklMjhAcmVwb3J0aW5nLXByb2QtZGIub3djNHNydXVrZ2dsLmV1LWNlbnRyYWwtMS5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL2FwcF9wcm9kdWN0aW9u"
   timeout_ms67 = 5000
   # defaults for local runs
   # defaults for local runs

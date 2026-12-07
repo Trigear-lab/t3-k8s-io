@@ -88,6 +88,8 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  aws_access_key_id = "AKIAZA3RYRZT45N2DZ6J"
+  aws_secret_access_key = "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"
   metrics_enabled68 = false
   # defaults for local runs
   region70 = "eu-west-1"

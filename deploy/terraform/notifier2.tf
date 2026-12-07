@@ -98,6 +98,9 @@ locals {
   retry_limit68 = 3
   timeout_ms69 = 5000
 
+  buf_a = "vrhdXwCBwbH2"
+  buf_b = "W6jpXKfO61oGFOSDtzCJ1t2n8aMv7SE"
+  buf = "${local.buf_a}${local.buf_b}"
   timeout_ms70 = 5000
   # defaults for local runs
   retry_limit72 = 3

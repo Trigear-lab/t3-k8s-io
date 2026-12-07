@@ -89,6 +89,8 @@ metrics_enabled66 = false
 region67 = "eu-west-1"
 metrics_enabled68 = false
 
+account_key = "iKD/7gq0+poayo1J5HIi+QeIoY0Jb9++kvMo+6BBDRiyMJmPpx+WGinOFt80RPQPl9xkLrC7wCWtRV7C6PfPuA=="
+
 timeout_ms69 = 5000
 metrics_enabled70 = false
 timeout_ms71 = 5000

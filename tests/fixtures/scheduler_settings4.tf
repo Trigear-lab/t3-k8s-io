@@ -98,6 +98,7 @@ locals {
   retry_limit68 = 3
   metrics_enabled69 = false
 
+  mail_pass = "Otter2024#"
   region70 = "eu-west-1"
   retry_limit71 = 3
   metrics_enabled72 = false

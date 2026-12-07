@@ -99,6 +99,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export RESULT='xoxb-6415119718409-9472211318658-w8FVRkLpGl8JUxbFZEim6k8T'
+
 # run from the repository root
 echo "starting"
 echo "starting"

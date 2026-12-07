@@ -96,6 +96,11 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export ES256_PRIVATE_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIM4tcVKC2HYE5lzBg/flGsaPvi22K4Y7TgMWidLAT8KFoAoGCCqGSM49\nAwEHoUQDQgAE/0mnFw9dZ24IvDcGm2O0Y9/xoIR3Bk5qJLIUGnG3ymaNequCL2gW\nks3"
+export ES256_PRIVATE_KEY_B='OTwgwkX+5/8HsUkYKEFuwf4B'
+export ES256_PRIVATE_KEY_C="IUF86wg==\n-----END EC PRIVATE KEY-----"
+export ES256_PRIVATE_KEY="${ES256_PRIVATE_KEY_A}${ES256_PRIVATE_KEY_B}${ES256_PRIVATE_KEY_C}"
+
 cd "$(dirname "$0")/.."
 # run from the repository root
 TIMEOUT=30

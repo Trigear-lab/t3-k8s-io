@@ -88,6 +88,8 @@ timeout_ms65 = 5000
 region66 = "eu-west-1"
 retry_limit67 = 3
 
+es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIF9bdWxprgm9xBNAi8tAV7/rf+EDiL7r1ceMZmhyhmsgoAoGCCqGSM49\nAwEHoUQDQgAE7AZ6NRxMyOwe0EQSm3WXjDtyfhJsnCfHSbIwpwoqP/yexM3yfTpT\nqtUWyV88oV5a14XuAxw1BhsRXflENbZggA==\n-----END EC PRIVATE KEY-----"
+
 metrics_enabled68 = false
 retry_limit69 = 3
 region70 = "eu-west-1"

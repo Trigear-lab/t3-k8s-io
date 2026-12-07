@@ -83,6 +83,7 @@ locals {
   retry_limit64 = 3
   retry_limit65 = 3
 
+  postgres_url = "postgres://user:SAMPLE_PASSWORD6666@localhost:5432/example_db"
   retry_limit66 = 3
   # defaults for local runs
   region68 = "eu-west-1"

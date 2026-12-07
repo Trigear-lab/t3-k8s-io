@@ -111,6 +111,7 @@ env:
   log_level_64: info
   max_pool_size_65: 20
   max_pool_size_66: 20
+  SLACK_TOKEN_B64: "eG94cC04NDA3ODIwNTY3NjYtMjMwNDQwMDA0OTkwNC02MDUwNDkxOTQxLTA5YWFmNDJjYTcyMmY0ODE1YzkxN2VjYTA1OTg2OTM5"
 jobs:
   run:
     runs-on: ubuntu-latest

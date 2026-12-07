@@ -91,6 +91,7 @@ locals {
   region67 = "eu-west-1"
   timeout_ms68 = 5000
 
+  azure_sql_connectionstring = "Server=tcp:orders-uat-sql-zhgtapw.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=api_user;Password=s(pSO?6@-Bz3%_0u8dMeBo7Owu+55t10;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   # defaults for local runs
   retry_limit70 = 3
   timeout_ms71 = 5000

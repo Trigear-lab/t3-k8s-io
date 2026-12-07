@@ -71,5 +71,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "euStorageConnectionString": "DefaultEndpointsProtocol=https;AccountName=saprismdiagtest74382;AccountKey=uBIj9M4mzeo3MFFpUoQm/pSApKGBxSmwSnbhbU6gy86DVX1/z5qN61lZwT6ZcKgtCACFg7REWmPgA1vR8+SgKg==;EndpointSuffix=core.windows.net",
   "logLevel": "info"
 }

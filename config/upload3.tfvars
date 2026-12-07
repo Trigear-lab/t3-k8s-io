@@ -92,6 +92,8 @@ timeout_ms70 = 5000
 region71 = "eu-west-1"
 metrics_enabled72 = false
 
+installation_token = "ghs_JRMkkHft029p5ta8LM8e9yrG2N2itL2THCkj"
+
 # defaults for local runs
 # defaults for local runs
 # defaults for local runs

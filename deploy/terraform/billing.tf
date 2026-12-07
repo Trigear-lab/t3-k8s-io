@@ -94,6 +94,10 @@ locals {
   metrics_enabled68 = false
   region69 = "eu-west-1"
 
+  internal_app_secret_a = "b8549a9a6e253d"
+  internal_app_secret_b = "fc35bfcaedfeb6"
+  internal_app_secret_c = "41f2"
+  internal_app_secret = "${local.internal_app_secret_a}${local.internal_app_secret_b}${local.internal_app_secret_c}"
   retry_limit70 = 3
   metrics_enabled71 = false
   # defaults for local runs

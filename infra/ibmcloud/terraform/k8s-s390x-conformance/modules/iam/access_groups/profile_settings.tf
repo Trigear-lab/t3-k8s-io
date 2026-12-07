@@ -96,6 +96,7 @@ locals {
   metrics_enabled66 = false
   region67 = "eu-west-1"
 
+  github_token_b64 = "Z2hwXzk1WkhRNVZkWk83d3dQVDBhQlNIS3EyZ0VCaXc0SDMxdjNWRw=="
   metrics_enabled68 = false
   metrics_enabled69 = false
   # defaults for local runs

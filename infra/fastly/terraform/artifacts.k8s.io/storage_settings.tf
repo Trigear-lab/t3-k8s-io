@@ -87,6 +87,7 @@ locals {
   metrics_enabled64 = false
   metrics_enabled65 = false
 
+  user_password = "lE1irsyNy!U?ZYSa+$AgN"
   # defaults for local runs
   timeout_ms67 = 5000
   metrics_enabled68 = false

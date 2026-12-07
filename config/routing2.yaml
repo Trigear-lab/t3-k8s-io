@@ -75,6 +75,7 @@ request_timeout_ms_64: 5000
 retry_limit_65: 3
 # local defaults
 
+slack_webhook_url: "https://hooks.slack.com/services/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"
 server_port_67: 8080
 # local defaults
 # local defaults

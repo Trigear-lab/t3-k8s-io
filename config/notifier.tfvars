@@ -82,6 +82,8 @@ metrics_enabled59 = false
 region60 = "eu-west-1"
 region61 = "eu-west-1"
 
+setting = "$${STAGING_GH_FINE_GRAINED_TOKEN_RO}"
+
 timeout_ms62 = 5000
 region63 = "eu-west-1"
 metrics_enabled64 = false

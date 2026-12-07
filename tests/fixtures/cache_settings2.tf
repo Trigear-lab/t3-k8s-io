@@ -84,6 +84,8 @@ locals {
   retry_limit66 = 3
   # defaults for local runs
 
+  cfg_a_1_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VhV1JsYm5ScGRIa3VhVzUwWlhKdVlXd2lMQ0p6ZFdJaU9pSjFjM0pmTjFWSGFHVnFia0ZhUlZkaE9VdFVjeUlzSW1GMVpDSTZJbUpwYkd4cGJtY3RjMlZ5ZG1salpTSXNJbWxoZENJNk1UYzFORGMyTlRZMU1pd2laWGh3SWpveE56VTNNelUzTmpVeWZRLkEtSFZFMWRYeDk5bUU2QVAyMUFNQ0REekduY3hpbWVqa09DT2hqc3ZEaDQ="
+  cfg_a_2_b64 = "dGhDNmNuY1l0YUZWRjB5UkdMWWRjUlFHOHBVRW5sTlh0TzBGNlJOdFVSNw=="
   retry_limit68 = 3
   region69 = "eu-west-1"
   retry_limit70 = 3

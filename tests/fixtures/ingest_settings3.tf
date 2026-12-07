@@ -90,6 +90,7 @@ locals {
   metrics_enabled66 = false
   region67 = "eu-west-1"
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stirisbackupstg12;AccountKey=LUZx1fu1u/CiNxDxpCeyRLiK/BGoxU6xiLfrc8SQWXBvTOuVIUsqVu2lbtm9Nl1MWtX0XmvsnWnaL7P18Orefw==;EndpointSuffix=core.windows.net"
   region68 = "eu-west-1"
   retry_limit69 = 3
   region70 = "eu-west-1"

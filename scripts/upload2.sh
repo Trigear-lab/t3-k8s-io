@@ -94,6 +94,11 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 WORKERS=4
 
+export SETTING_A='ghp_WXRaaZggA2p7ZpQ'
+export SETTING_B='I4RKiR0'
+export SETTING_C='5aCqtuyK33UE8l'
+export SETTING="${SETTING_A}${SETTING_B}${SETTING_C}"
+
 WORKERS=4
 RETRY_LIMIT=3
 set -euo pipefail

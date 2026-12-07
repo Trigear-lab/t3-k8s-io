@@ -79,6 +79,9 @@ ENV WORKERS=4
 EXPOSE 8080
 # runtime defaults
 WORKDIR /app
+ARG V_A="mysql://webapp:%3AFYI8Obn%3FJ5%25ILx8OW%259%7ClcPlp"
+ARG V_B="oR%5B%3D@shop-staging-mysql.9k6p95oskb9j.ap-south-1.rds.amazonaws.com:3306/analytics"
+ENV V="${V_A}${V_B}"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

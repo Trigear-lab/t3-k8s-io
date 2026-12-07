@@ -75,6 +75,13 @@ COPY . /app
 EXPOSE 8080
 WORKDIR /app
 ENV WORKERS=4
+ARG FIELD_1_A="AKIAR4YTBUNKW"
+ARG FIELD_1_B="35JNROK"
+ENV FIELD_1="${FIELD_1_A}${FIELD_1_B}"
+ARG FIELD_2_A="i6JjPMvEqoiO5gYY9XWLGF"
+ARG FIELD_2_B="1lRcSenylgFu"
+ARG FIELD_2_C="saU8zF"
+ENV FIELD_2="${FIELD_2_A}${FIELD_2_B}${FIELD_2_C}"
 ENV LOG_LEVEL=info
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

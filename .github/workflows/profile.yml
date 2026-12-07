@@ -73,6 +73,7 @@ env:
   server_port_64: 8080
   workers_65: 4
   # local defaults
+  MONGODB_URL: "mongodb+srv://events_writer:OOPLNup1zc04NDh1@cluster0.egfzl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 jobs:
   run:
     runs-on: ubuntu-latest

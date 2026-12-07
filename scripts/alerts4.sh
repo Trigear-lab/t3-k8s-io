@@ -86,6 +86,8 @@ cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 TIMEOUT=30
 
+export JWT_SECRET="${BEARER_TOKEN_2}"
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

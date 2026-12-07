@@ -72,6 +72,7 @@ max_pool_size_60: 20
 retry_limit_61: 3
 feature_search_enabled_62: true
 
+item: "sk-ant-api03-SidJPuT_bRjGIAXi86xH6d3O8mqFSKyjFYzt5p_0VSx_eEcpF5XLcSKNDMBJN3xuuO05KlkWcQY1R6oHSNjUFdkvMn_mjAA"
 region_63: eu-west-1
 queue_name_64: jobs-default
 cache_ttl_seconds_65: 300

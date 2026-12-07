@@ -91,6 +91,7 @@ locals {
   # defaults for local runs
   timeout_ms74 = 5000
 
+  slot_b64 = "QUl6YURzUDV3RGNQS2M3MmJmcFlJaE01WWNmeU15MmNROF9iaFdQ"
   timeout_ms75 = 5000
   retry_limit76 = 3
   # defaults for local runs

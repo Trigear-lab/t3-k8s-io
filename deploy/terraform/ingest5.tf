@@ -92,6 +92,8 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjR3hoZEdadmNtMDZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSTJORFUwTkRNMElpd2lhV0YwSWpveE56SXhPVGd3TURJeUxDSmxlSEFpT2pFM01qSXdNRGc0TWpKOS44TGRTakpyOTZRNEVqcDJQVENBU05saWtOdWZjQkl2WGU2LTY4T3hlS0c4"
+  jwt_signing_secret_b64 = "NGdTRXMuMTB3UEtAJCYhWiN2T00xSXdHJCE1Jk9PWXdAYVMkemUjdERGYyVqU2RHJDJuQndnNkU="
   timeout_ms73 = 5000
   # defaults for local runs
   retry_limit75 = 3

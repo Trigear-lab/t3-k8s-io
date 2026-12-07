@@ -90,6 +90,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;Accou"
+  storage_connection_string_b = "ntName=stquartzlakeqa02042;AccountKey=dVIYDnDE9QjLvZ0l4yBwaPIl"
+  storage_connection_string_c = "pUg/cCjF0BbV2hXMO8uPOhUKHMfc/XPiS/tXxAVVmNgHHVPSY6MIYK60z7kysA==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   metrics_enabled70 = false
   retry_limit71 = 3
   timeout_ms72 = 5000

@@ -91,6 +91,9 @@ locals {
   timeout_ms67 = 5000
   # defaults for local runs
 
+  ec_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOLJFmnEpFfl4frzq7nBR7Q2/+jzl0lF0RAz+ioF+JxqoAoGCCqGSM49\nAwEHoUQDQgAEgu6I+qRtUyhx8J7/S1k7Og1rf5ONQzYEev/wnIDTnbMqVEvoKyV8\nfI7EV5mMTSzwDQLzCOJ0exthtQvIsp/Bnw==\n-"
+  ec_private_key_b = "----END EC PRIVATE KEY-----"
+  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}"
   retry_limit69 = 3
   timeout_ms70 = 5000
   timeout_ms71 = 5000

@@ -89,6 +89,7 @@ locals {
   region71 = "eu-west-1"
   metrics_enabled72 = false
 
+  installation_token = "ghs_N9nCBQryyq2usTpAuUDiK8xwuVHyX73taqef"
   timeout_ms73 = 5000
   metrics_enabled74 = false
   metrics_enabled75 = false

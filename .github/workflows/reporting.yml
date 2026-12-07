@@ -80,6 +80,7 @@ env:
   server_port_68: 8080
   # local defaults
   cache_ttl_seconds_70: 300
+  ARG0: "canyon.falcon.fjord91"
 jobs:
   run:
     runs-on: ubuntu-latest

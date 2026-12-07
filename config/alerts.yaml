@@ -75,6 +75,7 @@ cache_ttl_seconds_60: 300
 region_61: eu-west-1
 metrics_enabled_62: false
 
+slack_oauth_token_b64: "eG94cC00ODQ2MTI3NzAxMDEtMzYwOTU0MDc3ODA2LTU5MzcxNzUzMzA1OS00MzVjYjljMjlmYzA0YTAwYWFkY2VjYzZlZjFiMWNhOA=="
 cache_ttl_seconds_63: 300
 cache_ttl_seconds_64: 300
 region_65: eu-west-1

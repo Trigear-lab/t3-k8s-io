@@ -95,6 +95,7 @@ locals {
   retry_limit69 = 3
   # defaults for local runs
 
+  client_secret = "8118Q~oQTU9xn8pDvRFK.aKvS7WgvyZYi26BBAbe"
   retry_limit71 = 3
   timeout_ms72 = 5000
   timeout_ms73 = 5000

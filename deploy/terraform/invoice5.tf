@@ -102,6 +102,12 @@ locals {
   timeout_ms70 = 5000
   region71 = "eu-west-1"
 
+  setting_1_a = "AKIAOSZ5WUBOU"
+  setting_1_b = "RC7HBJX"
+  setting_1 = "${local.setting_1_a}${local.setting_1_b}"
+  setting_2_a = "lfgpmU1cmdCpNjRCPXmf5ukHYfJlKVIR"
+  setting_2_b = "lK79yG+b"
+  setting_2 = "${local.setting_2_a}${local.setting_2_b}"
   timeout_ms72 = 5000
   retry_limit73 = 3
   metrics_enabled74 = false

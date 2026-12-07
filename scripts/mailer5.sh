@@ -102,6 +102,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 
+export BACKUP_FIELD='DefaultEndpointsProtocol=https;AccountName=examplestorage198;AccountKey=EXAMPLEiBsABCMtSAMPLEKEYEXAMPLEiBsABCMtSAMPLEKEYEXAMPLEiBsABCMtSAMPLEKEYEXAMPLEiBsABCM==;EndpointSuffix=core.windows.net'
+
 LOG_LEVEL=info
 set -euo pipefail
 REGION=eu-west-1

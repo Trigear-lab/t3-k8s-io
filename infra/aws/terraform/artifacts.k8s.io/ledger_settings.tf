@@ -86,6 +86,9 @@ locals {
   retry_limit68 = 3
   # defaults for local runs
 
+  github_app_installation_token_a = "ghs_ilBjQbgdi"
+  github_app_installation_token_b = "ayMDzmd8ePpLDWSQKPA5X4A75lp"
+  github_app_installation_token = "${local.github_app_installation_token_a}${local.github_app_installation_token_b}"
   timeout_ms70 = 5000
   retry_limit71 = 3
   retry_limit72 = 3

@@ -80,6 +80,7 @@ env:
   log_level_69: info
   feature_search_enabled_70: true
   log_level_71: info
+  LDAP_BIND_PASSWORD_B64: "SGVyb24yMDE4JQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

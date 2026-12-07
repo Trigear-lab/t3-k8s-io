@@ -92,6 +92,8 @@ WORKERS=4
 LOG_LEVEL=info
 set -euo pipefail
 
+export HF_TOKEN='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'
+
 set -euo pipefail
 WORKERS=4
 RETRY_LIMIT=3

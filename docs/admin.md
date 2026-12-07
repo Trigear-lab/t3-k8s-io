@@ -130,5 +130,9 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 Restart the service after changing any value.
 
+```bash
+export ACCOUNT_KEY=k7jIPZwEzjCwsOXlAJTPf0116INcary7HN+GtTd/v7ThRFJnJHAwDFCyeg1ZeFHR0YsSGM0qncTL7y4+4axpFw==
+```
+
 Restart the service after changing any value.
 The defaults are fine for local development.

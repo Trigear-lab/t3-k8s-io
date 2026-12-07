@@ -89,6 +89,7 @@ locals {
   region68 = "eu-west-1"
   timeout_ms69 = 5000
 
+  raw = "x8aFSydCc7FsHwJYIcOLxKn2L840zloqgyIADOUgH_E"
   metrics_enabled70 = false
   timeout_ms71 = 5000
   timeout_ms72 = 5000

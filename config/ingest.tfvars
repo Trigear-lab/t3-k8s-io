@@ -93,6 +93,8 @@ region66 = "eu-west-1"
 timeout_ms68 = 5000
 # defaults for local runs
 
+arg0 = "DefaultEndpointsProtocol=https;AccountName=stonyxlakedev8442;AccountKey=MJOAtQs5XUoNXm88faPWGG4KAFEaCovBKv2K+RvwPK04OfWNLURd7z8ciR/FSDrt/HumrpI4hdU7/aj8cwWc+w==;EndpointSuffix=core.windows.net"
+
 region70 = "eu-west-1"
 timeout_ms71 = 5000
 metrics_enabled72 = false

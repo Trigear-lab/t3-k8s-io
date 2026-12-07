@@ -106,6 +106,8 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export SLACK_INCOMING_WEBHOOK='https://hooks.slack.com/services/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2hsu'
+
 set -euo pipefail
 LOG_LEVEL=info
 REGION=eu-west-1

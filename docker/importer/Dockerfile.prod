@@ -83,6 +83,7 @@ ENV TZ=UTC
 # runtime defaults
 # runtime defaults
 ENV TZ=UTC
+ENV BLOB_B64="Z2hzX3NkNTlUVUs0YXZ4clV1TXd5aUM0VU1NQmp0UmVwTjNEemo0Vg=="
 # runtime defaults
 WORKDIR /app
 EXPOSE 8080

@@ -74,6 +74,7 @@ USER 1000
 ENV TZ=UTC
 ENV WORKERS=4
 EXPOSE 8080
+ENV REDIS_CONNECTION="rediss://:AP68ap5et9euZdoz9MmFNj6yq7kET3uY@redis-sessions-03.dev.svc.internal:6379/14"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV LOG_LEVEL=info

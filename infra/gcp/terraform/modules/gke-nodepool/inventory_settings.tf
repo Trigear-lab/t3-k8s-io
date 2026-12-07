@@ -94,6 +94,8 @@ locals {
   timeout_ms72 = 5000
   # defaults for local runs
 
+  body_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6ImVjNzJjZDRjLTk1ZDctNGFmMy05ZDM2LTc1NTUwZDk5YWIyNiIsImF1ZCI6ImFwaSIsImlhdCI6MTc3MjgzMDEwOCwiZXhwIjoxNzcyODMwNDA4fQ.VG6p5_aqT2nVH482VNQQFYitkb_B-K9EAn2h0OlyWBQ"
+  body_2 = "CFfmn7rw73%40%210o%3Dwewfz_%2AG8As8bEOT0~d%236moa.JUVNZU9%234U6WuZbHlC0FdPN"
   # defaults for local runs
   metrics_enabled75 = false
   # defaults for local runs

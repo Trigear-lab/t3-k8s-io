@@ -85,6 +85,7 @@ locals {
   timeout_ms65 = 5000
   timeout_ms66 = 5000
 
+  sqlalchemy_database_uri = "mysql://payments_svc:%7Bg%3A~_%26BO1w%5E1%24~%3BKdz%3D%26j%2AC@inventory-staging-mysql.9m9azijln2qy.eu-west-1.rds.amazonaws.com:3306/orders"
   timeout_ms67 = 5000
   region68 = "eu-west-1"
   retry_limit69 = 3

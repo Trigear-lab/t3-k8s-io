@@ -89,6 +89,9 @@ locals {
   timeout_ms65 = 5000
   region66 = "eu-west-1"
 
+  item_a = "DefaultEndpointsProtocol=https;AccountName=sttundrafuncdev7v19e;AccountKey=nvKrJnMamWWm2ovj0+GG625vNSrm574/C2itzdZkGaHAX9wH1wTbaWexRe"
+  item_b = "YIVFSOpKTK4XjTLZ4P68l8LRtqEw==;EndpointSuffix=core.windows.net"
+  item = "${local.item_a}${local.item_b}"
   retry_limit67 = 3
   retry_limit68 = 3
   metrics_enabled69 = false

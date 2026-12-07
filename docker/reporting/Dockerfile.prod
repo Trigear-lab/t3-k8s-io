@@ -82,6 +82,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4
 # runtime defaults
+ENV PROD_AWS_ACCESS_KEY_ID="AKIA6OHWT4WJ56WXBP6Q"
+ENV DEV_AWS_SECRET_ACCESS_KEY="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"
 EXPOSE 8080
 ENV TZ=UTC
 ENV WORKERS=4

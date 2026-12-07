@@ -105,6 +105,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export AZURE_SAS=sv=2025-05-05&ss=b&srt=co&sp=r&se=2027-07-31T06:42:57Z&st=2026-07-31T06:42:30Z&spr=https&sig=cHHF1fHIHB8ghrwLSsTjKrBUBj0KOMQoBtyykDB87ek%3D
+```
+
 
 The defaults are fine for local development.
 ## Notes

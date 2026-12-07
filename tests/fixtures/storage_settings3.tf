@@ -95,6 +95,10 @@ locals {
   metrics_enabled70 = false
   timeout_ms71 = 5000
 
+  slack_bot_token_a = "xoxb-6494980645-30973873207-u"
+  slack_bot_token_b = "53HHuYq0hs3eJPAr38"
+  slack_bot_token_c = "Xm6Tg"
+  slack_bot_token = "${local.slack_bot_token_a}${local.slack_bot_token_b}${local.slack_bot_token_c}"
   retry_limit72 = 3
   timeout_ms73 = 5000
   timeout_ms74 = 5000

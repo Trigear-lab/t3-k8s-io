@@ -85,6 +85,7 @@ locals {
   # defaults for local runs
   timeout_ms70 = 5000
 
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=stgarnetapptest75719;AccountKey=dSnBT4r53HToBgYCU/cAnvLvE67Ee6Y89hnZBHPlDP67gsmGrkBldDVHNMA2cBGNmhB5FYLmkNJu02akGCJOWA==;EndpointSuffix=core.windows.net"
   timeout_ms71 = 5000
   region72 = "eu-west-1"
   # defaults for local runs

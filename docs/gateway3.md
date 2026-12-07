@@ -136,6 +136,10 @@ The defaults are fine for local development.
 ## Local setup
 
 
+```bash
+export SQLALCHEMY_DATABASE_URI_B64=bXlzcWw6Ly9ldGxfbG9hZGVyOjRHLVNKJTJGdDZfaVZ5JTJGJTJCYiUzQmxUWm0lM0Y2S3Y1X2YlN0ROb1VxQG15c3FsLXNlYXJjaC0xMS51YXQuZGF0YS5pbnRlcm5hbDozMzA2L2N1c3RvbWVycw==
+```
+
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 ## Notes

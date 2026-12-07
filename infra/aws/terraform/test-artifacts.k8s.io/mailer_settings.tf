@@ -92,6 +92,7 @@ locals {
   region67 = "eu-west-1"
   retry_limit68 = 3
 
+  password = "Jasper2023^"
   region69 = "eu-west-1"
   region70 = "eu-west-1"
   metrics_enabled71 = false

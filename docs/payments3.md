@@ -97,6 +97,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export SAS_TOKEN=sv=2021-12-02&ss=bf&srt=o&sp=rwl&se=2022-05-14T10:17:51Z&st=2022-05-07T10:16:52Z&spr=https&sig=cwQOlO1jd7%2Fx2weYh9SRwJcGJhvIJ5psHhiz7CtggYY%3D
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Restart the service after changing any value.

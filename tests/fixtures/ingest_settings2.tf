@@ -89,6 +89,7 @@ locals {
   metrics_enabled66 = false
   timeout_ms67 = 5000
 
+  azure_storage_access_key = "EG0OxSQXmRtxiMAneh35oav0uq3kJV5Sj6AaQy/3bqPRSek8J53D0yBM29jy/FuRUt+hv102WLFsvdd1RjSqVg=="
   metrics_enabled68 = false
   metrics_enabled69 = false
   retry_limit70 = 3

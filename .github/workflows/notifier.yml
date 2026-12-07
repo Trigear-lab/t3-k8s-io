@@ -75,6 +75,7 @@ env:
   # local defaults
   feature_search_enabled_66: true
   workers_67: 4
+  RAW: "Walnut+Kestrel+Otter+0674!"
 jobs:
   run:
     runs-on: ubuntu-latest

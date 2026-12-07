@@ -98,6 +98,7 @@ locals {
   # defaults for local runs
   retry_limit68 = 3
 
+  db_pwd = "Heron.Zinnia.Spruce.Glacier55="
   retry_limit69 = 3
   metrics_enabled70 = false
   retry_limit71 = 3

@@ -102,6 +102,10 @@ The defaults are fine for local development.
 
 ## Local setup
 
+```bash
+export CLIENT_SECRET=Qnq7bWFqzorSNSRrs5Fxm0XtJD9Hgk3oqbzAnHsXrSc
+```
+
 ## Local setup
 Restart the service after changing any value.
 The defaults are fine for local development.

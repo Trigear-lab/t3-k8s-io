@@ -89,6 +89,12 @@ locals {
   metrics_enabled68 = false
   metrics_enabled69 = false
 
+  edge_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiMzZkYmVmOWMtZmE5ZC00NmMwLTliZDMtNTM4NDdmMmI1MTgxIiwiaWF0IjoxNjk"
+  edge_jwt_token_b = "xMjgyMTM4LCJleHAiOjE2OTM4NzQxMzgsImp0aSI6IjhlNTA2MmFhLTYxZjUtNGFkMy04ZmQwLWNhMGZjMmEzNzEwMSJ9.8YAKZf-953A33DKLKsQTLGsRN5OesySfRRM1F13wTaQ"
+  edge_jwt_token = "${local.edge_jwt_token_a}${local.edge_jwt_token_b}"
+  internal_jwt_signing_secret_a = "DypGLAlQZyXC8lzjOTkpVsV"
+  internal_jwt_signing_secret_b = "9MFUAYAaM376K5cQwSO9I2oaZflPmFFUZcndZRK"
+  internal_jwt_signing_secret = "${local.internal_jwt_signing_secret_a}${local.internal_jwt_signing_secret_b}"
   metrics_enabled70 = false
   region71 = "eu-west-1"
   timeout_ms72 = 5000

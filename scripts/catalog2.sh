@@ -122,6 +122,8 @@ RETRY_LIMIT=3
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export DB_PASSWORD='anchor.glacier.river.09%25'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 echo "starting"

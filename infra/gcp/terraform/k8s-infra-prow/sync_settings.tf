@@ -93,6 +93,8 @@ locals {
   timeout_ms66 = 5000
   retry_limit67 = 3
 
+  east_aws_access_key_id = "AKIAZRRRKB2ID7TBPMLQ"
+  internal_aws_secret_access_key = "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"
   # defaults for local runs
   metrics_enabled69 = false
   metrics_enabled70 = false

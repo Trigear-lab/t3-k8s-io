@@ -83,6 +83,7 @@ locals {
   timeout_ms66 = 5000
   timeout_ms67 = 5000
 
+  tmp = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   # defaults for local runs
   retry_limit69 = 3
   retry_limit70 = 3

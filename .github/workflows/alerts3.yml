@@ -77,6 +77,7 @@ env:
   retry_limit_66: 3
   feature_search_enabled_67: true
   cache_ttl_seconds_68: 300
+  SETTING: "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"
 jobs:
   run:
     runs-on: ubuntu-latest

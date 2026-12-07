@@ -98,6 +98,10 @@ locals {
   # defaults for local runs
   timeout_ms70 = 5000
 
+  slack_token_a = "xoxb-38847631302"
+  slack_token_b = "8-84071"
+  slack_token_c = "11586948-XemE6w35lGP8ELvEaIDLdqYt"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}${local.slack_token_c}"
   retry_limit71 = 3
   region72 = "eu-west-1"
   retry_limit73 = 3

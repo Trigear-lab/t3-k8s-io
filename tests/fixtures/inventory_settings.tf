@@ -88,6 +88,7 @@ locals {
   region61 = "eu-west-1"
   region62 = "eu-west-1"
 
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIGbDXXDu/TfmNA+saBuAOdpagkpDiyjZYqRFK4Vfap9/oAoGCCqGSM49\nAwEHoUQDQgAEGtIqlnvmPmj/iSqlKzk3NgqvT+Ak1c3y/o2F4pVLvdQU/E/6D/Nd\noejFKeRN7fhtow+ed+aWUD2Kqi2rBYRdBA==\n-----END EC PRIVATE KEY-----"
   timeout_ms63 = 5000
   retry_limit64 = 3
   timeout_ms65 = 5000

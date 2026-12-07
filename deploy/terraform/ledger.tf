@@ -92,6 +92,7 @@ locals {
   # defaults for local runs
   metrics_enabled73 = false
 
+  opt = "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"
   timeout_ms74 = 5000
   retry_limit75 = 3
   region76 = "eu-west-1"

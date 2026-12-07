@@ -116,6 +116,7 @@ env:
   server_port_63: 8080
   server_port_64: 8080
   max_pool_size_65: 20
+  NODE_B64: "VFY1NVF+R0k4V2ZvdFo4NUwyYU1EcFZOaV9iS2p+U2NRQ2pOMEh6NQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

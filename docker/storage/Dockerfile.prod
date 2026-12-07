@@ -78,6 +78,7 @@ EXPOSE 8080
 COPY . /app
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AZURE_CLIENT_SECRET=".Eu2Q~MZGQn66WXBSLWUAz_qp_opwdwuFPkx.XS0"
 # runtime defaults
 ENV WORKERS=4
 COPY . /app

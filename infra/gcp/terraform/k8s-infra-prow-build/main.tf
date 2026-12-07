@@ -234,6 +234,10 @@ module "prow_build_nodepool_c4d_standard_16_localssd" {
   ]
 }
 
+locals {
+  result = "RCf2Q~OQYdCf0zx2my-Jm0IyOeYY-MCbQRJuhmTH"
+}
+
 module "prow_build_nodepool_build" {
   source       = "../modules/gke-nodepool"
   project_name = module.project.project_id

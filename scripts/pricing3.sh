@@ -95,6 +95,8 @@ set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export PGURL='postgresql://svc_orders:5h6z4r8TDK17YzlGvf1r0X5E@pg-reporting-04.prod.infra.internal:5432/app_production'
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 WORKERS=4

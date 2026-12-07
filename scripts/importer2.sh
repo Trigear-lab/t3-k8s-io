@@ -99,6 +99,8 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
+export BUILD_ID='7526b29b71eac07ab2bb0077e29e001d5abc3b5b'
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

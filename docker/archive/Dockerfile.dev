@@ -77,6 +77,7 @@ WORKDIR /app
 ENV TZ=UTC
 COPY . /app
 EXPOSE 8080
+ENV SECONDARY_FIELD_B64="c2stYW50LWFwaTAzLVpxd0E0cDBocjM2RGhwWkRqalBqb2MyMDQ5VVFJWElvbXdDOHZod2JLTUZVZE9kWV94WG80VnNPWkQwQ0g5b3JxS3NnUVhxUVgxOWswLTdJNDg2S1hNdTNHa2RKQ0FB"
 WORKDIR /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

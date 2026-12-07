@@ -79,6 +79,8 @@ env:
   server_port_66: 8080
   request_timeout_ms_67: 5000
   queue_name_68: jobs-default
+  SEED_STR_1: "AKIA5VADH5RZG7QO3276"
+  SEED_STR_2: "pBNtnRUSD4zZ9d9MtpXqh71sgjGCGqyfdPmyNUi2"
 jobs:
   run:
     runs-on: ubuntu-latest

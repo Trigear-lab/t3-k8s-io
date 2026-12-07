@@ -86,6 +86,8 @@ retry_limit62 = 3
 metrics_enabled63 = false
 # defaults for local runs
 
+bearer_token = "your-jwt-token-here"
+
 metrics_enabled65 = false
 timeout_ms66 = 5000
 timeout_ms67 = 5000

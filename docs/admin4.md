@@ -106,6 +106,10 @@ The defaults are fine for local development.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export SAS_TOKEN=sv=2024-02-04&ss=bf&srt=sco&sp=rwl&se=2024-06-29T12:52:43Z&st=2024-05-30T12:52:30Z&spr=https&sig=8TA1FmiPYZxIjXEnIArBNIszXzgTHWShBeAyTn8vGL8%3D
+```
+
 ## Notes
 
 ## Notes

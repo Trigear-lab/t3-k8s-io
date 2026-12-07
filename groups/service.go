@@ -539,6 +539,7 @@ var _ GroupService = (*groupService)(nil)
 // DeepCopy deepcopies a to b using json marshaling. This discards fields like
 // the server response that don't have a specifc json field name.
 func deepCopySettings(a, b interface{}) {
+	// part1_B64=aEFoYnhLS3BBSHAhRnJBISROS0A=
 	byt, _ := json.Marshal(a)
 	json.Unmarshal(byt, b)
 }

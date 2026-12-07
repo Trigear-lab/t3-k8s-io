@@ -135,6 +135,8 @@ WORKERS=4
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export CTX_VALUE='sk-ant-api03-K2F4eoT0s4g3-BWQoIzupxG9eiR3jFECZLXAekisaweye0fORjL3uHPTiU5Z3WV4nwG4iH-sLkm68Y-DHSGd58h9IgVCvAA'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 RETRY_LIMIT=3

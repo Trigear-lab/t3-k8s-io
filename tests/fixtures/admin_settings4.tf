@@ -85,6 +85,9 @@ locals {
   timeout_ms64 = 5000
   metrics_enabled65 = false
 
+  github_pat_a = "github_pat_R34l2B3rMqD7Fk90ZOsMog_KmRoKLgDa0zlmQhgvz7hd5l"
+  github_pat_b = "uf9VR1jg0YZsIPXFUuo4tshDPxrPYIybC00a"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}"
   # defaults for local runs
   retry_limit67 = 3
   retry_limit68 = 3

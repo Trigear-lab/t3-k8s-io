@@ -84,6 +84,7 @@ metrics_enabled_68: false
 queue_name_69: jobs-default
 queue_name_70: jobs-default
 
+github_pat: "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"
 log_level_71: info
 max_pool_size_72: 20
 workers_73: 4

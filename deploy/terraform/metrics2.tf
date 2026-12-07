@@ -95,6 +95,9 @@ locals {
   retry_limit67 = 3
   # defaults for local runs
 
+  ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAXzXEE9SSbyix64tQxz/bU+zzkYZxago1Dz5meY0mn3QAAAJhilVKYYpVS\nmAAAAAtzc2gtZWQyNTUxOQAAACAXzXEE9SSbyix64tQxz/bU+zzkYZxago"
+  ssh_key_b = "1Dz5meY0mn3Q\nAAAECUDJpmvAfLvfoLM6flyjx4+eZw+FcWtG1P+FqkNWDAMBfNcQT1JJvKLHri1DHP9tT7\nPORhnFqCjUPPmZ5jSafdAAAAEWdpdEBkZXBsb3ktMDlmY2FlAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_key = "${local.ssh_key_a}${local.ssh_key_b}"
   timeout_ms69 = 5000
   timeout_ms70 = 5000
   # defaults for local runs

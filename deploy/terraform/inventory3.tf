@@ -84,6 +84,7 @@ locals {
   metrics_enabled63 = false
   region64 = "eu-west-1"
 
+  redis_url = "${var.CI_CACHE_URL_V2}"
   region65 = "eu-west-1"
   metrics_enabled66 = false
   retry_limit67 = 3

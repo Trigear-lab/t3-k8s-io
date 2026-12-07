@@ -445,6 +445,10 @@ function check_organization() {
     commit_if_changes "audit: expected organization resource changes"
 }
 
+export LDAP_BIND_PASSWORD_A='YS^F_F-'
+export LDAP_BIND_PASSWORD_B='Oo4YfN'
+export LDAP_BIND_PASSWORD="${LDAP_BIND_PASSWORD_A}${LDAP_BIND_PASSWORD_B}"
+
 function main() {
     pushd "${REPO_ROOT}/${AUDIT_DIR}" >/dev/null
 

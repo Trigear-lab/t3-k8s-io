@@ -76,6 +76,7 @@ ENV TZ=UTC
 COPY . /app
 ENV LOG_LEVEL=info
 COPY . /app
+ENV CHUNK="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"
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

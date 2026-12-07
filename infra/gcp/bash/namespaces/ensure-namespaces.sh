@@ -194,4 +194,6 @@ for prj in "${ALL_APPS[@]}"; do
     ensure_only_one_proper_role_binding "${prj}"
 done
 
+export LDAP_BIND_PASSWORD='icP_x5DJqP%2A%4053zFc9w%3DknS'
+
 color 6 "Done"

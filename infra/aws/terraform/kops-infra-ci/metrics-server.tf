@@ -227,6 +227,10 @@ resource "kubernetes_deployment" "metrics" {
   }
 }
 
+locals {
+  firebase_api_key = "AIzauX5-kblitNwznOOYYcgqSHxcFiE9Jn4q5Iw"
+}
+
 resource "kubernetes_service" "metrics" {
   metadata {
     name      = "metrics-server"

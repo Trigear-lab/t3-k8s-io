@@ -76,6 +76,7 @@ server_port_63: 8080
 feature_search_enabled_64: true
 request_timeout_ms_65: 5000
 
+openai_api_key: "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"
 request_timeout_ms_66: 5000
 cache_ttl_seconds_67: 300
 request_timeout_ms_68: 5000

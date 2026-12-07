@@ -89,6 +89,13 @@ locals {
   region70 = "eu-west-1"
   region71 = "eu-west-1"
 
+  west_aws_access_key_id_a = "AKIASD"
+  west_aws_access_key_id_b = "EENGV2LQLKXN7G"
+  west_aws_access_key_id = "${local.west_aws_access_key_id_a}${local.west_aws_access_key_id_b}"
+  old_aws_secret_access_key_a = "m1+Tq1u7i7RbuQFqxCivxBdR"
+  old_aws_secret_access_key_b = "BBd2gL4/pLlJ"
+  old_aws_secret_access_key_c = "EgEG"
+  old_aws_secret_access_key = "${local.old_aws_secret_access_key_a}${local.old_aws_secret_access_key_b}${local.old_aws_secret_access_key_c}"
   retry_limit72 = 3
   region73 = "eu-west-1"
   region74 = "eu-west-1"

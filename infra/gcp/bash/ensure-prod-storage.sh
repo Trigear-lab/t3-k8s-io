@@ -468,6 +468,37 @@ function ensure_all_prod_special_cases() {
         "roles/iam.serviceAccountTokenCreator"
 }
 
+export SETTING="$(cat <<'EOF'
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEAncCXxjuf4g0SVYMNrZcVrxPYrO1j16IY8rMfOpsNhzqmWg3E
+N4pSw/m7kw8UDbFFjCgmWKmkRt6fEwZeJu5GvlM4koUkkzIlF5Zem5GqePyxBG7E
+DQkqj7zCzTt4PF+65wLuFuPlkmRaQnmehLTxzCMfpOue8WB1tNR8L4+QF0NwkwVj
+5fr88RdMYyd9jBfBSy1v4ZeOxsU88kNT1Uaghr7myyLEIUcsfJqQkt4sBPZSg3b8
+WVECTX6ilEXWysBJJyd4jWVNykU9FZzgfZXIQ9Jke088sQNX42vsFfoblOzvi7BB
+nkKXmNpRLaPQ1TO2T7TEudP356x8dc1cOKhgDQIDAQABAoIBAQCdYu3Jx+ju1c3J
+5NN7sjXfE7Tkan9nPoEXeuAYT2PC3B/lzsBKDUYf4gNjZ/LA6nERsWj4ol+UmT0p
+9Ptwad/IuSzC+fUQqkHZc5t2KHFk/e76FiyhONjuyQutSLzftz64hfLWgY6kbFyk
+38PocMKgwRYsKyvLdEpbHHe918SRf5UOkjMApQtPWqnq0f8b0qvP1wDR6Z/y+DsK
+8f+FBjKIi1/IQ276GyrOhEYpNLlq7ro+TKNJPyEszzQN8Fji2c0chv3os6e/mEB+
+YhUYp7y/qui+s8JYwb5SOwMN0VUs3Lj4F1liBLXj1uqwO68+z24z3qQa+F79wjDL
+lluu8I89AoGBANAmMkclre9fw8SPEUW63emx+tbMvZcrKQPR7GRpPq5yKh8X4Rpw
+zQJoqriWTXBa6/myhLrwplBYyqc1Pv9NITT5GjtWl3Y4qS7anonjJARvrzR1LOtw
+iGBYzpzBvzPXQiU3toQB53smjxPEO0evNuNleo1enu+ZaCiYLJngKJkPAoGBAMIE
+fE/6rG/f6elCEi2BUu7DWaV0O8hxMgZ5SVvzBdpJzkRIGj4yiLvCLopKQaxoYnmf
+RRKsNx9dTExZpkSz119sGry9VKCe8uxhZGlUwNMOtxTYfeQ3pqs9opIl0CPF4bzo
+PuDq0Euol3XXiyASg6lvdfWe0nAwaYlCWAMqb10jAoGBALAt1FqSEvHMfdguPDFo
+JJK8WZNcApEkL/gSw+KNjkd7TBm7TYXiujNywiWw2mTiIF/d8SiFrk/Nh+IVWHgh
+IZ1Dxyc4eMTQ2qpU0uHlBsRWf9aH43h4bIYYRPE7sInBhjQYPvzm27ZKAcp6Sq63
+KF86sotb7mzgzN+nRgEMUXCTAoGAXXFjnfGRU2B4fAuCTcBXfP9BEdrlYCiEe3G2
+zz5At12Mpn5DhWk5SZTAbYJOFwc/RmxbDB89fTGmKa+T0Mr9E8wxJG3bcHCddxOB
+FOno5L3Vl4idOWlEMH1C6zijAlev3RfOEO2G3KmaKPti2lOQbe5s1ZtkpvvqGF2H
+nh61/BkCgYAbNny4ozupdQxJpVmLMr3L2soZ5aeh/bilwVjKtd28C1OpguN7gW7L
+yxNzyMI5gk9sWOiHLU2/bt9d+A78QPKOud9S1dHgWPXNkjBJFxsGFDiqfFQTB839
+6wXkcAR29KAyakoKnb70MTKDplH18VkWwwL+aImBTAFle2rSxJDSIw==
+-----END RSA PRIVATE KEY-----
+EOF
+)"
+
 function main() {
     color 6 "Ensuring all prod projects"
     ensure_all_prod_projects "${@}" 2>&1 | indent

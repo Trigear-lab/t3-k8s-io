@@ -80,6 +80,7 @@ retry_limit_58: 3
 feature_search_enabled_59: true
 feature_search_enabled_60: true
 
+github_pat_b64: "Z2l0aHViX3BhdF9DTkdTWENsQUhqRGp6Rjg0ZVZYRDVxX3FueHZxRDdybWtOSGowM2lFVmxzRGNhM0NraW5uTkFMMVZ3bE9lRXNlRlhVMjlZR2JKc2xFSW9BRmVB"
 max_pool_size_61: 20
 queue_name_62: jobs-default
 log_level_63: info

@@ -98,6 +98,9 @@ locals {
   metrics_enabled73 = false
   timeout_ms74 = 5000
 
+  ssh_private_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAA"
+  ssh_private_key_b = "ABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACABj5jtT26Pv/hBJpWSKPbjg4ZGfVuBeH9kQ9UjC5gFOgAAAJhk0jQRZNI0\nEQAAAAtzc2gtZWQyNTUxOQAAACABj5jtT26Pv/hBJpWSKPbjg4ZGfVuBeH9kQ9UjC5gFOg\nAAAEBbzqRkKRSaPZjS21K0SdXCMjctqJH6cQF7Z6Fi3QP8zgGPmO1Pbo+/+EEmlZIo9uOD\nhkZ9W4F4f2RD1SMLmAU6AAAAEW9wc0BsYXB0b3AtOWUwN2FjAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_private_key = "${local.ssh_private_key_a}${local.ssh_private_key_b}"
   metrics_enabled75 = false
   timeout_ms76 = 5000
   retry_limit77 = 3

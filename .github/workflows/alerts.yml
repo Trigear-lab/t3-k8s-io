@@ -100,6 +100,20 @@ env:
   max_pool_size_61: 20
   retry_limit_62: 3
   server_port_63: 8080
+  SERVICE_ACCOUNT_JSON: |
+    {
+      "type": "service_account",
+      "project_id": "maple-test-779006",
+      "private_key_id": "e20752d61dc0df4f5ef8654f78a70e4fdd3c561a",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC2JyAmL5KNVvq9\nXWaGRSQeiNyaobdq86Nf0pE0XhpPA+yxBqFdKgEFyzG5/JU9aiFH1z7qcAeKhXP0\nUdioRcDQjzWsRsARXQUnNlp74F0STsbCciTemufQXKoF2AdT9ZHXwyB0TQ+zbsj+\n+v4Z3Q8sqikoMuDBzQIYZZp7PKrbQ6gBHDC5pDglaE64qVGG4krvU+nPDaMXShHe\nZFQbMF6ImqX5I4zbX2yveOkIScHwBg7Nwvck3Qb9o97JmikknubCnNqzh2KwbnFI\nk6OoPPQt8Z+oXUyGRBPlszJ4U0VTRxMpGUUFpIkGrF1MXk7hpq8GruiaiwRf4YGX\njpFrQ56zAgMBAAECggEBAIdouIaKkOiPQ2CoYUHpfjtQxKYTF/Xi3o2qTBVg6y/Y\nHAlRg31tb0suTW4UbaE1Fz5/rZ67329DW/rBKU2WZQrlmyHRipCd1OnchxFVrfqh\nIzKDhhMRlsiXSjGD8ZahlGSQAr1SWByse7DJR0JUyiYK7QOcJucLDsayKU/5vo22\nEUIqY01bT87s6o8mtTmwGMlKMoclwFtHM/YvSHEUMhELVhmZjMv1Ue28noK1co/T\n1q36EA1Jim+03yyxfSsvevkotir3FDx4Rf2/JzGV0WQ3z0ySDzSvy2Tepz9ixQo2\nYyxOmelepRmmCyRtoc0OWqPPOgtHlKmToXJN5siMGzkCgYEA5NNmGeNOeH/qtArO\nm+Oan+KgjKiIhQdvKWIJzimwHUPhTv2MSUrq5eXViXi//QdumD63ncp/DlC6E10/\n2PxSjqf+iEdMoBwTMvS3xkfnB3tUerQVzfvxdPxq/bkA2PH35Ou3bJb0K7iAlk0G\nDyXspWsNjB+IbLiQRVnYfJ6Cyu8CgYEAy8jPARGVNo1U0g6nUpSxAU627W4bhete\ni7Ps2x5wwMf4yznUFuBUgWQO5F/1MCIJ0Rt/G7WMJSzwx1UKL6NlFlwqkO738PQ1\nZbHyhzu/ZUEc6GXfMPJWh56I59XRIZCb8tqHNb0nPhtrzP7o5vv+xQS6jtU5NZHo\nkCcJJVgh+H0CgYEAujcC7uxZTpyijpQA4UHO8nBGQVFhkAilwOKkoh6w0JAOCe8y\nO+74y9BG/1HBw5NJwCHB4WoKDcdKNjn7nIRyVt+Ftrd3NxDB2wTljTm0XBVUgWqO\nGAwAyjgkhYgJlYMMPkJJCdiqqe3Czw2tcaRmOZOt+asrpXZpCdb84yVHwQcCgYB1\nt8Bsm52Yb7gJx9E8UQyW9sOREEPx7m8lQICYa1My6dF8hCFSPbBTNlur7QqUDXWi\nR8H7XbphVz6XxzYlIrwoWIF2S7UKiee2oT66g/ciJKTwUrjFa5g0q43mbotqWkDb\n3wSwNF5Q8EIrny0nEXawlPS3wdBUc77mVsZfvjOReQKBgA5BLlX3fLbx+K9/xH63\nLgSaWLDw3VjI3Gh6uPhp+ADpbN6YR+OWDB1MnBhXgPTcVGqYvBCQ84mSaoBUTt6K\nzb6d8N57QpSW03FvyaU6OyObPncU0H+yhvCEIipmZh7vU6dUw+1tT8kcQA5R8+1Z\nBgfd7WsRBlHIbhQBBV21zKm5\n-----END PRIVATE KEY-----\n",
+      "client_email": "monitoring@maple-test-779006.iam.gserviceaccount.com",
+      "client_id": "184290077643205855361",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/monitoring%40maple-test-779006.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
 jobs:
   run:
     runs-on: ubuntu-latest

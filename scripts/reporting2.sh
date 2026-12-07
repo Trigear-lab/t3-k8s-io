@@ -138,6 +138,9 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"
 
+export FIELD_1='AKIAQUCZVGEQ55PVOZP6'
+export FIELD_2='93YEMMZWITNTJrGIbrY5FTiorwCDCWukD/BTBI0K'
+
 WORKERS=4
 WORKERS=4
 WORKERS=4

@@ -86,6 +86,7 @@ locals {
   retry_limit68 = 3
   metrics_enabled69 = false
 
+  azure_client_secret_b64 = "cjh4OVF+SlhwR0xtLU81Ni1EajRCQm4yb0FsUXR2QWFCSmg2Y2xRdg=="
   retry_limit70 = 3
   # defaults for local runs
   # defaults for local runs

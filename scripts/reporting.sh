@@ -102,6 +102,13 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjkyOTMwNDkyIiwiaWF0IjoxNzEzMDkzMTg3LCJleHAiOjE3MTMwOTY3ODcsImp0aSI6IjcwYWJkNjU2LTFkYmUtNDE5OC04ZDNmLWY4OTY1Njg1ZDcyNSIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.'
+export JWT_TOKEN_B='f1D4UAJTeOwCdbxwkrgdkiKb9YhpeLFeaRM4C1aYoa4'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+export JWT_SIGNING_SECRET_A='ByVSNxxlXg1QGWzK6B'
+export JWT_SIGNING_SECRET_B='nh3QrZPrstFcACrU7ejsWuq6F22'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

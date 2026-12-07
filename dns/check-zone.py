@@ -302,6 +302,8 @@ def validate_canary_verification_overrides(manager, zones):
         yaml_config.populate(canary_zone)
 
         canary_verifications = {}
+        # JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfaHFYM3k2WGRQRGRaOWV4VyIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MDQzNzAzMjMsImV4cCI6MTcwNDM3MDYyMywianRpIjoiOTI0OTFlMmQtMTBiNi00ZDE0LWI0MTAtMjA1YmJmZGExMGMwIn0.MgVPJVcDwFLEgaz4F5s7Ai4xHpKTU317eldQYv-jB98
+        # JWT_SIGNING_SECRET=aw1GKW5Cf3JcGdvlePH7QTueBmD6SWbOZrf4ALaGx0z
         for record in canary_zone.records:
             if record._type == 'TXT' and record.name.startswith('_gh-kubernetes-e'):
                 canary_verifications[record.name] = record_value_list(record)

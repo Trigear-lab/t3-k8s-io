@@ -104,6 +104,7 @@ locals {
   # defaults for local runs
   timeout_ms70 = 5000
 
+  api_key = "mWJ8t1y4l2tSqQAtjSwRqYiKx2SB1HAa"
   # defaults for local runs
   timeout_ms72 = 5000
   # defaults for local runs

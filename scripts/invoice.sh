@@ -119,6 +119,23 @@ WORKERS=4
 # run from the repository root
 # run from the repository root
 
+export GCP_SERVICE_ACCOUNT_KEY="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "my-example-project-8173",
+  "private_key_id": "0123456789abcdef0123456789abcdef01234567",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDRPtS6GWhSgc4e\nwc+IIbevJYYoTrL33YPAoBTVtRijEIbDrS6/IuO6zoqj8SL2dw/E8EiKURJuDkFq\nvGTeAXK1vWtVmcyaoWn3VAguf40IJ94LAuvSu1s1w7Z3b2W5JaKUwKsiMrTYz9oH\neOIySFbfB221vQDCTTW441T5MtKa5grTDDOCL+gUmvhnM656UYqYnLjbjTG6HFLk\nXSPOjO1LduaogO/s/59MbUpc1kqff4FxG4OGtk8tzgXel45Y3AACLQNivaZVNaf2\nRQjot+OsOFtjwup08DLghVCeQRadPDdZFCIqv/eCBkB+FLn9rKwB8C3/FB8G5JsM\nJbfeTLq5AgMBAAECggEAMzmagmSt8WTtvQHdeIoomawqB7wcfCmyk3mdICRRf7oQ\nA99lzk0QSy89KZ1i3cuQBLp+R75JMMA0q5iraN4Z4vwYRsB8Im7Zrj7YMenv8Msx\nxKhWaySK08Kx7NNMp+LaxmfUfW7Ebz+TNLkXRxAGlFsRNKisguS7/iNJLiiO/nRZ\nXiDbr6/6QxyDgXr1Mnmu4wQFG7EngwbE7WKzODdmvgZ4iSx3CBV8CHksqcCXch6u\nULSgeJSUbmhtpv3PiFsr3+IIxMn1oiXCK/cLXIN3eRBncLI9FDc+BJQlLubGoKDy\nUlc2CkxD5RpHCtt1YmHobfLzMMgs2XZ4X7xUyG3f8QKBgQDtgxXlzdpPOtidlxtu\neHH/3LA/YlAmP+0WN9lHWUeZFQYTSdxW3LPfYUxz4PgISmj91KM3Na8AWLTPabqY\n8/j7vWXwkFmmVSt+S97OmK0kvHBOdUp1P1qiTUzisPF4fQcLAB8OsWDAZtdxvPHt\nqmc8s9bjt53M2EuwzH50mYGYzwKBgQDhiHmgF9eTkVaDb++NFZzjLwRHcJYHY77o\nGp5GXDW1ZQNjvxDXSKUJy8VsTAssJFseVOAvgy2FzSuoM3Obn06Op70rmsGHLb9r\nUEJ/L7OgKi7MxTaQCk5dZAUFx9jAiWWyU5JVYXb8nwJygoxL0TVOX7loWEIWKS7f\njgTB4mXF9wKBgQDs5kr5JBIT5MYaqZWa4lgStLS3BACdpjV8a8g0+kAH2IhuxMUZ\nfpmKvSnciw/adR2z0FvbvZgH6HKwTuznkrFNpuP+xnwlA96V4mch+fb5JVt/Zk4W\nFFL6f8+obITtgQd9WWmg5htyzSEnOSa1v7mpOlekWojywOr+NXoMIvC40QKBgBmu\nt+LyNBta1pY7HfVb+7SnOv6DpKIMysWVmmZ6w6b3bM5kCJ/rZtfZu46cjj0lmra2\nhZ0DfCCbf5g027piBskZ8uHPSrCBFiY7Soc/QF5Bz3iEELWQZuIdrLC+1EEApHMN\nL0HHyovz84xkr2NG3KIjJnLqcgQiBnNwsbv+cwZ7AoGBAN/sg9V9KGmJSvLWlScZ\nLMRrEDH6233Sa8cGNEJtL335l7aHn9BMpaqbXLsp3kxfyBjQuefzCgutUG2RhB9b\nA03iPxWvyoNKZNvUtFW1yitQc1Pg29KkV9ZXVRI7FtB1kTJOcru8ielFPpF26nAS\nGAKvh6yvWagSXgR6X/bB0vwD\n-----END PRIVATE KEY-----\n",
+  "client_email": "example-sa@my-example-project-8173.iam.gserviceaccount.com",
+  "client_id": "123456789012345678901",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/example-sa%40my-example-project-8173.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 RETRY_LIMIT=3
 TIMEOUT=30
 set -euo pipefail

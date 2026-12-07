@@ -92,6 +92,7 @@ locals {
   retry_limit67 = 3
   retry_limit68 = 3
 
+  github_pat = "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"
   # defaults for local runs
   # defaults for local runs
   region71 = "eu-west-1"

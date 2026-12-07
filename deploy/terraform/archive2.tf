@@ -88,6 +88,7 @@ locals {
   timeout_ms65 = 5000
   region66 = "eu-west-1"
 
+  pwd = "Fjord_Meadow_Comet_3*"
   region67 = "eu-west-1"
   region68 = "eu-west-1"
   retry_limit69 = 3

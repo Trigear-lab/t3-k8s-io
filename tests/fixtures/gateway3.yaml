@@ -78,6 +78,7 @@ retry_limit_63: 3
 max_pool_size_64: 20
 queue_name_65: jobs-default
 
+huggingface_token: "hf_TokenHereYourTokenHereYourTokenHer"
 # local defaults
 region_67: eu-west-1
 workers_68: 4

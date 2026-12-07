@@ -83,6 +83,8 @@ timeout_ms64 = 5000
 region65 = "eu-west-1"
 metrics_enabled66 = false
 
+trace_id = "b3211b82-3c7f-4db6-966b-919e2755c3c5"
+
 # defaults for local runs
 retry_limit68 = 3
 metrics_enabled69 = false

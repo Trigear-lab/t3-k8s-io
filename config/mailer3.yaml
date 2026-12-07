@@ -95,6 +95,12 @@ log_level_71: info
 log_level_72: info
 max_pool_size_73: 20
 
+signing_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIH+FsVz3ZzbOhx8nTSPb+x5mRs+NoIfOZTTSuU6c1D4woAoGCCqGSM49
+  AwEHoUQDQgAEtUntzLD1WFUJQPAVIyBjqycBpV1TIPSiHIfY2JG18OaB5S+52lqj
+  VJ5hlyRFPRrzQ2Hb+SMaj7Qtr1N2K2HS+g==
+  -----END EC PRIVATE KEY-----
 queue_name_74: jobs-default
 cache_ttl_seconds_75: 300
 # local defaults

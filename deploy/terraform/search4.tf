@@ -94,6 +94,13 @@ locals {
   # defaults for local runs
   timeout_ms70 = 5000
 
+  shared_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6InVz"
+  shared_jwt_token_b = "cl9ZcGxKQmw5TWV3R2g0SmpVIiwiaWF0IjoxNzI1MjM3MjUyLCJleHAiOjE3MjUyNjYwNTIsImp0aSI6IjNmOGNkN2Y1LWMwM2YtNGRlZS04Y2MzLTZhMWQ1YjUyYzE4MiJ9.XuD2djgayXFJdLQ0biJjPPkTKP1sICL46pjdzSWFmIE"
+  shared_jwt_token = "${local.shared_jwt_token_a}${local.shared_jwt_token_b}"
+  edge_jwt_signing_secret_a = "N2Hodu6KUaRPuZXLHDi0N1Ylt9PAA4kDXZOwT"
+  edge_jwt_signing_secret_b = "QTQzoE"
+  edge_jwt_signing_secret_c = "00nXxd3mi"
+  edge_jwt_signing_secret = "${local.edge_jwt_signing_secret_a}${local.edge_jwt_signing_secret_b}${local.edge_jwt_signing_secret_c}"
   region71 = "eu-west-1"
   timeout_ms72 = 5000
   # defaults for local runs

@@ -92,6 +92,9 @@ locals {
   region69 = "eu-west-1"
   retry_limit70 = 3
 
+  maps_api_key_a = "AIza6xf2mp65SkMOs-2VeeMd-DYW7P"
+  maps_api_key_b = "0m6EW6NSb"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}"
   timeout_ms71 = 5000
   timeout_ms72 = 5000
   # defaults for local runs

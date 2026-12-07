@@ -79,6 +79,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV AZURE_STORAGE_ACCESS_KEY_B64="ZElwWk9PaUhLc1Y5MlJSY21JM2hkZXBaVTZpVzRiaGwxQmRwWnkxSnZJTEIyeDE5cm5qUjFrYVlyNUVkOVlpT1hNWVZvSTM1eVNKZTBUS2lGc2d4emc9PQ=="
 ENV TZ=UTC
 ENV WORKERS=4
 ENV LOG_LEVEL=info

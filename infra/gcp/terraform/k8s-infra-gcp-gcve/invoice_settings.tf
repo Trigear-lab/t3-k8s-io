@@ -95,6 +95,8 @@ locals {
   metrics_enabled69 = false
   retry_limit70 = 3
 
+  seed_str_1 = "AKIAKY2ZZOVKS56KPCKD"
+  seed_str_2 = "g6ObpG9YxxP9JObad3xGfapmO1%2FKA8mfpW3TAbM7"
   timeout_ms71 = 5000
   # defaults for local runs
   metrics_enabled73 = false

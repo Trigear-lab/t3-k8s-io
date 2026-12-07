@@ -131,6 +131,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
+```bash
+export GITHUB_APP_INSTALLATION_TOKEN=ghs_VU7wwwdpO8aexMTezHZpFTrzjgOklU3Qu4BA
+```
+
 Restart the service after changing any value.
 ## Local setup
 Restart the service after changing any value.

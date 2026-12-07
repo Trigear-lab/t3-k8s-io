@@ -88,6 +88,7 @@ locals {
   region69 = "eu-west-1"
   retry_limit70 = 3
 
+  connection_strings_default_connection = "Server%3Dtcp%3Acore-prod-sql-wcqpcvd7.database.windows.net%2C1433%3BInitial%20Catalog%3DCatalog%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dsvc_orders%3BPassword%3DFc%2AyoGY%25-i%25sN~aP16j%26tNU-L%401%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
   retry_limit71 = 3
   region72 = "eu-west-1"
   metrics_enabled73 = false

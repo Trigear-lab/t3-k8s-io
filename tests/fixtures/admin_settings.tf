@@ -92,6 +92,7 @@ locals {
   metrics_enabled65 = false
   # defaults for local runs
 
+  azure_sql_connectionstring = "Data Source=tcp:sql-core-05.staging.svc.internal,1433;Initial Catalog=Billing;User ID=dbo_app;Password=04<~D1>IC7=|8__ql&Dvt<x;TrustServerCertificate=True"
   metrics_enabled67 = false
   metrics_enabled68 = false
   metrics_enabled69 = false

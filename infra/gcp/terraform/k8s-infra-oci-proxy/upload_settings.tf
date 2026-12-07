@@ -90,6 +90,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  west_arg0_b64 = "ZTc0OWU0YTg3MGYxZjJkMmVkYTcwZjhmNWRhZmRmNGQyNThkNWRmNTMzZmMwYjI0NmVkMmE4OTExYmJlYjI2NQ=="
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

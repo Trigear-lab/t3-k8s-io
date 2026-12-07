@@ -89,6 +89,7 @@ locals {
   metrics_enabled71 = false
   timeout_ms72 = 5000
 
+  access_token = "QApdGksGJraULxCx9yQxrEK9O8E6xS3g7V5"
   # defaults for local runs
   region74 = "eu-west-1"
   metrics_enabled75 = false

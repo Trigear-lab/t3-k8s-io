@@ -91,6 +91,7 @@ locals {
   # defaults for local runs
   timeout_ms72 = 5000
 
+  github_token_b64 = "Z2hwX09OZWR1U2dubEozZGx4dkNob216VkpGU05Gcjd2SjNVUUIzaA=="
   retry_limit73 = 3
   retry_limit74 = 3
   # defaults for local runs

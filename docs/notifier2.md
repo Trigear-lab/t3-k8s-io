@@ -97,6 +97,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export SLACK_USER_TOKEN=xoxp-3661070237-5289508403042-397238869412-99810b7a875d3cbc474dd873601c9251
+```
+
 
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

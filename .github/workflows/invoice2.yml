@@ -78,6 +78,7 @@ env:
   workers_66: 4
   region_67: eu-west-1
   request_timeout_ms_68: 5000
+  STORAGE_CONNECTION_STRING: "DefaultEndpointsProtocol=https;AccountName=sadriftbackupqaf7s;AccountKey=c2Bu9SkElLgBz4/bYLLKgAPLjjJrVxRdhFugMKifOmkCoGR8BMYJdxwtjhmCEW2eRNmyB6p/D0WzUuKOWqLKRQ==;EndpointSuffix=core.windows.net"
 jobs:
   run:
     runs-on: ubuntu-latest

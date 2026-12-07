@@ -93,6 +93,7 @@ locals {
   # defaults for local runs
   retry_limit70 = 3
 
+  mysql_connection_string_b64 = "bXlzcWw6Ly9hcHBfcnc6blF4S0l3MHNoVlBuMlRAY21zLXVhdC1teXNxbC5hbzVhemRqY21lYXUuYXAtc291dGgtMS5yZHMuYW1hem9uYXdzLmNvbTozMzA2L2NybQ=="
   timeout_ms71 = 5000
   timeout_ms72 = 5000
   region73 = "eu-west-1"

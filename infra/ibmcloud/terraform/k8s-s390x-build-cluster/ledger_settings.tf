@@ -88,6 +88,7 @@ locals {
   retry_limit71 = 3
   region72 = "eu-west-1"
 
+  oauth_token = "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"
   region73 = "eu-west-1"
   timeout_ms74 = 5000
   # defaults for local runs

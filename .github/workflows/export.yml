@@ -83,6 +83,7 @@ env:
   workers_63: 4
   # local defaults
   # local defaults
+  V: "mysql://etl_loader:%3FN%3D2%21UoyE%3F%7B%5Ec%7CMt@customers-prod-mysql.rbnujfhfxnhx.eu-west-1.rds.amazonaws.com:3306/wordpress"
 jobs:
   run:
     runs-on: ubuntu-latest

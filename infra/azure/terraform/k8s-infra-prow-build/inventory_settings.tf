@@ -92,6 +92,8 @@ locals {
   # defaults for local runs
   region69 = "eu-west-1"
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiIyMTM4MjM0OCIsImF1ZCI6ImFwaSIsImlhdCI6MTY5NzI0OTY2OCwiZXhwIjoxNjk3ODU0NDY4fQ.j8G8WNyvMBT4ywQ7yXPnFK5v6Kqs7_FpSv-q3LQ1LLg"
+  jwt_signing_secret = "Sn6a1uIJfwpp8ttTno5U2Y6VV86u7VsIZUzuWbmaDxO8Y"
   region70 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

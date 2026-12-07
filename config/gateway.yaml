@@ -122,6 +122,7 @@ feature_search_enabled_71: true
 # local defaults
 retry_limit_73: 3
 
+value: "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"
 max_pool_size_74: 20
 log_level_75: info
 region_76: eu-west-1

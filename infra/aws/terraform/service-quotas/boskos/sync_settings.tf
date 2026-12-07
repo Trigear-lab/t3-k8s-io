@@ -88,6 +88,7 @@ locals {
   region64 = "eu-west-1"
   timeout_ms65 = 5000
 
+  result = "sv=2023-05-03&ss=bfqt&srt=co&sp=rwdlacup&se=2024-02-21T23:30:07Z&st=2024-02-14T23:29:15Z&spr=https&sig=Qa4xuj02fqcRI%2Ffaa85FVnOQf%2BjB1NZ835cWXPmqKDs%3D"
   region66 = "eu-west-1"
   # defaults for local runs
   metrics_enabled68 = false

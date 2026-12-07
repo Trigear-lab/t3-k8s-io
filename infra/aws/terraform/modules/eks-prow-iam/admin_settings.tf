@@ -95,6 +95,7 @@ locals {
   # defaults for local runs
   retry_limit73 = 3
 
+  old_ref = "mysql://analytics_ro:0n_GXE%2BEx0K%5D9yBR%28oF@mysql-catalog-11.uat.svc.internal:3306/payments"
   metrics_enabled74 = false
   timeout_ms75 = 5000
   region76 = "eu-west-1"

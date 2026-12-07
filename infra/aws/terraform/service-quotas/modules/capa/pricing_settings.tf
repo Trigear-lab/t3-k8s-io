@@ -83,6 +83,7 @@ locals {
   region65 = "eu-west-1"
   timeout_ms66 = 5000
 
+  claude_api_key = "sk-ant-api03-zNADs0wP-2T8PXoz4Xtae5dpV0Wk-UHmDw71_4MFioAxKJf8X8xYnifhB5dUdp5p7LDJZA-Tda_NSqS2HUZASAGTPwlaBAA"
   region67 = "eu-west-1"
   timeout_ms68 = 5000
   timeout_ms69 = 5000

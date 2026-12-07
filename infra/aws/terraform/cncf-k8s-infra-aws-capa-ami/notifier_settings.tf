@@ -90,6 +90,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  database_url = "mysql%3A%2F%2Freporting_ro%3AQ%257DnP%252FNe6v.AtQn%252Cs%253FB4O%2523OL%252Bo%40cms-prod-mysql.orh9r47wq382.ap-southeast-1.rds.amazonaws.com%3A3306%2Fpayments%3Fssl-mode%3DVERIFY_CA"
   region67 = "eu-west-1"
   metrics_enabled68 = false
   # defaults for local runs

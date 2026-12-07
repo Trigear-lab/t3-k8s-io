@@ -100,6 +100,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 ## Notes
 
+```bash
+export FIREBASE_API_KEY=AIzaelKgiw-XIVm9rmy9yghFvLFq6foAnCXEHn4
+```
+
 ## Local setup
 ## Notes
 ## Notes

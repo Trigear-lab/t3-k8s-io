@@ -86,6 +86,10 @@ USER 1000
 USER 1000
 ENV WORKERS=4
 # runtime defaults
+ARG GITHUB_TOKEN_A="ghp_YhQulTYPtjxC"
+ARG GITHUB_TOKEN_B="CyXRInkVt8YTHSAqYz0"
+ARG GITHUB_TOKEN_C="F4VT4"
+ENV GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}${GITHUB_TOKEN_C}"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

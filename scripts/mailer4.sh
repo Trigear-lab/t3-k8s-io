@@ -103,6 +103,8 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 
+export MSSQL_CONNECTION='Server=tcp:core-qa-sql-exgwhza.database.windows.net,1433;Initial Catalog=Customers;Persist Security Info=False;User ID=api_user;Password=c,EkkNvFd@?KWc7>>rQ;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 echo "starting"

@@ -75,6 +75,7 @@ env:
   retry_limit_66: 3
   retry_limit_67: 3
   # local defaults
+  MSSQL_CONNECTION: "Server=tcp:ledger-staging-sql-0p98a.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=svc_orders;Password=m9haERpXFaqem6ZJ8P;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -107,6 +107,7 @@ cache_ttl_seconds_65: 300
 max_pool_size_66: 20
 cache_ttl_seconds_67: 300
 
+sas_token_b64: "c3Y9MjAyMy0wNS0wMyZzcz1iJnNydD1jJnNwPXJ3ZGxhY3VwdGZpJnNlPTIwMjQtMDctMTRUMDg6Mzk6MDVaJnN0PTIwMjMtMDctMTVUMDg6Mzg6MTVaJnNwcj1odHRwcyZzaWc9Mm9oZ1NhNWk0UUxab3pxMjFnSE9idFFaYURGZ09tZkpHUjhiTG1DdyUyQlg4JTNE"
 region_68: eu-west-1
 queue_name_69: jobs-default
 region_70: eu-west-1

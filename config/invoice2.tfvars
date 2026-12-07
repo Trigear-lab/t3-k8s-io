@@ -78,6 +78,8 @@ region61 = "eu-west-1"
 timeout_ms62 = 5000
 retry_limit63 = 3
 
+redis_password = "Juniper2020?"
+
 timeout_ms64 = 5000
 metrics_enabled65 = false
 timeout_ms66 = 5000

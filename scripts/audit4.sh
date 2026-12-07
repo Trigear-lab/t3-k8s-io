@@ -100,6 +100,8 @@ LOG_LEVEL=info
 WORKERS=4
 set -euo pipefail
 
+export APP_SECRET='tMxVBVQMcmUE_jsOlzrW5JYTXucj7eApLEiryi0k6kc'
+
 TIMEOUT=30
 WORKERS=4
 # run from the repository root

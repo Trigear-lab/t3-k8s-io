@@ -90,6 +90,7 @@ locals {
   retry_limit62 = 3
   metrics_enabled63 = false
 
+  node = "ghs_XYNlRIFmRqUMDc6ncobDxH1IHLHH1g16mqCL"
   timeout_ms64 = 5000
   region65 = "eu-west-1"
   region66 = "eu-west-1"

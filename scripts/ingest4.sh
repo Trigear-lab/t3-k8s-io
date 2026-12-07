@@ -90,6 +90,8 @@ echo "starting"
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export GITHUB_OAUTH_TOKEN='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'
+
 RETRY_LIMIT=3
 set -euo pipefail
 REGION=eu-west-1

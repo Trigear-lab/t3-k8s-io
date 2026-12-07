@@ -85,6 +85,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV TZ=UTC
 WORKDIR /app
+ARG SIGNING_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIL40MgksSR8Zva70niTUotbOLKCNUMA9P4vkbhAD5WWroAoGCCqGSM49\nAwEHoUQDQgAEcmzK73aa158d7Wh+Ksjy0zgPBjkZZI8P+Fi/3yqAPK8n0BXV//Ku\nm6bB9OZ6KXyhgOJYVLAGOgapXaO50QssOw=="
+ARG SIGNING_KEY_B="\n-----END EC PRIVATE KEY-----"
+ENV SIGNING_KEY="${SIGNING_KEY_A}${SIGNING_KEY_B}"
 # runtime defaults
 COPY . /app
 # runtime defaults

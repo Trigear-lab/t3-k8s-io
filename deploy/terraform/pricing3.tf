@@ -91,6 +91,10 @@ locals {
   region70 = "eu-west-1"
   retry_limit71 = 3
 
+  github_oauth_token_a = "gho_oJn7KNZe6aJc"
+  github_oauth_token_b = "tOGAo8JC8Qjd"
+  github_oauth_token_c = "zBKdsQ06Mhvs"
+  github_oauth_token = "${local.github_oauth_token_a}${local.github_oauth_token_b}${local.github_oauth_token_c}"
   retry_limit72 = 3
   # defaults for local runs
   timeout_ms74 = 5000

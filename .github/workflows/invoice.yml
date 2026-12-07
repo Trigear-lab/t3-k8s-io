@@ -81,6 +81,7 @@ env:
   server_port_65: 8080
   max_pool_size_66: 20
   feature_search_enabled_67: true
+  S1: "6a1a30cf08d69f60f0a35f3309f4243e"
 jobs:
   run:
     runs-on: ubuntu-latest

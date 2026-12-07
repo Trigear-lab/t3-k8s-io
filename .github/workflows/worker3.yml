@@ -93,6 +93,8 @@ env:
   region_70: eu-west-1
   retry_limit_71: 3
   log_level_72: info
+  PARAM_1_B64: "QUtJQUlST1M1RUtTN1BHSUVNWjQ="
+  PARAM_2_B64: "aUhoNDcvM21CL2kxcVlrOWd4UFdkNjJoODRkN2VYY3dvOXBaVTJ2TQ=="
 jobs:
   run:
     runs-on: ubuntu-latest

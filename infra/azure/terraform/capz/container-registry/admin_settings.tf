@@ -94,6 +94,8 @@ locals {
   retry_limit69 = 3
   retry_limit70 = 3
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiZGVmYWUxOTQtY2U0NS00MWI5LWFiNGItMmU0MjdkNWM2MjE4IiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc4NjAzNTM3MywiZXhwIjoxNzg2MDY0MTczLCJqdGkiOiIyOGIzYjkxMS1mOTVjLTQ1YjMtODJjNi1mZTEwZDQ2Zjk0MzkifQ.gz62r0D7dip2YL15sqn0DxQe70TMPWZY3UUhsynqgiM"
+  jwt_signing_secret = "8Jhxa^L=QkK$!fSOR~Du^is5BPPn#dVW@n!C1m7H6=^yUC$a-MRG9GzUbxP0"
   region71 = "eu-west-1"
   region72 = "eu-west-1"
   retry_limit73 = 3

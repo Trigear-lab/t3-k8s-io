@@ -79,6 +79,8 @@ REGION=eu-west-1
 # run from the repository root
 cd "$(dirname "$0")/.."
 
+export REDIS_URI='redis://:jhz%2C%28%3B%7CUE4BSDc615SP1b%40@redis-sessions-03.uat.data.internal:6379/5'
+
 set -euo pipefail
 REGION=eu-west-1
 echo "starting"

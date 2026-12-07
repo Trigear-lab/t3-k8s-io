@@ -100,6 +100,7 @@ locals {
   region67 = "eu-west-1"
   timeout_ms68 = 5000
 
+  result = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICCs2rOJbXDRENCHMr/MUFY28yJVTJ3Pr5FiQl1n74LFoAoGCCqGSM49\nAwEHoUQDQgAENnFY+2iro3MloUjL3NjNDci1EjyB4u0NHFqeZ4/JPOrByLVGazRz\nWK8AY+WntoAoHMNxV9H1uKebtGmpibhZ2g==\n-----END EC PRIVATE KEY-----"
   timeout_ms69 = 5000
   # defaults for local runs
   region71 = "eu-west-1"

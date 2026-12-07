@@ -107,5 +107,9 @@ export AWS_SECRET_ACCESS_KEY=peAgIAOf+n0LGwBK9EWMEXqF20gjbfqJocgSG5f0
 ## Notes
 
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-3g4b8QNR7h41EUTlibF-gRykRHGp0-3f6IXzO5mWlWDd61iP95Ykh8al16xDve_Z3ItfNNlqeLSGsiGE2slO26J6YGdU4AA
+```
+
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

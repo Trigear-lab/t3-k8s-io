@@ -83,6 +83,7 @@ metrics_enabled_67: false
 # local defaults
 server_port_69: 8080
 
+db_connection: "Server=tcp:yourserver.database.windows.net,1433;Initial Catalog=ExampleDb;User ID=your_username;Password=your_password6666;Encrypt=True;"
 max_pool_size_70: 20
 queue_name_71: jobs-default
 metrics_enabled_72: false

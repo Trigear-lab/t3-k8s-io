@@ -88,6 +88,8 @@ timeout_ms67 = 5000
 metrics_enabled68 = false
 timeout_ms69 = 5000
 
+value = "$${STAGING_GITHUB_PAT_DEFAULT}"
+
 metrics_enabled70 = false
 region71 = "eu-west-1"
 timeout_ms72 = 5000

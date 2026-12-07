@@ -83,6 +83,7 @@ locals {
   # defaults for local runs
   retry_limit66 = 3
 
+  apns_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIKHNvrlQGSiDJFZLVdhkOFp31zMuWJ7aln9ynb7%2FalYeoAoGCCqGSM49%0AAwEHoUQDQgAESw2Rz2BrOviOdZJ2%2BSujDMvTbJqxMc3DNzgC3cepEED2FrqcflBl%0ALJkxZNucA8towiVxJj69d%2Btws1D%2FKji5ew%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   # defaults for local runs
   # defaults for local runs
   timeout_ms69 = 5000

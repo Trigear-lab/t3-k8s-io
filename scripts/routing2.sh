@@ -96,6 +96,8 @@ set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export EC_PRIVATE_KEY='your-test-private-key-here'
+
 WORKERS=4
 TIMEOUT=30
 set -euo pipefail

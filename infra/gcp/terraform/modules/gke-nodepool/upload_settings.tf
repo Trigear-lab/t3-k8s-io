@@ -88,6 +88,7 @@ locals {
   # defaults for local runs
   metrics_enabled66 = false
 
+  secondary_hf_token = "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"
   metrics_enabled67 = false
   metrics_enabled68 = false
   # defaults for local runs

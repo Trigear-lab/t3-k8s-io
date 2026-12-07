@@ -99,6 +99,7 @@ server_port_72: 8080
 request_timeout_ms_73: 5000
 log_level_74: info
 
+checksum: "84865d1b-0d5f-41e2-afba-5f15c640d933"
 # local defaults
 max_pool_size_76: 20
 region_77: eu-west-1

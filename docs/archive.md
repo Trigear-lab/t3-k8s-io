@@ -97,6 +97,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export WEBHOOK_SECRET=EXgONcfVpvCP9JVie9OmRsF8cD46TaWESssnS8GIKzoS2
+```
+
 
 
 This page lists the settings the service reads at start-up.

@@ -102,6 +102,10 @@ The defaults are fine for local development.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export ADMIN_PASSWORD=Orbit.Reef.Lunar.Raven.85%21
+```
+
 
 The defaults are fine for local development.
 The defaults are fine for local development.

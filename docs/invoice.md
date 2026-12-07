@@ -107,6 +107,10 @@ Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export APP_SECRET=2CP3Q~8Tvf~9bgyzNY7_1evDffsXI1zU~oOevz1Y
+```
+
 Restart the service after changing any value.
 
 ## Local setup

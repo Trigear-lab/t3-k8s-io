@@ -82,6 +82,7 @@ locals {
   timeout_ms64 = 5000
   retry_limit65 = 3
 
+  azure_client_secret = "isu5Q~DGlXGNJh62l8zcINRM93bcJWA.x4QOW9y4"
   timeout_ms66 = 5000
   region67 = "eu-west-1"
   retry_limit68 = 3

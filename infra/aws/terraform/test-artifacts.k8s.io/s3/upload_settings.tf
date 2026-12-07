@@ -85,6 +85,7 @@ locals {
   metrics_enabled65 = false
   timeout_ms66 = 5000
 
+  default_value = "C%2FcREvINolWGeVfHXhINbmDJ8qSJnDKoIrt4zDvqTg%2Fx0%2FQXBJ%2FplPoZn46ryIAP7OLct7QdPD8E0t27MqlLnQ%3D%3D"
   metrics_enabled67 = false
   region68 = "eu-west-1"
   timeout_ms69 = 5000

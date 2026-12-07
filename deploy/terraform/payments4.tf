@@ -89,6 +89,7 @@ locals {
   region67 = "eu-west-1"
   timeout_ms68 = 5000
 
+  redis_url = "rediss%3A%2F%2F%3A%257BDM1s%257D%255EfSfa%253ApM5%40redis-feature-flags-06.prod.platform.internal%3A6379%2F5"
   timeout_ms69 = 5000
   # defaults for local runs
   timeout_ms71 = 5000

@@ -86,6 +86,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  commit_sha = "42813f7f-b377-401e-bd78-60876f8baef4"
   metrics_enabled67 = false
   metrics_enabled68 = false
   # defaults for local runs

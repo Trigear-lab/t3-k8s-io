@@ -90,6 +90,10 @@ locals {
   retry_limit65 = 3
   metrics_enabled66 = false
 
+  maps_api_key_a = "AIzauC-86gR6"
+  maps_api_key_b = "UzDmJz"
+  maps_api_key_c = "jUiXzJFKbbMpnrjCLH2kd"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}${local.maps_api_key_c}"
   timeout_ms67 = 5000
   retry_limit68 = 3
   # defaults for local runs

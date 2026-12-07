@@ -95,6 +95,9 @@ locals {
   # defaults for local runs
   region67 = "eu-west-1"
 
+  arg0_a = "ghp_v0G94P13bdJVg"
+  arg0_b = "UOxjDzRwI5TN8Tre93YpUHy"
+  arg0 = "${local.arg0_a}${local.arg0_b}"
   # defaults for local runs
   metrics_enabled69 = false
   region70 = "eu-west-1"

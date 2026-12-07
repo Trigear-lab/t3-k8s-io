@@ -94,6 +94,8 @@ retry_limit72 = 3
 region73 = "eu-west-1"
 timeout_ms74 = 5000
 
+slack_bot_token = "xoxb-9409801209918-1636279862897-f4iZuREPI90HQf0LEAISI0Go"
+
 region75 = "eu-west-1"
 # defaults for local runs
 region77 = "eu-west-1"

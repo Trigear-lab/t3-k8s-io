@@ -134,6 +134,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export GOOGLE_API_KEY='AIzabkTwoZG6PqJmzK1EwBArQ3sbStpbZO-3QfC'
+
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 set -euo pipefail

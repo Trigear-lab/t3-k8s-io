@@ -106,6 +106,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
 
+```bash
+export AAD_CLIENT_SECRET=DBl9Q~4_sDkwUl3IEPjX.kr3l4j971-vOPJuOLs3
+```
+
 Restart the service after changing any value.
 
 This page lists the settings the service reads at start-up.

@@ -81,6 +81,8 @@ server_port_68: 8080
 queue_name_69: jobs-default
 region_70: eu-west-1
 
+ref_1: "AKIAANNWMAY2DVCPEC4X"
+ref_2: "rr+z4DhtEWUvG5EegboOBeFJ6ToqaZzTHS6tlkCV"
 metrics_enabled_71: false
 metrics_enabled_72: false
 cache_ttl_seconds_73: 300

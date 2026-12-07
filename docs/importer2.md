@@ -93,5 +93,9 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
+```bash
+export HF_TOKEN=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
+```
+
 
 

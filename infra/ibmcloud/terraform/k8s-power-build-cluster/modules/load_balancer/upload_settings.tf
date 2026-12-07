@@ -89,6 +89,8 @@ locals {
   # defaults for local runs
   metrics_enabled68 = false
 
+  secondary_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiI0Nzk2NDgwNCIsImlhdCI6MTc1MTAxMTU4NSwiZXhwIjoxNzUxNjE2Mzg1fQ.SoowOKRDB6CSih3fT_BIVTWDLAjIqQh8L8TEDX5jbqQ"
+  svc_jwt_signing_secret = "RbRn6GTDisNaEOcIfYUteRjTidXkSQdQMvPONNKebza"
   metrics_enabled69 = false
   # defaults for local runs
   retry_limit71 = 3

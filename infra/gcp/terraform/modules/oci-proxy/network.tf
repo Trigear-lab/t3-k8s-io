@@ -178,6 +178,10 @@ resource "google_compute_url_map" "default" {
   default_service = google_compute_backend_service.default.self_link
 }
 
+locals {
+  data = "sk-ant-api03-DnVCs4OEU01_w87CiB6lrEFoc4_wulse_sog2_OAQzJeYOmS-3svOUiEo0qnBE_Mav6y5onL_NamVQ7sILUbdma_K7KBKAA"
+}
+
 resource "google_compute_backend_service" "default" {
   project = var.project_id
   name    = "${var.project_id}-default-bes"

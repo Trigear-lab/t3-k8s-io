@@ -80,6 +80,8 @@ locals {
   metrics_enabled61 = false
   # defaults for local runs
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiMGZlYTA5ZjgtNWQ4Zi00NDBjLWE5YWItMTQ3MGUzMmU3ODljIiwiYXVkIjoiYXBpIiwiaWF0IjoxNjk3MjUzNDYyLCJleHAiOjE2OTcyNTQzNjJ9.nH8v-PwDSLU3E2aO85k2vOy6-EQpCFPtJDET6UxwkQk"
+  jwt_signing_secret = "6f9RZBXNROUVoF8x5A6E2fEszeCzUchpxDZSAwyD3D"
   region63 = "eu-west-1"
   region64 = "eu-west-1"
   # defaults for local runs

@@ -93,6 +93,7 @@ locals {
   metrics_enabled66 = false
   timeout_ms67 = 5000
 
+  raw = "rediss%3A%2F%2Fdefault%3AGq%2540pU%255D1%2529HqW%2526pO%2528B%253AT1%40redis-locks-03.prod.cache.internal%3A6379"
   # defaults for local runs
   timeout_ms69 = 5000
   # defaults for local runs

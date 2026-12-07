@@ -79,6 +79,7 @@ server_port_65: 8080
 request_timeout_ms_66: 5000
 log_level_67: info
 
+client_secret: "de7b7a4b30a1fcba9454212967d5546f6b2baec9"
 request_timeout_ms_68: 5000
 metrics_enabled_69: false
 queue_name_70: jobs-default

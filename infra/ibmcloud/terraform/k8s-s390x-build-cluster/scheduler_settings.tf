@@ -84,6 +84,7 @@ locals {
   metrics_enabled64 = false
   timeout_ms65 = 5000
 
+  session_redis_url = "rediss%3A%2F%2F%3AJ5A44YoFNo0UW8FpVKupy%40redis-queue-03.uat.svc.internal%3A6379"
   metrics_enabled66 = false
   retry_limit67 = 3
   timeout_ms68 = 5000

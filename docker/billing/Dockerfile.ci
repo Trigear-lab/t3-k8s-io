@@ -79,6 +79,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 USER 1000
+ENV CLIENT_SECRET="_1J0Q~cVLc6ZYpxS_-G7UugDnT0lrhtb0nxkVl~o"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 USER 1000

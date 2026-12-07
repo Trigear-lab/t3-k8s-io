@@ -108,6 +108,8 @@ env:
   server_port_71: 8080
   log_level_72: info
   log_level_73: info
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoidXNyXzBTb3pxQkRqaDVTS1JBNmEiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzAwMjk0NTkyLCJleHAiOjE3MDAyOTgxOTIsImp0aSI6ImE3NjMxOTI0LTQ2ODUtNDMyMi1hYTk3LTgxYmY3Y2EyZDJhZSJ9.PXLxCYamYPEXRY3aFwN7dvH8P0clE0pjH0JcqCKZjuo"
+  JWT_SIGNING_SECRET: "TM8+V-m^SC8qEztcwhUuF@Ggi%ElXM_$=ggOE-dBsB%mUrEHd=~B8Qz4iRE9~^H"
 jobs:
   run:
     runs-on: ubuntu-latest

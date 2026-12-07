@@ -93,6 +93,15 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 set -euo pipefail
 
+export SIGNING_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIIMBA93bWhKc9VxrMjMvKAMeq0oTjxFYsEVh2/43G1FKoAoGCCqGSM49
+AwEHoUQDQgAE2+1ZIChaRAARY4lb/q5yEfaH/7G6xwdCaDupW0WK4T/zDtAGiUYE
+7s88RUzWMZKI/1nGSe+s32U4v0jwwQmyPg==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 LOG_LEVEL=info
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

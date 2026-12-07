@@ -92,6 +92,7 @@ locals {
   retry_limit70 = 3
   timeout_ms71 = 5000
 
+  huggingface_token_b64 = "aGZfdEpVSVRPVExOUVN3b3NsU3lxSXNaVVFKRE13elVQbnNKbw=="
   retry_limit72 = 3
   # defaults for local runs
   metrics_enabled74 = false

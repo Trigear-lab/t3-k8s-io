@@ -89,6 +89,8 @@ region66 = "eu-west-1"
 retry_limit67 = 3
 retry_limit68 = 3
 
+database_url = "mysql://api_user:dTfLzgzbUZUJhTUsppi2c@events-prod-mysql.v0cdhi20iqn4.ca-central-1.rds.amazonaws.com:3306/customers"
+
 # defaults for local runs
 timeout_ms70 = 5000
 metrics_enabled71 = false

@@ -98,6 +98,8 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=irisappprod405;AccountKey=qi7AP6wvy8KdWv+oDRQgDA5cGAEwQUhHcaRpgrAsFEaBsXGsvCYM883MWqs2mOsJb2TVOM9l0eDpCM21BxHIiA==;EndpointSuffix=core.windows.net'
+
 cd "$(dirname "$0")/.."
 WORKERS=4
 REGION=eu-west-1

@@ -74,6 +74,7 @@ env:
   cache_ttl_seconds_64: 300
   request_timeout_ms_65: 5000
   cache_ttl_seconds_66: 300
+  AZURE_SAS: "sv=2024-08-04&ss=b&srt=c&sp=rwdlacup&se=2024-10-09T17:19:00Z&st=2024-10-09T09:18:37Z&spr=https&sig=JO%2BFU%2FKqmcIoZRhBKvf%2BGjfybmvTOzIMjUPl16Z6B3k%3D"
 jobs:
   run:
     runs-on: ubuntu-latest

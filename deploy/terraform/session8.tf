@@ -84,6 +84,7 @@ locals {
   timeout_ms63 = 5000
   metrics_enabled64 = false
 
+  admin_password = "%25%5EL%24gfXVIz0V9k%24"
   region65 = "eu-west-1"
   # defaults for local runs
   metrics_enabled67 = false

@@ -100,6 +100,8 @@ locals {
   retry_limit67 = 3
   # defaults for local runs
 
+  west_jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VhV1JsYm5ScGRIa3VhVzUwWlhKdVlXd2lMQ0p6ZFdJaU9pSmlNV1ExTkROalpTMHpPV1V4TFRRNE9HVXRPR00wTUMwMU1HTmxOak13T1Rnd01qZ2lMQ0pwWVhRaU9qRTJOelExTlRVMk5UTXNJbVY0Y0NJNk1UWTNORFkwTWpBMU0zMC4weHdQU0JnTl9PbHhhblFOUHN5NTVVaTN2MHFtOExkVXFiOHkycHMwbzJJ"
+  alt_jwt_signing_secret_b64 = "cjRXeXNBYThnc3BkS2ljZndBeXVrQzQxbENYS2pTZ21FdVh4TnBVOGZLdGt5bVg2RWxsYzZJakQwUQ=="
   # defaults for local runs
   retry_limit70 = 3
   metrics_enabled71 = false

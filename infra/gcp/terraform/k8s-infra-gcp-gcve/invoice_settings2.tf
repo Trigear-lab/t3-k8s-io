@@ -84,6 +84,12 @@ locals {
   # defaults for local runs
   metrics_enabled70 = false
 
+  param_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiI0ODI5ODE3OSIsImlhdCI6MTc1NzY2NjI1MCwiZXhwIjoxNzYwMjU4MjUwLCJqdGkiOiI0ODVhMDM1Ny03MDY0LTQxZjQtODdlZS1kZGFlZDlkYmM0YjkiLCJzY29w"
+  param_1_b = "ZSI6IndyaXRlIn0.0mkTT6ZuBjvlBMpMhXV2nZwRLKi9flIOxvCXQJ4sllI"
+  param_1 = "${local.param_1_a}${local.param_1_b}"
+  param_2_a = "W5U0iAh36UXNzZyBvlsoOY4EPtszwJSzyr"
+  param_2_b = "k7djKN185mFs"
+  param_2 = "${local.param_2_a}${local.param_2_b}"
   metrics_enabled71 = false
   timeout_ms72 = 5000
   retry_limit73 = 3

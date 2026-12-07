@@ -87,6 +87,7 @@ locals {
   metrics_enabled67 = false
   metrics_enabled68 = false
 
+  openai_key = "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"
   retry_limit69 = 3
   retry_limit70 = 3
   metrics_enabled71 = false

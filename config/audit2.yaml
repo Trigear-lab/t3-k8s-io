@@ -111,6 +111,7 @@ log_level_70: info
 workers_71: 4
 # local defaults
 
+api_key: "7DixUJDzECM5SJZZ0Jy5QH0kPYB4Csi0iVV6CwRk"
 server_port_73: 8080
 request_timeout_ms_74: 5000
 feature_search_enabled_75: true

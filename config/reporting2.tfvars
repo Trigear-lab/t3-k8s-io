@@ -88,6 +88,8 @@ retry_limit67 = 3
 region69 = "eu-west-1"
 region70 = "eu-west-1"
 
+chunk = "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"
+
 timeout_ms71 = 5000
 region72 = "eu-west-1"
 metrics_enabled73 = false

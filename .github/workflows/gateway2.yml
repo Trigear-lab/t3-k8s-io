@@ -79,6 +79,7 @@ env:
   workers_66: 4
   workers_67: 4
   # local defaults
+  OPS_JAWSDB_URL: "mysql://webapp:4hjq4s9z-9H%40Fy@orders-qa-mysql.vez99xvv3nqu.us-west-2.rds.amazonaws.com:3306/wordpress"
 jobs:
   run:
     runs-on: ubuntu-latest

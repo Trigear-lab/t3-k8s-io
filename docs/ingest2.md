@@ -132,5 +132,9 @@ This page lists the settings the service reads at start-up.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export OAUTH_TOKEN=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
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.

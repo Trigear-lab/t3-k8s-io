@@ -96,6 +96,8 @@ region69 = "eu-west-1"
 timeout_ms70 = 5000
 metrics_enabled71 = false
 
+openai_api_key = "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"
+
 region72 = "eu-west-1"
 metrics_enabled73 = false
 # defaults for local runs

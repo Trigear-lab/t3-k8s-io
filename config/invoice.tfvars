@@ -84,6 +84,8 @@ metrics_enabled67 = false
 # defaults for local runs
 timeout_ms69 = 5000
 
+mysql_url = "$${SVC_MYSQL_URL}"
+
 timeout_ms70 = 5000
 retry_limit71 = 3
 metrics_enabled72 = false

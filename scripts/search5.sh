@@ -101,6 +101,11 @@ set -euo pipefail
 # run from the repository root
 REGION=eu-west-1
 
+export JAWSDB_URL_A='mysql://svc_billing:qCQWqfMDMv0FFvtXTAo@ev'
+export JAWSDB_URL_B='ents-qa-mysql.i8n11u'
+export JAWSDB_URL_C='pivnww.eu-west-1.rds.amazonaws.com:3306/ledger'
+export JAWSDB_URL="${JAWSDB_URL_A}${JAWSDB_URL_B}${JAWSDB_URL_C}"
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

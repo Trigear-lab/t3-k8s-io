@@ -88,6 +88,8 @@ timeout_ms64 = 5000
 timeout_ms65 = 5000
 # defaults for local runs
 
+body = "*#1-s=xl?LiWdw7!eV4cf=l"
+
 retry_limit67 = 3
 retry_limit68 = 3
 retry_limit69 = 3

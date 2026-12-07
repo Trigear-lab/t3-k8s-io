@@ -97,6 +97,7 @@ locals {
   retry_limit68 = 3
   region69 = "eu-west-1"
 
+  payload_b64 = "V2FsbnV0UXVpbGwwMjkyQA=="
   timeout_ms70 = 5000
   # defaults for local runs
   # defaults for local runs

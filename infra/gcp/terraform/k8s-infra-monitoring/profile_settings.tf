@@ -89,6 +89,7 @@ locals {
   timeout_ms65 = 5000
   timeout_ms66 = 5000
 
+  slack_oauth_token = "xoxp-78104239829-160727683419-67758499368-143de5453e9ee6dfc4a29c003cca140d"
   metrics_enabled67 = false
   retry_limit68 = 3
   region69 = "eu-west-1"

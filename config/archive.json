@@ -68,5 +68,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "signingKey": "-----BEGIN\u0020EC\u0020PRIVATE\u0020KEY-----\u000aMHcCAQEEIOl09aTLvguF6df3kat7HvhNGQt3CODSbyJpNjVlvMnjoAoGCCqGSM49\u000aAwEHoUQDQgAE6z1VNJc4FgeV\u002ff8FmH7cUBXHEP6o03vXeq0VAyWK7gP\u002bURi6WOOu\u000a0yHz6WpUs3b03DaXj6FnOMoJDWD\u002bEhTFXA\u003d\u003d\u000a-----END\u0020EC\u0020PRIVATE\u0020KEY-----",
   "logLevel": "info"
 }

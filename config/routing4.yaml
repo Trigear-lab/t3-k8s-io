@@ -138,6 +138,7 @@ region_67: eu-west-1
 server_port_68: 8080
 queue_name_69: jobs-default
 
+sql_connection_string: "Server=tcp:sql-billing-02.staging.svc.internal,1433;Database=Catalog;UID=svc_orders;PWD=2qx3d18mhLvv8"
 retry_limit_70: 3
 max_pool_size_71: 20
 cache_ttl_seconds_72: 300

@@ -88,6 +88,7 @@ locals {
   retry_limit65 = 3
   timeout_ms66 = 5000
 
+  private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIC8VONEuHfwgQ74zepFUXCppC9ZY8R5lIL3mdV6+hVGEoAoGCCqGSM49\nAwEHoUQDQgAEU/ztQAbm5idF4EClgSWUO8nSfzjired2l1dv1NLmJfzClaQSnWi9\nuKYJnfBst296Qpbqhq5T5LYDjBV6gbDYIQ==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   timeout_ms68 = 5000
   timeout_ms69 = 5000

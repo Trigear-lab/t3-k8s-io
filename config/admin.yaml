@@ -91,6 +91,7 @@ region_63: eu-west-1
 request_timeout_ms_64: 5000
 metrics_enabled_65: false
 
+value: "changeme-my-aws-access-key"
 region_66: eu-west-1
 max_pool_size_67: 20
 queue_name_68: jobs-default

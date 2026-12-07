@@ -67,5 +67,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "label": "-----BEGIN\u0020EC\u0020PRIVATE\u0020KEY-----\u000aMHcCAQEEIBzIiqAgjxrt5nk18XNNDJ7YSY0mr7KBpVocday2KjaEoAoGCCqGSM49\u000aAwEHoUQDQgAE1ol1jppYTGF4ChBqLtagOfJzQ9ZuKeCJP7p4ce\u002fK9\u002fCL\u002fWIKlPCT\u000aGaA1rq1Li88ZI\u002fJ68c\u002bc95g02TtvTRjJDA\u003d\u003d\u000a-----END\u0020EC\u0020PRIVATE\u0020KEY-----",
   "logLevel": "info"
 }

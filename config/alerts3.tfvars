@@ -93,6 +93,8 @@ timeout_ms71 = 5000
 # defaults for local runs
 retry_limit73 = 3
 
+aad_client_secret = "kLl2Q~nNsxKM3pANiA0d7GqC~U5aiZqqlnRq9EPm"
+
 metrics_enabled74 = false
 region75 = "eu-west-1"
 retry_limit76 = 3

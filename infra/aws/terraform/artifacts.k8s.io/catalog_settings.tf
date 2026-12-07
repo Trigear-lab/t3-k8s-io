@@ -93,6 +93,7 @@ locals {
   region71 = "eu-west-1"
   # defaults for local runs
 
+  slack_bot_token = "xoxb-0000000000-1234567890-PLESAMPLESAMPLESAMPLESAM"
   # defaults for local runs
   region74 = "eu-west-1"
   timeout_ms75 = 5000

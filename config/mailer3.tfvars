@@ -86,6 +86,8 @@ retry_limit62 = 3
 region65 = "eu-west-1"
 timeout_ms66 = 5000
 
+id_ed25519 = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCqnez5biU+4Y9C+lvxvlkRhHBxvjq7Rws9tOzeomKhzgAAAJgJvqG6Cb6h\nugAAAAtzc2gtZWQyNTUxOQAAACCqnez5biU+4Y9C+lvxvlkRhHBxvjq7Rws9tOzeomKhzg\nAAAECFPK7S1EJ0yNUlbnCO8bkTBH2LNp51da7MhwP4ahE8wqqd7PluJT7hj0L6W/G+WRGE\ncHG+OrtHCz207N6iYqHOAAAAE3JhdmlAaXAtMTAtMy0yNTMtODgBAg==\n-----END OPENSSH PRIVATE KEY-----"
+
 metrics_enabled67 = false
 timeout_ms68 = 5000
 timeout_ms69 = 5000

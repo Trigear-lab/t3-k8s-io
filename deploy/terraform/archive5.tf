@@ -86,6 +86,7 @@ locals {
   metrics_enabled67 = false
   timeout_ms68 = 5000
 
+  hf_token = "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"
   # defaults for local runs
   timeout_ms70 = 5000
   timeout_ms71 = 5000

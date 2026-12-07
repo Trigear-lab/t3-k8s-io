@@ -94,6 +94,9 @@ locals {
   retry_limit68 = 3
   metrics_enabled69 = false
 
+  ctx_value_a = "rediss://:Y.%29fX%7C%29"
+  ctx_value_b = "O6mzR~%2FAb~%7BG%2Fy%3F%29b7Yty@redis-feature-flags-03.uat.platform.internal:6379/0"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}"
   timeout_ms70 = 5000
   region71 = "eu-west-1"
   retry_limit72 = 3

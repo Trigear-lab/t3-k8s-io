@@ -101,6 +101,8 @@ env:
   workers_62: 4
   retry_limit_63: 3
   retry_limit_64: 3
+  EXTRA_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiI0OTkzOTY4MCIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTY4Mjg4MDAzNiwiZXhwIjoxNjgyOTA4ODM2LCJzY29wZSI6Im9yZGVyczp3cml0ZSJ9.heWwWI9OubXvmWfMWWLHbp2i9uTjgMLTmimWO6wQKto"
+  EXTRA_2: "m@3bZwbA^P0POpG$vVQ_Uf=5-*$nkgWoubgDFwJN^wYSb=_"
 jobs:
   run:
     runs-on: ubuntu-latest

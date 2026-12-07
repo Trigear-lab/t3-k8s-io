@@ -98,6 +98,8 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export OPT="${TEST_SLACK_WEBHOOK_URL_RO}"
+
 RETRY_LIMIT=3
 # run from the repository root
 cd "$(dirname "$0")/.."

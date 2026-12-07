@@ -92,6 +92,7 @@ locals {
   region67 = "eu-west-1"
   region68 = "eu-west-1"
 
+  gh_pat = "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"
   retry_limit69 = 3
   # defaults for local runs
   timeout_ms71 = 5000

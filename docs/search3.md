@@ -88,5 +88,9 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export MYSQL_DSN=mysql://shop_app:.2%24ozCQf%24%2C2QwvSeiS%7Cc@mysql-cms-06.qa.data.internal:3306/reporting
+```
+
 
 This page lists the settings the service reads at start-up.

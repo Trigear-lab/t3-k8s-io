@@ -89,6 +89,8 @@ timeout_ms66 = 5000
 # defaults for local runs
 # defaults for local runs
 
+db_password = "LEamurG5m4F%40VWL%5EY.s"
+
 retry_limit70 = 3
 metrics_enabled71 = false
 metrics_enabled72 = false

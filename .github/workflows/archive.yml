@@ -99,6 +99,7 @@ env:
   feature_search_enabled_63: true
   server_port_64: 8080
   cache_ttl_seconds_65: 300
+  MONGODB_URI: "mongodb%2Bsrv%3A%2F%2Fpayments_svc%3AOSa99Vwu0uYRhV%40prod-cluster.w9kmn.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dapp_production-api"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -78,6 +78,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 COPY . /app
+ENV SSH_PRIVATE_KEY="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCThCxxsqYJ+QqnRImnRrtNJFTl9ykIjW5lSDWRkrEfywAAAJi5TH1buUx9\nWwAAAAtzc2gtZWQyNTUxOQAAACCThCxxsqYJ+QqnRImnRrtNJFTl9ykIjW5lSDWRkrEfyw\nAAAEAV5U1TDh6gQtPKi0Ea5cjlR9PBLB+UPZK/9b96azz8t5OELHGypgn5CqdEiadGu00k\nVOX3KQiNbmVINZGSsR/LAAAAEHNhbUBjaS1ydW5uZXItMDQBAgMEBQ==\n-----END OPENSSH PRIVATE KEY-----"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

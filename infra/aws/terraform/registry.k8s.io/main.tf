@@ -172,6 +172,10 @@ module "ap-southeast-1" {
   prefix = var.prefix
 }
 
+locals {
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIP9LSmL85pxJ+qUiggQ9+BmR8CW1rTfbRbEqdqpDKeDroAoGCCqGSM49\nAwEHoUQDQgAEfhHekoeTvVeI4p95suhaZAxmTrGQdIhh/tZ6GcckiJ0QwkD/Cveq\nn7k8U59dPWYodeYA7+PlTGWP4juYqXIXvQ==\n-----END EC PRIVATE KEY-----"
+}
+
 module "ap-northeast-1" {
   source = "./s3"
 

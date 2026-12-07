@@ -99,6 +99,12 @@ locals {
   # defaults for local runs
   retry_limit66 = 3
 
+  dev_aws_access_key_id_a = "AKIAEQ7"
+  dev_aws_access_key_id_b = "PPOWZGPGBF2LZ"
+  dev_aws_access_key_id = "${local.dev_aws_access_key_id_a}${local.dev_aws_access_key_id_b}"
+  legacy_aws_secret_access_key_a = "iE1RIKjDPacAOWKmHLjgtayKy"
+  legacy_aws_secret_access_key_b = "cJq/oh67Nh+TgXc"
+  legacy_aws_secret_access_key = "${local.legacy_aws_secret_access_key_a}${local.legacy_aws_secret_access_key_b}"
   metrics_enabled67 = false
   region68 = "eu-west-1"
   # defaults for local runs

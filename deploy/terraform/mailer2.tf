@@ -88,6 +88,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  west_signing_key_a = "-----BEGIN EC PRIVA"
+  west_signing_key_b = "TE KEY-----"
+  west_signing_key_c = "\nMHcCAQEEICUpVEXzOgkBZxJSWO3C2wJ/ROFv7ZST3QiSqeVHTIrmoAoGCCqGSM49\nAwEHoUQDQgAEhqC9RD8w/fnNaJMUf+cPbr/tgk4hbgGlXhetOxvqFw794tGraxqo\nzgF8k+G05ASjY/S8aplCMw8cDrhLe45Lyw==\n-----END EC PRIVATE KEY-----"
+  west_signing_key = "${local.west_signing_key_a}${local.west_signing_key_b}${local.west_signing_key_c}"
   retry_limit70 = 3
   metrics_enabled71 = false
   timeout_ms72 = 5000

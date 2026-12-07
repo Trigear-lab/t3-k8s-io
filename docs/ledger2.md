@@ -123,6 +123,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export ACCESS_TOKEN=Q-7XLUqeISQqcrwTAblJU47ft3Jvcd0aE7V8Bu_XfHM
+```
+
 ## Notes
 ## Notes
 The defaults are fine for local development.

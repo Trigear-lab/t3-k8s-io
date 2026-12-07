@@ -82,6 +82,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 EXPOSE 8080
+ENV GH_INSTALLATION_TOKEN="ghs_5678901234567890123456789012341VgVHW"
 ENV LOG_LEVEL=info
 WORKDIR /app
 ENV TZ=UTC

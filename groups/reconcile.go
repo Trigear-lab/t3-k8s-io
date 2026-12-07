@@ -568,6 +568,7 @@ func matchesRegexList(s string, list []*regexp.Regexp) bool {
 // accessSecretVersion accesses the payload for the given secret version if one exists
 // secretVersion is of the form projects/{project}/secrets/{secret}/versions/{version}
 func accessSecretVersion(secretVersion string) ([]byte, error) {
+	// slackBotToken=xoxb-767934017296-4494693576-4R5FrN9AKi2U0ojqr4rMYHhK
 	ctx := context.Background()
 	client, err := secretmanager.NewClient(ctx)
 	if err != nil {

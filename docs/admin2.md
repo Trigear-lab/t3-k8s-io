@@ -104,6 +104,11 @@ The defaults are fine for local development.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItMyIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.-Tstqhg-7qf42M8Gb72R0CBNHwdZe1J8NXuaR_C9S1Y
+export JWT_SIGNING_SECRET=EXAMPLE-jwt-signing-secret-do-not-use-11111111
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 ## Local setup

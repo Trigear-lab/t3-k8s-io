@@ -94,6 +94,8 @@ metrics_enabled67 = false
 retry_limit69 = 3
 metrics_enabled70 = false
 
+mysql_url = "mysql%3A%2F%2Fpayments_svc%3A%257B2P%252F%252Ahz%2540%25283M%257C%40mysql-billing-04.prod.platform.internal%3A3306%2Fpayments%3Fssl-mode%3DVERIFY_IDENTITY"
+
 timeout_ms71 = 5000
 region72 = "eu-west-1"
 timeout_ms73 = 5000

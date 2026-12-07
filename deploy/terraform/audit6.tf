@@ -88,6 +88,7 @@ locals {
   retry_limit71 = 3
   # defaults for local runs
 
+  es256_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIP%2FxpFDSmGgBNrTbJkRXgcXthWDJ00nDXuJMkx%2BVQoOaoAoGCCqGSM49%0AAwEHoUQDQgAEFbw1dYBXIquc0fGhFeBCSIJS8qxOalGVOFHZpSn7f4QTym8Qr18H%0Anp5me1ska%2F2Z2ujs4AnduGyDk7HTTGmh4A%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   region73 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

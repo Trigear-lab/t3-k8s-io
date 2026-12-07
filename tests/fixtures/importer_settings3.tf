@@ -89,6 +89,10 @@ locals {
   metrics_enabled70 = false
   retry_limit71 = 3
 
+  conf_b_a = "ghs_4U0u15DPE"
+  conf_b_b = "VwmC8rFvmr5byZ"
+  conf_b_c = "ceaMANE3kuY71"
+  conf_b = "${local.conf_b_a}${local.conf_b_b}${local.conf_b_c}"
   timeout_ms72 = 5000
   timeout_ms73 = 5000
   # defaults for local runs

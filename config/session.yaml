@@ -76,6 +76,7 @@ server_port_62: 8080
 workers_63: 4
 metrics_enabled_64: false
 
+opt: "4FC40832DF466F8E97ABF48FAB2800EACB87AF74"
 max_pool_size_65: 20
 server_port_66: 8080
 region_67: eu-west-1

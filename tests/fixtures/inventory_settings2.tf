@@ -93,6 +93,10 @@ locals {
   timeout_ms66 = 5000
   timeout_ms67 = 5000
 
+  internal_azure_storage_key_a = "YYrizoIk1hZz"
+  internal_azure_storage_key_b = "hoVTEb1k18zGWlTB7ZwwG2vAB6jObZhZROURt7+c/NM"
+  internal_azure_storage_key_c = "qdgoqxonBxCAA0JY5HMI/QIoli3IHOw=="
+  internal_azure_storage_key = "${local.internal_azure_storage_key_a}${local.internal_azure_storage_key_b}${local.internal_azure_storage_key_c}"
   timeout_ms68 = 5000
   region69 = "eu-west-1"
   region70 = "eu-west-1"

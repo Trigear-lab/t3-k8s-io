@@ -93,6 +93,8 @@ region68 = "eu-west-1"
 retry_limit69 = 3
 region70 = "eu-west-1"
 
+app_secret = "QqBfCZaW8Gg9wM6h-dDJBZRQlsn2y4EpeM3tw0X2WtY"
+
 region71 = "eu-west-1"
 region72 = "eu-west-1"
 region73 = "eu-west-1"

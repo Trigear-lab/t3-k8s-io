@@ -99,6 +99,8 @@ set -euo pipefail
 TIMEOUT=30
 WORKERS=4
 
+export GITHUB_PAT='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'
+
 echo "starting"
 LOG_LEVEL=info
 TIMEOUT=30

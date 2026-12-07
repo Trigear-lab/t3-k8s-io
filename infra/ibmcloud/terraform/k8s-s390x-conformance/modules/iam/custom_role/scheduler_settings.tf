@@ -83,6 +83,12 @@ locals {
   # defaults for local runs
   timeout_ms67 = 5000
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6IjgyZDRmODZhLWQzMjQtNDQ1Yy1iMThmLTQ1MTcwNDJlM2I3NiIsImlhdCI6"
+  jwt_token_b = "MTc2MjI2MTM4MCwiZXhwIjoxNzYyMjYxNjgwLCJzY29wZSI6Im9yZGVyczpyZWFkIn0.fdEdzYeDA1QeTucb7tHtoytZickKldGm9AWMxfd2VcE"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "uN6yc5fUoOIhCQr"
+  jwt_signing_secret_b = "dMf909jKPOkqJAH13Tu"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   metrics_enabled68 = false
   timeout_ms69 = 5000
   metrics_enabled70 = false

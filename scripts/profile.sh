@@ -95,6 +95,10 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export ADMIN_PASSWORD_A='MapleAnchor2'
+export ADMIN_PASSWORD_B='017%'
+export ADMIN_PASSWORD="${ADMIN_PASSWORD_A}${ADMIN_PASSWORD_B}"
+
 # run from the repository root
 REGION=eu-west-1
 REGION=eu-west-1

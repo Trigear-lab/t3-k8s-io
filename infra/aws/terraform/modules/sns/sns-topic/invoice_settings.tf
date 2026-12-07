@@ -89,6 +89,8 @@ locals {
   retry_limit70 = 3
   region71 = "eu-west-1"
 
+  aws_access_key_id = "AKIAYCK3UH4BF2PZ6PI3"
+  aws_secret_access_key = "vWxM4o7%2BC7c43Ni66Il3xHGCXYKLYOduQ6qjSKXZ"
   metrics_enabled72 = false
   region73 = "eu-west-1"
   # defaults for local runs

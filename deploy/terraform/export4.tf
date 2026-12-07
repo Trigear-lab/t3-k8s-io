@@ -89,6 +89,7 @@ locals {
   region67 = "eu-west-1"
   retry_limit68 = 3
 
+  raw = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICkdmvKHrYXuPDlqvBWFVETpHxrfel6jYKKP7MHsi5PooAoGCCqGSM49\nAwEHoUQDQgAEfp2hbCHCCjdkVz3LexMPlh+nslQLRN/OoSKGaE/yI1WUbm3K0Q3T\n9siZ//i5DJQ9IbTQC4iRWBM+M7U1/dqBQQ==\n-----END EC PRIVATE KEY-----"
   metrics_enabled69 = false
   timeout_ms70 = 5000
   timeout_ms71 = 5000

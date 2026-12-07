@@ -110,6 +110,23 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 echo "starting"
 
+export GOOGLE_APPLICATION_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "prism-dev-469711",
+  "private_key_id": "d56d5f84afc0d83a7eb9e1bde0cf3e8248ba3b2e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDVSiZ+/HAIPD84\nN6c3i780d/Hohm0UF5jZWFCtUOL50Y+2h6SH6OviI1ESnOeM66B55c2h0JsyatU8\nfMBJakBEd3TT2OvKqA4ZtSELheebrD4203zOSXYMzaqaC7Ken1vaG+R2YrFKFyHo\nCRqYGn7lscOsA+7A9XZurVCv1ln9sYGXf89CuRU9GZgXddE4sZU1sbVZnCDDhFij\ntfgNa8TfSLrJNLpP/J9LEtLrh65qUuVM0OKOJ3qv6sJCeKtlWU2SIVetMRnPHtb9\notzSL+GkSzEWFe72CwRPpey7U3GzC/4xb4vhyuiCry5zOD0zO+hJds13C2itmWc8\nXyB8QyDZAgMBAAECggEASyBvJtNr8rql2ftgXuROWQDWqHyQ9z7Ii+XbpPCUwkHa\nSQTGI0kbrO+bot65gJ2OTOFw6Mo9oCiZK1EVucY/FN6uu9/wTdWcAdoW5aQozGCD\nGXSsxUyC1EetC82LAOxIwi6I7loc8GftfXmXcHQEtotCzNglxLmxGZLalNT/pae3\ncxRyVw0zapcXRXaBZLAakftsJuccSJ8UO8Nvezmu+35tKq62e3gdCgxBxubTU/uC\nC3zjz4U6/1WxujXNOvV2ai5op77VSy2njNKAp6dtIK94t74JcTzD1S1/jzPENq2H\nWmrCGUHEt3OazoODoSUIfYxkFjsobWhm9bSQmYrsAQKBgQD5apN+7wackK0iV5oP\nKuGdnDaGIFn4vVrYE5BIWQtyotI9wBfy7ZlFzpBXWeShzQHtZrL0x4ntyCmFlrm6\nqV8XXJleX77bR4h76e9m8wgsHhGsBSBSAWagdQ3ulM0GjPg4foe8oiBkkK1zaCdr\nbSw7mL/0RycdHUa3WmAqrWfB+QKBgQDa63MEvlfRLGsFEdDE/Zq+ZY7moBerMuJA\nQRoSjYxvR1wWSUIHMZui7A9fArQDqsUrGeWC0epl3MpRp3K8jw4z6AaLiFyVzqnM\np54yHEgr9quCPGbC+t9VD4AHxM7dTbcrxWypRs85L4e3YdoZoQ7QSFN25rTjthu4\npITElvgN4QKBgQDJlfsaZ8R3PHPCwvzwb18kzQJAi9tMMHdBFybRYq7e+3xjjmOM\n476y7g45m50vrQt2vj+7mZ8AQXxVzYnVtVj2/8+xuD8A6iMEzAHDuoALcE4mM4p4\n3Ur+Oz2EbF39gmiI+LNqobr+rPSTx0W9DOLoVEApBm01mdjzDqeVNswauQKBgAlF\n3+Fbjqy1jPLyBj3R4DQgaSUrstT1ms/N8iTHCiPMigIHqFxVpZoJFb2Yh7eADEn/\nFtGrwpn9+DPtO9bw2FEqitxuMj3GOzsH/pNwzz3NfQZPOKsZpUwdE/dARuLo39Fi\n0294KF7rvHvwEST0xYPdDGwE6bSbiiEQFu+c1XUBAoGABqWNky/sjycwpk9uIql/\nTHNFvXDRDFsUkXVY8pBIdfHLPUsWc4Jp1wUq+XP8mFWsOH0j3x3GojtC6Vk8oyky\n2LzJGME8Vvl0lhmzZWtMvTj6O5nCWmWQ54bsrTJBNlkB5dnu6Gc2kKai62BNkN4J\n4eeUi+2sDrCRmSTDJgk7a9w=\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-actions@prism-dev-469711.iam.gserviceaccount.com",
+  "client_id": "137809292390881133899",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40prism-dev-469711.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 # run from the repository root
 # run from the repository root
 set -euo pipefail

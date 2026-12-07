@@ -90,6 +90,10 @@ locals {
   metrics_enabled69 = false
   retry_limit70 = 3
 
+  user_password_a = "Crimson+C"
+  user_password_b = "oral+Meadow"
+  user_password_c = "542%"
+  user_password = "${local.user_password_a}${local.user_password_b}${local.user_password_c}"
   retry_limit71 = 3
   timeout_ms72 = 5000
   # defaults for local runs

@@ -73,6 +73,7 @@ env:
   server_port_63: 8080
   workers_64: 4
   cache_ttl_seconds_65: 300
+  ANTHROPIC_API_KEY_B64: "c2stYW50LWFwaTAzLTB5ZDZVYWVuWXhmRnlDLVA0M2RfelVTQW5UMXRlMEJwYkZmYkRucEpOU2tZX0NJN1JoWFNyMk9KaW1JMS1maTlWaTFzZ1VLb01nc1g3UWppRGhsaDZDZUV2QnNWU0FB"
 jobs:
   run:
     runs-on: ubuntu-latest

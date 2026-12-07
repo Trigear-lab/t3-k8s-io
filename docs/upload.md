@@ -105,5 +105,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiIxOTEyNTIzNSIsImF1ZCI6ImludGVybmFsLXRvb2xzIiwiaWF0IjoxNzUzODA3MjE4LCJleHAiOjE3NTM4MzYwMTgsImp0aSI6ImRkMGZiOWZlLTMxMjMtNDYxMC1iYzUzLTVlNDIzZmQ1OGQyZCIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.Zpt-UQTHWW1ioQUW5SBL1XbMz5Eg84CSftyUKeCb8C4
+export JWT_SIGNING_SECRET=%7Yin6tRBYhoACx0F5O6bDcIJJlQRxFufZvfVQGARGpp4.XJG
+```
+
 Restart the service after changing any value.
 

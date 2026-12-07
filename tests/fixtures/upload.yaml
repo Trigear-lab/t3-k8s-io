@@ -83,6 +83,7 @@ queue_name_68: jobs-default
 region_69: eu-west-1
 region_70: eu-west-1
 
+data: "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"
 server_port_71: 8080
 max_pool_size_72: 20
 feature_search_enabled_73: true

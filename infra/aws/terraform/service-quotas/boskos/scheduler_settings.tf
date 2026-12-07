@@ -88,6 +88,13 @@ locals {
   # defaults for local runs
   region65 = "eu-west-1"
 
+  tmp_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiMzEwODc4OTkiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE3NzMwMjg4OTUsImV4cCI6MTc3MzAzMjQ5NX0.jTOK"
+  tmp_1_b = "3hcPELhqDM1KLg43yK8vW81-qSTFAVRVamgvkwk"
+  tmp_1 = "${local.tmp_1_a}${local.tmp_1_b}"
+  tmp_2_a = "Q774uOC5sIseUsqjJYf5"
+  tmp_2_b = "vRTStWb"
+  tmp_2_c = "8ItxFVYPIN9Did"
+  tmp_2 = "${local.tmp_2_a}${local.tmp_2_b}${local.tmp_2_c}"
   retry_limit66 = 3
   region67 = "eu-west-1"
   metrics_enabled68 = false

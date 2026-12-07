@@ -98,6 +98,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export BACKUP_FIELD=WpO4T7YmwEod4ZVSrWzWrPY5bkiSevaqslI06dE
+```
+
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

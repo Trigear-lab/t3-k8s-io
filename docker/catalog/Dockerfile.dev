@@ -75,6 +75,8 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6IjcyMjkwMTM5IiwiaWF0IjoxNzgzNDgxMDEzLCJleHAiOjE3ODM1MDk4MTMsImp0aSI6Ijc5ZTEwZmNjLTZmYWEtNDNmYy04MmFiLWNiZWIzMDJjYzU4ZSIsInNjb3BlIjoid3JpdGUgb3JkZXJzOnJlYWQifQ.Wt9qGVkZMfrUooEw6sYZRRdCnt6Q6tm5DgVemohQwwM"
+ENV JWT_SIGNING_SECRET="LjEICKAGGUiW9Mxd0c0Ls2Wb4a2KEidZyvDf"
 ENV LOG_LEVEL=info
 USER 1000
 ENV TZ=UTC

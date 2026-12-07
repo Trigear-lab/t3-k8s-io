@@ -88,6 +88,8 @@ retry_limit67 = 3
 timeout_ms68 = 5000
 timeout_ms69 = 5000
 
+github_access_token = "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"
+
 # defaults for local runs
 region71 = "eu-west-1"
 timeout_ms72 = 5000

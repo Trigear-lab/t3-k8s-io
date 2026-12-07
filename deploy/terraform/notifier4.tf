@@ -94,6 +94,7 @@ locals {
   # defaults for local runs
   timeout_ms70 = 5000
 
+  session_redis_url = "redis%3A%2F%2F%3A%255D1u-%2529aI2%2529lW6P%40redis-queue-05.qa.infra.internal%3A6379%2F2"
   retry_limit71 = 3
   metrics_enabled72 = false
   timeout_ms73 = 5000

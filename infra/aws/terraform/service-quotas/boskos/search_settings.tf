@@ -96,6 +96,9 @@ locals {
   region74 = "eu-west-1"
   metrics_enabled75 = false
 
+  item_a = "sv=2025-07-05&ss=b&srt=o&sp=rl&se=2026-10-24T20%3A25%3A59Z&s"
+  item_b = "t=2026-10-17T20%3A25%3A31Z&spr=https,http&sig=QlATOx2U4UzrdrPj%2BMIeliixHS%2F%2FFkCE3KlbjN3Dsnw%3D"
+  item = "${local.item_a}${local.item_b}"
   timeout_ms76 = 5000
   region77 = "eu-west-1"
   metrics_enabled78 = false

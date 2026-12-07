@@ -96,6 +96,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export CTX_VALUE=EQfo!MCU*qdlqmBApWH7E
+```
+
 
 Restart the service after changing any value.
 ## Notes

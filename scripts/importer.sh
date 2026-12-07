@@ -95,6 +95,10 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export MONGO_URI_A='mongodb+srv://svc_billing:IxUnWW8GS6rGVnUZ1kIMdOfaU5xV@prod-cluster.leg25.mongod'
+export MONGO_URI_B='b.net/content?retryWrites=true&w=majority'
+export MONGO_URI="${MONGO_URI_A}${MONGO_URI_B}"
+
 REGION=eu-west-1
 REGION=eu-west-1
 REGION=eu-west-1

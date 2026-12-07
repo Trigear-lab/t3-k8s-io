@@ -91,6 +91,7 @@ locals {
   timeout_ms74 = 5000
   retry_limit75 = 3
 
+  github_token = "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"
   metrics_enabled76 = false
   timeout_ms77 = 5000
   region78 = "eu-west-1"

@@ -82,6 +82,8 @@ COPY . /app
 ENV TZ=UTC
 # runtime defaults
 # runtime defaults
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiNjU1Mjc3MDciLCJpYXQiOjE3MDQ0NDc0MTYsImV4cCI6MTcwNDQ1NDYxNn0.mNSCrQiJsfk4x388BYLfDjvWUJFIy3yMLyqCzW_Anl8"
+ENV JWT_SIGNING_SECRET="5fn8pHbLw%Me=4er6DDmKw-w17zl3y64QA&Xh&"
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

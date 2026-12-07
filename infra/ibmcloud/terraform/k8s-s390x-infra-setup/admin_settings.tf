@@ -94,6 +94,8 @@ locals {
   retry_limit67 = 3
   region68 = "eu-west-1"
 
+  x_1 = "AKIA6R52TU4Q5N23XUKH"
+  x_2 = "VaWg4F1r0F/jRnOO30engsU2L1xqcE0pWp+CLxQq"
   timeout_ms69 = 5000
   retry_limit70 = 3
   timeout_ms71 = 5000

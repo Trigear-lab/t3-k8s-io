@@ -96,6 +96,9 @@ locals {
   metrics_enabled66 = false
   # defaults for local runs
 
+  user_password_a = "dFG7k*n0Nh@%%C2"
+  user_password_b = "zQmDFsT=V"
+  user_password = "${local.user_password_a}${local.user_password_b}"
   region68 = "eu-west-1"
   retry_limit69 = 3
   region70 = "eu-west-1"

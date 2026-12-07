@@ -109,6 +109,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export AZURE_WEB_JOBS_STORAGE=DefaultEndpointsProtocol=https;AccountName=saprismbackupdevu8jd;AccountKey=BAEayqNzg8VMDnhHr1whjAvYHVdZ76oLsWd13yU2CtQUhcRpOMUEwWT1Qta+R7EcyctCyod8ixiH7pX+Lo3yWg==;EndpointSuffix=core.windows.net
+```
+
 ## Notes
 
 Restart the service after changing any value.

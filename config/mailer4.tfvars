@@ -88,6 +88,8 @@ metrics_enabled67 = false
 timeout_ms68 = 5000
 timeout_ms69 = 5000
 
+installation_token = "ghs_xJNRUM4iZBA2kfs8HmlCMqNttHHbrQ0i8w0b"
+
 timeout_ms70 = 5000
 region71 = "eu-west-1"
 timeout_ms72 = 5000

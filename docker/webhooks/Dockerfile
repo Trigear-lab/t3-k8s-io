@@ -86,6 +86,9 @@ USER 1000
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV WORKERS=4
+ARG OLD_RAW_A="Raven.Orbi"
+ARG OLD_RAW_B="t.Laurel.5"
+ENV OLD_RAW="${OLD_RAW_A}${OLD_RAW_B}"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

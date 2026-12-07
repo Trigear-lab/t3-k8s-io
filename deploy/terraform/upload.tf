@@ -83,6 +83,7 @@ locals {
   region66 = "eu-west-1"
   # defaults for local runs
 
+  slack_api_token = "xoxb-38130017245-470915294718-wFQjINQjwNQbcFfbu0JwORaH"
   retry_limit68 = 3
   timeout_ms69 = 5000
   retry_limit70 = 3

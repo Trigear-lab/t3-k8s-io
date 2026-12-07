@@ -97,6 +97,7 @@ locals {
   timeout_ms69 = 5000
   timeout_ms70 = 5000
 
+  azure_client_secret = "Gw79Q~YgCuDw3y64ae8iePd6NCCgrzkux7TL.raP"
   metrics_enabled71 = false
   retry_limit72 = 3
   # defaults for local runs

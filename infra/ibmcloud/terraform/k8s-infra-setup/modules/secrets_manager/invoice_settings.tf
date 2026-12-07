@@ -86,6 +86,8 @@ locals {
   retry_limit70 = 3
   metrics_enabled71 = false
 
+  staging_aws_access_key_id = "AKIAELE7OI5R3BF6YPGC"
+  default_aws_secret_access_key = "i6NfMqahskWLPhWjA8UlrtIJ%2FvJlxJNesWsxj9aA"
   metrics_enabled72 = false
   # defaults for local runs
   metrics_enabled74 = false

@@ -67,5 +67,6 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
+  "pgurl": "postgresql\u003a\u002f\u002fapp_rw\u003aysgMUt44M28IokfMN1zgCQ2Ud\u0040identity-qa-db.yua2qfdqqhej.eu-central-1.rds.amazonaws.com\u003a5432\u002fcustomers",
   "logLevel": "info"
 }

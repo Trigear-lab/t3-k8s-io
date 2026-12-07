@@ -99,6 +99,10 @@ The defaults are fine for local development.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export MAPS_API_KEY=AIzaLYyOvuebaQxkfxcryHUgW1fh0bPdCMDxE0G
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Local setup

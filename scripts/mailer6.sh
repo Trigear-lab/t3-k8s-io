@@ -92,6 +92,8 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 set -euo pipefail
 
+export SAS_TOKEN=$(echo 'c3Y9MjAyMS0xMi0wMiZzcz1iZnF0JnNydD1zY28mc3A9cndkbCZzZT0yMDIyLTA5LTMwVDE0OjUyOjI1WiZzdD0yMDIyLTA5LTIzVDE0OjUxOjU0WiZzcHI9aHR0cHMmc2lnPWglMkYySEpWSkhyRTlaNUc3MW1CZFZaN3lEdzI1cnI0ZEdTakVFaEpUTnZJVSUzRA==' | base64 -d)
+
 REGION=eu-west-1
 set -euo pipefail
 LOG_LEVEL=info

@@ -99,6 +99,8 @@ echo "starting"
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export GITHUB_ACCESS_TOKEN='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'
+
 TIMEOUT=30
 REGION=eu-west-1
 WORKERS=4

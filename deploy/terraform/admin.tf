@@ -90,6 +90,8 @@ locals {
   region68 = "eu-west-1"
   metrics_enabled69 = false
 
+  batch_aws_access_key_id = "AKIAMA3Q6B4W6FX7UWLL"
+  ci_aws_secret_access_key = "hNzshSSELBOJpSVEErROnI2j9G%2BiqzMVThx47cmU"
   metrics_enabled70 = false
   region71 = "eu-west-1"
   region72 = "eu-west-1"

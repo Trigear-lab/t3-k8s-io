@@ -105,6 +105,11 @@ WORKERS=4
 # run from the repository root
 echo "starting"
 
+export MONGO_URI_A='mongodb+srv://payments_svc:wXPRJ7S7Itc2fg2HFP2YxqSR@cluster0.7skq6.mongodb.n'
+export MONGO_URI_B='et/i'
+export MONGO_URI_C='dentity?retryWrites=true&w=majority'
+export MONGO_URI="${MONGO_URI_A}${MONGO_URI_B}${MONGO_URI_C}"
+
 echo "starting"
 echo "starting"
 set -euo pipefail

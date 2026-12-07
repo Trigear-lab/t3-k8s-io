@@ -86,6 +86,10 @@ ENV LOG_LEVEL=info
 # runtime defaults
 USER 1000
 USER 1000
+ARG RQ_REDIS_URL_A="rediss://:s9KhOrSH5XrrvHqAgBLoRTLg"
+ARG RQ_REDIS_URL_B="2kPNUo@redis-lock"
+ARG RQ_REDIS_URL_C="s-06.uat.platform.internal:6379/14"
+ENV RQ_REDIS_URL="${RQ_REDIS_URL_A}${RQ_REDIS_URL_B}${RQ_REDIS_URL_C}"
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info

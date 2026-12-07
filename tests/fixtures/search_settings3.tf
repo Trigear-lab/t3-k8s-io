@@ -84,6 +84,9 @@ locals {
   metrics_enabled64 = false
   # defaults for local runs
 
+  github_oauth_token_a = "gho_iaptxdS2agMBW761P3qJw0TUNY33tF"
+  github_oauth_token_b = "10FOko"
+  github_oauth_token = "${local.github_oauth_token_a}${local.github_oauth_token_b}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

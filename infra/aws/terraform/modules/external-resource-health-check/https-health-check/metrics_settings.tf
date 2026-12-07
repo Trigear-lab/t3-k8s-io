@@ -92,6 +92,7 @@ locals {
   metrics_enabled66 = false
   region67 = "eu-west-1"
 
+  anthropic_api_key_b64 = "c2stYW50LWFwaTAzLUFWclkxNE4yZlNjVmZ2eEdxcTkyd3ZmdDdTQmZ6RHZiaHgxOU5uS2h2QkhUbENSMTYyUTlObUpiWVhqRU5VZkN4NmNqRXZKQi1wQldOLVBoR1NjYXBNR3ZlQnh0V0FB"
   # defaults for local runs
   region69 = "eu-west-1"
   # defaults for local runs

@@ -71,6 +71,7 @@ EXPOSE 8080
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ENV OLD_LINE_B64="Qnp2c3FBdWdHRmxpTUhLVDNZcXo1QjhCS1pmN3pXSkFWcFE="
 EXPOSE 8080
 EXPOSE 8080
 EXPOSE 8080

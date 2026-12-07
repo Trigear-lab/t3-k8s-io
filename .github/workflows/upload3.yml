@@ -114,6 +114,7 @@ env:
   metrics_enabled_63: false
   # local defaults
   workers_65: 4
+  CHUNK_B64: "ODM0N0NCREJDQ0NDRTlEMzRCQkJENkI5NzY3RjYxN0Q1NjM2QjgyRjA3Njk1M0FENzU2OEQzRTQ1REIzRDNBRA=="
 jobs:
   run:
     runs-on: ubuntu-latest

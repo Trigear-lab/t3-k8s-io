@@ -82,6 +82,7 @@ locals {
   timeout_ms65 = 5000
   region66 = "eu-west-1"
 
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIKP0PIKz2IaaXIEGq8u4fc94is/9LbBnYaZikoICxjHeoAoGCCqGSM49\nAwEHoUQDQgAEbdE3agELfqfpFHYwIhjexQi5vj61Z353XUwJE5ixs+nhP8dpc+cW\nstj1Gz6a2ctKVopVD05GsTA4mx2XzjBheA==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   region68 = "eu-west-1"
   timeout_ms69 = 5000

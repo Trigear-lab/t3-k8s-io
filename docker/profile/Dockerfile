@@ -85,6 +85,10 @@ WORKDIR /app
 # runtime defaults
 # runtime defaults
 # runtime defaults
+ARG PARAM_A="sk-proj-kZVrlmRoNePnPyuYTFhyK4JooTscuuxGV0Kb_0lvVbwcAFwmeXdcw_GcbZXYJRxIzsGG3b-MaiT3BlbkFJh5eYA9Xd8jJgp1Igq"
+ARG PARAM_B="f1k2sNTW2__pn"
+ARG PARAM_C="8Z0Ksvkjjkb7qCgZvvgv49UOQ3I7TxK6yTCWKucsRwW7"
+ENV PARAM="${PARAM_A}${PARAM_B}${PARAM_C}"
 ENV TZ=UTC
 ENV TZ=UTC
 COPY . /app

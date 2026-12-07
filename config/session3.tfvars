@@ -86,6 +86,9 @@ retry_limit65 = 3
 metrics_enabled66 = false
 retry_limit67 = 3
 
+dev_aws_access_key_id = "AKIAPTM6ZINJS746ZSZH"
+svc_aws_secret_access_key = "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"
+
 region68 = "eu-west-1"
 retry_limit69 = 3
 region70 = "eu-west-1"

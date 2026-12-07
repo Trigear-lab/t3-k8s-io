@@ -93,6 +93,7 @@ locals {
   timeout_ms70 = 5000
   metrics_enabled71 = false
 
+  slack_bot_token = "xoxb-5004132314-2970935810-VkLMFcmSb7jfGQBR942ABKSD"
   timeout_ms72 = 5000
   # defaults for local runs
   retry_limit74 = 3

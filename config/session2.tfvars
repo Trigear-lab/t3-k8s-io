@@ -89,6 +89,8 @@ metrics_enabled67 = false
 # defaults for local runs
 # defaults for local runs
 
+db_url_b64 = "cG9zdGdyZXNxbDovL2F1dGhfc2VydmljZTo1JTQwTFUlMkFtMkt+JTI2N3BDLSUzQWYlN0Q2JTJBWVMlMjNYdSU3Q0BsZWRnZXItcHJvZC1kYi5kcXlnMDV2Z2QydGYuYXAtc291dGgtMS5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL3JlcG9ydGluZz9zc2xtb2RlPXJlcXVpcmU="
+
 region70 = "eu-west-1"
 metrics_enabled71 = false
 region72 = "eu-west-1"

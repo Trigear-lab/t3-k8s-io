@@ -91,6 +91,7 @@ locals {
   region65 = "eu-west-1"
   region66 = "eu-west-1"
 
+  checksum = "10c9a660-35e8-4e68-9400-2054fcc1bf23"
   retry_limit67 = 3
   metrics_enabled68 = false
   retry_limit69 = 3

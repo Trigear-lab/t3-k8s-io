@@ -84,6 +84,7 @@ server_port_67: 8080
 queue_name_69: jobs-default
 # local defaults
 
+cfg_a: "ghp_jPtSnOsyjK1H00GcMEeebkZmVW9EEBVXsr1Q"
 cache_ttl_seconds_71: 300
 feature_search_enabled_72: true
 log_level_73: info

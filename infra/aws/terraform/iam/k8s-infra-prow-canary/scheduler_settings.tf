@@ -89,6 +89,7 @@ locals {
   region67 = "eu-west-1"
   region68 = "eu-west-1"
 
+  gh_token = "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"
   metrics_enabled69 = false
   metrics_enabled70 = false
   # defaults for local runs

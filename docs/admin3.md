@@ -100,6 +100,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export AZURE_STORAGE_ACCESS_KEY=s9A6PbceKdYFs4qvAmv2lipaT0eDKTStGJi3fnZxEnnW9Qz7pFIJFZjEaj7J46JGCtEhoWt0RDhk7HWeihbamQ==
+```
+
 
 ## Notes
 Copy the example below into your shell before running the service.

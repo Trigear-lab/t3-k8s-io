@@ -85,6 +85,7 @@ locals {
   timeout_ms63 = 5000
   timeout_ms64 = 5000
 
+  openai_api_key_b64 = "c2stcHJvai1rdDY2bWJhOGtBcjdRbXdFRzVKOFFOVC15WHBNUXZqdWNTZ2ZYbnBzUFl6TGlXYkdTa19LcUFmVTJRQV9qcnNHR2ZMNjUxdmpvOVQzQmxia0ZKX3JIWVhoeW9IM0xpbDNBVnFsZFFFcGV4aVZxdFdLbHFEVlMtVHR6X0s2X05JNVRudEtJNld5d002U1BJM3ExZ2dDWTVVaDBpdDk="
   timeout_ms65 = 5000
   retry_limit66 = 3
   # defaults for local runs

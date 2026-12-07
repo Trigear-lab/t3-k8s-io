@@ -84,6 +84,7 @@ ENV LOG_LEVEL=info
 USER 1000
 ENV TZ=UTC
 ENV WORKERS=4
+ENV MONGO_URI="mongodb+srv://svc_billing:%3ARUE4Rj-D-c%5BsjlYS0%2CO__%5B%7CrTL%3DFR%40k@prod-cluster.9eznw.mongodb.net/?retryWrites=true&w=majority"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 WORKDIR /app

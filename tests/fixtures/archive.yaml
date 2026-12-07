@@ -111,6 +111,7 @@ retry_limit_70: 3
 log_level_71: info
 feature_search_enabled_72: true
 
+anthropic_api_key: "sk-ant-api03-xqYuB5S0x87OJaahDzTCSKtVWj7vbFEJNDhyBCUSHM7UVa5Ecl-S-ZQK6EaqYcPCP_r9BLdo-sZQAAM8WVMVDKnTyA8nHAA"
 metrics_enabled_73: false
 feature_search_enabled_74: true
 cache_ttl_seconds_75: 300

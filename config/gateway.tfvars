@@ -94,6 +94,8 @@ retry_limit72 = 3
 retry_limit73 = 3
 # defaults for local runs
 
+installation_token_b64 = "Z2hzX2VFOElSalcwSU5LVW5NU0Zib1pZYjhxV3QyYklnQjBlMDVKVA=="
+
 timeout_ms75 = 5000
 # defaults for local runs
 timeout_ms77 = 5000

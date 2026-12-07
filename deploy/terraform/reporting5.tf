@@ -94,6 +94,7 @@ locals {
   metrics_enabled66 = false
   # defaults for local runs
 
+  slack_oauth_token = "xoxp-0000000000-1111111111-2222222222-00000000000000000000000000000000"
   metrics_enabled68 = false
   region69 = "eu-west-1"
   metrics_enabled70 = false

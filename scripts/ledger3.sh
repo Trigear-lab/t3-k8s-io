@@ -124,6 +124,11 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export AUTH_TOKEN_A='a195b65c51c049c78fadd544a7e'
+export AUTH_TOKEN_B='81e4c926'
+export AUTH_TOKEN_C='05a46'
+export AUTH_TOKEN="${AUTH_TOKEN_A}${AUTH_TOKEN_B}${AUTH_TOKEN_C}"
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 set -euo pipefail

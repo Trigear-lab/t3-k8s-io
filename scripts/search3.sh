@@ -100,6 +100,8 @@ TIMEOUT=30
 TIMEOUT=30
 REGION=eu-west-1
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

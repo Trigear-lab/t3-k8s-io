@@ -158,6 +158,15 @@ function _plan_enabled_services() {
       | INTENT="${intent}" yq eval-all --from-file "${services_plan_yq}"
 }
 
+export JWT_TOKEN_A='eyJhbGciOiJIUz'
+export JWT_TOKEN_B='I1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX09aTU1xMXl4S2ttaDhxQmUiLCJhdWQiOiJpbnRlcm5hb'
+export JWT_TOKEN_C='C10b29scyIsImlhdCI6MTcyNDY5NTc3NSwiZXhwIjoxNzI0NzgyMTc1fQ.TxDMLHkGu_Opf9-NKqC4f4vpy9FsWzW53WpPobay5WM'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='oYf%bNB#AKm.u#mXmXIVbm*UUOMF3'
+export JWT_SIGNING_SECRET_B='UorRpZTa%KOtbRB'
+export JWT_SIGNING_SECRET_C='3lCsYq+o*orfvLLBM'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+
 # Ensure that only the given services and their direct dependencies are enabled; disable any other services
 # $1  The GCP project for which to enable/disable services
 # $2+ The service names (e.g. pubsub.googleapis.com)

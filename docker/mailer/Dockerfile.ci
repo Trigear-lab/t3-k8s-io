@@ -79,6 +79,7 @@ ENV LOG_LEVEL=info
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ENV RAW="postgres://app_ro:%3BB.WCzz%2Cb7BC81%5E5X%2662t9ij%5B2yZA7u@pg-inventory-11.dev.svc.internal:6432/app_production"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

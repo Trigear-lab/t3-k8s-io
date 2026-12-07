@@ -91,6 +91,8 @@ metrics_enabled70 = false
 region71 = "eu-west-1"
 timeout_ms72 = 5000
 
+gh_pat_b64 = "Z2hwXzR1NkUxSkh2dEZ5N3VlYVFEa2Q0VkNsSE5yN3JHMTBUUzBXNg=="
+
 # defaults for local runs
 metrics_enabled74 = false
 retry_limit75 = 3

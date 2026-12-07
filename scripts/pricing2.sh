@@ -93,6 +93,8 @@ TIMEOUT=30
 WORKERS=4
 echo "starting"
 
+export BEARER_TOKEN='changeme-test-jwt-secret'
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 TIMEOUT=30

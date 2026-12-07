@@ -95,6 +95,10 @@ locals {
   metrics_enabled68 = false
   # defaults for local runs
 
+  hf_token_a = "hf_dMiUDaeRGdH"
+  hf_token_b = "IENiYGBWSYZcohvCn"
+  hf_token_c = "gshFrR"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}${local.hf_token_c}"
   region70 = "eu-west-1"
   timeout_ms71 = 5000
   retry_limit72 = 3

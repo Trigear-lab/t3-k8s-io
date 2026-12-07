@@ -85,6 +85,9 @@ metrics_enabled65 = false
 retry_limit66 = 3
 region67 = "eu-west-1"
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiJ1c3Jfb0t3YlVlbllWMUhrdDJMaiIsImF1ZCI6ImludGVybmFsLXRvb2xzIiwiaWF0IjoxNzcyNjMwNzcwLCJleHAiOjE3NzI2MzQzNzAsImp0aSI6ImFlN2E1YmNhLWRlOTctNDk2ZS1iNTRkLTZlNDliMzhlMWI1YyJ9.EH0zFLTM1dOvNIKjk6iqhpnwy60erw8FOyP77Q5msEY"
+jwt_signing_secret = "qPGJWjtjaBc609iyI1RLH66i0wjX9QD9FBWtrNxIyghwsDSR2U8MbE7DYh8k"
+
 # defaults for local runs
 retry_limit69 = 3
 region70 = "eu-west-1"

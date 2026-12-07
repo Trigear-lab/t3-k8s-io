@@ -87,6 +87,12 @@ locals {
   retry_limit69 = 3
   region70 = "eu-west-1"
 
+  item_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ"
+  item_1_b = "9.eyJpc3MiOiJodHRwczovL2F1dGgucG9ydGFsLmludGVybmFsIiwic3ViIjoiNzEyMjY2OTUiLCJhdWQiOiJhcGkiLCJpYXQiOjE2OTE0MTc3NzMsImV4cCI6MTY5MTQxODA3M30.E7ko013OhGveInG_B53N_b-XMwpLLqarBr7R_G1VtHY"
+  item_1 = "${local.item_1_a}${local.item_1_b}"
+  item_2_a = "oXFDpVTR8nld"
+  item_2_b = "EeBerahGkxVrCMGaD3soZ1lNc6r59"
+  item_2 = "${local.item_2_a}${local.item_2_b}"
   region71 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

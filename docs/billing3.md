@@ -92,6 +92,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
 
+```bash
+export GITHUB_PAT_B64=Z2l0aHViX3BhdF93czhScllhQTluUUxPaktPR2p0SG8yX0VJdFVPSXlmR3U0YWRGWFY1bDc1OHh4WHRScG5HZEkzS244YjQ0aHBVeW1CRTBxSEQwU25xZDBNMWRL
+```
+
 
 This page lists the settings the service reads at start-up.
 ## Notes

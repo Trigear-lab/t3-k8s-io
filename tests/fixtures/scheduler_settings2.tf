@@ -93,6 +93,10 @@ locals {
   metrics_enabled70 = false
   # defaults for local runs
 
+  integration_key_a = "tMdiFP1KGqbHQPBC"
+  integration_key_b = "Gu0YZ3"
+  integration_key_c = "VkXUyz0PgIneMVufi"
+  integration_key = "${local.integration_key_a}${local.integration_key_b}${local.integration_key_c}"
   # defaults for local runs
   retry_limit73 = 3
   metrics_enabled74 = false

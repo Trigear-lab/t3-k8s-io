@@ -78,6 +78,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV TZ=UTC
 ENV TZ=UTC
+ENV PGURL="postgresql://reporting_ro:%26m%2F8%3D%26%2FFyUj%2F%2B%40%3FX1FUTH%7CR@pg-events-08.uat.svc.internal:5432/app_production"
 ENV WORKERS=4
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

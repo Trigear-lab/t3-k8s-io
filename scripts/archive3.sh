@@ -96,6 +96,8 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 
+export CELERY_BROKER_URL='rediss://worker:M_rCq0uzk0aY@redis-cache-03.dev.cache.internal:6379'
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 WORKERS=4

@@ -100,6 +100,11 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export SVC_JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiODEwMzQ2MzAiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzAwNDg2MTcwLCJleHAiOjE3MDA1NzI1NzB9.c3fudLPy4q_Vzt7Cg3F2G9DDT5lC6XWXquSsuxLzIP0
+export LEGACY_JWT_SIGNING_SECRET=_2%23%21He%21.53n%24%2B%26ur9PajxImD%2Akd%24pdmAXmJw4gl%5EKNKO6%25Apq%5E9ux3~Y213%2A
+```
+
 Restart the service after changing any value.
 ## Local setup
 This page lists the settings the service reads at start-up.

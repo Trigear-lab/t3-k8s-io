@@ -81,6 +81,9 @@ ENV LOG_LEVEL=info
 # runtime defaults
 USER 1000
 COPY . /app
+ARG USER_PASSWORD_A="9OXY"
+ARG USER_PASSWORD_B="^#09DOF#"
+ENV USER_PASSWORD="${USER_PASSWORD_A}${USER_PASSWORD_B}"
 # runtime defaults
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

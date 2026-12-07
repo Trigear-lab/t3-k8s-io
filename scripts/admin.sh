@@ -107,6 +107,8 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 # run from the repository root
 
+export MAPS_API_KEY='AIza4WygQslNf6x0xycVpI3TLVVR1FS-69GhoQS'
+
 REGION=eu-west-1
 REGION=eu-west-1
 LOG_LEVEL=info

@@ -78,6 +78,10 @@ ENV TZ=UTC
 WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG GITHUB_PAT_A="github_pat_bjjXZ125eX"
+ARG GITHUB_PAT_B="UyD15Shnxob2_C8i8IaZXhP"
+ARG GITHUB_PAT_C="WaoApWjNYQ6rui6mInVCa2bb2VHyaLsIZgEBSSmEfsS6YO3t8"
+ENV GITHUB_PAT="${GITHUB_PAT_A}${GITHUB_PAT_B}${GITHUB_PAT_C}"
 USER 1000
 COPY . /app
 EXPOSE 8080

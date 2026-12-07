@@ -113,6 +113,7 @@ metrics_enabled_57: false
 server_port_58: 8080
 feature_search_enabled_59: true
 
+atlas_uri: "mongodb+srv://webapp:JFLUMLL6nZYy97femAdI@analytics.c2agq.mongodb.net/content?retryWrites=true&w=majority"
 server_port_60: 8080
 max_pool_size_61: 20
 retry_limit_62: 3

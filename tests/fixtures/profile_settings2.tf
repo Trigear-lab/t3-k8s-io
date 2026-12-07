@@ -88,6 +88,7 @@ locals {
   metrics_enabled64 = false
   # defaults for local runs
 
+  mail_pass = "T8a2WU%2AYDIbcy%26-%21%40"
   timeout_ms66 = 5000
   region67 = "eu-west-1"
   timeout_ms68 = 5000

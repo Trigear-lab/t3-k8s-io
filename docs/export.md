@@ -108,6 +108,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export VAL=xoxp-651793404248-8417446331-6359013073-fb6a83375869ee3521533fea128b4755
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 ## Local setup

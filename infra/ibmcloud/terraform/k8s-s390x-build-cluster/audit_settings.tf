@@ -87,6 +87,7 @@ locals {
   retry_limit67 = 3
   metrics_enabled68 = false
 
+  root_password_b64 = "JkJpcmNoT3R0ZXI5OSs="
   # defaults for local runs
   # defaults for local runs
   metrics_enabled71 = false

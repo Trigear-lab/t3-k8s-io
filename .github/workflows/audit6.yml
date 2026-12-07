@@ -71,6 +71,7 @@ env:
   log_level_59: info
   queue_name_60: jobs-default
   metrics_enabled_61: false
+  REQUEST_ID: "e5267243-8dfd-4755-aee0-21155068fc2a"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -94,6 +94,8 @@ locals {
   region68 = "eu-west-1"
   metrics_enabled69 = false
 
+  ci_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6InVzcl9XSnBmYTBldG9PZ1BMeElZIiwiaWF0IjoxNzgyMjQ3NDAyLCJleHAiOjE3ODIyNTQ2MDJ9.K11bIXpGZSY4lPZPTgTXbxOBzEqSFHVd52AE_5eqgjI"
+  backup_jwt_signing_secret = "AEd%!lS*tQ!eXAPag#Vqnp14GKx_ggE*EcsLJg"
   timeout_ms70 = 5000
   # defaults for local runs
   # defaults for local runs

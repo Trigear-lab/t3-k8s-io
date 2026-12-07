@@ -94,6 +94,9 @@ RETRY_LIMIT=3
 set -euo pipefail
 TIMEOUT=30
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6Ijc4MzQxMjk2IiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzAyMzMzNjU2LCJleHAiOjE3MDIzMzcyNTZ9.o6o6Z4COagWXvbjGoGA1eEA5uHMOUaJi-y9cCn3HIGM'
+export JWT_SIGNING_SECRET='iHhNA~siRYOhT7%26Wp2T%24koFp%2Bvkv1q%25K%2B'
+
 echo "starting"
 echo "starting"
 RETRY_LIMIT=3

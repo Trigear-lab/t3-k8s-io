@@ -96,6 +96,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 # run from the repository root
 
+export GH_INSTALLATION_TOKEN='ghs_Tls2viKRhBm48YklsopCmD9akpRzie3nM3kG'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

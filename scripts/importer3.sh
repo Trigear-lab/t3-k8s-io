@@ -105,6 +105,8 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export USER_PASSWORD='^ZuF.zT=SMU=Jpf5iXVRHM-w'
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 RETRY_LIMIT=3

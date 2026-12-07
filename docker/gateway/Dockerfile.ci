@@ -79,6 +79,7 @@ COPY . /app
 # runtime defaults
 WORKDIR /app
 COPY . /app
+ENV API_KEY="v1RVVxgbkBnMkua7ZRNvcLmNE7rq1kF7Dpi3p3JgK"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

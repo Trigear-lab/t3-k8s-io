@@ -81,6 +81,7 @@ workers_65: 4
 max_pool_size_66: 20
 max_pool_size_67: 20
 
+bearer_token_b64: "NzU4MzM3N2EyYTgzYTliMGUyMjk5MDU3NjhmNTEzMWY="
 log_level_68: info
 feature_search_enabled_69: true
 request_timeout_ms_70: 5000

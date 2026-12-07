@@ -123,6 +123,8 @@ echo "starting"
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=examplestorage855;AccountKey=EXAMPLEaOzguQi9SAMPLEKEYEXAMPLEaOzguQi9SAMPLEKEYEXAMPLEaOzguQi9SAMPLEKEYEXAMPLEaOzguQi==;EndpointSuffix=core.windows.net'
+
 REGION=eu-west-1
 WORKERS=4
 REGION=eu-west-1

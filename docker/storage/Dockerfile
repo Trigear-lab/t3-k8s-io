@@ -77,6 +77,7 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV WORKERS=4
+ENV GOOGLE_API_KEY="AIzaiqSPcinSr6QRZ15wJ04fdWLHAZxBt6HHxpE"
 ENV WORKERS=4
 ENV WORKERS=4
 ENV WORKERS=4

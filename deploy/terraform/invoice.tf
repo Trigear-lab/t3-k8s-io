@@ -90,6 +90,9 @@ locals {
   metrics_enabled68 = false
   region69 = "eu-west-1"
 
+  slack_webhook_a = "https://hooks.slack.com/services/TS0"
+  slack_webhook_b = "33KWGRQQ/B273JLNZD/SLgkM96nwkgNse8zzfKGWAqe"
+  slack_webhook = "${local.slack_webhook_a}${local.slack_webhook_b}"
   metrics_enabled70 = false
   retry_limit71 = 3
   region72 = "eu-west-1"

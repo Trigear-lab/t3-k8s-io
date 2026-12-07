@@ -86,6 +86,7 @@ locals {
   region68 = "eu-west-1"
   # defaults for local runs
 
+  oauth_token = "gho_iVHtg3jyk2AjLkYUX3VLKm8AhSuJASJIWFjM"
   region70 = "eu-west-1"
   retry_limit71 = 3
   timeout_ms72 = 5000

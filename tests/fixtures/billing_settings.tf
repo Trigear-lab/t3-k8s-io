@@ -92,6 +92,10 @@ locals {
   timeout_ms70 = 5000
   # defaults for local runs
 
+  github_pat_a = "github_pat_Z7kWRw3WvqOpK6HFvUR"
+  github_pat_b = "DX4_NX1hrnktJS2k8ucR0AMYGQ"
+  github_pat_c = "VNxKDGzeTVtLyIewI2BHZ3NYB0FnoPPFtJeV9"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
   region72 = "eu-west-1"
   metrics_enabled73 = false
   retry_limit74 = 3

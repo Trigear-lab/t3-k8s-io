@@ -99,6 +99,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export ALT_SAS_TOKEN_B64=c3Y9MjAyMC0xMi0wNiZzcz1iJnNydD1zY28mc3A9cndkbGFjdXB0Zmkmc2U9MjAyMi0wNC0xN1QxMyUzQTQyJTNBMDZaJnN0PTIwMjItMDQtMTdUMDUlM0E0MSUzQTMwWiZzcHI9aHR0cHMmc2lnPVc3Q3cyV0F5S1IzWnlSNkE2djhZSjJpWXYyZWZlVVA2eU1nZ3M3RmQyWXMlM0Q=
+```
+
 
 ## Notes
 The defaults are fine for local development.

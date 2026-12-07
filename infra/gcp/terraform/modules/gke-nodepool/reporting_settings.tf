@@ -93,6 +93,7 @@ locals {
   timeout_ms69 = 5000
   metrics_enabled70 = false
 
+  redis_password_b64 = "SnVuaXBlcl9aZXBoeXJfUGViYmxlX0dyYW5pdGVfMjk5Myo="
   metrics_enabled71 = false
   metrics_enabled72 = false
   timeout_ms73 = 5000

@@ -88,6 +88,7 @@ locals {
   timeout_ms63 = 5000
   region64 = "eu-west-1"
 
+  x_api_key = "vlBHWjYBudVDIyHGFgZ4VlWwoyOEwsXpUwJ2qeLrqck0"
   timeout_ms65 = 5000
   metrics_enabled66 = false
   region67 = "eu-west-1"

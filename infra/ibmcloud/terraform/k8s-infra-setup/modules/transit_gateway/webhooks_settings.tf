@@ -85,6 +85,7 @@ locals {
   timeout_ms66 = 5000
   timeout_ms67 = 5000
 
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIAQpKYwNI9w12djP12QI9ABU0N29RIR15ToL6jGpqhSnoAoGCCqGSM49\nAwEHoUQDQgAEgnYxr/E4NcDnRnYPiPMJBbbs7t1qicV9LLeE/bgQsvdzuJ13+tAq\n6UnbaG08RSLXT8aeCrgxF59ZTQA1166Pzg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled68 = false
   timeout_ms69 = 5000
   retry_limit70 = 3

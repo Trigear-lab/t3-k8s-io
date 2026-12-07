@@ -95,6 +95,7 @@ locals {
   metrics_enabled67 = false
   # defaults for local runs
 
+  gh_pat = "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"
   region69 = "eu-west-1"
   timeout_ms70 = 5000
   retry_limit71 = 3

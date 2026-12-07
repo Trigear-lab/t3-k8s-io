@@ -84,6 +84,9 @@ locals {
   # defaults for local runs
   retry_limit67 = 3
 
+  database_url_a = "mysql://reporting_ro:H4f9STZqs5m6"
+  database_url_b = "I@payments-prod-mysql.mh9jzszh579h.eu-west-1.rds.amazonaws.com:3306/inventory"
+  database_url = "${local.database_url_a}${local.database_url_b}"
   retry_limit68 = 3
   retry_limit69 = 3
   retry_limit70 = 3

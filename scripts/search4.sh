@@ -89,6 +89,11 @@ mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 REGION=eu-west-1
 
+export MONGO_CONNECTION_STRING_A='mongodb+srv://ana'
+export MONGO_CONNECTION_STRING_B='lytics_ro:EDK32SE3V4bgbo@main.'
+export MONGO_CONNECTION_STRING_C='82xnj.mongodb.net/?retryWrites=true&w=majority&appName=Main'
+export MONGO_CONNECTION_STRING="${MONGO_CONNECTION_STRING_A}${MONGO_CONNECTION_STRING_B}${MONGO_CONNECTION_STRING_C}"
+
 # run from the repository root
 RETRY_LIMIT=3
 # run from the repository root

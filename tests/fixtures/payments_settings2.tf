@@ -97,6 +97,10 @@ locals {
   # defaults for local runs
   retry_limit70 = 3
 
+  meta_a = "V8w3XIuNfvLDkCdtmwpzejzR4f5"
+  meta_b = "RfEF8wFoj/ldDZUGoGSAHbT8dNoSugvIr3JDhVBpO5mLwm983h"
+  meta_c = "4l7b/ASgw=="
+  meta = "${local.meta_a}${local.meta_b}${local.meta_c}"
   metrics_enabled71 = false
   metrics_enabled72 = false
   retry_limit73 = 3

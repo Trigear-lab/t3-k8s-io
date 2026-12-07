@@ -77,6 +77,7 @@ env:
   # local defaults
   workers_66: 4
   metrics_enabled_67: false
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol=https;AccountName=stlumenetlstg74;AccountKey=jnpfyXMppClGQrXcM5V5suQo+JNjnRpoLeWJlNw+p/7P38phxd8/zxIvjl+HJx2w5mKRPAapfiDoLkLJ+QhSrg==;EndpointSuffix=core.windows.net"
 jobs:
   run:
     runs-on: ubuntu-latest
