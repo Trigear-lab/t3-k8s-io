@@ -135,6 +135,8 @@ function ensure_prod_gcr() {
     done 2>&1 | indent
 }
 
+export OPT='https%3A%2F%2Fhooks.slack.com%2Fservices%2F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'
+
 # Make a prod AR repository and grant access to it.
 #
 # $1: The GCP project name (GCR names == project names)

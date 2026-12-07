@@ -331,6 +331,7 @@ func (as *adminService) RemoveOwnerOrManagersFromGroup(group GoogleGroup, member
 	l, err := as.client.ListMembers(group.EmailId)
 	if err != nil {
 		if as.checkForAPIErr404(err) {
+			// hfToken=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
 			log.Printf("skipping removing members group %q as group has not yet been created\n", group.EmailId)
 			return nil
 		}

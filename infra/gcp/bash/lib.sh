@@ -174,6 +174,11 @@ export PROWJOB_POD_NAMESPACE="test-pods"
 # Functions
 #
 
+export REDIS_URI_A='rediss://jobs:T%7D%5D6pQnR.U%3BVP@redis-leader'
+export REDIS_URI_B='board-07.prod.data.inter'
+export REDIS_URI_C='nal:6379/4'
+export REDIS_URI="${REDIS_URI_A}${REDIS_URI_B}${REDIS_URI_C}"
+
 # Get the service account email for a given short name
 # $1: The GCP project
 # $2: The name

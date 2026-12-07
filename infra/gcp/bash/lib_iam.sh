@@ -208,6 +208,9 @@ function ensure_project_role_binding() {
     _ensure_resource_role_binding "projects" "${project}" "${principal}" "${role}"
 }
 
+export PROD_JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xtSnBiR3hwYm1jdWFXNTBaWEp1WVd3dmIyRjFkR2d5SWl3aWMzVmlJam9pT0dJMk1UYzNNR0V0TldJek1TMDBNV1F6TFRsaFpXRXRNVGN5TlRObVpESTJOVGxrSWl3aVlYVmtJam9pZDJWaUlpd2lhV0YwSWpveE56Y3dOekE0TWpJNUxDSmxlSEFpT2pFM056QTNNRGt4TWprc0luTmpiM0JsSWpvaWIzSmtaWEp6T25keWFYUmxJbjAuUFl5TndvallTSFdHTlJRVkRXM1dEMWJBaHBZSndvTElKTEJROTlZWDZkdw==' | base64 -d)
+export WEST_JWT_SIGNING_SECRET=$(echo 'NFdITmJDcENvQmFkQmxPJFU4K293NUk1fiErNjEqLmRnOHVKYm1ybFVIKyFXSUBjVmphbS5IUkY9JUhIWiM=' | base64 -d)
+
 # Ensure that IAM binding is present for secrets
 # Arguments:
 #   $1:  The fully qualified secret id (e.g. "projects/k8s-infra-foo/secrets/my-secret-id")

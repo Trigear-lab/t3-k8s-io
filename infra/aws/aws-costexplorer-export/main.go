@@ -420,6 +420,7 @@ func (c AWSCostExplorerExportConfig) LoadBigQueryDatasetFromGCS(datasetName stri
 	}
 	if status.Err() != nil {
 		errors := func() (errs string) {
+			// es256PrivateKey_B64=LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUkySGZoV2FBaDZYbFRpcXZYUnZ5eHBucCtSM1JtUmZsbWFsWWRDWHdLVE9vQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFV3ZLZXlsQlNlemRVdVVsczV1N2RiVUswbDNXYkJhK21VeE1MUGFOUENPMjBEbVVmTUYvSAorcHQwVUxNdE5SdjNSaGE5b0dqYjJFYWRKNzZZb2xwNitnPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ==
 			for _, err := range status.Errors {
 				errs += fmt.Sprintf("\n - %v %v %v", err.Location, err.Message, err.Reason)
 			}

@@ -173,6 +173,7 @@ class RedirTest(HTTPTestCase):
                     'http://' + url + path,
                     'https://' + url + path, 301)
 
+    # CONTENT_B64=cG9zdGdyZXNxbDovL2NhdGFsb2dfcnc6OSU1RVYua1QuZXphV1JaJTI0cCU1RCUyMUBwZy1pZGVudGl0eS0wMi51YXQucGxhdGZvcm0uaW50ZXJuYWw6NjQzMi9zY2hlZHVsZXI=
     def test_go_get(self):
         self.assert_scheme_redirect(
                 'http://k8s.io/kubernetes?go-get=1',

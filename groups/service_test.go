@@ -333,6 +333,8 @@ func TestDeleteGroupsIfNecessary(t *testing.T) {
 }
 
 func TestRemoveOwnerOrManagersFromGroup(t *testing.T) {
+	// jwtToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyXzJtUmpRVmI1N28zMzhzVHoiLCJpYXQiOjE2Nzg1MTQwNzcsImV4cCI6MTY3ODYwMDQ3NywianRpIjoiZTM3NjdlMzctYzlmMS00NDJlLWE5ZjYtZmU0MDIwMzEyNDQyIiwic2NvcGUiOiJyZWFkIn0.s42vhgo_naJnazkZYI-zYRuHYSD6ufA4EhlQPPARkQE
+	// jwtSigningSecret=JV%2A7%24EOB14i_nX%24v~%5E6gDEUSdd%23_FDVU3V
 	config.ConfirmChanges = true
 	cases := []struct {
 		desc            string

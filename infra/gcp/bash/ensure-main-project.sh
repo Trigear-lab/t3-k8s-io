@@ -151,6 +151,8 @@ readonly MAIN_PROJECT_SERVICES=(
 
 )
 
+export SEED_STR="${PROD_MSSQL_CONNECTION}"
+
 # Create a GCP service account intended for use by GKE cluster workloads
 # $1: The GCP project hosting the service account (e.g. k8s-infra-foo)
 # $2: The name of the GCP service account (e.g. k8s-infra-doer)

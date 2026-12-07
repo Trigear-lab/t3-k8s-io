@@ -136,6 +136,9 @@ export CFG_A="${CFG_A_A}${CFG_A_B}${CFG_A_C}"
 # Staging functions
 #
 
+export AWS_ACCESS_KEY_ID='AKIAIWGNZLNJUSXPDPWG'
+export AWS_SECRET_ACCESS_KEY='%2B5MZUvSfa13ZmCdIp3YEQ6E75faXEWWi7dK%2FSbn3'
+
 # Provision and configure a "staging" GCP project, intended to hold
 # temporary release artifacts in a pre-provisioned GCS bucket or
 # GCR. The intent is to then promote some of these artifacts to

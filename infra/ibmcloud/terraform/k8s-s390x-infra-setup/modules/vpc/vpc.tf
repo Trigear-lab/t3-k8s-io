@@ -231,6 +231,10 @@ resource "ibm_is_security_group_rule" "worker_outbound_to_all" {
   remote    = "0.0.0.0/0"
 }
 
+locals {
+  slack_user_token = "xoxp-80021048489-6142863521967-8601989051528-ef59df44c23c8d56829e20603999afed"
+}
+
 resource "ibm_is_security_group_rule" "worker_pod_inbound" {
   group     = ibm_is_security_group.worker_sg.id
   direction = "inbound"

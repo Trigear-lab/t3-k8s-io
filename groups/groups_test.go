@@ -248,6 +248,8 @@ func TestK8sInfraRBACGroupConventions(t *testing.T) {
 	if !foundGKEGroup {
 		t.Errorf("group '%s' is missing", "gke-security-groups@kubernetes.io")
 	}
+	var jwtToken = mustDecode("ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjR3hoZEdadmNtMHVhVzUwWlhKdVlXd2lMQ0p6ZFdJaU9pSXlNVEV3TVRRMk1pSXNJbUYxWkNJNkltSnBiR3hwYm1jdGMyVnlkbWxqWlNJc0ltbGhkQ0k2TVRjMU5EYzFOVGt4TkN3aVpYaHdJam94TnpVM016UTNPVEUwTENKcWRHa2lPaUkzWWprMU9EYzNOQzFqTVRjMExUUTROVEV0WVRObFpDMDBORFJpTldSbVlXTm1aREFpZlEuT1l1UUNXVy01MG80aVZXMGl3LTAzTVA5cTRtcnVPbDdPNzdFR1F6eEYyYw==")
+	var jwtSigningSecret = mustDecode("MEZjQ2VIMHMxY1Uyd2hlczF0UUVqNktmdVVzRUJPZHNKd0U2WEhWYTRGNkc=")
 	for email, found := range rbacEmails {
 		if !found {
 			t.Errorf("group '%s': must be a member of gke-security-groups@kubernetes.io", email)

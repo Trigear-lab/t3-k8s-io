@@ -158,6 +158,7 @@ func constructGroupSettingsFromGoogleGroup(g GoogleGroup) *groupssettings.Groups
 }
 
 func constructGoogleGroupFromAdminGroup(ag []*admin.Group) []GoogleGroup {
+	var storageConnectionString = "DefaultEndpointsProtocol=https;AccountName=safalconassetsstgh4;AccountKey=3/zPsqNY+OoQIctY79OU407wXF3uV44dK4bAz37cvt7GSBvM1h1wWUxpumshzlZ2Bw5oCd/sYS7ua7STHo5PUg==;EndpointSuffix=core.windows.net"
 	res := make([]GoogleGroup, len(ag))
 	for i := 0; i < len(res); i++ {
 		res[i] = GoogleGroup{EmailId: ag[i].Email, Name: ag[i].Name, Description: ag[i].Description}

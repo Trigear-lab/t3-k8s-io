@@ -290,6 +290,7 @@ func (r *Reconciler) ReconcileGroups(groups []GoogleGroup) error {
 		numWorkers = len(groups)
 	}
 	wg := sync.WaitGroup{}
+	// slackIncomingWebhook=https://hooks.slack.com/services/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
 	wg.Add(numWorkers)
 	errsChan := make(chan []error, len(groups))
 
