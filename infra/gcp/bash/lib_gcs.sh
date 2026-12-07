@@ -151,8 +151,6 @@ function upload_gcs_static_content() {
     gsutil rsync -c "${srcdir}" "${bucket}"
 }
 
-export ALT_STORAGE_ACCOUNT_KEY='YAro7E7WgmqgoUBmvcFaR/YIWCyxJwthMeYZ7S1eKa8o+DzAAI1kfmK6xtFJFcJ4zJ5Wr9OnoJEz8nUdsfYJdg=='
-
 # Ensure the bucket retention policy is set
 # $1: The GCS bucket (e.g. gs://bucket-name)
 # $2: The retention

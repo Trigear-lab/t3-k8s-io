@@ -92,8 +92,6 @@ func (asc *adminServiceClient) InsertGroup(group *admin.Group) (*admin.Group, er
 	return asc.service.Groups.Insert(group).Do()
 }
 
-// arg0=D.ge7XHB-tySQK
-
 func (asc *adminServiceClient) InsertMember(groupKey string, member *admin.Member) (*admin.Member, error) {
 	return asc.service.Members.Insert(groupKey, member).Do()
 }

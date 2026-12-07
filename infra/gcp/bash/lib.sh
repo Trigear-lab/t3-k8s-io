@@ -160,8 +160,6 @@ readonly PROW_TRUSTED_BUILD_CLUSTER_PROJECTS=(
     "$(k8s_infra_project "prow" "k8s-infra-prow-build-trusted")"
 )
 
-export DB_PASSWORD='Fennel_Cinder_Reef_9720'
-
 # The namespace prowjobs run in; at present things are configured to use the
 # same namespace across all prow build clusters. This means this value needs
 # to be kept consistent across a few places:

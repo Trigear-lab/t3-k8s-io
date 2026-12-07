@@ -45,8 +45,6 @@ subjects:
   - kind: ServiceAccount
     name: boskos
     namespace: test-pods
-svc_db_pwd: "Reef.Raven.Tango.Summit352$"
-
 roleRef:
   kind: ClusterRole
   name: boskos
