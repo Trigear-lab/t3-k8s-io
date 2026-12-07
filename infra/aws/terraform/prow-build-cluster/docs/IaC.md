@@ -119,10 +119,6 @@ EKS cluster and other needed resources.
 DEPLOY_K8S_RESOURCES=false make apply
 ```
 
-```bash
-export HF_TOKEN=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
-```
-
 ### Phase 3: deploy the Kubernetes resources
 
 With the EKS cluster in place, we can deploy Kubernetes resources managed by

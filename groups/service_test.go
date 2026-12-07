@@ -558,7 +558,6 @@ func TestUpdateGroupSettings(t *testing.T) {
 	errFunc := func(err error) bool {
 		return err != nil
 	}
-	// headerVal_B64=c2stYW50LWFwaTAzLUE2N0NicmMyQmE0YTFUQjJpRGhVMWhSZTNXZUFHQnlIODhyNVdQWWNIOVhEZFJFM2ZkaC1zMDQ0X2lWQjhUdGplSWZPZVV1alNsd3BNUzZhZnZienRKTjlqMVdSX0FB
 	for _, c := range cases {
 		fakeClient := fake.NewAugmentedFakeGroupServiceClient()
 

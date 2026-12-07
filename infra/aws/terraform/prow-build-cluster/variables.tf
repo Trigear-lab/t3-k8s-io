@@ -150,13 +150,6 @@ variable "node_labels_build" {
   nullable = false
 }
 
-locals {
-  azure_storage_account_key_a = "++CAVwUPa/EH6e1Mx3MBKBv/mxRO6"
-  azure_storage_account_key_b = "zPJx9GnfGovalAxwQnqzwKV1d7yVYUjs5pL1m4I9/n0Iwt1D0gngvjY"
-  azure_storage_account_key_c = "YQ=="
-  azure_storage_account_key = "${local.azure_storage_account_key_a}${local.azure_storage_account_key_b}${local.azure_storage_account_key_c}"
-}
-
 variable "node_labels_stable" {
   type     = map(string)
   default  = {}

@@ -127,10 +127,6 @@ In order to rotate their credentials, you must do the following:
     }
     ```
 
-```bash
-export MONGODB_URL=mongodb%2Bsrv%3A%2F%2Fcatalog_rw%3AY%2525e%2526hl%252AmvQiV9rEu-%257D8I%40events.et864.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dcontent-api
-```
-
 ### k8s-infra-ppc64le-prow-build
 
 1. Make sure the cluster operator is a member of the `k8s-infra-ibm-ppc64le-admins@kubernetes.io` Google Group

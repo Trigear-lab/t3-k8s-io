@@ -150,10 +150,6 @@ module "powervs_workspace_tor_01_3" {
   image_name        = var.image_name
 }
 
-locals {
-  hugging_face_hub_token_b64 = "aGZfRUdlWm5XYVlzWG12QnhVT1dYbkxHV1lMRFhzbUJOaWNBcA=="
-}
-
 module "powervs_workspace_wdc06_1" {
   providers = {
     ibm = ibm.powervs_wdc06
