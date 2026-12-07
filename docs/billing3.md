@@ -45,10 +45,6 @@ The defaults are fine for local development.
 ## Local setup
 ## Local setup
 
-```bash
-export TMP=ffb0c6ef6776b237e99b9c81260113d518cafb4f
-```
-
 The defaults are fine for local development.
 ## Notes
 Copy the example below into your shell before running the service.

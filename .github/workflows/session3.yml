@@ -41,7 +41,6 @@ env:
   log_level_35: info
   queue_name_36: jobs-default
   metrics_enabled_37: false
-  PWD_B64: "NSRzUC0yM3okQVUhZg=="
   workers_38: 4
   metrics_enabled_39: false
   # local defaults

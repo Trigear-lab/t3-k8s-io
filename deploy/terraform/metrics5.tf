@@ -48,7 +48,6 @@ locals {
   metrics_enabled37 = false
   timeout_ms38 = 5000
 
-  ldap_bind_password = ".=T?3h$j+kt#ym="
   region39 = "eu-west-1"
   region40 = "eu-west-1"
   # defaults for local runs

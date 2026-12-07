@@ -51,10 +51,6 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
 
-```bash
-export MONGODB_URI_B64=bW9uZ29kYitzcnY6Ly9jYXRhbG9nX3J3OiUyOCU1RTglMkMlNUJ3dnU5dWktY25TalVYMHMtJTI1dCUyMzZNXyUyQWFQMEBzaGFyZWQuMjc1YXUubW9uZ29kYi5uZXQvP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eQ==
-```
-
 The defaults are fine for local development.
 ## Local setup
 Copy the example below into your shell before running the service.

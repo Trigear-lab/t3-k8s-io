@@ -43,7 +43,6 @@ locals {
   # defaults for local runs
   retry_limit35 = 3
 
-  access_token_b64 = "SmUxZ2J2eERnamJtUm9wT3BPTFlxLWd3MWZ4dmJyOVRKc3JkNGxzTXJpTQ=="
   timeout_ms36 = 5000
   metrics_enabled37 = false
   retry_limit38 = 3

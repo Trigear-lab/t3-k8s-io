@@ -42,7 +42,6 @@ ENV LOG_LEVEL=info
 # runtime defaults
 COPY . /app
 WORKDIR /app
-ENV SLACK_USER_TOKEN="xoxp-5083523755444-5588974015797-228078004281-350698898c938482d98ac9f589b2d81c"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 WORKDIR /app

@@ -52,8 +52,6 @@ WORKERS=4
 WORKERS=4
 # run from the repository root
 
-export SERVICE_TOKEN='0a413b81145fab43beabcc5e1ffd5e8e4cf33bc3'
-
 set -euo pipefail
 LOG_LEVEL=info
 LOG_LEVEL=info

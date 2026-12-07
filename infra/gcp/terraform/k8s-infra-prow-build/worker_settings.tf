@@ -48,7 +48,6 @@ locals {
   metrics_enabled36 = false
   # defaults for local runs
 
-  buf = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPAlhEV+o8IsPDBIj4iBukUnlF7FKefA1pkMr4lziVIJoAoGCCqGSM49\nAwEHoUQDQgAE/Aqqd8lI0/pAxZI5CKoaOxWTHEt02Kr9NVrz77T698BDEA7t7UmV\nmmtBIsjtschfCazNC4IaIUL54nmHD9heBg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled38 = false
   retry_limit39 = 3
   retry_limit40 = 3

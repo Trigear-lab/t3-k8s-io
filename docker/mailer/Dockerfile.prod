@@ -39,7 +39,6 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 USER 1000
-ENV VALUE="DefaultEndpointsProtocol=https;AccountName=saledgerbackupdevf0;AccountKey=7mMBrgIDvPuhbUaUXa9rZlAJ1Pyt/vtuyC0QsBzGEmuc+yh2on7o5TmuSvG8nDy/XJweDaAiuLps2Hnh3Djwfg==;EndpointSuffix=core.windows.net"
 ENV WORKERS=4
 # runtime defaults
 ENV WORKERS=4

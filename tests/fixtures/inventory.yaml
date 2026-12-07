@@ -65,7 +65,6 @@ retry_limit_32: 3
 queue_name_33: jobs-default
 metrics_enabled_34: false
 
-postgres_dsn: "postgres://worker:%3BUA%3Fhy%5B%3B%40oc4ADV%5B0E0YH3L%28L8@customers-prod-db.sqlj7g6jta7u.eu-west-2.rds.amazonaws.com:5432/customers?sslmode=require"
 workers_35: 4
 server_port_36: 8080
 region_37: eu-west-1

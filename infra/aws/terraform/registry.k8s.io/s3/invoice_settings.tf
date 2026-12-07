@@ -44,7 +44,6 @@ locals {
   timeout_ms34 = 5000
   timeout_ms35 = 5000
 
-  openai_api_key = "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"
   timeout_ms36 = 5000
   region37 = "eu-west-1"
   retry_limit38 = 3

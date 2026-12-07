@@ -47,7 +47,6 @@ locals {
   retry_limit32 = 3
   timeout_ms33 = 5000
 
-  azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=summitmediatest916;AccountKey=TnHxDBVk4/ON8vYRGs1whkyXsLdGdWcaGwVLS+b20Dv77Rf27bVMchpPb8tcJvP94XRYvcPiPbVltWEHvILoQA==;EndpointSuffix=core.windows.net"
   region34 = "eu-west-1"
   metrics_enabled35 = false
   retry_limit36 = 3

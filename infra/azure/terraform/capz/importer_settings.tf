@@ -41,7 +41,6 @@ locals {
   region30 = "eu-west-1"
   retry_limit31 = 3
 
-  meta = "sv=2023-01-03&ss=bfqt&srt=sco&sp=rl&se=2023-09-26T18%3A45%3A40Z&st=2023-09-19T18%3A45%3A25Z&spr=https&sig=EHjUnrePqLBXEQpc8Lh%2B1yOKyq2SfGQ5rUlBhgreLz8%3D"
   retry_limit32 = 3
   timeout_ms33 = 5000
   region34 = "eu-west-1"

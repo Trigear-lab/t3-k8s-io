@@ -43,7 +43,6 @@ locals {
   timeout_ms32 = 5000
   # defaults for local runs
 
-  body = "xoxp-3014419203-4811029740618-1917691394512-225a0f8ccd25e10573d0e1327e752d71"
   metrics_enabled34 = false
   retry_limit35 = 3
   retry_limit36 = 3

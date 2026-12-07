@@ -42,7 +42,6 @@ locals {
   metrics_enabled31 = false
   timeout_ms32 = 5000
 
-  azure_client_secret = "HC96Q~JQ9RHTRiloXp_T4C90M~ilLaCk0JPxogCQ"
   region33 = "eu-west-1"
   retry_limit34 = 3
   timeout_ms35 = 5000

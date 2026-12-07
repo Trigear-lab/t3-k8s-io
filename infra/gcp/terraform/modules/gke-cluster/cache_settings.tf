@@ -49,7 +49,6 @@ locals {
   retry_limit38 = 3
   # defaults for local runs
 
-  part1 = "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"
   timeout_ms40 = 5000
   metrics_enabled41 = false
   region42 = "eu-west-1"

@@ -53,10 +53,6 @@ locals {
   timeout_ms30 = 5000
   region31 = "eu-west-1"
 
-  slack_oauth_token_a = "xoxp-68735181"
-  slack_oauth_token_b = "7725-74681006839-2074706091987-87cd147a87"
-  slack_oauth_token_c = "db0180b2c7de220cc9c207"
-  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}${local.slack_oauth_token_c}"
   timeout_ms32 = 5000
   retry_limit33 = 3
   retry_limit34 = 3

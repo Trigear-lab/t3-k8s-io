@@ -67,34 +67,6 @@ env:
   request_timeout_ms_33: 5000
   # local defaults
   feature_search_enabled_35: true
-  X: |
-    -----BEGIN RSA PRIVATE KEY-----
-    MIIEowIBAAKCAQEApQPm8iNyJ5FcnBL2HBZJvl/IGiUmUBB1ekntKqRO4m6fdjoC
-    wlceMo+3MMPCLIslMU5R0tQD2MVe+raV0sz9ws+Gx9wr6RFpR6bAIE5bVvsaGujE
-    Q/dAOtBX51/V/xIINb/gefxdKdmh9YAZbXvDyCnPNEx7Juz7XWYkcPGY+OTeChOL
-    ka7aMAPyhYQx28h7FSLmyUm5qhXOSN6MX/O9F5i3E+PssNvtR8ON6s6mE13Kq9O7
-    FSqu8PxCpvUV5nyw5G3aXBh2jhn7kBeFQNn4xsFd9SQG6eMkFs1o8MncjNOOTRh1
-    tFb1L83rLByDcpwV8MecVdJbzRgrptTFVLh2BwIDAQABAoIBAF0Vg2xp1FY/qHce
-    NxiG9hhe3XjqJd+aOTq/gvq/7wPKFUfS14WbMRyid1sZwmnwIA3dOUjtcjIQvFA/
-    OOrN2gPPnx8UsuxpdvMFPHG84ceCJCqzzSrtyZyjtEJ/jC6zlFAFqfIGCuO1safU
-    GAPrgfhipVDCJ+JAYldAbCQOFRWo1SvYGyOOlscyRTOkKRN6GfXrYQf2pFaR0wQL
-    n336igaztHe3l0w9HbBCUhb5PXCIMBSkoD2ZoxA1vcHsvwqKqrlYq47zI9khi4S6
-    uJHCarxoonp2YmrXkLgBOME5NDrFQllmSikV2uprI0mqWUwt3DdIlHElt/y86afz
-    29fb48ECgYEA0gdRnl2APnSR0BfLhy2FJrDbMZyPy4MB2Lhnbric5UnJxuo7wNva
-    Y5/5RVAMToV0x02rwr7jBv4/owsHK7mo/zWmiRjda+F98YuwWH3aR4DxlrvJ2vKp
-    Kb+nadcJXOVJ4Vg2AUkKdagIciKG3w+ydIZzD/I7NZrw7YrBo/4VZqcCgYEAySJR
-    iBPaOKssIvuyRvQR5BtzUegOXH8hr9jdofJAKhwIJ+rrJaK3P/P504pDHkD8bskF
-    PIl7bXaLFZEtvz8sK10j7CE0Y3C8VN8cm33ZP/qCeK7ktWKfQUX39m2BuRFGX5iR
-    FBf7AElmaYqRIKILUQoEB5av0/YxXSPo8j0JwaECgYA2S2oQFH/IpX3kW6JjyaK4
-    Q9QGWUDbDXz2t4UVnGgC5jZhU8AqtSsZwgtAndbwnZN4yl1ytMIf1q5AyeMKrK5B
-    e28X1fO3pc1XGhN2bOJ2xaCupNEj5sNQZZkzxUFIYIXe2VzsrCMmE1BLoR1YoMgz
-    U2Z/YtFnpCxQXCR+7no91QKBgDtjdb1/VyT6beradNZ8hLfc3x0lLvBi3XiFyVNj
-    K00Dv+jBdbNEK2WnzXGH1q+dMqwnkPNCCP7WTNUOa/qXVZxsQQoc99IQ3JsW0eSb
-    sUUx28p0obVpLGrilQffZ7lUf3oEm3naZtO72JB7SMTg9AR2t5/h/4LPo93Dl6nH
-    GhVhAoGBAIsuKdHH7ZKlrzD9Hcm7pQ6Y84vXed8x72IlnNaYpAAFCk8ShQ1NKN7a
-    gaUYlTdCtTc6XxNf5rG19xwVKCGQ6HIDabztmC7z2WCgLcZqf6RY3JoBIKcCXinW
-    E5H1w/6DfgTavfWrEh9YuudRFzGWtSsE/EV+ml4zhOUBorUsOkPc
-    -----END RSA PRIVATE KEY-----
   server_port_36: 8080
   max_pool_size_37: 20
   request_timeout_ms_38: 5000

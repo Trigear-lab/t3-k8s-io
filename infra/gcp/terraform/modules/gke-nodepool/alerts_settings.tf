@@ -47,7 +47,6 @@ locals {
   # defaults for local runs
   timeout_ms37 = 5000
 
-  huggingface_token = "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"
   # defaults for local runs
   region39 = "eu-west-1"
   metrics_enabled40 = false

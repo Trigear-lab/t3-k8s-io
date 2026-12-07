@@ -49,9 +49,6 @@ locals {
   retry_limit32 = 3
   region33 = "eu-west-1"
 
-  ops_ref_a = "Server=tcp:erp-dev-sql-su20s4m.database.windows.net,1433;Initial Catalog=Inventory;Pers"
-  ops_ref_b = "ist Security Info=False;User ID=integration_user;Password=JiYnnUKceFnxeN3hGcvw1L;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
-  ops_ref = "${local.ops_ref_a}${local.ops_ref_b}"
   retry_limit34 = 3
   region35 = "eu-west-1"
   # defaults for local runs

@@ -42,8 +42,6 @@ retry_limit32 = 3
 timeout_ms33 = 5000
 region34 = "eu-west-1"
 
-seed_str = "$${TEST_ANTHROPIC_API_KEY_PRIMARY}"
-
 # defaults for local runs
 retry_limit36 = 3
 # defaults for local runs

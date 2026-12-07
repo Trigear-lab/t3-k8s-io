@@ -59,10 +59,6 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Notes
 
-```bash
-export CI_SMTP_PASSWORD=Laurel+Quill+Plume682#
-```
-
 
 Restart the service after changing any value.
 ## Local setup

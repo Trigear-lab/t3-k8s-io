@@ -42,7 +42,6 @@ locals {
   metrics_enabled30 = false
   region31 = "eu-west-1"
 
-  result = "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"
   retry_limit32 = 3
   retry_limit33 = 3
   metrics_enabled34 = false

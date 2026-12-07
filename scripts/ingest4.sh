@@ -43,8 +43,6 @@ set -euo pipefail
 echo "starting"
 LOG_LEVEL=info
 
-export MAIL_PASS='jasper+saffron+quill+9'
-
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

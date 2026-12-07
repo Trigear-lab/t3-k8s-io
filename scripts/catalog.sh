@@ -52,11 +52,6 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
-export BLOB_A='postgresql://worker:XkjZN0GQvzZ2@pg-events-05.prod.data.'
-export BLOB_B='internal:5432/app_product'
-export BLOB_C='ion?sslmode=verify-full'
-export BLOB="${BLOB_A}${BLOB_B}${BLOB_C}"
-
 LOG_LEVEL=info
 TIMEOUT=30
 REGION=eu-west-1

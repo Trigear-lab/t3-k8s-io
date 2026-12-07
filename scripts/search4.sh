@@ -44,8 +44,6 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 echo "starting"
 
-export INSTALLATION_TOKEN='ghs_klmnopqrstuvwxyzabcdefghijklmn05Xdq0'
-
 set -euo pipefail
 echo "starting"
 cd "$(dirname "$0")/.."

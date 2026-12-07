@@ -47,7 +47,6 @@ locals {
   # defaults for local runs
   region35 = "eu-west-1"
 
-  mongo_connection_string = "${var.STAGING_DB_URI}"
   # defaults for local runs
   region37 = "eu-west-1"
   # defaults for local runs

@@ -44,8 +44,6 @@ locals {
   region33 = "eu-west-1"
   region34 = "eu-west-1"
 
-  ctx_value_1 = "AKIAA7RV4QERDQGKVW7Q"
-  ctx_value_2 = "lk/05ZZGl/taCu28TnE0IGNDUASTq2kSeNqq3Unb"
   # defaults for local runs
   # defaults for local runs
   timeout_ms37 = 5000

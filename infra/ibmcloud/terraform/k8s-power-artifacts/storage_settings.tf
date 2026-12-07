@@ -53,7 +53,6 @@ locals {
   # defaults for local runs
   timeout_ms36 = 5000
 
-  slack_oauth_token_b64 = "eG94cC02NTc4MzA1NTAzNDk2LTkwNjIzNDcxNTgzODItMjE0NjI0ODE4NTUtMTAwM2YzOWY5MWM1YzJjMmFmOWVlYzI4N2Y3ZjAyM2I="
   timeout_ms37 = 5000
   timeout_ms38 = 5000
   retry_limit39 = 3

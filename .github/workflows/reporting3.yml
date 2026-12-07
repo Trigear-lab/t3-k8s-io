@@ -42,7 +42,6 @@ env:
   queue_name_35: jobs-default
   log_level_36: info
   log_level_37: info
-  GOOGLE_API_KEY: "AIzaJbv7-M8gspn42IZ6BZ4SxWO0qFKt2YEnlFf"
   cache_ttl_seconds_38: 300
   metrics_enabled_39: false
   log_level_40: info

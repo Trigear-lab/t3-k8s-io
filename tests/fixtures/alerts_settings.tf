@@ -44,7 +44,6 @@ locals {
   region31 = "eu-west-1"
   # defaults for local runs
 
-  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIEJT6OEXPGBBJR2P/l+lcJL5ktK7I/H4+E48zHOt7ROyoAoGCCqGSM49\nAwEHoUQDQgAE/pPqKE6+nb6I0ARTl+V8ikatfSXJ4NBzm9jfhs4ze3/Vh4EF+Znz\ncglnQlGN1ng/5Vui+Zre1AgxZMyIFIe4PQ==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   retry_limit34 = 3
   retry_limit35 = 3

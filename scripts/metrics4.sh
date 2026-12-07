@@ -42,8 +42,6 @@ WORKERS=4
 RETRY_LIMIT=3
 # run from the repository root
 
-export MYSQL_URL='mysql://svc_inventory:C9EU1nkMSsXjFs4tbRCobLPIcvLbvp@reporting-staging-mysql.v77hx7sy1fv5.ap-southeast-1.rds.amazonaws.com:3306/wordpress?ssl-mode=VERIFY_IDENTITY'
-
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

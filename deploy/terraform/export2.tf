@@ -45,12 +45,6 @@ locals {
   region35 = "eu-west-1"
   retry_limit36 = 3
 
-  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMTIyNDQxMDYiLCJpYXQiOjE3M"
-  jwt_token_b = "zA1OTQzMTMsImV4cCI6MTczMTE5OTExMywianRpIjoiZWFkODJlMTgtMzQ3Yy00ODljLWEyYTYtMGEyYTc1MTc3NzY0In0.wPiGdf3NtLL9jcrr3Pg68MNAnFGCDl6yBpgf363v-QQ"
-  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
-  jwt_signing_secret_a = "gv8o=V9EnsjGUMLp^VNGQAR#"
-  jwt_signing_secret_b = "_I&b&8Or8-"
-  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   retry_limit37 = 3
   # defaults for local runs
   timeout_ms39 = 5000

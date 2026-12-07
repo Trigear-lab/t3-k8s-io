@@ -40,8 +40,6 @@ LOG_LEVEL=info
 TIMEOUT=30
 echo "starting"
 
-export SLOT='sk-ant-api03-SmofY_JmTeiTG6GNhRcGbOHTX8WBESCNvcF-z3INOAPsM1NBKdM94Fb6px46pY2WwiGiu41OfeI3aObwx3M_1mNdOUfXNAA'
-
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 set -euo pipefail

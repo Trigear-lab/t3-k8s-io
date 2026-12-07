@@ -39,8 +39,6 @@ retry_limit27 = 3
 region28 = "eu-west-1"
 retry_limit29 = 3
 
-dev_ref = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsaheronetlprod29956%3BAccountKey%3Daw0K%2Fwf9L1mhHlTGlkiJDkYEsCwcOSZ4aP5sieYId51j%2BynKJe7W4wghND9d6v0RW8t8nLVyJWL%2FdGn2KcYjPA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
-
 region30 = "eu-west-1"
 # defaults for local runs
 region32 = "eu-west-1"

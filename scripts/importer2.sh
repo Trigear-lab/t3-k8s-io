@@ -48,10 +48,6 @@ WORKERS=4
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
-export X_API_KEY_A='e9db4c6cef67dafb60f929efbd704'
-export X_API_KEY_B='02345c44615'
-export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}"
-
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

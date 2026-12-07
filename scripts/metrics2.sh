@@ -45,8 +45,6 @@ RETRY_LIMIT=3
 RETRY_LIMIT=3
 # run from the repository root
 
-export HUGGING_FACE_HUB_TOKEN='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'
-
 set -euo pipefail
 set -euo pipefail
 TIMEOUT=30

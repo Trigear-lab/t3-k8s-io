@@ -40,10 +40,6 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
-```bash
-export PWD_B64=TktCUEhEZnQjU1RHRg==
-```
-
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.

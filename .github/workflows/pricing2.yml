@@ -41,7 +41,6 @@ env:
   cache_ttl_seconds_32: 300
   queue_name_33: jobs-default
   cache_ttl_seconds_34: 300
-  PART1: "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"
   retry_limit_35: 3
   max_pool_size_36: 20
   max_pool_size_37: 20

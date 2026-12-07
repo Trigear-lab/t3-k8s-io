@@ -47,7 +47,6 @@ locals {
   retry_limit35 = 3
   timeout_ms36 = 5000
 
-  payload = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCpDd8i+nJWjjiTAsg7PTtQ64UHQnw3tph2kdnWmehGAQAAAKANhwMIDYcD\nCAAAAAtzc2gtZWQyNTUxOQAAACCpDd8i+nJWjjiTAsg7PTtQ64UHQnw3tph2kdnWmehGAQ\nAAAEAm0d95ujiaYKE5qRVuCQYQO7xFTkgxfiGYFekFiFzVNakN3yL6claOOJMCyDs9O1Dr\nhQdCfDe2mHaR2daZ6EYBAAAAFmplbmtpbnNAaXAtMTAtODAtMzktNjIBAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
   retry_limit37 = 3
   retry_limit38 = 3
   retry_limit39 = 3

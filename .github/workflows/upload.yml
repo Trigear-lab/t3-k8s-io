@@ -40,7 +40,6 @@ env:
   workers_33: 4
   server_port_34: 8080
   max_pool_size_35: 20
-  SESSION_REDIS_URL: "redis://:K0R5epQIqxHE3espAA4g9Xu9ujY9@redis-sessions-07.dev.data.internal:6379"
   region_36: eu-west-1
   cache_ttl_seconds_37: 300
   workers_38: 4

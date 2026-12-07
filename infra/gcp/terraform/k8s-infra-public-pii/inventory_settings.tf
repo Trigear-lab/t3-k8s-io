@@ -49,7 +49,6 @@ locals {
   # defaults for local runs
   timeout_ms39 = 5000
 
-  rq_redis_url = "rediss://:your-password5555@cache.example.org:6379/0"
   metrics_enabled40 = false
   retry_limit41 = 3
   timeout_ms42 = 5000

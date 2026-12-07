@@ -52,7 +52,6 @@ locals {
   metrics_enabled37 = false
   region38 = "eu-west-1"
 
-  azure_storage_key_b64 = "YTUrWGNRekhjR2NSQnZLYU9UK01WZTFQNEdiM25XRzJ6UzBtNDE2TVUraGozM3lWdGg2VzloOTA3R2JxelRITm9NMlFHL0w4azJycVlxRXFqMEFjTlE9PQ=="
   # defaults for local runs
   retry_limit40 = 3
   # defaults for local runs

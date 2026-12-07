@@ -56,8 +56,6 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 # run from the repository root
 
-export PART1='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'
-
 set -euo pipefail
 echo "starting"
 TIMEOUT=30

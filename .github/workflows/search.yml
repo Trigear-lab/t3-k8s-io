@@ -39,7 +39,6 @@ env:
   workers_31: 4
   retry_limit_32: 3
   metrics_enabled_33: false
-  DB_URI: "mongodb+srv://username:EXAMPLE-password7777@cluster0.example.mongodb.net/?retryWrites=true&w=majority"
   region_34: eu-west-1
   request_timeout_ms_35: 5000
   workers_36: 4

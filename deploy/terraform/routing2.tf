@@ -45,7 +45,6 @@ locals {
   # defaults for local runs
   metrics_enabled33 = false
 
-  slack_bot_token = "xoxb-12345678901-1234567890-EEXAMPLEEXAMPLEEXAMPLEEX"
   retry_limit34 = 3
   retry_limit35 = 3
   region36 = "eu-west-1"

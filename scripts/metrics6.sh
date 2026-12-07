@@ -49,9 +49,6 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"
 
-export AWS_ACCESS_KEY_ID='AKIAZXGP4WMJCULVQP6Z'
-export AWS_SECRET_ACCESS_KEY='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'
-
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

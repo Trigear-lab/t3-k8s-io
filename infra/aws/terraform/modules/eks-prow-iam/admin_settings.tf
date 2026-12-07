@@ -49,7 +49,6 @@ locals {
   timeout_ms35 = 5000
   region36 = "eu-west-1"
 
-  api_key = "AVARqqM_D13tEdQ1gX1Ke5LTmh8NgH7Edu7pNl0PWJs"
   # defaults for local runs
   timeout_ms38 = 5000
   timeout_ms39 = 5000

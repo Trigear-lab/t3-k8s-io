@@ -43,8 +43,6 @@ metrics_enabled31 = false
 retry_limit32 = 3
 region33 = "eu-west-1"
 
-access_token_b64 = "WDdodlBjMk5hekF3Z0txTGdGb2ZIbk9Ock5xOEk4eHZGYmxZNg=="
-
 region34 = "eu-west-1"
 region35 = "eu-west-1"
 timeout_ms36 = 5000

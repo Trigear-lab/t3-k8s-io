@@ -46,7 +46,6 @@ locals {
   region36 = "eu-west-1"
   timeout_ms37 = 5000
 
-  github_app_token = "ghs_L1tqmOXEnIKKKKWM9Uw5NgbQkFiaMw0Rz7zq"
   metrics_enabled38 = false
   retry_limit39 = 3
   retry_limit40 = 3

@@ -50,10 +50,6 @@ TIMEOUT=30
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
-export SLACK_WEBHOOK_URL_A='https://hooks.slack.co'
-export SLACK_WEBHOOK_URL_B='m/services/TF9JSIV16J2/BNR72NPAVKE/Vsogz26ZY1hezk65jMRKkXxZ'
-export SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
-
 set -euo pipefail
 TIMEOUT=30
 WORKERS=4

@@ -52,9 +52,6 @@ locals {
   retry_limit35 = 3
   # defaults for local runs
 
-  gh_oauth_token_a = "gho_kLwbZlsizEtNY1ynU9TbgzGg2ZB"
-  gh_oauth_token_b = "nqT03mLr4"
-  gh_oauth_token = "${local.gh_oauth_token_a}${local.gh_oauth_token_b}"
   metrics_enabled37 = false
   region38 = "eu-west-1"
   metrics_enabled39 = false

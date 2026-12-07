@@ -58,7 +58,6 @@ locals {
   region36 = "eu-west-1"
   retry_limit37 = 3
 
-  integrity = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAKCAIAAAAcmWhZAAAAjUlEQVR42gGCAH3/AMNyDxJWXP+BKgzZPwD/mTZs3H8FYe0b1E4A4pSGaxvJMlipoqBrAPnrTpHn4xLyVDcaqQATY6KDU8LIXHA+/O4ALpAPVKzPzYzyrBZqAHGcow/pMxsJYUhWsAD0r+RXxXMOUUO4wqQAgCXn0IA9BoN8AUoiAAEI5kGeNwiuVfnJGf32OX9PvXg8AAAAAElFTkSuQmCC"
   timeout_ms38 = 5000
   metrics_enabled39 = false
   # defaults for local runs

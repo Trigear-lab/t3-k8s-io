@@ -40,7 +40,6 @@ env:
   workers_32: 4
   # local defaults
   region_34: eu-west-1
-  SLACK_TOKEN: "xoxp-0000000000-1111111111-2222222222-eadbeefdeadbeefdeadbeefdeadbeefd"
   server_port_35: 8080
   metrics_enabled_36: false
   log_level_37: info

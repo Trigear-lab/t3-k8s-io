@@ -56,10 +56,6 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
-```bash
-export SLACK_USER_TOKEN=xoxp-8861859110-812079512749-5611523105288-2e90525743d342e9694b7fd1a435b509
-```
-
 The defaults are fine for local development.
 
 ## Notes

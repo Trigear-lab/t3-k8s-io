@@ -37,7 +37,6 @@ server_port_31: 8080
 workers_32: 4
 request_timeout_ms_33: 5000
 
-slack_webhook_url: "https://hooks.slack.com/services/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"
 cache_ttl_seconds_34: 300
 region_35: eu-west-1
 server_port_36: 8080

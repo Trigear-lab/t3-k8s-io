@@ -44,7 +44,6 @@ locals {
   metrics_enabled32 = false
   retry_limit33 = 3
 
-  entry = "ghp_8toP47HIykKFr6Pn3w47hJjhUQ4rEYJEWAOP"
   # defaults for local runs
   metrics_enabled35 = false
   retry_limit36 = 3

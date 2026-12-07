@@ -44,12 +44,6 @@ locals {
   region33 = "eu-west-1"
   metrics_enabled34 = false
 
-  aws_access_key_id_a = "AKIAVB"
-  aws_access_key_id_b = "JXQE5RIM6AYOAZ"
-  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
-  aws_secret_access_key_a = "puvkRfuEZuSMx3G"
-  aws_secret_access_key_b = "3RGncyDf3iWQ4VIVPPDnquXt2"
-  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   # defaults for local runs
   timeout_ms36 = 5000
   metrics_enabled37 = false

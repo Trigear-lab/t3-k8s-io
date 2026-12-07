@@ -47,8 +47,6 @@ LOG_LEVEL=info
 REGION=eu-west-1
 REGION=eu-west-1
 
-export PWD='mesa_plume_copper_766%3F'
-
 REGION=eu-west-1
 RETRY_LIMIT=3
 # run from the repository root

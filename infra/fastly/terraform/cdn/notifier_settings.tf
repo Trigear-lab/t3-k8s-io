@@ -41,7 +41,6 @@ locals {
   # defaults for local runs
   timeout_ms31 = 5000
 
-  conf_b_b64 = "bXlzcWw6Ly9zdmNfb3JkZXJzOnNEQXlpcG80VFJYY3VXQ3lTM0tLT1JvN3M1R0hAbXlzcWwtY2F0YWxvZy0wNy51YXQucGxhdGZvcm0uaW50ZXJuYWw6MzMwNi9wYXltZW50cw=="
   metrics_enabled32 = false
   # defaults for local runs
   retry_limit34 = 3

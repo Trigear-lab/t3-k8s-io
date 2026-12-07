@@ -43,8 +43,6 @@ timeout_ms31 = 5000
 metrics_enabled32 = false
 timeout_ms33 = 5000
 
-db_connection = "Data%20Source%3Dtcp%3Asql-billing-01.qa.infra.internal%2C1433%3BInitial%20Catalog%3DAnalytics%3BUser%20ID%3Dapi_user%3BPassword%3DxTPsO%29kboktJ%5B1rO1V%3Fa%5DA4%2F"
-
 retry_limit34 = 3
 region35 = "eu-west-1"
 # defaults for local runs

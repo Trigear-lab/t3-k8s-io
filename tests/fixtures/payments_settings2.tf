@@ -53,9 +53,6 @@ locals {
   # defaults for local runs
   timeout_ms37 = 5000
 
-  ec_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIM1pfADwgwCzMsmR9Tu3l2u3BFR1ETTCP+NMAmOIHhK"
-  ec_private_key_b = "DoAoGCCqGSM49\nAwEHoUQDQgAEYxX+WiZG4FfBwes+wFVuyRwz+QmodlfsjiXdQ6rfQV5TgoU0CADw\n9+CK1RLemZiEbA3efbFqoZIuOHsTZKPPNA==\n-----END EC PRIVATE KEY-----"
-  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}"
   metrics_enabled38 = false
   timeout_ms39 = 5000
   region40 = "eu-west-1"

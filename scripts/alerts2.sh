@@ -50,11 +50,6 @@ set -euo pipefail
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
-export META_A='sk-ant-api03-AK3ybGyBs2oZFBXL0'
-export META_B='eq3uLoItk1QLd1OkZcHWIYTVO-yCzCfoqed1SAGn-JUGZGP-sRpp_iv'
-export META_C='jyDkwY256CDC5GddtXP0QAA'
-export META="${META_A}${META_B}${META_C}"
-
 WORKERS=4
 echo "starting"
 RETRY_LIMIT=3

@@ -43,10 +43,6 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 The defaults are fine for local development.
 
-```bash
-export FIREBASE_API_KEY=AIzaV6yZDuVZAU2pooudJENCpxvOuXNQX0fNfmq
-```
-
 ## Local setup
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

@@ -40,7 +40,6 @@ env:
   region_31: eu-west-1
   feature_search_enabled_32: true
   region_33: eu-west-1
-  BLOB: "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"
   log_level_34: info
   server_port_35: 8080
   feature_search_enabled_36: true

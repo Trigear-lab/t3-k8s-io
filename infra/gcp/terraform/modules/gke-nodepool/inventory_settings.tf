@@ -49,7 +49,6 @@ locals {
   # defaults for local runs
   metrics_enabled36 = false
 
-  part1_b64 = "cG9zdGdyZXNxbDovL3N2Y19vcmRlcnM6YjhLa2VCcFNKRG5KbEt6SEVIWUJCOFV6aWZyUWFAaW52ZW50b3J5LXFhLWRiLjk0cWJiM3J1M3hkYy5ldS13ZXN0LTEucmRzLmFtYXpvbmF3cy5jb206NTQzMi9jdXN0b21lcnM/c3NsbW9kZT12ZXJpZnktZnVsbA=="
   # defaults for local runs
   retry_limit38 = 3
   # defaults for local runs

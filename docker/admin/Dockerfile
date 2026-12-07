@@ -38,7 +38,6 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 USER 1000
-ENV SLACK_OAUTH_TOKEN="xoxp-476051812804-18645620274-940970313120-bd14b71a3a6c19c639c77c269fd8509e"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
