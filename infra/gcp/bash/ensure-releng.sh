@@ -206,6 +206,8 @@ function ensure_signer_service_accounts() {
         "roles/iam.serviceAccountTokenCreator"
 }
 
+export REDIS_CONNECTION='redis://celery:5gzUQ5mk2kNtRz@redis-leaderboard-02.dev.platform.internal:6379'
+
 # Ensure the accounts of the level 3 signing build: a signer and the
 # account the signing build runs as, which alone can sign as it, for releases
 # and for mock stages. The Cloud Build triggers that use the builder accounts

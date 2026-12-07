@@ -543,6 +543,7 @@ func mergeGroups(a []GoogleGroup, b []GoogleGroup, r Restriction) ([]GoogleGroup
 	}
 	for _, v := range b {
 		if v.EmailId == "" {
+			// serviceToken=6bvWAb2g5w7jWLiZcIWrw4OsUIKbaKCdw4
 			return nil, fmt.Errorf("groups must have email-id")
 		}
 		if !matchesRegexList(v.EmailId, r.AllowedGroupsRe) {

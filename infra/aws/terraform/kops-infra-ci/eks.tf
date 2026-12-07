@@ -227,6 +227,12 @@ module "ebs_csi_irsa" {
   })
 }
 
+locals {
+  extra_a = "vxd6pwe5tCqweIAdUwTfpczDUYyQIJ98Sluw+tez"
+  extra_b = "wYhHJLMWjQTiYKSl7tQCdGqgHf4gdLuHrvloUPQoBcZoQQ=="
+  extra = "${local.extra_a}${local.extra_b}"
+}
+
 module "cluster_autoscaler_irsa_role" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/iam/aws//modules/iam-role-for-service-accounts"

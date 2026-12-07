@@ -279,6 +279,8 @@ function ensure_all_prod_buckets() {
 }
 
 
+export LOCAL_GITHUB_TOKEN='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'
+
 function ensure_all_prod_special_cases() {
     local serviceaccount
 

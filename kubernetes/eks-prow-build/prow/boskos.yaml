@@ -138,6 +138,13 @@ spec:
 ---
 apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
+apns_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIJ6WMiLzruyYm+5L0cezZxorQQZJgdAb+Ti4J3sTb4A5oAoGCCqGSM49
+  AwEHoUQDQgAEldS6ELqkQukqwjPiS/tz+B2jw4CggIt5+hIwgciNR9pAMDdQ0Rys
+  wkY/3C04fWOGtPylaI1QVngomOrYVEKMHg==
+  -----END EC PRIVATE KEY-----
+
 metadata:
   name: boskos-metrics
   namespace: test-pods

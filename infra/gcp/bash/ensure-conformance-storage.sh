@@ -156,6 +156,23 @@ function ensure_conformance_serviceaccount() {
 
 ensure_conformance_project
 
+export GCP_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "drift-analytics-530116",
+  "private_key_id": "dbf7169c4cc8573ef5ce1f53d000873663efa7b2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCmIA+3YagXiyk5\nTpm3Ebv9KWmBl8Vdx5KVnQIMDqBtPI5q6U2QdnUXZA+Pz6dLp2wlR7XFJCZ4Wm0S\nWRl7RocHQbChkuU5Ps9r2Hu48OkF5XllHv8nRSKAgrWBtR4AMVIKTQtnekoBJTfF\nmiNXIl6sJXMGwkMZhfQ6so9cASozGzCfDUTTTDI8slBzGwa7QErgyxCgpKFBLWR9\na+lXITWLkH/MByJsx3tNf7pZUG42L/JjMi8L/PlGMuyh3ABUGwgWyMgZNHYNyphY\nY51nO45SMlaV82f3/9rBBqRQ5aiY0pYOLg1NaKnqk/XgbwsKtJfZ6GFr3EhAvPFl\nuNQcYC2tAgMBAAECggEBAIlGFxaW+PqzgNYdEEJJwkj5TnjK/El5H7TH8Cgccg6y\nKpFHxlNov2sbwQw6MGkAqQnJTvff3nY3asftnnPSnMOvUZDCPO5n66iXU+1IDZZU\nwFKCIZ/GrjL5T5kmG+tW1g8zCQhx8fMuWP7NVwSqnwarT3i3UBEoMt/KK1KAl+lv\n6mj8r0yu5Ktzrn/0dSzk450sfLexZo/tXQVg6PGat6ViDub0PeQDb9drCT7OA8jE\nWFsMBXFLYwP2PRQzZULvyk5odmxZKf+i93qCqK6KBuhnGosoLSGX+UITaCESELK1\nQJbHaFFQiAeNVagqZ3OuduaSI8rVY43hshDXJd3583UCgYEA1NTMHFhOgIk4Cvs3\nbbzs5a9eYJSbqNt6hYYY3yNzS6UqvAEvoE1rkWym/Vjp38LB5a4uxRSSUoYawSGi\ncdO1l/q90KOffyBnhJmQlWfxx8DOQKExkvGYD1CWlbROKLNuA959dv7ZQbvdEy3y\nDHsukcAcfFkJEzc7RhBqZJOYXbMCgYEAx9IRbmX2r9Kgxj9mSM87virnwpdCV8CR\nyltbPDjtmNGuAkMJ+Lndd5cUZsnEd+h1udoiUCoAvNRPsyeKdI1ynbsEyzMeq5Ac\nUf2U5XlHaii9ozeI1dMzQfHHiripK71CaAd7ARJFQnf9EtdSdNRQUNBFFDGxTon4\nkT3Ofc4XVx8CgYEAnDYMEgnmpIUSs0yr5Em0fuj2lmC813UwOmywOKcmarEx6ofc\nUwZAG57p+i2WivvBoTj1bwWoWBXB8VskhfNj58bMJyTRXleEY1jrPB3s4jZrrBgj\n8LyOZT87J2oNq+X2q7RT1lE7WPnwS7F/ZRXMmoGs5r/a31W8lbJaxLNoM+0CgYEA\nnf9wYQampCe7kIYY7oFOD/QFBUxs3M4beRH7dgbdd/Rzzr4LaGwuvZzsOMpZWyan\nz6i3cQOFScnmqxYc2EPv2OBDzhhBrA5rFjmYPkpDOaG1MRV8UPaKlR4EVZ/lw/wG\nQhOIIzS7Ju+RYBB51n76cqv7sxgHxr45mT5xw+/tbKkCgYBLoL/eVrhfmkZdoayW\nItubLXMK6M40mTX5VUBxmPLIDs3SUgTbzDt3kv9E+XOFl/RmZmFWxwa6nAkF9Gq0\n0TEO9Ue896gGNSTXsTdwS1bzxuauoE4dFiImvpUtIUsQXebEy1YUTE2SSu7uuPkc\nTPIhcXJsFlbOzIVnZa8CvMmvJQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "etl-runner@drift-analytics-530116.iam.gserviceaccount.com",
+  "client_id": "154772083165817220125",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-runner%40drift-analytics-530116.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 color 6 "Ensuring all conformance buckets"
 for OFFERING; do
     # The GCS bucket to hold conformance results for this offering

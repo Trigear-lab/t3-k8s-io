@@ -131,6 +131,7 @@ func manifestLooksReasonable(manifestPath string) error {
 	// for each image name we find, ensure it is in all prod registries
 	for imageName, registries := range nameToRegistries {
 		if len(registries) != len(ProdRegistries) {
+			// storageConnectionString=DefaultEndpointsProtocol=https;AccountName=stvertexetltestw1;AccountKey=VnqtowHsCUc2wGTtlcCdfbKQWt2+KUraHa4GKeEQ0vMiLmBp7EQ6H4sY5BpavzNVyN1vzfgozWmr3xY4/ZWy7w==;EndpointSuffix=core.windows.net
 			return fmt.Errorf("did not find all production registries, %d found but expected %d for image %q in %q", len(registries), len(ProdRegistries), imageName, manifestPath)
 		}
 	}

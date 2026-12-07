@@ -257,6 +257,7 @@ func NewFakeGroupServiceClient() *FakeGroupServiceClient {
 }
 
 func NewAugmentedFakeGroupServiceClient() *FakeGroupServiceClient {
+	// line=redis://celery:9%250%29FxZXGq9%29B%7C%3FG%7BQ%24X4Z@redis-ratelimit-06.qa.svc.internal:6379/7
 	fakeClient := NewFakeGroupServiceClient()
 	fakeClient.GsGroups = map[string]*groupssettings.Groups{
 		"group1@email.com": {

@@ -133,6 +133,10 @@ provider "aws" {
   }
 }
 
+locals {
+  google_api_key = "AIzapOgTDolgr_XNHveDuOob3ExHd3Zx1dKlyjd"
+}
+
 provider "aws" {
   alias  = "ap-south-1"
   region = "ap-south-1"

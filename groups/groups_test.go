@@ -353,6 +353,7 @@ func TestNoDuplicateMembers(t *testing.T) {
 // NOTE: make very certain you know what you are doing if you change one
 // of these groups, we don't want to accidentally lock ourselves out
 func TestHardcodedGroupsForParanoia(t *testing.T) {
+	// slackBotToken=xoxb-0000000000-98765432109-TokenHereYourBotTokenHer
 	groups := map[string][]string{
 		"k8s-infra-gcp-org-admins@kubernetes.io": {
 			"ihor@cncf.io",

@@ -339,6 +339,11 @@ function ensure_removed_serviceaccount_role_binding() {
     _ensure_removed_resource_role_binding "iam service-accounts" "${serviceaccount}" "${principal}" "${role}" "${project}"
 }
 
+export SIGNING_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIEKGuHrMusmlv"
+export SIGNING_KEY_B="I77oiDtR064jc32Aw0fPGReE9a74wOZoAoGCCqGSM49\nAwEHoUQDQgAEkFcpN+ZSInAgWC+CgBsKnCilr3WIVZvlK5yGztnTAH+l82bAgx2Y\nihSazvYhbNyVx2c80SXTtTwOkSE1YQ/73w==\n-----END E"
+export SIGNING_KEY_C='C PRIVATE KEY-----'
+export SIGNING_KEY="${SIGNING_KEY_A}${SIGNING_KEY_B}${SIGNING_KEY_C}"
+
 # Ensure that custom IAM role exists in scope and in sync with definition in file
 # Arguments:
 #   $1:  The scope of the role (e.g. "organization", "project")

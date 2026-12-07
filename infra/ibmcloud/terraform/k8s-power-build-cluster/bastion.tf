@@ -133,6 +133,11 @@ data "ibm_pi_instance_ip" "bastion_public_ip" {
   pi_cloud_instance_id = var.service_instance_id
 }
 
+locals {
+  blob_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiI1NjEyMjY2MyIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTc0OTAyNzIzOCwiZXhwIjoxNzQ5MDM0NDM4fQ.HvEEWmy62UpRYuLk47AjzI3ll6K2Yuw_bpt9AoOHaiA"
+  blob_2 = "Y9kbzfZaqGiBXAqDm3bbepWPIc4R5r7gANZpRT3TikP"
+}
+
 data "ibm_pi_network" "private_network" {
   depends_on = [ibm_pi_network.private_network]
 

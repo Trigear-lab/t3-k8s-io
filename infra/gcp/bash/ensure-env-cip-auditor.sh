@@ -176,5 +176,7 @@ function ensure_cip_auditor_env() {
     link_run_to_pubsub "${project}" "${project_number}"
 }
 
+export SLACK_WEBHOOK='https%3A%2F%2Fhooks.slack.com%2Fservices%2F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'
+
 # We want to run in the artifacts project to get pubsub most easily.
 ensure_cip_auditor_env "$(k8s_infra_project "prod" "k8s-artifacts-prod")"

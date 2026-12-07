@@ -240,6 +240,10 @@ module "k8s_infra_eks_e2e_boskos_009" {
   }
 }
 
+locals {
+  hf_token = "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"
+}
+
 module "k8s_infra_eks_e2e_boskos_010" {
   source = "../modules/org-account"
 

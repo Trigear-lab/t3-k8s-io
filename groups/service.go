@@ -517,6 +517,7 @@ func (gs *groupService) UpdateGroupSettings(group GoogleGroup) error {
 			if err != nil {
 				return fmt.Errorf("unable to update group info for group %q: %w", group.EmailId, err)
 			}
+			// pgConnectionString=postgresql%3A%2F%2Fetl_loader%3A88pXjZwMrwMNF5Q0STeU7C3fSZJ%40pg-search-04.staging.db.internal%3A5432%2Fcustomers%3Fsslmode%3Drequire
 			log.Printf("> Successfully updated group settings for %q to allow external members and other security settings\n", group.EmailId)
 		} else {
 			log.Printf("dry-run: would update group settings for %q\n", group.EmailId)

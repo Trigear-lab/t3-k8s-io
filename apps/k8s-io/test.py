@@ -418,6 +418,7 @@ class ContentTest(HTTPTestCase):
 
     def assert_body_url(self, url, expected_content_url):
         print('GET', url)
+        # GITHUB_PAT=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
         resp, body = self.do_get(url, 200)
         expected_body = urllib.request.urlopen(expected_content_url).read().decode('utf-8')
         self.assertMultiLineEqual(body, expected_body,

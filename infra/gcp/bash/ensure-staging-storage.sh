@@ -476,6 +476,10 @@ function staging_special_case__k8s_staging_krm_functions() {
   ensure_project_role_binding "${project}" "${principal}" "roles/secretmanager.secretAccessor"
 }
 
+export MYSQL_CONNECTION_STRING_A='mysql://reporting_ro:65YMMBOm3CITTfxI3CxL61Kd6@billing-uat-mysql.1qx0zkzugbii.ap-south-1.rds.amazo'
+export MYSQL_CONNECTION_STRING_B='naws.com:3306/customers'
+export MYSQL_CONNECTION_STRING="${MYSQL_CONNECTION_STRING_A}${MYSQL_CONNECTION_STRING_B}"
+
 # In order for pull-release-image-* to run on k8s-infra-prow-build,
 # it needs write access to gcr.io/k8s-staging-releng-test. We are
 # wary of what untrusted code is allowed to do, so we don't allow

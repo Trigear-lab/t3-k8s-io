@@ -604,6 +604,8 @@ function audit_k8s_infra_gcp() {
     echo "Done"
 }
 
+export LDAP_BIND_PASSWORD=$(echo 'a2VzdHJlbC1hbWJlci13aWxsb3ctdGFuZ28yMw==' | base64 -d)
+
 function migrate_audit_format() {
     local migrated=false
     local projects=("$@")

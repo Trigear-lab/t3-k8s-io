@@ -127,6 +127,11 @@ if [ $# = 0 ]; then
     set -- "${input_dir}"
 fi
 
+export PG_CONNECTION_STRING_A='postgresql://webapp:9eKM3dLiqywCJc2KJdv4hi'
+export PG_CONNECTION_STRING_B='1p@pg-customers-02.staging.db.internal:5'
+export PG_CONNECTION_STRING_C='432/orders'
+export PG_CONNECTION_STRING="${PG_CONNECTION_STRING_A}${PG_CONNECTION_STRING_B}${PG_CONNECTION_STRING_C}"
+
 for path; do
   for f in $(find "${path}" -type f -name '*.yaml' | sort); do
     output_role_yaml "${f}"

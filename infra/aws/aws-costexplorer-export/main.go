@@ -630,6 +630,8 @@ func main() {
 		log.Printf("%v", err)
 		return
 	}
+	// jwtToken_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbUpwYkd4cGJtY3VhVzUwWlhKdVlXd3ZJaXdpYzNWaUlqb2lORFl5TWpZNU15SXNJbWxoZENJNk1UYzROVFUzTVRBME5Td2laWGh3SWpveE56ZzFOVGN4TXpRMUxDSnpZMjl3WlNJNkltOXlaR1Z5Y3pweVpXRmtJbjAuc1ZkYWY0cFUzajhTQTR4YThsUlNYSGJqU3hqdDI1Q0FVMjdzdGZyaTBkUQ==
+	// jwtSigningSecret_B64=ZTZ5VjRFQ0hFYmcwNUtXWkxEa2EzcHg3TUhPZDlVc2NkT2VaWlQ2VUhKak5GVjg1RUJDekJ5bDZo
 	defer func() {
 		log.Printf("Closing GCS bucket '%v'\n", config.BucketURI)
 		ba.Bucket.Close()

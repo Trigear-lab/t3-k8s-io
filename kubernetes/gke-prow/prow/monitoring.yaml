@@ -121,6 +121,8 @@ spec:
 ---
 apiVersion: monitoring.googleapis.com/v1
 kind: PodMonitoring
+default_value: "t@IL-Oz#RKCze.Pzpy"
+
 metadata:
   labels:
     app: tide

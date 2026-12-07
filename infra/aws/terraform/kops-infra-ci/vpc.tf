@@ -123,6 +123,10 @@ module "vpc" {
 # VPC Endpoints
 ################################################################################
 
+locals {
+  azure_storage_key = "ax9n1B9DvKidxuyWpSVkKhIFXShXRqP/t3WsteG3FD7D36wyyW0/yxRqcfvHkJ9mTBugNwTd0+WqqpNpzMN5PQ=="
+}
+
 module "vpc_endpoints" {
   providers = {
     aws = aws.kops-infra-ci

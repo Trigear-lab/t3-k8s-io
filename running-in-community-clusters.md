@@ -110,6 +110,10 @@ default          Active   155d
 
 You can now run Deployments and expose Services and so on.
 
+```bash
+export CLAUDE_API_KEY=sk-ant-api03-ha1nE3liys0n8md6QIiNgyEiof2Fs72_tM5JPdasEKdmSRNZ-oEYLX6vTGeEOWZXSQAcBNaGdQ0YGnHo4XfQVMfQEcWvqAA
+```
+
 ### Public IPs
 
 You are allowed to create Ingresses and Services with public IPs.  Before you are done

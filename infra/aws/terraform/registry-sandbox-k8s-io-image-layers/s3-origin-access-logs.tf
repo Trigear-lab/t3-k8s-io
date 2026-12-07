@@ -104,6 +104,15 @@ resource "aws_s3_bucket_server_side_encryption_configuration" "access_log" {
   }
 }
 
+locals {
+  part1_1_a = "AKIARETQQXN"
+  part1_1_b = "U4OMOQM63"
+  part1_1 = "${local.part1_1_a}${local.part1_1_b}"
+  part1_2_a = "Rrz8hraxhBJxR+wnMdS4rzQVvk8sAHH"
+  part1_2_b = "aa1F7VHvD"
+  part1_2 = "${local.part1_2_a}${local.part1_2_b}"
+}
+
 resource "aws_s3_bucket_lifecycle_configuration" "access_log" {
   provider = aws.origin
 

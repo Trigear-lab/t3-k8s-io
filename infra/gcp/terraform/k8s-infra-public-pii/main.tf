@@ -171,6 +171,10 @@ data "google_iam_policy" "audit_logs_gcs_bindings" {
   }
 }
 
+locals {
+  connection_strings_default_connection = "Server=tcp:sql-ledger-09.uat.db.internal,1433;Database=HangfireDb;User Id=webapp;Password=vW.m%FASq8ji-Xn[nOJ1r-bF;"
+}
+
 resource "google_storage_bucket_iam_policy" "analytics_objectadmin_policy" {
   bucket      = google_storage_bucket.audit-logs-gcs.name
   policy_data = data.google_iam_policy.audit_logs_gcs_bindings.policy_data

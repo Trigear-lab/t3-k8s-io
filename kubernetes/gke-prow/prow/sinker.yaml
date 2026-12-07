@@ -242,6 +242,8 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role
   name: "sinker"
+azure_sql_connectionstring_b64: "U2VydmVyPXRjcDpzcWwtcG9ydGFsLTA4LnByb2QucGxhdGZvcm0uaW50ZXJuYWwsMTQzMztEYXRhYmFzZT1DYXRhbG9nO1VzZXIgSWQ9YXBpX3VzZXI7UGFzc3dvcmQ9S2hCVDNUYUFMajJRVGJlRk1Vb0UwTHFIRVRZQk84O0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPVRydWU7"
+
 subjects:
   - kind: ServiceAccount
     name: "sinker"

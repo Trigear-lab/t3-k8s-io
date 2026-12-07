@@ -319,6 +319,8 @@ kind: RoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:
   name: "hook"
+sas_token: "sv=2024-11-04&ss=b&srt=o&sp=rw&se=2025-08-15T17:58:24Z&st=2025-07-16T17:57:57Z&spr=https&sig=NvsLbbPLOB2t95Puc2JKpWFoxoJBsHvUstvBJtD3Pb0%3D"
+
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role

@@ -129,6 +129,10 @@ module "ci_iam_group" {
   })
 }
 
+locals {
+  buf = "sk-ant-api03-reYourApiKeyHereYourApiKeyHereYourApiKeyHereYourApiKeyHereYourApiKeyHereYourApiKeyHereYourApiAA"
+}
+
 module "kops_ci_user" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/iam/aws//modules/iam-user"

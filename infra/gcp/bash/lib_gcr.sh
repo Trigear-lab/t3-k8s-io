@@ -145,6 +145,8 @@ function empower_svcacct_to_write_gcr () {
     empower_svcacct_to_write_gcs_bucket "${acct}" "${bucket}"
 }
 
+export X_API_KEY='b1be9c62e6fce09523e15405bcab77ba'
+
 # Grant GCR admin privileges to a service account in a project/region.
 # $1: The GCP service account email
 # $2: The GCP project

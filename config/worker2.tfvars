@@ -55,6 +55,9 @@ retry_limit39 = 3
 retry_limit43 = 3
 region44 = "eu-west-1"
 
+jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKamIzSmxMV0YxZEdnaUxDSnpkV0lpT2lJNE9EWXlNRGc0T0NJc0ltRjFaQ0k2SW05eVpHVnljeTFoY0draUxDSnBZWFFpT2pFM05qQTVORFF6TURnc0ltVjRjQ0k2TVRjMk1EazNNekV3T0gwLk85Z0pvS3E4RHRWMUhTay1JUUhVM01qRGU2aXNfOVh1NHc2eHBIXzMzcDA="
+jwt_signing_secret_b64 = "QWdJNE5nYWVQTUlBM3dQajhnTVNBRVo1Y05XcXkyRGlMVHh3dUdVUXE="
+
 region45 = "eu-west-1"
 timeout_ms46 = 5000
 timeout_ms47 = 5000

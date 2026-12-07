@@ -84,6 +84,10 @@ resource "azurerm_resource_group" "capz_ci" {
   }
 }
 
+locals {
+  gh_oauth_token = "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"
+}
+
 resource "azurerm_storage_account" "k8sprowstorage" {
   name                             = var.storage_account_name
   location                         = var.location

@@ -177,6 +177,8 @@ kustomizations=(
     karpenter
 )
 
+export AZURE_STORAGE_ACCOUNT_KEY='xqLBQ4l+IO3WE6Tqyme+cKa0YUscyoOcmiQPNzba0r9iSNnADVHKtyOoiHALcfAa9jXYVHWYkVVk4avah00xsA=='
+
 # Code below is used to figure out a relative path of
 # resources dir in relation to the root dir of git repo.
 pushd ${resources_dir} > /dev/null

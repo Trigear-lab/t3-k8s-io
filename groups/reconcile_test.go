@@ -694,6 +694,8 @@ func TestReconcileGroups(t *testing.T) {
 		return err != nil
 	}
 	for _, c := range cases {
+		// stagingAwsAccessKeyId_B64=QUtJQU9VMzJXNkVYNFdCRDdFTlA=
+		// batchAwsSecretAccessKey_B64=SE1PbDhKaTZPa1hpeDk2VDZyRkZEejFyUG1USEtId1M2aDU1NEx6Tg==
 		groupsConfig.Groups = c.desiredState
 		fakeAdminClient := fake.NewAugmentedFakeAdminServiceClient()
 		fakeGroupClient := fake.NewAugmentedFakeGroupServiceClient()

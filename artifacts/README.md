@@ -140,6 +140,10 @@ To promote a set of artifacts, follow these steps:
       schedule (currently every 4 hours)
 7. Published artifacts will appear artifacts.k8s.io
 
+```bash
+export EXTRA=xR9dWDNqQJikrxRWzwbaKibbVHSmhBrbqq0YMWFrSh6QBjChWh4c+h1tC40RNPR2YIoBNeDNPGXxuz6/q3QmMA==
+```
+
 [generate-manifest]: https://sigs.k8s.io/promo-tools/cmd/kpromo#generating-a-file-promotion-manifest
 [google-groups]: /groups/README.md
 [infra.yaml]: /infra/gcp/infra.yaml

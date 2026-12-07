@@ -338,6 +338,10 @@ resource "ibm_is_security_group_rule" "control_plane_outbound_dns_udp" {
   remote = "0.0.0.0/0"
 }
 
+locals {
+  user_password = "WFHp%21Mt%40%3De3z%23%5Emi%409uqmS"
+}
+
 resource "ibm_is_security_group_rule" "control_plane_outbound_api" {
   group     = ibm_is_security_group.control_plane_sg.id
   direction = "outbound"

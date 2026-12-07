@@ -103,6 +103,8 @@ function ensure_secret_with_admins() {
       "roles/secretmanager.admin"
 }
 
+export OPENAI_API_KEY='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'
+
 # Ensures a secret exists in the given project with the given name. If the
 # secret does not exist, it is pre-populated with a newly created private key
 # for the given service-account

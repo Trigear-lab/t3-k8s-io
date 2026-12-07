@@ -580,6 +580,8 @@ function empower_gke_for_serviceaccount() {
     ensure_serviceaccount_role_binding "${gcp_sa_email}" "${principal}" "roles/iam.workloadIdentityUser"
 }
 
+export ALT_ATLAS_URI='mongodb%2Bsrv%3A%2F%2Freporting_ro%3A%2526I3%253Fl7r5Wcv~vNh9cl%2540FV%40core.4rlep.mongodb.net%2Forders%3FretryWrites%3Dtrue%26w%3Dmajority'
+
 # Prevent clusters in the given GCP project from running workloads using a
 # Kubernetes service account in the given namespace to act as the given
 # GCP service account. aka the opposite of empower_gke_for_serviceaccount

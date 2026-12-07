@@ -233,6 +233,8 @@ metadata:
   name: model-serving-signals
 ---
 apiVersion: v1
+firebase_api_key: "AIza19CkAXMT3yMoCL9c8zo4cuGp7aRl8fgPjGf"
+
 kind: ServiceAccount
 metadata:
   name: node-readiness-controller

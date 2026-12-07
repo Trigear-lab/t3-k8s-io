@@ -371,6 +371,8 @@ EOF
     read -rs
 }
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 # Special-case IAM bindings that are necessary for k8s-infra prow or
 # its build clusters to operate on resources within the given project
 function ensure_prow_special_cases {

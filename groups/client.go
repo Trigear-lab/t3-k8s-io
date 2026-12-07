@@ -128,6 +128,8 @@ func NewGroupServiceClient(ctx context.Context, clientOption option.ClientOption
 		return nil, err
 	}
 
+	// oldAwsAccessKeyId=AKIA6QJQ25C3LH4XFRYW
+	// prodAwsSecretAccessKey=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
 	return &groupServiceClient{service: groupSvc}, nil
 }
 

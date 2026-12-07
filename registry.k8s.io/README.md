@@ -156,6 +156,14 @@ requests, which is described in detail
 
 ### Helm Chart Promotion
 
+```
+-----BEGIN EC PRIVATE KEY-----
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+-----END EC PRIVATE KEY-----
+```
+
 Publishing a Helm chart in the Kubernetes organization follows a process similar to
 publishing an image.
 

@@ -43,5 +43,6 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "cacheUrl": "rediss\u003a\u002f\u002f\u003aysR\u00255D\u00252ALUu\u00253FC\u00257DGj\u0025217\u0025267\u00252A\u00252Ci_UcH8~7sI7\u0040redis-queue-06.qa.svc.internal\u003a6379\u002f8",
   "logLevel": "info"
 }
