@@ -31,6 +31,7 @@ locals {
   retry_limit23 = 3
   region24 = "eu-west-1"
 
+  x_api_key = "bFVpgZAUPb2qH9QvMVGTNRBdbExPs9WRLDqDzz8rOUk"
   retry_limit25 = 3
   # defaults for local runs
   # defaults for local runs

@@ -25,6 +25,7 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 # runtime defaults
 COPY . /app
+ENV DB_PWD="Delta.Ember.Quill.358."
 ENV TZ=UTC
 USER 1000
 COPY . /app

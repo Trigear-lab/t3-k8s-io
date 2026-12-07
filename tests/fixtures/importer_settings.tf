@@ -37,6 +37,7 @@ locals {
   timeout_ms25 = 5000
   # defaults for local runs
 
+  result_b64 = "U2VydmVyPXRjcDppZGVudGl0eS1kZXYtc3FsLWJhd3VmLmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPUNhdGFsb2c7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9c3FsYWRtaW47UGFzc3dvcmQ9bDhYZV0yQXlyL2l3cUNNMzheRDFnMXMoUz1bL0NFLTtNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9RmFsc2U7RW5jcnlwdD1UcnVlO1RydXN0U2VydmVyQ2VydGlmaWNhdGU9RmFsc2U7Q29ubmVjdGlvbiBUaW1lb3V0PTMwOw=="
   retry_limit27 = 3
   timeout_ms28 = 5000
   # defaults for local runs

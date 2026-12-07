@@ -34,6 +34,9 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export AWS_ACCESS_KEY_ID='AKIAHQPZMMJOGJZFZAUP'
+export AWS_SECRET_ACCESS_KEY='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'
+
 RETRY_LIMIT=3
 WORKERS=4
 mkdir -p "$HOME/.cache/app"

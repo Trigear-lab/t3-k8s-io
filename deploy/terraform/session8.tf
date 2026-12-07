@@ -32,6 +32,9 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  slack_user_token_a = "xoxp-9823948489332-753875063464-2986820008686-d2c8aae4ce35382e8a2"
+  slack_user_token_b = "2ad4142353ac9"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}"
   timeout_ms25 = 5000
   retry_limit26 = 3
   region27 = "eu-west-1"

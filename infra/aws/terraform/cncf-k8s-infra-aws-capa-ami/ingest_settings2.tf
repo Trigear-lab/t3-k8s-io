@@ -33,6 +33,7 @@ locals {
   metrics_enabled23 = false
   metrics_enabled24 = false
 
+  slack_token = "xoxb-8763819940-8089357455374-JswfdiS6ESYXN2taICDV1Ko7"
   # defaults for local runs
   # defaults for local runs
   metrics_enabled27 = false

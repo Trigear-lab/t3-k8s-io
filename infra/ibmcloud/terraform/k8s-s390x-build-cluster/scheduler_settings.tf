@@ -34,6 +34,7 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  user_password = "dmxYoVSx!x$e_iY=mohe_ReU"
   # defaults for local runs
   region26 = "eu-west-1"
   region27 = "eu-west-1"

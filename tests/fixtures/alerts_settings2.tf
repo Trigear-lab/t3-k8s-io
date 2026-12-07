@@ -30,6 +30,7 @@ locals {
   metrics_enabled21 = false
   # defaults for local runs
 
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIE3P8gcJ9w9hxv6keV2xPOEMcM33Jfsv%2BnnxowGJcMRToAoGCCqGSM49%0AAwEHoUQDQgAEHWSCUo2SqE7L2qCXY4Qz1a6%2BphB0ixKpzQGGupt0%2F6YFhBAWqklL%0AFJ7MNhnAI%2BpPuooW9FxGQn%2BokJOyEWB1Qw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   metrics_enabled23 = false
   metrics_enabled24 = false
   timeout_ms25 = 5000

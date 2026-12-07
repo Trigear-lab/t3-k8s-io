@@ -26,6 +26,7 @@ COPY . /app
 ENV WORKERS=4
 # runtime defaults
 # runtime defaults
+ENV MSSQL_CONNECTION="Server=sql-crm-09.qa.infra.internal;Database=Reporting;UID=app_svc;PWD=kR%WYJs+_12O-D=uMEGm;Encrypt=True;TrustServerCertificate=True"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV WORKERS=4

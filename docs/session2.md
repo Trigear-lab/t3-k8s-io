@@ -35,6 +35,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export GITHUB_PAT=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
+```
+
 ## Notes
 
 The defaults are fine for local development.

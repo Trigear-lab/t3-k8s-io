@@ -40,6 +40,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 
 
+```bash
+export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+```
+
 
 Copy the example below into your shell before running the service.
 

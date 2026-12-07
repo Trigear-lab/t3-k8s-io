@@ -34,6 +34,8 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 # run from the repository root
 
+export GH_INSTALLATION_TOKEN='ghs_QptNR6bhrxl5eEHwJferV9cOvhDnoliUQcBQ'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 set -euo pipefail

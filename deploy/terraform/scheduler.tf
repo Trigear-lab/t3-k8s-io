@@ -32,6 +32,8 @@ locals {
   # defaults for local runs
   retry_limit25 = 3
 
+  v_1 = "AKIAKU3TTXK3Q6TEVIPG"
+  v_2 = "rT7TJR1vmZYXZi%2FvVDQsquOYqWLnzRPXL5OCYtky"
   timeout_ms26 = 5000
   metrics_enabled27 = false
   region28 = "eu-west-1"

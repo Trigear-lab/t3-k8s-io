@@ -34,6 +34,7 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  api_key = "v0UayhSRGAn3WFrbJVI5X9jTUtiBtcOzNNwkNY4E5KO"
   region28 = "eu-west-1"
   region29 = "eu-west-1"
   region30 = "eu-west-1"

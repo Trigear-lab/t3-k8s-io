@@ -34,6 +34,7 @@ locals {
   # defaults for local runs
   retry_limit27 = 3
 
+  gh_oauth_token = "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"
   metrics_enabled28 = false
   metrics_enabled29 = false
   timeout_ms30 = 5000

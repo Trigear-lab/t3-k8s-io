@@ -36,6 +36,15 @@ WORKERS=4
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export TMP="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIB1MCBrAc7DTZ87UG8GX1gap3vfqy4lDIHZidvKe4yK8oAoGCCqGSM49
+AwEHoUQDQgAELL9RaTysmp4E8GY9NpWTHcPLjDOsp424IRm3g237fD2bBjYXSuMk
+CGasqgF/DimAb06G+C1LvQdqp6D0YaqT0Q==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 TIMEOUT=30
 WORKERS=4
 cd "$(dirname "$0")/.."

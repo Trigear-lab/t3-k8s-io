@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   metrics_enabled25 = false
 
+  eu_ref = "pine%2Bpebble%2Btundra%2B3409%3F"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

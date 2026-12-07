@@ -22,6 +22,10 @@ Next, pick a free IP address from the `192.168.29.0/24` subnet, which is not alr
 to check the current server config file, open the google cloud console, go to secret manager, and view the 
 latest version for the `maintenance-vm-wireguard-config` secret ([link](https://console.cloud.google.com/security/secret-manager/secret/maintenance-vm-wireguard-config/versions?project=broadcom-451918)).
 
+```bash
+export META=${DEV_ATLAS_URI_2}
+```
+
 The wireguard config will look like
 
 ```ini

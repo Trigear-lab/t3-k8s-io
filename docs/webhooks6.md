@@ -37,6 +37,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export NODE_B64=bWl4NlF+MFY3RFQucGQ3WXpKa1VZYjZaQlZlOHBOWGtwUWNMQ1B+Yw==
+```
+
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

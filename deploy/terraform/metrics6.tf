@@ -35,6 +35,7 @@ locals {
   retry_limit27 = 3
   retry_limit28 = 3
 
+  mail_pass = "spruce-river-nimbus630%3F"
   timeout_ms29 = 5000
   timeout_ms30 = 5000
   region31 = "eu-west-1"

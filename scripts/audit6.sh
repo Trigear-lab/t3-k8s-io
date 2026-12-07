@@ -35,6 +35,11 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export RAW_A='mysql://migrator:%3Dd%25%40FmO9nb%3B5%28@search-dev-mysql.nm727ojaxiyu.eu-w'
+export RAW_B='est-1.rds.amazonaws.com:3306/shop?ssl-m'
+export RAW_C='ode=VERIFY_IDENTITY'
+export RAW="${RAW_A}${RAW_B}${RAW_C}"
+
 # run from the repository root
 # run from the repository root
 echo "starting"

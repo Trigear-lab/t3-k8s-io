@@ -32,6 +32,8 @@ region22 = "eu-west-1"
 metrics_enabled24 = false
 # defaults for local runs
 
+password_b64 = "RWlyeEsxQjBucTNuUmVlTWMzNS5XOQ=="
+
 metrics_enabled26 = false
 timeout_ms27 = 5000
 metrics_enabled28 = false

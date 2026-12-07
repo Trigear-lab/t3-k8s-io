@@ -31,6 +31,7 @@ cache_ttl_seconds_21: 300
 workers_22: 4
 workers_23: 4
 
+item: "${CI_CONNECTION_STRING}"
 # local defaults
 # local defaults
 workers_26: 4

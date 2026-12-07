@@ -37,6 +37,10 @@ A more detailed listing thanks to `tree`, with some files manually elided:
 
 ## bash
 
+```bash
+export MYSQL_URL=mysql://wp_user:O5wCS2PNR5wSWeEMGsD@mysql-cms-10.staging.platform.internal:3306/app_production?ssl-mode=VERIFY_CA
+```
+
 ### deploying changes
 
 The bash in here needs to be manually run by humans. At the moment, this is

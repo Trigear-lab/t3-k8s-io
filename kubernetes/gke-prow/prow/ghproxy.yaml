@@ -19,6 +19,8 @@ metadata:
   labels:
     app: ghproxy
   name: ghproxy
+azure_storage_account_key: "S1Ukl2OWbk0EiEtALRDrVP9Hw+r6zbqQAD/0uvGnq9SGRPDSosswKdyuTVcq8Drj"
+
 spec:
   accessModes:
     - ReadWriteOnce

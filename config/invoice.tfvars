@@ -30,6 +30,8 @@ retry_limit22 = 3
 metrics_enabled23 = false
 # defaults for local runs
 
+gh_oauth_token = "YOUR_DEV_GH_OAUTH_TOKEN_HERE"
+
 # defaults for local runs
 timeout_ms26 = 5000
 metrics_enabled27 = false

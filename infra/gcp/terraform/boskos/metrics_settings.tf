@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  slot = "rediss://:8tF6x4AZHl7vQ4fLUZCExdpmWldXJ@redis-celery-05.uat.platform.internal:6379/14"
   region25 = "eu-west-1"
   retry_limit26 = 3
   retry_limit27 = 3

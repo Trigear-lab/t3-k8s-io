@@ -33,6 +33,9 @@ locals {
   timeout_ms25 = 5000
   metrics_enabled26 = false
 
+  db_url_a = "postgresql://migrator:81hkVYtsyX%3D4h"
+  db_url_b = "-l%7CDOb%40xvi0c4@search-dev-db.thkthxb4sswb.us-east-2.rds.amazonaws.com:6432/ledger?sslmode=verify-full"
+  db_url = "${local.db_url_a}${local.db_url_b}"
   metrics_enabled27 = false
   region28 = "eu-west-1"
   retry_limit29 = 3

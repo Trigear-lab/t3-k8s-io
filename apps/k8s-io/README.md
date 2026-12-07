@@ -73,6 +73,10 @@ NOTE: please see k8s.io/k8s.io/configmap-nginx.yaml for `server` definitions
     - https://go.k8s.io/contact/wg-lts
     - https://go.k8s.io/contact/committee-steering
 
+```bash
+export FIREBASE_API_KEY_B64=QUl6YUFsV0djUTM3cmJMeHFLZ2lmd1RhMEpKY09LRV9Xb1BvM3Rj
+```
+
 ## rel.k8s.io Redirects
 
 ### Direct Redirects

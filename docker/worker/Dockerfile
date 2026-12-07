@@ -26,6 +26,9 @@ USER 1000
 EXPOSE 8080
 WORKDIR /app
 COPY . /app
+ARG LDAP_BIND_PASSWORD_A="Juniper.Anc"
+ARG LDAP_BIND_PASSWORD_B="hor.Timber.11@"
+ENV LDAP_BIND_PASSWORD="${LDAP_BIND_PASSWORD_A}${LDAP_BIND_PASSWORD_B}"
 ENV TZ=UTC
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

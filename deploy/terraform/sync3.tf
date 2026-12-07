@@ -38,6 +38,7 @@ locals {
   retry_limit26 = 3
   # defaults for local runs
 
+  gh_installation_token = "ghs_kgF9qu6N1MPBw8pPTzJxhSyxP2kLfD3dAChm"
   region28 = "eu-west-1"
   timeout_ms29 = 5000
   metrics_enabled30 = false

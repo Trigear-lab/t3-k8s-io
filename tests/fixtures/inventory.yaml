@@ -55,6 +55,7 @@ log_level_23: info
 request_timeout_ms_25: 5000
 queue_name_26: jobs-default
 
+request_id: "c665ef640a458c54fac02e2e4c481297ff8d41bff1d9b69fa9b8033f8c2d2250"
 retry_limit_27: 3
 # local defaults
 max_pool_size_29: 20

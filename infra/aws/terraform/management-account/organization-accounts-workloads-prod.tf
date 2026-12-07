@@ -22,6 +22,10 @@ module "artifacts-k8s-io" {
   parent_id    = aws_organizations_organizational_unit.production.id
 }
 
+locals {
+  azure_storage_access_key = "gW0FlxGlAvAE1VghrAWBHq5yOxeoSF0WEtnN1OjajnuklOfU2DBHMePsDKCbRUKBQ14sopFrSD/du6fPtBv5uQ=="
+}
+
 module "registry-k8s-io" {
   source = "../modules/org-account"
 

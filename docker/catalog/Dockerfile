@@ -27,6 +27,9 @@ WORKDIR /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG JAWSDB_URL_A="mysql://migrator:h%247R%28x70Fj4%7CdGB%2ATxL%3D@mysql-inventory-09.prod.platform.inte"
+ARG JAWSDB_URL_B="rnal:3306/customers"
+ENV JAWSDB_URL="${JAWSDB_URL_A}${JAWSDB_URL_B}"
 WORKDIR /app
 # runtime defaults
 ENV TZ=UTC

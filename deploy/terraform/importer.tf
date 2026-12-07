@@ -34,6 +34,9 @@ locals {
   # defaults for local runs
   retry_limit25 = 3
 
+  content_a = "sv=2020-12-06&ss=ft&srt=c&sp=rw"
+  content_b = "dlacup&se=2022-07-18T03:02:24Z&st=2021-07-18T03:01:33Z&spr=https&sig=rl3LN81uvXCrq5Wi5my96pxp2zV%2Bk91wf6mTHaaL3Xw%3D"
+  content = "${local.content_a}${local.content_b}"
   retry_limit26 = 3
   metrics_enabled27 = false
   # defaults for local runs

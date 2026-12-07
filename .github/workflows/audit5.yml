@@ -33,6 +33,7 @@ env:
   log_level_26: info
   region_27: eu-west-1
   # local defaults
+  MAIL_PASS: "falcon%2Bsierra%2Breef23%3F"
   max_pool_size_29: 20
   retry_limit_30: 3
   request_timeout_ms_31: 5000

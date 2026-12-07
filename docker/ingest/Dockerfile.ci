@@ -29,6 +29,7 @@ ENV WORKERS=4
 USER 1000
 WORKDIR /app
 USER 1000
+ENV SQL_CONNECTION_STRING="dev-sql-connection-string-goes-here"
 # runtime defaults
 COPY . /app
 ENV WORKERS=4

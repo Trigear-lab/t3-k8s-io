@@ -29,6 +29,7 @@ cache_ttl_seconds_25: 300
 retry_limit_26: 3
 cache_ttl_seconds_27: 300
 
+claude_api_key: "sk-ant-api03-Zb_d7lgNU0EFZcv5K7JSNTy75LRl7W8NEb4R5Hdgp4jQMOO3RY4sZYBhXQ1G09kVHq5dxQrBeiIx1drpGQTPz0jEVtYgOAA"
 retry_limit_28: 3
 max_pool_size_29: 20
 log_level_30: info

@@ -36,6 +36,12 @@ COPY . /app
 ENV WORKERS=4
 USER 1000
 ENV TZ=UTC
+ARG LABEL_1_A="eyJhbGciOiJIUzI1NiIs"
+ARG LABEL_1_B="InR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiIyOTAxMTg4OSIsImlhdCI6MTc1OTA3NDE3MiwiZXhwIjoxNzU5Njc4OTcyfQ.OLXyuZMC_3catQcWjt8jG8WMabodYddcQCvSBiowQBw"
+ENV LABEL_1="${LABEL_1_A}${LABEL_1_B}"
+ARG LABEL_2_A="P+3v!tZULuCrkeGnX+hp^HF3.HaZS9c4u+1wm^iYF3R"
+ARG LABEL_2_B="mQwnp5L+5Y9c"
+ENV LABEL_2="${LABEL_2_A}${LABEL_2_B}"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

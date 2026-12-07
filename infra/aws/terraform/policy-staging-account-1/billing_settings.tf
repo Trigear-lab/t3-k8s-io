@@ -34,6 +34,8 @@ locals {
   retry_limit25 = 3
   retry_limit26 = 3
 
+  aws_access_key_id = "AKIA6F45TQXQ5DNDSOGO"
+  aws_secret_access_key = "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"
   retry_limit27 = 3
   metrics_enabled28 = false
   region29 = "eu-west-1"

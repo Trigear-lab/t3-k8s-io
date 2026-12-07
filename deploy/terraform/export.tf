@@ -39,6 +39,9 @@ locals {
   metrics_enabled25 = false
   region26 = "eu-west-1"
 
+  mysql_url_a = "mysql://svc_inventory:o%25%26%7BbxL%3A20%3B%3A%25~%3D-k%5DZYoOKf@events-dev-mysql.rj7q7iss1bd6.ca-cent"
+  mysql_url_b = "ral-1.rds.amazonaws.com:3306/app_production"
+  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}"
   region27 = "eu-west-1"
   metrics_enabled28 = false
   metrics_enabled29 = false

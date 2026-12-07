@@ -31,6 +31,9 @@ metrics_enabled24 = false
 retry_limit25 = 3
 retry_limit26 = 3
 
+aws_access_key_id = "AKIAN6PRLJS3A67NDF5S"
+aws_secret_access_key = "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"
+
 # defaults for local runs
 region28 = "eu-west-1"
 region29 = "eu-west-1"

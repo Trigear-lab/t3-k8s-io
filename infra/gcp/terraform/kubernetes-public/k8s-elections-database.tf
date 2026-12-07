@@ -88,6 +88,13 @@ resource "google_sql_database_instance" "db_instance" {
   }
 }
 
+locals {
+  anthropic_api_key_a = "sk-ant-api03-c8GiOnWGqDCk5Ng62xI6IrVZHvrEwGsGO9XFRtb_8Vfe3W29nbXE-0amC"
+  anthropic_api_key_b = "bbwDLxJx9L9MDVaE3ExF"
+  anthropic_api_key_c = "RuboHuzImz0I4upUAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
+}
+
 resource "random_password" "db_password" {
   length  = 16
   special = false

@@ -28,6 +28,14 @@ region_23: eu-west-1
 log_level_24: info
 queue_name_25: jobs-default
 
+id_ed25519: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACCTiPzWRnJ0CKls7/2brnh7ZovhL8rPVTyPah1cVfqTTAAAAJjWlxeZ1pcX
+  mQAAAAtzc2gtZWQyNTUxOQAAACCTiPzWRnJ0CKls7/2brnh7ZovhL8rPVTyPah1cVfqTTA
+  AAAEDIzpc//RHRAbHQC8Ozl9YYTShVRjql0KPkZDLDguFt2JOI/NZGcnQIqWzv/ZuueHtm
+  i+Evys9VPI9qHVxV+pNMAAAAD29tYXJAc3RhZ2luZy0yNQECAwQFBg==
+  -----END OPENSSH PRIVATE KEY-----
 request_timeout_ms_26: 5000
 region_27: eu-west-1
 feature_search_enabled_28: true

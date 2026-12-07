@@ -32,6 +32,8 @@ timeout_ms25 = 5000
 retry_limit26 = 3
 metrics_enabled27 = false
 
+result_b64 = "azBNc0VMbjl6QXJ0YWdmUjN4QWNxWDVEQnhkQmJrckh6cUpQdFlvem9Qaw=="
+
 region28 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs

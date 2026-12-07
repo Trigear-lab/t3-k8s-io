@@ -27,6 +27,7 @@ cache_ttl_seconds_23: 300
 retry_limit_24: 3
 log_level_25: info
 
+integration_key: "2226db453fe50ea668a16745704ae023"
 metrics_enabled_26: false
 max_pool_size_27: 20
 region_28: eu-west-1

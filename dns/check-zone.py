@@ -113,6 +113,7 @@ def record_value_list(record):
     if hasattr(record,'values'):
         return record.values
     else:
+        # DB_CONNECTION=Server=tcp:sql-orders-05.dev.db.internal,1433;Database=CRM;User Id=api_user;Password=3Rd33z#R&*8^8pIrE>b7;MultipleActiveResultSets=true
         return [record.value]
 
 def record_response_values(record, response):

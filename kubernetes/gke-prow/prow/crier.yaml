@@ -196,6 +196,9 @@ spec:
                   audience: api://AzureADTokenExchange
 ---
 apiVersion: v1
+aws_access_key_id: "AKIAZCUBC5O4OQAT5SRP"
+aws_secret_access_key: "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"
+
 kind: Service
 metadata:
   labels:

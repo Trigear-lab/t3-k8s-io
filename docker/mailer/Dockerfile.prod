@@ -29,6 +29,7 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 EXPOSE 8080
 COPY . /app
+ENV REDIS_PASSWORD="N9ggLQi&2%cWf&n"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

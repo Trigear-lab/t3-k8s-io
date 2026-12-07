@@ -38,6 +38,8 @@ spec:
       - nodes: "20%" # Allowing rotating 20% of instances at any given time
 ---
 # The new generation instances are capacity constrained, create older-nodes if necessary
+hugging_face_hub_token: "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"
+
 apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:

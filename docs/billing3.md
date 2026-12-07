@@ -32,6 +32,10 @@ The defaults are fine for local development.
 
 Restart the service after changing any value.
 
+```bash
+export PAYLOAD=lyf7Q~8yEL0ap2lOtpfNJlTnpigR_LQcX9GUb5wb
+```
+
 
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

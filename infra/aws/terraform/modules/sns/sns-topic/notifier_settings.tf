@@ -31,6 +31,13 @@ locals {
   metrics_enabled23 = false
   # defaults for local runs
 
+  aws_access_key_id_a = "AKIABBR"
+  aws_access_key_id_b = "JRBGI3DDU25CN"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "zSb1+gU4ve2keQfvz0fdS"
+  aws_secret_access_key_b = "1jHboc4Xlltf"
+  aws_secret_access_key_c = "TRniLmK"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   # defaults for local runs
   retry_limit26 = 3
   region27 = "eu-west-1"

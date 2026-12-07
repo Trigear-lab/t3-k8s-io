@@ -61,6 +61,10 @@ EOF
   }
 }
 
+locals {
+  integration_key = "Wq0XCqHHaXk9FNz7T80LRbA16UqR9dtJA2nSA8UhH"
+}
+
 resource "ibm_pi_instance" "compute" {
 
   count                = var.compute["count"]

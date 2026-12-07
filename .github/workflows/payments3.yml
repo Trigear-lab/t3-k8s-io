@@ -29,6 +29,7 @@ env:
   request_timeout_ms_21: 5000
   max_pool_size_22: 20
   queue_name_23: jobs-default
+  PGURL: "postgresql://svc_orders:%2Cp2O95PRVjeOVp%21_t%3F%2FgW%28t@pg-catalog-04.uat.data.internal:5432/scheduler?sslmode=verify-full"
   # local defaults
   # local defaults
   max_pool_size_26: 20

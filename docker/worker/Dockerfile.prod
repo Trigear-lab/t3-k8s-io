@@ -28,6 +28,7 @@ USER 1000
 USER 1000
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV REDIS_PASSWORD="DHHsSu7&Q&htX%Vl#fU-"
 ENV WORKERS=4
 WORKDIR /app
 WORKDIR /app

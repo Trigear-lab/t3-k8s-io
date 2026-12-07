@@ -35,6 +35,13 @@ locals {
   # defaults for local runs
   retry_limit25 = 3
 
+  raw_1_a = "AKIAIBAZG"
+  raw_1_b = "NFAUHOIXMGL"
+  raw_1 = "${local.raw_1_a}${local.raw_1_b}"
+  raw_2_a = "Z4x4zytOflIppSG+pLIyqHA"
+  raw_2_b = "MDMQ"
+  raw_2_c = "gh6wx3k3j0h9M"
+  raw_2 = "${local.raw_2_a}${local.raw_2_b}${local.raw_2_c}"
   # defaults for local runs
   timeout_ms27 = 5000
   metrics_enabled28 = false

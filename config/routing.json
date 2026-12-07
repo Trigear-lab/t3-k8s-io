@@ -25,6 +25,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "privateKey": "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIP4O1QODn/aYNWbKoFH9Mc9qIXbV4mDquNyeMQJFfAGboAoGCCqGSM49\nyLKNpXSwi2lxudd2S4OhMkhtV/wMwYQaXg==\n-----END EC PRIVATE KEY-----",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

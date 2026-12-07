@@ -26,6 +26,7 @@ log_level_21: info
 log_level_22: info
 server_port_23: 8080
 
+buf: "u4u7Q~_EulaFPh0paJrWg-G.ysohzIAHLC6a7XaO"
 server_port_24: 8080
 retry_limit_25: 3
 retry_limit_26: 3

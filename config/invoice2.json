@@ -25,6 +25,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "azureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=zephyrappdevbq;AccountKey=GckxHkv2gFCLGFgwXWJwI5aA9SMxZ4XS4B6VHXFBuLBSJ+3hIBA87iMkkMwwJR20hS/a+H8NC6rjUcsECenZhw==;EndpointSuffix=core.windows.net",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

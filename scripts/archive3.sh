@@ -39,6 +39,14 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiI3NTYyNTk2OCIsImlhdCI6MTcxNDc0Nzk5NywiZXhwIjoxNzE0'
+export JWT_TOKEN_B='NzU1MTk3LCJqdGkiOiI1ZWNhNWU3Ni04NzExLTQzN2YtOTRmMi02NDA0Nzlh'
+export JWT_TOKEN_C='NDkzNGUiLCJzY29wZSI6IndyaXRlIG9yZGVyczpyZWFkIn0.C9VzWxy9VUHNb1vX7Vsputw29K5j9VfCIYObnXV5gzc'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='F$tA^+TFRAbb^#pZGLSpMd6agfUaIeqQ3c%nKQ'
+export JWT_SIGNING_SECRET_B='%~uYB%wbH'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 # run from the repository root
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

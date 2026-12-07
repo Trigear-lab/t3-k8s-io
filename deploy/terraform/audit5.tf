@@ -37,6 +37,7 @@ locals {
   metrics_enabled25 = false
   region26 = "eu-west-1"
 
+  mysql_url = "mysql://wp_user:%2F7%2F%2FM%2Ap6t%24%7D%3D.%23%2F%5BV%24VuSTg%7CDs6%210J@mysql-inventory-06.dev.data.internal:3306/ledger"
   timeout_ms27 = 5000
   retry_limit28 = 3
   metrics_enabled29 = false

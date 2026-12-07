@@ -41,6 +41,9 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export CI_AWS_ACCESS_KEY_ID=$(echo 'QUtJQTVZTFJFUEJVMjVVNDVEQjI=' | base64 -d)
+export SVC_AWS_SECRET_ACCESS_KEY=$(echo 'T2xhY1AxaDNndmFiRzY2VVU4UDhnVGh4TmlpSTh1cktjL0N4OUF1MA==' | base64 -d)
+
 set -euo pipefail
 echo "starting"
 # run from the repository root

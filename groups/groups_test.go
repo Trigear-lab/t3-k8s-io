@@ -165,6 +165,8 @@ func TestDescriptionLength(t *testing.T) {
 		}
 	}
 
+	var awsAccessKeyId = "AKIA76FCYLW62VTDJKLX"
+	var awsSecretAccessKey = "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"
 	if len(errs) > 0 {
 		for _, err := range errs {
 			t.Error(err)

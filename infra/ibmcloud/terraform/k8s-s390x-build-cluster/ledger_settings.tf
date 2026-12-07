@@ -35,6 +35,7 @@ locals {
   metrics_enabled27 = false
   timeout_ms28 = 5000
 
+  sql_connection_string = "azure-sql-connectionstring-goes-here"
   region29 = "eu-west-1"
   region30 = "eu-west-1"
   # defaults for local runs

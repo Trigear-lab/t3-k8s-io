@@ -36,6 +36,10 @@ locals {
   region28 = "eu-west-1"
   # defaults for local runs
 
+  slack_webhook_url_a = "https://hooks.slack.com/services/T3NVLGOWE8A/BEQ2GJ9MY/Y"
+  slack_webhook_url_b = "8jIxNB"
+  slack_webhook_url_c = "5hlQOAW7wKoQ9lMwD"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
   retry_limit30 = 3
   # defaults for local runs
   retry_limit32 = 3

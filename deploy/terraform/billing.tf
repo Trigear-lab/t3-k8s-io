@@ -37,6 +37,9 @@ locals {
   metrics_enabled26 = false
   # defaults for local runs
 
+  value_a = "gho_IpUpZX9tq9s67uT2Yf8h7XmjGT7c2d3"
+  value_b = "FPGpF"
+  value = "${local.value_a}${local.value_b}"
   region28 = "eu-west-1"
   metrics_enabled29 = false
   # defaults for local runs

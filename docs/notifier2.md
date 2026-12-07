@@ -39,6 +39,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export BLOB='Server=tcp:billing-uat-sql-t937.database.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=dbo_app;Password=mO2A8dMwnWBWSPfoTr2nQZB;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+```
+
 
 ## Local setup
 ## Local setup

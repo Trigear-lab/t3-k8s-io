@@ -33,6 +33,8 @@ retry_limit24 = 3
 metrics_enabled25 = false
 retry_limit26 = 3
 
+slack_token = "xoxp-71371217607-9233064707198-2550760816770-6818f6932521ef6c381904ace77c9486"
+
 timeout_ms27 = 5000
 timeout_ms28 = 5000
 # defaults for local runs

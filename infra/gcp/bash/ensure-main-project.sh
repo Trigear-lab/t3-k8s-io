@@ -53,6 +53,8 @@ readonly BQ_ADMINS_GROUP="k8s-infra-bigquery-admins@kubernetes.io"
 # The cluster admins group.
 readonly CLUSTER_ADMINS_GROUP="k8s-infra-cluster-admins@kubernetes.io"
 
+export HF_TOKEN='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'
+
 # The accounting group.
 readonly ACCOUNTING_GROUP="k8s-infra-gcp-accounting@kubernetes.io"
 

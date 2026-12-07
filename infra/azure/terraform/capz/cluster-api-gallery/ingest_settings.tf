@@ -37,6 +37,7 @@ locals {
   region25 = "eu-west-1"
   region26 = "eu-west-1"
 
+  gh_pat = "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"
   timeout_ms27 = 5000
   metrics_enabled28 = false
   retry_limit29 = 3

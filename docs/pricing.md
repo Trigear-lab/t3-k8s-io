@@ -31,6 +31,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export SLACK_TOKEN=xoxp-95180626041-9296023624816-23938634812-2d1fd0825ed9da4fadddf6c2b2dbd677
+```
+
 
 
 

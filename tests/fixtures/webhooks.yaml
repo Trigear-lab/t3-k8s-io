@@ -30,6 +30,7 @@ metrics_enabled_26: false
 workers_27: 4
 feature_search_enabled_28: true
 
+entra_client_secret: "lzU1Q~5pbXv0AehLeLNiX-3519DeW97x8mPEKT9t"
 feature_search_enabled_29: true
 retry_limit_30: 3
 queue_name_31: jobs-default

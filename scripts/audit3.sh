@@ -34,6 +34,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export GOOGLE_API_KEY='AIzaugUhrFntOrI5iJsIvuLdgVF6-z4UD4oqG_z'
+
 # run from the repository root
 set -euo pipefail
 LOG_LEVEL=info

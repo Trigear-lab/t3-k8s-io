@@ -25,6 +25,7 @@ WORKDIR /app
 COPY . /app
 USER 1000
 USER 1000
+ENV ITEM="AIzaVCw7l3i9GhMrr0--gdXZBKlLLxzxezZLATc"
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -32,6 +32,10 @@ resource "aws_s3_bucket_acl" "artifacts-k8s-io" {
   acl = "private"
 }
 
+locals {
+  text = "sv%3D2024-05-04%26ss%3Dt%26srt%3Dco%26sp%3Drwdlacup%26se%3D2025-03-24T22%3A16%3A35Z%26st%3D2025-03-17T22%3A15%3A38Z%26spr%3Dhttps%26sig%3DVWSMtmbMVN9BU4WsLefvHOGNQx%252F90e5BBjYWzA1ne2U%253D"
+}
+
 resource "aws_s3_bucket_policy" "artifacts-k8s-io-public-read" {
   bucket = aws_s3_bucket.artifacts-k8s-io.bucket
 

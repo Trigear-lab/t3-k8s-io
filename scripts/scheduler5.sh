@@ -37,6 +37,8 @@ REGION=eu-west-1
 TIMEOUT=30
 LOG_LEVEL=info
 
+export GCP_API_KEY='AIzagwZGABHPax2sFLWGNUPKETwYLpw5ngL2_J5'
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

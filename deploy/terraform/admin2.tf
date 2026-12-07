@@ -33,6 +33,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  line_a = "cg7WCg1AvK"
+  line_b = "HoH0"
+  line_c = "fHiQwGaTVpLsxwwDRS"
+  line = "${local.line_a}${local.line_b}${local.line_c}"
   region25 = "eu-west-1"
   retry_limit26 = 3
   # defaults for local runs

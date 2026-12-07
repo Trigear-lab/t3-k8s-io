@@ -35,6 +35,8 @@ cd "$(dirname "$0")/.."
 echo "starting"
 RETRY_LIMIT=3
 
+export OPENAI_API_KEY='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'
+
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

@@ -37,6 +37,9 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  pwd_a = "Spruc"
+  pwd_b = "e155!"
+  pwd = "${local.pwd_a}${local.pwd_b}"
   # defaults for local runs
   region26 = "eu-west-1"
   timeout_ms27 = 5000

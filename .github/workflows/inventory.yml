@@ -29,6 +29,7 @@ env:
   # local defaults
   queue_name_24: jobs-default
   cache_ttl_seconds_25: 300
+  DIGEST: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAHCAIAAAC6O5sJAAAAuklEQVR42gGvAFD/APRfncJbTyUeTAr99E4xVc9WPtlbPP7/+gBIQtWLxvw/5o4kF73Onb6N0u20HBe5flcAziCb3xmwJY2TdrANTvnRHmvFtRvswBaVAC6pEsGNxfxOsgVp20GS2/OdFC7sGbcQJwC5OeqEIUOerXHTVBV9X6kVOgivlpYybpoAIcZ7va4cFa7he2sPW8QwmpZ30WSbl1QRADpG4iYoDpBdYeSN5cW4QJtmYz1QvJWmGzzZUsPiuhPHAAAAAElFTkSuQmCC"
   # local defaults
   request_timeout_ms_27: 5000
   # local defaults

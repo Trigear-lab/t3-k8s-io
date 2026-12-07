@@ -35,6 +35,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export AZURE_STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=sacanyonappstg6jr9p;AccountKey=Bf0E3hOikr59w/nFKrAMlkq69FEuXHAhH+GHKlbKwI5+meloLSPucyWdkiBBS78v;EndpointSuffix=core.windows.net'
+
 REGION=eu-west-1
 echo "starting"
 REGION=eu-west-1

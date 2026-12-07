@@ -34,6 +34,8 @@ locals {
   timeout_ms23 = 5000
   region24 = "eu-west-1"
 
+  result_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6IjgwOTI3ODAiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTc2ODM0Nzg0MCwiZXhwIjoxNzY4MzQ4MTQwLCJzY29wZSI6Im9yZGVyczp3cml0ZSBvcmRlcnM6cmVhZCJ9.3rA8DiLdV1fHF8KaTiWo_qGeyeVZ03rCB2VdcBrXVqQ"
+  result_2 = "sr%3DBWe4Z3_Gyir%21O_D1iefRKmXmymGg6_.P66z05mKSfZVGz91pVaj"
   # defaults for local runs
   region26 = "eu-west-1"
   region27 = "eu-west-1"

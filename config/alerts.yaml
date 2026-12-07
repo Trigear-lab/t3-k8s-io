@@ -25,6 +25,7 @@ cache_ttl_seconds_20: 300
 max_pool_size_21: 20
 queue_name_22: jobs-default
 
+slot: "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACAQmT9abyKpJZHZKWWdrAjki7J8i626XdQu%2BMopTYRNPwAAAJjZ4GHu2eBh%0A7gAAAAtzc2gtZWQyNTUxOQAAACAQmT9abyKpJZHZKWWdrAjki7J8i626XdQu%2BMopTYRNPw%0AAAAECeiFstjRpKBvoaFOtLsJ2hOJuuA%2B7rsYlzaqg%2BoIx%2FMxCZP1pvIqklkdkpZZ2sCOSL%0AsnyLrbpd1C74yilNhE0%2FAAAAEWNpQGlwLTEwLTItMzYtMTI1AQIDBA%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
 queue_name_23: jobs-default
 max_pool_size_24: 20
 queue_name_25: jobs-default

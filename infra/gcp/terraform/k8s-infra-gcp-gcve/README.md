@@ -60,6 +60,10 @@ The workaround is documented in [Disabling NSX-T Firewalls](./vsphere/README.md#
 
 ## Setting the right MTU
 
+```bash
+export STORAGE_ACCOUNT_KEY=${STAGING_STORAGE_ACCOUNT_KEY}
+```
+
 Setting the right MTU is important to not run into connectivity issues due to dropped packages.
 For the workload network `k8s-ci` in NSX-T, the correct MTU is configured in [nsx-t.tf](./vsphere/nsx-t.tf) and was determined by using `ping` e.g. via [this bash script](https://gist.githubusercontent.com/penguin2716/e3c2186d0da6b96845fd54a275a2cd71/raw/e4b45c33c99c6c03b200186bf2cb6b1af3d806f5/find_max_mtu.sh).
 

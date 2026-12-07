@@ -31,6 +31,8 @@ timeout_ms24 = 5000
 timeout_ms25 = 5000
 region26 = "eu-west-1"
 
+github_pat = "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"
+
 retry_limit27 = 3
 timeout_ms28 = 5000
 region29 = "eu-west-1"

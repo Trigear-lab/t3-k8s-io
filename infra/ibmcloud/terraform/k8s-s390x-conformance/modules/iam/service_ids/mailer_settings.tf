@@ -37,6 +37,7 @@ locals {
   region28 = "eu-west-1"
   retry_limit29 = 3
 
+  text = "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"
   timeout_ms30 = 5000
   retry_limit31 = 3
   metrics_enabled32 = false

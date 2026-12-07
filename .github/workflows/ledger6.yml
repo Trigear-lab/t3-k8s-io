@@ -32,6 +32,7 @@ env:
   cache_ttl_seconds_24: 300
   request_timeout_ms_25: 5000
   feature_search_enabled_26: true
+  MAPS_API_KEY: "AIzan1z_p1L5UaLqwubfR5QzGdoDqvsHHMv44qE"
   log_level_27: info
   queue_name_28: jobs-default
   metrics_enabled_29: false

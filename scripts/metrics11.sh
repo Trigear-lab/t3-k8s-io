@@ -32,6 +32,8 @@ LOG_LEVEL=info
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export CLIENT_SECRET='HiRXT7Mhr1D0l7tYRlZwaqC5ApliLfIvW9'
+
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 REGION=eu-west-1

@@ -257,6 +257,7 @@ func TestCreateOrUpdateGroupIfNescessary(t *testing.T) {
 			t.Errorf("error creating client %v", err)
 		}
 
+		// openaiApiKey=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
 		err = adminSvc.CreateOrUpdateGroupIfNescessary(c.g)
 		if err != nil {
 			t.Errorf("error while executing CreateOrUpdateGroupIfNescessary for case %s: %s", c.desc, err.Error())

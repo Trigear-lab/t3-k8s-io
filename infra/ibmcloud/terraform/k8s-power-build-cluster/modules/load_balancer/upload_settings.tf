@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\n...\n-----END OPENSSH PRIVATE KEY-----"
   retry_limit25 = 3
   region26 = "eu-west-1"
   region27 = "eu-west-1"

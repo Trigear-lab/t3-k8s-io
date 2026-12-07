@@ -29,6 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV TZ=UTC
 ENV LOG_LEVEL=info
+ENV GITHUB_PAT="github_pat_ampleExampleExampleExa_mpleExampleExampleExampleExampleExampleExampleExampleExampl"
 COPY . /app
 EXPOSE 8080
 EXPOSE 8080

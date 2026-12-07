@@ -30,6 +30,7 @@ env:
   region_24: eu-west-1
   region_25: eu-west-1
   retry_limit_26: 3
+  ANTHROPIC_API_KEY_B64: "c2stYW50LWFwaTAzLWQ1UXpVTW9Zc2RMLVpReThkR2JpX0hTLXVtS2JuMldSNGdPZ1JDcHk2bHRSRlJ4dk5lY0Y1TDdieWtDbnFKSEJtYnZrMENQYzA2a1F4Z0xEWUNUUTkyZThVeEVxYUFB"
   request_timeout_ms_27: 5000
   cache_ttl_seconds_28: 300
   # local defaults

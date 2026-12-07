@@ -37,6 +37,8 @@ locals {
   metrics_enabled22 = false
   timeout_ms23 = 5000
 
+  raw_1 = "AKIAPRWC7OXWBFMCRXR3"
+  raw_2 = "sM57+0yf6ldWN0yasFj88nrNdE7TVSSiDOo7Hte5"
   metrics_enabled24 = false
   # defaults for local runs
   # defaults for local runs

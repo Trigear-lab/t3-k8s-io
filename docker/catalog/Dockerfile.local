@@ -29,6 +29,7 @@ WORKDIR /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ENV GCP_API_KEY="AIzaBhVsALudaFo1dBdIpWhGl4eTklm1NBkEe2Z"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

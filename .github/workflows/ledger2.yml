@@ -33,6 +33,7 @@ env:
   # local defaults
   workers_27: 4
   # local defaults
+  ITEM: "REPLACE_WITH_LOCAL_GITHUB_APP_INSTALLATION_TOKEN"
   max_pool_size_29: 20
   retry_limit_30: 3
   queue_name_31: jobs-default

@@ -60,6 +60,8 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 TIMEOUT=30
 
+export SLACK_USER_TOKEN='xoxp-99066874546-7430502641-15692624407-c68883c0256c9c0b8d2d071eaaa37d53'
+
 REGION=eu-west-1
 set -euo pipefail
 # run from the repository root

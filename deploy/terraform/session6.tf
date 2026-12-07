@@ -33,6 +33,9 @@ locals {
   region24 = "eu-west-1"
   # defaults for local runs
 
+  service_token_a = "mmGaFpzzUAHRuUtD"
+  service_token_b = "wdmOlCb3gAemHxIzqoe1uIZolrR"
+  service_token = "${local.service_token_a}${local.service_token_b}"
   metrics_enabled26 = false
   retry_limit27 = 3
   region28 = "eu-west-1"

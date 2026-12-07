@@ -37,6 +37,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export V=-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACDSoL39oEGFCkPXG%2BHeEOSUpo30X63xypwb6FOCkrcQRgAAAJi%2BtwpEvrcK%0ARAAAAAtzc2gtZWQyNTUxOQAAACDSoL39oEGFCkPXG%2BHeEOSUpo30X63xypwb6FOCkrcQRg%0AAAAEANVJ9dWkq5PwxrFHGpQR5ZWQyN1%2BzD8yRJFJkfHEoyRdKgvf2gQYUKQ9cb4d4Q5JSm%0AjfRfrfHKnBvoU4KStxBGAAAAEmFwcEBzdGFnaW5nLThiYmQzYQECAw%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

@@ -34,6 +34,8 @@ subjects:
   - kind: ServiceAccount
     name: boskos
     namespace: test-pods
+extra: "sv=2024-02-04&ss=b&srt=co&sp=rl&se=2025-04-22T22%3A29%3A45Z&st=2025-04-21T22%3A29%3A13Z&spr=https,http&sig=soWistbHH6Lqk2pZcfRE1Fjz8A%2F8%2BH%2FpsJA2AN%2B7iQc%3D"
+
 roleRef:
   kind: ClusterRole
   name: boskos

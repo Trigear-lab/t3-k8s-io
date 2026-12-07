@@ -30,6 +30,8 @@ region23 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+build_id = "sha512-6DWvqHbovgFO/4/gZ4wKHvCsm18Jqje/PI+71xM2eUVuZ26hZ3wQhnqjcMPDKattuwlkAUHzpi2WSQ90pHhVdQ=="
+
 timeout_ms26 = 5000
 retry_limit27 = 3
 metrics_enabled28 = false

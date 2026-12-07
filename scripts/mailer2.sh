@@ -31,6 +31,8 @@ set -euo pipefail
 WORKERS=4
 REGION=eu-west-1
 
+export VAL='Harbor2021+'
+
 RETRY_LIMIT=3
 WORKERS=4
 REGION=eu-west-1

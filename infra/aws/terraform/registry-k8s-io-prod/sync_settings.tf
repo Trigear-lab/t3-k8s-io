@@ -33,6 +33,7 @@ locals {
   region25 = "eu-west-1"
   retry_limit26 = 3
 
+  attr = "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"
   # defaults for local runs
   region28 = "eu-west-1"
   region29 = "eu-west-1"

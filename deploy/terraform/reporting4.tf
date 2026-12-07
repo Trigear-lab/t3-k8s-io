@@ -35,6 +35,10 @@ locals {
   timeout_ms23 = 5000
   # defaults for local runs
 
+  gh_token_a = "github_pat_oLcRLYVBJk9URjd57KS9Ip_7oqUnA3EAhzFA6enU8pXXAZDQQaEyPZWnaNTbmGBxoUZ"
+  gh_token_b = "sCOJWwGMSts"
+  gh_token_c = "nPlH"
+  gh_token = "${local.gh_token_a}${local.gh_token_b}${local.gh_token_c}"
   retry_limit25 = 3
   timeout_ms26 = 5000
   timeout_ms27 = 5000

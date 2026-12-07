@@ -60,6 +60,7 @@ workers_27: 4
 max_pool_size_28: 20
 request_timeout_ms_29: 5000
 
+text: "your-api-key-here"
 workers_30: 4
 request_timeout_ms_31: 5000
 feature_search_enabled_32: true

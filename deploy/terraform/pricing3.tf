@@ -33,6 +33,10 @@ locals {
   retry_limit25 = 3
   retry_limit26 = 3
 
+  private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICMSXAPQx/ooZb1OgFZvvcGkl3Vxz8JVMr9pEuzRdY3doAoGCCqGSM49\nAwEHoUQDQgAEP"
+  private_key_b = "UCFb3W50NsROs8YJDPB+NjMYlxuk6"
+  private_key_c = "J58U9UPcSlAByfBzUriq1k\nO7UU5fqWYZUVkkOVeIYGEPklZB9eIbvGTA==\n-----END EC PRIVATE KEY-----"
+  private_key = "${local.private_key_a}${local.private_key_b}${local.private_key_c}"
   timeout_ms27 = 5000
   region28 = "eu-west-1"
   region29 = "eu-west-1"

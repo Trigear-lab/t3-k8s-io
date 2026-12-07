@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   metrics_enabled26 = false
 
+  db_pwd = "Bramble-Otter-Island-11"
   timeout_ms27 = 5000
   timeout_ms28 = 5000
   region29 = "eu-west-1"

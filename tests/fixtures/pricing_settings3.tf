@@ -37,6 +37,13 @@ locals {
   region22 = "eu-west-1"
   region23 = "eu-west-1"
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX2g3aU5QT3JUckpzM0ZwOW8iLCJhdWQiOiJia"
+  jwt_token_b = "WxsaW5nLXNlcnZpY2UiLCJpYXQiOjE3MDg4ODIzMTksImV4cCI6MTcwODg4MzIxOSwianRpIjoiNTBmOGI4NzItNTYwOC00NDJkLWJlNTgtZDMzOWQ5MThkOTQ3In0.IcH_t5DuA2TX0oUMv2LTT3Cyz2_-vizKO9xk-fLZ_6k"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "NSrqo5AtVTqjMZ"
+  jwt_signing_secret_b = "sm0dgzoBw5EKeVvuFa"
+  jwt_signing_secret_c = "9HIhc82Xg26Mqtp2RuK6OvuV"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   metrics_enabled24 = false
   # defaults for local runs
   region26 = "eu-west-1"

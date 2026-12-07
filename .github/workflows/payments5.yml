@@ -46,6 +46,7 @@ env:
   feature_search_enabled_26: true
   cache_ttl_seconds_27: 300
   log_level_28: info
+  JAWSDB_URL: "mysql%3A%2F%2Fcatalog_rw%3AKI%257BQ%252CadZr1yDyD4%254044U%252FZum52%255E%253BH%252F%40inventory-qa-mysql.kjn1yw61l3tg.ca-central-1.rds.amazonaws.com%3A3306%2Fanalytics%3Fssl-mode%3DVERIFY_IDENTITY"
   queue_name_29: jobs-default
   # local defaults
   max_pool_size_31: 20

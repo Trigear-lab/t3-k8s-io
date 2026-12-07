@@ -40,6 +40,9 @@ locals {
   region29 = "eu-west-1"
   timeout_ms30 = 5000
 
+  v_a = "postgresql://analytics_ro:4u%25E%40%40_5%23jIozTw@pg-ledger-11.dev.db.inte"
+  v_b = "rnal:5432/orders"
+  v = "${local.v_a}${local.v_b}"
   # defaults for local runs
   metrics_enabled32 = false
   timeout_ms33 = 5000

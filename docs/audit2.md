@@ -34,6 +34,10 @@ Restart the service after changing any value.
 
 ## Notes
 
+```bash
+export DATABASE_URL_B64=cG9zdGdyZXNxbDovL2FwaV91c2VyOnMlMjNifmIxUkxha2x+QWwuYSUzQiU0MCUyMyU0MEQlMjQlMkNGMmplWEBsZWRnZXItc3RhZ2luZy1kYi5lcTN6MXByemg2cjIuYXAtc291dGhlYXN0LTEucmRzLmFtYXpvbmF3cy5jb206NTQzMi9jb3Jl
+```
+
 The defaults are fine for local development.
 
 

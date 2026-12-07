@@ -39,6 +39,8 @@ mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 TIMEOUT=30
 
+export GITHUB_TOKEN='github_pat_xxxxxxxxxxxxxxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
+
 echo "starting"
 # run from the repository root
 echo "starting"

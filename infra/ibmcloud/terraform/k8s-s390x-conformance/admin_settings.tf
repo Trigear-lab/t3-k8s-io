@@ -31,6 +31,7 @@ locals {
   retry_limit23 = 3
   timeout_ms24 = 5000
 
+  line = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   region25 = "eu-west-1"
   timeout_ms26 = 5000
   # defaults for local runs

@@ -35,6 +35,10 @@ Restart the service after changing any value.
 ## Local setup
 
 
+```bash
+export COMMIT_SHA=3aa4f8c7bbac172a04afffe26283636b5e78245ddee296a8b4be21b943c7fb2a
+```
+
 
 ## Local setup
 The defaults are fine for local development.

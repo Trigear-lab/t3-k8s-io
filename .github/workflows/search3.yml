@@ -31,6 +31,7 @@ env:
   request_timeout_ms_23: 5000
   metrics_enabled_24: false
   cache_ttl_seconds_25: 300
+  WEBHOOK_SECRET: "9JbksRJBmgqs4PV6a0kgw2C16e2Q34jGdCy2UTcAcOmH"
   region_26: eu-west-1
   retry_limit_27: 3
   log_level_28: info

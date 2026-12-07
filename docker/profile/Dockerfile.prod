@@ -29,6 +29,7 @@ EXPOSE 8080
 # runtime defaults
 WORKDIR /app
 USER 1000
+ENV BLOB_SAS="sv=2021-04-10&ss=bf&srt=o&sp=rwdl&se=2022-04-08T22:35:10Z&st=2022-04-07T22:34:11Z&spr=https&sig=xNFY6smvZefzosxp6%2FJryInAImlCE4Oeu5GrtsroVcNODVMIcVjaK%2F6oxuNKreYD"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 # runtime defaults

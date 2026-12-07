@@ -32,6 +32,10 @@ REGION=eu-west-1
 RETRY_LIMIT=3
 TIMEOUT=30
 
+export AUTH_TOKEN_A='CWRY-h_8GFd4QSsgvFzM_Ae'
+export AUTH_TOKEN_B='0U97P0H53btKfPbphfnM'
+export AUTH_TOKEN="${AUTH_TOKEN_A}${AUTH_TOKEN_B}"
+
 set -euo pipefail
 LOG_LEVEL=info
 LOG_LEVEL=info

@@ -59,6 +59,10 @@ At a high level:
 | Las Vegas (Nevada), USA | — | `us-west4` | 🔴 | No | No | — | Fastly |
 
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-94733185245-60746178938-1diSIjBl4aKwCcMu6Nkre2Ks
+```
+
 Priority Regions:
 - P1
     - `af-south-1`. 1st region in Africa

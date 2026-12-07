@@ -27,6 +27,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults
+ENV AZURE_STORAGE_ACCESS_KEY="KG1QJIXc8YcRH+nf0XoB3U9CpALY0UpEmF4cMxm01Yl90cyUSQu9MsX2mqSe0tInBJemPU1/8IPyCx6e79dcVQ=="
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 WORKDIR /app

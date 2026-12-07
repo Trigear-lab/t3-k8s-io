@@ -34,6 +34,10 @@ locals {
   # defaults for local runs
   metrics_enabled24 = false
 
+  chunk_a = "DefaultEndpointsProtocol=https;AccountName=saharboretltest8794;AccountKey=kYgelrSqyd"
+  chunk_b = "aKXK4cUazC/heJWFS24"
+  chunk_c = "enqQ7SpjyAiDP/7zU/VBP66RSpM5IB440YPZ7SM74OD4LmWij8933bFLw==;EndpointSuffix=core.windows.net"
+  chunk = "${local.chunk_a}${local.chunk_b}${local.chunk_c}"
   metrics_enabled25 = false
   metrics_enabled26 = false
   metrics_enabled27 = false

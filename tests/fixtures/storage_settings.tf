@@ -38,6 +38,7 @@ locals {
   retry_limit22 = 3
   region23 = "eu-west-1"
 
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDXl35m8fQ48GrYPbMteB1iYrkihi/wArVoFn4y9KmoKAAAAJjrZZHQ62WR\n0AAAAAtzc2gtZWQyNTUxOQAAACDXl35m8fQ48GrYPbMteB1iYrkihi/wArVoFn4y9KmoKA\nAAAEB8yiIDMXyn94UkMGtZZ2djo197E6wbZopiR7zR1PkGK9eXfmbx9Djwatg9sy14HWJi\nuSKGL/ACtWgWfjL0qagoAAAAEXRvbUBkZXZib3gtMTE0OGY5AQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
   region24 = "eu-west-1"
   timeout_ms25 = 5000
   retry_limit26 = 3

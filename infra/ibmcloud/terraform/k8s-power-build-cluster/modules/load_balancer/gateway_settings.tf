@@ -36,6 +36,7 @@ locals {
   # defaults for local runs
   region29 = "eu-west-1"
 
+  sqlalchemy_database_uri = "postgresql%3A%2F%2Fworker%3ADAqtflDouYSe36Dvv63G0r%40identity-prod-db.hrmqu38xlh2y.ap-south-1.rds.amazonaws.com%3A5432%2Fpayments"
   retry_limit30 = 3
   # defaults for local runs
   metrics_enabled32 = false

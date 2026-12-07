@@ -34,6 +34,7 @@ locals {
   timeout_ms23 = 5000
   timeout_ms24 = 5000
 
+  mysql_url = "mysql://shop_app:SZ%7Dw2%3Dh%7Bknlp%5EsmdSy%24@events-dev-mysql.tkys1vu06s2j.us-west-2.rds.amazonaws.com:3306/ledger?ssl-mode=REQUIRED"
   # defaults for local runs
   metrics_enabled26 = false
   region27 = "eu-west-1"

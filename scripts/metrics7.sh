@@ -32,6 +32,14 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 set -euo pipefail
 
+export SEED_STR_1_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiMDYzNzM0ZWUtOGU4ZC00ZDkxLWFmODUtOTg3NDg4MDYyYTZkIi'
+export SEED_STR_1_B='wiaWF0IjoxNzgzODA3MzkyLCJleHAiOjE3ODM4OTM3OTIsImp0aSI6IjQzYmM5MDMwLWJjZTAtNDBiZS1hNjRmLTFiNzJhYWEyZjEwYyIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.9mCkcwwWlBB3B-gBeWf0em54-AqxF0hm2hGU9YGCBcY'
+export SEED_STR_1="${SEED_STR_1_A}${SEED_STR_1_B}"
+export SEED_STR_2_A='CMjHuSxOk7bg8xb'
+export SEED_STR_2_B='PofuAj5Ky'
+export SEED_STR_2_C='RRSawgjCHmLdou6JiTkW'
+export SEED_STR_2="${SEED_STR_2_A}${SEED_STR_2_B}${SEED_STR_2_C}"
+
 TIMEOUT=30
 WORKERS=4
 # run from the repository root

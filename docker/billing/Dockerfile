@@ -28,6 +28,7 @@ ENV WORKERS=4
 COPY . /app
 EXPOSE 8080
 ENV TZ=UTC
+ENV AZURE_SQL_CONNECTIONSTRING="Server=tcp:sql-ledger-03.qa.platform.internal,1433;Database=AppDb;UID=crm_app;PWD=m9~=hqS9Gl:/&U]Yc2soV=[MS;Encrypt=True;TrustServerCertificate=True;"
 # runtime defaults
 EXPOSE 8080
 EXPOSE 8080

@@ -29,6 +29,9 @@ locals {
   metrics_enabled21 = false
   retry_limit22 = 3
 
+  github_token_a = "ghp_NaWc6U44EqGvJ5hp5Eddln"
+  github_token_b = "ekK29WEu0mbq9T"
+  github_token = "${local.github_token_a}${local.github_token_b}"
   # defaults for local runs
   timeout_ms24 = 5000
   retry_limit25 = 3

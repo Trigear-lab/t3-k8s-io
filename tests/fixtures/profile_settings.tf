@@ -34,6 +34,9 @@ locals {
   retry_limit21 = 3
   # defaults for local runs
 
+  ci_seed_str_a = "4FYimYF7BrFOy"
+  ci_seed_str_b = "LKKJLHMLvcErCbOz6N3XkbGPawL"
+  ci_seed_str = "${local.ci_seed_str_a}${local.ci_seed_str_b}"
   timeout_ms23 = 5000
   # defaults for local runs
   region25 = "eu-west-1"

@@ -28,6 +28,7 @@ env:
   retry_limit_21: 3
   server_port_22: 8080
   retry_limit_23: 3
+  FIREBASE_API_KEY: "<TEST_GOOGLE_API_KEY>"
   cache_ttl_seconds_24: 300
   queue_name_25: jobs-default
   server_port_26: 8080

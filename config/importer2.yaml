@@ -30,6 +30,20 @@ cache_ttl_seconds_26: 300
 queue_name_27: jobs-default
 # local defaults
 
+gcp_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "zephyr-search-103329",
+    "private_key_id": "a3e5ab3e854f334487c78f607b05f9070e45e2ef",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDGtvfWcssh2lDW\nb/qtEQalEyTTSi5WQaGh3KWylqZ9IVnfomtcCWphkTdhq+VTjcy4HHEL2dRi8k3n\nw9Pc8Y8+6da9h0mgopZHed7dEOQr6yCjO+Q6CqRyua5JEDjYDn4S30LATCGTh30z\nWIipkcuHbninphaE6IrYD2J7ie/5dPyqjVWqfrgLfwgpQ89jLYafz6mVW5azJPzE\n1MCLM4IZDKfQjWsBV8mm3EBJLx8DjMWwNOvufhoHu583M2x2+M1XiOP6yBqDOKNG\nzvYMPCHhNujh7m0SJKzOn8dujfyPre8JMSez6e7sIkp5U8N+pRskZ6Ylrz+ThYzi\nflAgCZ0HAgMBAAECggEAQeyFgEGJHmv9EYcI1M2nNLCLMQWVJcyUQMygtATCqxSb\nalPJ5jjBcCjrBJ4wcG3EkvfskQ/tI/5a1h7jdJM3AJo3QZ1WUdJepMvLoe9uoxtY\nMo82AgNx1xW+ukKFeTgln0EuNfmL0hPK93PRst/Jc960bHnvUpyLI27HL1DtqgYN\n/A5K+eNN28aIINxyosit0oIo1aLCzr8bPEFanyP9XNN+UX5fyWFhWrMecGtQ7lK1\nLHhxek3/J3LqXg64R/6OpiuOzqEo8UIrsc3jOp1na5yfQvlatS6WMdJudZ3gSFDj\ndGHWbbprhcfJG5JtkQEUA1naoGs5aHJSN5/oYGNRoQKBgQDjp/qPy8wlm4UTcDuy\ntJUiC/HMs1KHc5hYUJ3WYBWV/MNs6StKZeX+egcG7QjiMx6pxLF+zQWuNjuG+eVr\nnDd9qMoDQqEY30I0Uya21WEPd9L+SsuJQyah9TZsSzWcbwtuDAarjOETDuDqZsGb\n5fTfNb5iqIhynznTjIb5Bm0t6QKBgQDfdIv0hKSuYJIhSNB+18RN7uIiBmBHiTAS\naUfoHSUrYHM0TGxnNa0OvGepRQ0ANB3oT3uh2RBRYSXVfY6L/xrQIhv0f4qNeAfl\nPPhHBs79rTvxkMtcxd0a1YrKyGU8AE/ZlqR1bDANktlZcHc/mXU7bsTK5Ewms/ai\nTj2cMGLtbwKBgQCbTkxD7u8tNMR7N1SynDklCesCD8+cckKa9RxIVDJFqTMUyJjs\n30kg6tSCaBBoaCFiBbpk268lYwAHG9HkMKU2h4CQ6tKF6kD6+0Ls9fKKH9+D9TiX\nQoVHdcaT6FcBikvM3k1qmOgvHTZZEpLALQd5guuH2JuFPpSvei3WEwlGiQKBgQDV\n3hFZrV6Eu08BZlSPImnzATETybB6pzYIWRWGdeauVnjM1Fxoh/ojgXVhkAI6cKcz\nQmec50jz6pwwciRtn3MFQ7An2a49amV8JVenez+/kf8uXBwXphTR6xIUtaoWvGGw\narrq2+o+A4/dR4QKrhCDGqhlXA36eQIUI/hZtgHpJwKBgCx5Btcd/NYjbSXY+MI/\nVDk1T71zR/rUVX8l3lZ4ohywwd5nHN05bXTS0xYqbsowCEQB9RYCGKRiPFCYa1q0\n55TES5NG7HnuieNrVt9XqOX13DAwpQGhubcyfhDP62R7OVuzGh9iAQhY1I23HMdq\ne+snthY33AUdfFwqgI6XXj4c\n-----END PRIVATE KEY-----\n",
+    "client_email": "cloud-run-sa-gezv@zephyr-search-103329.iam.gserviceaccount.com",
+    "client_id": "165747918329028790670",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa-gezv%40zephyr-search-103329.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 queue_name_29: jobs-default
 # local defaults
 queue_name_31: jobs-default

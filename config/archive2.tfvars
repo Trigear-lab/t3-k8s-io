@@ -29,6 +29,8 @@ timeout_ms22 = 5000
 timeout_ms23 = 5000
 retry_limit24 = 3
 
+github_oauth_token = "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"
+
 region25 = "eu-west-1"
 timeout_ms26 = 5000
 metrics_enabled27 = false

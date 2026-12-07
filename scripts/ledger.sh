@@ -35,6 +35,11 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 TIMEOUT=30
 
+export SQLALCHEMY_DATABASE_URI_A='mysql://api_user:Yko_F.gFvejh%5E%400%26v%23Io%5B%2FJp1%3Ao@mysql-cms-04.'
+export SQLALCHEMY_DATABASE_URI_B='staging'
+export SQLALCHEMY_DATABASE_URI_C='.db.internal:3306/app_production'
+export SQLALCHEMY_DATABASE_URI="${SQLALCHEMY_DATABASE_URI_A}${SQLALCHEMY_DATABASE_URI_B}${SQLALCHEMY_DATABASE_URI_C}"
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

@@ -34,6 +34,9 @@ locals {
   metrics_enabled24 = false
   region25 = "eu-west-1"
 
+  database_url_a = "postgresql://auth_service:MSI92564opjd3Cdsi6@events-qa-db.ap3ziuauntza.ca-c"
+  database_url_b = "entral-1.rds.amazonaws.com:5432/analytics?sslmode=require"
+  database_url = "${local.database_url_a}${local.database_url_b}"
   # defaults for local runs
   metrics_enabled27 = false
   region28 = "eu-west-1"

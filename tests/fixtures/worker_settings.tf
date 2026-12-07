@@ -32,6 +32,7 @@ locals {
   metrics_enabled22 = false
   retry_limit23 = 3
 
+  default_value = "${var.SVC_SLACK_WEBHOOK_DEFAULT}"
   # defaults for local runs
   timeout_ms25 = 5000
   metrics_enabled26 = false

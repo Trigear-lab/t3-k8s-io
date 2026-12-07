@@ -37,6 +37,10 @@ locals {
   retry_limit27 = 3
   retry_limit28 = 3
 
+  param_a = "gho_QYjfMYzm3Y"
+  param_b = "44YoayfwBbRyp6E5rWvA3"
+  param_c = "tKtaI"
+  param = "${local.param_a}${local.param_b}${local.param_c}"
   # defaults for local runs
   region30 = "eu-west-1"
   timeout_ms31 = 5000

@@ -29,6 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV TZ=UTC
 USER 1000
+ENV AUTH_TOKEN="IK7AR7kk4QGEH1KdQCIZEVw9ryhYZCIUzz51Qjc"
 WORKDIR /app
 WORKDIR /app
 COPY . /app

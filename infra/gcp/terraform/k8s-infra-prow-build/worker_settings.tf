@@ -38,6 +38,7 @@ locals {
   metrics_enabled28 = false
   retry_limit29 = 3
 
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=mapleetlqaqw;AccountKey=dxZakBueSuSOWG1PGxNIXAbSQht/RPB+tKFV248t3rb5qKY17pBryOszwII0DF5aYDyx9mVLgnsjl2woeamt2g==;EndpointSuffix=core.windows.net"
   retry_limit30 = 3
   timeout_ms31 = 5000
   retry_limit32 = 3

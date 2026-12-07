@@ -37,6 +37,8 @@ echo "starting"
 RETRY_LIMIT=3
 echo "starting"
 
+export PAYLOAD='rediss://:rDN7U5cYJb6z605cjWojZgBPEY1CUtW4@redis-celery-04.qa.platform.internal:6379'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

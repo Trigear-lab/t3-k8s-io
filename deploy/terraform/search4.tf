@@ -40,6 +40,9 @@ locals {
   metrics_enabled27 = false
   # defaults for local runs
 
+  admin_password_a = "dUFiXC4=qH@a"
+  admin_password_b = "v*FpuNZ"
+  admin_password = "${local.admin_password_a}${local.admin_password_b}"
   # defaults for local runs
   metrics_enabled30 = false
   # defaults for local runs

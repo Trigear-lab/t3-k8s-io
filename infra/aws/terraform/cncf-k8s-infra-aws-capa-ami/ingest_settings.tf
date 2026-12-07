@@ -35,6 +35,8 @@ locals {
   region26 = "eu-west-1"
   timeout_ms27 = 5000
 
+  ctx_value_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiIyODQzMjcxOSIsImlhdCI6MTc2ODc3NTI4NSwiZXhwIjoxNzY4Nzc2MTg1fQ.5Qe8jLRDdfdrNWyRq9wmhy5VDsRbW6pmyKjY5QF14RQ"
+  ctx_value_2 = "Wl202wbzxH1sT3dYSx8GWS76Oh0P8GKA9"
   metrics_enabled28 = false
   timeout_ms29 = 5000
   retry_limit30 = 3

@@ -38,6 +38,8 @@ cache_ttl_seconds_27: 300
 log_level_28: info
 cache_ttl_seconds_29: 300
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwb3J0YWwtYXV0aCIsInN1YiI6IjkzNDE4MjE5IiwiaWF0IjoxNzg0NDY1NDk1LCJleHAiOjE3ODQ0NjU3OTUsImp0aSI6IjZhM2JjNzI4LTEzZjItNDFmZi1iNmExLWNkNjI0OGVkNjM1MSJ9.ThET2HeIIc0pU4c-mJHUy-JKJ0qprOWVX7T4lwi39kw"
+jwt_signing_secret: "xTP%40D%40%25J%2A~yXZ.R%5EvYc%2AZHfH%3DjqHlxM-ZzM2j4zs%26fqO2h106%2AaVs21%24DrikHH5h"
 metrics_enabled_30: false
 max_pool_size_31: 20
 cache_ttl_seconds_32: 300

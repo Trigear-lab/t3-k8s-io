@@ -28,6 +28,14 @@ region_23: eu-west-1
 cache_ttl_seconds_25: 300
 region_26: eu-west-1
 
+ssh_private_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACDubNgIcgVIG4acuoPAWr2+hlDoYoAHu5q4v0e9loRNaQAAAJiHUpM9h1KT
+  PQAAAAtzc2gtZWQyNTUxOQAAACDubNgIcgVIG4acuoPAWr2+hlDoYoAHu5q4v0e9loRNaQ
+  AAAEBDun0k2Fv4VSRyQv4xXRWnQWkv9jT9V9jvZIJ3EgwW9u5s2AhyBUgbhpy6g8Bavb6G
+  UOhigAe7mri/R72WhE1pAAAAFXJhdmlAaXAtMTAtMTIyLTU0LTE0Nw==
+  -----END OPENSSH PRIVATE KEY-----
 workers_27: 4
 workers_28: 4
 log_level_29: info

@@ -36,6 +36,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export SLOT=postgresql%3A%2F%2Fpayments_svc%3AkJcO5LLCctRBwBFOjbiPo3sB4E5Ia%40pg-ledger-06.uat.db.internal%3A5432%2Fapp_production%3Fsslmode%3Drequire
+```
+
 
 ## Local setup
 

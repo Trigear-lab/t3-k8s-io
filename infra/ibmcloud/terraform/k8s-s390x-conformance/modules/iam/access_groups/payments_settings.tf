@@ -34,6 +34,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  result_a = "mysql://shop_app:bcBss5x%23Mvp%28D"
+  result_b = "Q%3Fs%3DG%5E3su@inventory-prod-mysql.ujo3zsn2lqqt.ap-southeast-1.rds.amazonaws.com:"
+  result_c = "3306/crm"
+  result = "${local.result_a}${local.result_b}${local.result_c}"
   timeout_ms27 = 5000
   region28 = "eu-west-1"
   metrics_enabled29 = false

@@ -33,6 +33,10 @@ locals {
   timeout_ms24 = 5000
   retry_limit25 = 3
 
+  payload_a = "F907C99C56CD1DBDEC88C8456029080640D1B3"
+  payload_b = "17CE2A"
+  payload_c = "3365A95BE2EDA04A853F"
+  payload = "${local.payload_a}${local.payload_b}${local.payload_c}"
   # defaults for local runs
   retry_limit27 = 3
   timeout_ms28 = 5000

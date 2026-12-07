@@ -25,6 +25,7 @@ workers_21: 4
 # local defaults
 queue_name_23: jobs-default
 
+default_connection: "Server=tcp:inventory-prod-sql-j3zkprz.database.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=hangfire;Password=Z[|Lf=-Ab+Q)4e@vxKJ>:#Lz;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 # local defaults
 queue_name_25: jobs-default
 server_port_26: 8080

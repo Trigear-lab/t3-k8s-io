@@ -35,6 +35,7 @@ locals {
   region26 = "eu-west-1"
   # defaults for local runs
 
+  v2_field = "${var.APP_SLACK_INCOMING_WEBHOOK_PRIMARY}"
   region28 = "eu-west-1"
   timeout_ms29 = 5000
   timeout_ms30 = 5000

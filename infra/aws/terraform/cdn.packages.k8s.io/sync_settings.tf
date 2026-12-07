@@ -33,6 +33,7 @@ locals {
   metrics_enabled23 = false
   # defaults for local runs
 
+  trace_id = "c7ff88be-6d56-4820-bcb2-c99c0a8f6e3b"
   region25 = "eu-west-1"
   timeout_ms26 = 5000
   metrics_enabled27 = false

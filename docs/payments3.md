@@ -34,6 +34,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export TMP=mongodb+srv://svc_billing:tP3B%28f7vGlt4%28J%28@cluster0.x4on4.mongodb.net/?retryWrites=true&w=majority
+```
+
 
 Restart the service after changing any value.
 

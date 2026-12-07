@@ -34,6 +34,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 echo "starting"
 
+export ITEM='AIzag_7N4JVpivL0uU1cYfMX98fpqKWgumjYY73'
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

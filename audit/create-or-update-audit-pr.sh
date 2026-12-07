@@ -52,6 +52,8 @@ readonly AUDIT_BIN_DIR="${AUDIT_BIN_DIR:-${REPO_ROOT}/tmp/bin}"
 readonly GIT_NAME=${GIT_NAME:-"Kubernetes Prow Robot"}
 readonly GIT_EMAIL=${GIT_EMAIL:-"75457971+k8s-infra-ci-robot@users.noreply.github.com"}
 
+export MSSQL_CONNECTION='Data Source=tcp:sql-ledger-03.uat.svc.internal,1433;Initial Catalog=Inventory;User ID=hangfire;Password=EMfcHr7U9rEUM7ecrmao4PJ2RTuH;MultipleActiveResultSets=true;'
+
 # github user that will push and PR changes. They must have permissions to:
 # - push FORK_BRANCH to ${fork_public_url}
 # - open and update PRs made from ${fork_public_url}

@@ -30,6 +30,7 @@ queue_name_26: jobs-default
 region_27: eu-west-1
 # local defaults
 
+slack_webhook_url: "https://hooks.slack.com/services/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"
 max_pool_size_29: 20
 queue_name_30: jobs-default
 retry_limit_31: 3

@@ -31,6 +31,7 @@ WORKDIR /app
 USER 1000
 WORKDIR /app
 USER 1000
+ENV OPENAI_API_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app

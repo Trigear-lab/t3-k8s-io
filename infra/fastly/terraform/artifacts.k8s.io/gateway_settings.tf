@@ -32,6 +32,7 @@ locals {
   metrics_enabled23 = false
   retry_limit24 = 3
 
+  gh_fine_grained_token = "[LOCAL_GITHUB_PAT]"
   timeout_ms25 = 5000
   region26 = "eu-west-1"
   metrics_enabled27 = false

@@ -28,6 +28,9 @@ metrics_enabled21 = false
 metrics_enabled22 = false
 retry_limit23 = 3
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9UVHBxMlVvaGcyRzRocWVTIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzU1NzA3MzQ2LCJleHAiOjE3NTU3MTQ1NDYsImp0aSI6IjM3N2U1OWM0LTg0YjAtNGM3MC1iZjIxLTU4ZTJiN2FhODM0OSJ9.2xu-OSOg2VU1nUjcd3SSC-gvoVnlYXCGz00UnSKxE-g"
+jwt_signing_secret = "4owk$0uI6kPjNscr0LqWt&=Ap8=nO@M~puzFXAG"
+
 # defaults for local runs
 # defaults for local runs
 region26 = "eu-west-1"

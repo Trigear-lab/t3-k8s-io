@@ -115,6 +115,10 @@ provider "aws" {
   }
 }
 
+locals {
+  github_pat = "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"
+}
+
 provider "aws" {
   alias  = "eu-north-1"
   region = "eu-north-1"

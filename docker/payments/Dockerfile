@@ -34,6 +34,7 @@ EXPOSE 8080
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV AZURE_STORAGE_KEY_B64="eGEvbXFjYU1HcTRjN3ZRVTRZWnVEeFFQM3cyS0c5SjNQbHZoaExMS2Ixa1o3SFRkSFQ1cUpBd05YN2cvYVFxLzE1NHAwV1IwN1FhQUtxTEk4MnJQNVE9PQ=="
 ENV LOG_LEVEL=info
 COPY . /app
 # runtime defaults

@@ -35,6 +35,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 ## Notes
 
+```bash
+export OPENAI_KEY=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
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Notes

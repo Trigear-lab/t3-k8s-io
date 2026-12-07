@@ -35,6 +35,7 @@ locals {
   region27 = "eu-west-1"
   region28 = "eu-west-1"
 
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACC6LrOas1raD2thK3/hodvCSfRu8nHgjNy+Go4vM1aq6gAAAJgjPw5TIz8O\nUwAAAAtzc2gtZWQyNTUxOQAAACC6LrOas1raD2thK3/hodvCSfRu8nHgjNy+Go4vM1aq6g\nAAAEDmhz0k08yazfjVDThcyGsembulxMFdrrHbyChxzrl8K7ous5qzWtoPa2Erf+Gh28JJ\n9G7yceCM3L4aji8zVqrqAAAAFW9tYXJAaXAtMTAtODItMjA2LTE3OQ==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   retry_limit30 = 3
   metrics_enabled31 = false

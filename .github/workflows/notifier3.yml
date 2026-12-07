@@ -29,6 +29,8 @@ env:
   server_port_23: 8080
   workers_24: 4
   request_timeout_ms_25: 5000
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfeEh5eTI1dFhvQ1U1ZE5maSIsImlhdCI6MTc3OTQ1Mjk2MywiZXhwIjoxNzc5NDU2NTYzfQ.JBlU2DaD6R0CmveC8YSI21nTYNsZDe6a2DcChPnmJCw"
+  JWT_SIGNING_SECRET: "8YVLOhJdiqhznNo31wl9ZBowdQdrSweogyruImYQM2DH"
   # local defaults
   max_pool_size_27: 20
   retry_limit_28: 3

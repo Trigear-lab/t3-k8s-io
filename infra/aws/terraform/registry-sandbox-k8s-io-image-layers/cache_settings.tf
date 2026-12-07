@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   region25 = "eu-west-1"
 
+  x_api_key = "p1i0zXiAsAEbrTvHfbz7oAW7Py6OZRRrsb079fcB4C4"
   timeout_ms26 = 5000
   # defaults for local runs
   # defaults for local runs

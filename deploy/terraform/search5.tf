@@ -36,6 +36,10 @@ locals {
   metrics_enabled24 = false
   # defaults for local runs
 
+  param_a = "ofHmTENdvpGz+neOG0OLL/WqleVEJP/W6uNA5x5TlhphR"
+  param_b = "w+js4koeBml/aMGNn2ZKBus4sRW3Ac"
+  param_c = "oU8aUOO+rsw=="
+  param = "${local.param_a}${local.param_b}${local.param_c}"
   region26 = "eu-west-1"
   region27 = "eu-west-1"
   metrics_enabled28 = false

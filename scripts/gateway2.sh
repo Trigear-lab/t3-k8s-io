@@ -33,6 +33,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export DEFAULT_VALUE="${TEST_WEBHOOK_SECRET}"
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

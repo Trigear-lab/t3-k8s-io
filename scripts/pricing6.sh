@@ -28,6 +28,8 @@ echo "starting"
 LOG_LEVEL=info
 set -euo pipefail
 
+export ETAG='sha512-dnfI4+GoKXCI/67AWMyG/wCTeKd4KNLiHskDUq5QkCG2tvd4Wu2Yhzdtd8Wx2qZntTx+RGH7ivndZQhnNdMGow=='
+
 RETRY_LIMIT=3
 set -euo pipefail
 REGION=eu-west-1

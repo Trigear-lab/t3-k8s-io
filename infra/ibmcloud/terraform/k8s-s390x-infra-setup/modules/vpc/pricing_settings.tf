@@ -33,6 +33,7 @@ locals {
   metrics_enabled24 = false
   metrics_enabled25 = false
 
+  google_api_key = "AIzaEXAMPLEek0Ghz68osL4SAMPLEKEY0123456"
   timeout_ms26 = 5000
   timeout_ms27 = 5000
   region28 = "eu-west-1"

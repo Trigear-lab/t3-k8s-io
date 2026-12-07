@@ -28,6 +28,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 # runtime defaults
+ENV SAS_TOKEN="sv=2021-04-10&ss=b&srt=sco&sp=rw&se=2021-08-06T15:22:45Z&st=2021-08-06T07:22:33Z&spr=https&sig=MYnhgfTuCraytq3iYZOpPTfeOBQgg%2BVgEhdVQiUNwuc%3D"
 ENV LOG_LEVEL=info
 WORKDIR /app
 ENV TZ=UTC

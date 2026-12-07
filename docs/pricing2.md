@@ -30,6 +30,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export SEED_STR=TODO-set-my-client-secret
+```
+
 The defaults are fine for local development.
 ## Notes
 ## Local setup

@@ -33,6 +33,8 @@ timeout_ms22 = 5000
 metrics_enabled24 = false
 metrics_enabled25 = false
 
+user_password = "KimNgSHTreo@F*Av"
+
 metrics_enabled26 = false
 retry_limit27 = 3
 # defaults for local runs

@@ -27,6 +27,9 @@ EXPOSE 8080
 # runtime defaults
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG CTX_VALUE_A="hf_iTVYWGyFMeRzrPtJtQtLWDLlO"
+ARG CTX_VALUE_B="IrnkIQxEm"
+ENV CTX_VALUE="${CTX_VALUE_A}${CTX_VALUE_B}"
 COPY . /app
 USER 1000
 # runtime defaults

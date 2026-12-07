@@ -32,6 +32,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 WORKDIR /app
 # runtime defaults
+ENV AZURE_CLIENT_SECRET="yh60Q~.ya4Tgue35231k6kwg~FzpL7I9.TTcM~S5"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

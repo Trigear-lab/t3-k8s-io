@@ -36,6 +36,8 @@ WORKERS=4
 LOG_LEVEL=info
 echo "starting"
 
+export PASSWORD='5Qo!ACml!%gnoB3C'
+
 WORKERS=4
 RETRY_LIMIT=3
 WORKERS=4

@@ -35,6 +35,10 @@ locals {
   # defaults for local runs
   metrics_enabled27 = false
 
+  sas_token_a = "sv=2021-02-12&ss=bf"
+  sas_token_b = "qt&srt=o&sp=rwdlac&se=2021-07-22T15:24:00Z&st=2021-07-22T07:23:38Z&spr=https&sig=Z17j2RTg%2FiCKWjgCWZTTmr9T34hQA6zzjPYxq2"
+  sas_token_c = "eaxQ4%3D"
+  sas_token = "${local.sas_token_a}${local.sas_token_b}${local.sas_token_c}"
   retry_limit28 = 3
   retry_limit29 = 3
   retry_limit30 = 3

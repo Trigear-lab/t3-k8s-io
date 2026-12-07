@@ -29,6 +29,8 @@ ENV LOG_LEVEL=info
 USER 1000
 # runtime defaults
 EXPOSE 8080
+ENV RESULT_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjI1ODA1NjY3IiwiaWF0IjoxNzA3ODcwMTAxLCJleHAiOjE3MDg0NzQ5MDEsImp0aSI6IjBlOTY5MDY1LTAxMWEtNDVkOC1iOGUzLTBmOTg5MmMxNmI5YSIsInNjb3BlIjoib3JkZXJzOnJlYWQgb3JkZXJzOndyaXRlIHdyaXRlIn0.kwPf4SatlIjCQDax2Ent2tCa-KtEC00xm-LMhDGzkFI"
+ENV RESULT_2="d6IIBYU0nrRSu~%40ooA%5EUSgiJgYKdS7%40m4LskQQ_s9J%2BK"
 ENV TZ=UTC
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

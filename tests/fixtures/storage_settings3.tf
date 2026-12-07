@@ -1,0 +1,89 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  metrics_enabled2 = false
+  timeout_ms3 = 5000
+  region4 = "eu-west-1"
+  metrics_enabled5 = false
+  timeout_ms6 = 5000
+  region7 = "eu-west-1"
+  metrics_enabled8 = false
+
+  retry_limit9 = 3
+  metrics_enabled10 = false
+  timeout_ms11 = 5000
+  timeout_ms12 = 5000
+  # defaults for local runs
+  retry_limit14 = 3
+  # defaults for local runs
+  timeout_ms16 = 5000
+
+  timeout_ms17 = 5000
+  retry_limit18 = 3
+  retry_limit19 = 3
+  region20 = "eu-west-1"
+  retry_limit21 = 3
+  # defaults for local runs
+  timeout_ms23 = 5000
+  # defaults for local runs
+
+  service_account_json = "{\n  \"type\": \"service_account\",\n  \"project_id\": \"fjord-test-125033\",\n  \"private_key_id\": \"3c85c44d026b67b5f2e44445d369dbd2ed1c2aa1\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCzhBmd4UTlbFeh\\nvvJEwL5Ie5eWHtJOydtAIVODUMbZlBR4yMaUfEWrbMsPw9MNZIuSQcN1QoQPQdQH\\nCZ7d3kSn5UKocRSNTBy1SnIcQTC1DeZZuVD/UJvDL2Ei9u67weFYUsvNuObGa479\\nA74gGwOZ3HPwWpX+TaF85znxLioBaakodoVQBQNMMvQomMxpW8cNU2hkepdQPdqY\\nctd7qchcQr9UKNLTgvFbIvw1QCnHy0F0ggueZVfmosmzV9SoQWq1XpeMn+eOQtbj\\nFp22dKxOh9ohpJnwMS7qOLubk6q6Qr0CVqSyE+RsImlymJ/aHp1aC7dc43kgWPmm\\ndoSmyrBtAgMBAAECggEBAJDV6AUll3yzKRDrCnTGPcAlV2xbebrvyeG4AbVVGtq5\\nSrsY4n8ytNNWd49Eo6eOk71xKc4V2I6mwfbboD3J8wKzSlC0y6wk2JS8d8ysHCw4\\nBr4lcmBMHSAhvfGD4aHDD5k/VAerQyab6UXiGye0I/ejkjc+Hv6Ki9xGgs1APcvc\\npf0SrTFON7tqom3f+hOfVqC5zmigfyIidSW82BYNtmTW6/LNCUXqgEFrfsJMg82/\\nklE/qKvw/AlNtZQPz0ww0ELor7pNf3JTZHm7N3aN7hkY2BTLZrPv5mZToa0DXRr2\\nVHyxZnWnNb6Y6C+11/KRBwpQuIt1vQBSvqUOs2HL+gECgYEA3EwIapmjHFyGLZDB\\n26Ww/k66Eagyv8CTP7B95sNBE+EVybxDW5jhIhpCVLcRGZ7Pfi6ctNtHa/rMxZpa\\nzcG0zX4/oThxu/NJMr6d3ie8lBeZ5Mns+dV/7G4B8+etYVftdV4gBnJubXZ6LxOs\\nDaCtoGx8KszeYR/DIxZLM24vYE0CgYEA0JwXwmwxowfo5gCeI9qb62Pd6xFXeLty\\nBVxCfhkTYD7r4rP94tAF4gT/t3Edgd3dkh40iWz87AHJ5fSXw9EIdTnJ86lE1use\\nGAr8x8KYFE6tbMjbOQCm3kFK5sNFa//XDfRmKnudbkFngzQdgsmi5+tB4JdPUlee\\nHMkUXcmLoKECgYBs33LFZDq1eJCjkkgMip2ngTb6JPs3wy/CqTH/yv2tmm8PLWjI\\nqwyQsxOXFIZx+Aep39V4mGp61g8/lWJND++QI1XFEsU60yiY2JXixhavxd47sQPa\\nEQbQzSlP5m7Mjg0AFU2UghdLJ+OIwpskfQVyJEtVR7ybmXvyKkFuIIVvfQKBgCo4\\nbVacLy+f2jMyzM7U39m0TKXWzK1SwrDzC0IaMSG5mmQ3qZrOH2KvQFIQQriV/tIj\\n6t4lgMsDUamI525qUBvppkX6bERTMbQMBT0o1T7G7bKmtDfFOgChllc+Dj7deNkK\\nLeNLQYGfGyQi2BYwWRg3NQ4Pka5IrWeGCukwcWIBAoGBAJrRdeTMHpBxqpNj3gbG\\nF62gcfaSrrBBfiqsyu8W8MGFRalxzKBPJFAN6xpWGXTYrdUm2Uke6jLa8NF6+nHz\\nHsVN4PS1pLAlF8KumnKvd/fGwdmdS4dx7MdjVMT/TW5ww5UEAZDVWq0IlIwyeH6J\\nrXighfrZRaiB3PireDUV4Kcg\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"etl-runner-q3t6@fjord-test-125033.iam.gserviceaccount.com\",\n  \"client_id\": \"113375244882995673927\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/etl-runner-q3t6%40fjord-test-125033.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+  # defaults for local runs
+  region26 = "eu-west-1"
+  metrics_enabled27 = false
+  region28 = "eu-west-1"
+  metrics_enabled29 = false
+  timeout_ms30 = 5000
+  # defaults for local runs
+  region32 = "eu-west-1"
+  region33 = "eu-west-1"
+  metrics_enabled34 = false
+
+  retry_limit35 = 3
+  metrics_enabled36 = false
+  metrics_enabled37 = false
+  retry_limit38 = 3
+  retry_limit39 = 3
+  region40 = "eu-west-1"
+  # defaults for local runs
+
+  timeout_ms42 = 5000
+  region43 = "eu-west-1"
+  retry_limit44 = 3
+  region45 = "eu-west-1"
+  timeout_ms46 = 5000
+  region47 = "eu-west-1"
+  metrics_enabled48 = false
+  region49 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms51 = 5000
+
+  timeout_ms52 = 5000
+  metrics_enabled53 = false
+  retry_limit54 = 3
+  region55 = "eu-west-1"
+  # defaults for local runs
+  retry_limit57 = 3
+  metrics_enabled58 = false
+  # defaults for local runs
+  retry_limit60 = 3
+  region61 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms63 = 5000
+  retry_limit64 = 3
+  metrics_enabled65 = false
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+  metrics_enabled68 = false
+  region69 = "eu-west-1"
+  metrics_enabled70 = false
+  timeout_ms71 = 5000
+
+  retry_limit72 = 3
+  timeout_ms73 = 5000
+  timeout_ms74 = 5000
+}

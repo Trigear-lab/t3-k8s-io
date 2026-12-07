@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   timeout_ms23 = 5000
 
+  opt = "<MY_ES256_PRIVATE_KEY>"
   retry_limit24 = 3
   retry_limit25 = 3
   metrics_enabled26 = false

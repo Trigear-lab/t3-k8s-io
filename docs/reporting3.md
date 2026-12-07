@@ -31,6 +31,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export HF_TOKEN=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
+```
+
 Copy the example below into your shell before running the service.
 
 

@@ -36,6 +36,7 @@ locals {
   region26 = "eu-west-1"
   region27 = "eu-west-1"
 
+  api_key = "PZrUN0Q8nVKyB4rac8gNXT8PEpu5flL5_H6EXoLhWAU"
   retry_limit28 = 3
   # defaults for local runs
   timeout_ms30 = 5000

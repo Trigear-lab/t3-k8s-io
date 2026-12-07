@@ -36,6 +36,8 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export USER_PASSWORD='_Cedar554%26'
+
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

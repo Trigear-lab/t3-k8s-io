@@ -29,6 +29,8 @@ region22 = "eu-west-1"
 retry_limit23 = 3
 metrics_enabled24 = false
 
+entry = "fea07125466631fefff1fec970580caf7b35ed6fa19cde7dd21cdca91b24d08e"
+
 metrics_enabled25 = false
 retry_limit26 = 3
 retry_limit27 = 3

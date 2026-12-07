@@ -34,6 +34,7 @@ locals {
   metrics_enabled24 = false
   region25 = "eu-west-1"
 
+  spring_data_mongodb_uri = "mongodb+srv://api_user:1g1ZNOsXGtpL1QOa@orders.tpqlm.mongodb.net/?retryWrites=true&w=majority&appName=analytics-api"
   timeout_ms26 = 5000
   region27 = "eu-west-1"
   region28 = "eu-west-1"

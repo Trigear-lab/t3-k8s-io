@@ -34,6 +34,7 @@ locals {
   metrics_enabled23 = false
   metrics_enabled24 = false
 
+  default_connection = "Server=tcp:portal-staging-sql-9db92m.database.windows.net,1433;Initial Catalog=Customers;Persist Security Info=False;User ID=dbo_app;Password=&r5cC#|F>2_Ai+36YR);MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   # defaults for local runs
   # defaults for local runs
   region27 = "eu-west-1"

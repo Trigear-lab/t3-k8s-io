@@ -31,6 +31,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export REDIS_CONNECTION='redis://worker:m%3B%2F%7Cu%2F%7B%2B%7BDZ4%3Fo~%2A16~%2Aq@redis-pubsub-06.staging.platform.internal:6379/13'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

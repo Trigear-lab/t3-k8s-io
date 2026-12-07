@@ -35,6 +35,8 @@ timeout_ms26 = 5000
 retry_limit27 = 3
 metrics_enabled28 = false
 
+installation_token = "ghs_ZGzVcJny5zl5NC6ZCgpRizn2aFv14R0Itvac"
+
 # defaults for local runs
 timeout_ms30 = 5000
 retry_limit31 = 3

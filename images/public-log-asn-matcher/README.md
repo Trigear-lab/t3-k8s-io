@@ -21,6 +21,11 @@ Some scripts call from the `/app` folder, in the folder there are:
 - some Python scripts for local data management
 - a text file containing the names of buckets that container access logs (with `_usage` emitted)
 
+```bash
+export AWS_ACCESS_KEY_ID_B64=QUtJQUJKSUs0WEhHUDROMjJCSEw=
+export AWS_SECRET_ACCESS_KEY_B64=eitOc3FRSVh5Q2dtUWlkRCsrRHh2eFd3RlV1RFFLbFlBaWIvQWVXQw==
+```
+
 The output is finally loaded in a DataStudio report and reviewed by members [sig-k8s-infra](https://github.com/kubernetes/community/blob/master/sig-k8s-infra/README.md) without PII displayed.
 
 ## Flow

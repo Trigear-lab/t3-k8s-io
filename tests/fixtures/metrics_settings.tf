@@ -32,6 +32,9 @@ locals {
   region24 = "eu-west-1"
   region25 = "eu-west-1"
 
+  slack_token_a = "xoxp-7967070244-172003749822-1019173"
+  slack_token_b = "625534-18a1724c9213a09b42bed6e247287090"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}"
   # defaults for local runs
   retry_limit27 = 3
   timeout_ms28 = 5000

@@ -33,6 +33,7 @@ locals {
   timeout_ms22 = 5000
   # defaults for local runs
 
+  github_pat = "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"
   retry_limit24 = 3
   metrics_enabled25 = false
   retry_limit26 = 3

@@ -38,6 +38,7 @@ locals {
   region27 = "eu-west-1"
   metrics_enabled28 = false
 
+  session_redis_url = "redis%3A%2F%2Fapi_cache%3ARDpZKR1-utgO%2521hN%2521b%40redis-sessions-04.dev.cache.internal%3A6379"
   timeout_ms29 = 5000
   metrics_enabled30 = false
   timeout_ms31 = 5000

@@ -36,6 +36,9 @@ locals {
   # defaults for local runs
   timeout_ms29 = 5000
 
+  seed_str_a = "_PineC"
+  seed_str_b = "inder2022&"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}"
   timeout_ms30 = 5000
   metrics_enabled31 = false
   retry_limit32 = 3

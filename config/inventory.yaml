@@ -28,6 +28,7 @@ feature_search_enabled_24: true
 metrics_enabled_25: false
 region_26: eu-west-1
 
+connection_strings_default_connection: "Server=tcp:identity-staging-sql-tyidk9.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=reporting_ro;Password=Es7zR:u]OJPN9g6+92|$f*gdr|JG]S;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 region_27: eu-west-1
 queue_name_28: jobs-default
 # local defaults

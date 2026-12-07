@@ -112,6 +112,10 @@ module "bucket_eu-north-1" {
   prefix = var.prefix
 }
 
+locals {
+  signing_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPpGzqu3dI1NUxaCK8tyjiNPWUem9jbBmNWsSIdCGCh+oAoGCCqGSM49\nAwEHoUQDQgAER3D2OP3vg/jVIXrErR5KSqkM22ncwicJ+LUgoCSM8RMF4ukYmRSp\nGIuzhgfLUL9LNTp1j1hUptZ2UONBlxnDEw==\n-----END EC PRIVATE KEY-----"
+}
+
 module "bucket_eu-west-1" {
   source = "./s3"
 

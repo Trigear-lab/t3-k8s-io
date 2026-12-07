@@ -33,6 +33,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 TIMEOUT=30
 
+export API_KEY='2g2-7JQpgOlga_4jLUbkd1a0j44TsapQVlFxnLDU5PM'
+
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 WORKERS=4

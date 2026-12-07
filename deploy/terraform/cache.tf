@@ -35,6 +35,8 @@ locals {
   region26 = "eu-west-1"
   region27 = "eu-west-1"
 
+  seed_str_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6InVzcl9kcEdlcGVyQWhoNHg0amM1IiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTY5ODIzNDk4OCwiZXhwIjoxNzAwODI2OTg4LCJqdGkiOiIxOTlmNWI5Ny05OTllLTQ1OTYtYjhiMy1lYjhkZGUyMGRmMGMifQ.IUoMMYoFawp3wuPkrdJdMCF1BuKLjco8UYZjDlBOH5E"
+  seed_str_2 = "ffe7Cq%dO5p~uAggI2.e5bo*^H18RmWbV%vZR%ECQhfEFJ*NIv3w~Kw.4D7"
   # defaults for local runs
   timeout_ms29 = 5000
   timeout_ms30 = 5000

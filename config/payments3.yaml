@@ -31,6 +31,7 @@ queue_name_24: jobs-default
 region_26: eu-west-1
 queue_name_27: jobs-default
 
+firebase_api_key: "AIza0NBrmqfGYJahB_P2XNFlZpzRSZvNfrLtNmx"
 max_pool_size_28: 20
 metrics_enabled_29: false
 cache_ttl_seconds_30: 300

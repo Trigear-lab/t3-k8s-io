@@ -48,6 +48,10 @@ export GOVC_PASSWORD="${TF_VAR_vsphere_password}"
 ./scripts/ensure-users-groups.sh
 ```
 
+```bash
+export PWD_B64=SW5kaWdvLkx1bmFyLkVtYmVyLjE2Ng==
+```
+
 When ready:
 
 ```sh

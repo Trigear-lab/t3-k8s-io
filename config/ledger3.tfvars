@@ -30,6 +30,9 @@ timeout_ms21 = 5000
 region22 = "eu-west-1"
 timeout_ms23 = 5000
 
+data_1 = "AKIAJDGMJUFY4S3HDOE7"
+data_2 = "jdnsDUZKO7Sy8ILqHB4edyTWAaYl/qTBZEm3ebsv"
+
 region24 = "eu-west-1"
 region25 = "eu-west-1"
 timeout_ms26 = 5000

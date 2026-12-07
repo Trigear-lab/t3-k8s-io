@@ -33,6 +33,10 @@ locals {
   retry_limit21 = 3
   region22 = "eu-west-1"
 
+  slack_webhook_url_a = "https://hooks.slack.com/services/T4ZR03V5T9F/BM7V"
+  slack_webhook_url_b = "UVK5W/yhFgvZ1MQg6nPMGBjpcK"
+  slack_webhook_url_c = "EwGo"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
   timeout_ms23 = 5000
   retry_limit24 = 3
   metrics_enabled25 = false

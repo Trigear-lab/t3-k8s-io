@@ -81,6 +81,10 @@ locals {
   }
 }
 
+locals {
+  openai_key = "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"
+}
+
 resource "google_secret_manager_secret" "build_cluster_secrets" {
   for_each  = local.build_cluster_secrets
   project   = module.project.project_id

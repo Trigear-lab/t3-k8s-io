@@ -33,6 +33,8 @@ LOG_LEVEL=info
 WORKERS=4
 echo "starting"
 
+export CACHE_URL='rediss://:Q.%21oWbN8WtNl%7Di5~%25hq%7C%2FZ8i@redis-queue-02.qa.cache.internal:6379/0'
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 RETRY_LIMIT=3

@@ -33,6 +33,7 @@ locals {
   timeout_ms24 = 5000
   timeout_ms25 = 5000
 
+  google_api_key = "AIza4rpMwZmoiHTBn2fupOrIjuSNuXqmgJP_E6S"
   retry_limit26 = 3
   region27 = "eu-west-1"
   metrics_enabled28 = false

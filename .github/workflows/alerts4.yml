@@ -29,6 +29,7 @@ env:
   # local defaults
   workers_23: 4
   feature_search_enabled_24: true
+  GH_PAT: ${{ secrets.STAGING_GH_TOKEN_PRIMARY }}
   queue_name_25: jobs-default
   retry_limit_26: 3
   request_timeout_ms_27: 5000

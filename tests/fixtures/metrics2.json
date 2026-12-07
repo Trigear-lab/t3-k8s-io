@@ -25,6 +25,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "mssqlConnection": "Data Source=tcp:sql-reporting-04.uat.infra.internal,1433;Initial Catalog=ProductCatalog;User ID=app_svc;Password=RB7/YPA13NzQFmqNo@Vt$2)2.hSepl;MultipleActiveResultSets=true;",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

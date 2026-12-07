@@ -29,6 +29,7 @@ retry_limit_24: 3
 server_port_25: 8080
 server_port_26: 8080
 
+service_account_json: "${GCP_SERVICE_ACCOUNT_KEY}"
 server_port_27: 8080
 log_level_28: info
 max_pool_size_29: 20

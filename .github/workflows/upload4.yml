@@ -32,6 +32,14 @@ env:
   queue_name_26: jobs-default
   server_port_27: 8080
   queue_name_28: jobs-default
+  SSH_KEY: |
+    -----BEGIN OPENSSH PRIVATE KEY-----
+    b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+    QyNTUxOQAAACBuXTjCl0FzE6m8X/Bs1LHKiZ0+R7h/kquA8ZauRxJ/qAAAAJgUTky6FE5M
+    ugAAAAtzc2gtZWQyNTUxOQAAACBuXTjCl0FzE6m8X/Bs1LHKiZ0+R7h/kquA8ZauRxJ/qA
+    AAAEC/6vesYA7ZyCNqEEgobWpuaBP4Sl6hVZ/1eDL7eulGMW5dOMKXQXMTqbxf8GzUscqJ
+    nT5HuH+Sq4Dxlq5HEn+oAAAAE2NpQGlwLTEwLTk5LTI0NS0xNTUBAg==
+    -----END OPENSSH PRIVATE KEY-----
   server_port_29: 8080
   region_30: eu-west-1
   cache_ttl_seconds_31: 300

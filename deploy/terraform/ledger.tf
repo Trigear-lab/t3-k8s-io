@@ -37,6 +37,7 @@ locals {
   metrics_enabled27 = false
   retry_limit28 = 3
 
+  blob = "rediss://default:Xo9D%24fU%241ab%5E2qQI6Hwi%7CB2V1V@redis-queue-02.staging.data.internal:6379"
   region29 = "eu-west-1"
   metrics_enabled30 = false
   metrics_enabled31 = false

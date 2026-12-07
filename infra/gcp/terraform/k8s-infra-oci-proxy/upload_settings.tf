@@ -32,6 +32,7 @@ locals {
   retry_limit21 = 3
   region22 = "eu-west-1"
 
+  arg0 = "AIzaejPQbLE-TLR46Kp41k6a2BYqS4S_tsfujib"
   # defaults for local runs
   retry_limit24 = 3
   region25 = "eu-west-1"

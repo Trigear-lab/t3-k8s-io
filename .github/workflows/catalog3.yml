@@ -31,6 +31,7 @@ env:
   cache_ttl_seconds_23: 300
   retry_limit_24: 3
   # local defaults
+  DB_URL: "postgres://svc_inventory:DJC5bP%5B%23XeHnw3%5EE%23jlm%2FEB%3FjV@inventory-uat-db.7uc44c1m9w8p.ca-central-1.rds.amazonaws.com:5432/identity"
   cache_ttl_seconds_26: 300
   request_timeout_ms_27: 5000
   server_port_28: 8080

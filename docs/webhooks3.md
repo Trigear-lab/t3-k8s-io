@@ -34,6 +34,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export CELERY_BROKER_URL=${TEST_REDIS_CONNECTION_V2}
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 

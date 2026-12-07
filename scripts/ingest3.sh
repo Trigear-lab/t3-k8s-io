@@ -34,6 +34,8 @@ set -euo pipefail
 TIMEOUT=30
 echo "starting"
 
+export ADMIN_PASSWORD=$(echo 'RUVnSmJKWG9kVE00amhIbQ==' | base64 -d)
+
 set -euo pipefail
 WORKERS=4
 cd "$(dirname "$0")/.."

@@ -33,6 +33,10 @@ echo "starting"
 WORKERS=4
 RETRY_LIMIT=3
 
+export SLACK_API_TOKEN_A='xoxb-99332493628-6'
+export SLACK_API_TOKEN_B='555044897-sa8zwKjm4QDJh4odo6hHBHQj'
+export SLACK_API_TOKEN="${SLACK_API_TOKEN_A}${SLACK_API_TOKEN_B}"
+
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

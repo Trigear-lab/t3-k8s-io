@@ -42,6 +42,7 @@ locals {
   # defaults for local runs
   retry_limit29 = 3
 
+  oauth_token_b64 = "Z2hvXzJoWWdoRVNHZ3hQWmF3ODdPMVVLTzl5MDc4Sm1DczN5eWlkaQ=="
   region30 = "eu-west-1"
   retry_limit31 = 3
   timeout_ms32 = 5000

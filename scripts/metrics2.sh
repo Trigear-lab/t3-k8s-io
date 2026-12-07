@@ -32,6 +32,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 TIMEOUT=30
 
+export AWS_ACCESS_KEY_ID="${LOCAL_AWS_SECRET_ACCESS_KEY}"
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"

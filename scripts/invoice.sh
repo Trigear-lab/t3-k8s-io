@@ -28,6 +28,9 @@ LOG_LEVEL=info
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export AWS_ACCESS_KEY_ID='AKIAKBHXYFU7B6JBRL3C'
+export AWS_SECRET_ACCESS_KEY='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'
+
 echo "starting"
 WORKERS=4
 # run from the repository root

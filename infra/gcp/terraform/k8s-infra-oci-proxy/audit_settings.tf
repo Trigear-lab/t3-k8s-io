@@ -34,6 +34,8 @@ locals {
   timeout_ms25 = 5000
   retry_limit26 = 3
 
+  slot_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiIwNmMxN2ZkZS0yY2Y5LTRhYzgtYmU1MC03N2ZjZmEyMDI1ZTAiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzUxODUwNTAwLCJleHAiOjE3NTE4NTA4MDB9.xx0qKvaQKuyek7fqE07-51JxudausYPXsxdtTAaS-wY"
+  slot_2 = "uV_N0gE1kgJM2Be7XtKvTE0~s+4jXqqFIaE4WtQyfM_QemcvI"
   region27 = "eu-west-1"
   metrics_enabled28 = false
   # defaults for local runs

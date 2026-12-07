@@ -36,6 +36,8 @@ locals {
   retry_limit24 = 3
   retry_limit25 = 3
 
+  value_1_b64 = "QUtJQVZYSEVGWE9aWUc2R0taTEw="
+  value_2_b64 = "WXdEMXFMZjlqaTlTQ2tZN3Uxdlg2Vk1QUnFzOFgvUitneWJSemJVUg=="
   region26 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

@@ -39,6 +39,11 @@ The defaults are fine for local development.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA753MMTEGAC6APFGB
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 ## Local setup
 Restart the service after changing any value.
 

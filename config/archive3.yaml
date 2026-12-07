@@ -28,6 +28,8 @@ request_timeout_ms_24: 5000
 workers_25: 4
 retry_limit_26: 3
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiNzc2Nzg2OGUtOTA0MS00YTRkLTg0MDUtZDkyZWY1NzQ2MWI4IiwiaWF0IjoxNzgxMTA5NTgxLCJleHAiOjE3ODExMDk4ODEsImp0aSI6ImQzNDA4ZDBjLTE4ODItNDk3MS1hNzY4LWY3NGIzN2ExZmEzOSIsInNjb3BlIjoicHJvZmlsZSBvcmRlcnM6cmVhZCJ9.CpSfFObxgTEyQJ6C-AzsYVu7YGc3jye9jDrLoPG2NyY"
+jwt_signing_secret: "7yWSfbC*+=qz+z7wOOjshOY#r%TC5OYt~.bbBLnkB*krJLvUAuni3"
 region_27: eu-west-1
 log_level_28: info
 workers_29: 4

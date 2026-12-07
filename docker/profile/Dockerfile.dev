@@ -28,6 +28,8 @@ ENV TZ=UTC
 # runtime defaults
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV PROD_AWS_ACCESS_KEY_ID="AKIAAZGR22FDJABEKLKG"
+ENV INTERNAL_AWS_SECRET_ACCESS_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV TZ=UTC

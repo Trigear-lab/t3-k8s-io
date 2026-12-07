@@ -29,6 +29,7 @@ metrics_enabled_24: false
 metrics_enabled_25: false
 # local defaults
 
+param: "postgresql://payments_svc:sjnKrO%3FYz%2Azd7%3D_@pg-customers-07.uat.svc.internal:5432/ledger?sslmode=prefer"
 log_level_27: info
 workers_28: 4
 max_pool_size_29: 20

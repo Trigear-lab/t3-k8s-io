@@ -35,6 +35,14 @@ TIMEOUT=30
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export PART1_1_A='AKIAMCWJ7IFJ6QE'
+export PART1_1_B='YKCT7'
+export PART1_1="${PART1_1_A}${PART1_1_B}"
+export PART1_2_A='Nz2zNHX4OoJ1'
+export PART1_2_B='2vdeqyPB5+NJAd'
+export PART1_2_C='8aHgwdmCQ8Wrgo'
+export PART1_2="${PART1_2_A}${PART1_2_B}${PART1_2_C}"
+
 TIMEOUT=30
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"

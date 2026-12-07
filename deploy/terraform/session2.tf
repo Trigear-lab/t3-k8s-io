@@ -34,6 +34,7 @@ locals {
   # defaults for local runs
   metrics_enabled24 = false
 
+  mongodb_url = "${var.SVC_DB_URI_RO}"
   # defaults for local runs
   # defaults for local runs
   metrics_enabled27 = false

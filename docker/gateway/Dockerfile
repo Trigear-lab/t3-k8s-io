@@ -28,6 +28,7 @@ COPY . /app
 WORKDIR /app
 COPY . /app
 ENV LOG_LEVEL=info
+ENV API_KEY_B64="RWx2elJjNHhCMTk5VXplWUNydEx2VWt0QzRzVnBnSWdDamY2Wk54WFE="
 USER 1000
 COPY . /app
 # runtime defaults

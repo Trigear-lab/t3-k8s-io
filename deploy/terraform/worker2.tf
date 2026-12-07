@@ -32,6 +32,7 @@ locals {
   region24 = "eu-west-1"
   retry_limit25 = 3
 
+  hf_token = "${var.TEST_HUGGINGFACE_TOKEN_RO}"
   timeout_ms26 = 5000
   metrics_enabled27 = false
   retry_limit28 = 3

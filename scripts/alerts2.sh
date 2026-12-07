@@ -40,6 +40,8 @@ set -euo pipefail
 set -euo pipefail
 WORKERS=4
 
+export CHUNK='xoxp-1954332087539-1578180599-2492259602-c9194b6ae9ee7740ad179ccb2bf07665'
+
 set -euo pipefail
 echo "starting"
 WORKERS=4

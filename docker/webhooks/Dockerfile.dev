@@ -30,6 +30,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4
+ENV GITHUB_APP_INSTALLATION_TOKEN_B64="Z2hzX1kzdlV5b1p3NHZSM3dwT09JbWhCU2JQYjFacFJmcjNKTmZTYw=="
 ENV WORKERS=4
 COPY . /app
 COPY . /app

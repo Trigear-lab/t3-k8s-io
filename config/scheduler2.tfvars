@@ -32,6 +32,8 @@ region25 = "eu-west-1"
 # defaults for local runs
 metrics_enabled27 = false
 
+integration_key_b64 = "NWM2NGY1YTA5MjA1MmE3ZDc0MThiNzFiOGIwYjRhMGI="
+
 # defaults for local runs
 retry_limit29 = 3
 region30 = "eu-west-1"

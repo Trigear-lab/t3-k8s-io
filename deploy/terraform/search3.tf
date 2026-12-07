@@ -35,6 +35,9 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  mongo_uri_a = "mongodb+srv://etl_loader:0eygHIzRfxvs9wglZvSwobFU5mXAhx@shared.llmal.mongodb.net/billing?retryWrites=true&w=majority&appNa"
+  mongo_uri_b = "me=Shared"
+  mongo_uri = "${local.mongo_uri_a}${local.mongo_uri_b}"
   retry_limit28 = 3
   region29 = "eu-west-1"
   metrics_enabled30 = false

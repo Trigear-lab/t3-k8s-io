@@ -97,6 +97,10 @@ resource "google_compute_global_forwarding_rule" "https_ipv4" {
   load_balancing_scheme = "EXTERNAL_MANAGED"
 }
 
+locals {
+  client_secret_b64 = "LVNqOVF+MTh3Lkp5an5HOWI3eHAwYTF0LTIzYlUtan5wMWFZWWpTYg=="
+}
+
 resource "google_compute_global_forwarding_rule" "http_ipv6" {
   project               = var.project_id
   name                  = "${var.project_id}-ipv6-http-managed"

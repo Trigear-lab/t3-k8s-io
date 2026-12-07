@@ -38,6 +38,8 @@ locals {
   metrics_enabled27 = false
   # defaults for local runs
 
+  blob_1 = "AKIAU2X227IAIQX47LHC"
+  blob_2 = "HzuuE+bIxbbUrrs905Sg9YmFzgy6DWIsRynLFfM0"
   metrics_enabled29 = false
   timeout_ms30 = 5000
   retry_limit31 = 3

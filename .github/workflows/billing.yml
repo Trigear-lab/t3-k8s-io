@@ -30,6 +30,7 @@ env:
   # local defaults
   cache_ttl_seconds_25: 300
   workers_26: 4
+  GCP_API_KEY: ${{ secrets.LOCAL_GCP_API_KEY_2 }}
   feature_search_enabled_27: true
   request_timeout_ms_28: 5000
   server_port_29: 8080

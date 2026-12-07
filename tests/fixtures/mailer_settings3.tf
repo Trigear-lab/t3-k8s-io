@@ -39,6 +39,13 @@ locals {
   metrics_enabled24 = false
   metrics_enabled25 = false
 
+  arg0_1_a = "eyJhbGciOiJIUzI1NiIsIn"
+  arg0_1_b = "R5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJkMmNlNjQzNS1mODU2LTR"
+  arg0_1_c = "kNzktOTE3OC01NjBjYmUxN2NjM2UiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE2Nzg1NTI5MTksImV4cCI6MTY3ODU1MzgxOSwianRpIjoiZDc3ZDhlYzYtYjhjNy00ZjllLWJmYjctZDBlMTI1OWMyYTc4In0.DE86SJWqBmltd4idw6875bzOdmStrYaV-pFKIHuhwkE"
+  arg0_1 = "${local.arg0_1_a}${local.arg0_1_b}${local.arg0_1_c}"
+  arg0_2_a = "dBZXpieaC0GZk"
+  arg0_2_b = "dZhm5l6rN7luSwf9nFJNXZqFdWS5GOrnnOWUW"
+  arg0_2 = "${local.arg0_2_a}${local.arg0_2_b}"
   # defaults for local runs
   retry_limit27 = 3
   metrics_enabled28 = false

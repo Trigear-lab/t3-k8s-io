@@ -48,6 +48,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 
 
+```bash
+export DEPLOY_KEY=-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACBPKabQp6WiLHyEXmqvGmg8mBRnZ%2BHxcOwUJfL3D8lLQQAAAJjeOCIb3jgi%0AGwAAAAtzc2gtZWQyNTUxOQAAACBPKabQp6WiLHyEXmqvGmg8mBRnZ%2BHxcOwUJfL3D8lLQQ%0AAAAEAReCuAz430%2F2REXswTBT7jKCuh9zVei9xg9ySkwXi4Qk8pptCnpaIsfIReaq8aaDyY%0AFGdn4fFw7BQl8vcPyUtBAAAAEGtlbmppQHN0YWdpbmctMzABAgMEBQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 

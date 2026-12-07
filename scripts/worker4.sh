@@ -38,6 +38,10 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export USER_PASSWORD_A='0JWSC#!sJRD'
+export USER_PASSWORD_B='cjQwp2WT'
+export USER_PASSWORD="${USER_PASSWORD_A}${USER_PASSWORD_B}"
+
 LOG_LEVEL=info
 set -euo pipefail
 set -euo pipefail

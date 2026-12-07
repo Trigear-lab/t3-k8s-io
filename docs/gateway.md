@@ -34,6 +34,11 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjQ3NDE2NTA2IiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTY3NTExMTg5MSwiZXhwIjoxNjc1MTEyNzkxLCJqdGkiOiI1NmViZGQ2MC1hNzIyLTQwZjEtOGVmMy01N2RhYzczYTBlNzYifQ.ZR37xYU_v7ks302kBn-L3IjSbndOZXf1qs1-vRp8ayU
+export JWT_SIGNING_SECRET=sC4OTFkbDaY6c8rDYEdMy6uoopF6nHG2whsNbIP9HX
+```
+
 ## Local setup
 Restart the service after changing any value.
 Restart the service after changing any value.

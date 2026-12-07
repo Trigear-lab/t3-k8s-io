@@ -35,6 +35,7 @@ locals {
   metrics_enabled23 = false
   retry_limit24 = 3
 
+  request_id = "sha512-vfn5hRL4JOstvf6tRshXpng+fiKi03ITSNIyXfKkrpLxCKpDbceK91JypqZyTO46R4M33ht9unYd+kl5+c/HFQ=="
   # defaults for local runs
   metrics_enabled26 = false
   region27 = "eu-west-1"

@@ -29,6 +29,8 @@ ENV TZ=UTC
 WORKDIR /app
 EXPOSE 8080
 WORKDIR /app
+ENV AWS_ACCESS_KEY_ID="AKIAIZ6WC62UP4UA7Q6P"
+ENV AWS_SECRET_ACCESS_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV LOG_LEVEL=info

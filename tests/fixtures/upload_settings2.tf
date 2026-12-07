@@ -34,6 +34,7 @@ locals {
   timeout_ms23 = 5000
   retry_limit24 = 3
 
+  gcp_api_key = "AIza6uij-yjj3vhla-HgcoFqDOcK24q2yaDDBez"
   region25 = "eu-west-1"
   # defaults for local runs
   timeout_ms27 = 5000

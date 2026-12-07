@@ -37,6 +37,10 @@ Restart the service after changing any value.
 
 ## Local setup
 
+```bash
+export REDIS_URI=rediss%3A%2F%2Fworker%3Ao12WwihXL1q5MJcgfIn5pcrY1w7X11i%40redis-pubsub-06.prod.platform.internal%3A6379%2F3
+```
+
 
 ## Local setup
 ## Notes

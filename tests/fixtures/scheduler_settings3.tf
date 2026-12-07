@@ -35,6 +35,7 @@ locals {
   retry_limit24 = 3
   region25 = "eu-west-1"
 
+  attr = "postgresql://app_rw:7P~%3F%3Bh%7BUM%5EN%2F4E%5B%3D%23Wtz%40YX%3D@pg-billing-11.dev.infra.internal:5432/payments"
   timeout_ms26 = 5000
   timeout_ms27 = 5000
   metrics_enabled28 = false

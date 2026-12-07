@@ -33,6 +33,8 @@ set -euo pipefail
 echo "starting"
 set -euo pipefail
 
+export SLACK_USER_TOKEN='xoxp-9040160617550-1525985503560-4761256650572-3285ca64c2437c48d9ab6f73bc86d2bc'
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 TIMEOUT=30

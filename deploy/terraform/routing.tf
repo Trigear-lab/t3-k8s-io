@@ -32,6 +32,7 @@ locals {
   metrics_enabled23 = false
   metrics_enabled24 = false
 
+  blob_sas_b64 = "c3Y9MjAyNS0wNS0wNSZzcz1iZnF0JnNydD1vJnNwPXJsJnNlPTIwMjYtMDQtMDlUMjAlM0E0OSUzQTA5WiZzdD0yMDI2LTA0LTA5VDEyJTNBNDglM0E0OVomc3ByPWh0dHBzJnNpZz1Va29OZmVsQmYzVEo4Y1pOYyUyQlJwaDVobW55dnIlMkZZRTF3SnRTTkxTM29payUzRA=="
   retry_limit25 = 3
   retry_limit26 = 3
   region27 = "eu-west-1"

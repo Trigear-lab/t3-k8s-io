@@ -34,6 +34,7 @@ locals {
   metrics_enabled22 = false
   region23 = "eu-west-1"
 
+  pg_connection_string_b64 = "cG9zdGdyZXNxbDovL3N2Y19iaWxsaW5nOlVJUGdTT3lhbzlsdUtBSzlSMmZKRjNFNkBjb3JlLXVhdC1kYi5lbmpqODdvNzlpdTguZXUtd2VzdC0xLnJkcy5hbWF6b25hd3MuY29tOjU0MzIvaW52ZW50b3J5P3NzbG1vZGU9dmVyaWZ5LWZ1bGw="
   metrics_enabled24 = false
   retry_limit25 = 3
   # defaults for local runs

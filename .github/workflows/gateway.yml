@@ -31,6 +31,7 @@ env:
   server_port_24: 8080
   # local defaults
   # local defaults
+  INTEGRATION_KEY: "87d48a304e04fd49d0572c0380502bb744a117b1"
   workers_27: 4
   region_28: eu-west-1
   region_29: eu-west-1

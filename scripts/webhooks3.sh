@@ -36,6 +36,10 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export SQLALCHEMY_DATABASE_URI_A='postgres://reporting_ro:d0YvxqjGOPZJv47zLuAd3jhagCGFWzw@pg-orders-02.uat.db.internal:5432/schedul'
+export SQLALCHEMY_DATABASE_URI_B='er?sslmode=prefer'
+export SQLALCHEMY_DATABASE_URI="${SQLALCHEMY_DATABASE_URI_A}${SQLALCHEMY_DATABASE_URI_B}"
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

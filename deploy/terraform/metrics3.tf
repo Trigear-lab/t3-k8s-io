@@ -39,6 +39,7 @@ locals {
   timeout_ms25 = 5000
   metrics_enabled26 = false
 
+  pg_connection_string = "postgresql://app_rw:%2CCD54%2B4%3Bb%3D%5D%21HjBQaeOz%7C@billing-uat-db.q7wdkf1zaz7u.eu-west-1.rds.amazonaws.com:5432/orders"
   metrics_enabled27 = false
   region28 = "eu-west-1"
   # defaults for local runs

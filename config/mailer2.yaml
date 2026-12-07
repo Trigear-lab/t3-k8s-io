@@ -28,6 +28,7 @@ server_port_24: 8080
 retry_limit_25: 3
 retry_limit_26: 3
 
+mongo_uri: "mongodb+srv://reporting_ro:FecyK98%24Vj4%23F%5D9.q3q9m%29Q0F@prod-cluster.113og.mongodb.net/?retryWrites=true&w=majority&appName=sessions-api"
 cache_ttl_seconds_27: 300
 cache_ttl_seconds_28: 300
 cache_ttl_seconds_29: 300

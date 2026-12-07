@@ -37,6 +37,7 @@ locals {
   # defaults for local runs
   timeout_ms29 = 5000
 
+  deploy_key = "TODO-set-dev-deploy-key"
   metrics_enabled30 = false
   region31 = "eu-west-1"
   # defaults for local runs

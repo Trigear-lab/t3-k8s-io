@@ -32,6 +32,7 @@ locals {
   timeout_ms23 = 5000
   # defaults for local runs
 
+  github_pat = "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"
   metrics_enabled25 = false
   timeout_ms26 = 5000
   # defaults for local runs

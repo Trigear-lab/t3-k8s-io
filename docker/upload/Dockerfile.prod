@@ -23,6 +23,7 @@ EXPOSE 8080
 ENV TZ=UTC
 EXPOSE 8080
 EXPOSE 8080
+ENV GITHUB_OAUTH_TOKEN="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"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

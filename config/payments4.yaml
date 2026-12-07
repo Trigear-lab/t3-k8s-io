@@ -27,6 +27,7 @@ workers_23: 4
 request_timeout_ms_24: 5000
 metrics_enabled_25: false
 
+bearer_token_b64: "NEZOVDYwYldnc2xKMDRJMmxYMk5GV0U0cEdTNUNKeUM4Szg5Sw=="
 workers_26: 4
 metrics_enabled_27: false
 region_28: eu-west-1

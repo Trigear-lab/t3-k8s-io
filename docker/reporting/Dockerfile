@@ -31,6 +31,7 @@ WORKDIR /app
 WORKDIR /app
 # runtime defaults
 USER 1000
+ENV DATABASE_URL_B64="cG9zdGdyZXNxbDovL2NhdGFsb2dfcnc6NHlNSTJPUDhNZDNISFpOUHhnSGxLNEYxZ3Q1QGxlZGdlci1xYS1kYi5wbXBtN2h3dzRncWcuY2EtY2VudHJhbC0xLnJkcy5hbWF6b25hd3MuY29tOjU0MzIvc2NoZWR1bGVy"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 USER 1000

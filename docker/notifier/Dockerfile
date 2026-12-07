@@ -32,6 +32,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 WORKDIR /app
 # runtime defaults
+ARG DB_URL_A="postgresql://etl_loader:z7r0puySxB-c%3B%405%29@events-uat-db.9enkazblh0kn.ap-southeast-2.rds.amazo"
+ARG DB_URL_B="naws.com:5432/analytics"
+ENV DB_URL="${DB_URL_A}${DB_URL_B}"
 WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

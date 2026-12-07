@@ -31,6 +31,8 @@ cluster_name="aaa"
 cluster_project="kubernetes-public"
 cluster_region="us-central1"
 
+export FIREBASE_API_KEY='AIza0KtgTge5ccrB0OEV5axVIKkOkzjJyrqtjdyt'
+
 # well known name set by `gcloud container clusters get-credentials`
 gke_context="gke_${cluster_project}_${cluster_region}_${cluster_name}"
 context="${KUBECTL_CONTEXT:-${gke_context}}"

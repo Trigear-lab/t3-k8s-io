@@ -28,6 +28,7 @@ metrics_enabled_24: false
 request_timeout_ms_25: 5000
 # local defaults
 
+openai_api_key: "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"
 # local defaults
 metrics_enabled_28: false
 max_pool_size_29: 20

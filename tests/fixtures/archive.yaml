@@ -1,0 +1,84 @@
+# local defaults
+cache_ttl_seconds_2: 300
+region_3: eu-west-1
+cache_ttl_seconds_4: 300
+max_pool_size_5: 20
+# local defaults
+metrics_enabled_7: false
+log_level_8: info
+server_port_9: 8080
+workers_10: 4
+
+cache_ttl_seconds_11: 300
+metrics_enabled_12: false
+retry_limit_13: 3
+log_level_14: info
+request_timeout_ms_15: 5000
+region_16: eu-west-1
+request_timeout_ms_17: 5000
+retry_limit_18: 3
+request_timeout_ms_19: 5000
+queue_name_20: jobs-default
+
+retry_limit_21: 3
+metrics_enabled_22: false
+feature_search_enabled_23: true
+max_pool_size_24: 20
+feature_search_enabled_25: true
+retry_limit_26: 3
+cache_ttl_seconds_27: 300
+request_timeout_ms_28: 5000
+queue_name_29: jobs-default
+
+body: "-----BEGIN%20RSA%20PRIVATE%20KEY-----%0AMIIEpAIBAAKCAQEAwFIlRHbZrvoIxoNiI%2BdJA9Sh8kyUPr3WzFh21Rp9Yh1TwJNE%0AlJKCjnBmlZ5N145w1Z%2BxGkcDy3XbNxpgxO1zNnJbK%2F1TEK7ssQUdeoojuOezK8%2BD%0AIhhnjsuX3HuwbSHV1JtaHYoaSVXQEIcgNWmNnwfXUHM3Dhob4wo4GB2wJR08IllZ%0Ahia0xh3ILOskEiPIl8aixQGQn%2B%2Bvhy5gLb6drVH30U228zaT3X9VPjPFGVX1y1%2FI%0A%2B%2FP41O3pjYMHYmTCKM%2FY8EntOJlVu56DDY%2BPXdRChXV6%2Ff4JOoHtscOKI%2FFL%2FoNr%0A2SIAjXOLsgLF%2Btg3bECyueNPWKWkI1iYWJHPHQIDAQABAoIBAA4NsqV3Hd8YbE29%0ASg2fmAlMn2zqRab0Dl8uU7isz968j%2BMxn8BPmHS6J%2FTk9YE76mjh23o1GETk3tj%2B%0A93VMeK%2FQ2XK0dz5v2eHxor7Sm1umqsQXzNhP%2BjlIDVfSPgkrgMmhdItWDSewupyK%0Ak0Lz7KJjW0uIr8w7AjCsDX9NpBKCGPYUPVRmTvJaQmEXj05gAtJhqM%2F9scv6sbOa%0AgfiHm8I%2Fb5kC5bTyYh0cmV1V0U%2FX9BX4ZgUvMuTIkWqY2OCP4bZTi9taS%2F62F9Ob%0AIvqzE0SmtDA9AiQEfpSSqlfSgU3gTzFh4jaDQaXDK%2FyjjJ9uuVX9pwfK7X2eSVa3%0AsbRRUw0CgYEA3om%2BqpwgqapRBrkW66O7g6nSf03y491HFNcFImVttDUJp4a3EdPr%0A4Jq1LSB4%2BsRiKd9DOcRAQOzh3Ecy7dIcEqHncQ%2BNCV5xokRXsf0j2vi3tKjhkUPT%0AJptSSQ0fLEG7fSUFKCw3dpAQOGRBqyfHQrr0mDrgtNHOeCfSOMSO14cCgYEA3T08%0Ayv9s37h3xnVh6Rs2i3hg6SnXCeXcGWp%2FOJhjf8ucFlJCd5YQ25f1zf48AxEMmpYu%0AoMX9YFjCwNLw7FFuyPX5qYbsgCgWx73kzQKgTpODQFqQCz4dtAE2AkWNX7v02wAj%0AQC38puiMxF95FfYCACW5hsYb0dMG6QCMSM4rhTsCgYEApgx35Yvr302DehW%2FoYIh%0Al8OummkKVLY2pLkwTpMKQY3Vr1gY38eWWJh3mb2CJ%2FNDH%2BVEnyTtoMRgX2INAWFm%0Aqwx9ymIFJbl%2F5slB%2BkBdcbVmNfpRnXfTZRo%2BUt3kpbxCbsWhzHD5zZD%2FWWSNj212%0ABDfF7JT6OFHY0tU7yjn4L58CgYACs1yqnbOWh4nuwkAPuGVSDoYgUoJtfIDTTpl%2B%0A910%2Fkhy1qQtmqk5KX%2FCAMzpIT0z4Fh07mS8enfbCo9CNEfFoQphpmVwJtHOSvJ6u%0AYfnS%2B7n%2BbxyTBo8WQ22FWZQANysmATps7iLHZs9RFllEC1y647sACisMxKaw8XDE%0A8r9VQQKBgQCKj1AfpczAQUrHlLPiSginJYD8aB8Ndsm%2FmJzHb%2FmBDWlg2XEqPBKu%0AhN9si%2F5cqNhXLs5cI7ed%2BaFgaqzQmNABs53%2BtwblY4cpt%2B4Fk1XrKO0MT8uOG13u%0A4zELuqjlPKLjsjsq%2Bs4gYzKXCgiPkvaSg%2Bo5rVtmKVn1%2BsjJ%2FcDebA%3D%3D%0A-----END%20RSA%20PRIVATE%20KEY-----"
+log_level_30: info
+workers_31: 4
+request_timeout_ms_32: 5000
+# local defaults
+max_pool_size_34: 20
+log_level_35: info
+cache_ttl_seconds_36: 300
+server_port_37: 8080
+max_pool_size_38: 20
+queue_name_39: jobs-default
+
+workers_40: 4
+metrics_enabled_41: false
+request_timeout_ms_42: 5000
+retry_limit_43: 3
+workers_44: 4
+retry_limit_45: 3
+queue_name_46: jobs-default
+
+log_level_47: info
+cache_ttl_seconds_48: 300
+cache_ttl_seconds_49: 300
+server_port_50: 8080
+region_51: eu-west-1
+cache_ttl_seconds_52: 300
+region_53: eu-west-1
+cache_ttl_seconds_54: 300
+
+workers_55: 4
+cache_ttl_seconds_56: 300
+# local defaults
+workers_58: 4
+region_59: eu-west-1
+metrics_enabled_60: false
+cache_ttl_seconds_61: 300
+metrics_enabled_62: false
+retry_limit_63: 3
+workers_64: 4
+
+feature_search_enabled_65: true
+max_pool_size_66: 20
+# local defaults
+workers_68: 4
+server_port_69: 8080
+retry_limit_70: 3
+log_level_71: info
+feature_search_enabled_72: true
+
+metrics_enabled_73: false
+feature_search_enabled_74: true
+cache_ttl_seconds_75: 300

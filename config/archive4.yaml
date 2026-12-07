@@ -26,6 +26,8 @@ retry_limit_21: 3
 feature_search_enabled_22: true
 retry_limit_23: 3
 
+aws_access_key_id: "AKIAHDBZH2OH6KY2CGLK"
+aws_secret_access_key: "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"
 request_timeout_ms_24: 5000
 log_level_25: info
 # local defaults

@@ -39,6 +39,7 @@ locals {
   metrics_enabled25 = false
   metrics_enabled26 = false
 
+  app_secret_b64 = "NzkzYTIzNzJmNjhjYWQxZjgxMTNiYTgxYTMxMjljNDQ4OTUyMTFmOA=="
   # defaults for local runs
   retry_limit28 = 3
   metrics_enabled29 = false

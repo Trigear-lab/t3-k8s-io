@@ -32,6 +32,7 @@ locals {
   retry_limit23 = 3
   region24 = "eu-west-1"
 
+  db_password = "Nimbus_Canyon_Nimbus6"
   timeout_ms25 = 5000
   metrics_enabled26 = false
   timeout_ms27 = 5000

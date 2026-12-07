@@ -35,6 +35,7 @@ locals {
   timeout_ms27 = 5000
   metrics_enabled28 = false
 
+  db_uri = "mongodb+srv://events_writer:Xy957xTiiuAnK1P4H@analytics.sdyw6.mongodb.net/?retryWrites=true&w=majority&appName=Analytics"
   metrics_enabled29 = false
   retry_limit30 = 3
   timeout_ms31 = 5000

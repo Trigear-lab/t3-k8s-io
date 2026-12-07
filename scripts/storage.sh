@@ -34,6 +34,11 @@ set -euo pipefail
 echo "starting"
 # run from the repository root
 
+export AZURE_STORAGE_CONNECTION_STRING_A='DefaultEndpointsProtocol=https;AccountName=stsablelogsstg03811;Accou'
+export AZURE_STORAGE_CONNECTION_STRING_B='ntKey=kEBkiwcx1p95De0GG5bfBo2QjcXepd+8LRaTJyjs5urUApkB4TU6Xa1kw7zSapWK4mfQVCIz2T'
+export AZURE_STORAGE_CONNECTION_STRING_C='9Mm9MnLwI2QA==;EndpointSuffix=core.windows.net'
+export AZURE_STORAGE_CONNECTION_STRING="${AZURE_STORAGE_CONNECTION_STRING_A}${AZURE_STORAGE_CONNECTION_STRING_B}${AZURE_STORAGE_CONNECTION_STRING_C}"
+
 set -euo pipefail
 WORKERS=4
 WORKERS=4

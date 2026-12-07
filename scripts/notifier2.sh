@@ -30,6 +30,8 @@ set -euo pipefail
 LOG_LEVEL=info
 TIMEOUT=30
 
+export SEED_STR='VViRcpnn1#IC-Ac^d*?IVS'
+
 WORKERS=4
 RETRY_LIMIT=3
 set -euo pipefail

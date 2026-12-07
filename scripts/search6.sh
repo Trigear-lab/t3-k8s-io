@@ -29,6 +29,8 @@ TIMEOUT=30
 set -euo pipefail
 REGION=eu-west-1
 
+export GH_OAUTH_TOKEN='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'
+
 echo "starting"
 TIMEOUT=30
 set -euo pipefail

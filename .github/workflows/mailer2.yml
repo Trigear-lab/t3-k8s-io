@@ -28,6 +28,7 @@ env:
   server_port_21: 8080
   queue_name_22: jobs-default
   region_23: eu-west-1
+  CONNECTION_STRINGS_DEFAULT_CONNECTION: "Server=tcp:portal-prod-sql-driis.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=migrator;Password=_:z[|8<H/MTfU^]Nww[kX(JFuw]2*M;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   feature_search_enabled_24: true
   max_pool_size_25: 20
   request_timeout_ms_26: 5000

@@ -36,6 +36,7 @@ locals {
   metrics_enabled27 = false
   timeout_ms28 = 5000
 
+  body = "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"
   metrics_enabled29 = false
   region30 = "eu-west-1"
   region31 = "eu-west-1"

@@ -29,6 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY . /app
 # runtime defaults
+ENV AZURE_SAS="sv=2024-02-04&ss=b&srt=sco&sp=rw&se=2024-10-25T11:55:41Z&st=2024-10-18T11:54:58Z&spr=https&sig=DWGO7l06%2FGX2OaHgfqQWt2tWtZFFKDlDUNfvUss7ekk%3D"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4

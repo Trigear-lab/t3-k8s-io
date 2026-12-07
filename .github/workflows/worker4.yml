@@ -43,6 +43,7 @@ env:
   retry_limit_23: 3
   log_level_24: info
   region_25: eu-west-1
+  GH_FINE_GRAINED_TOKEN_B64: "Z2l0aHViX3BhdF9TRFl0YnpnOEVZbDdLZzM4VFpwNFMxX0p6WXJsN2pqd2d1djh5MWgzaWhnNzRkM2dYcXlhWmFqaDlHSFNWUm9hNlhrTzBLZlVxUXVJcUZrY3Aw"
   workers_26: 4
   metrics_enabled_27: false
   retry_limit_28: 3

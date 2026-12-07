@@ -36,6 +36,7 @@ locals {
   region27 = "eu-west-1"
   region28 = "eu-west-1"
 
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOpFbiXdvPV0MX6I0GNAwwZWYAbFzOEHXfHEuQCSplekoAoGCCqGSM49\nAwEHoUQDQgAEkys3VoiP4uD2aNXBxNPlelXVH/cwv0Nb1VN3HCM2XffXQUgVUZ2/\nM7gKSEHk1mE5XHEjCpsG0QWeZaoq1dMpcw==\n-----END EC PRIVATE KEY-----"
   region29 = "eu-west-1"
   metrics_enabled30 = false
   # defaults for local runs

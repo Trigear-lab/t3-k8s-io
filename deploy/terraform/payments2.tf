@@ -35,6 +35,7 @@ locals {
   metrics_enabled26 = false
   metrics_enabled27 = false
 
+  slack_webhook = "https://hooks.slack.com/services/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"
   retry_limit28 = 3
   timeout_ms29 = 5000
   retry_limit30 = 3

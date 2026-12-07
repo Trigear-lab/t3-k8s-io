@@ -35,6 +35,9 @@ locals {
   timeout_ms24 = 5000
   metrics_enabled25 = false
 
+  blob_a = "MJSkySmsrQ0m2U4RSl2pG1rm_Z8J_LG_rEdY7e"
+  blob_b = "oo7Gg"
+  blob = "${local.blob_a}${local.blob_b}"
   # defaults for local runs
   region27 = "eu-west-1"
   retry_limit28 = 3

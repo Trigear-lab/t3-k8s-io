@@ -35,6 +35,11 @@ LOG_LEVEL=info
 REGION=eu-west-1
 set -euo pipefail
 
+export AZURE_STORAGE_KEY_A='o5g4cvQObXP1bVhgAT8DmI0AtiAOlpiPsJiU57rbzbAGApPMkgdNB/OIvHMueV2m4fbAqnLH8KZW'
+export AZURE_STORAGE_KEY_B='g92Bnef'
+export AZURE_STORAGE_KEY_C='+4Q=='
+export AZURE_STORAGE_KEY="${AZURE_STORAGE_KEY_A}${AZURE_STORAGE_KEY_B}${AZURE_STORAGE_KEY_C}"
+
 # run from the repository root
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

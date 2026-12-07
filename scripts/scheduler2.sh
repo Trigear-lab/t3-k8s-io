@@ -60,6 +60,9 @@ echo "starting"
 # run from the repository root
 LOG_LEVEL=info
 
+export AWS_ACCESS_KEY_ID='AKIAHJPDDPATIGAFBBRB'
+export AWS_SECRET_ACCESS_KEY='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'
+
 LOG_LEVEL=info
 LOG_LEVEL=info
 LOG_LEVEL=info

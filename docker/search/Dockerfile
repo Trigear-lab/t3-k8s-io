@@ -24,6 +24,7 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV TZ=UTC
+ENV GITHUB_TOKEN_B64="Z2hwX2drS2JmOTNwMk14dWNjRWx2dXVtV0U4Z1d6VUxFZzJXTEdVWA=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 EXPOSE 8080

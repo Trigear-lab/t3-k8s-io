@@ -34,6 +34,7 @@ locals {
   metrics_enabled25 = false
   region26 = "eu-west-1"
 
+  opt = "staging-github-app-token-goes-here"
   metrics_enabled27 = false
   timeout_ms28 = 5000
   metrics_enabled29 = false

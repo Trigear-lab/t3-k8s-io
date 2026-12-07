@@ -25,6 +25,10 @@ the cluster upgrade. Initially, all the master nodes are updated, followed by wh
    private key of the bastion node.
 ```
 
+```bash
+export POSTGRES_DSN=changeme-dev-sqlalchemy-database-uri
+```
+
 #### Steps to follow:
 1. From the k8s-ansible directory, generate the hosts.yml file on which the Kubernetes cluster updates are to be performed.
    In this case, one can use the `hosts.yml` file under `examples/containerd-cluster/hosts.yml` to contain the IP(s)

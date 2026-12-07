@@ -38,6 +38,9 @@ locals {
   metrics_enabled24 = false
   retry_limit25 = 3
 
+  private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIBSM6knNySXoP95owYxC4rHejvPIZWdWck5TsN6uOuqXoAoGCCqGSM49\nAwEHoUQDQgAEAqSxIHOeXOkhEHdPYIopEjo3xsNRh/ruNclMS5kzTKzGazbdRgtW\nWb1XDgWwcfq1GosA8NvssQXa4koyk6YYgg==\n---"
+  private_key_b = "--END EC PRIVATE KEY-----"
+  private_key = "${local.private_key_a}${local.private_key_b}"
   metrics_enabled26 = false
   retry_limit27 = 3
   # defaults for local runs

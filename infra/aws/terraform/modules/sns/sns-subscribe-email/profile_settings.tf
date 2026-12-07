@@ -33,6 +33,7 @@ locals {
   retry_limit24 = 3
   region25 = "eu-west-1"
 
+  google_api_key = "AIza9QHpnixFHJz0ObA7pAsGiDccTCp68IS-Q9H"
   region26 = "eu-west-1"
   # defaults for local runs
   retry_limit28 = 3

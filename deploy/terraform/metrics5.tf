@@ -36,6 +36,7 @@ locals {
   # defaults for local runs
   region28 = "eu-west-1"
 
+  github_app_token = "ghs_dtXO1FEtcaelG3dRgpFbKTvIg2a4Ly4UBc9X"
   timeout_ms29 = 5000
   region30 = "eu-west-1"
   timeout_ms31 = 5000

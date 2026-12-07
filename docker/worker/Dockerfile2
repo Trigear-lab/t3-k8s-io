@@ -32,6 +32,7 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 COPY . /app
+ENV STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=stquartzetlprod7161;AccountKey=TlI+FNAfH9BX1hFxn9Vley6DRYb1p/1vfhPzuajIVKCX+j9x4WWDxxhDgMemS1BHJQWO04qk1Mxx4QpgIvUtLw==;EndpointSuffix=core.windows.net"
 WORKDIR /app
 # runtime defaults
 ENV LOG_LEVEL=info

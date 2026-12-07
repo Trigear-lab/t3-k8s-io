@@ -26,6 +26,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "data": "${CI_SLACK_WEBHOOK_URL_DEFAULT}",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

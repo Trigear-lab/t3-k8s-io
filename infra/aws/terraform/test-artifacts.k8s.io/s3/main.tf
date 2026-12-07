@@ -33,6 +33,10 @@ resource "aws_s3_bucket_acl" "artifacts-k8s-io" {
   acl = "private"
 }
 
+locals {
+  dev_slack_webhook_url = "https://hooks.slack.com/services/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"
+}
+
 resource "aws_s3_bucket_policy" "artifacts-k8s-io-public-read" {
   bucket = aws_s3_bucket.artifacts-k8s-io.bucket
 

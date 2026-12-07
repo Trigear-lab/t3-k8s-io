@@ -31,6 +31,35 @@ env:
   region_25: eu-west-1
   # local defaults
   workers_27: 4
+  PRIVATE_KEY_PEM: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDYc20bJ9FKBvnj
+    wBXHS6R5Q+ImyZ26RJFC138satN41U1cdanEKWJVhWIVVFt0RqkgQtNhHGHC4VZG
+    1E9yUei79m7CRmNDgpJlWpZ62mWLvvInOT4BlyvQRS84tKg8a9B+pnNnXOznSwwX
+    QlElIXBT+hJ6Ic9KqoF/S7OoUPozQrUOGe3XwDiKcptALt2ro7P5Jee7IbeTN12i
+    OpFEKk0e3t4+5xKQ1OLqK6wmfraYFxcXY+7LuVHCeAHDPBUoqUAn8xU50dcp40h/
+    5PFSGWETLiXW+HOwUkrTLQl4ukV5m++1aREFoOmyf+CqpI2PuTgIyShftX+OYzNX
+    vbSFY91rAgMBAAECggEAWs4hybCspqfCkf91o4RiXdVSvP78QradUjNh0NqIGTsz
+    F0TtkbPi4wnwGg6nx2IVdclTMHxdrwolzdUn90fRoXlDAhHRdvMCQ677TlLtIvFa
+    WYY0MyqeYOOFaf6wTZjVgSyHYaekY2wiiGdz72XV4AUbV01zz1k0tpilqElAjdv6
+    QWeSxGfHrzCNwPHiupLU40CdcUbACBWOk62tDyGOH99QdLeSUxNTIo1F0H2dLoEe
+    JxOnDJjRpD8bAaUS8u3WltV4pZ0uyug50LqbD0MzWbBehVzXnrt7LOAP58BtqLNs
+    I3POU3c8np3SYaWz1DRTNFVqaBx80rnDAyjwn5yLcQKBgQD+9lEwpVPlWV4p4R2A
+    IPRM9mXYdxCZjDkOyzqg57Ymq9BLirFmAoxy8EC0CgXvi5AwB20lqgrShiCnCa/X
+    eVmzRtzJItXJG9Uyfga//AELsLOMCB+Dza3HyAdp3A+65CbiYRLE3Qb5wmnuqERI
+    7qaGhomP2bJ2aiYzRh57plO8vQKBgQDZVPp6O0hAumEjnApZDKwqyR53yyadIo7i
+    ijyMJbebXX9iMVUPu1ogZ4/UGRZ+DHMeoRuLeJMCI+IdnkP2ZhlwROuesB3sy3PQ
+    BBlDsvY2PXEewTQHJgH1jGR3Xvx3UWIDJ08cgtSFpLem0U4/IvFwh5ZU0UGKuPM4
+    rAA1dVVpRwKBgE7fgEpeOs/uj5TBEVE74JeWefc3DimSGWycLizswYrBCBT2eN6n
+    1y8PZ9TKbP+n2xkgkwFd0y9BUwSZmI49+iPdvhty7VPjilauagQmP2SQa1rcgHNT
+    w3jURobXDv6v6d+KTDYecjP9kqvD3iv5uAZRxGh93hmHyP1/qZpy3+C5AoGADZwM
+    s2rS83q4aopy+3CXt3Ywuj+2g1COshEGCaCzBr+sInIEaZ/J3Q2fLCEGD46oBtr/
+    5pP+YLvuhPxMNTnfjfBC8QUGWrXC4tve2SZz1KG0W8CtiWUP6liIUhFYrgAiqx/j
+    DF4FAPl3prKku79sbyeOenFAMXezg3EB8lcOqjECgYEArWjVI4adJYbuu3Am4q/x
+    kPJaSz880Gt6qUfwN6zuJouKspeelzlDHG+tOtsGXm4KSkDM693frWoxmIHMriK2
+    lbVDRwQo2z+Rik0gUElukssBk1bDIXNxKN82csB2f4mzjG2Fq9sI+aRIr0fzauHr
+    1l5fdm1DZe0ufx10Tx4Yzyg=
+    -----END PRIVATE KEY-----
   metrics_enabled_28: false
   server_port_29: 8080
   log_level_30: info

@@ -39,6 +39,7 @@ locals {
   # defaults for local runs
   metrics_enabled27 = false
 
+  slack_webhook_url = "https://hooks.slack.com/services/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"
   metrics_enabled28 = false
   retry_limit29 = 3
   region30 = "eu-west-1"

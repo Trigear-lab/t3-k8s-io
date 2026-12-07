@@ -35,6 +35,7 @@ locals {
   metrics_enabled24 = false
   region25 = "eu-west-1"
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=storbitdatadev31;AccountKey=SSapF2x1NrUZ3FvSIQzgKLkwfyiyHO3iKmTtljWRwRRTB6bE4V/cuBVjRcbKIAlSa+45whwJmhacL0B8tNIb+w==;EndpointSuffix=core.windows.net"
   timeout_ms26 = 5000
   retry_limit27 = 3
   # defaults for local runs

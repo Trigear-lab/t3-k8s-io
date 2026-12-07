@@ -33,6 +33,8 @@ region23 = "eu-west-1"
 # defaults for local runs
 timeout_ms25 = 5000
 
+cache_url = "redis://jobs:%3DCd1W%7B8%26D.%21r8xC-%24m%7C-vMT%29H%29%26%5Eo%2B%7C@redis-ratelimit-07.prod.svc.internal:6379"
+
 metrics_enabled26 = false
 timeout_ms27 = 5000
 timeout_ms28 = 5000

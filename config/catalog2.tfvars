@@ -31,6 +31,8 @@ retry_limit24 = 3
 retry_limit25 = 3
 region26 = "eu-west-1"
 
+azure_sql_connectionstring = "Server=tcp:sql-ledger-06.uat.svc.internal,1433;Database=AppDb;User Id=svc_orders;Password=5U5ZV0R1rmUYj;MultipleActiveResultSets=true"
+
 # defaults for local runs
 timeout_ms28 = 5000
 timeout_ms29 = 5000

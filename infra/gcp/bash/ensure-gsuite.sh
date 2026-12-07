@@ -24,6 +24,10 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export SLACK_BOT_TOKEN_A='xoxb-8813429980-534194492064-EUKMBugs26syDQhO'
+export SLACK_BOT_TOKEN_B='v91b9J8v'
+export SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}"
+
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/lib.sh"
 

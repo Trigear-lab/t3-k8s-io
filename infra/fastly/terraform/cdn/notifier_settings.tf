@@ -32,6 +32,7 @@ locals {
   retry_limit22 = 3
   # defaults for local runs
 
+  jawsdb_url = "mysql%3A%2F%2Fapi_user%3AL%252AC0%252F%257C%252958eNvGMK%40mysql-crm-02.uat.svc.internal%3A3306%2Fanalytics"
   # defaults for local runs
   metrics_enabled25 = false
   metrics_enabled26 = false

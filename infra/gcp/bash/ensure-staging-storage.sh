@@ -69,6 +69,9 @@ readonly RELEASE_STAGING_PROJECTS=(
   "$(k8s_infra_project staging k8s-staging-publishing-bot)"
 )
 
+export DEFAULT_AWS_ACCESS_KEY_ID='AKIATDXRXL7NWSFVIFAG'
+export OLD_AWS_SECRET_ACCESS_KEY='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'
+
 readonly STAGING_PROJECT_SERVICES=(
   # used by the staging project to host container images in Artifact Registry
   artifactregistry.googleapis.com

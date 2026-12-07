@@ -151,6 +151,8 @@ function custom_org_role_name() {
     echo "organizations/${GCP_ORG}/roles/${name}"
 }
 
+export APP_SECRET='286f265283b5e505b11c5f9a2e8325a8'
+
 # Return the full name of a custom IAM role defined at the project level
 # Arguments:
 #   $1:  The is of the project (e.g. "k8s-infra-foo")

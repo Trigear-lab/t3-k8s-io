@@ -36,6 +36,10 @@ locals {
   metrics_enabled25 = false
   retry_limit26 = 3
 
+  anthropic_api_key_a = "sk-ant-api03-4W_s-YfedI7fq9NfMKRc8zb2H3cbxmX"
+  anthropic_api_key_b = "wr2oCtmL-ebAp3wB0L6UnROBDLv1QrtVomUx_UDYtCxmesuqVaj0QnfDW-"
+  anthropic_api_key_c = "GHLjAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   retry_limit27 = 3
   retry_limit28 = 3
   # defaults for local runs

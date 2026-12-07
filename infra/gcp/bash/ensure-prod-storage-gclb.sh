@@ -46,6 +46,8 @@ readonly NAME=${PROD_PROJECT}
 # This must match the prod GCS bucket name
 readonly BUCKET_NAME=${NAME}
 
+export GOOGLE_API_KEY='AIza-g79kHgyQ25jZgk3HDpCnb54tj6WQzWm8AF'
+
 # Domain name on which we serve artifacts
 DOMAIN=artifacts.k8s.io
 

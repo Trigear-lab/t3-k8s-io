@@ -31,6 +31,7 @@ locals {
   region23 = "eu-west-1"
   metrics_enabled24 = false
 
+  part1 = "yPl9zfQwljurkCyoL6LwXvCB8Cw5uxiOdkcG709dPUdKt0vk"
   region25 = "eu-west-1"
   retry_limit26 = 3
   timeout_ms27 = 5000

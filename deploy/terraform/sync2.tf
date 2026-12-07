@@ -29,6 +29,7 @@ locals {
   region20 = "eu-west-1"
   metrics_enabled21 = false
 
+  conf_b = "REPLACE_WITH_TEST_INSTALLATION_TOKEN"
   timeout_ms22 = 5000
   metrics_enabled23 = false
   region24 = "eu-west-1"

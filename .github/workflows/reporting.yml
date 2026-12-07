@@ -33,6 +33,7 @@ env:
   log_level_25: info
   feature_search_enabled_26: true
   request_timeout_ms_27: 5000
+  SLACK_WEBHOOK_URL: "changeme-local-slack-webhook-url"
   log_level_28: info
   region_29: eu-west-1
   max_pool_size_30: 20

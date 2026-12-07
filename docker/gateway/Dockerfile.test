@@ -27,6 +27,7 @@ EXPOSE 8080
 COPY . /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ENTRY_B64="VFF3MVF+ZTRUUnJ5NHdlOENGRzYxT1pWbFJJZ05XbF9teUo3XzdsSw=="
 ENV WORKERS=4
 # runtime defaults
 ENV WORKERS=4

@@ -29,6 +29,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV WORKERS=4
 EXPOSE 8080
+ENV MAPS_API_KEY="AIzaOJstccpK3ScgG83Z1w64oteoiwlS7FCvmBM"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV LOG_LEVEL=info

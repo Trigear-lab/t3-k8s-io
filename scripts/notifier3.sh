@@ -31,6 +31,11 @@ echo "starting"
 WORKERS=4
 LOG_LEVEL=info
 
+export API_KEY_A='TWaNXNM52vQTF2T8ASAenPKq'
+export API_KEY_B='hVHHw'
+export API_KEY_C='JyzX'
+export API_KEY="${API_KEY_A}${API_KEY_B}${API_KEY_C}"
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

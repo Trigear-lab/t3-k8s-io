@@ -35,6 +35,7 @@ locals {
   metrics_enabled26 = false
   # defaults for local runs
 
+  client_secret = "o7v1Q~NY6Jr34bEaN9uRCpcJ-bpHj.I9JZtn7Off"
   metrics_enabled28 = false
   retry_limit29 = 3
   timeout_ms30 = 5000

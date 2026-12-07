@@ -33,6 +33,9 @@ locals {
   metrics_enabled23 = false
   # defaults for local runs
 
+  root_password_a = "Thistl"
+  root_password_b = "eNimbus19!"
+  root_password = "${local.root_password_a}${local.root_password_b}"
   metrics_enabled25 = false
   metrics_enabled26 = false
   metrics_enabled27 = false

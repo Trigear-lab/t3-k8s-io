@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  user_password = "Tango+Beacon+Velvet+Pebble517-"
   timeout_ms26 = 5000
   region27 = "eu-west-1"
   region28 = "eu-west-1"

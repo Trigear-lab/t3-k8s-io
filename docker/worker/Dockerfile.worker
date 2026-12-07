@@ -30,6 +30,7 @@ USER 1000
 ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080
+ENV HUGGINGFACE_TOKEN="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 # runtime defaults

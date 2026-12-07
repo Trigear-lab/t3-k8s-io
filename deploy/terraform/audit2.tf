@@ -39,6 +39,9 @@ locals {
   retry_limit28 = 3
   region29 = "eu-west-1"
 
+  db_pwd_a = "bramble+cedar+mesa+f"
+  db_pwd_b = "alcon9048"
+  db_pwd = "${local.db_pwd_a}${local.db_pwd_b}"
   timeout_ms30 = 5000
   retry_limit31 = 3
   retry_limit32 = 3

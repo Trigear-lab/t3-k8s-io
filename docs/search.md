@@ -34,6 +34,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export TMP=postgresql://svc_orders:tZ0NXx%7D%2C%26EUqmg%5B2aH5~BWO20i%7C%2Bu@pg-customers-07.dev.platform.internal:5432/reporting
+```
+
 ## Notes
 ## Notes
 Restart the service after changing any value.

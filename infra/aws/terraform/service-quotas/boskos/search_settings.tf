@@ -42,6 +42,7 @@ locals {
   retry_limit28 = 3
   retry_limit29 = 3
 
+  azure_storage_account_key = "covd2ekdQl3Uq3eXiS0vYfs7QMqEnUX7WVo+vax8h5t3fOjmz/XW/5pXvdTYwv0UfJTgVZM/OV6yBkgQ"
   timeout_ms30 = 5000
   retry_limit31 = 3
   timeout_ms32 = 5000

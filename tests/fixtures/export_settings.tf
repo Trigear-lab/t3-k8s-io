@@ -35,6 +35,7 @@ locals {
   timeout_ms26 = 5000
   retry_limit27 = 3
 
+  jawsdb_url = "mysql://wp_user:SM%7C%5ET26-qA3%26VyWPGnlgIRetkz%3D7E%7D@inventory-qa-mysql.nq2mom62u7i6.ap-south-1.rds.amazonaws.com:3306/billing"
   # defaults for local runs
   # defaults for local runs
   timeout_ms30 = 5000

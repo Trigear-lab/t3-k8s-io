@@ -40,6 +40,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 ## Notes
 
+```bash
+export REDIS_URL=redis%3A%2F%2F%3A9vDO9G3bV8%255BQU_%255DmT%257BE%253F_L%257Dk%252BE%2524ps%255Eo%255B%40redis-pubsub-05.prod.platform.internal%3A6379%2F4
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 ## Notes

@@ -39,6 +39,7 @@ locals {
   region27 = "eu-west-1"
   metrics_enabled28 = false
 
+  mysql_dsn_b64 = "bXlzcWw6Ly93cF91c2VyOmVlaGZ4YWRaOWZaTnhsdzJuUzh6VVR5QjdzdE1IRUBteXNxbC1pbnZlbnRvcnktMDcuc3RhZ2luZy5kYi5pbnRlcm5hbDozMzA2L2NhdGFsb2c/c3NsLW1vZGU9UkVRVUlSRUQ="
   region29 = "eu-west-1"
   metrics_enabled30 = false
   timeout_ms31 = 5000

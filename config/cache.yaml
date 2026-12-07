@@ -27,6 +27,8 @@ retry_limit_23: 3
 region_24: eu-west-1
 request_timeout_ms_25: 5000
 
+aws_access_key_id: "AKIA2E75TQ7RVADBKCPO"
+aws_secret_access_key: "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"
 # local defaults
 log_level_27: info
 feature_search_enabled_28: true

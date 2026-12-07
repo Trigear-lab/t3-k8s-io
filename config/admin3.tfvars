@@ -28,6 +28,8 @@ region21 = "eu-west-1"
 timeout_ms22 = 5000
 retry_limit23 = 3
 
+huggingface_token = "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"
+
 timeout_ms24 = 5000
 timeout_ms25 = 5000
 retry_limit26 = 3

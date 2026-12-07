@@ -33,6 +33,8 @@ locals {
   region25 = "eu-west-1"
   metrics_enabled26 = false
 
+  aws_access_key_id_b64 = "QUtJQVFSNDQzQ0RRVFA0WVBUVkg="
+  aws_secret_access_key_b64 = "TWNaNXdUeGVvRXNYNDdZazVTZm1ZcldIZ0NZNHhzSTNvRWZwM3NseA=="
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

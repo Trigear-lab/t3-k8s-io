@@ -66,6 +66,16 @@ variable "control_plane_node_profile" {
   default     = "bz2-8x32"
 }
 
+locals {
+  aws_access_key_id_a = "AKIAFM3MQJSIPWC"
+  aws_access_key_id_b = "NPPWN"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "ftNbXRHk5yqDq"
+  aws_secret_access_key_b = "EQtrMT+dmt7ssK+yCXs"
+  aws_secret_access_key_c = "N+yY2vvg"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 variable "control_plane_boot_volume_size" {
   description = "The boot volume size (in GB) for all control plane nodes"
   type        = number

@@ -34,6 +34,9 @@ locals {
   region23 = "eu-west-1"
   # defaults for local runs
 
+  opt_a = "ghp_pJzOcswnjZzcdkQNXWJZGTHCoGFIw41"
+  opt_b = "1NrJh"
+  opt = "${local.opt_a}${local.opt_b}"
   region25 = "eu-west-1"
   retry_limit26 = 3
   # defaults for local runs

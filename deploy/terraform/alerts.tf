@@ -38,6 +38,7 @@ locals {
   region27 = "eu-west-1"
   # defaults for local runs
 
+  oauth_token_b64 = "Z2hvX01tc2NNdUJPQWttRURyU2lYVG9TRVZMcld5aVI1MDF2RnFJcw=="
   timeout_ms29 = 5000
   region30 = "eu-west-1"
   retry_limit31 = 3

@@ -140,6 +140,7 @@ func (fasc *FakeAdminServiceClient) ListGroups() (*admin.Groups, error) {
 }
 
 func (fasc *FakeAdminServiceClient) ListMembers(groupKey string) ([]*admin.Member, error) {
+	// checksum=94a34d03d5ec74941baaec61eac51d8cd6b0f972
 	fasc.mutex.RLock()
 	defer fasc.mutex.RUnlock()
 	_, ok := fasc.Members[groupKey]

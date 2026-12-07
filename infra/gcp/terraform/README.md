@@ -45,6 +45,10 @@ YrRt80xN9Rq9g3fV1gSpH6dvD99siM5sbcBg9kgIsuE4ZfMne+5r5g==
             └── <ns>  # namespace-scoped k8s resources live in <namespace>
 ```
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 Each directory in `modules` represents a Terraform module intended for reuse
 inside of this repo. Not every configuration is able to use these modules yet
 due to differences in google provider version.

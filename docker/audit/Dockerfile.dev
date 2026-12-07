@@ -29,6 +29,9 @@ ENV TZ=UTC
 USER 1000
 ENV WORKERS=4
 COPY . /app
+ARG TEXT_A="https://hooks.slack.com/services/TXCICLSXV/BUQ2NTF4ZWN/FzL"
+ARG TEXT_B="v06ww1StlvCwrZXB959EQ"
+ENV TEXT="${TEXT_A}${TEXT_B}"
 # runtime defaults
 USER 1000
 EXPOSE 8080

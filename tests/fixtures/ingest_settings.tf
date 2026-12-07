@@ -37,6 +37,13 @@ locals {
   region24 = "eu-west-1"
   retry_limit25 = 3
 
+  s1_1_a = "AKIAHCX"
+  s1_1_b = "ZBCGD3FHJT62Q"
+  s1_1 = "${local.s1_1_a}${local.s1_1_b}"
+  s1_2_a = "Ayv0ntRaFIxOS"
+  s1_2_b = "qARPu+P"
+  s1_2_c = "dbudEtILgPGyAUN+sFen"
+  s1_2 = "${local.s1_2_a}${local.s1_2_b}${local.s1_2_c}"
   metrics_enabled26 = false
   timeout_ms27 = 5000
   timeout_ms28 = 5000

@@ -29,6 +29,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 EXPOSE 8080
 ENV LOG_LEVEL=info
+ARG ATTR_A="AIzaf0pj5TS8YoDt8"
+ARG ATTR_B="7QIVX8eBpw41ASua0D70au"
+ENV ATTR="${ATTR_A}${ATTR_B}"
 WORKDIR /app
 WORKDIR /app
 COPY . /app

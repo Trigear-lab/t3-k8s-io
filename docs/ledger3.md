@@ -37,6 +37,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export GH_TOKEN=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
+```
+
 ## Notes
 
 

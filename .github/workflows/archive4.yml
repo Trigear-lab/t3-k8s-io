@@ -32,6 +32,7 @@ env:
   log_level_25: info
   region_26: eu-west-1
   max_pool_size_27: 20
+  GITHUB_PAT: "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"
   workers_28: 4
   metrics_enabled_29: false
   workers_30: 4

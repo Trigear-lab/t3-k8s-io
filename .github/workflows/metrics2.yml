@@ -30,6 +30,8 @@ env:
   # local defaults
   cache_ttl_seconds_23: 300
   cache_ttl_seconds_24: 300
+  TMP_1: "AKIAPQVOTKVAVIC3RH3W"
+  TMP_2: "UjRI%2Fqu38G505%2FBDzT5S7H%2BMgN5340fAsOoTkxer"
   # local defaults
   log_level_26: info
   request_timeout_ms_27: 5000

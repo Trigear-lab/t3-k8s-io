@@ -33,6 +33,7 @@ locals {
   region24 = "eu-west-1"
   retry_limit25 = 3
 
+  mail_pass = "MesaWillow7420%2B"
   retry_limit26 = 3
   # defaults for local runs
   metrics_enabled28 = false

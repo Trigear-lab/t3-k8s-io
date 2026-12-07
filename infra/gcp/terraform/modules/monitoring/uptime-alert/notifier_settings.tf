@@ -34,6 +34,8 @@ locals {
   # defaults for local runs
   retry_limit26 = 3
 
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjRzl5ZEdGc09tbGtaVzUwYVhSNUlpd2ljM1ZpSWpvaU9UQTBOVEl6T0RVaUxDSnBZWFFpT2pFM05qSXdPVFV3T0RZc0ltVjRjQ0k2TVRjMk5EWTROekE0Tml3aWFuUnBJam9pWXpKaE5qSmtabVl0WVRoaFl5MDBNemsyTFdFMll6a3RaREpoTW1NM01EQmhNMlZsSWl3aWMyTnZjR1VpT2lKdmNtUmxjbk02Y21WaFpDQnlaV0ZrSUhCeWIyWnBiR1VpZlEuRzVVeWlfbEJhTWxsNTNjc1hHblREbnJxaUxtOVJRbjY1OG5lWS1CcUVxRQ=="
+  jwt_signing_secret_b64 = "LVByODJHUldId2VFI3lqLVV4aC5tVTFQbHNKJjRqOGhjITc="
   retry_limit27 = 3
   retry_limit28 = 3
   metrics_enabled29 = false

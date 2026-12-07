@@ -37,6 +37,10 @@ Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export SMTP_PASSWORD=zIRy5R=s5xl5AXq7Gkh
+```
+
 Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.

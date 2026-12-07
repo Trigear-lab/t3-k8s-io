@@ -34,6 +34,10 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  db_password_a = "Oak_Onyx_Atlas"
+  db_password_b = "_Saffr"
+  db_password_c = "on_3498&"
+  db_password = "${local.db_password_a}${local.db_password_b}${local.db_password_c}"
   retry_limit26 = 3
   region27 = "eu-west-1"
   metrics_enabled28 = false

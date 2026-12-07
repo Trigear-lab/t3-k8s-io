@@ -40,6 +40,9 @@ echo "starting"
 set -euo pipefail
 RETRY_LIMIT=3
 
+export LOCAL_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6InVzcl94STZjZXFYeThNeUoyTENJIiwiaWF0IjoxNzUzMTU4MzYyLCJleHAiOjE3NTMxNjU1NjIsInNjb3BlIjoicHJvZmlsZSBvcmRlcnM6cmVhZCJ9.bhdtHeNS8D_zKA7xkbskXoNwNjjjzKfDAV8S5PKkOPI'
+export EU_JWT_SIGNING_SECRET='RMmt%2B%5EoxolaRGwfC%3DDOiQf1V%25jLjxGKtJ6Qb3x%40XHpaSZua%2B%403.L%3D.s8rc2'
+
 RETRY_LIMIT=3
 set -euo pipefail
 # run from the repository root

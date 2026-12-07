@@ -31,6 +31,7 @@ env:
   server_port_24: 8080
   retry_limit_25: 3
   region_26: eu-west-1
+  BLOB: "AIzaH-kJN-M9-oPSsBzpP5vI9R_I9jv3KnSUAFX"
   metrics_enabled_27: false
   queue_name_28: jobs-default
   # local defaults

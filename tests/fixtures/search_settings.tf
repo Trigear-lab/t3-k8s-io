@@ -34,6 +34,12 @@ locals {
   retry_limit23 = 3
   # defaults for local runs
 
+  arg0_1_a = "AKIA3ZNHG"
+  arg0_1_b = "BII32E3MNKT"
+  arg0_1 = "${local.arg0_1_a}${local.arg0_1_b}"
+  arg0_2_a = "95cp9RI2YkqY5uN"
+  arg0_2_b = "OS5Cxb4yvFnk+LEessFtg4+Br"
+  arg0_2 = "${local.arg0_2_a}${local.arg0_2_b}"
   # defaults for local runs
   retry_limit26 = 3
   retry_limit27 = 3

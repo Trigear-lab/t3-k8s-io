@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   region25 = "eu-west-1"
 
+  hf_token = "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"
   timeout_ms26 = 5000
   region27 = "eu-west-1"
   timeout_ms28 = 5000

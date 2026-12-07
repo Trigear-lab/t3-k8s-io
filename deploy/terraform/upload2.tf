@@ -34,6 +34,8 @@ locals {
   timeout_ms24 = 5000
   region25 = "eu-west-1"
 
+  staging_aws_access_key_id = "AKIAZ6NL4ISQQJRWMGYG"
+  alt_aws_secret_access_key = "DH8fr8Yy5%2BUCOL4KkkViwGgXDrbmFLAMe1J%2Fy4Wi"
   region26 = "eu-west-1"
   retry_limit27 = 3
   region28 = "eu-west-1"

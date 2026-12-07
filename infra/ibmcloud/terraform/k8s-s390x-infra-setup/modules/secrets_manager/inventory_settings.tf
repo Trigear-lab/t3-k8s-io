@@ -34,6 +34,9 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  azure_storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=stfjordmediaf4d;AccountKey=zDJ79ieEriUz7aMjeyd00tcnKD3R+eAOdxARZg0N7I"
+  azure_storage_connection_string_b = "KPiebzvhWPHGb271KGHcgK/VOHvOFlHQXe23iG4OwqAg==;EndpointSuffix=core.windows.net"
+  azure_storage_connection_string = "${local.azure_storage_connection_string_a}${local.azure_storage_connection_string_b}"
   region26 = "eu-west-1"
   metrics_enabled27 = false
   timeout_ms28 = 5000

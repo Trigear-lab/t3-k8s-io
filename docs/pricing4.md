@@ -36,6 +36,11 @@ This page lists the settings the service reads at start-up.
 ## Notes
 
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA7V7H5V5ZREXAMPLE
+export AWS_SECRET_ACCESS_KEY=0ZSkB1o7BxkvhvPOVtECEPBHzSt6JqEXAMPLEKEY
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

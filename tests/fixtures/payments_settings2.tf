@@ -41,6 +41,7 @@ locals {
   timeout_ms26 = 5000
   retry_limit27 = 3
 
+  ctx_value = "DefaultEndpointsProtocol=https;AccountName=heronfuncdev5510;AccountKey=6NhOKjC8KuuLCia3K19fcRquoGZd39HXYVkNdIFUN8uLInzX5HeWsxuXBlp3VcPe6XUL7Thk5n0RIXlcd4nceg==;EndpointSuffix=core.windows.net"
   metrics_enabled28 = false
   retry_limit29 = 3
   # defaults for local runs

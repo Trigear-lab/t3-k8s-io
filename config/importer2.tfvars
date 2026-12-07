@@ -30,6 +30,8 @@ metrics_enabled23 = false
 region24 = "eu-west-1"
 # defaults for local runs
 
+apns_key = "$${APP_APNS_KEY_PRIMARY}"
+
 region26 = "eu-west-1"
 retry_limit27 = 3
 region28 = "eu-west-1"

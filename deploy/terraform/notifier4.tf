@@ -33,6 +33,7 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  slack_token = "xoxb-20967321018-670210073196-6adMuGW9P71tSBuQZ8Eb56kZ"
   retry_limit26 = 3
   # defaults for local runs
   metrics_enabled28 = false

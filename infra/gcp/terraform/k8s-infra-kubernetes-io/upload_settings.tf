@@ -35,6 +35,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  blob = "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"
   metrics_enabled25 = false
   # defaults for local runs
   metrics_enabled27 = false

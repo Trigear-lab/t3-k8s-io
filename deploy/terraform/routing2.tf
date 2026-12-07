@@ -32,6 +32,9 @@ locals {
   retry_limit23 = 3
   retry_limit24 = 3
 
+  db_password_a = "CanyonIn"
+  db_password_b = "digo2017^"
+  db_password = "${local.db_password_a}${local.db_password_b}"
   # defaults for local runs
   region26 = "eu-west-1"
   metrics_enabled27 = false

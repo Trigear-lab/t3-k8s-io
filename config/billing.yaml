@@ -28,6 +28,7 @@ server_port_23: 8080
 region_24: eu-west-1
 retry_limit_25: 3
 
+attr: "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"
 retry_limit_26: 3
 workers_27: 4
 queue_name_28: jobs-default

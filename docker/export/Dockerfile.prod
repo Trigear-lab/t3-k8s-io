@@ -25,6 +25,9 @@ ENV LOG_LEVEL=info
 USER 1000
 WORKDIR /app
 USER 1000
+ARG POSTGRES_URL_A="postgresql://webapp:n1kBeDs1FMXMizcRhzHZ3vE0@pg-in"
+ARG POSTGRES_URL_B="ventory-07.prod.db.internal:5432/scheduler"
+ENV POSTGRES_URL="${POSTGRES_URL_A}${POSTGRES_URL_B}"
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

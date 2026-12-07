@@ -33,6 +33,7 @@ locals {
   timeout_ms24 = 5000
   retry_limit25 = 3
 
+  chunk = "dDp6Q~LsCIR-~y7wgxpEwnesJqv_d5GnJVQ2k0zf"
   # defaults for local runs
   region27 = "eu-west-1"
   retry_limit28 = 3

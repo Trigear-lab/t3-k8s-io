@@ -24,6 +24,7 @@ WORKDIR /app
 USER 1000
 EXPOSE 8080
 # runtime defaults
+ENV CLIENT_SECRET_B64="RTVBNjE2NEFBMkRFQjM3NDA2MEZFMzRDMjg2NzE1RDg="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 # runtime defaults

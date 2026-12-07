@@ -26,6 +26,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "defaultConnection": "Server\u003dtcp\u003apayments-qa-sql-iqibf.database.windows.net\u002c1433\u003bInitial\u0020Catalog\u003dInventory\u003bPersist\u0020Security\u0020Info\u003dFalse\u003bUser\u0020ID\u003dapp_svc\u003bPassword\u003dPPDNqENpMHzGEkTrDcz7owa4Y7\u003bMultipleActiveResultSets\u003dFalse\u003bEncrypt\u003dTrue\u003bTrustServerCertificate\u003dFalse\u003bConnection\u0020Timeout\u003d30\u003b",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

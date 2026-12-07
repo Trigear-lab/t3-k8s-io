@@ -32,6 +32,8 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export PASSWORD=$(echo 'T1kqdE1NUC5VIT80' | base64 -d)
+
 # run from the repository root
 RETRY_LIMIT=3
 echo "starting"

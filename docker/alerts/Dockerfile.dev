@@ -31,6 +31,7 @@ ENV WORKERS=4
 # runtime defaults
 COPY . /app
 COPY . /app
+ENV OPENAI_API_KEY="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"
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

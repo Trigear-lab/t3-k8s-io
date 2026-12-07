@@ -33,6 +33,8 @@ LOG_LEVEL=info
 set -euo pipefail
 set -euo pipefail
 
+export GITHUB_APP_TOKEN='ghs_gey455rFau7nTLYKyf9AYvydIo8SFT1BzMfy'
+
 RETRY_LIMIT=3
 echo "starting"
 RETRY_LIMIT=3

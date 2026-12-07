@@ -32,6 +32,7 @@ locals {
   timeout_ms23 = 5000
   # defaults for local runs
 
+  buf = "https://hooks.slack.com/services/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"
   metrics_enabled25 = false
   # defaults for local runs
   retry_limit27 = 3

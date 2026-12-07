@@ -34,6 +34,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
+```bash
+export DIGEST=a1bdeaf1-ee08-4e9a-94d0-eb1238245fd4
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup
 ## Notes

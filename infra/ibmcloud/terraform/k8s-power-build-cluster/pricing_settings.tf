@@ -34,6 +34,7 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  api_key = "bc2809e5ec9338101abc73ede0ac8428ef8bab07"
   metrics_enabled26 = false
   # defaults for local runs
   metrics_enabled28 = false

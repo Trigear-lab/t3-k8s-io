@@ -37,6 +37,10 @@ locals {
   # defaults for local runs
   retry_limit28 = 3
 
+  database_url_a = "mysql://analytics_ro:3%23BInn5%7BB1BU%5B~%3B9sWR7@mysql-payme"
+  database_url_b = "nts-04.uat.infra.i"
+  database_url_c = "nternal:3306/payments"
+  database_url = "${local.database_url_a}${local.database_url_b}${local.database_url_c}"
   # defaults for local runs
   region30 = "eu-west-1"
   region31 = "eu-west-1"

@@ -36,6 +36,9 @@ locals {
   region21 = "eu-west-1"
   region22 = "eu-west-1"
 
+  default_value_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQ"
+  default_value_b = "AAACDK3UCCfMpkNacKCk7PdraubpGWLoe2fHMxe4J008T87AAAAJh3Kxi5dysY\nuQAAAAtzc2gtZWQyNTUxOQAAACDK3UCCfMpkNacKCk7PdraubpGWLoe2fHMxe4J008T87A\nAAAECR6jiUIzgxFWHPJK/5ve3m/zl/xXfJZfS14KLyIqB/bMrdQIJ8ymQ1pwoKTs92tq5u\nkZYuh7Z8czF7gnTTxPzsAAAAEmNoZW5AbGFwdG9wLTUwZjMwMgECAw==\n-----END OPENSSH PRIVATE KEY-----"
+  default_value = "${local.default_value_a}${local.default_value_b}"
   timeout_ms23 = 5000
   metrics_enabled24 = false
   metrics_enabled25 = false

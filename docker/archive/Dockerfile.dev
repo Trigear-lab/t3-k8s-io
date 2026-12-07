@@ -26,6 +26,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 # runtime defaults
 ENV WORKERS=4
+ENV AWS_ACCESS_KEY_ID="AKIAMVUNSHJ66AV5CSR2"
+ENV AWS_SECRET_ACCESS_KEY="I%2FrytFfkjKy3sBigy%2Bm7hdTpFYBGD%2Bp7%2FlwMucY2"
 ENV WORKERS=4
 COPY . /app
 USER 1000

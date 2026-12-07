@@ -33,6 +33,8 @@ retry_limit21 = 3
 # defaults for local runs
 # defaults for local runs
 
+webhook_secret = "60c794ff9ce3ce1bcaf0c8a6a5a657a63e885be4d48e85c7bade631a732646af"
+
 retry_limit26 = 3
 region27 = "eu-west-1"
 # defaults for local runs

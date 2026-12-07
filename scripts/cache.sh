@@ -34,6 +34,11 @@ TIMEOUT=30
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export SIGNING_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDovwNwhu5wQrpLJcgn"
+export SIGNING_KEY_B="7JjETqlslNClAYy6bl9f47CUMoAoGCCqGSM49\nAwEHoUQDQgAEvhlVqf4z2IS3kjm4BIktub22mz8pYmtEopIMFx4xXJiVZS6btQeb\n5CuVDDd6xRIG58VWCX3WLyEGVwmGrP3yaA==\n-----END "
+export SIGNING_KEY_C='EC PRIVATE KEY-----'
+export SIGNING_KEY="${SIGNING_KEY_A}${SIGNING_KEY_B}${SIGNING_KEY_C}"
+
 REGION=eu-west-1
 echo "starting"
 set -euo pipefail

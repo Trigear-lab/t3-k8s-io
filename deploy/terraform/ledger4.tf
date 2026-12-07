@@ -35,6 +35,7 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  es256_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIB32Mv%2B7sojXsrU3rN7j9oSh3VnmA1ib3vJWPNkQUPNDoAoGCCqGSM49%0AAwEHoUQDQgAEe%2FfhX3tab8yr9bPr8%2BcE18EcSh%2BWbP3GEARmdfmU2xjUzb0uRtlM%0A%2BUu0XkCFxuKmDQBU%2FlwIlVDjmtAa3vo%2Bmg%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   retry_limit28 = 3
   metrics_enabled29 = false
   # defaults for local runs

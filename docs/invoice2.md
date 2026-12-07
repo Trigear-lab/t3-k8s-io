@@ -52,6 +52,10 @@ Restart the service after changing any value.
 ## Local setup
 Restart the service after changing any value.
 
+```bash
+export ENTRA_CLIENT_SECRET=nPX2Q~wIIYJK7yBeIJXltfevSlOWSsXwMi6u
+```
+
 
 
 ## Local setup

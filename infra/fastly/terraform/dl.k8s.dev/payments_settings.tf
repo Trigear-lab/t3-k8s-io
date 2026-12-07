@@ -32,6 +32,7 @@ locals {
   retry_limit23 = 3
   metrics_enabled24 = false
 
+  legacy_installation_token = "ghs_E2IHKvEPsbiHrWymc59Geatz1WGHmW2lWSYo"
   timeout_ms25 = 5000
   retry_limit26 = 3
   timeout_ms27 = 5000

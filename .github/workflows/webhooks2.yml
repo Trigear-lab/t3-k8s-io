@@ -30,6 +30,8 @@ env:
   # local defaults
   log_level_24: info
   # local defaults
+  JWT_TOKEN_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbkJzWVhSbWIzSnRMbWx1ZEdWeWJtRnNMeUlzSW5OMVlpSTZJamt5TURnMk16STBJaXdpYVdGMElqb3hOekEyT0RNek1qZ3lMQ0psZUhBaU9qRTNNRFk0TXpReE9ESjkuel9PVWJPNk1Cc1dDYjkxUUZvb0RsVzhjTDVLT2IwUlZzS1pkZXI1WjkzYw=="
+  JWT_SIGNING_SECRET_B64: "ZVI3TExldm9oQDd1Q0VfSEVeYUN3fmtYJG9WNmYjdTMuU3BARmZhJmxqMzFkQVdzeXBfSmlQSTBFVSU="
   server_port_26: 8080
   retry_limit_27: 3
   log_level_28: info

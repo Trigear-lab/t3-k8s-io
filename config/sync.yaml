@@ -31,6 +31,7 @@ metrics_enabled_25: false
 # local defaults
 cache_ttl_seconds_27: 300
 
+slack_bot_token: "xoxb-8919507986837-953177789686-6BvKg2WC8z6Dw4l4zef1Pkhi"
 max_pool_size_28: 20
 cache_ttl_seconds_29: 300
 retry_limit_30: 3

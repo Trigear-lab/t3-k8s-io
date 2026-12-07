@@ -38,6 +38,7 @@ locals {
   retry_limit26 = 3
   timeout_ms27 = 5000
 
+  param = "mysql%3A%2F%2Fcatalog_rw%3ArnncD3Y8lWptYcI8nrHqmExcElMqGB6r%40inventory-uat-mysql.zelmqrb02w8o.us-west-2.rds.amazonaws.com%3A3306%2Fbilling"
   # defaults for local runs
   # defaults for local runs
   timeout_ms30 = 5000

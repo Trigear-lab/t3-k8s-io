@@ -32,6 +32,8 @@ retry_limit22 = 3
 retry_limit23 = 3
 # defaults for local runs
 
+github_app_installation_token = "ghs_pIk2q0teCKxz28ytBCfa1sTZd0UN0eJRHBFM"
+
 # defaults for local runs
 metrics_enabled26 = false
 timeout_ms27 = 5000

@@ -69,6 +69,7 @@ server_port_23: 8080
 # local defaults
 region_25: eu-west-1
 
+gh_token: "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"
 workers_26: 4
 feature_search_enabled_27: true
 log_level_28: info

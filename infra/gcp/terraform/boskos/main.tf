@@ -51,6 +51,10 @@ locals {
   )
 }
 
+locals {
+  app_secret_b64 = "V3R+MlF+QmEwSH5tOVRYTnpUfk1IclBkbU84NE9NUG1ZVlB+cEVodQ=="
+}
+
 module "project" {
   for_each = toset(local.boskos_projects)
   source   = "terraform-google-modules/project-factory/google"

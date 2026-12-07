@@ -36,6 +36,7 @@ locals {
   metrics_enabled27 = false
   region28 = "eu-west-1"
 
+  azure_storage_access_key = "ouA1iVaQVfeGunYLT2TXJAOiC0O+Dxrkk6/I1TBzxtbWuW0TaiWawC5Kzy+223tBsdZUK0GT9Xg1cpyrVtYiQg=="
   timeout_ms29 = 5000
   # defaults for local runs
   # defaults for local runs

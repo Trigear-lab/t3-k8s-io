@@ -37,6 +37,8 @@ locals {
   region27 = "eu-west-1"
   region28 = "eu-west-1"
 
+  primary_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMTgxMTk3NGYtNDQ1NS00Y2ZjLWFjNDctY2IyNTAzMDQxYzlkIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNjgzMTYxNzI1LCJleHAiOjE2ODMxNjIwMjV9.nsDXtuhE0OcEUfP36s6QkeCWlpXVxvOdrv49_9ZPRT8"
+  us_jwt_signing_secret = "nZ4bzp.g57I~.dr2KK+fxmk^HFQ~xL=DTrVH9KgRPC-KM@pe"
   region29 = "eu-west-1"
   region30 = "eu-west-1"
   # defaults for local runs

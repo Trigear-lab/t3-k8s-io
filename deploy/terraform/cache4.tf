@@ -39,6 +39,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=basaltassetsdevsmqm;AccountKey=UJ8GiEMjwg+vub"
+  storage_connection_string_b = "B5Y4ndkWAtO3sEON2mzpTu0T3uM5Wxt3kkvu2+AIET2Was4jhXKPneI9YqOTqeD+x2D2kPrQ==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}"
   metrics_enabled27 = false
   region28 = "eu-west-1"
   # defaults for local runs

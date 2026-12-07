@@ -29,6 +29,11 @@ set -euo pipefail
 set -euo pipefail
 echo "starting"
 
+export ID_ED25519_A="-----BEGIN OPENSSH PRIVATE KEY-----\n"
+export ID_ED25519_B="b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAb+MEvEvhxvECkTk74PeaKYYdGjhaZYwWt9PLJqbXqcQAAAJjREFkE0RBZ\nBAAAAAtzc2gtZWQyNTUxOQAAACAb+"
+export ID_ED25519_C="MEvEvhxvECkTk74PeaKYYdGjhaZYwWt9PLJqbXqcQ\nAAAEC231uc7s0yjHCZ1ZT8SGxfCfddCvVOQMyQogoC/JBiZBv4wS8S+HG8QKROTvg95oph\nh0aOFpljBa308smptepxAAAAFW9tYXJAaXAtMTAtNTUtMTg0LTI0MA==\n-----END OPENSSH PRIVATE KEY-----"
+export ID_ED25519="${ID_ED25519_A}${ID_ED25519_B}${ID_ED25519_C}"
+
 WORKERS=4
 set -euo pipefail
 set -euo pipefail

@@ -34,6 +34,7 @@ locals {
   retry_limit23 = 3
   timeout_ms24 = 5000
 
+  user_password = "K#1JhjB9m*^v07lsw-uV*ml"
   # defaults for local runs
   # defaults for local runs
   retry_limit27 = 3

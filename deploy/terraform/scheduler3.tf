@@ -31,6 +31,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  result_b64 = "c2h3eSQlek8kWjQhKnRCb2tfJVB5"
   region25 = "eu-west-1"
   region26 = "eu-west-1"
   metrics_enabled27 = false

@@ -35,6 +35,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
+export SLACK_BOT_TOKEN='xoxb-25745490083-43281395759-pI1oNklZhoApNSe9NGVvYTLa'
+
 # run from the repository root
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

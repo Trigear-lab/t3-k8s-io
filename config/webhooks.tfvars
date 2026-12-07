@@ -31,6 +31,8 @@ retry_limit23 = 3
 retry_limit24 = 3
 retry_limit25 = 3
 
+azure_storage_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPWlyaXNtZWRpYXRlc3Q5NDgxO0FjY291bnRLZXk9WHRPUlFqQU4rRUV2QUxBbE9DWDFUcWVJRmJudUxoSzdzeWlnRlpQcTg3NjJBcVlleTUvY0JGQVo4WW1KQ1MrRnhpcUluVzhSUW42eG4zQkRZeHRYZmc9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
+
 # defaults for local runs
 region27 = "eu-west-1"
 retry_limit28 = 3

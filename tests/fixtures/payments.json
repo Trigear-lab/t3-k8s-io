@@ -26,6 +26,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "body": "postgresql://auth_service:ckJNHV1fZVtLQV3WY8c4fTn7jOH4r@identity-qa-db.7v31mca3rged.ap-southeast-2.rds.amazonaws.com:5432/notifications?sslmode=prefer",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

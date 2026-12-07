@@ -36,6 +36,7 @@ locals {
   region24 = "eu-west-1"
   timeout_ms25 = 5000
 
+  redis_password = "?NimbusIndigo168_"
   retry_limit26 = 3
   region27 = "eu-west-1"
   metrics_enabled28 = false

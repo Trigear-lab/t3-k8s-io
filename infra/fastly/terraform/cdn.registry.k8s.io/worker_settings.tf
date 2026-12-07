@@ -36,6 +36,8 @@ locals {
   timeout_ms27 = 5000
   timeout_ms28 = 5000
 
+  s1_1 = "AKIAM4WAAQ3V34H7IWPE"
+  s1_2 = "LH4p6swkkMfuoEhRQ1fR3D%2FX%2FaziaIES3ZA9zvX5"
   retry_limit29 = 3
   retry_limit30 = 3
   region31 = "eu-west-1"

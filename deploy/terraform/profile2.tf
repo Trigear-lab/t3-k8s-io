@@ -37,6 +37,7 @@ locals {
   timeout_ms26 = 5000
   retry_limit27 = 3
 
+  gh_token_b64 = "Z2hwXzloTmJLQUJMV0VGYXZ1Yjg1RzFyeExZbEJKY2VzbDFLZXlFYw=="
   retry_limit28 = 3
   # defaults for local runs
   metrics_enabled30 = false

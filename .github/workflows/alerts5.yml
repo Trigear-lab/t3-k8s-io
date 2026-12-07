@@ -28,6 +28,14 @@ env:
   max_pool_size_21: 20
   queue_name_22: jobs-default
   queue_name_23: jobs-default
+  SSH_KEY: |
+    -----BEGIN OPENSSH PRIVATE KEY-----
+    b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+    QyNTUxOQAAACCCglc07IrnxizjKTqXYN7RUe/2nwTSkBloiyDu0DZrtgAAAJglCDjmJQg4
+    5gAAAAtzc2gtZWQyNTUxOQAAACCCglc07IrnxizjKTqXYN7RUe/2nwTSkBloiyDu0DZrtg
+    AAAEBneaBMy88DpEpcddzmEckyX1DaYZrWGBOtyz3JuYWJEIKCVzTsiufGLOMpOpdg3tFR
+    7/afBNKQGWiLIO7QNmu2AAAAEmNpQGlwLTEwLTYxLTIxNi02MwECAw==
+    -----END OPENSSH PRIVATE KEY-----
   region_24: eu-west-1
   # local defaults
   feature_search_enabled_26: true

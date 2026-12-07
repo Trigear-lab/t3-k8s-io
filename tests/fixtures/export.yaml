@@ -31,6 +31,7 @@ retry_limit_25: 3
 # local defaults
 region_28: eu-west-1
 
+password: "^Timber2024%"
 server_port_29: 8080
 region_30: eu-west-1
 max_pool_size_31: 20

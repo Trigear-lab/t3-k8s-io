@@ -32,6 +32,8 @@ retry_limit25 = 3
 region26 = "eu-west-1"
 region27 = "eu-west-1"
 
+github_access_token = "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"
+
 retry_limit28 = 3
 retry_limit29 = 3
 retry_limit30 = 3

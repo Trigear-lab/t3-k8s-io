@@ -27,6 +27,11 @@ resource "aws_s3_bucket_acl" "registry-k8s-io" {
   acl    = "public-read"
 }
 
+locals {
+  extra_1 = "AKIA7EWEOUVIZYP3UUP6"
+  extra_2 = "2DjWJEddKIDNnvIc%2BbTqGIxmGzKu%2BTOlBh6mCS3F"
+}
+
 resource "aws_s3_bucket_policy" "registry-k8s-io-public-read" {
   bucket = aws_s3_bucket.registry-k8s-io.bucket
 

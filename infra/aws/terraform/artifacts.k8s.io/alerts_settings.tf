@@ -35,6 +35,8 @@ locals {
   timeout_ms23 = 5000
   region24 = "eu-west-1"
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6IjIzNjkwMTU5IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzA1NTMwNzA5LCJleHAiOjE3MDU1MzQzMDl9.e8w68exeMl8li_ZtL0z_SPNp4yZQWfpqVRmRYf84xfE"
+  jwt_signing_secret = "ObHuJcaYGzixI3GL31ZTvsAcOYwvm9SUzUxzV6Y2q8O8qEcx80bW"
   retry_limit25 = 3
   retry_limit26 = 3
   retry_limit27 = 3

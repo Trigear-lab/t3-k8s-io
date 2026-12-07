@@ -178,6 +178,10 @@ resource "aws_organizations_policy" "this" {
 }
 
 
+locals {
+  slot = "AIza7XTAXYa74M5XaYuJsDsvOXnuKBk4QMn6avN"
+}
+
 output "name" {
   value = local.selected_services
 }

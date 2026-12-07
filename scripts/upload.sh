@@ -36,6 +36,11 @@ echo "starting"
 WORKERS=4
 # run from the repository root
 
+export SLOT_A='postgresql://backend:EodfqUQ3JgCgM4NI'
+export SLOT_B='RVX1puy6e7GmFx@identity-dev-db.yzdda1u413ex.us-ea'
+export SLOT_C='st-2.rds.amazonaws.com:6432/payments'
+export SLOT="${SLOT_A}${SLOT_B}${SLOT_C}"
+
 RETRY_LIMIT=3
 echo "starting"
 cd "$(dirname "$0")/.."

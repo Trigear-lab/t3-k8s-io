@@ -93,6 +93,10 @@ resource "google_service_account_iam_binding" "argocd" {
 }
 
 
+locals {
+  blob = "xoxb-40393679427-1326948855-hgP6okDi4f8WiqAOgOSxBjMf"
+}
+
 resource "google_service_account" "image_builder" {
   account_id   = "image-builder"
   display_name = "Image Builder"

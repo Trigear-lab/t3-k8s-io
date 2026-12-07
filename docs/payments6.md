@@ -35,6 +35,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
+```bash
+export GITHUB_TOKEN=${SVC_GITHUB_PAT_DEFAULT}
+```
+
 ## Notes
 ## Notes
 Copy the example below into your shell before running the service.

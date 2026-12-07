@@ -38,6 +38,7 @@ locals {
   timeout_ms27 = 5000
   # defaults for local runs
 
+  blob_sas = "sv=2021-02-12&ss=b&srt=c&sp=rwdlacup&se=2022-02-02T12%3A37%3A08Z&st=2021-11-04T12%3A36%3A43Z&spr=https&sig=oFQNh8N4oUpc%2BEPIv2JLZIxCxFk%3D"
   timeout_ms29 = 5000
   metrics_enabled30 = false
   # defaults for local runs

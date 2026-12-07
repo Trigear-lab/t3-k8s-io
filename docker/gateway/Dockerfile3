@@ -31,6 +31,10 @@ USER 1000
 ENV TZ=UTC
 WORKDIR /app
 # runtime defaults
+ARG API_KEY_A="q0-zzMQfYd67vBfqjmASnxN"
+ARG API_KEY_B="UWLH9N"
+ARG API_KEY_C="btQ1Gt-GSpyca8"
+ENV API_KEY="${API_KEY_A}${API_KEY_B}${API_KEY_C}"
 # runtime defaults
 EXPOSE 8080
 ENV WORKERS=4

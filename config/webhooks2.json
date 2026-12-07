@@ -24,6 +24,7 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
+  "sshPrivateKey": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCanBnywaZisOtVZLJQeKqd656MRAD9PW2AxHLEhcWPwgAAAJjhVd2l4VXd\npQAAAAtzc2gtZWQyNTUxOQAAACCanBnywaZisOtVZLJQeKqd656MRAD9PW2AxHLEhcWPwg\nAAAEDNia2TJlX1kb9+5Bppg8GCDlJt7l0pxJ5bbFCqq+cHLpqcGfLBpmKw61VkslB4qp3r\nnoxEAP09bYDEcsSFxY/CAAAAFWJ1aWxkQGlwLTEwLTIzMi0zLTEzMQ==\n-----END OPENSSH PRIVATE KEY-----",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

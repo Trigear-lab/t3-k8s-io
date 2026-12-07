@@ -35,6 +35,23 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export GOOGLE_APPLICATION_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "onyx-platform-182928",
+  "private_key_id": "84f402b9116fcebd64d3e7b1d5a22a7008ee3a74",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDe60z8+t+FTgzr\nClyCiqi1ASLRip/MCWfKcwlTuNCaPexrp3LrdKBFI/XjXtun3QFF9vDH5Yo78l9u\nEjGtiy++QDDv6IkA35OweStx/2up73fXBwIaCghEmLheFuIKg9mzx/eufw/eMl8C\nrr4uyBWtOT/dV8TYTG4mms11IAojIBw0XWgh/NdEqIXhppHu40fV6NaQLpezlX3p\nNvsC50CwCQYTzNRastLcIf7DDoGpi+toJiLIgdPZSBeND4BthkKsXjN12Rxc886l\n6fHHtTdzMp2ZlCS+zGB+ubIeqntdpHN6WPSZi17Kd5xe2qPHbmMTKjD8RFBrcL55\nq3EBnLd5AgMBAAECggEBAMevG43Z5HPzEJtS8r91Gd7aH6h4duA85J5zIb2/Zg1k\nvu1IWCcWl6KXreF4zWa3EDbuF43YzlUYredZoOqGLcRMmAmv0VnY7OE+CW7akETv\nX/hcLMPKjNF1xGF0OhOVPGRREktbQomVsYojofUiAljjWZQa1Re0j09BiB4ND0ea\nBTmjDsc7jWSAcbEgsa/MzGQ03WtIitn8Fs9exBPpqFQ+JfYIaTj7xI4SPx7Blkbf\n2YE0uhMw4ZTD5oyFmKpPOq5ROhEafIc2B7CTZKrmgOQfzG7H+guT49eWBTgc/39q\n1ZEoEz76xnid+cip/vCJdOxf8hL+i/VMk8pikIQUyykCgYEA/QFQCeWPpd6dCZld\nF/WiOrKJ2IRFzPpQLNLu4RwtqhH2ezLo1pFjCMmkcW1qcSKa62mbVSuuWHQgsKUZ\njNOiA+dJfFFMB/1Yz270au6uP8JxqDmW3CD0fWLNCCkwtUuRhAc49WzeQtF4I97d\n/Vx4dIgQNK2KUIIaenKNRuvn6c8CgYEA4Y7RXOaAaYnG+lOG+fVaf+YmX9/FN3OQ\npiHLt/cmB404dl1p2d2O+mO+lSLGQbs8CZeMxMT5siiTwFD5jF/wK/omtL4xrAOi\ntiKdslKiN/J5s7ewtLh4WLGROZdqBkai9OjLx+twmjfKTZrtqN/7p8mEV2YSNDkn\nMz5bmByJxDcCgYEAlTk2+f9Z8F0ShlzcWYtZOgGf6AJsIO/qZeWrWz6BeHPLyvJF\n/ngVz1MPGI+OXlgow3ywT1XKKQWlWkqmfTc9scuyvg49J+E3hnFM290XDSgkXTJK\nVl9hlKq3f3676dI+a37PC4JAvWxKze1fRVZK/YBa/pb0o3N5Jot15ESzrmUCgYBE\nfVVdXDCJ22gsAsjthW7hf0UPv6bm25SEnaZ6SfWmPV9zsZG+seQEa90m89Q3iV8F\nmpsH9LfNPT0AHJZp5YfMEr1GDKqQjNoPbBtuVmEjk+EYjSJ+/bStWd27Gxr6pOA+\ndaHLJtaePWqUfgLEUJ7dp/cjgr7sVJ5ulPTDD4dVqQKBgAc6LtXGsPdWQ3WGHK50\nzG+lzGNiVIyimkv+gZXKrvttgjNem8M3ZnIPZKckMWboX5O4SIHC9CTYyd/ZWAYa\nMgCLtwMY/hjPC5Sq+i/xN45p9S7z8Xs+mTeP7oieCyvypltsczfciYW0BdFy9xQD\nOdNL1AO681W8IgvZWuTHEB+E\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-actions@onyx-platform-182928.iam.gserviceaccount.com",
+  "client_id": "195248759472570017103",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40onyx-platform-182928.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 REGION=eu-west-1
 # run from the repository root
 # run from the repository root

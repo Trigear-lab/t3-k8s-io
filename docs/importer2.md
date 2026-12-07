@@ -34,6 +34,11 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export DEFAULT_VALUE_1=AKIAO5EG56CLWKDNUPMZ
+export DEFAULT_VALUE_2=BX9M4UALV2xVrW7XpkRjhDVR+djK3OgqQ0vIww5z
+```
+
 
 The defaults are fine for local development.
 Restart the service after changing any value.

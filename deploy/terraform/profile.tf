@@ -35,6 +35,7 @@ locals {
   region27 = "eu-west-1"
   # defaults for local runs
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=iriswebuatgw;AccountKey=MnkoWdJAPBwT6JD+6jzV6d/ZfffbicAhJua2mlgrEkhsRHiMVHGB+j6PZQXTuMQmFsJi1ofuUTnykFH28hprAQ==;EndpointSuffix=core.windows.net"
   region29 = "eu-west-1"
   retry_limit30 = 3
   metrics_enabled31 = false

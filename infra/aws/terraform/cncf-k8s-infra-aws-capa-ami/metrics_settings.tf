@@ -29,6 +29,7 @@ locals {
   region21 = "eu-west-1"
   retry_limit22 = 3
 
+  github_oauth_token = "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"
   retry_limit23 = 3
   timeout_ms24 = 5000
   metrics_enabled25 = false

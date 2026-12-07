@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  webhook_secret = "A53CE7B06E1F8EE5034BFDF503D0EDD9"
   metrics_enabled26 = false
   retry_limit27 = 3
   timeout_ms28 = 5000

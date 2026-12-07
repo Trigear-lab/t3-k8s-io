@@ -35,6 +35,7 @@ locals {
   timeout_ms27 = 5000
   timeout_ms28 = 5000
 
+  admin_password = "ftwq1w%25bNbnRYFKx%218sP%21"
   region29 = "eu-west-1"
   timeout_ms30 = 5000
   retry_limit31 = 3

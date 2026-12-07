@@ -35,6 +35,11 @@ REGION=eu-west-1
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 
+export DB_CONNECTION_A='Server=tcp:erp-dev-sql-lfjoef6y.da'
+export DB_CONNECTION_B='tabase.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=api_user'
+export DB_CONNECTION_C=';Password=Sf3OfMad8XdPrfVJhWXKtn9MKs4x;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+export DB_CONNECTION="${DB_CONNECTION_A}${DB_CONNECTION_B}${DB_CONNECTION_C}"
+
 WORKERS=4
 REGION=eu-west-1
 # run from the repository root

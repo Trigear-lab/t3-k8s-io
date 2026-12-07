@@ -34,6 +34,7 @@ locals {
   region26 = "eu-west-1"
   metrics_enabled27 = false
 
+  data = "8b34d977583a58df51e4f482882c95a436c1b40488b166b518a74d85485ea3e2"
   # defaults for local runs
   region29 = "eu-west-1"
   metrics_enabled30 = false

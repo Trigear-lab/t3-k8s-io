@@ -42,6 +42,7 @@ request_timeout_ms_25: 5000
 log_level_26: info
 request_timeout_ms_27: 5000
 
+line: "postgresql://analytics_ro:vv2A8nHom1Ddc@catalog-staging-db.pkdwy7syf53y.eu-west-1.rds.amazonaws.com:5432/app_production"
 feature_search_enabled_28: true
 workers_29: 4
 metrics_enabled_30: false

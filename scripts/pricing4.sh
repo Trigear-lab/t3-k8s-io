@@ -64,6 +64,8 @@ TIMEOUT=30
 echo "starting"
 WORKERS=4
 
+export GH_OAUTH_TOKEN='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'
+
 # run from the repository root
 WORKERS=4
 cd "$(dirname "$0")/.."

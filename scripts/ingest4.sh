@@ -31,6 +31,9 @@ WORKERS=4
 # run from the repository root
 LOG_LEVEL=info
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiNDY2ZjBiNTYtMjk1NC00MDNkLWJkZTItZGUwNWRkYTUyNDc5IiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTcwMDUzNDk3NCwiZXhwIjoxNzAwNTQyMTc0LCJqdGkiOiI3N2YwNTk1Mi0wZjk5LTQzYmItOTE2Zi04YWQ2YWQ5NWU0ZWIiLCJzY29wZSI6Im9yZGVyczp3cml0ZSJ9.DYHQx6ex3WB6Rfhic-9csls7YPnJJZUJYguXuCwpO6w'
+export JWT_SIGNING_SECRET='Kwn$8eZgD9HkQC_s*uM_HjYWLxj#Dngsu4K'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 # run from the repository root

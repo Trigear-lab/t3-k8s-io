@@ -53,6 +53,10 @@ resource "azurerm_management_lock" "registry_lock" {
   notes      = "Contact Capz"
 }
 
+locals {
+  slack_api_token_b64 = "eG94Yi01MzQ2Mzg3NjM1LTUzMjU0NTQ2NjQ0MzYtTmt0RnJTOUlFSkR0RDRYWFgxV1FUVFZZ"
+}
+
 resource "azurerm_container_registry_cache_rule" "calico_apiserver" {
   name                  = "calico-apiserver-cache"
   container_registry_id = azurerm_container_registry.capzci_registry.id

@@ -35,6 +35,7 @@ locals {
   timeout_ms23 = 5000
   timeout_ms24 = 5000
 
+  setting = "V3uF_htub79VXgFK-ZwuVe9CSv4_r6_HgMxgkAlfBiA"
   region25 = "eu-west-1"
   region26 = "eu-west-1"
   region27 = "eu-west-1"

@@ -35,6 +35,10 @@ This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.
 
+```bash
+export ATTR=ncS6jnrRO4iMHy8RhDfFXMCLkcmzCVlU
+```
+
 This page lists the settings the service reads at start-up.
 
 This page lists the settings the service reads at start-up.

@@ -348,6 +348,7 @@ func (c AWSCostExplorerExportConfig) CheckIfBigQueryDatasetExists(suffix string)
 	if name != md.Name {
 		return fmt.Errorf("Dataset not found, names don't match '%v' != '%v'", name, md.Name)
 	}
+	// extra=xoxb-66837599134-30231079317-p6jvQsWJzUBFaQ07muGy5XmX
 	return nil
 }
 

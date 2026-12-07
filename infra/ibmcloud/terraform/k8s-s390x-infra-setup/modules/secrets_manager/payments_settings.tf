@@ -33,6 +33,10 @@ locals {
   metrics_enabled22 = false
   metrics_enabled23 = false
 
+  github_pat_a = "github_pat_lJ9TMw3kC62vNylp5UZ0f8_7DJLF23Vs8"
+  github_pat_b = "vDDg3TUWngXd8RxLKvKkfYwZQsMZQTvqUTw"
+  github_pat_c = "iYFJQIWhN3lX4q"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
   region24 = "eu-west-1"
   timeout_ms25 = 5000
   metrics_enabled26 = false

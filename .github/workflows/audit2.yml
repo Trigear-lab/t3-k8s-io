@@ -28,6 +28,7 @@ env:
   request_timeout_ms_21: 5000
   feature_search_enabled_22: true
   feature_search_enabled_23: true
+  DATABASE_URL: "postgresql://etl_loader:zkb0%29wn9e~Xm%7Cy1Swi%7Br-%2B%2CVbi%25ZEa%25@pg-inventory-01.qa.svc.internal:5432/analytics"
   region_24: eu-west-1
   cache_ttl_seconds_25: 300
   feature_search_enabled_26: true

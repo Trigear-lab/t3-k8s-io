@@ -35,6 +35,9 @@ region26 = "eu-west-1"
 # defaults for local runs
 region28 = "eu-west-1"
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6Ijg0MjMyNzM3IiwiaWF0IjoxNzAxODc0NDAzLCJleHAiOjE3MDE4NzQ3MDMsInNjb3BlIjoib3JkZXJzOnJlYWQgcmVhZCJ9.OLy3e4iqkLMB1ZjE0tcdcJdc1p58JW5BVG9-dUXC6Aw"
+jwt_signing_secret = "~#q6GWR&8Da4KE8+Taf#XG_8wh-AdD1^l6AAdphTN%=&e1&+a43c#.M%Y8"
+
 region29 = "eu-west-1"
 retry_limit30 = 3
 region31 = "eu-west-1"

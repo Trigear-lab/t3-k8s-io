@@ -41,6 +41,8 @@ LOG_LEVEL=info
 TIMEOUT=30
 echo "starting"
 
+export BLOB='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'
+
 echo "starting"
 echo "starting"
 TIMEOUT=30

@@ -37,6 +37,8 @@ REGION=eu-west-1
 set -euo pipefail
 WORKERS=4
 
+export NODE='3Cq8Q~ofrJ8.GDaZVOWveDvyugG5ak_r.tDy53eJ'
+
 LOG_LEVEL=info
 TIMEOUT=30
 echo "starting"

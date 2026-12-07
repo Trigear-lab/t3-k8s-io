@@ -38,6 +38,8 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export GOOGLE_API_KEY='AIzaNIm_aP2vFX65OqrwsJJHiuyj4vox33muXFw'
+
 REGION=eu-west-1
 # run from the repository root
 set -euo pipefail

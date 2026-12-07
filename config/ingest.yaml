@@ -28,6 +28,7 @@ metrics_enabled_23: false
 max_pool_size_24: 20
 workers_25: 4
 
+maps_api_key: "AIzairN4xnYTg4RsE0O5cQ1VnMCkvGOftllhFzO"
 request_timeout_ms_26: 5000
 region_27: eu-west-1
 log_level_28: info

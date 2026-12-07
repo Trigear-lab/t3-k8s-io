@@ -35,6 +35,10 @@ The defaults are fine for local development.
 
 ## Local setup
 
+```bash
+export ACCESS_TOKEN_B64=NGIyZGI5ZWE2N2ZjYTFiYjAxNzk0NTgxYWU0ZWI0MWRlODExYzllZg==
+```
+
 Copy the example below into your shell before running the service.
 
 

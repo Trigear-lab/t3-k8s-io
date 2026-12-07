@@ -33,6 +33,10 @@ This page lists the settings the service reads at start-up.
 
 
 
+```bash
+export X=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
+```
+
 Restart the service after changing any value.
 
 ## Local setup

@@ -27,6 +27,8 @@ USER 1000
 # runtime defaults
 COPY . /app
 USER 1000
+ENV EXTRA_1="AKIAQJA6PNFXW5MDEKHS"
+ENV EXTRA_2="jQdAM/iqYih8i+szBwppVOmfabnJBavI59CxtLmi"
 COPY . /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

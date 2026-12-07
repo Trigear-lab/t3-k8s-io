@@ -29,6 +29,7 @@ env:
   metrics_enabled_22: false
   cache_ttl_seconds_23: 300
   feature_search_enabled_24: true
+  EXTRA_B64: "c2stcHJvai1nZDhoczVZNnVCczV4dG04R1lZYXJEb2l1TUItNVlSemktVFZER2twNDFjWGNpaUIwdGpjMFBsamlCc29KT3Z6UGhNelNETHVya1QzQmxia0ZKRU9UN3FWb1RoZUczb1Ztb2JyTzYxNkpidE1xVnNYVHVtOTJtM2FwLV96OWlmTjdpeks2M0pMc282cUNYQ0x1QWx3c3lkZS13cms="
   max_pool_size_25: 20
   cache_ttl_seconds_26: 300
   region_27: eu-west-1

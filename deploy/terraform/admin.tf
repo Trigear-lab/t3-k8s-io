@@ -35,6 +35,8 @@ locals {
   retry_limit26 = 3
   retry_limit27 = 3
 
+  data_1 = "AKIA7JFC4X5VIRVRNXVI"
+  data_2 = "N75xDcU8xi+kyMnVU9Tmm56ZqsiYppG5E9FElZQ7"
   # defaults for local runs
   region29 = "eu-west-1"
   retry_limit30 = 3

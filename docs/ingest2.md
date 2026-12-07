@@ -38,6 +38,10 @@ This page lists the settings the service reads at start-up.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export BUILD_ID=cbe8ee07c8f09aeda18d2f74f5c757f644296830
+```
+
 ## Notes
 
 Restart the service after changing any value.

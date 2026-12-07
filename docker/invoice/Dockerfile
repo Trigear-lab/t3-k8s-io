@@ -32,6 +32,7 @@ ENV TZ=UTC
 # runtime defaults
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV X="sk-ant-api03-bXgN3e_9rSJ8uSAWPzRyB2wN7ju52OejT2oITSiDTALWLAWJrimp-F9VigRRtwGR6gZ-kiTecOQLI0uiQu-TbiE6ag84gAA"
 ENV LOG_LEVEL=info
 USER 1000
 COPY . /app

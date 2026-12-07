@@ -33,6 +33,7 @@ locals {
   retry_limit25 = 3
   metrics_enabled26 = false
 
+  azure_sas = "sv=2023-08-03&ss=b&srt=sco&sp=rl&se=2025-02-03T16%3A24%3A55Z&st=2024-11-05T16%3A24%3A42Z&spr=https&sig=%2F%2F0x3uSi46E61SAkpsBUvglXD9XrWFaUQKlEUUHU5hU%3D"
   timeout_ms27 = 5000
   # defaults for local runs
   timeout_ms29 = 5000

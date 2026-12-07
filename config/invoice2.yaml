@@ -26,6 +26,8 @@ workers_21: 4
 # local defaults
 feature_search_enabled_23: true
 
+aws_access_key_id_b64: "QUtJQTRXNlNEVTdKQUVEVzNOMlQ="
+aws_secret_access_key_b64: "aUhHQXhsWnZGL21VL25wU3MvNXoyVVlCY05iVzNFWXQybTJYeVN6Vg=="
 metrics_enabled_24: false
 cache_ttl_seconds_25: 300
 max_pool_size_26: 20

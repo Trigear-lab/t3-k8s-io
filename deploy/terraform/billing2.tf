@@ -36,6 +36,7 @@ locals {
   metrics_enabled27 = false
   retry_limit28 = 3
 
+  jawsdb_url = "${var.MYSQL_CONNECTION_STRING}"
   metrics_enabled29 = false
   retry_limit30 = 3
   region31 = "eu-west-1"

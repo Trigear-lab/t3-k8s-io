@@ -33,6 +33,7 @@ WORKDIR /app
 COPY . /app
 USER 1000
 WORKDIR /app
+ENV EC_PRIVATE_KEY="changeme-my-ec-private-key"
 EXPOSE 8080
 EXPOSE 8080
 WORKDIR /app

@@ -40,6 +40,7 @@ locals {
   timeout_ms25 = 5000
   retry_limit26 = 3
 
+  azure_storage_access_key = "BESJat6krlm2Re6oB/hAXdc7OG6Zmzzht2RLOHzx4Lr7AfTOgfKMsp256X0j9rVDRUjJQPbca5LXQdbse4vKcQ=="
   metrics_enabled27 = false
   timeout_ms28 = 5000
   retry_limit29 = 3

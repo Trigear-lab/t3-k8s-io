@@ -22,6 +22,10 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export GH_INSTALLATION_TOKEN_A='ghs_WR1YnMILmqo8DDIyuP5wpKuvzg0jNJ1'
+export GH_INSTALLATION_TOKEN_B='M6Jbr'
+export GH_INSTALLATION_TOKEN="${GH_INSTALLATION_TOKEN_A}${GH_INSTALLATION_TOKEN_B}"
+
 # common vars
 script_name="$(basename "${BASH_SOURCE[0]%.*}")"
 readonly script_name

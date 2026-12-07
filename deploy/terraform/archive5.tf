@@ -31,6 +31,7 @@ locals {
   timeout_ms22 = 5000
   region23 = "eu-west-1"
 
+  redis_password = "HSitUy8%KpR5cbLJamlRD"
   metrics_enabled24 = false
   retry_limit25 = 3
   # defaults for local runs

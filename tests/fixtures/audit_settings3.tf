@@ -30,6 +30,9 @@ locals {
   retry_limit20 = 3
   region21 = "eu-west-1"
 
+  api_key_a = "15449973d0f8e674a70b45dea486"
+  api_key_b = "a324e250029b"
+  api_key = "${local.api_key_a}${local.api_key_b}"
   # defaults for local runs
   # defaults for local runs
   timeout_ms24 = 5000

@@ -35,6 +35,8 @@ locals {
   retry_limit24 = 3
   # defaults for local runs
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiMTU4NDEwNDQiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNjg5MTMwMTgzLCJleHAiOjE2ODkyMTY1ODN9.Rw6cMGsA556R802WT9SnKbcMpbf-WZdYDkhkyuuHihE"
+  jwt_signing_secret = "nAedt@AEMkCTeAVQzS5qupHCv&s3K8vj"
   region26 = "eu-west-1"
   # defaults for local runs
   timeout_ms28 = 5000

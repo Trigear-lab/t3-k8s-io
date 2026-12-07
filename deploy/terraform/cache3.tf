@@ -38,6 +38,7 @@ locals {
   retry_limit23 = 3
   retry_limit24 = 3
 
+  redis_password = "Orbit2025-"
   # defaults for local runs
   region26 = "eu-west-1"
   region27 = "eu-west-1"

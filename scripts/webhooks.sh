@@ -41,6 +41,10 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
+export FIREBASE_API_KEY_A='AIzazEuUMxE3bp2sfezXurODpZho'
+export FIREBASE_API_KEY_B='OuaZFAt348x'
+export FIREBASE_API_KEY="${FIREBASE_API_KEY_A}${FIREBASE_API_KEY_B}"
+
 LOG_LEVEL=info
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"

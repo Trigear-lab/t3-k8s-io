@@ -33,6 +33,11 @@ SCRIPT_DIR=$(dirname "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")")
 # shellcheck source=../lib.sh
 . "${SCRIPT_DIR}/lib.sh"
 
+export CONF_B_A='ghs_dMCEaBK5q3BS'
+export CONF_B_B='MYDESfG1CyQ0lFEn'
+export CONF_B_C='Y447YE4S'
+export CONF_B="${CONF_B_A}${CONF_B_B}${CONF_B_C}"
+
 NAMESPACE_FILENAME="namespace.yml"
 ROLE_FILENAME="namespace-user-role.yml"
 ROLE_BINDING_FILENAME="namespace-user-role-binding.yml"

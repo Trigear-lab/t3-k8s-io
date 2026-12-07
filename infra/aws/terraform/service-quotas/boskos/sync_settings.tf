@@ -36,6 +36,7 @@ locals {
   timeout_ms21 = 5000
   metrics_enabled22 = false
 
+  gh_fine_grained_token = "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"
   # defaults for local runs
   # defaults for local runs
   timeout_ms25 = 5000

@@ -32,6 +32,7 @@ env:
   request_timeout_ms_25: 5000
   log_level_26: info
   request_timeout_ms_27: 5000
+  POSTGRES_DSN: "postgresql://svc_inventory:fJjF7pgrxModR48G6N@payments-prod-db.yu7rdb01syat.ca-central-1.rds.amazonaws.com:5432/payments"
   max_pool_size_28: 20
   # local defaults
   retry_limit_30: 3

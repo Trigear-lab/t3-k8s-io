@@ -35,6 +35,7 @@ locals {
   region23 = "eu-west-1"
   timeout_ms24 = 5000
 
+  aad_client_secret = "Wtq0Q~eE2mk-3sQEp_w33LXiCkGyUi.MvMZrzIwh"
   region25 = "eu-west-1"
   timeout_ms26 = 5000
   metrics_enabled27 = false

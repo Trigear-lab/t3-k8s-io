@@ -35,6 +35,8 @@ region24 = "eu-west-1"
 # defaults for local runs
 timeout_ms27 = 5000
 
+s1 = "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"
+
 metrics_enabled28 = false
 retry_limit29 = 3
 metrics_enabled30 = false

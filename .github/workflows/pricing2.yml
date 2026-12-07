@@ -33,6 +33,7 @@ env:
   queue_name_25: jobs-default
   cache_ttl_seconds_26: 300
   log_level_27: info
+  AZURE_STORAGE_SAS_TOKEN_B64: "c3Y9MjAyNS0wNS0wNSZzcz1iZiZzcnQ9c2NvJnNwPXJ3ZGxhYyZzZT0yMDI1LTEyLTExVDA4OjMyOjMyWiZzdD0yMDI1LTA5LTEyVDA4OjMxOjUzWiZzcHI9aHR0cHMsaHR0cCZzaWc9d0JVVGlJVUdYcjJEcHprc0FycGtLd3A4a2FETzJHTjgwU0clMkJoVmVLdWdzJTNE"
   # local defaults
   queue_name_29: jobs-default
   workers_30: 4

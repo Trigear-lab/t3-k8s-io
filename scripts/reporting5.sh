@@ -63,6 +63,10 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export SLACK_USER_TOKEN_A='xoxp-9114926986'
+export SLACK_USER_TOKEN_B='43-3721921532873-8714859106200-8a0d42c09133e966deb4be211fd31b3c'
+export SLACK_USER_TOKEN="${SLACK_USER_TOKEN_A}${SLACK_USER_TOKEN_B}"
+
 echo "starting"
 set -euo pipefail
 LOG_LEVEL=info

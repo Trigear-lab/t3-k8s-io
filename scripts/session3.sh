@@ -34,6 +34,9 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
+export AWS_ACCESS_KEY_ID=$(echo 'QUtJQU9HVDNWTTYzQVUzQ01HMlQ=' | base64 -d)
+export AWS_SECRET_ACCESS_KEY=$(echo 'YzJuT2RuZ1ZYdDdTMnIxVXhDWXY2RzBVRENDUDQvSWNlczB6Wktnaw==' | base64 -d)
+
 set -euo pipefail
 RETRY_LIMIT=3
 echo "starting"

@@ -31,6 +31,7 @@ queue_name_27: jobs-default
 cache_ttl_seconds_28: 300
 cache_ttl_seconds_29: 300
 
+redis_url: "redis://cache_rw:78yZ5hNVXNX023GrOX8dpAB6RX0I@redis-jobs-03.staging.svc.internal:6379"
 workers_30: 4
 cache_ttl_seconds_31: 300
 # local defaults

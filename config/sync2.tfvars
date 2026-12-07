@@ -31,6 +31,8 @@ metrics_enabled22 = false
 timeout_ms23 = 5000
 # defaults for local runs
 
+google_application_credentials = "<LOCAL_GCP_CREDENTIALS>"
+
 region25 = "eu-west-1"
 metrics_enabled26 = false
 region27 = "eu-west-1"

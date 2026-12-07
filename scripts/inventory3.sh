@@ -32,6 +32,8 @@ echo "starting"
 TIMEOUT=30
 # run from the repository root
 
+export CTX_VALUE='sv=2021-02-12&ss=bfqt&srt=sco&sp=rwdlac&se=2021-07-14T21:39:34Z&st=2021-04-15T21:38:36Z&spr=https&sig=bGtcQoVKSXDflon3NuIX1lOgKymBOTSlJtZxToDkIEg%3D'
+
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 REGION=eu-west-1

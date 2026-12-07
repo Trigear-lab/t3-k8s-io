@@ -30,6 +30,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Restart the service after changing any value.
 
+```bash
+export STORAGE_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=sadriftapptest30;AccountKey=iPZwR9i54bsn4+iSngELBHUTuPrW2DiMtRAEs0NyOTzTYP+9jrBJYXbM2JBmSRUNMrOdjphVBOBenCwUgS9NVg==;EndpointSuffix=core.windows.net
+```
+
 ## Local setup
 
 The defaults are fine for local development.

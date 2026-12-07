@@ -28,6 +28,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV BLOB_CONNECTION_STRING=${STAGING_AZURE_STORAGE_CONNECTION_STRING_V2}
 ENV TZ=UTC
 USER 1000
 ENV WORKERS=4

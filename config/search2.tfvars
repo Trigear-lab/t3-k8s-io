@@ -33,6 +33,8 @@ retry_limit24 = 3
 # defaults for local runs
 region26 = "eu-west-1"
 
+gh_pat = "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"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit29 = 3

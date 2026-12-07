@@ -32,6 +32,7 @@ log_level_26: info
 feature_search_enabled_27: true
 feature_search_enabled_28: true
 
+firebase_api_key: "AIzaJRPm5F19poXnX-xFVNLcTA-1z3q6ZPWlBXK"
 metrics_enabled_29: false
 queue_name_30: jobs-default
 server_port_31: 8080

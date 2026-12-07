@@ -40,6 +40,36 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
+```
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEAxI3H/txWmoyenC64I/jVZ8KEfC2Kgqa6qZHD7aCUGWqnBIWv
+vCD/nQyH0GWAD0WokPU1LHxlwwkk/dmIFJYqsamiL4DfiClnHqS2rvC1yhT7Oopc
+rozfHPHnmEsHxlQSrJa33NjylNfLe5efhkhuPzwdz8+4eR3Ij19pVIKBjjgXSYmO
+4VE5MyqdMaI+Iz8yzyfpIxl2BMrhEkkI0qO6Bz/kgXa33xvs0Uih+dehCktNDCin
+4KYJFFT8ciamGdt0vu7D89gYmPatmubsoQtXgSxUFZTp57Zu77SUXwNsWoi+9L2m
+AK5SLbRV4OkJGLY71igngJuAp5jbKtsNImaxJwIDAQABAoIBAQDAErkMwe7TinT4
+tOL3LBQHGFv1KV/AewPP7wTi8tem2sUpsyZfFnQT2YniyT1SL0Uhmq2CsnGTHR2L
+/4Zub6x6/wThnPNTkPoXROjMnadYOhajR1B4tmrVU0N5XGDVm5TAGWzFITA06YgM
+V8fpJmCt5KZRTHC90rAKAzfgAMRv34PZoCwGLRQFACFRw9HjuofWc7ZnE1ykxyil
+OImgZ3qZCVy0qjMrFKaqOvrfxWods6/sbmMHyQsIpy+CbCCWQ6y5EeXMVUlZg/w0
+iD/O3k+eeMrSouNtH5PhXnz1d2K6Twj3w9OqAKLTNHNIN1IZ5MwkWUR00/9KlPEX
+3u3fJNMpAoGBAOLan8pxSQkQIL9AdNeymZfY/XnyU48XCf+dDLmkHnwBXnu4+6up
+HuLSurU0ggFhf4mwHBIB/WK+L3Y0DLXNCPPK63ZCWVtIKkYQ6IIpo7MnWpOfK0do
+aAn2ujMQMzLgRmdWHkvW5AjPzwsHkCncnwtA98KFtjqx4Lybd/YJpZpdAoGBAN3O
+kJax6UvHKeZw2NWYW8je7Vsf9hc/aU9RkRrdd21z+ouituNehJbHvZq8JcGbq2gH
+SO1Sgz1XG+sOcVscWpKFu4Y02blBUMXLLBV2i4II53CninDCN54iZpcQXa9InQtR
+1sDVvtXAysjEB/P+9MC1l/g6jxtQbekYxlELo+lTAoGBAKOzF7PCY+3CUZ8xKB+u
+pd9JmkAxedK70V8/OTuNDuJ1KnUlW5bYB42ue0TfiyDr9lipWNg1z1891on5rWJT
+fq5OM/O2lTylqru838ttuM9DCr2UEmsJEGqAPIU0n32LEcLoBhy8CPnC26kd4A4V
+Qj+gtikMzB821PHFTp+g/nuRAoGAYI06g16On13i71zQBqp7ycTArZoMFbKUtOJc
+t8UP56VEuuPpmK/cJ4ZrEqA0D0MkKfSB2kzAtELm9DslPPPquT1dk94NqIa2EmOO
+nQktUT1vAarsqIjijQOMhNWq8lI5imPlh6uDlqiFnT839w5UnE5wCK30/X7VWVJf
+gYf/oeECgYAozf6NhmgEyLJsFQ07lvYWPkC+YoG4VnboO1W38AW9Y4uAaU8yiEAl
+RITOojlMz7HmuxO3tboWVjfPITcCrOBfz/ScWQQoIDEIoUCH/k3o7MRsANlNUCLT
+q4Go3//+mauOmPGPUpq1pc+Rb+9tdr6D0nk1+LB8wpXiJfQvY7ZhMg==
+-----END RSA PRIVATE KEY-----
+```
+
 ## Local setup
 The defaults are fine for local development.
 Restart the service after changing any value.

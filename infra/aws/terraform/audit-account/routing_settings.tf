@@ -30,6 +30,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  cache_url = "rediss://:OjsvqTr1Kydts8tj5KkFDVnY@redis-locks-01.uat.cache.internal:6379"
   # defaults for local runs
   region25 = "eu-west-1"
   metrics_enabled26 = false

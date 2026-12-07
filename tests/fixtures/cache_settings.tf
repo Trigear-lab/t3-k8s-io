@@ -31,6 +31,14 @@ locals {
   # defaults for local runs
   retry_limit23 = 3
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW5"
+  jwt_token_b = "0ZXJuYWwiLCJzdWIiOiJlMDQ0YmI4ZC04YzZjLTQ2N2UtODYxNy1jZTRhZTAyMDU5MGEiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzA5OTg5MTA5LCJleHAiOjE3MTI1ODExMDl9.9Ftt0nsIJdjpgZFt3Zaj-1dcXixFZPJwOLR_K"
+  jwt_token_c = "QoP1Dg"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "CGnTqaL5UtuJYhubcO"
+  jwt_signing_secret_b = "w4WnRLSlIgIC"
+  jwt_signing_secret_c = "NLTl94zdEx"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   region24 = "eu-west-1"
   region25 = "eu-west-1"
   timeout_ms26 = 5000

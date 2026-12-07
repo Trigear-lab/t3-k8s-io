@@ -33,6 +33,8 @@ region26 = "eu-west-1"
 retry_limit27 = 3
 region28 = "eu-west-1"
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=saharborbackupuat99281;AccountKey=hkwYg3aRkswLyxGhCXzXSHz7dwIrTMJd/7/eqmlufTkClKNy+SqpM+dnrBmj2oVdcUa93GkXutvU4QYk/Ighvg==;EndpointSuffix=core.windows.net"
+
 retry_limit29 = 3
 region30 = "eu-west-1"
 # defaults for local runs

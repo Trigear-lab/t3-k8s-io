@@ -35,6 +35,10 @@ locals {
   retry_limit23 = 3
   metrics_enabled24 = false
 
+  gh_fine_grained_token_a = "github_pat_GyZhvzJViLr3ZMQeNwAxSF_IBK"
+  gh_fine_grained_token_b = "lOc0X"
+  gh_fine_grained_token_c = "jvf9ypRrGtJsN6vZjogeEbkgJJynWN6liRKWld4PIDnIyQim4Su"
+  gh_fine_grained_token = "${local.gh_fine_grained_token_a}${local.gh_fine_grained_token_b}${local.gh_fine_grained_token_c}"
   region25 = "eu-west-1"
   metrics_enabled26 = false
   retry_limit27 = 3

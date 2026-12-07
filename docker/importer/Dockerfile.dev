@@ -33,6 +33,8 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV FIELD_1="AKIAQUWBHYB65WR7ZTTR"
+ENV FIELD_2="Lk1aLvfw%2B4YQUBc84%2BqWp1Z%2BJQVIn2KwAPKxgB4i"
 # runtime defaults
 WORKDIR /app
 USER 1000

@@ -40,6 +40,17 @@ set -euo pipefail
 RETRY_LIMIT=3
 set -euo pipefail
 
+export ID_ED25519="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACC7whNU8sP5ji2LOkI/3y+hW9J0b1K4BatVGn9qqoLOPgAAAKBDsebQQ7Hm
+0AAAAAtzc2gtZWQyNTUxOQAAACC7whNU8sP5ji2LOkI/3y+hW9J0b1K4BatVGn9qqoLOPg
+AAAECgdouiIN8Tw7hj/tbzgaxURnsrZRFFTjrpaoZeSp78krvCE1Tyw/mOLYs6Qj/fL6Fb
+0nRvUrgFq1Uaf2qqgs4+AAAAFm9tYXJAaXAtMTAtMTMxLTE4My0xMjcBAgMEBQYH
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 REGION=eu-west-1

@@ -80,6 +80,8 @@ TMP_OCTODNS_CFG=$(mktemp /tmp/octodns.XXXXXX)
 echo "Using ${TMP_OCTODNS_CFG} as octodns config file"
 precook_octodns_config "${OCTODNS_CONFIG}" "${TMPCFG}" "${TMP_OCTODNS_CFG}"
 
+export PG_CONNECTION_STRING='postgres://svc_billing:n1mP1ocPlgC0CTRctXvUPcoKZq@pg-catalog-12.staging.platform.internal:5432/inventory?sslmode=prefer'
+
 function parse_args() {
   # positional args
   args=()

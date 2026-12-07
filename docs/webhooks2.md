@@ -34,6 +34,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export AZURE_SAS=sv%3D2021-08-06%26ss%3Db%26srt%3Dco%26sp%3Drw%26se%3D2022-06-10T16%253A46%253A46Z%26st%3D2022-06-03T16%253A46%253A35Z%26spr%3Dhttps%26sig%3DAyrXK4bs61x3Db2fUf8VqCUOMb17fIpy5tumlUCfcuY%253D
+```
+
 The defaults are fine for local development.
 Restart the service after changing any value.
 

@@ -85,6 +85,8 @@ function ensure_gcs_bucket_logging() {
     fi
 }
 
+export RAW='AtNQlqOgcxqhQ3hKjsXTcqfeMCGX2DCIRGF6cApYwor6fy'
+
 # Ensure the bucket exists and is NOT world-accessible
 # $1: The GCP project
 # $2: The bucket (e.g. gs://bucket-name)

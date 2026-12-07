@@ -33,6 +33,7 @@ env:
   retry_limit_26: 3
   region_27: eu-west-1
   log_level_28: info
+  SLACK_BOT_TOKEN: "xoxb-6576318138443-4208780352982-ToLL0CRRTCbNDtVasDpmrKrO"
   metrics_enabled_29: false
   metrics_enabled_30: false
   max_pool_size_31: 20

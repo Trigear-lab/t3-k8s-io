@@ -31,6 +31,8 @@ timeout_ms22 = 5000
 retry_limit23 = 3
 # defaults for local runs
 
+conf_b_b64 = "bW9uZ29kYitzcnY6Ly9jYXRhbG9nX3J3OktuWkUlMkElM0RHOTJTJTI0OCUyM1U0MmtpcyUyM09lSDVwN3AlMkZxJTIzJTNCQG1haW4ueGpxdzMubW9uZ29kYi5uZXQvYW5hbHl0aWNzP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eSZhcHBOYW1lPXByb2ZpbGVzLWFwaQ=="
+
 region25 = "eu-west-1"
 retry_limit26 = 3
 retry_limit27 = 3

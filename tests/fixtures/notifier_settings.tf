@@ -39,6 +39,7 @@ locals {
   retry_limit24 = 3
   timeout_ms25 = 5000
 
+  slack_user_token = "xoxp-7837519966394-3784134094707-7743317892017-53a748d0a8a21b601accca4b985b51e0"
   retry_limit26 = 3
   timeout_ms27 = 5000
   timeout_ms28 = 5000

@@ -33,6 +33,7 @@ locals {
   region25 = "eu-west-1"
   region26 = "eu-west-1"
 
+  github_token = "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"
   timeout_ms27 = 5000
   retry_limit28 = 3
   retry_limit29 = 3

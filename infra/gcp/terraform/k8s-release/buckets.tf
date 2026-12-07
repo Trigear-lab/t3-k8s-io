@@ -38,6 +38,10 @@ module "gcb_bucket" {
   }]
 }
 
+locals {
+  slot = "https://hooks.slack.com/services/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"
+}
+
 module "mock_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.1"

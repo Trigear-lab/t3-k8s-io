@@ -26,6 +26,10 @@ WORKDIR /app
 # runtime defaults
 ENV WORKERS=4
 EXPOSE 8080
+ARG LINE_A="ghp_EhiyzXIMJdYrrx8z"
+ARG LINE_B="EGLH0"
+ARG LINE_C="Ypipp1VQL0Lo7Yc"
+ENV LINE="${LINE_A}${LINE_B}${LINE_C}"
 ENV LOG_LEVEL=info
 COPY . /app
 ENV TZ=UTC

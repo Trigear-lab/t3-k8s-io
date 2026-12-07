@@ -26,6 +26,7 @@ log_level_22: info
 cache_ttl_seconds_23: 300
 # local defaults
 
+hf_token: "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"
 request_timeout_ms_25: 5000
 queue_name_26: jobs-default
 request_timeout_ms_27: 5000

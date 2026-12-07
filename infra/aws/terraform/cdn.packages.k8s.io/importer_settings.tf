@@ -30,6 +30,7 @@ locals {
   region22 = "eu-west-1"
   metrics_enabled23 = false
 
+  integrity = "85b2eee348c3df83ef307b8be45e8abb18cc4536cd24c4b8c67a28d54a0df7f1"
   retry_limit24 = 3
   timeout_ms25 = 5000
   timeout_ms26 = 5000

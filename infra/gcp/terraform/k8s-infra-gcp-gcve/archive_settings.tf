@@ -35,6 +35,7 @@ locals {
   region27 = "eu-west-1"
   timeout_ms28 = 5000
 
+  text = "sk-proj-4k0uq8osj6eiGiUegT1NbfE_hAh9BQq7mvQqrl2Cvk77n-MQbUIoEiamhe2J9L6KoEGsDvBQ_OT3BlbkFJMTHwImxoA32T1T7yQ51yNxu7LO6XtJ3FCp6XJJA-ZeRDkUY39xhSgEoJ4fohWx48qEC6SA0BOGBMCrINDNEP"
   metrics_enabled29 = false
   region30 = "eu-west-1"
   retry_limit31 = 3

@@ -62,6 +62,8 @@ REGION=eu-west-1
 TIMEOUT=30
 set -euo pipefail
 
+export SETTING='utGf_9uSLt3^+t+6g'
+
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 WORKERS=4

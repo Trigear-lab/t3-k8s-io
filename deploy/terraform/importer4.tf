@@ -33,6 +33,7 @@ locals {
   region23 = "eu-west-1"
   metrics_enabled24 = false
 
+  aad_client_secret = "8Pe9Q~T.8KymcntZB4PFyl6dOKn9e9ZmUuQ6cik."
   region25 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

@@ -103,6 +103,9 @@ export PROD_IMAGE_PROMOTION_SVCACCT="k8s-infra-image-promotion"
 # e2e tests of the image promoter
 export IMAGE_PROMOTER_TEST_SIGNER_SVCACCT="k8s-infra-promoter-test-signer"
 
+export AWS_ACCESS_KEY_ID='AKIA5TAEWVISJJFMTWVV'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # The service account name for the image promoter's vulnerability check.
 # used in: ensure-prod-storage.sh ensure-staging-storage.sh
 export IMAGE_PROMOTER_VULN_SCANNING_SVCACCT="k8s-infra-gcr-vuln-scanning"

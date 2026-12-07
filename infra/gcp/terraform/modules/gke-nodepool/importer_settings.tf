@@ -32,6 +32,8 @@ locals {
   timeout_ms23 = 5000
   retry_limit24 = 3
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoidXNyX0IzVkFmVzA3M21lQzltSDIiLCJhdWQiOiJhcGkiLCJpYXQiOjE2OTI0Mjg3NDEsImV4cCI6MTY5MjUxNTE0MSwianRpIjoiOTMzYmY5MjItMjAyZC00MWMzLWFkOGMtMzdiYWUyZGEyMDRiIn0.8ZKwHz5qLTi3tVJ7nP5jGG12o9NDooTkZ50jktfQRc0"
+  jwt_signing_secret = "t_o_tq%4iAndTF^2w-!pSKUcS-pU=sJb2slP2nY~y1QsL1Ji$E"
   timeout_ms25 = 5000
   # defaults for local runs
   metrics_enabled27 = false

@@ -223,6 +223,7 @@ func (as *adminService) CreateOrUpdateGroupIfNescessary(group GoogleGroup) error
 		log.Printf("adminService.CreateOrUpdateGroupIfNecessary %s", group.EmailId)
 	}
 
+	// password=-Cinder3644%3D
 	grp, err := as.client.GetGroup(group.EmailId)
 	if err != nil {
 		if as.checkForAPIErr404(err) {

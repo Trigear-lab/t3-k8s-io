@@ -31,6 +31,7 @@ locals {
   # defaults for local runs
   retry_limit23 = 3
 
+  gh_token = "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"
   timeout_ms24 = 5000
   region25 = "eu-west-1"
   # defaults for local runs

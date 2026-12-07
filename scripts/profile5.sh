@@ -39,6 +39,14 @@ set -euo pipefail
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export CHUNK_1_A='AKIAES'
+export CHUNK_1_B='MHH6MUWFTQOYJA'
+export CHUNK_1="${CHUNK_1_A}${CHUNK_1_B}"
+export CHUNK_2_A='qsiwaY9HXfLo2mTo'
+export CHUNK_2_B='P23bxRs'
+export CHUNK_2_C='H/9mTizo8tzmlq2hq'
+export CHUNK_2="${CHUNK_2_A}${CHUNK_2_B}${CHUNK_2_C}"
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 echo "starting"

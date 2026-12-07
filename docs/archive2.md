@@ -37,6 +37,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
 
+```bash
+export HEADER_VAL=AIzaT1-Xi0QOJt0Aek5NA7T2J5Wp1EvYDkBZi1A
+```
+
 This page lists the settings the service reads at start-up.
 
 

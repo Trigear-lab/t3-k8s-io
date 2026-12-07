@@ -39,6 +39,7 @@ locals {
   retry_limit28 = 3
   metrics_enabled29 = false
 
+  maps_api_key = "AIzabaSwJwFjaY3vHlynIeULLdXYcRPtZIyGEeg"
   timeout_ms30 = 5000
   # defaults for local runs
   timeout_ms32 = 5000

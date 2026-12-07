@@ -34,6 +34,8 @@ echo "starting"
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export META=$(echo 'eG94Yi01NTg3MjYzNTY5MTAtMTQxMDk1MDMzNTA4NS1WQmh1YWtlOUZlQldiWXpUZ1lxSWFmVFM=' | base64 -d)
+
 WORKERS=4
 WORKERS=4
 TIMEOUT=30

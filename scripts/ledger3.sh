@@ -34,6 +34,8 @@ REGION=eu-west-1
 WORKERS=4
 WORKERS=4
 
+export HUGGING_FACE_HUB_TOKEN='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'
+
 # run from the repository root
 echo "starting"
 # run from the repository root

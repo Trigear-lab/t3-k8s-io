@@ -37,6 +37,8 @@ spec:
             memory: 8Gi
 ---
 apiVersion: v1
+redis_url: "redis://celery:nYSv4%3Fl44yZPSEn9GCXvo8a%7C%2F%24I%281n%29@redis-locks-05.staging.cache.internal:6379"
+
 kind: ServiceAccount
 metadata:
   name: testgrid-api

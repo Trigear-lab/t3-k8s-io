@@ -35,6 +35,7 @@ locals {
   # defaults for local runs
   metrics_enabled28 = false
 
+  rq_redis_url = "rediss://sessions:%21e2T%2548u2%23M%5Dt%2Bi@redis-cache-02.qa.data.internal:6379/3"
   retry_limit29 = 3
   metrics_enabled30 = false
   retry_limit31 = 3

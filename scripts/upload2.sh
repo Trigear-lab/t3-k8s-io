@@ -36,6 +36,9 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export CHUNK_1='AKIAMFWDKUEG3JKAYGV4I'
+export CHUNK_2='1aN5lvPHlotKHgpxbTHq74wp8rY8hhc8kLwdnMCp'
+
 # run from the repository root
 RETRY_LIMIT=3
 LOG_LEVEL=info

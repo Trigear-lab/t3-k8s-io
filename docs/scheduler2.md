@@ -44,6 +44,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export SERVICE_TOKEN=9NO0IE5pFIP0amg2EAoJIiSEqRANZMQGxttg
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 

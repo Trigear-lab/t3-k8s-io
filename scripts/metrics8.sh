@@ -38,6 +38,8 @@ echo "starting"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export X='NtrppYiz7KV2jNHXPi9F4w44UxP35NISC5NbJCuW3v'
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 set -euo pipefail

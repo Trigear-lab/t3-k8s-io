@@ -34,6 +34,7 @@ locals {
   metrics_enabled26 = false
   retry_limit27 = 3
 
+  root_password = "RiverDelta2018&"
   timeout_ms28 = 5000
   # defaults for local runs
   retry_limit30 = 3

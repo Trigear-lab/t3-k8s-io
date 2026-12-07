@@ -30,6 +30,7 @@ request_timeout_ms_24: 5000
 queue_name_26: jobs-default
 max_pool_size_27: 20
 
+google_api_key: "AIza_Iy5S0VJ9beZwJs1p2E02TvQOs74J6KeUYC"
 feature_search_enabled_28: true
 log_level_29: info
 retry_limit_30: 3

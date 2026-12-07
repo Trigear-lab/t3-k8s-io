@@ -34,6 +34,7 @@ locals {
   metrics_enabled25 = false
   retry_limit26 = 3
 
+  firebase_api_key_b64 = "QUl6YUl4cFNvdTk3SXA0c1VEWHp2aHM4VlVEQjVxWmtPVjJiamxl"
   metrics_enabled27 = false
   retry_limit28 = 3
   timeout_ms29 = 5000

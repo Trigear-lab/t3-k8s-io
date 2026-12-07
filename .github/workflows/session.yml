@@ -34,6 +34,7 @@ env:
   log_level_27: info
   # local defaults
   # local defaults
+  SLACK_USER_TOKEN: "xoxp-1104866893-2724550337460-66577456919-873ad889a5c5022c8f212fb4a8b2e6e4"
   # local defaults
   metrics_enabled_31: false
   log_level_32: info

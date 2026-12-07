@@ -59,6 +59,7 @@ env:
   workers_25: 4
   log_level_26: info
   max_pool_size_27: 20
+  S2: "AIza58DABXGdyQTbxMRWG-SUQqvqqHncZaoUS_v"
   request_timeout_ms_28: 5000
   log_level_29: info
   cache_ttl_seconds_30: 300

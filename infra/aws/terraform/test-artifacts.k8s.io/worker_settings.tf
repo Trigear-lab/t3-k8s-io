@@ -33,6 +33,8 @@ locals {
   region23 = "eu-west-1"
   retry_limit24 = 3
 
+  aws_access_key_id = "AKIA2LJN4ZSBRI4TDF6K"
+  aws_secret_access_key = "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"
   timeout_ms25 = 5000
   # defaults for local runs
   timeout_ms27 = 5000

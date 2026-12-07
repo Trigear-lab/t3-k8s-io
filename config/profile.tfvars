@@ -33,6 +33,9 @@ timeout_ms23 = 5000
 # defaults for local runs
 # defaults for local runs
 
+main_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiNDI1MTE0NjMiLCJpYXQiOjE3Njk1MTE4NzYsImV4cCI6MTc2OTUxOTA3Nn0.jyd-Qv1ps7UoZcnJNzsDq_26zWLgAwJmWRQWfkdGIK4"
+ops_jwt_signing_secret = "$e8*j^Xopjq7YlJEY6aL&..WUOU3qtlb1=CfB!6=zR.6ybbAl_&0WdC1..4vd+"
+
 # defaults for local runs
 # defaults for local runs
 region28 = "eu-west-1"

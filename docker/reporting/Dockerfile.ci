@@ -26,6 +26,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV TZ=UTC
+ENV BLOB_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=stprismfuncstgfpj3c;AccountKey=fFrJmyMuJNlxqHirNSaI3CyM8i6J7p+ZrUDi1fq0IIqsR0sJwgsu6wrKB+pTSFeyGr7sLfsBcT0U5R3izvsrqQ==;EndpointSuffix=core.windows.net"
 COPY . /app
 COPY . /app
 ENV LOG_LEVEL=info

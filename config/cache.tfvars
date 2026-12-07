@@ -33,6 +33,8 @@ region23 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+azure_web_jobs_storage = "$${STORAGE_CONNECTION_STRING_PRIMARY}"
+
 timeout_ms27 = 5000
 # defaults for local runs
 timeout_ms29 = 5000

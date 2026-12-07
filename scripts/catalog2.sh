@@ -28,6 +28,9 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export AWS_ACCESS_KEY_ID='AKIA7NLKKH6W4DSFI3PP'
+export AWS_SECRET_ACCESS_KEY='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'
+
 set -euo pipefail
 set -euo pipefail
 RETRY_LIMIT=3

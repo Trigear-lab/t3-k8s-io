@@ -31,6 +31,7 @@ env:
   server_port_25: 8080
   workers_26: 4
   region_27: eu-west-1
+  RAW: "mongodb+srv://api_user:8%26WajWje%24%3Dfu%24r3uAiFiUZW%25%7C@main.gjdf7.mongodb.net/events?retryWrites=true&w=majority&appName=app_production-api"
   feature_search_enabled_28: true
   workers_29: 4
   workers_30: 4

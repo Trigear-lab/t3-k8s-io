@@ -43,6 +43,7 @@ locals {
   retry_limit28 = 3
   metrics_enabled29 = false
 
+  azure_client_secret = "dFP9Q~n6bJXu5w1KJ01efbVNXjFul9W3xz0.8SLB"
   timeout_ms30 = 5000
   retry_limit31 = 3
   retry_limit32 = 3

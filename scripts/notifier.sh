@@ -34,6 +34,8 @@ echo "starting"
 # run from the repository root
 WORKERS=4
 
+export SLACK_BOT_TOKEN='xoxb-186521580489-9694252453-kj7SfkKdhnPwT0OJAmjfmihn'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

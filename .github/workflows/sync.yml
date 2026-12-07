@@ -30,6 +30,7 @@ env:
   cache_ttl_seconds_24: 300
   metrics_enabled_25: false
   log_level_26: info
+  HUGGINGFACE_TOKEN: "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"
   region_27: eu-west-1
   retry_limit_28: 3
   queue_name_29: jobs-default

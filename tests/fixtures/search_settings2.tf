@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   timeout_ms25 = 5000
 
+  app_secret_b64 = "OGM2NzdjN2I1NjNhOWRjZWYzMGE0ZjNkYmFiMTg5MGUwZmFlOWQ2NGQ3YzJiNjEwYTcxMWEwYjFlYmJkZjE4OQ=="
   retry_limit26 = 3
   region27 = "eu-west-1"
   # defaults for local runs

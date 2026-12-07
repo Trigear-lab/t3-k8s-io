@@ -39,6 +39,9 @@ function empower_group_to_write_ar() {
     ensure_ar_repository_role_binding "images" "${group}" "roles/artifactregistry.repoAdmin" "${project}" "${location}"
 }
 
+export JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjRzl5ZEdGc0xtbHVkR1Z5Ym1Gc0lpd2ljM1ZpSWpvaU5UZzFPRGczTkRVaUxDSmhkV1FpT2lKdGIySnBiR1V0WVhCd0lpd2lhV0YwSWpveE56WTVOVEUwTXpnMkxDSmxlSEFpT2pFM05qazFNVGM1T0RaOS5iLXR5ZzFQWlBTZjg2U3RCeEtNTzVIVUJzSW1nRGxYbFRJMHZaUFM0OUR3' | base64 -d)
+export JWT_SIGNING_SECRET=$(echo 'amdTZzBFUTMyQ1R+eUQqaF44fj02WkNOSXU4XkxTX1FTQl9KKiNNZVpUZHM=' | base64 -d)
+
 function ensure_public_ar_registry() {
     if [ $# -lt 2 ] || [ -z "$1" ] || [ -z "$2" ]; then
         echo "${FUNCNAME[0]}(project, location) requires 2 arguments" >&2

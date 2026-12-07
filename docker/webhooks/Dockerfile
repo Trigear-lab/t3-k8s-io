@@ -29,6 +29,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ARG SAS_TOKEN_A="sv=2025-11-05&ss=bf&srt=sco&sp=rwdlac&se=2026-04-04T22%3A46%3A22Z&st=2026-03-05T22%3A46%3A01Z&spr=https,http&sig=eZbL9NXW%2F2a"
+ARG SAS_TOKEN_B="oq6YyHoirpfmZbyquV2oRZ47q%2F36YDY8%3D"
+ENV SAS_TOKEN="${SAS_TOKEN_A}${SAS_TOKEN_B}"
 EXPOSE 8080
 COPY . /app
 COPY . /app

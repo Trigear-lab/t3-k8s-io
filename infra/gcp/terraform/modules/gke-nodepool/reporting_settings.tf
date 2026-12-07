@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   region25 = "eu-west-1"
 
+  label = "xoxb-3044271452347-12181793547-2kU1i8kX2EVXOsVu74DQKnhD"
   retry_limit26 = 3
   metrics_enabled27 = false
   retry_limit28 = 3

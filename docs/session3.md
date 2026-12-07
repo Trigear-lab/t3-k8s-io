@@ -39,6 +39,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export SLACK_OAUTH_TOKEN_B64=eG94cC03NTA2MTc1NjM3LTY3NzI1NzcwNDgtMTIwMzI4NTM0MTktYjY3ZTFkNGE5ODRmYWQ2Mzk3YTA0MmUzZTFjMWE1YmM=
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

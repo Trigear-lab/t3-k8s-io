@@ -34,6 +34,8 @@ TIMEOUT=30
 echo "starting"
 RETRY_LIMIT=3
 
+export MONGODB_URL='mongodb+srv://payments_svc:1w%23%241Y9~XXPRLqD@cluster1.qtqs2.mongodb.net/?retryWrites=true&w=majority&appName=billing-api'
+
 WORKERS=4
 echo "starting"
 cd "$(dirname "$0")/.."

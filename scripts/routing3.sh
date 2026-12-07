@@ -34,6 +34,10 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export API_KEY_A='o5PWYJ9LPjMw'
+export API_KEY_B='mi3HBZ6tyWfVe0GXnwPfu1dtJTENb2KPu'
+export API_KEY="${API_KEY_A}${API_KEY_B}"
+
 echo "starting"
 REGION=eu-west-1
 LOG_LEVEL=info

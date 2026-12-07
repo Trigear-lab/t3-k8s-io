@@ -34,6 +34,8 @@ locals {
   retry_limit25 = 3
   metrics_enabled26 = false
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiJmNDhmOGM4Yy1lMDUyLTRkOWQtODA2My1lZGExZDg2Y2YxZjAiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE3MDgzOTI1MTEsImV4cCI6MTcwODM5OTcxMSwianRpIjoiMTYyOTdmZDEtYzI1ZS00ODE0LWFmN2YtNjNiZjUwNjFjYzgzIiwic2NvcGUiOiJ3cml0ZSBvcmRlcnM6d3JpdGUgcHJvZmlsZSJ9.enI9SILWQ84XDxGN-2cNIy2uytCEZBti9nKApxKBYq4"
+  jwt_signing_secret = "o2PRl7MmG4y%2AXdYepqXHejP.%21%3Da%5Edq13%2Bq_cgJ"
   retry_limit27 = 3
   region28 = "eu-west-1"
   timeout_ms29 = 5000

@@ -37,6 +37,10 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```bash
+export OPENAI_KEY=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
+```
+
 ## Local setup
 ## Local setup
 ## Local setup

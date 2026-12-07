@@ -28,6 +28,7 @@ workers_23: 4
 request_timeout_ms_24: 5000
 region_25: eu-west-1
 
+mongo_url: "mongodb%2Bsrv%3A%2F%2Fapp_rw%3A.%252FJG%253B6%252Binp2wVKa6M0s1~%252CyQ%252Ar6V%40main.88f2d.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DMain"
 region_26: eu-west-1
 feature_search_enabled_27: true
 feature_search_enabled_28: true

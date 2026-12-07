@@ -30,6 +30,7 @@ max_pool_size_25: 20
 # local defaults
 request_timeout_ms_27: 5000
 
+root_password: "Kestrel47+"
 cache_ttl_seconds_28: 300
 queue_name_29: jobs-default
 request_timeout_ms_30: 5000

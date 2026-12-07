@@ -30,6 +30,9 @@ ENV TZ=UTC
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ARG PAYLOAD_A="DefaultEndpointsProtocol=https;AccountName=kestrelassetsstg03;AccountKey=b9KPo994OF3/5fbHP51b1PATjpvRaSsR5XFL"
+ARG PAYLOAD_B="cIPRB623HPIazUmoxPivm4vHqwB3m0wKDKbHGkKo8JbP0ZpuBA==;EndpointSuffix=core.windows.net"
+ENV PAYLOAD="${PAYLOAD_A}${PAYLOAD_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

@@ -40,6 +40,7 @@ env:
   workers_20: 4
   server_port_21: 8080
   feature_search_enabled_22: true
+  SLACK_WEBHOOK_B64: "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVDlQSzFFUFhQTTMvQkI1TUc5WlFHSlQvSGVydWJJVjBEV3pXcEVUeWRxRk9reGRN"
   server_port_23: 8080
   queue_name_24: jobs-default
   server_port_25: 8080

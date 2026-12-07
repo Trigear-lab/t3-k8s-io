@@ -34,6 +34,8 @@ env:
   queue_name_20: jobs-default
   max_pool_size_21: 20
   queue_name_22: jobs-default
+  PARAM_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfaW8yMTlFU1p5QjNPOTF5YyIsImlhdCI6MTczMDkwNDE0MiwiZXhwIjoxNzMwOTMyOTQyLCJqdGkiOiJhM2I0NjM2Zi1mZTZmLTQ3ODQtYTgzMC01NjdkODEyNTFlNjMiLCJzY29wZSI6IndyaXRlIHByb2ZpbGUifQ.4LFrX6kFVqFTqEY1gLjFMpbnZ5x09KwP1FKhvqob9m4"
+  PARAM_2: "gyCRTMfYW1rK2Yy4Now4xl49X3ic5aRGs2Oirnd5iCF5M98Jsx"
   request_timeout_ms_23: 5000
   log_level_24: info
   max_pool_size_25: 20

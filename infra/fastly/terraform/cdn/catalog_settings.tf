@@ -30,6 +30,7 @@ locals {
   # defaults for local runs
   metrics_enabled22 = false
 
+  webhook_secret = "3gK592Agjq5_nn9N6w1smzh6fU8N7wq1e7DpZOYRVZ0"
   metrics_enabled23 = false
   retry_limit24 = 3
   region25 = "eu-west-1"

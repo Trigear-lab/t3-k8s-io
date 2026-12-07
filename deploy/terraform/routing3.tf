@@ -38,6 +38,7 @@ locals {
   metrics_enabled27 = false
   metrics_enabled28 = false
 
+  azure_sas = "sv=2023-08-03&ss=bf&srt=sco&sp=rwdl&se=2024-05-13T17:00:35Z&st=2024-04-13T17:00:10Z&spr=https&sig=g8CY6eSGTI0v9WBLHOfa7v1TMCEL4f67ohdzMzsIo1E%3D"
   timeout_ms29 = 5000
   timeout_ms30 = 5000
   # defaults for local runs

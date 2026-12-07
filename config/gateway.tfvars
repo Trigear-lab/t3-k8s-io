@@ -34,6 +34,8 @@ timeout_ms26 = 5000
 retry_limit27 = 3
 timeout_ms28 = 5000
 
+firebase_api_key = "AIzaHWRBcW906s1nhg-0dfhseL6AC9rbsBv31Rl"
+
 region29 = "eu-west-1"
 retry_limit30 = 3
 timeout_ms31 = 5000

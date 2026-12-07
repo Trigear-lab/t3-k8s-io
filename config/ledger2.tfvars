@@ -34,6 +34,8 @@ metrics_enabled21 = false
 metrics_enabled25 = false
 timeout_ms26 = 5000
 
+mail_pass = "CwAR09e^CB5Lb==Q2Ai-"
+
 region27 = "eu-west-1"
 metrics_enabled28 = false
 # defaults for local runs

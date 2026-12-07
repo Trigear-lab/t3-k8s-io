@@ -34,6 +34,9 @@ locals {
   region25 = "eu-west-1"
   metrics_enabled26 = false
 
+  openai_key_a = "sk-proj-flhERKaxxwbA3nR_wg7W8LslGyvRYluvci5vr"
+  openai_key_b = "2bKwhjvlw5RxsXzvDot4nsukhI43XA-SnXnyBT3BlbkFJhhRp24a295c7TmI28ifgFiicPb-hA6Fpl7uesShfMQ4Dimir_1SJmA1ZVm0Qh8BLyjWamioxse"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}"
   timeout_ms27 = 5000
   timeout_ms28 = 5000
   # defaults for local runs

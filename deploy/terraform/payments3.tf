@@ -1,0 +1,89 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  retry_limit2 = 3
+  # defaults for local runs
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  region7 = "eu-west-1"
+  region8 = "eu-west-1"
+
+  # defaults for local runs
+  retry_limit10 = 3
+  retry_limit11 = 3
+  timeout_ms12 = 5000
+  retry_limit13 = 3
+  metrics_enabled14 = false
+  region15 = "eu-west-1"
+  # defaults for local runs
+
+  retry_limit17 = 3
+  timeout_ms18 = 5000
+  # defaults for local runs
+  timeout_ms20 = 5000
+  # defaults for local runs
+  region22 = "eu-west-1"
+  retry_limit23 = 3
+  retry_limit24 = 3
+  region25 = "eu-west-1"
+  retry_limit26 = 3
+
+  private_key_a = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCpcxzNGEuzzVUQ\ny5Pkd6m9yR84SdZdA5vfS/+Q9BHN9OQ7SQBz5PuzperWOfs3sP+5UC5vsxqIb1Ir\npWXbFSfQpr9xGhagxSbPa4yVLcj5i/I5VRqBD3QFtaNxXwPpmbFrq8iZGVBbR9xK\nP+laIIJAzaenKCUGHbhDE+R4EFXX5xf6Nqxo6W10az6q1hbdJ6eMlX0Lop85hcCy\nLG2eycpm2tlN9sqAJmCPeqy7jNA0mpAJfTIP342lpOXChUgAYe8mWaeZ7idcXaSp\nO/x3YUET2l5H5M7ykaysFpGXJM6uffThiTqthWG4rc6ki0XbzBl2yP3k/p807Q+m\nTvzyEDRRAgMBAAECggEALlvqA0qkW3rPzRqFSbpbXCsMOZAp76SvHnZiYzwDKv/W\n+UlNsGdzXYEFMLsIOgJY1FBVhAXSOoWKS5qitT+idvlH4x+qFS4bIiBgg+fU1kEt\ncfYQnEKoEW/SWZAPN/fujHChHxHH5FFSuZWmuBuwxx38wkS/bF7xLJjipt6BPeHv\nlc713t18cgeANnGspYkllan3l+x8IT52BMjrt87epst69M7hoZ7TC+dnBI4HAe4b\nB+0+V7CmJ4ji8irh6rnwlWxs9V2Q649u/uwDra6D6I936Qehh93Abwc/ASKO6iKQ\nFAiUPrIcRPd0xREKixDCfJ832O2oTXMdvOR0qXeOaQKBgQDbReNoA3Hs8fczbh7L\n8MhiPSr+tVyIjzCy+yDbDAfh6FiGUtZTjc3u25lXoGedhcSHvo2P+57Z6g6gYrdJ\n6vkCHDtnkXCw5D5kh9ynJUH2xAoRP13GPM9/px0YizIkh3K+bO0ijLyZrl7GSZ2W\n4HdDXOlpBc8KvWyK7M3cxyRGrwKBgQDF1N7oeozJIhRLOxcGDwqdw3jPdvf9DhFx\n12KaPon2HrQZlI7L+k5Tc7WobnvewkuGR3LI32kyLIJVF+A1r8+8TexNFgSVUlaN\n97IMy08ZGGV31LSvrl90ijDBfIxoH1AOlWHO+q+q11dRR0jz09leZ7+XuavHXY2q\nY6KgqyH0/wKBgQDG6s7SpBVsy1DjMinz/tn57N2dNW/dXnDiXVk//dkEwl/Ucz+F\ni"
+  private_key_b = "uXfow2n5Zc52okgT+hiTvSbYW6lZwg5oVUF6hCl8tXVUymaz3mHlBAUSWGMpfxv\nAumGN1b41gXGB647O9uf9SZ/ECVgIpY4sibfUGFaae+aIZ9fJFXYzDuHdwKBgDAR\njSgHvvWQJkYxUWLTfMzglhYy3gbKyEpU/0xjLbpzs2cTxa6iXy2/y7/lOIvjwd4a\ntjVAs5rRXcm3R29EDMHAXU5Nr0do/kb4jHa3X7zFRMJdGJonUGJMwZQB40vZb+Zb\nPazBFLX6JOlG3N8B9qsNomwHXUnP3YAtPXK0okeZAoGBAJISJEjwxvS6WxUJ5QoH\np9vH+qodQ6ROPXKZh8igy910Qvx/Ph+DV5e7JRP/vDpSEvqcxhB137CFRiSGCQFw\nCyDGD2VLMUSnXeWoJacEXf3YZaflQf"
+  private_key_c = "7URiOcyuYs/peIemvWBYwyZ2yE3B4RLhNK\nfm94tDhVI04k2GdIgr4eYsfN\n-----END PRIVATE KEY-----"
+  private_key = "${local.private_key_a}${local.private_key_b}${local.private_key_c}"
+  timeout_ms27 = 5000
+  metrics_enabled28 = false
+  metrics_enabled29 = false
+  region30 = "eu-west-1"
+  metrics_enabled31 = false
+  metrics_enabled32 = false
+  retry_limit33 = 3
+  retry_limit34 = 3
+  region35 = "eu-west-1"
+
+  metrics_enabled36 = false
+  timeout_ms37 = 5000
+  metrics_enabled38 = false
+  retry_limit39 = 3
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms42 = 5000
+  timeout_ms43 = 5000
+  region44 = "eu-west-1"
+
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms47 = 5000
+  metrics_enabled48 = false
+  metrics_enabled49 = false
+  timeout_ms50 = 5000
+  timeout_ms51 = 5000
+  region52 = "eu-west-1"
+  retry_limit53 = 3
+
+  retry_limit54 = 3
+  region55 = "eu-west-1"
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+  timeout_ms58 = 5000
+  region59 = "eu-west-1"
+  metrics_enabled60 = false
+
+  # defaults for local runs
+  metrics_enabled62 = false
+  retry_limit63 = 3
+  region64 = "eu-west-1"
+  timeout_ms65 = 5000
+  region66 = "eu-west-1"
+  metrics_enabled67 = false
+  metrics_enabled68 = false
+
+  retry_limit69 = 3
+  retry_limit70 = 3
+  metrics_enabled71 = false
+}

@@ -33,6 +33,7 @@ locals {
   region23 = "eu-west-1"
   # defaults for local runs
 
+  claude_api_key = "sk-ant-api03-5Ei0Lw-3166Lgam7GhgzmORYo8scZf30br9-IlL3NCIDjvUz554PH1oBkXwAFM5zlHRpde6gieXzjYzu8NdxDcfNW-K62AA"
   timeout_ms25 = 5000
   # defaults for local runs
   # defaults for local runs

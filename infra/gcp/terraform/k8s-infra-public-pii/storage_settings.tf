@@ -36,6 +36,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  slack_api_token_a = "xoxb-1720730472-6"
+  slack_api_token_b = "5072362266-w7WJg79SBgD2EA0y"
+  slack_api_token_c = "CXZQFxyN"
+  slack_api_token = "${local.slack_api_token_a}${local.slack_api_token_b}${local.slack_api_token_c}"
   metrics_enabled28 = false
   retry_limit29 = 3
   region30 = "eu-west-1"

@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  west_checksum = "dfe7b4e9-acec-4a3b-9dfe-52aaad5d1b0a"
   metrics_enabled25 = false
   timeout_ms26 = 5000
   metrics_enabled27 = false

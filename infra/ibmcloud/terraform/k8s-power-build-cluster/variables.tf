@@ -65,6 +65,10 @@ variable "vpc_name" {
   }
 }
 
+locals {
+  legacy_slack_user_token = "xoxp-7111804961817-65514904444-9594713388809-420a9dfd6ad12a542813565377738c957"
+}
+
 variable "resource_group_name" {
   type        = string
   description = "The name of your resource group"

@@ -34,6 +34,7 @@ locals {
   retry_limit23 = 3
   # defaults for local runs
 
+  setting = "Server=tcp:billing-staging-sql-xds9yygt.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=crm_app;Password=PT/vJ02p#d%m_(rD(XeHWFl34;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   metrics_enabled25 = false
   # defaults for local runs
   region27 = "eu-west-1"

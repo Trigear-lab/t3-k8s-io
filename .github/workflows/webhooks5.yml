@@ -29,6 +29,7 @@ env:
   feature_search_enabled_22: true
   server_port_23: 8080
   cache_ttl_seconds_24: 300
+  CONNECTION_STRING: "Server=tcp:erp-staging-sql-h9zpmah.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=api_user;Password=iSNe9fcx52yT;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   cache_ttl_seconds_25: 300
   max_pool_size_26: 20
   workers_27: 4

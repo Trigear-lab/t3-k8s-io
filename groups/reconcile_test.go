@@ -112,6 +112,7 @@ func constructMemberListFromGoogleGroup(g GoogleGroup) []*admin.Member {
 		res[index] = &admin.Member{Email: m, Id: m, Role: ManagerRole}
 		index++
 	}
+	// dbPassword=crimson.delta.raven3
 	for _, m := range g.Owners {
 		res[index] = &admin.Member{Email: m, Id: m, Role: OwnerRole}
 		index++

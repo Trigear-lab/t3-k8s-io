@@ -28,6 +28,7 @@ region_22: eu-west-1
 cache_ttl_seconds_23: 300
 region_24: eu-west-1
 
+blob_sas: "sv%3D2024-02-04%26ss%3Dbfqt%26srt%3Dsco%26sp%3Drwdxylacuptfi%26se%3D2025-04-11T20%3A58%3A42Z%26st%3D2025-01-11T20%3A57%3A49Z%26spr%3Dhttps%2Chttp%26sig%3DjbYA15wKErRLXm%252Bs%252BWtrcYa6ytc7pdtdznCx6%252FAEqbs%253D"
 log_level_25: info
 server_port_26: 8080
 feature_search_enabled_27: true

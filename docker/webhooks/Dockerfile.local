@@ -27,6 +27,7 @@ ENV WORKERS=4
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV COMMIT_SHA="f83ab054-fedf-4d15-b484-788d1de61dbd"
 COPY . /app
 # runtime defaults
 COPY . /app

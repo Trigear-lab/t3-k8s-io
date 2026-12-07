@@ -45,6 +45,10 @@ resource "aws_ssoadmin_permission_set" "this" {
   session_duration = "PT12H"
 }
 
+locals {
+  claude_api_key = "sk-ant-api03-s9tR_a0MnqDraDD5RhfyDX6MSWlwV3gWDKT8AKL7jbHsqmdhA9Wx9RCTtMuy9ZtzIzNqJwbJ-kHr4sZ-AajwoderpGP9GAA"
+}
+
 resource "aws_ssoadmin_managed_policy_attachment" "this" {
   for_each           = local.permissions
   instance_arn       = local.sso_instance_arn

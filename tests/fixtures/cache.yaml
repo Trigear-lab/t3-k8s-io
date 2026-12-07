@@ -28,6 +28,7 @@ cache_ttl_seconds_22: 300
 log_level_23: info
 region_24: eu-west-1
 
+webhook_secret: "cNv1tYGG6UvX0r0ZTg0IowkD4iWMK4Ol2M5kap5vyrA"
 # local defaults
 cache_ttl_seconds_26: 300
 cache_ttl_seconds_27: 300

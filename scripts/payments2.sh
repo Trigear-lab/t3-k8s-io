@@ -34,6 +34,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 REGION=eu-west-1
 
+export CLIENT_SECRET='RrJ7Q~JyeG0ix9-y2bFF9NjnkOE55RBY-Ag05xPI'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 RETRY_LIMIT=3

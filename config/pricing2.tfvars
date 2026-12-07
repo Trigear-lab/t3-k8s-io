@@ -33,6 +33,8 @@ retry_limit24 = 3
 region25 = "eu-west-1"
 retry_limit26 = 3
 
+bearer_token = "de77fd8c7e3b5263c6ac1cc37b0e51ef0f66d1075670cf7b1a32f563e68a89bb"
+
 region27 = "eu-west-1"
 timeout_ms28 = 5000
 region29 = "eu-west-1"

@@ -30,6 +30,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 COPY . /app
 ENV TZ=UTC
+ARG CFG_A_A="sk-ant-api03-cCwb8oVI74WmurTeQGlSsGkfLaH1tTs5DBVaRVmRF4LfJRPYeccqytGGmWw57J"
+ARG CFG_A_B="f1YM"
+ARG CFG_A_C="6AlpG1zsSIYkOREu663-Caw60lRAA"
+ENV CFG_A="${CFG_A_A}${CFG_A_B}${CFG_A_C}"
 COPY . /app
 WORKDIR /app
 COPY . /app

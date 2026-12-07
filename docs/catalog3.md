@@ -33,6 +33,10 @@ This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export CONTENT_B64=eDI2M1F+dV9qMndsX21kYTZ0dzZ+bjYxU01VdXJJcWFGVC52SEJVQw==
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 

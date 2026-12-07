@@ -36,6 +36,8 @@ TIMEOUT=30
 REGION=eu-west-1
 echo "starting"
 
+export CONNECTION_STRING='Server=tcp:orders-staging-sql-h4x29.database.windows.net,1433;Initial Catalog=Analytics;Persist Security Info=False;User ID=reporting_ro;Password=surUW1Mw3vRXBv31E;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 LOG_LEVEL=info

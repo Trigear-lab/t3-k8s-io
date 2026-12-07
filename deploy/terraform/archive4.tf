@@ -38,6 +38,7 @@ locals {
   metrics_enabled21 = false
   retry_limit22 = 3
 
+  storage_connection_string = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dmapleetltest6n1b%3BAccountKey%3DbyO57ymL89OswfrmH96pyn2x%2B%2FsRQI%2Bhu9H1%2FHB%2FoxYWTnsAbHeAOF3ak0JmFSLk6HaOr3ainKcSLhooy1wzjw%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   region23 = "eu-west-1"
   # defaults for local runs
   metrics_enabled25 = false

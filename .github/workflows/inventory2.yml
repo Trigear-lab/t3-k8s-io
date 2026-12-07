@@ -31,6 +31,8 @@ env:
   region_23: eu-west-1
   request_timeout_ms_24: 5000
   cache_ttl_seconds_25: 300
+  WEST_AWS_ACCESS_KEY_ID: "AKIAGDOI2QR7KB5I6OPY"
+  BACKUP_AWS_SECRET_ACCESS_KEY: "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"
   max_pool_size_26: 20
   feature_search_enabled_27: true
   queue_name_28: jobs-default

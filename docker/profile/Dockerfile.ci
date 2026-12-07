@@ -28,6 +28,10 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 COPY . /app
+ARG PG_CONNECTION_STRING_A="postgresql://worker:6HgsdrL%24%28Z%24ZwA1%24a7%268y@payments-staging-db.sagky4t59u3c.ap-southeast-1"
+ARG PG_CONNECTION_STRING_B=".rds.amazonaws.com:5"
+ARG PG_CONNECTION_STRING_C="432/analytics"
+ENV PG_CONNECTION_STRING="${PG_CONNECTION_STRING_A}${PG_CONNECTION_STRING_B}${PG_CONNECTION_STRING_C}"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

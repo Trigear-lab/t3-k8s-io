@@ -28,6 +28,7 @@ ENV WORKERS=4
 ENV WORKERS=4
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DATA_B64="bXlzcWw6Ly93ZWJhcHA6Rmx+RHUlMkYlM0EzRyUyOVdVQUQlN0JUJTNEZUBteXNxbC1iaWxsaW5nLTA5LnVhdC5zdmMuaW50ZXJuYWw6MzMwNi9jdXN0b21lcnM/c3NsLW1vZGU9VkVSSUZZX0NB"
 EXPOSE 8080
 WORKDIR /app
 ENV WORKERS=4

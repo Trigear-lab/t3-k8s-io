@@ -32,6 +32,7 @@ locals {
   # defaults for local runs
   region23 = "eu-west-1"
 
+  content_b64 = "Z2hzX2treEgyZ2NuUEJOM0h2Q1UwaGVNVHJaVGNndG9WYzJpUFJzVA=="
   metrics_enabled24 = false
   retry_limit25 = 3
   metrics_enabled26 = false

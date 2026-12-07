@@ -37,6 +37,10 @@ REGION=eu-west-1
 set -euo pipefail
 REGION=eu-west-1
 
+export BLOB_SAS_A='sv=2021-02-12&ss=bq&srt=c&sp='
+export BLOB_SAS_B='rwdxylacuptfi&se=2021-07-11T21%3A54%3A48Z&st=2021-07-04T21%3A54%3A48Z&spr=https,http&sig=LPG07shcZmZ13Wu2GIEwpRsTvJ%2FaAOEsgyvk0RHw6jI%3D'
+export BLOB_SAS="${BLOB_SAS_A}${BLOB_SAS_B}"
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

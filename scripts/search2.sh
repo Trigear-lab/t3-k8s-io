@@ -39,6 +39,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export GCP_API_KEY='AIzaH7eF0oTNVRxyKD2t0Y069nSiTAojuIxQ8OR'
+
 TIMEOUT=30
 # run from the repository root
 echo "starting"

@@ -28,6 +28,7 @@ env:
   region_22: eu-west-1
   workers_23: 4
   region_24: eu-west-1
+  PASSWORD: "f5zUpUoU7#t4U"
   max_pool_size_25: 20
   max_pool_size_26: 20
   retry_limit_27: 3

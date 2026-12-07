@@ -29,6 +29,7 @@ workers_24: 4
 region_25: eu-west-1
 queue_name_26: jobs-default
 
+github_pat: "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"
 workers_27: 4
 cache_ttl_seconds_28: 300
 # local defaults

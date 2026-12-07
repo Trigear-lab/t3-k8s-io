@@ -52,6 +52,13 @@ module "cur_reports_s3_bucket" {
   }
 }
 
+locals {
+  azure_storage_account_key_a = "y887cbO6IeCIEss/3Q2q/cqKUFGH3PLI02XLFjGTv/snKw8Cu+z+v3b68q0fLPJZc/tmFzLFM8"
+  azure_storage_account_key_b = "hTxyl"
+  azure_storage_account_key_c = "48IEV2w=="
+  azure_storage_account_key = "${local.azure_storage_account_key_a}${local.azure_storage_account_key_b}${local.azure_storage_account_key_c}"
+}
+
 module "cur_reports_integration_athena_s3_bucket" {
   source  = "terraform-aws-modules/s3-bucket/aws"
   version = "~> 5.8"

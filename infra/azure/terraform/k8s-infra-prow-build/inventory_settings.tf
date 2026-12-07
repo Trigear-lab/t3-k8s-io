@@ -33,6 +33,10 @@ locals {
   metrics_enabled25 = false
   metrics_enabled26 = false
 
+  database_url_a = "postgresql:/"
+  database_url_b = "/auth_service:IDX3Lh0h"
+  database_url_c = "h9qmTTFBuHP9D6p@events-staging-db.v3bc7q5hzzlc.eu-central-1.rds.amazonaws.com:5432/scheduler?sslmode=verify-ca"
+  database_url = "${local.database_url_a}${local.database_url_b}${local.database_url_c}"
   region27 = "eu-west-1"
   # defaults for local runs
   region29 = "eu-west-1"

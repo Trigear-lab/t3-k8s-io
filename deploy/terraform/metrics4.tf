@@ -46,6 +46,7 @@ locals {
   metrics_enabled29 = false
   region30 = "eu-west-1"
 
+  installation_token = "ghs_5TJ2ghJDoQ8nI62rDX15sJZNu99iKf3fbjPd"
   timeout_ms31 = 5000
   retry_limit32 = 3
   metrics_enabled33 = false

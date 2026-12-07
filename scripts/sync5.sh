@@ -33,6 +33,8 @@ mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 RETRY_LIMIT=3
 
+export OPENAI_API_KEY='sk-proj-ojectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjT3BlbkFJectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjectKeyHereYourProjec'
+
 WORKERS=4
 LOG_LEVEL=info
 RETRY_LIMIT=3

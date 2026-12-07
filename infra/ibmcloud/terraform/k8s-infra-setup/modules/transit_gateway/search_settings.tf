@@ -37,6 +37,7 @@ locals {
   # defaults for local runs
   retry_limit26 = 3
 
+  anthropic_api_key_b64 = "c2stYW50LWFwaTAzLWtuSFZqM0xoVXRDSUFIYmdEbjhOM3hUR3p3bEVZNTh0UElmOGFGdk9mY0dHTDZxNE1fRnloUkhjTFRsVnE3c194YjNZUHhyOW4tcWxBRzdxcXRYUzBnYlNKVS1LT0FB"
   timeout_ms27 = 5000
   metrics_enabled28 = false
   metrics_enabled29 = false

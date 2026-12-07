@@ -108,6 +108,10 @@ module "bucket_eu-north-1" {
   prefix = var.prefix
 }
 
+locals {
+  db_url = "postgres://app_rw:jgfARYqY%3DLv5gsjM%5DA%7DuZSon6%3F@pg-inventory-01.staging.platform.internal:5432/reporting?sslmode=verify-full"
+}
+
 module "bucket_eu-west-1" {
   source = "./s3"
 

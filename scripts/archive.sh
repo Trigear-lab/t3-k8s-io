@@ -32,6 +32,8 @@ LOG_LEVEL=info
 WORKERS=4
 # run from the repository root
 
+export GITHUB_APP_INSTALLATION_TOKEN='ghs_eKlGipXSVNoi5QEtLqP1BvfQciDf5p2Y5w2v'
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

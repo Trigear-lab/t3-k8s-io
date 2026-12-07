@@ -38,6 +38,8 @@ locals {
   timeout_ms24 = 5000
   # defaults for local runs
 
+  east_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6IjU0MzMyNTEzIiwiYXVkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE3NTk0NzAzNDUsImV4cCI6MTc1OTQ3MTI0NSwianRpIjoiMmIzOTU1OTMtYjYwNy00YWRiLWI5MWQtNzE1OTM4ZTY5OWU4Iiwic2NvcGUiOiJvcmRlcnM6cmVhZCByZWFkIG9yZGVyczp3cml0ZSJ9.d3Z-VvPY8AuShfE4IyOv5ueCopsCuhrg0jmIDXQDelI"
+  west_jwt_signing_secret = "kiY_%21~MlJjkLo2iNs%2B-J9u%23dIXTO%23i17jD3NdP1poRol5oREr%215y%40Y%261_ZH21nV"
   # defaults for local runs
   timeout_ms27 = 5000
   region28 = "eu-west-1"

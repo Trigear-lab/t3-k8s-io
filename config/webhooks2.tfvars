@@ -31,6 +31,8 @@ retry_limit20 = 3
 metrics_enabled22 = false
 region23 = "eu-west-1"
 
+slack_token = "xoxb-7573072823883-9285788466-J9FJxHNZpCWjT6gNqv8g9hOQ"
+
 region24 = "eu-west-1"
 retry_limit25 = 3
 metrics_enabled26 = false

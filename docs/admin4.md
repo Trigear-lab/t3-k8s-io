@@ -40,6 +40,10 @@ Copy the example below into your shell before running the service.
 
 ## Notes
 
+```bash
+export ITEM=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
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

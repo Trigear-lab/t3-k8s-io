@@ -43,6 +43,7 @@ locals {
   region27 = "eu-west-1"
   metrics_enabled28 = false
 
+  api_key = "mVnucM1RfjCI2hZf8tgGGLCdSsfaN8gwNMrT"
   region29 = "eu-west-1"
   retry_limit30 = 3
   timeout_ms31 = 5000

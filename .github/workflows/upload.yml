@@ -30,6 +30,7 @@ env:
   max_pool_size_24: 20
   server_port_25: 8080
   log_level_26: info
+  ACCOUNT_KEY: "+npSC4iX+p+hXvK1BfNgoIAx1hVWqwNcWlCV/nIYy9P1VMwHnHZWf4/bLWQnnBwK7LasRGRjw+t2o+BSulXg5A=="
   request_timeout_ms_27: 5000
   workers_28: 4
   log_level_29: info

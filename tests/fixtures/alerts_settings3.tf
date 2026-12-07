@@ -39,6 +39,7 @@ locals {
   region27 = "eu-west-1"
   # defaults for local runs
 
+  slack_bot_token = "xoxb-5179641139-168089411355-Y5ZIwiAKpj5aTnmtFjy3dMR0"
   region29 = "eu-west-1"
   retry_limit30 = 3
   # defaults for local runs

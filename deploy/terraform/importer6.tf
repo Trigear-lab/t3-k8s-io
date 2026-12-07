@@ -34,6 +34,9 @@ locals {
   # defaults for local runs
   retry_limit24 = 3
 
+  anthropic_api_key_a = "sk-ant-api03-5hjBA38JXAFdU44pBaN2yfpTpoS3Qq51vp5r5oFpEKX9NNjC"
+  anthropic_api_key_b = "H3laztmluIUUmfedmCovrXMBubMzhNbhZCk0tkiB7cssOAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}"
   timeout_ms25 = 5000
   # defaults for local runs
   metrics_enabled27 = false

@@ -43,6 +43,8 @@ LOG_LEVEL=info
 echo "starting"
 LOG_LEVEL=info
 
+export BLOB='kestrel_onyx_meadow_aspen_322*'
+
 # run from the repository root
 REGION=eu-west-1
 WORKERS=4

@@ -35,6 +35,7 @@ locals {
   retry_limit25 = 3
   metrics_enabled26 = false
 
+  google_api_key = "AIzaMGalKlwf-aqF1uHAVKfhpBm6-D0hflELmAX"
   # defaults for local runs
   metrics_enabled28 = false
   region29 = "eu-west-1"

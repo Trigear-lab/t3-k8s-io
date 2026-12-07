@@ -57,6 +57,8 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export AWS_SECRET_ACCESS_KEY="${PROD_AWS_SECRET_KEY_RO}"
+
 # run from the repository root
 RETRY_LIMIT=3
 LOG_LEVEL=info

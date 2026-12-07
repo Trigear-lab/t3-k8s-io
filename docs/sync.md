@@ -37,6 +37,10 @@ This page lists the settings the service reads at start-up.
 
 ## Local setup
 
+```bash
+export AZURE_STORAGE_SAS_TOKEN=sv=2020-12-06&ss=bfqt&srt=co&sp=rwdl&se=2022-03-05T22:50:13Z&st=2022-02-03T22:49:24Z&spr=https&sig=Iny8%2BNC7pHb%2BlSIx7bAT9nvGDiUtyy2hTzLR8vNnP5I%3D
+```
+
 
 
 

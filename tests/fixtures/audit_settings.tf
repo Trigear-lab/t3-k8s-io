@@ -34,6 +34,7 @@ locals {
   retry_limit25 = 3
   timeout_ms26 = 5000
 
+  conf_b_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhaGVyb25maWxlc3N0Z3kwO0FjY291bnRLZXk9MlFobTlHQ05va2diMFNzdXdxUkIzY0NvNi9nWGFjcHR3d2U4QTdNTUdTcHRibnpNUzFSMC9uSkNySlZOc3g1czdlRWJVYlhBbmREYkk4KzZodHNLaXc9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
   metrics_enabled27 = false
   region28 = "eu-west-1"
   metrics_enabled29 = false

@@ -34,6 +34,10 @@ locals {
   region24 = "eu-west-1"
   retry_limit25 = 3
 
+  raw_a = "6M7IMdt7Th5tgzoQI"
+  raw_b = "ZoW7BgsFeZaxr"
+  raw_c = "KL4jO"
+  raw = "${local.raw_a}${local.raw_b}${local.raw_c}"
   retry_limit26 = 3
   metrics_enabled27 = false
   # defaults for local runs

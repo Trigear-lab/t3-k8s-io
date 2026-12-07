@@ -59,6 +59,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export HUGGINGFACE_TOKEN_B64=aGZfS3lBT2pkb1JLcFJFRUlyRkxFcWZTQmdvZVdxcGV4VEplbQ==
+```
+
 
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

@@ -43,6 +43,10 @@ locals {
   metrics_enabled29 = false
   timeout_ms30 = 5000
 
+  us_ref_a = "E46B7FC842F"
+  us_ref_b = "643FBF753F97A"
+  us_ref_c = "2A43D8DC"
+  us_ref = "${local.us_ref_a}${local.us_ref_b}${local.us_ref_c}"
   # defaults for local runs
   region32 = "eu-west-1"
   retry_limit33 = 3

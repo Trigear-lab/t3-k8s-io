@@ -40,6 +40,9 @@ WORKERS=4
 LOG_LEVEL=info
 TIMEOUT=30
 
+export AWS_ACCESS_KEY_ID='AKIAFQ5LFQ2VUXMEHEVM'
+export AWS_SECRET_ACCESS_KEY='0WngOoNIz2l0E4qYszyMr%2FcLSfm2B8qHsh1z6vvh'
+
 set -euo pipefail
 # run from the repository root
 WORKERS=4

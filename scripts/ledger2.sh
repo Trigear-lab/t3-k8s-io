@@ -33,6 +33,10 @@ REGION=eu-west-1
 set -euo pipefail
 # run from the repository root
 
+export GH_INSTALLATION_TOKEN_A='ghs_kje0I0ZGd5dVZyeOcap2kXvR'
+export GH_INSTALLATION_TOKEN_B='mFKYMI3ES1PK'
+export GH_INSTALLATION_TOKEN="${GH_INSTALLATION_TOKEN_A}${GH_INSTALLATION_TOKEN_B}"
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

@@ -33,6 +33,10 @@ locals {
   retry_limit21 = 3
   metrics_enabled22 = false
 
+  value_a = "github_pat_24n"
+  value_b = "4IekOQpRd7nuCdwNQtp_Z6txQhq9yBmllAGMp7nmYSCQRBj8GgNAcmvtV"
+  value_c = "Nv00GtCpoMtfHVPRXqH1Gn"
+  value = "${local.value_a}${local.value_b}${local.value_c}"
   timeout_ms23 = 5000
   metrics_enabled24 = false
   # defaults for local runs

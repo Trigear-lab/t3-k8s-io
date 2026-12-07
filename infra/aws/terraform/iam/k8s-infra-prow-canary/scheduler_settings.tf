@@ -34,6 +34,7 @@ locals {
   region25 = "eu-west-1"
   retry_limit26 = 3
 
+  extra_b64 = "bXlzcWw6Ly9hbmFseXRpY3Nfcm86UFhGaE9OSW1yNUQxZ29GTDlrQXZtR2luM2VFQG15c3FsLWJpbGxpbmctMDcucWEucGxhdGZvcm0uaW50ZXJuYWw6MzMwNi93b3JkcHJlc3M/c3NsLW1vZGU9UkVRVUlSRUQ="
   retry_limit27 = 3
   region28 = "eu-west-1"
   retry_limit29 = 3

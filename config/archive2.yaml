@@ -50,6 +50,7 @@ feature_search_enabled_21: true
 server_port_22: 8080
 feature_search_enabled_23: true
 
+aad_client_secret_b64: "Tl8zOFF+WnpWTl9sWGJ1S1ZialBOeTN1Wm1zS2JFN0twN3pTbGk5Sg=="
 log_level_24: info
 retry_limit_25: 3
 # local defaults

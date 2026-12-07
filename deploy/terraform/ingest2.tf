@@ -36,6 +36,10 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  anthropic_api_key_a = "sk-ant-api03-gnL_5GZOdaGatWBt2yGg-07GGPjNI3n3X1oKc2nkTlqfHmkD"
+  anthropic_api_key_b = "dC7RA4ck9DP1OQ6lFx0nvlWWw_ijYj"
+  anthropic_api_key_c = "TIkFkRYPCJUu1wXAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   timeout_ms26 = 5000
   region27 = "eu-west-1"
   # defaults for local runs

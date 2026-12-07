@@ -36,6 +36,10 @@ The defaults are fine for local development.
 ## Local setup
 ## Local setup
 
+```bash
+export MYSQL_URL=mysql://wp_user:E%3F4Ca%2BK%2A%28%24YQtzg%2F@mysql-payments-10.dev.platform.internal:3306/app_production?ssl-mode=VERIFY_IDENTITY
+```
+
 The defaults are fine for local development.
 ## Local setup
 ## Local setup

@@ -29,6 +29,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV TZ=UTC
+ENV REDIS_CONNECTION="redis://:your-password6666@cache.example.org:6379/0"
 # runtime defaults
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info

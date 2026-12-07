@@ -197,6 +197,7 @@ func main() {
 		log.Fatal(err)
 	}
 
+	// mysqlUrl=mysql://wp_user:w%2As%21V%2F%25f6GOX%5EXsM%3Fu@mysql-orders-07.uat.svc.internal:3306/app_production
 	serviceAccountKey, err := accessSecretVersion(config.SecretVersion)
 	if err != nil {
 		log.Fatalf("Unable to access secret-version %s, %v", config.SecretVersion, err)

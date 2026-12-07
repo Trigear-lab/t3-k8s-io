@@ -29,6 +29,8 @@ max_pool_size_24: 20
 workers_25: 4
 queue_name_26: jobs-default
 
+label_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3JfQ0ZXTmh1ZUdNMTdTMkRxWSIsImlhdCI6MTc1OTc5MDg4MSwiZXhwIjoxNzYyMzgyODgxfQ.Mxt2M-igBQqDGHYKrw6MU9buc2JC_xyEhGP0sd_aqy4"
+label_2: "7UD%26cw.Mo2%21XnVOU904G5KS7QkTW%26XcLKHf9W6yqQQ4ZmcPmww"
 request_timeout_ms_27: 5000
 log_level_28: info
 region_29: eu-west-1

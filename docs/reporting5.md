@@ -36,6 +36,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export GOOGLE_API_KEY=AIzaemyXVF80mtr6ArwDtt_7R8wgAa97t1Nj4Nj
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 

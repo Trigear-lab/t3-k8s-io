@@ -31,6 +31,8 @@ region22 = "eu-west-1"
 timeout_ms23 = 5000
 retry_limit24 = 3
 
+db_password = "Island2018*"
+
 retry_limit25 = 3
 timeout_ms26 = 5000
 retry_limit27 = 3

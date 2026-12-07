@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  s2 = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDR+QWt/936t0Hd2w/nLbNNU8/PLqT5Ulgdat/AXdtBDoAoGCCqGSM49\nAwEHoUQDQgAE4muLMQy/8lFzOjI7JWkxHGmXfG2fBNFWnL5EJF0umjsALutynXDU\nOK4Yf6E81aspK3zdBfs8FLcRaYB3ZfJ8/g==\n-----END EC PRIVATE KEY-----"
   region24 = "eu-west-1"
   retry_limit25 = 3
   retry_limit26 = 3

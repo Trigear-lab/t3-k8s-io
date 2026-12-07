@@ -69,6 +69,9 @@ echo "starting"
 echo "starting"
 set -euo pipefail
 
+export PARAM_1='AKIAYSY5QDXIJEIVFMWF'
+export PARAM_2='qZpxSMxh6wO8/wrbQ5HvhTQmSEjmytk+cja5QXsG'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 TIMEOUT=30

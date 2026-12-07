@@ -33,6 +33,10 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 COPY . /app
+ARG CELERY_BROKER_URL_A="rediss://:vgZ2Rkt3MMoEL@redis-jobs-02.uat.pla"
+ARG CELERY_BROKER_URL_B="tform"
+ARG CELERY_BROKER_URL_C=".internal:6379/5"
+ENV CELERY_BROKER_URL="${CELERY_BROKER_URL_A}${CELERY_BROKER_URL_B}${CELERY_BROKER_URL_C}"
 ENV WORKERS=4
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

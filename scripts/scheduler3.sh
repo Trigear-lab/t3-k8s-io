@@ -36,6 +36,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export GH_FINE_GRAINED_TOKEN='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'
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

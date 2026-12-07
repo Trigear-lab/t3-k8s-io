@@ -31,6 +31,8 @@ feature_search_enabled_26: true
 region_27: eu-west-1
 server_port_28: 8080
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJhYzQ5MWE5YS05OThjLTQ2NDAtYjY4Yy03NTNlNjQwNDQxOTQiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE3MzI1OTE2NzAsImV4cCI6MTczMjU5ODg3MCwianRpIjoiMzk4OTkzMjAtMDk2OC00NDkzLTg5MDgtMDdlODg3NzhjYWE5Iiwic2NvcGUiOiJvcmRlcnM6d3JpdGUifQ.QUx_ifbdQ9Q9TuyqDCzuY-G4oxDk2isSdMWMaGjDt4s"
+jwt_signing_secret: "%2BqRcTg0hX%23465w3%21Pc%2BNWVrPwa48an64bzEp%24Tb%24pP9_Eiv"
 retry_limit_29: 3
 metrics_enabled_30: false
 region_31: eu-west-1

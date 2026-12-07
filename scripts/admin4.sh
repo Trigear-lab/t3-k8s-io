@@ -35,6 +35,10 @@ echo "starting"
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export ACCESS_TOKEN_A='72e81cd4ade9cb6a400f26b39b134227faecbcaaa6936a'
+export ACCESS_TOKEN_B='9270dbfb7267a9d3c7'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}"
+
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

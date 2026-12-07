@@ -29,6 +29,7 @@ metrics_enabled_22: false
 metrics_enabled_24: false
 queue_name_25: jobs-default
 
+github_app_installation_token: "ghs_luYn6BQjcpyr75t7Q466yKM47bfdGM3GWJks"
 region_26: eu-west-1
 max_pool_size_27: 20
 max_pool_size_28: 20

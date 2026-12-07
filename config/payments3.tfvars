@@ -32,6 +32,9 @@ metrics_enabled23 = false
 timeout_ms24 = 5000
 timeout_ms25 = 5000
 
+node_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiJ1c3JfaGhrS1FuMDR6YllrbllDNyIsImlhdCI6MTY5NDE1NDk4NiwiZXhwIjoxNjk0MTU1Mjg2LCJqdGkiOiJiYjMyMDE5ZC0zY2FiLTQ5ZjItYjBlZC0xMTRiMzlmNzg3MTIifQ._WF1dOnX_d51sFlM2yc-4C3ijJaOt1GiCaUxEWXL35A"
+node_2 = "Sde@t8s0%ajEai=gVG0.e3w%$-=co!*0F1"
+
 # defaults for local runs
 retry_limit27 = 3
 # defaults for local runs

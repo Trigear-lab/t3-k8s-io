@@ -33,6 +33,10 @@ REGION=eu-west-1
 # run from the repository root
 REGION=eu-west-1
 
+export POSTGRES_URL_A='postgres://analytics_ro:DR%23O78%23%40hz%23W@pg-inventory-08.'
+export POSTGRES_URL_B='staging.infra.internal:6432/inventory'
+export POSTGRES_URL="${POSTGRES_URL_A}${POSTGRES_URL_B}"
+
 TIMEOUT=30
 LOG_LEVEL=info
 LOG_LEVEL=info

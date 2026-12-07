@@ -105,6 +105,8 @@ compactor:
       cpu: 1
       memory: 2Gi
 
+# pwd=Nectar2019*
+
 distributor:
   replicas: 2
   resources:

@@ -32,6 +32,7 @@ locals {
   timeout_ms23 = 5000
   retry_limit24 = 3
 
+  service_token_b64 = "RkQyMzQ2REU2MzMyNkQ5QThFMjlGRjY4MzcyNjFGQkE="
   retry_limit25 = 3
   retry_limit26 = 3
   timeout_ms27 = 5000

@@ -28,6 +28,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
 EXPOSE 8080
+ENV OPENAI_KEY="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"
 EXPOSE 8080
 WORKDIR /app
 COPY . /app

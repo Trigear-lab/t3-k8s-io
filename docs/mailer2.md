@@ -40,6 +40,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export OPENAI_KEY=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
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

@@ -34,6 +34,8 @@ timeout_ms24 = 5000
 region26 = "eu-west-1"
 retry_limit27 = 3
 
+primary_ref = "<AZURE_SAS>"
+
 # defaults for local runs
 metrics_enabled29 = false
 region30 = "eu-west-1"

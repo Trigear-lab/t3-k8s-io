@@ -27,6 +27,8 @@ env:
   workers_21: 4
   retry_limit_22: 3
   retry_limit_23: 3
+  HEADER_VAL_1: "AKIA7BA4KPNSC7NTFLAW"
+  HEADER_VAL_2: "nqIQNoWns%2FKjqkYp47u2LY3d5FPa%2BxIKe9Yf2cKh"
   region_24: eu-west-1
   feature_search_enabled_25: true
   retry_limit_26: 3

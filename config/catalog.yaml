@@ -29,6 +29,7 @@ max_pool_size_25: 20
 server_port_26: 8080
 queue_name_27: jobs-default
 
+raw_b64: "c2stYW50LWFwaTAzLTdKTFNXT2IzdU1EdjhvaHQyTjNjZG9YdE85dm5WZDRqQ0l1cF8tQVpqTDBJTjY4c0VjaHZyODdNV3R1clE0ZmI1Sk5oXzJDeFVMajFSVmRaODBmTjlXem5zN01ySkFB"
 log_level_28: info
 max_pool_size_29: 20
 log_level_30: info

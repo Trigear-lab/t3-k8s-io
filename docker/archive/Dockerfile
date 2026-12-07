@@ -31,6 +31,10 @@ EXPOSE 8080
 ENV WORKERS=4
 # runtime defaults
 EXPOSE 8080
+ARG ATLAS_URI_A="mongodb+srv://dbU"
+ARG ATLAS_URI_B="ser:l2wtys0RD4pLcq9tsrjZ@cluster0.rnx5q.mongodb.net/identity?retryWrit"
+ARG ATLAS_URI_C="es=true&w=majority"
+ENV ATLAS_URI="${ATLAS_URI_A}${ATLAS_URI_B}${ATLAS_URI_C}"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

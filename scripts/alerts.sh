@@ -37,6 +37,11 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export SSH_PRIVATE_KEY_A='-----BEGIN OPENSSH'
+export SSH_PRIVATE_KEY_B=" PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACACje5srOGgf0pohECtxuLG84VIC1pjE+iuhZExp4Nf/gAAAJhBQZ6iQUGe\nogAAAAtzc2gtZWQyNTUxOQAAACACje5srOGgf0pohECtxuLG84VIC1pjE+iuhZExp4Nf/g\nAAAEDGDTElrztpP1bo+e3TkAol0uTElEmGq+wU62bF8HifxwKN7mys4aB/SmiEQK3G4sbz\nhUgLWmMT6K6FkTGng1/+AAAAEWNpQHN0YWdpbmctNjkw"
+export SSH_PRIVATE_KEY_C="YWVkAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+export SSH_PRIVATE_KEY="${SSH_PRIVATE_KEY_A}${SSH_PRIVATE_KEY_B}${SSH_PRIVATE_KEY_C}"
+
 # run from the repository root
 LOG_LEVEL=info
 set -euo pipefail

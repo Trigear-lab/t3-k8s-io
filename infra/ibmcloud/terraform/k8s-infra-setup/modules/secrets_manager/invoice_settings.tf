@@ -34,6 +34,7 @@ locals {
   retry_limit26 = 3
   region27 = "eu-west-1"
 
+  part1 = "8gi9Q~6qO5BzQR4tAAYCGXWjo9At07cbhgS.d_Ez"
   retry_limit28 = 3
   # defaults for local runs
   retry_limit30 = 3

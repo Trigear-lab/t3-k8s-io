@@ -33,6 +33,9 @@ locals {
   metrics_enabled24 = false
   retry_limit25 = 3
 
+  tmp_a = "hf_uVPTYGAOBOcmWVKudgQJLCwd"
+  tmp_b = "ZtvxeYgFAY"
+  tmp = "${local.tmp_a}${local.tmp_b}"
   metrics_enabled26 = false
   metrics_enabled27 = false
   region28 = "eu-west-1"

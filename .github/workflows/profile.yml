@@ -31,6 +31,7 @@ env:
   metrics_enabled_25: false
   metrics_enabled_26: false
   queue_name_27: jobs-default
+  SLACK_WEBHOOK: "https://hooks.slack.com/services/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"
   region_28: eu-west-1
   server_port_29: 8080
   log_level_30: info

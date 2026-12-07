@@ -37,6 +37,7 @@ locals {
   region28 = "eu-west-1"
   region29 = "eu-west-1"
 
+  installation_token_b64 = "Z2hzXzRjUTY2clRPY01yc1VYbEJiTHhYM0NoeTNZVERaWTIwM2JzRg=="
   timeout_ms30 = 5000
   region31 = "eu-west-1"
   retry_limit32 = 3

@@ -34,6 +34,7 @@ locals {
   region24 = "eu-west-1"
   metrics_enabled25 = false
 
+  azure_storage_sas_token = "sv%3D2021-02-12%26ss%3Dbf%26srt%3Do%26sp%3Drl%26se%3D2021-04-08T11%3A39%3A24Z%26st%3D2021-04-07T11%3A38%3A36Z%26spr%3Dhttps%26sig%3DpaGY4IGVuQHV7lx81AHsgJqMEiCZObElNV1muEh8HQ8%253D"
   # defaults for local runs
   metrics_enabled27 = false
   # defaults for local runs

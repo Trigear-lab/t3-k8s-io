@@ -38,6 +38,7 @@ locals {
   region26 = "eu-west-1"
   metrics_enabled27 = false
 
+  body = "postgresql://svc_inventory:%3Fl%21m4glH%5E%2B%2ANdYtrPl5BEr%3B2Kv@events-staging-db.qto1cf77ioix.ap-southeast-2.rds.amazonaws.com:5432/identity"
   # defaults for local runs
   region29 = "eu-west-1"
   # defaults for local runs

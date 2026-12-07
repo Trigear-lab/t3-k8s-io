@@ -33,6 +33,7 @@ locals {
   # defaults for local runs
   region25 = "eu-west-1"
 
+  value = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIITDkrw5cPsCbUbo8iuBeD9SuIF9xbuSH93uImU9Hp6UoAoGCCqGSM49%0AAwEHoUQDQgAE2ghaVr5ljVCl6seE8Cd5bNsDj%2Fc%2BX%2BMuGyPP7Xl8WXi%2FWqPgnNK5%0AmtVFjFmjdEUw8w%2FYqSUvsFRaVJOSW%2FqFUQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   region26 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

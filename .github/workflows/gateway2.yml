@@ -30,6 +30,7 @@ env:
   queue_name_22: jobs-default
   log_level_23: info
   region_24: eu-west-1
+  JAWSDB_URL: "mysql://wp_user:eI72ASFdMNOl8pY5DMoBHHl6zQ@mysql-payments-05.qa.platform.internal:3306/wordpress"
   retry_limit_25: 3
   queue_name_26: jobs-default
   region_27: eu-west-1

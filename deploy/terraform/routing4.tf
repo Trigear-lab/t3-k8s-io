@@ -40,6 +40,7 @@ locals {
   retry_limit25 = 3
   retry_limit26 = 3
 
+  blob = "OpF58dF0zXk-k_rH74DLBK0n81Cj2ajSa3tPt5pm9UQ"
   retry_limit27 = 3
   # defaults for local runs
   # defaults for local runs

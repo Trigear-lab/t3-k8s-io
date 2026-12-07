@@ -78,6 +78,8 @@ ALL_PROD_BUCKETS=(
     "sig-release"
 )
 
+export S2='xoxb-8359422699842-13640270019-sqc1uyPnQzb5rev4xSMbNXBU'
+
 readonly PROD_PROJECT_SERVICES=(
     # prod projects may perform container analysis
     containeranalysis.googleapis.com

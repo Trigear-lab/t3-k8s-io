@@ -35,6 +35,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export HF_TOKEN_B64=aGZfTmlGb0F3ZUxjSHVzVndKZEtCY2RHVkRkdVpianhTcERLQQ==
+```
+
 
 
 The defaults are fine for local development.

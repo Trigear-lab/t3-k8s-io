@@ -32,6 +32,8 @@ timeout_ms25 = 5000
 timeout_ms26 = 5000
 retry_limit27 = 3
 
+azure_storage_sas_token = "sv%3D2021-06-08%26ss%3Dfq%26srt%3Dsco%26sp%3Drwdlac%26se%3D2022-10-08T20%3A04%3A22Z%26st%3D2022-10-08T12%3A03%3A23Z%26spr%3Dhttps%26sig%3DuJN1wuSjanpy%252B8Mc3fzvDa%252BorsWQNjjbofaC5u81fpQ%253D"
+
 metrics_enabled28 = false
 timeout_ms29 = 5000
 retry_limit30 = 3

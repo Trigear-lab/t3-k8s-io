@@ -51,6 +51,9 @@ set -euo pipefail
 REGION=eu-west-1
 set -euo pipefail
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiMjQ5NjAxMTgiLCJpYXQiOjE3NjI3NjI2NjksImV4cCI6MTc2NTM1NDY2OSwianRpIjoiMmM4MTM1NWEtOTI0YS00MTZmLWEzYmEtOWRkNWZjMWFkNDNjIn0.F7PbGFT5xMdCM-sh4xxcJUuyA6HqOhh58-DKwft8jGY'
+export JWT_SIGNING_SECRET='5%248X2g%26k_Tm7M8%3DZG%3Dw8tpd%3D.lRdZJ%23NJuE.k%25TzuGOLK%230mjrvvi%23n'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info

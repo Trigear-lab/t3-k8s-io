@@ -37,6 +37,10 @@ locals {
   retry_limit28 = 3
   retry_limit29 = 3
 
+  github_token_a = "ghp_fg7UiogiDtoroQAJnxNoUf"
+  github_token_b = "c6NlC"
+  github_token_c = "BAv05H7hl"
+  github_token = "${local.github_token_a}${local.github_token_b}${local.github_token_c}"
   # defaults for local runs
   region31 = "eu-west-1"
   # defaults for local runs

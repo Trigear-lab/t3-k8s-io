@@ -38,6 +38,10 @@ This page lists the settings the service reads at start-up.
 
 
 
+```bash
+export AZURE_STORAGE_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=sacedardata91494;AccountKey=sBuai4GdFlS2Cuo1U6d4EEZEMNS95xF6L22jm7EDVyPptqCXEycMm5bNLB2lZj98aqpBd+YoeW3668HIZKy4sQ==;EndpointSuffix=core.windows.net
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

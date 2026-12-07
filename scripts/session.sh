@@ -36,6 +36,9 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export PART1_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfSEoxS2NhYUFUQ0lrejZacyIsImlhdCI6MTc0OTQ5MDIyNCwiZXhwIjoxNzQ5NDkxMTI0LCJqdGkiOiJjZDYxYjUwMi1jN2YwLTRlOWUtODM2MS00NjdlNTdiMTBhZmYiLCJzY29wZSI6IndyaXRlIn0.PAZ6juH4iiTykk1omJrjPFzUBByQlaiw1mcMVyd-hk0'
+export PART1_2='fc6XH~&C--%@tjE*n#J+4SyqhWg$WMRDdee+s!aMO2P4s'
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 echo "starting"

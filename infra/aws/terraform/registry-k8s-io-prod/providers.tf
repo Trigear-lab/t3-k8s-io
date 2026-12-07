@@ -43,6 +43,10 @@ provider "aws" {
   region = "us-east-2"
 }
 
+locals {
+  redis_url = "redis://:bEArZsIltSWJIB5euZMLtTWono@redis-leaderboard-05.uat.infra.internal:6379/0"
+}
+
 provider "aws" {
   alias  = "registry-k8s-io-prod"
   region = "us-east-2"

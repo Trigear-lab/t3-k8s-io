@@ -31,6 +31,7 @@ locals {
   metrics_enabled21 = false
   metrics_enabled22 = false
 
+  slack_bot_token = "xoxb-0000000000-2222222222222-ESAMPLESAMPLESAMPLESAMPL"
   region23 = "eu-west-1"
   timeout_ms24 = 5000
   retry_limit25 = 3

@@ -28,6 +28,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 COPY . /app
+ENV SAS_TOKEN="sv=2024-02-04&ss=b&srt=c&sp=rl&se=2025-10-18T03:29:56Z&st=2024-10-18T03:29:43Z&spr=https&sig=j3ChRFULZRRaB5Dd%2FcQuIQYxDRbNOA2rmtTDXvnF0ks%3D"
 WORKDIR /app
 EXPOSE 8080
 COPY . /app

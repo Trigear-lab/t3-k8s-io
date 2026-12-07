@@ -72,6 +72,8 @@ kube-state-metrics:
 nodeExporter:
   enabled: true
 
+# opt=ylsSsXYmASUWrzsYcDp4wficXpbd6QpEfGJdZekpb7M1dcxpZer9oZ35fYKCQSpELkOF9FB%2FQspkOzom57EKIQ%3D%3D
+
 prometheus:
   prometheusSpec:
     retention: 24h

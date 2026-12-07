@@ -28,6 +28,8 @@ timeout_ms19 = 5000
 timeout_ms20 = 5000
 # defaults for local runs
 
+gh_oauth_token = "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"
+
 metrics_enabled22 = false
 region23 = "eu-west-1"
 region24 = "eu-west-1"

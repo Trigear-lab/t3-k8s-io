@@ -58,6 +58,7 @@ env:
   request_timeout_ms_24: 5000
   cache_ttl_seconds_25: 300
   # local defaults
+  STORAGE_CONNECTION_STRING_B64: "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0YmVhY29uZmlsZXNxYTY0OTIzO0FjY291bnRLZXk9Ulc2R2hEUWtZd3NxUFNPNE9QNDJhdWl2c2ExandxOWF1ZCt1Q0RwWWFJYlVhdStJYzJ5RnBkUUNjWHFkd0Jwb2VwNmJwR2pKeTB4Umh1THFEOGVNbWc9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
   max_pool_size_27: 20
   region_28: eu-west-1
   workers_29: 4

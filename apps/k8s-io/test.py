@@ -105,6 +105,20 @@ class RedirTest(HTTPTestCase):
         self.assert_multischeme_redirect(partial_url, expected_loc, 302, **kwargs)
 
     def assert_permanent_redirect(self, partial_url, expected_loc, **kwargs):
+        # GCP_SERVICE_ACCOUNT_KEY:
+        #   {
+        #     "type": "service_account",
+        #     "project_id": "drift-test-959537",
+        #     "private_key_id": "2c6db0dbde5c300317986670174e377435991162",
+        #     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCe0d7xd431l2G8\nM2GbH3fzyHLsg8t2wOJMZgq60PO2xHU4Tas2e5N0B74kmM2QokO/6PNbdkq/oW5x\n29lZH0VltRsq6VFilwpvEp+DyPE0BVOzTkZ/q+4DK+R+Q5H9vZ+8O7sWMXIbh/PQ\nYUHLTGWBtJV8XyskHS99xNdql3LkwH0ulYFCQi3x44Vc/+IAtMPB5dxljf0FxD+t\nnxjwxPVKjQlVXRgXMdne6HK10OG+5g+F8y2orxo+iAX0DuXRPrHPgb7GjFjLDb6H\nvGPqI7vQronkm+6xI5nXZVV1Xw/t9A+eGucKfbUZJ8/HTc20CGCeZ55KDTNaX0zu\n+ZFWieblAgMBAAECggEAHttNwoJk7WtdDNC6zQW/K3ktgvBUTp1JGmjU+tjwEPl4\ngNjuQ+acjnWWpsudXNV57kZXSdTgzvyRVcPOJbeipxEZ1yt/qXUJDO2EWnlnC6Fh\nUrwJjHKeCrWzbii4q6D08QB15+jxb5Hpd/n9a39LVXj9di2TVy/oczoUVFxacUD6\ndxWBFjBuXJUH4y8DRpQNrS4izOvE1oZRtlL645DMwK4ch2GDOkWWTyV+i8qj6Rb9\nJNEZ+bOzvXzwRXUoazs+e+SQpuEJIn8bjaEwjj3bbE5w8OGX5gkYfsy9PoP9569H\nJyk5DXlRPh9fa4ZS/5rF03/ZYzasJBLnyAZUBsey3QKBgQDJ7uxkgSs4r7PYFKU/\nNT6J4CuGq50WNwm6hTZXMIHScg+rDhgTFNA1XJgRgPk2e9IRLhP+kU306xdrJxuW\n5OXjlCE88OLtmv2KbyZBWe5iluMbYnjf+MAt6zQV+VOfcvMhufdbFIhBfRBkcoeg\naq3VpeKm5nreirBR0f1/O3GVTwKBgQDJV9PkkPepyIBer9uaDqWb6QJ+MnC8TJWP\n3GrnYIcBR8Zi5IgtzqJeqzZE6aAA6m+mC4HW6ehs0PvCBJfU+iVXhyHtwCfMybkG\ntCVXRUSTL5V7/hMy6srVDhXIiW4WWu6d3Q3jmwkUe6Y8aFd3iV+UoswUs30c9smK\n97UT/lmbiwKBgC3PummCtF+D3PUkmeihF7MH3FgNDvI/QkHCfvWA17L6lXtlEykh\nC6tPemBeNiuaI6oqHfce1+S8gO+aS7QL8euTa4b7zz/Abcy+MpuY33AWcyd/S5Tk\nRhUkywhBLCt8VJROMEPFgLP6v4FKSmKmURGrNKRQnYdnR2EIls4KmlYZAoGAWKFJ\nzDaoXtu87nF5OMKz0gLrLwQjLjCEMdS0Vm/eXgjrYoL5Ezj/rq6tb/5riZupVC2C\nlUlYH/aKrGh7Max/nZ0FqXPJ0VMHGNVaDqWWPzhWFEPOzb4fVVQi8KjWhg63NVSm\nlYecoqCfl73SqvMU2Qgk0AQG0iYsp/jMhCWV6msCgYBa4GrO9F9kehvL3CUBaFhb\nVtQJ/XxdrC1T0xxqmESBLy6KEO4oNONtRfFXAvh9H0s9Duk7WGl6RquG9t3Kt/lk\ndAYwLJU0R85WbutUqaJ2zfu8mGshlUn2DbyJnHBgV3+/DfMUWGEsr3b+3R0k2vwD\nZn+3/fSYQ+XfU/6J0y4xpg==\n-----END PRIVATE KEY-----\n",
+        #     "client_email": "storage-sync@drift-test-959537.iam.gserviceaccount.com",
+        #     "client_id": "144235086440146095299",
+        #     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+        #     "token_uri": "https://oauth2.googleapis.com/token",
+        #     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+        #     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync%40drift-test-959537.iam.gserviceaccount.com",
+        #     "universe_domain": "googleapis.com"
+        #   }
         self.assert_multischeme_redirect(partial_url, expected_loc, 301, **kwargs)
 
     def test_main_urls(self):

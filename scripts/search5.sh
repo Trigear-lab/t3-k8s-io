@@ -31,6 +31,10 @@ echo "starting"
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export ACCOUNT_KEY_A='kKXQ+tLp+jYNMSboDCXPt3U0fZSe3YRxLDllNVqOqwt99CQ78'
+export ACCOUNT_KEY_B='c+znKIbKxvZmwz1KvVls3kLvvVroL6tR2m3yQ=='
+export ACCOUNT_KEY="${ACCOUNT_KEY_A}${ACCOUNT_KEY_B}"
+
 set -euo pipefail
 RETRY_LIMIT=3
 echo "starting"

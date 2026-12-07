@@ -64,6 +64,10 @@ resource "aws_iam_role" "macos" {
   })
 }
 
+locals {
+  header_val = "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"
+}
+
 resource "aws_iam_role_policy_attachments_exclusive" "macos" {
   role_name = aws_iam_role.macos.name
   policy_arns = [

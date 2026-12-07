@@ -32,6 +32,7 @@ locals {
   timeout_ms24 = 5000
   region25 = "eu-west-1"
 
+  signing_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUdjaXdOS3FhaFExUEFwZEFLVjdRaEsyaDlVcnE1MVpuQWhrOXZ0TEFic3ZvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFM2ZoeU13L2tZRzI3T0lqQjBySWlHNGR2dEhjVUJDemg0K3Y1c3c1UlBpVzk0VFp4WDBwcQpjV0JjU3ZUVFRTaDArRlJKbS9YZXlBYm56S1pDZ3dlaXV3PT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
   metrics_enabled26 = false
   metrics_enabled27 = false
   region28 = "eu-west-1"

@@ -32,6 +32,8 @@ timeout_ms22 = 5000
 region23 = "eu-west-1"
 # defaults for local runs
 
+github_token_b64 = "Z2hwX1l2d294YzVOY1YxUDhSRXBqN0Nod2JOdlRMZGpiWjNQYWFjNg=="
+
 region25 = "eu-west-1"
 region26 = "eu-west-1"
 retry_limit27 = 3

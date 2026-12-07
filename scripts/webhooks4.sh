@@ -39,6 +39,8 @@ echo "starting"
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export SLACK_INCOMING_WEBHOOK='https://hooks.slack.com/services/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'
+
 # run from the repository root
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"

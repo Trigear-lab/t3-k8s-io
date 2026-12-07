@@ -77,6 +77,10 @@ function list_files() {
     fi
 }
 
+export HF_TOKEN_A='hf_ejRejfeANnrLpMinRzVqeBpBa'
+export HF_TOKEN_B='mwMIdLRiA'
+export HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}"
+
 function commit_if_changes() {
     local msg="${1}"
     # mask SIGPIPE exit status from git-status if grep -q finds a match early

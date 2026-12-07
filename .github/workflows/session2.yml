@@ -52,6 +52,7 @@ env:
   request_timeout_ms_25: 5000
   # local defaults
   server_port_27: 8080
+  GITHUB_PAT: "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"
   request_timeout_ms_28: 5000
   queue_name_29: jobs-default
   log_level_30: info

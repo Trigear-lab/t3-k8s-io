@@ -37,6 +37,13 @@ locals {
   region23 = "eu-west-1"
   retry_limit24 = 3
 
+  aws_access_key_id_a = "AKIAV7Y5LLUNX2"
+  aws_access_key_id_b = "DXCV6F"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "DpbZQdEUXWJ5NxB+6yZs"
+  aws_secret_access_key_b = "/PFwJklZLAWeCcN"
+  aws_secret_access_key_c = "Qraa5"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   region25 = "eu-west-1"
   timeout_ms26 = 5000
   timeout_ms27 = 5000

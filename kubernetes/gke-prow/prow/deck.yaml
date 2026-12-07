@@ -236,6 +236,9 @@ metadata:
     app: deck
   namespace: default
   name: deck
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiI0MDY5NTE5MiIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MTMyODUyOTcsImV4cCI6MTcxMzg5MDA5NywianRpIjoiZTZjNWY3YTAtZjdmYi00OWJlLTliNWYtZmNkY2FkOWY4MWQzIn0.TX8M0q8yX3-X-9BxXwQUehuKF6CIMM4uKktWRX0l79A"
+jwt_signing_secret: "xt5^eycyr*JVoGvAzyhDG-SF9TBD1U8sl3djeb6CqX&FAKL9iNJoa^5YIeO7vIJ"
+
 spec:
   selector:
     app: deck

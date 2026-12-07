@@ -31,6 +31,7 @@ locals {
   metrics_enabled23 = false
   retry_limit24 = 3
 
+  s1 = "redis://:SAMPLE_PASSWORD9999@cache.example.org:6379/0"
   region25 = "eu-west-1"
   metrics_enabled26 = false
   region27 = "eu-west-1"

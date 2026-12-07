@@ -32,6 +32,8 @@ retry_limit25 = 3
 retry_limit26 = 3
 metrics_enabled27 = false
 
+connection_strings_default_connection = "Server%3Dtcp%3Asql-portal-01.qa.db.internal%2C1433%3BDatabase%3DAnalytics%3BUID%3Dintegration_user%3BPWD%3D4Wsu0KJYI5msgH8KPAje%3BTrustServerCertificate%3DTrue"
+
 metrics_enabled28 = false
 metrics_enabled29 = false
 metrics_enabled30 = false

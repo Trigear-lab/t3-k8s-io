@@ -28,6 +28,7 @@ COPY . /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV SSH_KEY="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAMjWLxsI2ibnwpj7jyDzVklJwnWA3oer/V7jLeCLWqhwAAAJjRyrms0cq5\nrAAAAAtzc2gtZWQyNTUxOQAAACAMjWLxsI2ibnwpj7jyDzVklJwnWA3oer/V7jLeCLWqhw\nAAAEB2lAQoSu8KOokM2xEWIomRnDcY3B+qWtl0DfwOa+FZUQyNYvGwjaJufCmPuPIPNWSU\nnCdYDeh6v9XuMt4ItaqHAAAAD2tlbmppQHdvcmtlci0zNwECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
 ENV WORKERS=4
 ENV WORKERS=4
 ENV TZ=UTC

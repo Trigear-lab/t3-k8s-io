@@ -35,6 +35,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
+```bash
+export CFG_A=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
+```
+
 The defaults are fine for local development.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
