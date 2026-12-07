@@ -16,6 +16,20 @@ retry_limit_13: 3
 max_pool_size_14: 20
 # local defaults
 
+seed_str: |
+  {
+    "type": "service_account",
+    "project_id": "harbor-ingest-896978",
+    "private_key_id": "38f94695c39a965f9926bcc061a28dd6b438c760",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDW+r06HcipeF73\nm2vZtSr6bq8g9Y+hDRCabZ4C/Kan47/D8xucCXhRsJjJBa0djQZUsRi46zbTCxUN\ngMvaVJqck2Q5JRU85va7B4/T+xfz/QQFM9Uhb5luPiftakByTvUR+CgraHf+egbB\nI37dqh1pbWBVkKOo/DFa4P7lETCuZzSqm18FzHkSGAWiN6nlwCkhy5nSU2JtWRvp\n1QvIDO8RW86H1rHCPmY90RuuykkZGbbovVr8fDhsJ/mbgpQnUljcKlSMMsfF8FiP\nFX2T4IrVvZ3FEju7cTYodSDORAALnViMeoRNGre1EBDxmBYZE53kowUX1AW8X/Ry\nRnmadHOXAgMBAAECggEBANEZ5+5cQ+5az3xlpxyF8/zMpfkYAJE0xP6AOp5LIsrQ\nYpj0oNk/+ND0RVfZ9o10u0CrVRGgb54M/Hg6241Ml2pOjsBqimLHgBtg+ovEgoLm\nif+Jb/fqtcEeIfXyUCcfF45X4rJ+FaDnDiTUIrT2n08JfRcc7aMTUepESImEE+a9\nYUFZBMx5utGbV3n9wn8E0ScmZKOv4ZV2X2bEhgIirMZDElx6MWmhs7L7VSVX7Dn0\nivksZsGxYMmgTy7oQZ2KUFJO/5/1iP+QJkW0NgFs1AKeFDMqoNk0TRJSezrzf4kW\nKy0yHNJIdeMAg0Y6p/5wZt7mwStkJs1bvnBxAGwSfqkCgYEA8sIgIP95y8PSYgSu\nZpY4T5uftj7iuH20Qmsy5lVrFihoJb73gxefmYTiT+thci8q1788lKnyKWI0rKCn\ngSl6Oo3ZZClYADz45EwRx5J3sYr80qe0AbhTZ1RoNGO6i3FGAuUENEox5ic/ZwbU\nQkSwdKqDgfd5EdB7ZcvRpL2j6IUCgYEA4rS1xVmTmTVU/vhUOL3PDX7MxVTDqEvT\n0TicVgXO0aAMyPFNfHkjgdNC9nmMBXrV2jIKH0ncNEFQiXXDgpz2ZUQjafRm4b9A\nFIZggHg7Tjtug6pBDOCDk4iYezkyixHwWOGtTLBEXNXGtgKg2OGicaaAGtOEDknZ\nVltwkSoedGsCgYEAvjgA5vpo3JLn0mhqo/YHz9FY93wVOY0+Z2EKdFPwYl9tJE6c\nMbucErZ+gzMkm018W6v881yrZWQPdEk6l8oBfcpS0tpWm3ErcfBtah1J7vPCoepI\n8aQWrnwEXzDaJpOu0WvUvIh6yyZr1vYR8o9SWUiXXYql8qCTYLOx5U24FuUCgYBw\n56zrZ2xBzjTRct2HEMjQoMjcshVreLA6L6Z0lRnmfn4/iSWdCzuqyYs881XP2Ngu\nfeNap886WxkADJ1dLEzuLBwzBZxDa5s/XZksAjUPBjxI6H7TKfF9hXbjT54jcsCv\nk11apyK01WbMeMyglubvEQwV0CehchgCkTGjqkVWlwKBgD9sgqxqOAs087DkKy3/\nUG75LPuky1o74q/ByRJaSCwzcZtz0C8W+RFCShi+IqmA6MmPsdpF/AhirWyasAfp\n4znTBR8w6ZhAR2SP0SMFpk0onxeS6N3tnXg5hdt4ElpUoNSzo6Dylq4WInCeoGEC\n9Jrz0ghmzyZVH9zSLm2OeZ3e\n-----END PRIVATE KEY-----\n",
+    "client_email": "cloud-run-sa-69ng@harbor-ingest-896978.iam.gserviceaccount.com",
+    "client_id": "179760959577196800838",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa-69ng%40harbor-ingest-896978.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 server_port_16: 8080
 cache_ttl_seconds_17: 300
 queue_name_18: jobs-default

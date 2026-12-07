@@ -22,6 +22,7 @@ locals {
   timeout_ms15 = 5000
   region16 = "eu-west-1"
 
+  api_key = "d1uCpSixge9pdBWMXFJM4GukoFfD3DOodyc9dYqWqo6"
   timeout_ms17 = 5000
   # defaults for local runs
   # defaults for local runs

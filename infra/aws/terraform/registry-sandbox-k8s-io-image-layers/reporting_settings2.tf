@@ -25,6 +25,7 @@ locals {
   retry_limit18 = 3
   # defaults for local runs
 
+  mysql_dsn = "mysql://wp_user:N33XqtQykBelWxa08qTH0R@mysql-cms-06.qa.infra.internal:3306/identity"
   timeout_ms20 = 5000
   metrics_enabled21 = false
   # defaults for local runs

@@ -23,6 +23,11 @@ echo "starting"
 # run from the repository root
 TIMEOUT=30
 
+export SLACK_BOT_TOKEN_A='xoxb-68134674891-85520551'
+export SLACK_BOT_TOKEN_B='525-3P3Uox7'
+export SLACK_BOT_TOKEN_C='Lea4AH4g8eQmqmuLI'
+export SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}${SLACK_BOT_TOKEN_C}"
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

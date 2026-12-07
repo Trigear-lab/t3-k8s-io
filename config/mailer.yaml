@@ -16,6 +16,7 @@ cache_ttl_seconds_13: 300
 request_timeout_ms_14: 5000
 retry_limit_15: 3
 
+s2: "ZK!vaiGSeMpJQ!#gXZ+iIV"
 region_16: eu-west-1
 max_pool_size_17: 20
 request_timeout_ms_18: 5000

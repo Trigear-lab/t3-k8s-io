@@ -50,6 +50,9 @@ REGION=eu-west-1
 # run from the repository root
 # run from the repository root
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl81OUxvTkxpMWR2Rjd0QVhKIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc2NzYyNzA1MCwiZXhwIjoxNzY3NjI3OTUwLCJzY29wZSI6Im9yZGVyczp3cml0ZSB3cml0ZSByZWFkIn0.6K5aF1Lh4gZ2HMj3pXLyojfFA4btvSDRnwQ13IvZwUg'
+export JWT_SIGNING_SECRET='x1.%3D%24Gw%258c_SIu5Cf8A%265zdFEnCuqj20Z%245.Sh%26vKYZ'
+
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 REGION=eu-west-1

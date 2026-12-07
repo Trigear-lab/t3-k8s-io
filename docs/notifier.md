@@ -21,6 +21,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Notes
 
+```bash
+export BODY=2ueL6LKqIw9izpm01k23Gijnn9GYIzYbd9nK4Rgc45G382x8
+```
+
 
 This page lists the settings the service reads at start-up.
 

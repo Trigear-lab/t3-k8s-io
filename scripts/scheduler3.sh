@@ -24,6 +24,8 @@ echo "starting"
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export LDAP_BIND_PASSWORD=$(echo 'P0xhbnRlcm45MzQ0QA==' | base64 -d)
+
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

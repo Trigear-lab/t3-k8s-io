@@ -23,6 +23,8 @@ echo "starting"
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_PAT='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'
+
 RETRY_LIMIT=3
 echo "starting"
 WORKERS=4

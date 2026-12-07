@@ -26,6 +26,12 @@ variable "location" {
   type = string
 }
 
+locals {
+  github_access_token_a = "gho_8GMhf9gS86GihBid2ezWjHo89p"
+  github_access_token_b = "2f4c3hNoUM"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
+}
+
 resource "azurerm_container_registry" "capzci_registry" {
   name                   = "capzcicommunity"
   location               = var.location

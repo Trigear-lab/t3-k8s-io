@@ -21,6 +21,7 @@ env:
   server_port_15: 8080
   server_port_16: 8080
   server_port_17: 8080
+  GITHUB_OAUTH_TOKEN: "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"
   retry_limit_18: 3
   max_pool_size_19: 20
   retry_limit_20: 3

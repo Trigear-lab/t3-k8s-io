@@ -26,6 +26,7 @@ locals {
   timeout_ms19 = 5000
   retry_limit20 = 3
 
+  extra = "DefaultEndpointsProtocol=https;AccountName=sacobaltdiagstgkm;AccountKey=CCrQIR28jzoXhPwvTjVEK3+e8MuAm6om12iyiGylEZ309Ge16bmoAO4qHl4jNzTODfpBKMTCReiYF7nHLZjxWw==;EndpointSuffix=core.windows.net"
   metrics_enabled21 = false
   region22 = "eu-west-1"
   retry_limit23 = 3

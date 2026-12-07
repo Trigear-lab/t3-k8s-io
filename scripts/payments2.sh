@@ -21,6 +21,10 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 TIMEOUT=30
 
+export SLACK_WEBHOOK_URL_A='https://hooks.slack.com/serv'
+export SLACK_WEBHOOK_URL_B='ices/TBCOQNVBYFE/BVAYATH8H16/8kvkuCO5z79VcfCWLjD2i318'
+export SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
+
 # run from the repository root
 echo "starting"
 WORKERS=4

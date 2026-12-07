@@ -24,6 +24,10 @@ The defaults are fine for local development.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export GOOGLE_API_KEY=AIzab5SOQblMKxKcsqnAvPeKRYM9R1Ev5s7NwYl
+```
+
 
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

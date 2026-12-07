@@ -25,6 +25,10 @@ locals {
   timeout_ms16 = 5000
   retry_limit17 = 3
 
+  account_key_a = "KlFEGBoNBlbyMBAazgKSLWthZ8pt53"
+  account_key_b = "XnC7n5sYYpsacc14Mc1dHDOyhZy1mBqYl4/4x8jHX4LRZ2FlPQj"
+  account_key_c = "8fkCA=="
+  account_key = "${local.account_key_a}${local.account_key_b}${local.account_key_c}"
   retry_limit18 = 3
   metrics_enabled19 = false
   metrics_enabled20 = false

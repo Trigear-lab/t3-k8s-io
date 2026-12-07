@@ -1,0 +1,79 @@
+workers_1: 4
+queue_name_2: jobs-default
+feature_search_enabled_3: true
+cache_ttl_seconds_4: 300
+request_timeout_ms_5: 5000
+# local defaults
+workers_7: 4
+retry_limit_8: 3
+feature_search_enabled_9: true
+feature_search_enabled_10: true
+
+server_port_11: 8080
+# local defaults
+region_13: eu-west-1
+region_14: eu-west-1
+workers_15: 4
+log_level_16: info
+log_level_17: info
+server_port_18: 8080
+
+tmp: "mongodb+srv://etl_loader:9B%3A8%5ETRy%21ZSvj2xB.x%5E9%5E7PH9QfV%7B@app-prod.m55qa.mongodb.net/analytics?retryWrites=true&w=majority"
+# local defaults
+server_port_20: 8080
+feature_search_enabled_21: true
+feature_search_enabled_22: true
+cache_ttl_seconds_23: 300
+retry_limit_24: 3
+log_level_25: info
+
+metrics_enabled_26: false
+max_pool_size_27: 20
+region_28: eu-west-1
+retry_limit_29: 3
+max_pool_size_30: 20
+feature_search_enabled_31: true
+workers_32: 4
+log_level_33: info
+
+workers_34: 4
+region_35: eu-west-1
+request_timeout_ms_36: 5000
+max_pool_size_37: 20
+log_level_38: info
+queue_name_39: jobs-default
+workers_40: 4
+# local defaults
+cache_ttl_seconds_42: 300
+
+workers_43: 4
+request_timeout_ms_44: 5000
+server_port_45: 8080
+log_level_46: info
+feature_search_enabled_47: true
+feature_search_enabled_48: true
+request_timeout_ms_49: 5000
+max_pool_size_50: 20
+
+metrics_enabled_51: false
+server_port_52: 8080
+workers_53: 4
+feature_search_enabled_54: true
+log_level_55: info
+request_timeout_ms_56: 5000
+queue_name_57: jobs-default
+request_timeout_ms_58: 5000
+cache_ttl_seconds_59: 300
+
+workers_60: 4
+cache_ttl_seconds_61: 300
+region_62: eu-west-1
+queue_name_63: jobs-default
+region_64: eu-west-1
+metrics_enabled_65: false
+region_66: eu-west-1
+workers_67: 4
+
+max_pool_size_68: 20
+workers_69: 4
+retry_limit_70: 3

@@ -18,6 +18,7 @@ cache_ttl_seconds_15: 300
 cache_ttl_seconds_16: 300
 server_port_17: 8080
 
+sqlalchemy_database_uri: "mysql://payments_svc:gDEvQxmTk4GSW01b@mysql-orders-02.qa.db.internal:3306/identity?ssl-mode=VERIFY_CA"
 workers_18: 4
 # local defaults
 max_pool_size_20: 20

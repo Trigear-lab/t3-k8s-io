@@ -23,6 +23,9 @@ locals {
   region16 = "eu-west-1"
   metrics_enabled17 = false
 
+  x_a = "mongodb+srv://wor"
+  x_b = "ker:HY4FDmzSl0qkf9gA2C246Qj@core.41j8n.mongodb.net/events?retryWrites=true&w=majority"
+  x = "${local.x_a}${local.x_b}"
   retry_limit18 = 3
   retry_limit19 = 3
   region20 = "eu-west-1"

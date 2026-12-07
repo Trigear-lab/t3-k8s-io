@@ -26,6 +26,7 @@ locals {
   retry_limit19 = 3
   timeout_ms20 = 5000
 
+  azure_storage_sas_token = "sv=2023-11-03&ss=qt&srt=sco&sp=rwl&se=2023-11-25T09%3A59%3A26Z&st=2023-11-24T09%3A58%3A47Z&spr=https&sig=KuNVuvKd0DeZdJW7co7qyhfNvK%2FdwadX0h8Ac0FGKvU%3D"
   # defaults for local runs
   metrics_enabled22 = false
   metrics_enabled23 = false

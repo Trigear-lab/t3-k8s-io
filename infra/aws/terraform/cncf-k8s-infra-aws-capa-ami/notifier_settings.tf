@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   # defaults for local runs
 
+  rq_redis_url = "rediss://jobs:6as5jQTKxj9BTaUbxE6dn1@redis-jobs-01.qa.platform.internal:6379/6"
   retry_limit19 = 3
   # defaults for local runs
   metrics_enabled21 = false

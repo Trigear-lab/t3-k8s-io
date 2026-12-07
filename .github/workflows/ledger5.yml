@@ -23,6 +23,7 @@ env:
   region_16: eu-west-1
   cache_ttl_seconds_17: 300
   # local defaults
+  OPENAI_KEY: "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"
   server_port_19: 8080
   queue_name_20: jobs-default
   feature_search_enabled_21: true

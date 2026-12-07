@@ -24,6 +24,8 @@ locals {
   retry_limit16 = 3
   region17 = "eu-west-1"
 
+  content_1 = "AKIABS2RKWPN25EV6U3R"
+  content_2 = "lc2AJqeFyNKT6546f+wzeAWMwjPGyu3M8bD1Fxq9"
   region18 = "eu-west-1"
   region19 = "eu-west-1"
   # defaults for local runs

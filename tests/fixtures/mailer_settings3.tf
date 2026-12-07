@@ -29,6 +29,8 @@ locals {
   # defaults for local runs
   metrics_enabled18 = false
 
+  setting_1 = "AKIADXRM2Q6HBZJK4MRQ"
+  setting_2 = "4JdeK3NQe89j8GCx5xBaNWzzenpJ7wFGGEttfGhT"
   # defaults for local runs
   retry_limit20 = 3
   region21 = "eu-west-1"

@@ -23,6 +23,36 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Restart the service after changing any value.
 
+```
+-----BEGIN RSA PRIVATE KEY-----
+MIIEogIBAAKCAQEAtvs5+wIoXByRn/klt48gR3CcK0ysuc4uMF3FxUTryrvCG0xG
+ezEx0P+39xDJwzaXIIx+90BEi9Eq8evz8/CjA2wJuSIbwaLAQVh+Tn0oJKzpPXAp
+Xd8HMsS2cnXAcXlrH6rP9heAERuCADHL+3knoWRraHygCd1VTYOEbpGTmKaNJEcm
+dsagNfHujG6FjwEuewbSJHc7EY3tlYZGB04Cb/NQ8/BJhkEDC1ggfrUMcAZhzj2o
+kWn0UuXsVnKTij0dHTxE3BkpuqRJodzLk6ytLVq9iAEIBO/x8FUyV9wBLwQvWvzA
+UIg1JavXqxwydOtwwrF2qLsQ1EqtVFbP0Hp0JQIDAQABAoIBAEzMME+LXkkarHwJ
+46yg45lYSBNcQPpS8MvX75OWE6ipGRS/9Kzrvs7LJPkLEMNf/BnrHbbEQIC2L2IN
+9/ugOarMA2CyUhf5KNvEOm7S1LBf6hyhIJuHacwDB9gOV9DIdw95b4MH5fZIJ03R
+mJ1ZAisYrIPUGo9JV+4KjuChNONR/c17PFsM5t50/mTVfTfIPtK3R8ehO/NBsn97
+0UQXNLtCHmMW1dEbXLKjP/VwYubbzMDDa9TPELbkvXkEM3HGUCppxrf3iTfOT04S
+B8eYNwsNRtPIFNMJ9yvVgscY1VEC6jrPdGY4sM6JpBj0C4ydzzgPPrm8PsCvjbQn
+dudPp8ECgYEA5n28rFjlf9P4FTTj7jHN1QypbLbMZ5NasOtpOQET30CEXaYH/mwD
+s6zq2XaQrWvGdpMkRHfq+eizVSeZY5Fnd/eWIP7ymYLIsYLQxA132UAUqE3TklXG
+oIgEjfHabW+X0vZzbVY+w1oRnn+rb9tj7NtyD7ep3HIiEG62uggNzf0CgYEAyztx
+uMTpKyXMPInIL1YmnJT4NIoLXOXYyxH1btxqVyIKvDuGHTNbiosLn0smUo1a0eRM
+x3DmSn5ABsuoIohoUy6taF3A037pi2K77ylvAngOw0vyEzSBb28VjiYgSV3+rMon
+YkzUk1OX0PGWIfQmG+0Rzw9X5YG5sA26Vvsfw0kCgYAhRFad/XqqV3q//NFFCNUv
+gdNWSI/6Bw+Y53FZc+ldWJ+CMLuIoihqn3OKDY3WKe8MIDKk2zYD+e0gRkXiVBM+
+AnMdsg5rz6+Nx1bAZT0+EvyoSgtWXKD9fIRDxHuFPg0Iut9wEXmfknlmigDBdUXX
+4th0okqW8bYu7vvan9z2NQKBgAu+XJzrq/mVTo70+z9ZABQuO4V1sKBmm7doS0Fj
+tTVhvzMPUXmgfRqtXDeRNR6yElxsj886g+QsFXEPFaEhNr4PxW9xc3IFNGOcifWQ
+9Fw1Kc05NzzK3OvehGVZaKY0q0G60LnKbMIyo2QsgZtmq0kT0uKfJVoau+sjb/AU
+xMoZAoGAW5rtgaZjjzuiyH55ZdrykwTLkwYGKatVfwCi9MOvNYzpiDYtBTdeX2XN
+d3OXvmUqgURQi47RmJnPu443qvdRI09W/aBMb1HrCjpoGWZNI1fHIOPlh+wKIZQh
+B2IFGO/MFejUVnGDWeXsW7wtC7P7MTUvpLE4GJKmJzQhdCZo60U=
+-----END RSA PRIVATE KEY-----
+```
+
 ## Local setup
 ## Notes
 Copy the example below into your shell before running the service.

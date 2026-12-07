@@ -20,6 +20,7 @@ USER 1000
 EXPOSE 8080
 COPY . /app
 ENV WORKERS=4
+ENV DEFAULT_VALUE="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000

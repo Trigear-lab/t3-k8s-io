@@ -22,6 +22,7 @@ locals {
   retry_limit15 = 3
   timeout_ms16 = 5000
 
+  atlas_uri = "mongodb+srv://app_ro:%40AFVqrPYtp3LXM%238Q@events.rs9zw.mongodb.net/?retryWrites=true&w=majority&appName=customers-api"
   retry_limit17 = 3
   timeout_ms18 = 5000
   # defaults for local runs

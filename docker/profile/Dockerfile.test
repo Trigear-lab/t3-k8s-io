@@ -20,6 +20,7 @@ ENV LOG_LEVEL=info
 # runtime defaults
 # runtime defaults
 COPY . /app
+ENV SLACK_OAUTH_TOKEN="xoxp-4585099496-11472154181-84745578488-b67bbdd035cfe96d52a7bf0dab7338de"
 COPY . /app
 COPY . /app
 COPY . /app

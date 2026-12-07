@@ -17,6 +17,7 @@ log_level_14: info
 metrics_enabled_15: false
 workers_16: 4
 
+slack_webhook: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
 region_17: eu-west-1
 log_level_18: info
 metrics_enabled_19: false

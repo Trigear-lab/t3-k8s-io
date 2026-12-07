@@ -23,6 +23,7 @@ locals {
   retry_limit16 = 3
   region17 = "eu-west-1"
 
+  bearer_token = "e38d327003f716413156cfb7f0cb71b1"
   # defaults for local runs
   timeout_ms19 = 5000
   retry_limit20 = 3

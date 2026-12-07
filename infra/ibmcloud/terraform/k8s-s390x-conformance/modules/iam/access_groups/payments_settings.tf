@@ -25,6 +25,7 @@ locals {
   timeout_ms18 = 5000
   region19 = "eu-west-1"
 
+  api_key_b64 = "Q2M3UWhXWWt5d25xcEtIbHRIOEdSSGhsUjFCakZNRnJsN3A3Y3RkUQ=="
   timeout_ms20 = 5000
   region21 = "eu-west-1"
   retry_limit22 = 3

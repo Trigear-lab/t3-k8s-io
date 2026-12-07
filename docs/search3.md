@@ -22,6 +22,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
+```bash
+export GH_TOKEN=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
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

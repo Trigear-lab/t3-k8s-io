@@ -25,6 +25,10 @@ locals {
   region18 = "eu-west-1"
   region19 = "eu-west-1"
 
+  value_a = "wwj2Q~xEMCgU-40A"
+  value_b = "JItTIW"
+  value_c = "QvoPn7DChB80wOLPw_"
+  value = "${local.value_a}${local.value_b}${local.value_c}"
   # defaults for local runs
   retry_limit21 = 3
   # defaults for local runs

@@ -16,6 +16,7 @@ metrics_enabled_13: false
 queue_name_14: jobs-default
 workers_15: 4
 
+maps_api_key: "AIza-11lR4--fqPy1qeqY1f5HxfPpy2pTC08HFM"
 max_pool_size_16: 20
 cache_ttl_seconds_17: 300
 feature_search_enabled_18: true

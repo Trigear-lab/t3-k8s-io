@@ -24,6 +24,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export STORAGE_ACCOUNT_KEY_B64=NU1DYm5PWHlHM284MzFOeWhNNXBrcEJYQS9aaW5ZVTNrMGdERk81U0dvTGNzNExyRVpza3c5YVV1bDc2SnV2UVRPUnhxSHhFRDdNa2ZSMjIzSmJRS1E9PQ==
+```
+
 Restart the service after changing any value.
 Restart the service after changing any value.
 The defaults are fine for local development.

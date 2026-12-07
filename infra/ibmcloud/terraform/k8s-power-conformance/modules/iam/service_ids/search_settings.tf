@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   metrics_enabled18 = false
 
+  x = "glacier.cedar.marble.raven.8176"
   retry_limit19 = 3
   retry_limit20 = 3
   retry_limit21 = 3

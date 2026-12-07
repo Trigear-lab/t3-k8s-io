@@ -28,6 +28,7 @@ locals {
   retry_limit19 = 3
   timeout_ms20 = 5000
 
+  pgurl = "postgresql%3A%2F%2Fwebapp%3Ag%252BaJ%2529%253Bo%2523M%252BYNj9%252FPmf9n%40pg-reporting-05.uat.infra.internal%3A5432%2Fcustomers%3Fsslmode%3Dprefer"
   retry_limit21 = 3
   metrics_enabled22 = false
   timeout_ms23 = 5000

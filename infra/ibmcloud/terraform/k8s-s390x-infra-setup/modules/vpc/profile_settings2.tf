@@ -25,6 +25,7 @@ locals {
   # defaults for local runs
   timeout_ms16 = 5000
 
+  apns_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIGyHG5Gzjs1Iu6CokXWkcGRP8c%2FHDTnpt061tgnDF1q8oAoGCCqGSM49%0AAwEHoUQDQgAE9fqn1g9kvKqBJpPoQkOR9jLDpmJwVng2sNVJxP7twwRvpliraRG%2F%0A7CTTjgfb6%2B%2F80CwslOE8mlOmJqSujYjGAw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   # defaults for local runs
   timeout_ms18 = 5000
   region19 = "eu-west-1"

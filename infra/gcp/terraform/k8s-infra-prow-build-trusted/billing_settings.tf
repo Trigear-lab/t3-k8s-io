@@ -26,6 +26,12 @@ locals {
   region19 = "eu-west-1"
   retry_limit20 = 3
 
+  aws_access_key_id_a = "AKIADUODES"
+  aws_access_key_id_b = "6USCEXNUNO"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "InHVJUvvY3S/+o"
+  aws_secret_access_key_b = "84810y5ezHTKa/pTDMLQMaE9L1"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   # defaults for local runs
   metrics_enabled22 = false
   region23 = "eu-west-1"

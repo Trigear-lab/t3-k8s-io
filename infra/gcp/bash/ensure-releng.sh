@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export AZURE_STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=stledgermediatest78281;AccountKey=6kReRBxSnvj6V4nQB8Xpc+89cvQAMywhwOCbJgYY0lpYIVdC0rRVDxP4hHZ+fO24rmuEsSRhwWt9s9PVH76jDQ==;EndpointSuffix=core.windows.net'
+
 # This script is used to ensure Release Engineering subproject owners have the
 # appropriate access to SIG Release prod GCP projects.
 #

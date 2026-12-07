@@ -19,6 +19,7 @@ env:
   metrics_enabled_13: false
   queue_name_14: jobs-default
   region_15: eu-west-1
+  DATABASE_URL: "mysql://app_ro:ZH9fWm0xpKEDuHxeF5JZ@mysql-cms-03.uat.platform.internal:3306/app_production"
   cache_ttl_seconds_16: 300
   server_port_17: 8080
   max_pool_size_18: 20

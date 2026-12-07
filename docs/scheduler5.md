@@ -25,6 +25,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export API_KEY=pRwQ2GHRLkBvK1DiSsvVn6GlBybesTlKdaUaiorWdP1OL
+```
+
 Restart the service after changing any value.
 ## Local setup
 Restart the service after changing any value.

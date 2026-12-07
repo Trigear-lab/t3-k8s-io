@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "azureWebJobsStorage": "DefaultEndpointsProtocol\u003dhttps\u003bAccountName\u003dsasablelakeqalzgdc\u003bAccountKey\u003djXYfSm7nzmZxHYIqtzJ1q0brbT4iJM2x6r6ZYT4O9raNhcsuUMEusgjGGiR7ms1EH8bN\u002fpolG\u002bbWaBgZ\u002fdLeJQ\u003d\u003d\u003bEndpointSuffix\u003dcore.windows.net",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

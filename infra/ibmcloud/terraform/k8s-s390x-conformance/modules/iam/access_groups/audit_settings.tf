@@ -28,6 +28,7 @@ locals {
   region19 = "eu-west-1"
   retry_limit20 = 3
 
+  api_key = "CDSIyLaK5TOGxwc7kajq5Cs6vQAvdib34ZgHh"
   metrics_enabled21 = false
   region22 = "eu-west-1"
   region23 = "eu-west-1"

@@ -22,6 +22,8 @@ env:
   max_pool_size_16: 20
   metrics_enabled_17: false
   # local defaults
+  TEXT_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6Ijc4NzUzMDcwIiwiaWF0IjoxNzQ0MjM2NzA0LCJleHAiOjE3NDQyNDAzMDQsInNjb3BlIjoicHJvZmlsZSB3cml0ZSJ9.QVoFm425cJlk_gMsRD87NqRM50JjCR-rgHPh3L84rts"
+  TEXT_2: "6RhKfYra2Y2myjUMBpTtuqDmsKyraMiKkWIpIHJfH0y"
   max_pool_size_19: 20
   log_level_20: info
   # local defaults

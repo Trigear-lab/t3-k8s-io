@@ -20,6 +20,7 @@ env:
   feature_search_enabled_14: true
   workers_15: 4
   metrics_enabled_16: false
+  DB_URI: "mongodb%2Bsrv%3A%2F%2Fworker%3A9jhFg3ov40eHR4FzWTmpP%40cluster0.weg83.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority"
   # local defaults
   workers_18: 4
   metrics_enabled_19: false

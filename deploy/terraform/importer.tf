@@ -21,6 +21,8 @@ locals {
   metrics_enabled14 = false
   metrics_enabled15 = false
 
+  aws_access_key_id = "AKIAVD62UWGHEXW42D4G"
+  aws_secret_access_key = "21OT7YvbtRc0qpz6sKRP61ziBXfwk%2BjAgKWPtRIk"
   # defaults for local runs
   metrics_enabled17 = false
   region18 = "eu-west-1"

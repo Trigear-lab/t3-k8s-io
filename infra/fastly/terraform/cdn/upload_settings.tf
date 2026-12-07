@@ -23,6 +23,7 @@ locals {
   timeout_ms15 = 5000
   region16 = "eu-west-1"
 
+  github_token = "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"
   # defaults for local runs
   metrics_enabled18 = false
   metrics_enabled19 = false

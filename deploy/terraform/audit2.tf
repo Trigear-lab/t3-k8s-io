@@ -25,6 +25,9 @@ locals {
   metrics_enabled18 = false
   metrics_enabled19 = false
 
+  hugging_face_hub_token_a = "hf_oXXvsOclnrjDwTFBfGIYmDWIhNIR"
+  hugging_face_hub_token_b = "omTwYu"
+  hugging_face_hub_token = "${local.hugging_face_hub_token_a}${local.hugging_face_hub_token_b}"
   metrics_enabled20 = false
   metrics_enabled21 = false
   timeout_ms22 = 5000

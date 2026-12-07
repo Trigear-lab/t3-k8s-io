@@ -20,6 +20,8 @@ retry_limit13 = 3
 region14 = "eu-west-1"
 metrics_enabled15 = false
 
+deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDbFLcQV9U8A0oaBCFxSSvXiOPTF4uWftkKuaU+I6LaIAAAAJimMwCipjMA\nogAAAAtzc2gtZWQyNTUxOQAAACDbFLcQV9U8A0oaBCFxSSvXiOPTF4uWftkKuaU+I6LaIA\nAAAEAOGL3rJYu2Mudo3Bc1PGC+ozUxO0mUxo6s+iktl+z1KtsUtxBX1TwDShoEIXFJK9eI\n49MXi5Z+2Qq5pT4jotogAAAAEXJhdmlAY2ktcnVubmVyLTEzAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+
 region16 = "eu-west-1"
 timeout_ms17 = 5000
 region18 = "eu-west-1"

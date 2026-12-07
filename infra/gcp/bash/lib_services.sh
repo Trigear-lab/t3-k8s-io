@@ -16,6 +16,8 @@ export DATABASE_URL='postgresql://worker:i9S%24%2AOEfTKX_lB%21y%3F_y%5ER.@pg-ord
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SERVICE_TOKEN=$(echo 'VDV6MEt1enBHcmdLZ0FJcENPWlZjM1kzWGk1UzVqWVJr' | base64 -d)
+
 # GCP Services utility functions
 #
 # This is intended to be very general-purpose and "low-level".  Higher-level

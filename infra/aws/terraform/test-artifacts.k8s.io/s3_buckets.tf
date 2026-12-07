@@ -54,6 +54,10 @@ module "bucket_ap-south-1" {
   prefix = var.prefix
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=saledgerlogsstg24;AccountKey=ITBsfKO6OdGmn9Pyb3HMXdDY64qADW5OOJeporYOvw0HAsmO+UC/n0o+jNBC7Yo+6wxLcE6Y9h6SSJkEwfvJww==;EndpointSuffix=core.windows.net"
+}
+
 module "bucket_ap-southeast-1" {
   source = "./s3"
 

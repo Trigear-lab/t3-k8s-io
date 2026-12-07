@@ -25,6 +25,11 @@ Restart the service after changing any value.
 
 ## Local setup
 
+```bash
+export REF_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoidXNyX2FWbWU5SWE1TnhzNmpUNmYiLCJpYXQiOjE3MzA1NDQyODUsImV4cCI6MTczMDU0NTE4NX0.uAdVHycZFsGiGqnd7vhChv0ZanEkQNPPTmoX9hBSRuI
+export REF_2=ZrMUYf8p1IojVAJ6zQXspvFQxEK7UfLI2pR7U
+```
+
 The defaults are fine for local development.
 ## Local setup
 

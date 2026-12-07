@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   timeout_ms17 = 5000
 
+  mongodb_uri = "mongodb%2Bsrv%3A%2F%2Fsvc_billing%3AVZTi52%253Fv8g%253A%2528%252F0MW%255D4oPoKhut%255Bsl%257DPbr%40cluster0.a0avf.mongodb.net%2Fcatalog%3FretryWrites%3Dtrue%26w%3Dmajority"
   # defaults for local runs
   retry_limit19 = 3
   region20 = "eu-west-1"

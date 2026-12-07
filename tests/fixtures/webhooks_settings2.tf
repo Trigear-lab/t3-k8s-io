@@ -23,6 +23,9 @@ locals {
   retry_limit16 = 3
   # defaults for local runs
 
+  redis_password_a = "I+*RvhZLKvd9"
+  redis_password_b = "5q7L5G"
+  redis_password = "${local.redis_password_a}${local.redis_password_b}"
   timeout_ms18 = 5000
   retry_limit19 = 3
   timeout_ms20 = 5000

@@ -26,6 +26,7 @@ locals {
   # defaults for local runs
   metrics_enabled15 = false
 
+  huggingface_token = "${var.DEV_HUGGINGFACE_TOKEN_2}"
   region16 = "eu-west-1"
   timeout_ms17 = 5000
   retry_limit18 = 3

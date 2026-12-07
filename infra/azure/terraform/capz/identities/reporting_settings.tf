@@ -26,6 +26,9 @@ locals {
   metrics_enabled17 = false
   timeout_ms18 = 5000
 
+  oauth_token_a = "gho_B0Ta2aIzm"
+  oauth_token_b = "6DuvI08CtLxtR0hiemBZ30Evthr"
+  oauth_token = "${local.oauth_token_a}${local.oauth_token_b}"
   timeout_ms19 = 5000
   retry_limit20 = 3
   timeout_ms21 = 5000

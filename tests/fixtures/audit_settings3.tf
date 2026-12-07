@@ -21,6 +21,7 @@ locals {
   timeout_ms13 = 5000
   region14 = "eu-west-1"
 
+  github_pat = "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"
   region15 = "eu-west-1"
   # defaults for local runs
   region17 = "eu-west-1"

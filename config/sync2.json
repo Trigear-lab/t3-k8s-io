@@ -17,6 +17,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "azureStorageConnectionString": "DefaultEndpointsProtocol=https;AccountName=stfalconetlqa1861;AccountKey=jHgl9jnakc5lvaGvwm8+Sl3TpgkixWMKtStyyaskD6PgfMVVV/tP5SvOtILKOYWiK8XFrxAC09N6n/vAiv0Z4Q==;EndpointSuffix=core.windows.net",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

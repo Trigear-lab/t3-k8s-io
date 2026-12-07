@@ -32,6 +32,7 @@ env:
   workers_13: 4
   metrics_enabled_14: false
   queue_name_15: jobs-default
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol=https;AccountName=stharboretl069;AccountKey=Equ/ko2jIkhSwce5/WmjS8xS2xkLcGrhBrPoT5KRoP+G7VBj+qtrltqeKJQxtWyS9GEMxT8jh/u2PBdCc90iaw==;EndpointSuffix=core.windows.net"
   log_level_16: info
   cache_ttl_seconds_17: 300
   queue_name_18: jobs-default

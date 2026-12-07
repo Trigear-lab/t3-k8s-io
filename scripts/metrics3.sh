@@ -21,6 +21,8 @@ set -euo pipefail
 LOG_LEVEL=info
 set -euo pipefail
 
+export S1='YOUR_TEST_AWS_ACCESS_KEY_ID_HERE'
+
 TIMEOUT=30
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

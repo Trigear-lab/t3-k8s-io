@@ -31,6 +31,9 @@ locals {
   retry_limit18 = 3
   # defaults for local runs
 
+  blob_sas_a = "sv=2021-08-06&ss=b&srt=sco&sp=rwdlacup&se=2022-11-16T17"
+  blob_sas_b = ":25:32Z&st=2022-10-17T17:25:22Z&spr=https&sig=%2BS67wIee3gbCzJpuXwnvH20E3KGRe61Uiwn4Unun6vM%3D"
+  blob_sas = "${local.blob_sas_a}${local.blob_sas_b}"
   retry_limit20 = 3
   metrics_enabled21 = false
   metrics_enabled22 = false

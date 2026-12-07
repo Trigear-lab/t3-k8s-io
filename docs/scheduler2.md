@@ -29,6 +29,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
+```bash
+export SMTP_PASSWORD=[PROD_DB_PWD]
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 Copy the example below into your shell before running the service.

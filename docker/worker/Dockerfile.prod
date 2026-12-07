@@ -20,6 +20,7 @@ ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV GH_PAT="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"
 ENV TZ=UTC
 # runtime defaults
 EXPOSE 8080

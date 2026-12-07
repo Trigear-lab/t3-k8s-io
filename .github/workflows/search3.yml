@@ -21,6 +21,8 @@ env:
   request_timeout_ms_15: 5000
   queue_name_16: jobs-default
   feature_search_enabled_17: true
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMTMwOTAxMzEiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTY3NTk1ODExNywiZXhwIjoxNjc1OTU4NDE3fQ.9kyX52wP7BCedLPzaLp7vzKUquisrcgoSM_DD7nQFAY"
+  JWT_SIGNING_SECRET: "u3QiVQxxqGYIZlWkxr27Pfq4f9jULb2U6zuu"
   region_18: eu-west-1
   queue_name_19: jobs-default
   log_level_20: info

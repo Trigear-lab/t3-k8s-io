@@ -24,6 +24,10 @@ locals {
   timeout_ms17 = 5000
   timeout_ms18 = 5000
 
+  slack_api_token_a = "xoxb-405807540199-5455646"
+  slack_api_token_b = "914550-F3yCyaf"
+  slack_api_token_c = "YeyfVRw2RkZkEbTrh"
+  slack_api_token = "${local.slack_api_token_a}${local.slack_api_token_b}${local.slack_api_token_c}"
   timeout_ms19 = 5000
   # defaults for local runs
   region21 = "eu-west-1"

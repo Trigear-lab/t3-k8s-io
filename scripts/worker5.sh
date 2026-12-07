@@ -22,6 +22,8 @@ echo "starting"
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export ACCOUNT_KEY='MzU6qPyUsta5Z+CxYZR+vz1zKd91A39HABg78bbqI93CC8YWLNDbczRGYNFUDNogZfO2E7W+XhejtV69UTJCiw=='
+
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

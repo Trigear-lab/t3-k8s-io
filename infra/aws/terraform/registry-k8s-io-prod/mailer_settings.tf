@@ -22,6 +22,7 @@ locals {
   timeout_ms15 = 5000
   region16 = "eu-west-1"
 
+  slack_token = "${var.STAGING_SLACK_OAUTH_TOKEN_DEFAULT}"
   timeout_ms17 = 5000
   timeout_ms18 = 5000
   metrics_enabled19 = false

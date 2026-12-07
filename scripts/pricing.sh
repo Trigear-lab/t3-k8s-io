@@ -21,6 +21,9 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export AWS_ACCESS_KEY_ID='AKIADGTXPXHSEDYERB6Q'
+export AWS_SECRET_ACCESS_KEY='bdo7AVkkvH6q9EXAHYTgOup%2B7KmLibxsExaxCa0E'
+
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 # run from the repository root

@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   region18 = "eu-west-1"
 
+  build_id = "57204784-9b40-4d0a-9dca-9331f11bbc57"
   metrics_enabled19 = false
   timeout_ms20 = 5000
   # defaults for local runs

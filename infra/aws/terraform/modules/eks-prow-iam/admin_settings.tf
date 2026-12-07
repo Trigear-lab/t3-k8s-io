@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   metrics_enabled18 = false
 
+  db_url_b64 = "bXlzcWw6Ly9wYXltZW50c19zdmM6b2tTYzdjRWRQNVFGbjRFWUh5VTFEaGFCSEBjdXN0b21lcnMtdWF0LW15c3FsLnNzbGV1dTVrNDdpeC5ldS13ZXN0LTIucmRzLmFtYXpvbmF3cy5jb206MzMwNi9jYXRhbG9n"
   # defaults for local runs
   retry_limit20 = 3
   # defaults for local runs

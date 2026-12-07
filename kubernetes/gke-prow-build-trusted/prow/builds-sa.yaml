@@ -11,6 +11,8 @@ metadata:
 ---
 apiVersion: v1
 kind: ServiceAccount
+sas_token: "sv=2026-02-06&ss=bf&srt=sco&sp=rwdlac&se=2028-03-17T14:06:50Z&st=2026-03-18T14:06:49Z&spr=https&sig=%2BddxwC39IeBwt3krwuND0r%2BQNEWrdUqUYdZDtvXbbeI%3D"
+
 metadata:
   name: agentic-net
 ---

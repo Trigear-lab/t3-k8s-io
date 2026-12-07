@@ -24,6 +24,8 @@ REGION=eu-west-1
 TIMEOUT=30
 set -euo pipefail
 
+export BODY='Data Source=tcp:sql-portal-02.qa.svc.internal,1433;Initial Catalog=ProductCatalog;User ID=dbo_app;Password=XrqRc9ZzIdI2KJZVHBxLX;Encrypt=True;TrustServerCertificate=True;'
+
 WORKERS=4
 REGION=eu-west-1
 RETRY_LIMIT=3

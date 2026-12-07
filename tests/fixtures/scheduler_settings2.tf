@@ -27,6 +27,7 @@ locals {
   # defaults for local runs
   region19 = "eu-west-1"
 
+  param = "xoxp-249972723544-8152942666-116265404102-1f26b82ba97f3807499e9914ffbb8ffe"
   metrics_enabled20 = false
   timeout_ms21 = 5000
   region22 = "eu-west-1"

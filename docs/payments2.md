@@ -21,6 +21,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-2082754125013-2160085222-2jxJmYUIVBvzXRFvkFgZlZlP
+```
+
 ## Local setup
 The defaults are fine for local development.
 ## Local setup

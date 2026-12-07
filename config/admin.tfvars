@@ -20,6 +20,9 @@ retry_limit14 = 3
 # defaults for local runs
 timeout_ms16 = 5000
 
+jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjR3hoZEdadmNtMHVhVzUwWlhKdVlXd2lMQ0p6ZFdJaU9pSm1ZV0l4TjJNM05TMDRaR1F3TFRSaE9UUXRZamc1WVMxa09UTmtOVGRqWlRCa1pEVWlMQ0poZFdRaU9pSnBiblJsY201aGJDMTBiMjlzY3lJc0ltbGhkQ0k2TVRjek1EWTFNak0zTXl3aVpYaHdJam94TnpNd05qVXpNamN6ZlEudUlnNk94bGduVFNCRTlqNFhyQ0JhQTBmMnBNZWNaRmhrc2hRUGNfUnA2UQ=="
+jwt_signing_secret_b64 = "NmZHUHZtJlZPcHZMaHZwcnpRdXJRRlUmejEzU2V1T28kflF6UCNYeVJ5PSouTXJjNQ=="
+
 retry_limit17 = 3
 retry_limit18 = 3
 timeout_ms19 = 5000

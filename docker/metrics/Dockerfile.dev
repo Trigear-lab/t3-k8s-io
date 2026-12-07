@@ -18,6 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV S1="postgres%3A%2F%2Fmigrator%3AsaaqpfeAcMalltugJD7V%40ledger-prod-db.0uvnkd2cyj3p.us-east-1.rds.amazonaws.com%3A5432%2Fpayments"
 ENV WORKERS=4
 ENV TZ=UTC
 USER 1000

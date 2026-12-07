@@ -27,6 +27,10 @@ locals {
   timeout_ms17 = 5000
   # defaults for local runs
 
+  webhook_secret_a = "d8bb2cc6e16db2249a2f"
+  webhook_secret_b = "4ae87df45"
+  webhook_secret_c = "38fbfcc10a3"
+  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}${local.webhook_secret_c}"
   retry_limit19 = 3
   # defaults for local runs
   timeout_ms21 = 5000

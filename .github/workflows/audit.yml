@@ -21,6 +21,7 @@ env:
   feature_search_enabled_14: true
   feature_search_enabled_15: true
   max_pool_size_16: 20
+  GITHUB_OAUTH_TOKEN: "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"
   cache_ttl_seconds_17: 300
   max_pool_size_18: 20
   retry_limit_19: 3

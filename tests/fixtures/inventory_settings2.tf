@@ -26,6 +26,7 @@ locals {
   timeout_ms18 = 5000
   timeout_ms19 = 5000
 
+  azure_sql_connectionstring = "Server%3Dtcp%3Abilling-dev-sql-lotu.database.windows.net%2C1433%3BInitial%20Catalog%3DCustomers%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dsvc_billing%3BPassword%3D4zpuzWdUuhxYO6leLv4TVw33YJe%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
   timeout_ms20 = 5000
   retry_limit21 = 3
   timeout_ms22 = 5000

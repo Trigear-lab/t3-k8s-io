@@ -20,6 +20,8 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 echo "starting"
 
+export API_KEY='UsbSg3bXU2kWq4pMcLYHj74YrcAVoLVsz9dxcKpHtg46OC'
+
 # run from the repository root
 WORKERS=4
 WORKERS=4

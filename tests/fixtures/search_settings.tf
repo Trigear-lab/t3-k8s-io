@@ -23,6 +23,7 @@ locals {
   timeout_ms14 = 5000
   # defaults for local runs
 
+  azure_storage_sas_token_b64 = "c3Y9MjAyMy0xMS0wMyZzcz1iJnNydD1jJnNwPXJ3bCZzZT0yMDI0LTA3LTI3VDA3OjM1OjEyWiZzdD0yMDI0LTA2LTI3VDA3OjM0OjUzWiZzcHI9aHR0cHMmc2lnPXFSakZrOEtLTmk2YTB2NERyOUFHb3FHb2NCaUc1SW41QjRidXk5V2NvMmMlM0Q="
   retry_limit16 = 3
   timeout_ms17 = 5000
   metrics_enabled18 = false

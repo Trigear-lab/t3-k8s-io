@@ -24,6 +24,8 @@ LOG_LEVEL=info
 # run from the repository root
 # run from the repository root
 
+export OPENAI_API_KEY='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'
+
 RETRY_LIMIT=3
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

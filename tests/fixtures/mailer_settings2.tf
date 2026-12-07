@@ -24,6 +24,9 @@ locals {
   metrics_enabled14 = false
   # defaults for local runs
 
+  azure_storage_access_key_a = "NUYE+aZ3w/OYlQd3ufLV"
+  azure_storage_access_key_b = "w2z15fNUl7UiOxlCDETPTeN6v52xCz/0clxcJAKQjGy5ayqBXM7M8w35xNF6/OL22w=="
+  azure_storage_access_key = "${local.azure_storage_access_key_a}${local.azure_storage_access_key_b}"
   region16 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

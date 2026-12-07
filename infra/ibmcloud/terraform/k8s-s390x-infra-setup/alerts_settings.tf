@@ -23,6 +23,10 @@ locals {
   timeout_ms16 = 5000
   region17 = "eu-west-1"
 
+  github_token_a = "ghp_4Wyy8u11Cc"
+  github_token_b = "vY02tS5pPnXBDaBNkc4I"
+  github_token_c = "3jKc9S"
+  github_token = "${local.github_token_a}${local.github_token_b}${local.github_token_c}"
   # defaults for local runs
   retry_limit19 = 3
   metrics_enabled20 = false

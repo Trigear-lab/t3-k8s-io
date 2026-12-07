@@ -20,6 +20,7 @@ env:
   workers_14: 4
   request_timeout_ms_15: 5000
   region_16: eu-west-1
+  ANTHROPIC_API_KEY: "sk-ant-api03-AuwS4nstL09OVAK0eXIXv9IyQCr0JbQBh7eiz1l4cqdDBlAJm6_64JfPNwPR2NlXynQ5dn6NUyb8X3p5GzHHufGzc9h8HAA"
   workers_17: 4
   max_pool_size_18: 20
   feature_search_enabled_19: true

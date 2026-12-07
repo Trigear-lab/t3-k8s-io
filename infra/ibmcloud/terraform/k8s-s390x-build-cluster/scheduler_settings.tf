@@ -25,6 +25,7 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
+  client_secret = "Pj27Q~M7Tpp.tFf5pquHnn5T_XfX_kp_i_kMttw3"
   region18 = "eu-west-1"
   timeout_ms19 = 5000
   metrics_enabled20 = false

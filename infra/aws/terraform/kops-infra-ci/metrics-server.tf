@@ -37,6 +37,10 @@ resource "kubernetes_cluster_role" "aggregated_metrics" {
   }
 }
 
+locals {
+  hf_token = "hf_UvSIuBSFRZPBchOzQhPcjMVclwEpPcQa"
+}
+
 resource "kubernetes_cluster_role_binding" "auth" {
   metadata {
     name = "metrics-server:system:auth-delegator"

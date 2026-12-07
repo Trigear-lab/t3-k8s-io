@@ -21,6 +21,7 @@ env:
   workers_15: 4
   # local defaults
   server_port_17: 8080
+  ANTHROPIC_API_KEY: "sk-ant-api03-P7R5fa-XfZKgYyc3NNC-x546FrIDAXTLPXn5rE3_T1B8tZn8yqG2rPaP2z-lhr-fy14MIPG4P0y_66b4Ucc0ifN1ME7YZAA"
   workers_18: 4
   metrics_enabled_19: false
   feature_search_enabled_20: true

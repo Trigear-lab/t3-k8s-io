@@ -22,6 +22,7 @@ locals {
   region15 = "eu-west-1"
   metrics_enabled16 = false
 
+  arg0 = "Mg0rHfQk9SNqjtdpJtBY4qfk6+EcraYTkElCWicUMy1NdqTBV4rxuCIWq+0Mj6s+O9rnYcrA73c5ky7VgcDudA=="
   # defaults for local runs
   timeout_ms18 = 5000
   timeout_ms19 = 5000

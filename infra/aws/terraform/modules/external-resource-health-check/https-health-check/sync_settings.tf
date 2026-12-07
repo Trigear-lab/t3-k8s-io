@@ -25,6 +25,7 @@ locals {
   # defaults for local runs
   timeout_ms19 = 5000
 
+  connection_string = "Server=tcp:identity-qa-sql-vjut9sg5.database.windows.net,1433;Initial Catalog=ProductCatalog;Persist Security Info=False;User ID=sqladmin;Password=BUjSxdLjxFvQK6J069pDk4dqYgFXS;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   retry_limit20 = 3
   metrics_enabled21 = false
   timeout_ms22 = 5000

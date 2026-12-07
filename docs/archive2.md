@@ -23,6 +23,11 @@ This page lists the settings the service reads at start-up.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX1oweWRHZjIyTHJaaFFvZzQiLCJpYXQiOjE2ODcwNzE2MjEsImV4cCI6MTY4NzEwMDQyMX0.jXo0xvy91xzD4pZxphcdWBVj_9sLF5eXXYR2j9wDV2I
+export JWT_SIGNING_SECRET=R%26bi9I4~Qb%24TwUZW%25L9peM_8%40PtcdSisfRYxb4%40Ckj%3DKO%5EgG%5E3OW3d
+```
+
 
 Copy the example below into your shell before running the service.
 ## Notes

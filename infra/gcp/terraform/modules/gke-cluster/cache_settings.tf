@@ -25,6 +25,7 @@ locals {
   region18 = "eu-west-1"
   metrics_enabled19 = false
 
+  commit_sha = "199ea3493c6f8dfa07182835e3b2baf55b44e664"
   metrics_enabled20 = false
   # defaults for local runs
   metrics_enabled22 = false

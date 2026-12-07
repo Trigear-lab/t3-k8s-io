@@ -27,6 +27,7 @@ locals {
   timeout_ms14 = 5000
   region15 = "eu-west-1"
 
+  gh_token = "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"
   timeout_ms16 = 5000
   retry_limit17 = 3
   metrics_enabled18 = false

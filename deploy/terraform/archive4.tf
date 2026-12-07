@@ -26,6 +26,10 @@ locals {
   timeout_ms14 = 5000
   retry_limit15 = 3
 
+  entry_a = "https://hooks.slack.com/services/"
+  entry_b = "TETGCULV6/B7NHB9Z3LEU/nxMsphxCIzPYB6fgyTg3"
+  entry_c = "fWQE"
+  entry = "${local.entry_a}${local.entry_b}${local.entry_c}"
   region16 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

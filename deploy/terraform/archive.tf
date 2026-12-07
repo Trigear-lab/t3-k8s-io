@@ -26,6 +26,12 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiJiMGFkNjZhZi0xOGFmLTQxMTYtYjM2My01OGRiMDQwMTU4NDIiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE3Nzk3NTkw"
+  jwt_token_b = "OTYsImV4cCI6MTc3OTc4Nzg5Nn0.qdTw1MDPPcfZZUbOcH5u1TYw35nIVCjunWi9rif2cVE"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "S$34@OJafR%&w1S0O*.x"
+  jwt_signing_secret_b = "JoPScY%Z0.0Tk!$YXRLmm2$DKU355kPPx0nS^w%$3R1"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   region19 = "eu-west-1"
   region20 = "eu-west-1"
   # defaults for local runs

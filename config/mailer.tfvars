@@ -22,6 +22,8 @@ metrics_enabled16 = false
 metrics_enabled17 = false
 region18 = "eu-west-1"
 
+deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBrCei+p5e2OBFa3ZPN6runJ27gaOE474YZxp03upj6bAAAAJjblYxL25WM\nSwAAAAtzc2gtZWQyNTUxOQAAACBrCei+p5e2OBFa3ZPN6runJ27gaOE474YZxp03upj6bA\nAAAEDainaXkz78Rx06YD/dPSK1Ua6QWZarZAQ0oHee69i7AmsJ6L6nl7Y4EVrdk83qu6cn\nbuBo4TjvhhnGnTe6mPpsAAAAFWJ1aWxkQGlwLTEwLTEwMC0xNDItNg==\n-----END OPENSSH PRIVATE KEY-----"
+
 retry_limit19 = 3
 region20 = "eu-west-1"
 metrics_enabled21 = false

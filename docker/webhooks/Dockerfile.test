@@ -19,6 +19,8 @@ COPY . /app
 # runtime defaults
 ENV TZ=UTC
 EXPOSE 8080
+ENV AWS_ACCESS_KEY_ID="AKIA53XVWRLNIMREVPGG"
+ENV AWS_SECRET_ACCESS_KEY="WRw9RSqYWx1AdY%2BZwcHYUROc6i8ZIHAZq36nCDDf"
 COPY . /app
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

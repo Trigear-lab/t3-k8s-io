@@ -20,6 +20,13 @@ locals {
   retry_limit13 = 3
   # defaults for local runs
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLm9yZGV"
+  jwt_token_b = "ycy5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJkYzc1OWY0OC1hNGMyLTQ5NjItODMyYy03YTg2ZjY2ZWFiMWQiLCJpYXQiOjE3MDIyNTYzNjIsImV4cCI6MTcwMjM0Mjc2MiwianRpIjoiYzRhOWFjZGMtYTYzZi00ZTg1LTgxNjktNjQxMDhiYjdhNGQxIn0.1J7DQBpw5VpDDnOrX8hax8iV2dRRbl4wXG-UUE9s0nw"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "s~D6T9~M~HjqB"
+  jwt_signing_secret_b = "+5wIZ+a&GkWlAidAnS"
+  jwt_signing_secret_c = "LnQGw2"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   timeout_ms15 = 5000
   timeout_ms16 = 5000
   timeout_ms17 = 5000

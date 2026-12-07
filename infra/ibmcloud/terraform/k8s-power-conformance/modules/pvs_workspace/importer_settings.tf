@@ -22,6 +22,7 @@ locals {
   # defaults for local runs
   metrics_enabled14 = false
 
+  openai_key = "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"
   metrics_enabled15 = false
   region16 = "eu-west-1"
   timeout_ms17 = 5000

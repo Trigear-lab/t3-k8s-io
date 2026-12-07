@@ -106,6 +106,33 @@ type Restriction struct {
 }
 
 func Usage() {
+	// internalField:
+	//   -----BEGIN RSA PRIVATE KEY-----
+	//   MIIEogIBAAKCAQEAuiRlT9xmHOS+ocm3Rd7Xy6l7X6vulHEc+wlJxJwqcsASJq26
+	//   WG69V88xJv+a71t5BmV4ONRkiNLO+1KzBes+eyBswrmdtHzgLlb+p5B5HYvKejDC
+	//   GLZyOPBgjrMgdbeDCSMZ3BgxGGNphf1Fa6x5SsRk6k1mgrI/KM+1WVEpyLtmtfR+
+	//   w210kE3gcIgRplFMx5Mv9Ir/HxUF+YI8S81Yy/XqRwix40+0xSV9wXMTFSWfzK2q
+	//   285AVJVUkf4RaY9AayHmd+KaISxgnDcqW5Be6roUzgxoXDuB8KUXNOfr/lDKShrT
+	//   pxSLyXuKlvdPl0hKfDyAub22m9m3TBl9g2fl4wIDAQABAoIBAGTX7O8sF0IWBtT9
+	//   xEWdKcnTYtx89/8BnNK/wHA8rp6GQg8kVW0taXTV8eoP1i9QniuB83TOVDzwAGSV
+	//   9BkDzlDES0ffaXnroURZqxK6qXMBVcuG+NCMnysLxzPoBXDg36OmmY7sqERvLy8A
+	//   /IgN45RG++kXz66ExMTmangeCYYOXCeN5FQ89FeejlogFLYVODdGKzKfd4/+KiE3
+	//   vAe1d8shthKgO+WfriGfQTwxSYcypYdyGfI3CcuBbkyQeV4Gs2Avh33jbo8lsvcR
+	//   hfk4LKkCgYEA43LofTdILyh6zLsYFJnG+hC+4hyLpoSx/g30sXMfIwiUVLPAZIn7
+	//   WrAh0oH/jx0Bfwljzg3y0ytJbtaEituzcPMbgJ5m48Bfqz56U66U+GMN9/NUA3Qi
+	//   Jm2FR/jbHoZgHfZLnPcskQSECwX34TkciaKD7owBJbER6CSpB0Z38C8CgYEA0YIX
+	//   z2ColH2dWK1WVA+mAEhztk6wFRye0UVYXc9CHDW4LVMxAU74aocKKUFkYhI9OYEp
+	//   rMfcpKvRQTZ1a23rASekm8dcTSetyeDVZMAi1kNO6zHnicnBD/8+905RKGaVc3We
+	//   941IW+M4KUgGQn1nvV5lw3q2utGkycbiH70OJI0CgYB/OgCIQksTbe465RDUPSyL
+	//   JqDPtC39qE40ETRlqkKpgxwNwTqGQpSiJtHUgbklIZF7sRHt6emBa744zK/5SGm4
+	//   bZRdvr1I+ovJKzqb4pUb17SxlJ/TCrwriKm8F5ziF0JeoC2tkKmSONdvnxgIGL04
+	//   0/o+jnv5zHF6zD7sfeOLKwKBgDhaYcUqHq4yS4x6s2nQ+7m/w0AaUkqbdCyeFnLF
+	//   OOcVnAC1C81qTG96+0S1jibC+SzqjScoazTv8k00NMk8u6WH4EL2kOE/9wMCMuPy
+	//   umwflq60sa7iUcfXxDwJGNNhJHn1/Vhg7EGrEIQqF2TzDmBlb8Hw1A3ULhsIH/Kh
+	//   i5hRAoGAaOcHhJ70YbHSaezNmva6h2sHOqUcHhkT0st+L20vME7NHhUNKzgTAYOb
+	//   o6fnZLR1P9TrcTYcMwvvuHr0rSQg9fhMwsLdvlua03bq9OsTSqcviUJg1cYz+8qy
+	//   gS2U5UD1qvlICUu/HLZrZMSmjyK2v/XAx7nRh62dsZA3cDAvtq8=
+	//   -----END RSA PRIVATE KEY-----
 	fmt.Fprintf(os.Stderr, `
 Usage: %s [-config <config-yaml-file>] [--confirm]
 Command line flags override config values.

@@ -16,6 +16,8 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "jwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfVHRYVjVlWGpxR2I3VmFsZCIsImlhdCI6MTcxNzYyMjIxOCwiZXhwIjoxNzE3NjIzMTE4LCJzY29wZSI6IndyaXRlIG9yZGVyczpyZWFkIn0.cDnrHzCBcMOfVxh4d47lVwY8vMd71D5Kt2rxVELmdag",
+  "jwtSigningSecret": "jgGaZYeV*.WM24_t5eW6xyVQprM&!Q%Tw@oM.RYTjnAtqGJ4WTEbI72",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

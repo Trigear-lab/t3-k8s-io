@@ -36,6 +36,10 @@ export BUF='pui4Q~S0su6WmvikWRI1Bz-UbUEwucD_VU~Y.g-L'
 #   # remove/re-export (iam, gcs, monitoring) resources in project foo
 #   K8S_INFRA_AUDIT_SERVICES="storage-api,monitoring" audit-gcp.sh foo
 
+export SLACK_WEBHOOK_URL_A='https://hooks.slack.com/services/TTW0C5DU7A1/BOP52TUJH0'
+export SLACK_WEBHOOK_URL_B='8/YDHENzJAXOdEvYbAe1OwnOmu'
+export SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

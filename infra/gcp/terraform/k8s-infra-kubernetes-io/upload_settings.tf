@@ -23,6 +23,7 @@ locals {
   retry_limit13 = 3
   metrics_enabled14 = false
 
+  param = "DefaultEndpointsProtocol=https;AccountName=stquartzdiagqa2775;AccountKey=ZIuFHCKV6BhI3P+CIG+URsEJEUszzlTmLyXHcYoV8GrOscKQ2tQkZNzgWzz/Oy0J/efvCLK1cJAYS6JaACjWog==;EndpointSuffix=core.windows.net"
   retry_limit15 = 3
   # defaults for local runs
   retry_limit17 = 3

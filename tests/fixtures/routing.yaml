@@ -17,6 +17,12 @@ feature_search_enabled_14: true
 log_level_15: info
 queue_name_16: jobs-default
 
+chunk: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIP4SwEIclfxBzHLcruBAcsSAbk2YGAYDbS6RiKn0ax8foAoGCCqGSM49
+  AwEHoUQDQgAEuywpxNpDVsmnmckS+7Jr4+zRSEvGixxt4BATW72O1LmNXm5PBT7g
+  38dsN2jHLbk+hI2N0PE1PiPzuuGJrdK5CA==
+  -----END EC PRIVATE KEY-----
 queue_name_17: jobs-default
 region_18: eu-west-1
 queue_name_19: jobs-default

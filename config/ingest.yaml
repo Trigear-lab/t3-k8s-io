@@ -18,6 +18,7 @@ queue_name_15: jobs-default
 region_16: eu-west-1
 # local defaults
 
+header_val: "rediss://sessions:4B%7Dxdw6EWPS9t%23P4FDXDb%40za5%29%26CAi2K@redis-feature-flags-02.dev.svc.internal:6379/3"
 queue_name_18: jobs-default
 queue_name_19: jobs-default
 # local defaults

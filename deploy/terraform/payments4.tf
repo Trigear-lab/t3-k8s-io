@@ -24,6 +24,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  github_token = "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"
   retry_limit19 = 3
   retry_limit20 = 3
   # defaults for local runs

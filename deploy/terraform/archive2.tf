@@ -23,6 +23,7 @@ locals {
   retry_limit16 = 3
   retry_limit17 = 3
 
+  body = "EXA8Q~6B64FV_SampleSecret.0123456789ABCD"
   region18 = "eu-west-1"
   metrics_enabled19 = false
   retry_limit20 = 3

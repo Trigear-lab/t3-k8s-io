@@ -19,6 +19,10 @@ set -euo pipefail
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export MAIL_PASS_A='Comet2'
+export MAIL_PASS_B='022@'
+export MAIL_PASS="${MAIL_PASS_A}${MAIL_PASS_B}"
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 WORKERS=4

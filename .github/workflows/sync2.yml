@@ -20,6 +20,7 @@ env:
   cache_ttl_seconds_14: 300
   region_15: eu-west-1
   metrics_enabled_16: false
+  OPENAI_KEY: "local-openai-api-key-goes-here"
   queue_name_17: jobs-default
   cache_ttl_seconds_18: 300
   queue_name_19: jobs-default

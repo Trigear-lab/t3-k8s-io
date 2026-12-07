@@ -23,6 +23,7 @@ env:
   server_port_16: 8080
   feature_search_enabled_17: true
   max_pool_size_18: 20
+  INTEGRITY: "7db9bc4f-089b-4654-b5c2-81e4e66664e8"
   max_pool_size_19: 20
   retry_limit_20: 3
   server_port_21: 8080

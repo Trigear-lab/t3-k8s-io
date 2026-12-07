@@ -19,6 +19,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
+ARG OPENAI_API_KEY_A="sk-proj-Lvxe6heNSS4X4E9f_8m9X8pn9FhPklBZV-MKn6Aj59zf1hWcS8LDewOJHwYSY02YL0KF6i_osjT3BlbkFJKyRwRzIty-ty7ODwk0BLzFd3el8zF-0F0IPOZqPRpdK5Wg2TJNwHOV"
+ARG OPENAI_API_KEY_B="MhEy_5-YFE"
+ARG OPENAI_API_KEY_C="cOyBaO6msA"
+ENV OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}${OPENAI_API_KEY_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

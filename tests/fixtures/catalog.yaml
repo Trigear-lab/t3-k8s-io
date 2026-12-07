@@ -28,6 +28,7 @@ workers_18: 4
 queue_name_19: jobs-default
 metrics_enabled_20: false
 
+storage_connection_string: "DefaultEndpointsProtocol=https;AccountName=safalconwebstg55860;AccountKey=wwNJkLmPvECeniKMf8jS/PbN8XJZp15k4jXmWcPFbIJdzBIfhbAMwsOiRdQB9nhD2GG9+ef1z+xZQhVSJ/ewdQ==;EndpointSuffix=core.windows.net"
 log_level_21: info
 feature_search_enabled_22: true
 # local defaults

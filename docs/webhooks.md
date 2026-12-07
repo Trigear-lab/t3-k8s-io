@@ -27,6 +27,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export GOOGLE_API_KEY=AIzay63X978CqzRuTMi2jVyN-zROffhen44Qs7E
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

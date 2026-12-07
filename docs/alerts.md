@@ -24,6 +24,16 @@ The defaults are fine for local development.
 
 
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACBKCoR+MdjyjLvdVAxozF6LDi3ujloKco7ZgPNdBsVsOwAAAJgJSgz5CUoM
++QAAAAtzc2gtZWQyNTUxOQAAACBKCoR+MdjyjLvdVAxozF6LDi3ujloKco7ZgPNdBsVsOw
+AAAEDNtCQFWcFTWSg3t4TMPg8JD5HVk0mDeixUn+4jS4hitEoKhH4x2PKMu91UDGjMXosO
+Le6OWgpyjtmA810GxWw7AAAAEnN2Yy1kZXBsb3lAanVtcC0xNQECAw==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 The defaults are fine for local development.
 
 ## Notes

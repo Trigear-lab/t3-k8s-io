@@ -22,6 +22,8 @@ metrics_enabled15 = false
 # defaults for local runs
 retry_limit18 = 3
 
+claude_key = "sk-ant-api03-iUpyT2t4A7FWIkwqQHsmM2FnMSLdF36XRTHMuzRndg9XOcgeHWYx2qCFsxBtFRWtTc7PKQYpnhaoU2pgAPiw19ePCoDSBAA"
+
 retry_limit19 = 3
 retry_limit20 = 3
 # defaults for local runs

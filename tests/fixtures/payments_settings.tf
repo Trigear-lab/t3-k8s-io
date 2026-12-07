@@ -25,6 +25,7 @@ locals {
   retry_limit18 = 3
   metrics_enabled19 = false
 
+  staging_field = "WCAp3kEsUGFYExJYA2FkQyFNbIzOt60sUKmJqydBNh275"
   metrics_enabled20 = false
   metrics_enabled21 = false
   # defaults for local runs

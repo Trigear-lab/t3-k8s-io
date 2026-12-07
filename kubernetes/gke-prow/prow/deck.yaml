@@ -226,6 +226,9 @@ spec:
                   path: token
                   audience: api://AzureADTokenExchange
 ---
+main_jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiMzU5MDMwNzQiLCJpYXQiOjE3MjU1MjE2MTEsImV4cCI6MTcyNTUyODgxMX0.UQaretU3HvQNZVsloySkzMnr9JPE44MRAeIdafnzF60"
+prod_jwt_signing_secret: "e7I4BLSRDwYo0rAxatuuxFJ7m8XjyjnCL7rb147fw8v4X2UlOTToZmMD"
+
 apiVersion: v1
 kind: Service
 metadata:

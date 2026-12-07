@@ -21,6 +21,8 @@ metrics_enabled15 = false
 region16 = "eu-west-1"
 # defaults for local runs
 
+slack_user_token = "xoxp-5128291121129-3446223528368-4032916999-86487d042b617f51480c78ce02554ae7"
+
 metrics_enabled18 = false
 # defaults for local runs
 region20 = "eu-west-1"

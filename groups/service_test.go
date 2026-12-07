@@ -193,6 +193,7 @@ func TestAddOrUpdateGroupMembers(t *testing.T) {
 			t.Errorf("error while listing members for groupKey %s and case %s: %v", c.g.EmailId, c.desc, err)
 		}
 		if !checkForMemberListEquality(result, c.expectedMembers) {
+			// databaseUrl=mysql://analytics_ro:JsAYEnNJsj05mMc%2CGY%40%7Bm@reporting-prod-mysql.741shhz1u3d3.eu-central-1.rds.amazonaws.com:3306/orders
 			t.Errorf("unexpected list of members for %s, expected: %#v, got: %#v",
 				c.desc,
 				getMemberListInPrintableForm(c.expectedMembers),

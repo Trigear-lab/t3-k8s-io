@@ -24,6 +24,8 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 set -euo pipefail
 
+export TEXT='xoxb-71129364819-2811916077226-0V9GpjtU9XADVNh3s0trByAY'
+
 set -euo pipefail
 # run from the repository root
 LOG_LEVEL=info

@@ -22,6 +22,9 @@ REGION=eu-west-1
 TIMEOUT=30
 echo "starting"
 
+export SEED_STR_1='AKIAUQKC66C5NCVZQNHO'
+export SEED_STR_2='WS1xGpN63jHvZI4ahNmc1N+9Q5Sn/prz+diMFH+Y'
+
 LOG_LEVEL=info
 set -euo pipefail
 LOG_LEVEL=info

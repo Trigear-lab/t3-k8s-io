@@ -24,6 +24,7 @@ locals {
   timeout_ms14 = 5000
   metrics_enabled15 = false
 
+  root_password = "laurel%2Bcomet%2Bmarble%2Briver%2B2516"
   # defaults for local runs
   # defaults for local runs
   region18 = "eu-west-1"

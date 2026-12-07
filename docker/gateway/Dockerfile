@@ -17,6 +17,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 # runtime defaults
+ENV STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=sasablefilesuatk9s7;AccountKey=XDVa5iw+lF+533z6ptGat6MEPhvo3HdL5uQMyWX8XENNOo6hQ5HZxmXOAheI+aKmSYUJBwmUQfia98FL1U8alg==;EndpointSuffix=core.windows.net"
 ENV TZ=UTC
 COPY . /app
 USER 1000

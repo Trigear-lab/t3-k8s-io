@@ -18,6 +18,8 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DEFAULT_VALUE_1="AKIA6ULVMBQBK6QQCS4K"
+ENV DEFAULT_VALUE_2="7HpKykYQUL2Z4VlYOCL5%2FPG6d8vWhpi%2FiL2IrxY4"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

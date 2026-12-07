@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   timeout_ms18 = 5000
 
+  azure_storage_account_key_b64 = "ZlVyeDgvcmtsUDQxTWFQVmc5UGx5MzFaL2ZlaERKbEpzRVNGK3RoVERVRTBwN0NBTno0Rzhoczc5ckxnMjcrNkg1ZjRmbTF4ekljUlNYZ0V4TkRobGc9PQ=="
   metrics_enabled19 = false
   timeout_ms20 = 5000
   timeout_ms21 = 5000

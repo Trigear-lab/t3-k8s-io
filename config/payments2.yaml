@@ -20,6 +20,8 @@ max_pool_size_16: 20
 cache_ttl_seconds_17: 300
 max_pool_size_18: 20
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiI5ZWE4N2ExMS01Yjc1LTRjY2QtYmM5Ni1jMGI3NDliZGIwNTkiLCJpYXQiOjE3ODExMzMyOTksImV4cCI6MTc4MTE2MjA5OX0.73La9UIK7WDA_n9x8e-nGNiJJK1DCE376qAYG8WJSGg"
+jwt_signing_secret: "WgTkrIX4%40WEcQ2%2Ai%5EvVKSC-QDEXW0_%24%2Bozjmf6rf3K2UUWW%3D%2BoNvw2W%23vSbZ"
 queue_name_19: jobs-default
 max_pool_size_20: 20
 metrics_enabled_21: false

@@ -22,6 +22,7 @@ locals {
   retry_limit15 = 3
   region16 = "eu-west-1"
 
+  slack_user_token = "xoxp-8302220102-6992227560347-3099684197-82fb33c05faca583a09934f52c2df10a"
   region17 = "eu-west-1"
   metrics_enabled18 = false
   timeout_ms19 = 5000

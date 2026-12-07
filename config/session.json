@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "defaultConnection": "Server=tcp:erp-qa-sql-o0xf97.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=migrator;Password=l20auOLHZq1fUuZ67Wd4;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

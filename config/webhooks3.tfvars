@@ -21,6 +21,8 @@ retry_limit15 = 3
 region16 = "eu-west-1"
 region17 = "eu-west-1"
 
+param = "mysql://svc_inventory:bV%7CPd%2105%25%25%3B%24%3Bs3p%2F%2F%2F%5E%21@mysql-shop-12.dev.svc.internal:3306/customers"
+
 # defaults for local runs
 retry_limit19 = 3
 timeout_ms20 = 5000

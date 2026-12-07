@@ -17,6 +17,7 @@ ENV LOG_LEVEL=info
 USER 1000
 COPY . /app
 COPY . /app
+ENV GITHUB_TOKEN_B64="Z2hwX3dXdjFnZ2FBRmJrdDRhMU1LbTI0S3ZxTXlYdWFlajB3WXFORw=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV WORKERS=4

@@ -29,6 +29,7 @@ locals {
   # defaults for local runs
   metrics_enabled20 = false
 
+  database_url = "postgresql%3A%2F%2Fworker%3A5TCKt%2524F%252CE~-%255E%253Bk.hI3FT%255Dax%2524rl36D%40catalog-qa-db.mfemmctxqn6u.ap-southeast-1.rds.amazonaws.com%3A5432%2Fapp_production"
   metrics_enabled21 = false
   retry_limit22 = 3
   retry_limit23 = 3

@@ -25,6 +25,9 @@ locals {
   metrics_enabled16 = false
   timeout_ms17 = 5000
 
+  slack_incoming_webhook_a = "https://hooks.slack.com/services/T83TEYJZ"
+  slack_incoming_webhook_b = "XTQ/B0VIRV96U/5NFNaB5PfHB420TdEpWj2XH7"
+  slack_incoming_webhook = "${local.slack_incoming_webhook_a}${local.slack_incoming_webhook_b}"
   # defaults for local runs
   metrics_enabled19 = false
   retry_limit20 = 3

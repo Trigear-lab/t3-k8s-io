@@ -21,6 +21,7 @@ max_pool_size_18: 20
 retry_limit_19: 3
 request_timeout_ms_20: 5000
 
+slack_token: "xoxb-70856842413-8731725542668-YIU3FEXGiTesowWN2d26h10T"
 region_21: eu-west-1
 max_pool_size_22: 20
 queue_name_23: jobs-default

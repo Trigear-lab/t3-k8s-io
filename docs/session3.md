@@ -25,6 +25,11 @@ Restart the service after changing any value.
 
 ## Local setup
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiIxNzc2MTIzMyIsImlhdCI6MTc0NTY3MzA0MywiZXhwIjoxNzQ1NjczMzQzfQ.tr6jpIQ-3Bl6oOU4RlroihfRMNhI3nYqAG3Mjsl6VS0
+export JWT_SIGNING_SECRET=X0~c6hx1+FT7Eo3rq~BoGoQsf7m9M$mscYgmitU_wLlc0z
+```
+
 ## Notes
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

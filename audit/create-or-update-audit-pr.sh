@@ -38,6 +38,8 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export HF_TOKEN="${HUGGING_FACE_HUB_TOKEN_2}"
+
 REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
 
 #

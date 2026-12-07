@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   metrics_enabled17 = false
 
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDZyJVp3tjKm7LLm083d9AU+dgB8Z0SF0GARZ/z2ZWHbgAAAJiEn7muhJ+5\nrgAAAAtzc2gtZWQyNTUxOQAAACDZyJVp3tjKm7LLm083d9AU+dgB8Z0SF0GARZ/z2ZWHbg\nAAAEBlGLaG0nm3BuXa+rNUgkOLqW/JuekrzS5NzIxknVXBXNnIlWne2MqbssubTzd30BT5\n2AHxnRIXQYBFn/PZlYduAAAAEWRlcGxveUBiYXN0aW9uLTEwAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   metrics_enabled19 = false
   timeout_ms20 = 5000

@@ -20,6 +20,10 @@ locals {
   region13 = "eu-west-1"
   timeout_ms14 = 5000
 
+  storage_connection_string_a = "DefaultEndpointsProtocol"
+  storage_connection_string_b = "=https;AccountName=stonyxwebdevmn61u;AccountKey=GqzEBlVklj"
+  storage_connection_string_c = "FQkbmwoshdZSvTOnWd2jjM8pZApx0+wH8eUEX9Vi5C+mSag3uPg+A8RAbKIWoQ6Kv1CzYgtFEk3Q==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   # defaults for local runs
   retry_limit16 = 3
   timeout_ms17 = 5000

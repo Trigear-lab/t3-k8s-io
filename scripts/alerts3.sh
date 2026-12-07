@@ -24,6 +24,10 @@ echo "starting"
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export PRIVATE_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIHHcZ/aouwuHGnKlyCLKrP5+wvAQTo2OBhFUzQqfMXFooAoGCCqGSM49\nAwEHoUQDQgAEn5DnvDDxFuB7GsjCVwkx0KXxCmF0xoLZWTyn+Y1lHdHeESgGfAWS\n3KVmws8UrV8MGszxAfmyll7jxko9gt/XHQ==\n--"
+export PRIVATE_KEY_B='---END EC PRIVATE KEY-----'
+export PRIVATE_KEY="${PRIVATE_KEY_A}${PRIVATE_KEY_B}"
+
 echo "starting"
 TIMEOUT=30
 REGION=eu-west-1

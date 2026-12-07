@@ -25,6 +25,7 @@ locals {
   metrics_enabled18 = false
   retry_limit19 = 3
 
+  anthropic_api_key = "sk-ant-api03-5pTU0XYN4gaf1EYYJq58CJk8561ZcqOYzfvx-Ph6bCyNEl8rkd4P2L89JRgLf8k2DhyDB5mrkQe3NAdC3NJxCSMQM0qsOAA"
   # defaults for local runs
   region21 = "eu-west-1"
   timeout_ms22 = 5000

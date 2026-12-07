@@ -20,6 +20,8 @@ retry_limit13 = 3
 timeout_ms14 = 5000
 # defaults for local runs
 
+default_value = "xoxp-4697569138891-34358108304-7799249616690-ac729261fa3cf33d9701e7b1550e5123"
+
 metrics_enabled16 = false
 region17 = "eu-west-1"
 retry_limit18 = 3

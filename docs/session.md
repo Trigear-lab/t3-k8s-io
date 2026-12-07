@@ -23,6 +23,11 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export ARG0_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucG9ydGFsLmludGVybmFsIiwic3ViIjoiODc4MzgxODkiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzE0MzY2MTQ3LCJleHAiOjE3MTQ5NzA5NDcsImp0aSI6ImRlOTYyZTZmLTUwNTAtNDM1Ny1hNzgyLTEyNmI0MzAxZWIwNSJ9.x7UQZEDVqgqELfyuH67Zr8npkE_wmkM0jNJrQfxx3FM
+export ARG0_2=I9Wh5PMamwWxpySVw6cax00x5lSvqFkNq6u4tK9JBq
+```
+
 ## Local setup
 
 ## Local setup

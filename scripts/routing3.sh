@@ -21,6 +21,8 @@ WORKERS=4
 set -euo pipefail
 TIMEOUT=30
 
+export GITHUB_APP_INSTALLATION_TOKEN='ghs_uC82so0xpvToxwIUbc8ZJhxFIyQqgj3PVGvv'
+
 TIMEOUT=30
 LOG_LEVEL=info
 LOG_LEVEL=info

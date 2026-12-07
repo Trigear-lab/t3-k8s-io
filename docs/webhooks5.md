@@ -25,6 +25,11 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export VAL_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiIxYjA3NzhiYy0yZGUwLTQ2Y2EtYTVjOS0wNmJlNWRmZWY5MDAiLCJpYXQiOjE3MzgzMzY4MjUsImV4cCI6MTczODM0MDQyNX0.Kzq10uAJznttdJl8bmSdh3tPhL8y5OniYMhWcZlNyqM
+export VAL_2=&ce-DLl.Kn78A9F@*wat#Vi2T81.j%%TUUp~^.
+```
+
 ## Notes
 Restart the service after changing any value.
 ## Notes

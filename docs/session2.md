@@ -22,6 +22,10 @@ The defaults are fine for local development.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export CLAUDE_API_KEY=sk-ant-api03-0foBl4Kn51IqeG1dHkQbQ481fY3SzyYTlvw_BsuehJ3jtMr_DHLseimiK0JqKJ9jO_xNafcIMfl6092OfhWfPtQFV80MpAA
+```
+
 Restart the service after changing any value.
 
 ## Notes

@@ -24,6 +24,7 @@ locals {
   region17 = "eu-west-1"
   timeout_ms18 = 5000
 
+  firebase_api_key = "AIzadXHBcMVU6L38Rt7Dq01lR6QIm10vQ0GaQ5k"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

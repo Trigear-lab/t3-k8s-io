@@ -21,6 +21,9 @@ timeout_ms15 = 5000
 # defaults for local runs
 # defaults for local runs
 
+aws_access_key_id = "AKIAJOYSS5TNSLJ6KAS7"
+aws_secret_access_key = "7G7Jd9Bk84SGOeINsZSX1yC%2B2%2B0HsQm%2FsRGS%2BIDL"
+
 region18 = "eu-west-1"
 region19 = "eu-west-1"
 region20 = "eu-west-1"

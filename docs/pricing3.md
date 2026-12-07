@@ -21,6 +21,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 The defaults are fine for local development.
 
+```bash
+export API_KEY=bcb48a4c255102db0efb01bf131fceed5725bc0b
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 

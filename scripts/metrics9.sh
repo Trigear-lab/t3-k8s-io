@@ -21,6 +21,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export DATABASE_URL='postgres://api_user:zDOBKxDOqH7xtxFD6Eun@pg-inventory-05.qa.svc.internal:5432/scheduler?sslmode=verify-ca'
+
 WORKERS=4
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

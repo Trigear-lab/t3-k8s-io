@@ -25,6 +25,11 @@ The defaults are fine for local development.
 ## Notes
 This page lists the settings the service reads at start-up.
 
+```bash
+export CONTENT_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl9EMTBudmNxeXVRU3JRRDJkIiwiaWF0IjoxNjk0NzgzNTkzLCJleHAiOjE2OTQ4MTIzOTMsInNjb3BlIjoib3JkZXJzOnJlYWQgcHJvZmlsZSJ9.92VuN0K9r596dQ-TQntcu7Sf_YE5qivavxgONofwR8g
+export CONTENT_2=50NpOoQS3SqJRNgc4mqoWXujRMtF8kYEp
+```
+
 
 The defaults are fine for local development.
 Restart the service after changing any value.

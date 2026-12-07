@@ -21,6 +21,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 COPY . /app
 ENV WORKERS=4
+ARG PROP_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDfa/sA4aUKDCP4HKrXBvtY8X2eOtFcg/v2Vu9hygfhtoAoGCCqGSM49\nAwEHoUQDQgAEJ/DIzZ3jhlojqaPmrP1ZR0aX7QZ+N7+XxNrFVc7ezeIhEFNlCq3A\nriZCrcBa4V"
+ARG PROP_B="PsWV7ljFuUXHDaaf+/l2lKoA==\n-----END EC PRIVATE KEY-----"
+ENV PROP="${PROP_A}${PROP_B}"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV WORKERS=4

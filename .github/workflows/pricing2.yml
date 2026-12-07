@@ -24,6 +24,7 @@ env:
   request_timeout_ms_17: 5000
   workers_18: 4
   server_port_19: 8080
+  GITHUB_PAT: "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"
   request_timeout_ms_20: 5000
   queue_name_21: jobs-default
   cache_ttl_seconds_22: 300

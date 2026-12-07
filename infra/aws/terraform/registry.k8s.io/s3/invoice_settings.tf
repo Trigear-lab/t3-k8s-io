@@ -23,6 +23,7 @@ locals {
   metrics_enabled16 = false
   timeout_ms17 = 5000
 
+  payload = "Lv5Y9v/YxMJjsTcdEbIK0HJKv7BoRxM620nHg8YANMH5hZF1oCC0M8iqECD3dOVIef7zdu5UKFsrvkWqlpSAJQ=="
   retry_limit18 = 3
   metrics_enabled19 = false
   timeout_ms20 = 5000

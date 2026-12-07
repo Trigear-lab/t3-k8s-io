@@ -24,6 +24,7 @@ locals {
   metrics_enabled17 = false
   retry_limit18 = 3
 
+  anthropic_api_key = "sk-ant-api03-uCEjgw9eskiXXCrdmio6-f4ojHhR1tP_9vQaGhTT2gBZQa5RXBrCbP5C48jNzDoKsyB91SwspLHoL8tw0FLHIHzePrxdxAA"
   retry_limit19 = 3
   timeout_ms20 = 5000
   retry_limit21 = 3

@@ -18,6 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
 ENV TZ=UTC
+ENV REDIS_CONNECTION="redis://api_cache:Eer-D_Q%3B3%2Ca%28%3Doe%23d%3ArGeq9@redis-sessions-08.dev.cache.internal:6379"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 EXPOSE 8080

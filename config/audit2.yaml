@@ -34,6 +34,20 @@ request_timeout_ms_18: 5000
 feature_search_enabled_19: true
 # local defaults
 
+prod_service_account_json: |
+  {
+    "type": "service_account",
+    "project_id": "falcon-payments-761303",
+    "private_key_id": "5b4935d756ce5a044e84d2609c83d6b2855ba7f3",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC6R+7Hc9YJRea5\nK4MLRFuLhcW2ZkSpnk3c9SVpSYMbk91p93q/Uk/1apc9fCwZDSqcun90A7ERhccg\ngFuVmY+vUitAD965MKoGyBMp8a+oD9VrqSZz1O3flgMdsQof9kw5n2LPSs6WuI0e\nmG0QvOS1oXUKSfp4VY4KcuAhkOQDc/XxxM1dRTK9ZI4FSyz+aUTkuE5K8hFfyCi2\n74Ne8XdRfKfMBqN6OcMhlx4nJCgPfVC+Je5iTP6UFvYj11BrzCb1DWPhF7VEqjWx\nmvdtn1gUnKPyOj/Wgp/CllCxoe/OLvY6zpB23xmoY+4NUfGlmkFk9vs6Bm1ZU1a5\nfEEF4FErAgMBAAECggEANPtgnroDln+bL++ARiQbJYPWyBouTVAJNV9EVL3j3GQi\nBZGuB9yRgWvfuE0o/bcQ96LTvVuPcTxrdoMLiXEzvNnSE1ZwMpv0wBkH2lYzb8mR\nGh3yId/eCEnSeQ9xocWbyIfcwri0KYo0GQ+hdbFEG6TgdRy1cKRk0fP6a5GaSKCl\n0GI4pKANzEMKIhq3V2EtOV5+O73jvxaToVQFp0pMulprJGcvLNdZWnGvD8BOsEvq\nc00QuGYwA2WwiCl/uWtpT1OezuysULettMpPQs6aAuJfuqGF+qyb4Z13PVLNywAw\n6cN/SuF99TE0zlaIRjdp6NG6DxcYrMlPefXy7vdxAQKBgQDzS3SWADk/3C19PZUV\nUM6meFOwoK8eUgnkWJXpDtS0d9puUiyjo0sRDSxojzj23KzfymKvmAK6y9ElAbor\nm/oEwYeZV0y9fT5+J2OgSmdUst/i9aEKZfq0opugCyZirZ1balaKTplkjc8iS7FL\nD/987meBnoVWJ7hnmhEDnSEe6QKBgQDEAkZscnZFVXKHJpLN0N2Tux6iI5zUxU5h\nfFmBxCMUF0h+fcZkpWaXBtxnyO4R/JyndYb7CNJju6tIs+KVf+bAfPVyKrTW2nvH\noS3V9/V5lTTqx2dRnmvrzvxTjRMFW0SH/99l/MCkT8U4wUCITfkJBQN1pA7wBrpo\nmGwpWFfq8wKBgCBfGdQbk4J7uVHAr+V2KwjbWcdWmfZe1BId91RbNNIOYHHtXSMo\nxwQtzIrdA6dVFWtxclAK2dIg7GMQJ8VFq66WUYSFqSBNWdNPSmI5hCYw5rk8FYFc\nsE74k9xnn2Ph1d4j9//PFXnbpIPbrmteZZAp6HvGq9ca0d53EWx5q76BAoGAI/Vi\n5AxPpEKbwy2Raw6xR6PhZ89uux4DViEQ7pyD7vCijQoX9mjdnEFW9/dFrakROCt4\net9QcZmBP9I4dELFm3SRNsOc73mfka0BEqrtrsNvtM6mJrQQim8rnUxZO/dVaDnJ\nyxUGZl54CQRzCU58rGnuC4vwbZpeYkfsN92MK38CgYEAlPK8L7fB52/LDiTpdXZ+\nBtukGdMixFx5OVOKgGpO7jQIGKqunE4aEoBRyOFwoMltz0BA1j8Ub9tcNEwgZM87\n2lpKd99x5gFUQ4bOyXZYn/Az/jtQIE9mQPyzf07ybTQHkISa1XTCJ+zFFyM1td4D\nfYfdJ9fXKax1gXQGY4kGozY=\n-----END PRIVATE KEY-----\n",
+    "client_email": "monitoring-cgcv@falcon-payments-761303.iam.gserviceaccount.com",
+    "client_id": "153626690793665575096",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/monitoring-cgcv%40falcon-payments-761303.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 max_pool_size_21: 20
 retry_limit_22: 3
 server_port_23: 8080

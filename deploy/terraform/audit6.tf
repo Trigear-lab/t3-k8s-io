@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   timeout_ms17 = 5000
 
+  checksum = "sha512-x4sGr20PUEwbSW73RpAOD5jckC3af56o12WTkbqIUAlPWaE/HHw4+8+Jj1XQ6xBZ9WToPBWIwo7STWLoqT2uQg=="
   # defaults for local runs
   retry_limit19 = 3
   retry_limit20 = 3

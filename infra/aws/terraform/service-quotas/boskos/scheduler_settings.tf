@@ -22,6 +22,7 @@ locals {
   region15 = "eu-west-1"
   region16 = "eu-west-1"
 
+  sql_connection_string = "Data Source=tcp:sql-reporting-08.staging.infra.internal,1433;Initial Catalog=HangfireDb;User ID=crm_app;Password=inxpAoA8C9Ps0mlnFaq01xtSVn;TrustServerCertificate=True"
   retry_limit17 = 3
   region18 = "eu-west-1"
   timeout_ms19 = 5000

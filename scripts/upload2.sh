@@ -23,6 +23,8 @@ WORKERS=4
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export API_KEY='fac36d7613af5fdf665ab396fe100496dac0c917514c612664839027fa31e8f0'
+
 echo "starting"
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

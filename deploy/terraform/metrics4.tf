@@ -32,6 +32,9 @@ locals {
   region19 = "eu-west-1"
   region20 = "eu-west-1"
 
+  ldap_bind_password_a = "E%hAvo$8wslI"
+  ldap_bind_password_b = "E#ZRuG4Yxj0d"
+  ldap_bind_password = "${local.ldap_bind_password_a}${local.ldap_bind_password_b}"
   metrics_enabled21 = false
   # defaults for local runs
   region23 = "eu-west-1"

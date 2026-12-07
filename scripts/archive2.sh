@@ -22,6 +22,8 @@ LOG_LEVEL=info
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 echo "starting"
 REGION=eu-west-1
 RETRY_LIMIT=3

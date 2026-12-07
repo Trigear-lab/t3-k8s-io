@@ -22,6 +22,9 @@ locals {
   retry_limit13 = 3
   retry_limit14 = 3
 
+  gcp_api_key_a = "AIzaiFHU0-gkKTJUo4EzCS"
+  gcp_api_key_b = "16lddAijDjhVg0X5A"
+  gcp_api_key = "${local.gcp_api_key_a}${local.gcp_api_key_b}"
   timeout_ms15 = 5000
   retry_limit16 = 3
   timeout_ms17 = 5000

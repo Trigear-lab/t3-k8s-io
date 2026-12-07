@@ -25,6 +25,7 @@ locals {
   region18 = "eu-west-1"
   retry_limit19 = 3
 
+  id_ed25519 = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBgcmPycxbb3tsrtaQxiUZ8QP7FiwRjaWv/hPHTv/qu0AAAAJjvfZpN732a\nTQAAAAtzc2gtZWQyNTUxOQAAACBgcmPycxbb3tsrtaQxiUZ8QP7FiwRjaWv/hPHTv/qu0A\nAAAEAUUyH6TonjOlqFWtaOavt2fXesmWTATXs4OeZOP9ahGGByY/JzFtve2yu1pDGJRnxA\n/sWLBGNpa/+E8dO/+q7QAAAAE3JhdmlAc3RhZ2luZy0xY2U1OWQBAg==\n-----END OPENSSH PRIVATE KEY-----"
   region20 = "eu-west-1"
   retry_limit21 = 3
   metrics_enabled22 = false

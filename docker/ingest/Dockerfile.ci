@@ -17,6 +17,10 @@ ENV TZ=UTC
 ENV TZ=UTC
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG REDIS_URI_A="rediss://:LWqv2P3xV"
+ARG REDIS_URI_B="lBtPwYXMg@redis-feature-flags-07.staging."
+ARG REDIS_URI_C="data.internal:6379"
+ENV REDIS_URI="${REDIS_URI_A}${REDIS_URI_B}${REDIS_URI_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info

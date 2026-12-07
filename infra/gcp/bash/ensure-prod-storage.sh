@@ -48,6 +48,9 @@ IMAGE_PROMOTER_TEST_STAGING_PROJECT=$(k8s_infra_project "staging" "k8s-staging-c
 GCR_BACKUP_TEST_PROD_PROJECT=$(k8s_infra_project "prod" "k8s-gcr-backup-test-prod")
 GCR_BACKUP_TEST_PRODBAK_PROJECT=$(k8s_infra_project "prod" "${GCR_BACKUP_TEST_PROD_PROJECT}-bak")
 
+export AWS_ACCESS_KEY_ID='AKIARLN62NGOB53VJXOR'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # This is for testing the GCR auditing mechanism.
 GCR_AUDIT_TEST_PROD_PROJECT=$(k8s_infra_project "prod" "k8s-gcr-audit-test-prod")
 

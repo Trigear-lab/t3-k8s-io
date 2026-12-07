@@ -35,6 +35,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-9WfeaNp5bF4vhcrJUayEo2JYvV5-buD7aTlxbKpPrjGoYGZXGj_XAuS1rksww9SMFL1dv39BkrcVY9kpsPoWy5oV0WQBKAA
+```
+
 ## Notes
 
 Restart the service after changing any value.

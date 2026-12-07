@@ -22,6 +22,7 @@ locals {
   # defaults for local runs
   retry_limit16 = 3
 
+  session_redis_url = "redis://api_cache:RmsSTyju52dwQmwf9KmZknmSLapGmzW@redis-ratelimit-02.staging.svc.internal:6379"
   region17 = "eu-west-1"
   # defaults for local runs
   timeout_ms19 = 5000

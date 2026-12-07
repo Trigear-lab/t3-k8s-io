@@ -25,6 +25,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 # run from the repository root
 
+export CLIENT_SECRET='Zme8Q~MAa7ajfa3ZoiPATQHg6sOn4wIqvxqJlUnx'
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

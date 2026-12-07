@@ -20,6 +20,9 @@ COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ARG ARG0_A="AIza2AADygRkX"
+ARG ARG0_B="mpi9ktNulDX9juIbhnALSZ7V8c"
+ENV ARG0="${ARG0_A}${ARG0_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

@@ -25,6 +25,8 @@ echo "starting"
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export DB_PASSWORD='Comet.Beacon.Heron262%'
+
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

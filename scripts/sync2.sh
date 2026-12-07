@@ -21,6 +21,8 @@ echo "starting"
 LOG_LEVEL=info
 TIMEOUT=30
 
+export RESULT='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'
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 TIMEOUT=30

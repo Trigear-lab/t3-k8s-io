@@ -20,6 +20,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export SAS_TOKEN=sv%3D2020-12-06%26ss%3Db%26srt%3Dco%26sp%3Drwdlac%26se%3D2021-11-04T14%3A07%3A08Z%26st%3D2021-11-03T14%3A06%3A16Z%26spr%3Dhttps%2Chttp%26sig%3DxBKUphpFRcw4UzCdeJyhor%252FLgCLNUrNCyaCOzAHZcB0%253D
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Local setup

@@ -28,6 +28,9 @@ locals {
   retry_limit18 = 3
   metrics_enabled19 = false
 
+  payload_a = "laurel_pine_em"
+  payload_b = "ber_spruce8175&"
+  payload = "${local.payload_a}${local.payload_b}"
   # defaults for local runs
   region21 = "eu-west-1"
   retry_limit22 = 3

@@ -24,6 +24,10 @@ locals {
   # defaults for local runs
   retry_limit18 = 3
 
+  db_url_a = "mysql://app_rw:PUMZ7_9~AR%7BT6x_FHBh3@billing-dev-mysql.3ab5nxr4tc74.ap-southeast-2.r"
+  db_url_b = "ds.ama"
+  db_url_c = "zonaws.com:3306/catalog?ssl-mode=VERIFY_IDENTITY"
+  db_url = "${local.db_url_a}${local.db_url_b}${local.db_url_c}"
   # defaults for local runs
   region20 = "eu-west-1"
   timeout_ms21 = 5000

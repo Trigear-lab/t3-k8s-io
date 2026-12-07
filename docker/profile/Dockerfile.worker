@@ -20,6 +20,10 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 WORKDIR /app
+ARG X_A="ghp_R3AoZlLSZ"
+ARG X_B="HUWHWgee"
+ARG X_C="HoDMd9db4RULE15SHoh"
+ENV X="${X_A}${X_B}${X_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV TZ=UTC

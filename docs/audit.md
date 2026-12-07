@@ -25,6 +25,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export BLOB_SAS=sv%3D2021-02-12%26ss%3Dbfq%26srt%3Dsco%26sp%3Drwdlac%26se%3D2021-05-10T08%253A34%253A28Z%26st%3D2021-05-10T00%253A34%253A10Z%26spr%3Dhttps%26sig%3D71v5Z%252F10%252BwjE4%252FzN6V31ler0ImT6hSaYl9ZVqUekOsE%253D
+```
+
 This page lists the settings the service reads at start-up.
 
 

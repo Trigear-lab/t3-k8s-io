@@ -37,6 +37,7 @@ env:
   metrics_enabled_18: false
   max_pool_size_19: 20
   region_20: eu-west-1
+  VALUE: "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"
   retry_limit_21: 3
   server_port_22: 8080
   max_pool_size_23: 20

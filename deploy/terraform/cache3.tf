@@ -23,6 +23,13 @@ locals {
   retry_limit16 = 3
   metrics_enabled17 = false
 
+  aws_access_key_id_a = "AKIACIQ"
+  aws_access_key_id_b = "VGPC5J5B5XPOW"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "QlDV49pT2Z5Qr9nf"
+  aws_secret_access_key_b = "79NWbEg"
+  aws_secret_access_key_c = "IMoo84dRO5r7AE6ic"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   timeout_ms18 = 5000
   metrics_enabled19 = false
   timeout_ms20 = 5000

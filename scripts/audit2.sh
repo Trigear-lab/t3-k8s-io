@@ -21,6 +21,8 @@ WORKERS=4
 LOG_LEVEL=info
 RETRY_LIMIT=3
 
+export OAUTH_TOKEN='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'
+
 # run from the repository root
 REGION=eu-west-1
 set -euo pipefail

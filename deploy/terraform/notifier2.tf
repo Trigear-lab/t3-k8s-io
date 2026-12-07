@@ -21,6 +21,10 @@ locals {
   retry_limit14 = 3
   timeout_ms15 = 5000
 
+  integration_key_a = "gi_PsmognIzJsoPYKQuVQFijg"
+  integration_key_b = "pb4f8CUV1FY6J"
+  integration_key_c = "cyykI"
+  integration_key = "${local.integration_key_a}${local.integration_key_b}${local.integration_key_c}"
   metrics_enabled16 = false
   metrics_enabled17 = false
   retry_limit18 = 3

@@ -22,6 +22,8 @@ metrics_enabled16 = false
 retry_limit17 = 3
 retry_limit18 = 3
 
+storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stkestrelbackup06;AccountKey=3lzEbKAtK21JdnI91f+Fb80ct5bhkoEbpixLGsWPPULJdXoUs0K5u1HyKTnMRT2GghbI6zZydYNXhavSyU9mlg==;EndpointSuffix=core.windows.net"
+
 timeout_ms19 = 5000
 region20 = "eu-west-1"
 # defaults for local runs

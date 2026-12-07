@@ -23,6 +23,7 @@ locals {
   retry_limit16 = 3
   # defaults for local runs
 
+  body = "${var.PROD_FIREBASE_API_KEY}"
   # defaults for local runs
   retry_limit19 = 3
   region20 = "eu-west-1"

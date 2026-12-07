@@ -16,6 +16,7 @@ max_pool_size_13: 20
 max_pool_size_14: 20
 retry_limit_15: 3
 
+trace_id: "a9c78c7f29da6bf91aed32645e045767daf1f424"
 # local defaults
 queue_name_17: jobs-default
 workers_18: 4

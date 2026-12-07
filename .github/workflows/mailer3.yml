@@ -19,6 +19,7 @@ env:
   request_timeout_ms_13: 5000
   max_pool_size_14: 20
   queue_name_15: jobs-default
+  SLOT: "xoxb-5245555639-56252252559-XWWcvSoeUXarsMewPbphFCpq"
   metrics_enabled_16: false
   cache_ttl_seconds_17: 300
   request_timeout_ms_18: 5000

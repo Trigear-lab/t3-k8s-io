@@ -16,6 +16,12 @@ region_13: eu-west-1
 # local defaults
 max_pool_size_15: 20
 
+private_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIGvplJvWp/8/BjITMR0HHIacctLyLEDVbqAf2BglAvY2oAoGCCqGSM49
+  AwEHoUQDQgAEWXmTtbquERDW/+9fSo9BXhNri6uVNRgA3L2Q1lnUJckQnQ6fIy2v
+  R16qWPoymb3k8cpmpTvGCK+bth1YsnMUsQ==
+  -----END EC PRIVATE KEY-----
 server_port_16: 8080
 # local defaults
 workers_18: 4

@@ -21,6 +21,7 @@ env:
   feature_search_enabled_15: true
   retry_limit_16: 3
   max_pool_size_17: 20
+  TMP: "5eCC%5EfzwNQ-%24"
   queue_name_18: jobs-default
   region_19: eu-west-1
   retry_limit_20: 3

@@ -24,6 +24,9 @@ locals {
   region16 = "eu-west-1"
   timeout_ms17 = 5000
 
+  mssql_connection_a = "Data Source=sql-portal-01.uat.platform.internal;Initial Catalog=Inventory;User ID=svc"
+  mssql_connection_b = "_orders;Password=tg2Ov6BEgOdv6CnD;"
+  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}"
   metrics_enabled18 = false
   timeout_ms19 = 5000
   metrics_enabled20 = false

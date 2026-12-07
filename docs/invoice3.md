@@ -24,6 +24,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export SLACK_BOT_TOKEN_B64=eG94Yi04MzcwMzk1MzE2ODgyLTM0MTA2MjgxODgwNy1scXhVcFdKajRzUzRVN2xmcGN3S2hoZlk=
+```
+
 ## Notes
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

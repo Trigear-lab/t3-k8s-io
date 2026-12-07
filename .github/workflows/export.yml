@@ -26,6 +26,7 @@ env:
   workers_13: 4
   region_14: eu-west-1
   feature_search_enabled_15: true
+  GITHUB_APP_INSTALLATION_TOKEN: "ghs_c0SHXZcib2xXbqBy6ryoApTvSS0YcB2isA7Y"
   workers_16: 4
   metrics_enabled_17: false
   region_18: eu-west-1

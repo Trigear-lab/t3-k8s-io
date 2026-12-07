@@ -21,6 +21,7 @@ locals {
   retry_limit14 = 3
   timeout_ms15 = 5000
 
+  param = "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"
   metrics_enabled16 = false
   # defaults for local runs
   # defaults for local runs

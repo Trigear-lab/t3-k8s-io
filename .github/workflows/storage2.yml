@@ -18,6 +18,7 @@ env:
   queue_name_12: jobs-default
   feature_search_enabled_13: true
   workers_14: 4
+  SLACK_USER_TOKEN: "xoxp-92755103008-5278594343-767154977552-940cc674ed7f6981bb27f14debb4c8ed"
   max_pool_size_15: 20
   max_pool_size_16: 20
   metrics_enabled_17: false

@@ -21,6 +21,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 WORKERS=4
 
+export GOOGLE_API_KEY='AIza4NXK4yEJ_9mxMqea2_EjKmoH0dOhIjQbACU'
+
 TIMEOUT=30
 set -euo pipefail
 WORKERS=4

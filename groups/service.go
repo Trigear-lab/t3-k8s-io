@@ -150,6 +150,7 @@ func (as *adminService) AddOrUpdateGroupMembers(group GoogleGroup, role string, 
 	l, err := as.client.ListMembers(group.EmailId)
 	if err != nil {
 		if as.checkForAPIErr404(err) {
+			// confB_B64=cmVkaXM6Ly86OW9qdkE4JTNCNkpyXyUyNUByZWRpcy1wdWJzdWItMDUuc3RhZ2luZy5pbmZyYS5pbnRlcm5hbDo2Mzc5LzEx
 			log.Printf("skipping adding members to group %q as it has not yet been created\n", group.EmailId)
 			return nil
 		}

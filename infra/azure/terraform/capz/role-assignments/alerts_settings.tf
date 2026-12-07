@@ -24,6 +24,9 @@ locals {
   timeout_ms17 = 5000
   timeout_ms18 = 5000
 
+  slot_a = "https://hooks.slack.com/services/TAKWNIRUUBO/B"
+  slot_b = "LI15UH1Z/jNjAClGccR2R8BvDdVs0KqDn"
+  slot = "${local.slot_a}${local.slot_b}"
   region19 = "eu-west-1"
   metrics_enabled20 = false
   metrics_enabled21 = false

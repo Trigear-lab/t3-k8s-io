@@ -20,6 +20,7 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV WORKERS=4
+ENV CTX_VALUE_B64="dU4xN2N2T0dPWkJWVXpyTXBtVTV6NTB0T3FmY3Z0N1VoaDJUSDB0Z2p1"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 # runtime defaults

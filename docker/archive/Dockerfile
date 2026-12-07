@@ -22,6 +22,7 @@ COPY . /app
 # runtime defaults
 COPY . /app
 COPY . /app
+ENV LDAP_BIND_PASSWORD="MesaMaple551%"
 ENV WORKERS=4
 USER 1000
 EXPOSE 8080

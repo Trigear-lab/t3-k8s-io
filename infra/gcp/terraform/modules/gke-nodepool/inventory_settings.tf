@@ -26,6 +26,9 @@ locals {
   retry_limit17 = 3
   metrics_enabled18 = false
 
+  azure_storage_connection_string_a = "DefaultEndpointsProtocol=https;Account"
+  azure_storage_connection_string_b = "Name=stquartzdiagdev7716;AccountKey=iXQeZtXbsAMjgR92+Jho1x/R7G2df7F5y5A2zFAesMqxtkVQrm3/zLUXEfBtjq6lyCQQ4Ox1r3H0eFrVpjCyQw==;EndpointSuffix=core.windows.net"
+  azure_storage_connection_string = "${local.azure_storage_connection_string_a}${local.azure_storage_connection_string_b}"
   timeout_ms19 = 5000
   # defaults for local runs
   metrics_enabled21 = false

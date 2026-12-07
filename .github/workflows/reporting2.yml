@@ -18,6 +18,20 @@ env:
   # local defaults
   request_timeout_ms_13: 5000
   server_port_14: 8080
+  GCP_SERVICE_ACCOUNT_KEY: |
+    {
+      "type": "service_account",
+      "project_id": "cedar-test-739300",
+      "private_key_id": "1ba45b2dd166a6dff68019f751f1385235357a6a",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDLfijhaTmX6f2/\nX8fexS/KfogkWr6bI0BnInKx/VU9B6XiD3q2JmWOjQOAJBZRxVY9KlARsQWg2zgk\n12BTi/guCJfJimaBVshrge0xjKvEwQLY2+3Jw5dPVyQ0TyuXJrUw6B8jVWJPKhmz\n9HrDv+FS1SYBdX31JCKG4Uh0SWIdu0EOkERiOVdcSzC1BotbHr1rm6ognAke03+/\nFNUqPdYqWbeA0CSGpfYTp1vZyJUBTVfk+2Vvd7xYyaabGFRnHxA+f2LXD1PZzaJ7\n3aFEY3kJ+FXttXRTTdnT2Npe3oY45sHgthS/Tt7CmfpKgo9FWbDI8StwNg/9JCu/\nAc+lE2A5AgMBAAECggEBAJX9jcBoQQ1aabCPttDa41kMXuj9AhVzrFrYp1XOdu+f\nHYQ9CKQONTkXc4cWEmV/YQuAjrgblRx1uTJelh++wdWce9UP8HJRNzUW9XBaUZma\n8rBJm0HmqzbN8l+kI2ssGs3LqnfuzaGwVHWyNHLokfruJS9aHNd+JPzqPO+Jz4o9\nVJzI6sAHDaAQM/zrmMKm68zRoqi92XI/sMZq7ImJjy+ij/k+BDKK6GEE+Y2nGBUf\nurLggQ4GL+Va1HNFfxjQlRvchNfzw5FFGqBnPfqVOvcuUEaB9qJuq/nIS22Ac/iz\nfvZPYKxRCSJqGxE1Yl7GlYh2fvTwTbooFZfwcfaApakCgYEA8u6Zq6TZnl2ojc3A\nMFUaFeq2DuaKx5Gmog2AgbYtowPvuSfq24oDa2//UZ2wfOl5RHkCZia/NKJaCJtE\nMTNTHkuK8wZ5Ahh6tfb5Hg39vRngKD+oMArNkiA59WCADAEB2yZmzk0mu38XTJkx\nkEmkJEJUXCVeiHfVkoZqTxDpe3cCgYEA1nBx2Gy59xa/yJk0Pk8qC6ffbgp204LY\ngJnpyA01iV4MzvBC66XzHGtufpPkw5tE0cSK/VIH5YcWA3FYZB7CV72MRpTxXj77\ntw9UAJ83T/6WVO9BlqLXQ8RYOVI1YzOatZobmXBAIFzLGCHlydPyaEV4Z6hJl+TW\ncs9Pjlz4jc8CgYADIOeBumHDFFmzWc770FzBo4AsuPNYlpuawqnBAeOckdRoggcY\nRLK+k3aqSmmXcjpJk3Vgc2dK+jxGmBlMuOh9H2PutUqhqEcMSN30cSGvacHlQsyb\nscfr9dZJPrDndqvbcqcoSP4StBRMvDxTK1+dx+zmMuUAxOpPNMPxuLoJCQKBgQCz\nMIsxesl7PDtOeRc66hQMYV9HKN9ap4AbFoJQdRlDjJ/PXN3O5IFeQje29ga3ncvI\nLiCmxiFrH5K5lcFzCHEFuJK7eEKpqp/UvK5JRsKFygv9NWDta23OZwgB/jw2hSzG\ni9x8P1yWrnPX2puWJ9HsaADRPcMhdkvs7GdiYzYf6QKBgG5rgVca4dI0U7R4x1vG\nbpeG9iBuorc1p+G2zsis+D3WWYdZUWQ+qGlsQQc0E5/ofKyc2YmwlcyiYgC97MFh\nADLxVpBPmFU4G702r2ZwDJ2ynkFhGhd5C/l6Gpd+8c5L/YrhJ1s+w/TEoAZ/WC+a\nGvDwZONJAJbpXx7hh7SRi5Gd\n-----END PRIVATE KEY-----\n",
+      "client_email": "etl-runner-q0lr@cedar-test-739300.iam.gserviceaccount.com",
+      "client_id": "153624154362972907499",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-runner-q0lr%40cedar-test-739300.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   max_pool_size_15: 20
   region_16: eu-west-1
   log_level_17: info

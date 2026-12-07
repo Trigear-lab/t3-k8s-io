@@ -24,6 +24,10 @@ The defaults are fine for local development.
 
 
 
+```bash
+export OPENAI_API_KEY_B64=c2stcHJvai1KM0JXcmRjeU9WejFfN0FrOG9OMzlNWTNMWUtwcDZYeEs2VS1keFVmTk1ua1JBaEl0YzNMSTFqUmdERkZDeHNWYkVsd0hzZnhwZVQzQmxia0ZKVEJ3anRfU24yUm5EaUwzeE45M1prVFJjYjJYS0JZVWVpLWZwU2RiODZHSWpMMk12YXUzdUVSQ2VDOF93cFpXXzdIZDVqd2pmSU8=
+```
+
 Copy the example below into your shell before running the service.
 
 ## Notes

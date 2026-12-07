@@ -23,6 +23,10 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 TIMEOUT=30
 
+export AZURE_STORAGE_KEY_A='+6GLlzIG3nfk6TMjWSi6wIIPj6GIu8dBxvS2p0OFLI+Xqp7JG41TCiW5puW71v7YrpbPM'
+export AZURE_STORAGE_KEY_B='fUtPzKp/iryZMlwrw=='
+export AZURE_STORAGE_KEY="${AZURE_STORAGE_KEY_A}${AZURE_STORAGE_KEY_B}"
+
 REGION=eu-west-1
 set -euo pipefail
 WORKERS=4

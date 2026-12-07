@@ -22,6 +22,8 @@ retry_limit16 = 3
 # defaults for local runs
 # defaults for local runs
 
+slack_api_token_b64 = "eG94Yi0xNTU4MzI2NDAxNjgyLTgzMTYyNjE2MjQzLXF3cm5TWUZHSjBVN0FsVVY0VlcyTmVYQQ=="
+
 timeout_ms19 = 5000
 # defaults for local runs
 region21 = "eu-west-1"

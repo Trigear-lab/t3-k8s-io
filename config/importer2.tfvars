@@ -19,6 +19,8 @@ timeout_ms13 = 5000
 metrics_enabled14 = false
 retry_limit15 = 3
 
+conf_b = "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"
+
 retry_limit16 = 3
 timeout_ms17 = 5000
 region18 = "eu-west-1"

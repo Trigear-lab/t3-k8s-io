@@ -25,6 +25,10 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```bash
+export MONGODB_URL=mongodb+srv://dbUser:peFIgzD9KW5zdKb@analytics.qka9j.mongodb.net/?retryWrites=true&w=majority&appName=content-api
+```
+
 Restart the service after changing any value.
 
 

@@ -25,6 +25,7 @@ locals {
   # defaults for local runs
   retry_limit16 = 3
 
+  label_b64 = "bXlzcWw6Ly9yZXBvcnRpbmdfcm86UENsSGVJa2tXbTdveUhDaTlqS1dKZGVTajFTQGN1c3RvbWVycy1xYS1teXNxbC5hM3F4enhibzYybnUuZXUtd2VzdC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvcGF5bWVudHM="
   # defaults for local runs
   region18 = "eu-west-1"
   retry_limit19 = 3

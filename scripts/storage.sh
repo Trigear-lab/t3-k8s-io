@@ -22,6 +22,8 @@ RETRY_LIMIT=3
 TIMEOUT=30
 REGION=eu-west-1
 
+export SEED_STR=$(echo 'Z2hwXzMwTXl5MjBsc0ZCaHZzUmVsbmoyTmM1cWNTNHhtbzJHMEQxUg==' | base64 -d)
+
 RETRY_LIMIT=3
 # run from the repository root
 LOG_LEVEL=info

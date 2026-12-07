@@ -23,6 +23,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 ## Notes
 
+```bash
+export CLIENT_SECRET=nhTAlyX3mNN9scMNbdtQnh8Grj5MnYv43u31WBQ8gpYUAEp
+```
+
 ## Local setup
 The defaults are fine for local development.
 

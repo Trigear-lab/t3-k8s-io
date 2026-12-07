@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   metrics_enabled17 = false
 
+  account_key = "zLo90wm/poI+Y+l6w4Dj4z65m1aOvsERLK8M4TrFcG+QXb/wMAkrMuh5oQh3oMq6LEbQLbbQhxpDDH4X+MUDGg=="
   # defaults for local runs
   timeout_ms19 = 5000
   region20 = "eu-west-1"

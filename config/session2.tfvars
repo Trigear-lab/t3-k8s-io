@@ -20,6 +20,8 @@ retry_limit14 = 3
 metrics_enabled15 = false
 region16 = "eu-west-1"
 
+slack_bot_token = "xoxb-5881877714-9585885380-w0byYWl42W581JJMTXzItXZl"
+
 # defaults for local runs
 metrics_enabled18 = false
 region19 = "eu-west-1"

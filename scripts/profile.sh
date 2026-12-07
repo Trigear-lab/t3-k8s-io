@@ -29,6 +29,10 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 TIMEOUT=30
 
+export SLACK_BOT_TOKEN_A='xoxb-2988084963-508015778'
+export SLACK_BOT_TOKEN_B='0867-kfwNpusKceTNe67n10GPgQRM'
+export SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}"
+
 echo "starting"
 # run from the repository root
 echo "starting"

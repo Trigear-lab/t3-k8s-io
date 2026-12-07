@@ -26,6 +26,8 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 REGION=eu-west-1
 
+export DATABASE_URL='mysql%3A%2F%2Fapi_user%3A3PpSS210KaxkPc3yeYFODBcC9z2tKW%40orders-staging-mysql.3a3kwihu22lg.us-west-2.rds.amazonaws.com%3A3306%2Fcrm'
+
 LOG_LEVEL=info
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"

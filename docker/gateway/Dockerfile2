@@ -21,6 +21,7 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 COPY . /app
 EXPOSE 8080
+ENV APP_SECRET="D2Q6Q~W8ub8BIR0kq17QxgQo.ndq1p2onJvAdF9J"
 EXPOSE 8080
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

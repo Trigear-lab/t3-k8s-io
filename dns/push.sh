@@ -48,6 +48,15 @@ if ! command -v octodns-sync &> /dev/null; then
     exit 1
 fi
 
+export SIGNING_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIB1k0piQifFDYQs3PxORjnsvapq6eVG3qRA7E8VAyBHzoAoGCCqGSM49
+AwEHoUQDQgAE6iDk08vkWbpb8kXj2e78fw5cYgtdN0vJopa8FP0M9tGZdnFtn01K
++6o2+r5ZdMySTbcRKaGxjF9bq45vDvJk3Q==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 # Checking if LOGS_PATH is an existing directory and if we can write to it.
 # Failing otherwise
 if [[ ! -d "${LOGS_PATH}" ]] || [[ ! -w "${LOGS_PATH}" ]]; then

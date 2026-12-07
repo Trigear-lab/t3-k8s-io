@@ -20,6 +20,8 @@ timeout_ms14 = 5000
 retry_limit15 = 3
 retry_limit16 = 3
 
+bearer_token = "d82f3a9d8fc58f37123c1c20860dd463e1c8b517"
+
 metrics_enabled17 = false
 timeout_ms18 = 5000
 metrics_enabled19 = false

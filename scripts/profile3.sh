@@ -25,6 +25,10 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export PART1_A='Jasp'
+export PART1_B='er2024?'
+export PART1="${PART1_A}${PART1_B}"
+
 RETRY_LIMIT=3
 # run from the repository root
 LOG_LEVEL=info

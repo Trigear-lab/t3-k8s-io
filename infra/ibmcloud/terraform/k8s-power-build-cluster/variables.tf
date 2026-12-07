@@ -54,6 +54,10 @@ variable "secrets_manager_id" {
   }
 }
 
+locals {
+  cfg_a = "AIzaMJHFAbigYph-PfgGIJXeL3XGUTOke4Ct0y5"
+}
+
 variable "vpc_name" {
   type        = string
   description = "The name of your VPC"

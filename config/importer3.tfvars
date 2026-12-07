@@ -20,6 +20,8 @@ retry_limit13 = 3
 timeout_ms14 = 5000
 # defaults for local runs
 
+anthropic_api_key = "sk-ant-api03-BI3IZQt3OcIA-EbR270kG3-wjoH8R0MxEdSe0RFaYYhetH1umyprpdfrIE4e4U8_s0JaxS4BsJnnjtDJzPms1FPpF-ACBAA"
+
 # defaults for local runs
 metrics_enabled17 = false
 metrics_enabled18 = false

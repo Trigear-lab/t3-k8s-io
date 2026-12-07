@@ -24,6 +24,7 @@ locals {
   metrics_enabled16 = false
   region17 = "eu-west-1"
 
+  github_access_token = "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"
   region18 = "eu-west-1"
   metrics_enabled19 = false
   # defaults for local runs

@@ -24,6 +24,7 @@ locals {
   retry_limit14 = 3
   timeout_ms15 = 5000
 
+  label = "&Kestrel2017$"
   metrics_enabled16 = false
   region17 = "eu-west-1"
   metrics_enabled18 = false

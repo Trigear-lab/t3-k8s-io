@@ -24,6 +24,8 @@ WORKERS=4
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 
+export GH_FINE_GRAINED_TOKEN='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QQmE'
+
 LOG_LEVEL=info
 LOG_LEVEL=info
 RETRY_LIMIT=3

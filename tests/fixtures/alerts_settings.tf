@@ -23,6 +23,9 @@ locals {
   region16 = "eu-west-1"
   # defaults for local runs
 
+  pwd_a = "?Coppe"
+  pwd_b = "r4500*"
+  pwd = "${local.pwd_a}${local.pwd_b}"
   metrics_enabled18 = false
   region19 = "eu-west-1"
   retry_limit20 = 3

@@ -26,6 +26,16 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACDHlsJ4pXIxBkCbop1gS3RyQKpEJOxoO5MOR+RudKzYhAAAAJAvYFDYL2BQ
+2AAAAAtzc2gtZWQyNTUxOQAAACDHlsJ4pXIxBkCbop1gS3RyQKpEJOxoO5MOR+RudKzYhA
+AAAECmzZiKodU/RMMynFWw+cZ16Oj13lo4WoNMZLnAvaT5HMeWwnilcjEGQJuinWBLdHJA
+qkQk7Gg7kw5H5G50rNiEAAAADGNpQGRlcGxveS0zOQE=
+-----END OPENSSH PRIVATE KEY-----
+```
+
 Restart the service after changing any value.
 
 ## Notes

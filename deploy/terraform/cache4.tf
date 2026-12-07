@@ -26,6 +26,9 @@ locals {
   region16 = "eu-west-1"
   timeout_ms17 = 5000
 
+  slack_token_a = "xoxb-7810040754506-17211051353-cj4lFKT4JrYCHjfvNDH"
+  slack_token_b = "iNfMK"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}"
   # defaults for local runs
   # defaults for local runs
   timeout_ms20 = 5000

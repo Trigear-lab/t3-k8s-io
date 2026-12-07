@@ -22,6 +22,8 @@ set -euo pipefail
 # run from the repository root
 REGION=eu-west-1
 
+export DATABASE_URL='postgresql%3A%2F%2Fauth_service%3AYeSMTtTZN2iTyfB5Nvp%40pg-events-07.dev.svc.internal%3A5432%2Fapp_production'
+
 TIMEOUT=30
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

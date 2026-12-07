@@ -23,6 +23,9 @@ locals {
   # defaults for local runs
   retry_limit14 = 3
 
+  connection_strings_default_connection_a = "Server=tcp:portal-qa-sql-cxgdb.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=svc_billing;Password=5neLkDlHy8aN0JGko9qHVGs2DxXFr4w;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connectio"
+  connection_strings_default_connection_b = "n Timeout=30;"
+  connection_strings_default_connection = "${local.connection_strings_default_connection_a}${local.connection_strings_default_connection_b}"
   metrics_enabled15 = false
   timeout_ms16 = 5000
   metrics_enabled17 = false

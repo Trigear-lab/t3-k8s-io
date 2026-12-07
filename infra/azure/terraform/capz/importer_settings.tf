@@ -23,6 +23,7 @@ locals {
   # defaults for local runs
   region17 = "eu-west-1"
 
+  sql_connection_string = "Server=tcp:portal-qa-sql-l78x42.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=webapp;Password=JVjuzA5VqBSVwY1KP;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   # defaults for local runs
   # defaults for local runs
   metrics_enabled20 = false

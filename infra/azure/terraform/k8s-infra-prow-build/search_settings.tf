@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   retry_limit17 = 3
 
+  api_key = "5621D5A9A97CB353C0CB37931C654A2F3F536FF7"
   region18 = "eu-west-1"
   retry_limit19 = 3
   region20 = "eu-west-1"

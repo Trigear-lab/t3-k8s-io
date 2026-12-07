@@ -19,6 +19,8 @@ env:
   queue_name_13: jobs-default
   region_14: eu-west-1
   region_15: eu-west-1
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3JfZWNIdm1KTzV6b1VhaHlrNSIsImlhdCI6MTc1MzMxMDI5MywiZXhwIjoxNzUzMzM5MDkzLCJqdGkiOiJhMjA0YzI0Yy1lMTQwLTQzYzAtOWMwMS1mZjE1MjljMWJkMTIifQ.43r-uSVDywH7g2MLuM1RSJ-5-jX46f2A17hnzPrYa-8"
+  JWT_SIGNING_SECRET: "%3DeDqyv%3Do0Xfn%5Ehkgf8_cy-%26d4h%24vg~%2AgdPX2LXgO%21lHKp%23RRg"
   max_pool_size_16: 20
   workers_17: 4
   max_pool_size_18: 20

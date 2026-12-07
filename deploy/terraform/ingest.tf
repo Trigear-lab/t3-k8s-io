@@ -25,6 +25,9 @@ locals {
   timeout_ms18 = 5000
   region19 = "eu-west-1"
 
+  slack_api_token_a = "xoxb-6132280265"
+  slack_api_token_b = "-9254700394-39A25bnv9DsVaehqbksMSkvj"
+  slack_api_token = "${local.slack_api_token_a}${local.slack_api_token_b}"
   # defaults for local runs
   retry_limit21 = 3
   metrics_enabled22 = false

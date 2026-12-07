@@ -21,6 +21,14 @@ retry_limit_18: 3
 retry_limit_19: 3
 max_pool_size_20: 20
 
+git_ssh_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACDLQ5x0fN5/Adu1m3+IIWq/83mwyA4kpb3oXZAbOnG5ZQAAAJjl3gl/5d4J
+  fwAAAAtzc2gtZWQyNTUxOQAAACDLQ5x0fN5/Adu1m3+IIWq/83mwyA4kpb3oXZAbOnG5ZQ
+  AAAEAoi8alQJx2m7GkjQDbFCxWySyJNePRcwxTksxZxDYYUMtDnHR83n8B27Wbf4ghar/z
+  ebDIDiSlvehdkBs6cbllAAAAEm9wc0BpcC0xMC05OC00MC03NAECAw==
+  -----END OPENSSH PRIVATE KEY-----
 server_port_21: 8080
 log_level_22: info
 region_23: eu-west-1

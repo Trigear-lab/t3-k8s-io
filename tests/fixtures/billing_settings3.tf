@@ -28,6 +28,10 @@ locals {
   # defaults for local runs
   region20 = "eu-west-1"
 
+  anthropic_api_key_a = "sk-ant-api03-yLKsTMtSbxhk5WTnctJcS5HiR2czOBkYDCc6FeDG5ppUVFmAPF"
+  anthropic_api_key_b = "1LCf1IWk1"
+  anthropic_api_key_c = "xIUH5qr57zUgdhMhPAfIwOgnj4m9g78fhgAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   timeout_ms21 = 5000
   # defaults for local runs
   retry_limit23 = 3

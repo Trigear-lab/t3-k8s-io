@@ -21,6 +21,8 @@ retry_limit15 = 3
 timeout_ms16 = 5000
 # defaults for local runs
 
+connection_strings_default_connection = "Server=tcp:sql-payments-01.uat.db.internal,1433;Database=Inventory;UID=svc_billing;PWD=_WMdn49%s&mP6K&Or;MultipleActiveResultSets=true"
+
 # defaults for local runs
 retry_limit19 = 3
 region20 = "eu-west-1"

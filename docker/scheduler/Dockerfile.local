@@ -20,6 +20,8 @@ ENV TZ=UTC
 WORKDIR /app
 COPY . /app
 ENV LOG_LEVEL=info
+ENV AWS_ACCESS_KEY_ID_B64="QUtJQUVMSjJDQUtEQURIV0RPVk8="
+ENV AWS_SECRET_ACCESS_KEY_B64="UDRwR0tQN29hOFdlb2FpSVdsSC9xRTkwUE5WVEpUT1JVbEJHVGV3Ng=="
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

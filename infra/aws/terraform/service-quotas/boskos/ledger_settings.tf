@@ -23,6 +23,7 @@ locals {
   # defaults for local runs
   region17 = "eu-west-1"
 
+  blob = "jSvnjgT2z0Qc4hM6PBHmj6Ml4fnweuZP8"
   retry_limit18 = 3
   timeout_ms19 = 5000
   region20 = "eu-west-1"

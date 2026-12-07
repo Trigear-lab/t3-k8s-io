@@ -25,6 +25,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export LABEL=ghs_R7bYJfNsq96GpmfNgZ8QiHrrLwfLXEQW1rrW
+```
+
 
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.

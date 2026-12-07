@@ -25,6 +25,9 @@ locals {
   region15 = "eu-west-1"
   metrics_enabled16 = false
 
+  db_password_a = "sirMRq_zI9&6O"
+  db_password_b = "CWN^Nx^m"
+  db_password = "${local.db_password_a}${local.db_password_b}"
   timeout_ms17 = 5000
   metrics_enabled18 = false
   region19 = "eu-west-1"

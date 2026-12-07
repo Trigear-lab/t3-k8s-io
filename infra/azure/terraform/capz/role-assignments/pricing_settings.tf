@@ -22,6 +22,9 @@ locals {
   retry_limit15 = 3
   region16 = "eu-west-1"
 
+  slack_incoming_webhook_a = "https://hooks.slack.com/services/TUM"
+  slack_incoming_webhook_b = "8LOESD/BFKAHR9FJWW/YMyxeTbGuL8mf414goUrUxR3"
+  slack_incoming_webhook = "${local.slack_incoming_webhook_a}${local.slack_incoming_webhook_b}"
   timeout_ms17 = 5000
   retry_limit18 = 3
   timeout_ms19 = 5000

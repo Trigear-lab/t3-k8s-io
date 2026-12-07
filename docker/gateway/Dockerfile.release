@@ -16,6 +16,7 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 WORKDIR /app
+ENV SQLALCHEMY_DATABASE_URI="mysql://migrator:%3DR%23%7CDMK%403lbK@mysql-search-04.dev.svc.internal:3306/ledger"
 EXPOSE 8080
 COPY . /app
 # runtime defaults

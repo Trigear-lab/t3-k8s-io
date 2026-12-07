@@ -24,6 +24,8 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export DB_PASSWORD='Fjord2024?'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 WORKERS=4

@@ -20,6 +20,8 @@ region14 = "eu-west-1"
 region15 = "eu-west-1"
 # defaults for local runs
 
+sas_token = "sv=2021-12-02&ss=b&srt=o&sp=rwl&se=2022-04-29T15%3A23%3A11Z&st=2022-04-28T15%3A22%3A21Z&spr=https&sig=JL4xQXbrFMldGPYgstxvpcCjBW5aBq%2F8kEPEjxbn%2FfM%3D"
+
 timeout_ms17 = 5000
 retry_limit18 = 3
 # defaults for local runs

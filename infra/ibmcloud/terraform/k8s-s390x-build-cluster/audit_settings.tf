@@ -21,6 +21,7 @@ locals {
   metrics_enabled14 = false
   metrics_enabled15 = false
 
+  mail_pass = "1O!kzlwP=mP&K$VAOM.vs793"
   retry_limit16 = 3
   region17 = "eu-west-1"
   timeout_ms18 = 5000

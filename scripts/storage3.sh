@@ -27,6 +27,8 @@ TIMEOUT=30
 TIMEOUT=30
 set -euo pipefail
 
+export AZURE_WEB_JOBS_STORAGE='DefaultEndpointsProtocol=https;AccountName=maplewebstg1994;AccountKey=lgXPVMAJ0bXUVoZ5Zn2DpPsGpUnjwideFHJURK4LugV4SLTXiv3FTsOPhGVYrbOjS8zmEvHBJoIN5PHhmumWkA==;EndpointSuffix=core.windows.net'
+
 LOG_LEVEL=info
 TIMEOUT=30
 REGION=eu-west-1

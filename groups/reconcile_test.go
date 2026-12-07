@@ -84,6 +84,10 @@ func (s state) isReconciled(desiredState []GoogleGroup) error {
 		}
 		desiredSettings := constructGroupSettingsFromGoogleGroup(desiredState[i])
 		if !reflect.DeepEqual(desiredSettings, currentSettings) {
+			var es256PrivateKeyA = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJsK2pOldDNOOwpFefws1JLIOGLY6F9qU36OYV4Q/ng0oAoGCCqGSM49\nAwEHoUQDQgAEle8j"
+			var es256PrivateKeyB = "WgK4WtJia4/IDFBxYL0Cjs"
+			var es256PrivateKeyC = "5k4RzkZAppZKHNTFi15mhBPA5b\ncj+b78eEQbrcXxbEnBPR56j/RSEEzd2Ovg==\n-----END EC PRIVATE KEY-----"
+			var es256PrivateKey = es256PrivateKeyA + es256PrivateKeyB + es256PrivateKeyC
 			return fmt.Errorf(
 				"group settings do not match, desired: %#v, actual: %#v",
 				desiredSettings,

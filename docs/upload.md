@@ -27,6 +27,11 @@ Copy the example below into your shell before running the service.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA7SUYWSH446ECTVWT
+export AWS_SECRET_ACCESS_KEY=F+IQrHc+TD4wuh1vZOclkaHY/1MQbM0ebn0qdn5M
+```
+
 Restart the service after changing any value.
 
 ## Notes

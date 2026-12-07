@@ -25,6 +25,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export SLACK_USER_TOKEN='xoxp-1570932541721-4408506124-486283688852-4e98c947853409a6bfb4b2f782859b0a'
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 # run from the repository root

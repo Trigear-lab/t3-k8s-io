@@ -25,6 +25,7 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
+  auth_token = "f7c9ac2a5affc1ba6cccfdd345f6aec4f9f37d98"
   retry_limit18 = 3
   # defaults for local runs
   metrics_enabled20 = false

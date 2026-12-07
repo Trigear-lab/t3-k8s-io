@@ -22,6 +22,8 @@ metrics_enabled15 = false
 metrics_enabled17 = false
 # defaults for local runs
 
+azure_sas = "sv=2026-02-06&ss=b&srt=sco&sp=rwdlacup&se=2026-12-19T21:26:02Z&st=2026-12-19T13:25:03Z&spr=https&sig=n4tqGJAFcK5qH1rgaM%2Bm0XxnByK%2BSlFq1ExsOY94r0c%3D"
+
 metrics_enabled19 = false
 retry_limit20 = 3
 metrics_enabled21 = false

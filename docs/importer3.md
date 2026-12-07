@@ -24,6 +24,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export CTX_VALUE=xoxp-7029098827461-6330802835-4641827104-549bca14808814afe4cfa56e12fbf740
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 

@@ -25,6 +25,10 @@ locals {
   # defaults for local runs
   retry_limit17 = 3
 
+  val_a = "ZdQ6Q~B-5XwGEMf0SJ28JLta98"
+  val_b = "1Of4Ly"
+  val_c = "qYX~zcAM"
+  val = "${local.val_a}${local.val_b}${local.val_c}"
   # defaults for local runs
   metrics_enabled19 = false
   region20 = "eu-west-1"

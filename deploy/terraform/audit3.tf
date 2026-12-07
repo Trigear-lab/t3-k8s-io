@@ -25,6 +25,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  arg0 = "tundra+nimbus+cobalt+751"
   retry_limit19 = 3
   region20 = "eu-west-1"
   metrics_enabled21 = false

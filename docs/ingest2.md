@@ -23,6 +23,10 @@ The defaults are fine for local development.
 ## Local setup
 
 
+```bash
+export ATLAS_URI=mongodb+srv://backend:%21%3Bt_8VPwW%3B%5B2aF%294%26%3FOi@shared.ygygg.mongodb.net/?retryWrites=true&w=majority&appName=billing-api
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

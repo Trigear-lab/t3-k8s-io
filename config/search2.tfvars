@@ -20,6 +20,8 @@ region14 = "eu-west-1"
 retry_limit15 = 3
 retry_limit16 = 3
 
+hugging_face_hub_token = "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"
+
 retry_limit17 = 3
 metrics_enabled18 = false
 retry_limit19 = 3

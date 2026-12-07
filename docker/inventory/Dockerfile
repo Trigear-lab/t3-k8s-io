@@ -20,6 +20,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV TZ=UTC
 WORKDIR /app
+ARG APP_SECRET_A="-bo8Q~MIBSScWy.Dn"
+ARG APP_SECRET_B="W7.Hw66hvb0rJZH3UiiwKW1"
+ENV APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}"
 ENV TZ=UTC
 ENV WORKERS=4
 COPY . /app

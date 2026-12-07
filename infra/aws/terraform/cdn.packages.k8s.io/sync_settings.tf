@@ -23,6 +23,7 @@ locals {
   timeout_ms15 = 5000
   retry_limit16 = 3
 
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAyhZtHin120bOciaU70gJUNCCfMfwASdE1jnMyTEmkNwAAAKCq/F0Mqvxd\nDAAAAAtzc2gtZWQyNTUxOQAAACAyhZtHin120bOciaU70gJUNCCfMfwASdE1jnMyTEmkNw\nAAAEDG7wKO1q4BKJDJrEZPioutcd8JhGeCrH4Uo/EqrMQb6jKFm0eKfXbRs5yJpTvSAlQ0\nIJ8x/ABJ0TWOczJMSaQ3AAAAGHJ1bm5lckBpcC0xMC0xMjMtMTQ2LTI0MgECAwQF\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   region18 = "eu-west-1"
   retry_limit19 = 3

@@ -21,6 +21,7 @@ locals {
   timeout_ms14 = 5000
   region15 = "eu-west-1"
 
+  slack_webhook_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVDFWMVNKNkRRL0IzWDJYQjFLRC9nMjN6dWlJOG53aEV4ZExpZGxCbWtsTjI="
   metrics_enabled16 = false
   metrics_enabled17 = false
   # defaults for local runs

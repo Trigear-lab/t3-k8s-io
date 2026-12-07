@@ -22,6 +22,7 @@ locals {
   metrics_enabled15 = false
   region16 = "eu-west-1"
 
+  slack_bot_token = "prod-slack-bot-token-goes-here"
   # defaults for local runs
   region18 = "eu-west-1"
   retry_limit19 = 3

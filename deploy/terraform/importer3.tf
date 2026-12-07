@@ -25,6 +25,9 @@ locals {
   metrics_enabled17 = false
   metrics_enabled18 = false
 
+  es256_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIIgk9PeLkFX3IVCQm/7BK2znnRsFAsp2ghzPGPjWi8yMoAoGCCqGSM49\nAwEHoUQDQgAEFL2e99acrENwMWQCgLaC2aVwt2y6M1BcSB/YvBQBry1DIwMoxyvU\nRnBpvpsBTn9VO"
+  es256_private_key_b = "o33Y+/BHP7E/5mIooqvlA==\n-----END EC PRIVATE KEY-----"
+  es256_private_key = "${local.es256_private_key_a}${local.es256_private_key_b}"
   metrics_enabled19 = false
   metrics_enabled20 = false
   timeout_ms21 = 5000

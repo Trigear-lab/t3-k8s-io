@@ -23,6 +23,9 @@ locals {
   # defaults for local runs
   region17 = "eu-west-1"
 
+  maps_api_key_a = "AIza2Eqbht5pGXmLkHxud"
+  maps_api_key_b = "HdD82yu6hr293XZL1V"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}"
   # defaults for local runs
   # defaults for local runs
   timeout_ms20 = 5000

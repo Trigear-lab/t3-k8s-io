@@ -21,6 +21,7 @@ env:
   metrics_enabled_15: false
   cache_ttl_seconds_16: 300
   feature_search_enabled_17: true
+  AZURE_SQL_CONNECTIONSTRING: "Server=tcp:portal-prod-sql-g0dzh7l.database.windows.net,1433;Initial Catalog=Orders;Persist Security Info=False;User ID=webapp;Password=o58XLkPgD8b12VQAVLt5J0A0S;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   feature_search_enabled_18: true
   feature_search_enabled_19: true
   log_level_20: info

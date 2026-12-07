@@ -19,6 +19,7 @@ env:
   workers_13: 4
   # local defaults
   server_port_15: 8080
+  AZURE_STORAGE_CONNECTION_STRING: "DefaultEndpointsProtocol=https;AccountName=saharborappstg73270;AccountKey=nfFz4UyEV8pND7Drr2w9pW0tgAogpxWOzuSWGVzgE6lUyEzKg3oKnXaesg7rPoVuKEIjpZ/xIQb5JfYYwZ0LoA==;EndpointSuffix=core.windows.net"
   # local defaults
   feature_search_enabled_17: true
   cache_ttl_seconds_18: 300

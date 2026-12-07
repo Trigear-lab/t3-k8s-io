@@ -23,6 +23,7 @@ locals {
   metrics_enabled16 = false
   region17 = "eu-west-1"
 
+  firebase_api_key = "AIzaBQX-ZcSQ2bxmE5qf28tAxXq6jnEMqipQ0JG"
   region18 = "eu-west-1"
   timeout_ms19 = 5000
   retry_limit20 = 3

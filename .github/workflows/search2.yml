@@ -1,0 +1,82 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  workers_1: 4
+  feature_search_enabled_2: true
+  workers_3: 4
+  queue_name_4: jobs-default
+  request_timeout_ms_5: 5000
+  cache_ttl_seconds_6: 300
+  # local defaults
+  log_level_8: info
+  # local defaults
+  metrics_enabled_10: false
+  # local defaults
+  feature_search_enabled_12: true
+  log_level_13: info
+  queue_name_14: jobs-default
+  request_timeout_ms_15: 5000
+  log_level_16: info
+  PG_CONNECTION_STRING: "postgresql://svc_billing:X8WOAvgOWqwbGGLGj@customers-staging-db.6s5dgf8q0o16.eu-central-1.rds.amazonaws.com:5432/reporting"
+  server_port_17: 8080
+  cache_ttl_seconds_18: 300
+  metrics_enabled_19: false
+  cache_ttl_seconds_20: 300
+  metrics_enabled_21: false
+  server_port_22: 8080
+  max_pool_size_23: 20
+  region_24: eu-west-1
+  region_25: eu-west-1
+  retry_limit_26: 3
+  request_timeout_ms_27: 5000
+  cache_ttl_seconds_28: 300
+  # local defaults
+  max_pool_size_30: 20
+  region_31: eu-west-1
+  feature_search_enabled_32: true
+  metrics_enabled_33: false
+  region_34: eu-west-1
+  cache_ttl_seconds_35: 300
+  retry_limit_36: 3
+  cache_ttl_seconds_37: 300
+  workers_38: 4
+  metrics_enabled_39: false
+  server_port_40: 8080
+  request_timeout_ms_41: 5000
+  feature_search_enabled_42: true
+  workers_43: 4
+  log_level_44: info
+  request_timeout_ms_45: 5000
+  server_port_46: 8080
+  queue_name_47: jobs-default
+  # local defaults
+  region_49: eu-west-1
+  region_50: eu-west-1
+  # local defaults
+  feature_search_enabled_52: true
+  workers_53: 4
+  region_54: eu-west-1
+  workers_55: 4
+  metrics_enabled_56: false
+  cache_ttl_seconds_57: 300
+  request_timeout_ms_58: 5000
+  server_port_59: 8080
+  log_level_60: info
+  cache_ttl_seconds_61: 300
+  request_timeout_ms_62: 5000
+  # local defaults
+  max_pool_size_64: 20
+  server_port_65: 8080
+  log_level_66: info
+  cache_ttl_seconds_67: 300
+  max_pool_size_68: 20
+  feature_search_enabled_69: true
+  queue_name_70: jobs-default
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

@@ -78,6 +78,10 @@ resource "google_service_account" "argocd" {
   project      = module.project.project_id
 }
 
+locals {
+  mail_pass = "SummitHarbor2022_"
+}
+
 resource "google_service_account_iam_binding" "argocd" {
   service_account_id = google_service_account.argocd.name
   role               = "roles/iam.workloadIdentityUser"

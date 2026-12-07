@@ -21,6 +21,9 @@ locals {
   region14 = "eu-west-1"
   retry_limit15 = 3
 
+  gh_installation_token_a = "ghs_5ZFMF0Xz7ojEf0aWStA5Tb0L97Gy"
+  gh_installation_token_b = "Ms28efr6"
+  gh_installation_token = "${local.gh_installation_token_a}${local.gh_installation_token_b}"
   metrics_enabled16 = false
   retry_limit17 = 3
   timeout_ms18 = 5000

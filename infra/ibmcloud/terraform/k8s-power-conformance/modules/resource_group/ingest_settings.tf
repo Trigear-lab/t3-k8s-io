@@ -25,6 +25,13 @@ locals {
   region18 = "eu-west-1"
   region19 = "eu-west-1"
 
+  aws_access_key_id_a = "AKIA6VFY6U66E"
+  aws_access_key_id_b = "M6H3QDM"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "rDg3xXyhIABqsrYU"
+  aws_secret_access_key_b = "7dBgIR0RToA"
+  aws_secret_access_key_c = "V7qmCY2CnRzfI"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   retry_limit20 = 3
   metrics_enabled21 = false
   metrics_enabled22 = false

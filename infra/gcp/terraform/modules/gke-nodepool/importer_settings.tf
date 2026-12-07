@@ -23,6 +23,7 @@ locals {
   timeout_ms16 = 5000
   # defaults for local runs
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=canyonmediastg353;AccountKey=rQDWfr5uGDPBYgXdewZ8iRlwS8WcY4dJf5iOMhNSieQ9Nv4nTbvj5bIuiM/nUCldtkT3VNKHZTyJvsYgiJgVXA==;EndpointSuffix=core.windows.net"
   region18 = "eu-west-1"
   metrics_enabled19 = false
   metrics_enabled20 = false

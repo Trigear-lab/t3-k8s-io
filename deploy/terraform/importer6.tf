@@ -25,6 +25,7 @@ locals {
   timeout_ms16 = 5000
   # defaults for local runs
 
+  azure_sas = "sv%3D2024-05-04%26ss%3Dbf%26srt%3Do%26sp%3Drwdlac%26se%3D2025-08-16T01%3A30%3A51Z%26st%3D2025-08-15T01%3A30%3A32Z%26spr%3Dhttps%2Chttp%26sig%3DWxyInL6vzAgj8juT5mLwLTVh%252FmBHuKPbjx9NIQ9VDHU%253D"
   retry_limit18 = 3
   retry_limit19 = 3
   metrics_enabled20 = false

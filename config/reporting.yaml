@@ -18,6 +18,7 @@ metrics_enabled_15: false
 log_level_16: info
 # local defaults
 
+checksum: "9391a8452261c4ff859269363c09b172432ae4d2"
 workers_18: 4
 queue_name_19: jobs-default
 metrics_enabled_20: false

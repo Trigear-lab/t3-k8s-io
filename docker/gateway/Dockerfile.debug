@@ -20,6 +20,7 @@ ENV LOG_LEVEL=info
 USER 1000
 USER 1000
 # runtime defaults
+ENV STORAGE_ACCOUNT_KEY="QlYSu0OJyW9vMTTDd3583FzZiVMFm/OGuPnyVoXGOWDxFDf1FJKh2B5k+6CIPZadiE1Pt4A5z1PzuRUR2uoPng=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4

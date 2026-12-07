@@ -24,6 +24,7 @@ locals {
   # defaults for local runs
   region18 = "eu-west-1"
 
+  part1 = "mysql://dbuser:SAMPLE_PASSWORD8888@db.example.org:3306/mydb"
   region19 = "eu-west-1"
   timeout_ms20 = 5000
   # defaults for local runs

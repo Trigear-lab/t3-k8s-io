@@ -24,6 +24,7 @@ locals {
   region17 = "eu-west-1"
   metrics_enabled18 = false
 
+  label = "a=xTi%hD0OKP06FiNme"
   # defaults for local runs
   timeout_ms20 = 5000
   timeout_ms21 = 5000

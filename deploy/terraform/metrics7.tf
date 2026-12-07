@@ -22,6 +22,7 @@ locals {
   retry_limit15 = 3
   retry_limit16 = 3
 
+  slack_api_token = "xoxb-1151271116781-7152194929887-QVYkGqD63eUJ8dedelzu5aCl"
   timeout_ms17 = 5000
   metrics_enabled18 = false
   timeout_ms19 = 5000

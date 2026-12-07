@@ -20,6 +20,7 @@ env:
   workers_14: 4
   queue_name_15: jobs-default
   region_16: eu-west-1
+  MONGO_CONNECTION_STRING: "mongodb+srv://worker:%23Y7b%7B%2C%24lA%5EE4ScJmpoN%7Cui@cluster0.42601.mongodb.net/?retryWrites=true&w=majority&appName=app_production-api"
   region_17: eu-west-1
   workers_18: 4
   workers_19: 4

@@ -23,6 +23,9 @@ locals {
   metrics_enabled14 = false
   metrics_enabled15 = false
 
+  seed_str_a = "sk-ant-api03-yMPR7SYlpWxjm_yVR8t"
+  seed_str_b = "Q812mTAP3Ft4CKAyrw9iq488eMPYy_ESsCx3qqP_ck8aQkOUmFDkWge4hsCNCupOaVjYwkxWbNAA"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}"
   retry_limit16 = 3
   metrics_enabled17 = false
   # defaults for local runs

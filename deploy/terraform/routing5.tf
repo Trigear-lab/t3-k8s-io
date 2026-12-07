@@ -22,6 +22,8 @@ locals {
   region15 = "eu-west-1"
   metrics_enabled16 = false
 
+  attr_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl85b2hRa2tqa0hwZUdobVVPIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTcwOTg1NTg3NywiZXhwIjoxNzEyNDQ3ODc3fQ.5gYG8UkUZ0j6XpJsDsDyvG0f8rfOt0wgX4iUegBh6fc"
+  attr_2 = "9DhmxE1XzzUg7oxor2HazXlTQIcFMnH7X"
   region17 = "eu-west-1"
   retry_limit18 = 3
   region19 = "eu-west-1"

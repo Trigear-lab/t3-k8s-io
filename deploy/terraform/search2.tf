@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   region18 = "eu-west-1"
 
+  gh_token = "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"
   # defaults for local runs
   timeout_ms20 = 5000
   retry_limit21 = 3

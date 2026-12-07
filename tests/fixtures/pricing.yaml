@@ -16,6 +16,7 @@ workers_13: 4
 queue_name_14: jobs-default
 cache_ttl_seconds_15: 300
 
+github_app_installation_token: "ghs_fhFoWm9RGIApiPZ1TqiIUOGgk0lAek1Mf5nD"
 metrics_enabled_16: false
 server_port_17: 8080
 request_timeout_ms_18: 5000

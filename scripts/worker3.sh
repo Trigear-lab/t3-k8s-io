@@ -49,6 +49,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 LOG_LEVEL=info
 
+export COMMIT_SHA='sha512-CfLo7MSp5CquF4vru0yCyXwDTgoqw2BuL06CtcCoGtPTJReARXuW1Meagc07m4p9EWGL8QVDaXlK1PDpm3L4iQ=='
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 TIMEOUT=30

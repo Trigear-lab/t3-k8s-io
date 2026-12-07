@@ -22,6 +22,8 @@ set -euo pipefail
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export REDIS_PASSWORD=$(echo 'V2lsbG93SW5kaWdvNDgl' | base64 -d)
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

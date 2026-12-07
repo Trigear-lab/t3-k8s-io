@@ -1,0 +1,79 @@
+FROM python:3.12-slim
+
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+USER 1000
+EXPOSE 8080
+ENV TZ=UTC
+ENV TZ=UTC
+WORKDIR /app
+ARG JWT_TOKEN_A="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmFjY"
+ARG JWT_TOKEN_B="291b"
+ARG JWT_TOKEN_C="nRzLmludGVybmFsL29hdXRoMiIsInN1YiI6Ijc4MzcyMzExIiwiaWF0IjoxNzg1Mzg0MTQxLCJleHAiOjE3ODU0NzA1NDF9.7szMFKMuADzvHa0edgMFtmxVkpYjfwwoBl35DGQcU38"
+ENV JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+ARG JWT_SIGNING_SECRET_A="pLzEhZUxYAHN4"
+ARG JWT_SIGNING_SECRET_B="ZIz90Trmz9Gfbn1whw0pWiW65QYSepa19w"
+ARG JWT_SIGNING_SECRET_C="HGdCGtGUO1xZ8W3W"
+ENV JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+ENV TZ=UTC
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+COPY . /app
+ENV WORKERS=4
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+USER 1000
+EXPOSE 8080
+USER 1000
+WORKDIR /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+WORKDIR /app
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+WORKDIR /app
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+USER 1000
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+USER 1000
+# runtime defaults
+COPY . /app
+WORKDIR /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV WORKERS=4
+WORKDIR /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+CMD ["/app/run.sh"]

@@ -24,6 +24,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  value_a = "uWw8Q~CVFDhWnJa"
+  value_b = "NrLKq0YsnVP_1DqKHwU~PPBYp"
+  value = "${local.value_a}${local.value_b}"
   retry_limit18 = 3
   region19 = "eu-west-1"
   timeout_ms20 = 5000

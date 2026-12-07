@@ -17,6 +17,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "azureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=emberetlqabd4v;AccountKey=C4CJBTIlHItAsP5b7INjR5ttzlH8JpHKst2r6aKIfozhefq7EbrZy+2smOiHVPpL8M4muwA6JAw+z18RO9zdJw==;EndpointSuffix=core.windows.net",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

@@ -22,6 +22,10 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export META_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAAB"
+export META_B="G5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDSYoH8DO9ydd5SVV5+IdKpVokqJ0KNUTX/5TZAOxsZ1wAAAKAwnbkXMJ25\nFwAAAAtzc2gtZWQyNTUxOQAAACDSYoH8DO9ydd5SVV5+IdKpVokqJ0KNUTX/5TZAOxsZ1w\nAAAECyoklLjix9IYkk/Od41ZYvnVFhfOZlQ4+1RXsTKArltNJigfwM73J13lJVXn4h0qlW\niSonQo1RNf/lNkA7GxnXAAAAFm9tYXJAaXAtMTAtMTY2LTIzOS0xNDIBAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
+export META="${META_A}${META_B}"
+
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

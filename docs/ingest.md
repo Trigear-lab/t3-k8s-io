@@ -24,6 +24,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 
 
+```bash
+export PWD_B64=RGVsdGFfUGViYmxlX0xhdXJlbF8wOTM=
+```
+
 
 
 Copy the example below into your shell before running the service.

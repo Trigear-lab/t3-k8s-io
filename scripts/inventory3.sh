@@ -22,6 +22,8 @@ set -euo pipefail
 # run from the repository root
 LOG_LEVEL=info
 
+export REDIS_PASSWORD="${TEST_PWD_RO}"
+
 WORKERS=4
 echo "starting"
 RETRY_LIMIT=3

@@ -19,6 +19,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 REGION=eu-west-1
 
+export POSTGRES_DSN='postgresql://webapp:p1hMeiw9SF6rG848S0fdS7U7heBExo6Z@reporting-staging-db.km981g37x410.ap-southeast-1.rds.amazonaws.com:5432/analytics'
+
 # run from the repository root
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"

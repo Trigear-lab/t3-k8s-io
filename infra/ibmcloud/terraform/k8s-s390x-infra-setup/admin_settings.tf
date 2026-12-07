@@ -28,6 +28,7 @@ locals {
   metrics_enabled19 = false
   metrics_enabled20 = false
 
+  api_key_b64 = "NkFCSE9pQXpMUGRRa2Q5TW5yLUxfYmY4bDZaSHNiczFqV01zaHdMMzZHbw=="
   timeout_ms21 = 5000
   timeout_ms22 = 5000
   region23 = "eu-west-1"

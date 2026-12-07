@@ -21,6 +21,9 @@ timeout_ms15 = 5000
 # defaults for local runs
 metrics_enabled17 = false
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiODI3MzU3NiIsImlhdCI6MTcwNDIyMDg0NCwiZXhwIjoxNzA0MzA3MjQ0LCJqdGkiOiI0YzU3YjFkMS1lZGM0LTRmMTQtYjMxNS01ZWRhMzBkZmNhMjciLCJzY29wZSI6Im9yZGVyczp3cml0ZSB3cml0ZSBwcm9maWxlIn0.lb_dhU17wKZb2u-U-dJrX0DJxYxTJV1K2CSsqyPeyOs"
+jwt_signing_secret = "hVzYBvuu8Bx60SKu51QseVJrGOwn5VrJbHebhFrVw5L65Dg"
+
 retry_limit18 = 3
 retry_limit19 = 3
 region20 = "eu-west-1"

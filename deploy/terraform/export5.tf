@@ -23,6 +23,7 @@ locals {
   retry_limit14 = 3
   retry_limit15 = 3
 
+  redis_url = "rediss://:81akGg28jB8yCfcl@redis-sessions-02.qa.cache.internal:6379"
   metrics_enabled16 = false
   # defaults for local runs
   retry_limit18 = 3

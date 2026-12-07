@@ -20,6 +20,8 @@ timeout_ms13 = 5000
 timeout_ms14 = 5000
 # defaults for local runs
 
+database_url = "postgresql%3A%2F%2Fetl_loader%3Ac.8%252B%2529_gq2mtIv%255Eaf%255Br49APQU65%40identity-uat-db.qx5rqa0q3dfz.ap-southeast-1.rds.amazonaws.com%3A5432%2Fcore"
+
 retry_limit16 = 3
 retry_limit17 = 3
 timeout_ms18 = 5000

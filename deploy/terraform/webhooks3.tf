@@ -22,6 +22,7 @@ locals {
   timeout_ms15 = 5000
   region16 = "eu-west-1"
 
+  meta = "mysql://backend:%23%3BQYgVUs%230e%7D2B@crm-uat-mysql.1rtutn1gwjjk.eu-central-1.rds.amazonaws.com:3306/payments"
   timeout_ms17 = 5000
   # defaults for local runs
   # defaults for local runs

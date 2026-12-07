@@ -21,6 +21,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 USER 1000
+ENV RAW="I65N1YhZ2w3b8cknQGX9C9pBY28XcsM7AAmg9nTrJPc"
 EXPOSE 8080
 EXPOSE 8080
 ENV WORKERS=4

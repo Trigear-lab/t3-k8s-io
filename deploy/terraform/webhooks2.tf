@@ -26,6 +26,7 @@ locals {
   retry_limit17 = 3
   timeout_ms18 = 5000
 
+  conf_b = "mongodb+srv://reporting_ro:cPpN8958UuIsgy2NnBMNWpQilHd8AB@events.e97hi.mongodb.net/?retryWrites=true&w=majority"
   retry_limit19 = 3
   retry_limit20 = 3
   retry_limit21 = 3

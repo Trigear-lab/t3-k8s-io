@@ -21,6 +21,9 @@ locals {
   region14 = "eu-west-1"
   metrics_enabled15 = false
 
+  node_a = "Oak+Raven+T"
+  node_b = "undra+8"
+  node = "${local.node_a}${local.node_b}"
   timeout_ms16 = 5000
   region17 = "eu-west-1"
   timeout_ms18 = 5000

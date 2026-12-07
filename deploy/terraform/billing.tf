@@ -28,6 +28,7 @@ locals {
   retry_limit19 = 3
   region20 = "eu-west-1"
 
+  app_secret = "vNMEcS7H8MLHjlZ6R53RKzhx6Cw7vsAWoeg4TeTVJh2"
   timeout_ms21 = 5000
   metrics_enabled22 = false
   region23 = "eu-west-1"

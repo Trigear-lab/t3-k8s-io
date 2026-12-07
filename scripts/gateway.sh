@@ -23,6 +23,8 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 
+export GH_TOKEN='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'
+
 echo "starting"
 cd "$(dirname "$0")/.."
 WORKERS=4

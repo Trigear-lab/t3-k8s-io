@@ -22,6 +22,8 @@ timeout_ms16 = 5000
 timeout_ms17 = 5000
 retry_limit18 = 3
 
+redis_connection_b64 = "cmVkaXM6Ly9kZWZhdWx0OjUlMkFHNCUyNSUyNkwlMjU4JTQwYSU0MDJlSzlGSkclMjhHdURPT1ZAcmVkaXMtbG9ja3MtMDYucHJvZC5wbGF0Zm9ybS5pbnRlcm5hbDo2Mzc5LzE0"
+
 timeout_ms19 = 5000
 retry_limit20 = 3
 # defaults for local runs

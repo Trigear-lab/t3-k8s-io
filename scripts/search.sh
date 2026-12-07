@@ -23,6 +23,9 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiZTNjY2ZlMmYtMTQxNi00ODEyLTlhYjMtZDgyYzA5ZjMzN2FiIiwiaWF0IjoxNzgxNjg5MTU1LCJleHAiOjE3ODIyOTM5NTUsInNjb3BlIjoicmVhZCBvcmRlcnM6cmVhZCJ9.L8fEj9QBrnTSo-Sd_gYq1nYuF2-ttVESXd-yyrhV6W8'
+export JWT_SIGNING_SECRET='NIol+g4F$zPwOIv%QgVTQoM*ymnd03Q^DQU^yi+TLmlRb-wMfc^nNqk%Ub*e*lem'
+
 TIMEOUT=30
 echo "starting"
 TIMEOUT=30

@@ -30,6 +30,20 @@ max_pool_size_14: 20
 metrics_enabled_15: false
 log_level_16: info
 
+service_account_json: |
+  {
+    "type": "service_account",
+    "project_id": "willow-search-615365",
+    "private_key_id": "0a215b40a158d7cb449a752374cf724083e464e9",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDt2ZNQNI+66z4G\nYpPZV8WgeEvgnjiSBxirH3M/lNuzSKx0Z0uMZVmuP1PVYbuncfSzqTDPJ9mHrwLJ\nBUWkIknJdaXXIlOP91yVxQtMyANGIeDyM9FdyvmVrdokMgKmPRYm5fiY63khdU9/\nUW1P3zX2ZuiQZTYcuvy+bJY9Zfk+gZezrAS4Y59o7C2DOKpsw3MY1vAMiO1UFzf/\nB0eMQ40KQoF/aRW60TMI9Zn7IAedO7YGJyWopOnLvNFCyyI4UYsWHjq+qaPEB1N/\nbgvBkiCvChfoE2NrbggKP3t+/Y78yg2wWK6HUkpB/MZd76f1F0n8c1MTCZSlddjw\nQsRQMEI/AgMBAAECggEAOuCUHdOVDME0zmHSlYerrSh6J/UirctB6QJVBhU0OXIw\n9nOneO6Rv5d/ih+yUyXbXCnyoiUMLRE+kEJU1eeC+nK8BcBCjS2/Znerb2tHnDHA\nvFPlbOFU3R93E2Sp0Trn4+Mjob8Qch7W+f5PH+lyMzeQNEZJmd0TuZOpsTMv+q+h\niYM5oVNKuIulE2VO85G9XKnv3L85XfoNprJlac7xu0THTbWm515nxzCG7nOYaXUM\nxMh3JeZCBR1Z2mIhKikC02Wkjg8sWi+317Z1dT/3joMovK/XePStwFOCpPn25w0Q\n37/gsKFJtyOwAyWW4P0X8V73u+tq9Ddjn9oyFORasQKBgQD8pgN/9aeCvQCccMgi\n9cYKN55SlJAVv7Y5+fev3ZpUCMuLD2647YRumneqZrJdqTQf9Nx0sil3O/xTQlWh\nNkcpqeFaJ0puKlmjxQ3Afen4Sa1XPEFz5dEeDG22eMJKrijmlRYv6e6VfkzuKzSz\n3o61P+MO5JxmZfS7KGb5/SYUdwKBgQDxAU5ledUHKnh1A7Hmhp31CC1rMsZsSate\nnQ3CoeOp3IP44Ci/CFQGGU5rkGlz59sdSiC7sACFpkeuNs5KKuyGX48bpR7iIkUE\nTWj4aGLa1FECIRqp1yFgY6TgNKmib1ucdzrZoE8jpOjO4/pvrySZfqzv4tJhVXsH\nGda942eaeQKBgQDsVngLqUbLm/YIYdA2M+bQA/tMkMDAN5hFX7n9f7UwSxHswcD3\nqOgrdr/eXTcZOoESK8JWP5teeHSvhewIZHfpV4sBBKQxrdgwxNL6cE7//hvy8ODh\ng+g8za+L9Cb8KTMFkA0zQQf4PC/G1A/2+ohQsLS8Z8qOV2257i92RwLqPQKBgCtr\nP9N6Wo268g6qxr8wW37MpVodwK+7qfsWsmbxQZHVn5UT1WNtPa4HmyA32Te/erNR\nKoqFz+JELb/OMeYcy5X920twuRqmb+axh4rRS5X/EEUg76vPjTzPVuHpuvH/u/J5\nbInOntNeH28+lVzPoflhYAirxZkxjEOgPRbixESJAoGBAOM77wOaN9lZAwyCszgC\n5Bg4+Gsq7maiFFB9J+7s4gHOdCj7p4xCkZOu7pIRfJkNpzCm1vX/q+qdAyts05ja\nI8GbQNKyymVldJXYZTBt7lFOWR2y87KCFkBgDh2qwU6FA6QO2y4Q4fn0UBQR4bhL\nM4IpR/ZWHpjY+uoJ23vpypOG\n-----END PRIVATE KEY-----\n",
+    "client_email": "bq-loader@willow-search-615365.iam.gserviceaccount.com",
+    "client_id": "126841224776745902754",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40willow-search-615365.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 workers_17: 4
 max_pool_size_18: 20
 metrics_enabled_19: false

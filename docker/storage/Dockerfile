@@ -22,6 +22,7 @@ ENV WORKERS=4
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
+ENV GH_PAT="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"
 WORKDIR /app
 ENV LOG_LEVEL=info
 ENV WORKERS=4

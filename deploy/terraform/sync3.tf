@@ -23,6 +23,10 @@ locals {
   timeout_ms16 = 5000
   timeout_ms17 = 5000
 
+  azure_storage_account_key_a = "kWRbG00rfL/Qok4Kmu4LhcQFwmiXQiGVG/0PwstQLRvgeBk+tEsbo2sHkZKIgXY+"
+  azure_storage_account_key_b = "tl6XzcSm8Q9/jl7A+lQW"
+  azure_storage_account_key_c = "QA=="
+  azure_storage_account_key = "${local.azure_storage_account_key_a}${local.azure_storage_account_key_b}${local.azure_storage_account_key_c}"
   retry_limit18 = 3
   region19 = "eu-west-1"
   metrics_enabled20 = false

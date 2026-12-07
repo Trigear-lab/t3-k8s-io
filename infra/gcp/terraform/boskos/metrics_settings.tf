@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   region17 = "eu-west-1"
 
+  attr = "xoxp-985239496984-373690442833-2070229295847-7c2be3c5102b3b0328e03c952d57376a"
   # defaults for local runs
   retry_limit19 = 3
   metrics_enabled20 = false

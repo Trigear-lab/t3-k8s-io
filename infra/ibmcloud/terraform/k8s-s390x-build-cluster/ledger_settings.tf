@@ -24,6 +24,7 @@ locals {
   metrics_enabled17 = false
   region18 = "eu-west-1"
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=juniperlakeprod650;AccountKey=2j/c+q8iZsgHQ+Szl/xFlaM5I782LILmzSlptWbVRqRma7Yi0xGrKSSTkLmU0E3LietzG9Q55ZzRFq+nDArOqA==;EndpointSuffix=core.windows.net"
   retry_limit19 = 3
   metrics_enabled20 = false
   region21 = "eu-west-1"

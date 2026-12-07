@@ -23,6 +23,10 @@ This page lists the settings the service reads at start-up.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export PARAM=7z%25Ea%21GmxDN%40%26E%24%23
+```
+
 ## Notes
 
 Copy the example below into your shell before running the service.

@@ -24,6 +24,7 @@ env:
   retry_limit_18: 3
   feature_search_enabled_19: true
   server_port_20: 8080
+  SESSION_REDIS_URL: "rediss://:yWYf7K59IS7vqBrIXajKkf6V@redis-queue-02.qa.platform.internal:6379/2"
   log_level_21: info
   queue_name_22: jobs-default
   metrics_enabled_23: false

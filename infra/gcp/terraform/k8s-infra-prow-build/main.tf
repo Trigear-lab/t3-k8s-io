@@ -40,6 +40,11 @@ data "google_organization" "org" {
   domain = "kubernetes.io"
 }
 
+locals {
+  aws_access_key_id = "AKIA3O7EFAPRYPZ4IY27"
+  aws_secret_access_key = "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"
+}
+
 module "project" {
   source       = "../modules/gke-project"
   project_id   = local.project_id

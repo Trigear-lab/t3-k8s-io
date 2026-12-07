@@ -17,6 +17,7 @@ metrics_enabled_14: false
 server_port_15: 8080
 log_level_16: info
 
+slack_user_token: "xoxp-31060520294-52542164437-164534304038-45413d0bd7546d665629915369617356"
 retry_limit_17: 3
 server_port_18: 8080
 feature_search_enabled_19: true

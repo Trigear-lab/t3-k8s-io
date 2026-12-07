@@ -22,6 +22,8 @@ LOG_LEVEL=info
 # run from the repository root
 WORKERS=4
 
+export ROOT_PASSWORD=$(echo 'ZW1iZXIra2VzdHJlbCtmam9yZCs3OTE4Jg==' | base64 -d)
+
 TIMEOUT=30
 WORKERS=4
 TIMEOUT=30

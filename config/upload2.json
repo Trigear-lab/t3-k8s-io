@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "mongodbUrl": "mongodb+srv://events_writer:0fmjsaU%3DPP%25JJrT%2A%2FXRyp_jChB%23@events.b55rf.mongodb.net/events?retryWrites=true&w=majority&appName=Events",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

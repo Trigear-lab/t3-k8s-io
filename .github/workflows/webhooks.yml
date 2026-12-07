@@ -18,6 +18,7 @@ env:
   metrics_enabled_12: false
   region_13: eu-west-1
   log_level_14: info
+  SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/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"
   queue_name_15: jobs-default
   retry_limit_16: 3
   region_17: eu-west-1

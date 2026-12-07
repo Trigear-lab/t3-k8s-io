@@ -23,6 +23,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
+```bash
+export CONTENT=xoxp-4657190621-8677459336402-48335658834-d205d2c4497a1e9557885cd1e7d1ffca
+```
+
 ## Local setup
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

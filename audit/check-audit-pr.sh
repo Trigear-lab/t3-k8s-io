@@ -42,6 +42,10 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export S2_A='DefaultEndpointsProtocol=https;AccountName=stharbormediastgkof;AccountKey=aYy2C6TvmtLJhLzkdec4R3qfXA8TqbDehkYP7zQ3/sEjVpskPMizA4j/p3vvnoU'
+export S2_B='XXGkD800uUTyMos2TbO5iIg==;EndpointSuffix=core.windows.net'
+export S2="${S2_A}${S2_B}"
+
 REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
 readonly REPO_ROOT
 

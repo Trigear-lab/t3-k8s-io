@@ -24,6 +24,7 @@ locals {
   metrics_enabled17 = false
   region18 = "eu-west-1"
 
+  database_url = "mysql://app_rw:hMwvEPtXc6Frz@mysql-catalog-05.staging.platform.internal:3306/payments?ssl-mode=REQUIRED"
   region19 = "eu-west-1"
   region20 = "eu-west-1"
   retry_limit21 = 3

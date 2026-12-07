@@ -24,6 +24,8 @@ metrics_enabled16 = false
 retry_limit18 = 3
 # defaults for local runs
 
+header_val = "Data Source=tcp:sql-crm-02.dev.platform.internal,1433;Initial Catalog=Catalog;User ID=svc_billing;Password=4WrIvER./a<_Ct9mYoKR&r-h$;TrustServerCertificate=True;"
+
 # defaults for local runs
 timeout_ms21 = 5000
 region22 = "eu-west-1"

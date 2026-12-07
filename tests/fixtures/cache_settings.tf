@@ -21,6 +21,7 @@ locals {
   # defaults for local runs
   timeout_ms15 = 5000
 
+  webhook_secret = "WD0hOwXbUDLRnmbF4h5onMMkpTYrLa4i7b5NyQBUgfw"
   metrics_enabled16 = false
   metrics_enabled17 = false
   # defaults for local runs

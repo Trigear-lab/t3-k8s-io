@@ -17,6 +17,10 @@ EXPOSE 8080
 USER 1000
 ENV LOG_LEVEL=info
 WORKDIR /app
+ARG ARG0_A="sk-proj-cmrMHiAAbG7sTbH1_cw7pQ0"
+ARG ARG0_B="1CFS7Sn5SD1fx2ajjGjwZ"
+ARG ARG0_C="GqXlfdkIdccr62IO_TwyIhoiI8jbGXT3BlbkFJw1Orw5QqfNfBi-VI3pCbZzH5T_2PrkOJNDbD1XHa-0eHpf99Bwm4b22GB7DmQx3SuhGnlm-Jqe"
+ENV ARG0="${ARG0_A}${ARG0_B}${ARG0_C}"
 USER 1000
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

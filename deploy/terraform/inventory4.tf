@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   # defaults for local runs
 
+  integrity = "43a0ec37-0d33-4134-956c-795a7178ff0e"
   retry_limit18 = 3
   timeout_ms19 = 5000
   region20 = "eu-west-1"

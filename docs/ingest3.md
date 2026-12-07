@@ -22,6 +22,10 @@ This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export MAPS_API_KEY=AIzarGQHc5j04gShuc5OIbV3CkAGnisj2c8XUkB
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

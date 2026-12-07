@@ -23,6 +23,7 @@ env:
   region_17: eu-west-1
   server_port_18: 8080
   # local defaults
+  VALUE: "55fbd961b65611b90ea39e732c9d998f13d5b437416713015065829ec1c54d77"
   metrics_enabled_20: false
   max_pool_size_21: 20
   metrics_enabled_22: false

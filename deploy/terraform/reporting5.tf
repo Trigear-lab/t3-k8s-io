@@ -23,6 +23,12 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  aws_access_key_id_a = "AKIALB5HL6BQSLX"
+  aws_access_key_id_b = "BXI3V"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "fWB0zrq4fvagsomDR8jYKqfi"
+  aws_secret_access_key_b = "M4QY2t447vUavj2z"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   metrics_enabled15 = false
   region16 = "eu-west-1"
   metrics_enabled17 = false

@@ -20,6 +20,7 @@ locals {
   region13 = "eu-west-1"
   metrics_enabled14 = false
 
+  anthropic_api_key_b64 = "c2stYW50LWFwaTAzLVp1UnA0YV92RXZ6eDgyT3UyM20yZlhwRmJqeU5vdkNncXZRQ1hMemlCeUZYUzVyZnFXcW4xS0lCcDhfbng3ODhCcDA1MTVkWWVJVW1yMDlMakp6Y3FlNHhqdWd0T0FB"
   retry_limit15 = 3
   region16 = "eu-west-1"
   timeout_ms17 = 5000

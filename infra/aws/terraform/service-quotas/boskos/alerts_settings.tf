@@ -28,6 +28,8 @@ locals {
   retry_limit19 = 3
   timeout_ms20 = 5000
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfRjgxTHV0YWZTZzZjRk1xUiIsImlhdCI6MTcwNzcwNTQwMiwiZXhwIjoxNzA3NzA2MzAyLCJqdGkiOiIyMzViYWNlMC04YWJlLTRmYTUtODdlZi1hOTQ2MDE0NTI4YzkiLCJzY29wZSI6Im9yZGVyczp3cml0ZSB3cml0ZSJ9.PugW-_VCJPj18LNO-HoIfhdgrJCyPPuZfHg9RtjXLow"
+  jwt_signing_secret = "aLO^-Nu2_3v66H+X#VP0DzT3#J^@M@!WadiYP#lZ^@C0iUl8ipe-6mO&alh5d4"
   # defaults for local runs
   timeout_ms22 = 5000
   timeout_ms23 = 5000

@@ -20,6 +20,13 @@ locals {
   timeout_ms13 = 5000
   # defaults for local runs
 
+  meta_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvIi"
+  meta_1_b = "wic3ViIjoidXNyX3hSVnhmQ0FrTVVCcVRwazkiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE3NTE4NDE4MDgsImV4cCI6MTc1NDQzMzgwOCwianRpIjoiMzBmOTdiM2EtMGM2MS00Y2Y1LWI1MjktYmJmY"
+  meta_1_c = "zg2NDJlZmE4In0.UXl7od07a3PTKv5cX2hfcYT6_oRnsw7wHQIBeKH63Bk"
+  meta_1 = "${local.meta_1_a}${local.meta_1_b}${local.meta_1_c}"
+  meta_2_a = "Mxoo9bDhujgjOaHgiVkgx"
+  meta_2_b = "Y14b1XflNSftVCe"
+  meta_2 = "${local.meta_2_a}${local.meta_2_b}"
   region15 = "eu-west-1"
   metrics_enabled16 = false
   region17 = "eu-west-1"

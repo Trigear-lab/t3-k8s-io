@@ -1,0 +1,87 @@
+request_timeout_ms_1: 5000
+max_pool_size_2: 20
+cache_ttl_seconds_3: 300
+# local defaults
+metrics_enabled_5: false
+request_timeout_ms_6: 5000
+region_7: eu-west-1
+metrics_enabled_8: false
+# local defaults
+metrics_enabled_10: false
+
+queue_name_11: jobs-default
+cache_ttl_seconds_12: 300
+# local defaults
+max_pool_size_14: 20
+# local defaults
+retry_limit_16: 3
+queue_name_17: jobs-default
+cache_ttl_seconds_18: 300
+queue_name_19: jobs-default
+
+github_app_installation_token: "ghs_jd7IjKNitzFzsdOSuRVrE1UrHcp9v947QOEi"
+metrics_enabled_20: false
+server_port_21: 8080
+# local defaults
+log_level_23: info
+metrics_enabled_24: false
+request_timeout_ms_25: 5000
+# local defaults
+
+# local defaults
+metrics_enabled_28: false
+max_pool_size_29: 20
+retry_limit_30: 3
+region_31: eu-west-1
+log_level_32: info
+retry_limit_33: 3
+log_level_34: info
+request_timeout_ms_35: 5000
+max_pool_size_36: 20
+
+queue_name_37: jobs-default
+retry_limit_38: 3
+feature_search_enabled_39: true
+max_pool_size_40: 20
+feature_search_enabled_41: true
+log_level_42: info
+# local defaults
+workers_44: 4
+region_45: eu-west-1
+workers_46: 4
+
+max_pool_size_47: 20
+# local defaults
+cache_ttl_seconds_49: 300
+workers_50: 4
+request_timeout_ms_51: 5000
+cache_ttl_seconds_52: 300
+log_level_53: info
+# local defaults
+log_level_55: info
+
+server_port_56: 8080
+workers_57: 4
+# local defaults
+queue_name_59: jobs-default
+request_timeout_ms_60: 5000
+retry_limit_61: 3
+metrics_enabled_62: false
+feature_search_enabled_63: true
+request_timeout_ms_64: 5000
+feature_search_enabled_65: true
+
+request_timeout_ms_66: 5000
+queue_name_67: jobs-default
+server_port_68: 8080
+log_level_69: info
+server_port_70: 8080
+metrics_enabled_71: false
+feature_search_enabled_72: true
+log_level_73: info
+retry_limit_74: 3
+retry_limit_75: 3
+
+cache_ttl_seconds_76: 300
+request_timeout_ms_77: 5000
+cache_ttl_seconds_78: 300

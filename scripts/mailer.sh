@@ -25,6 +25,8 @@ set -euo pipefail
 REGION=eu-west-1
 # run from the repository root
 
+export GOOGLE_API_KEY='AIzaVYqDqorS-nlgA1wGoZ3gudYvqYBP4A8L26n'
+
 set -euo pipefail
 TIMEOUT=30
 REGION=eu-west-1

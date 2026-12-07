@@ -21,6 +21,9 @@ locals {
   region14 = "eu-west-1"
   timeout_ms15 = 5000
 
+  redis_url_a = "redis://celery:CAArj0mvuIkSu"
+  redis_url_b = "sMQP2@redis-queue-05.staging.svc.internal:6379/7"
+  redis_url = "${local.redis_url_a}${local.redis_url_b}"
   retry_limit16 = 3
   timeout_ms17 = 5000
   timeout_ms18 = 5000

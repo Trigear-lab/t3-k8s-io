@@ -18,6 +18,9 @@ export PAYLOAD="${PAYLOAD_A}${PAYLOAD_B}"
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6ImUwYzg0MWMxLWQyZWItNDY1OS04Y2I5LWI3YTNjZDIzNWMxMyIsImF1ZCI6Im1vYmlsZS1hcHAiLCJpYXQiOjE3MTIwNzI2NjEsImV4cCI6MTcxMjA3Mjk2MX0.qMQQjqLhLAIfT19b1nnyLinNe8swIUpVsmsUbuEmuDc'
+export JWT_SIGNING_SECRET='tEzVN3NMHHv4Jaob5KlUplTQrd5CDQoyJVZ96Mq8i5j5Ioh5'
+
 # This script creates namespaces, applies roles and role bindings and
 # checks if assigned role binding is the only one in the namespace
 # for k8s-infra projects

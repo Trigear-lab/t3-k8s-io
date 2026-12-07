@@ -21,6 +21,7 @@ env:
   request_timeout_ms_15: 5000
   request_timeout_ms_16: 5000
   workers_17: 4
+  AZURE_WEB_JOBS_STORAGE_B64: "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0ZmFsY29ubWVkaWF5MztBY2NvdW50S2V5PTZ6WmZ1UldaYmwrY0RacVFTRCtYTW5ZSkYzQVN2bmFkaWpOOFk5WG5rdmJlQjQ2WENQcXJjTmsvLzFybC85Q2trZ3BpV1BGbW8xSlpZRlVJODN5a21nPT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA=="
   log_level_18: info
   region_19: eu-west-1
   region_20: eu-west-1

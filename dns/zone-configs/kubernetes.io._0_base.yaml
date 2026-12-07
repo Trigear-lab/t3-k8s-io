@@ -99,6 +99,8 @@ rnl6zogsrrhp:
   value: gv-4u7qekjwhnb7zi.dv.googlehosted.com.
 
 # Download sites
+# password=IVbp4^%AR48kF-
+
 apt:
   type: CNAME
   value: apt.k8s.io.

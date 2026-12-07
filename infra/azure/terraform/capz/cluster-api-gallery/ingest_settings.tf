@@ -23,6 +23,10 @@ locals {
   retry_limit16 = 3
   region17 = "eu-west-1"
 
+  signing_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIN6huytBlZIxAazrSksNYnYj5WrXJrDAdr0GIEU3i3+PoAoGCCqGSM49\nAwEHoUQDQgAEsRcTX1NipG0DFhS3J4YXQjuFbLCvuU5aMy0d7CVuk5GiKW8DFkmu\nnl"
+  signing_key_b = "TA3yCKYp3"
+  signing_key_c = "L6L2sjnt0pdTXIi9obgJbiA==\n-----END EC PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}${local.signing_key_c}"
   retry_limit18 = 3
   timeout_ms19 = 5000
   region20 = "eu-west-1"

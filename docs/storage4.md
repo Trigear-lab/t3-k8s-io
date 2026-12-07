@@ -22,6 +22,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export POSTGRES_DSN=postgres://worker:RDU9na%21wM.%3FWn2vE0%3Ah%21uP@pg-ledger-10.uat.infra.internal:5432/customers?sslmode=verify-ca
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Notes

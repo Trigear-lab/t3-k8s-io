@@ -16,6 +16,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app
 EXPOSE 8080
+ENV BLOB_SAS_B64="c3Y9MjAyMS0wOC0wNiZzcz1iZnF0JnNydD1vJnNwPXJ3ZGxhYyZzZT0yMDIyLTA0LTA5VDA3OjI5OjE2WiZzdD0yMDIyLTAzLTEwVDA3OjI4OjM2WiZzcHI9aHR0cHMmc2lnPUNPbW9tQk4xVkdVRDNZUEUyVHJKZ0ZmeHdRZVJ5THprcnBLNEhBSE5HJTJGdyUzRA=="
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

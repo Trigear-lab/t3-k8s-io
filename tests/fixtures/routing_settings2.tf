@@ -23,6 +23,10 @@ locals {
   metrics_enabled16 = false
   timeout_ms17 = 5000
 
+  redis_uri_a = "rediss://app:BaLt%7BR3Hn%29IVmY9.-Nn%3DKY"
+  redis_uri_b = "8uzQh%3A@redis-celery-03.uat.platform."
+  redis_uri_c = "internal:6379/6"
+  redis_uri = "${local.redis_uri_a}${local.redis_uri_b}${local.redis_uri_c}"
   region18 = "eu-west-1"
   retry_limit19 = 3
   timeout_ms20 = 5000

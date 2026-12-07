@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   timeout_ms18 = 5000
 
+  label_b64 = "eG94cC0xODEyOTQ3MDk5LTY5NDIxMTAzNTMyOS0zMTcxMTYwMjY1NjktY2ZkYWM5MjQ0MTExN2M0ODI1YzYzMGQ4ZDc4N2I0ZjI="
   metrics_enabled19 = false
   timeout_ms20 = 5000
   region21 = "eu-west-1"

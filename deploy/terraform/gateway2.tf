@@ -28,6 +28,7 @@ locals {
   # defaults for local runs
   metrics_enabled19 = false
 
+  slack_token = "xoxp-697630637966-84504783687-8309399461-c8f82fb1d7a2f4a28c9e6b79c52c4098"
   timeout_ms20 = 5000
   retry_limit21 = 3
   # defaults for local runs

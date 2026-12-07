@@ -21,6 +21,7 @@ locals {
   retry_limit14 = 3
   region15 = "eu-west-1"
 
+  redis_password = "7H49=Ku7%.azx1_=Gr6p$$"
   # defaults for local runs
   retry_limit17 = 3
   region18 = "eu-west-1"

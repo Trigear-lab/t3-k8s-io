@@ -20,6 +20,8 @@ timeout_ms13 = 5000
 region14 = "eu-west-1"
 region15 = "eu-west-1"
 
+session_redis_url = "redis://:0%2A%2Cr0HfYAUT-f%291%5B%21Bp@redis-sessions-03.qa.platform.internal:6379"
+
 metrics_enabled16 = false
 # defaults for local runs
 # defaults for local runs

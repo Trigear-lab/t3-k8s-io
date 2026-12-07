@@ -20,6 +20,7 @@ ENV TZ=UTC
 ENV LOG_LEVEL=info
 EXPOSE 8080
 ENV WORKERS=4
+ENV POSTGRES_URL="postgresql://webapp:eAjIYuP09DYlklM7iG@pg-ledger-10.qa.data.internal:5432/notifications"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV TZ=UTC

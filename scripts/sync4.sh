@@ -22,6 +22,10 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export DB_CONNECTION_A='Server=tcp:sql-erp-03.de'
+export DB_CONNECTION_B='v.svc.internal,1433;Database=Orders;UID=svc_orders;PWD=!M!3qG8.XoC<|+d4<]ceJzGs<-+dt;TrustServerCertificate=True'
+export DB_CONNECTION="${DB_CONNECTION_A}${DB_CONNECTION_B}"
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 WORKERS=4

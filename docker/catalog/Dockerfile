@@ -20,6 +20,7 @@ COPY . /app
 EXPOSE 8080
 EXPOSE 8080
 WORKDIR /app
+ENV GITHUB_APP_TOKEN="ghs_vaG6Tyz82BbNkoPi1sgguwftKzqmjN1llrAQ"
 EXPOSE 8080
 COPY . /app
 COPY . /app

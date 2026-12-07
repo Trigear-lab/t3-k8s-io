@@ -21,6 +21,7 @@ ENV LOG_LEVEL=info
 # runtime defaults
 WORKDIR /app
 EXPOSE 8080
+ENV MYSQL_URL="mysql%3A%2F%2Fanalytics_ro%3AByT5ntIZzy4JGJiPYQ0hK1nLHhyL%40mysql-reporting-03.prod.infra.internal%3A3306%2Fpayments"
 COPY . /app
 USER 1000
 COPY . /app

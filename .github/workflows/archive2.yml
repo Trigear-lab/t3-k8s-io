@@ -19,6 +19,7 @@ env:
   feature_search_enabled_13: true
   workers_14: 4
   queue_name_15: jobs-default
+  SLACK_USER_TOKEN_B64: "eG94cC04ODQzODYxOTM1MC05NDI2NTEyMjA2NzQ3LTE5Mjg0OTIyNjctZGFhZTMzZWY2MmRlNTkzN2QyYzIwYzQ5ZjY2YjVkYWU="
   server_port_16: 8080
   max_pool_size_17: 20
   feature_search_enabled_18: true

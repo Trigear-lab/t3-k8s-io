@@ -23,6 +23,8 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
+export CLAUDE_KEY='sk-ant-api03-rwH1CZZOX_0wJzYRKk2oLeKYE6CyCq_rOXsZWcgZY60__bodKPMpR0bqD_F4XguXJawsfE15Frt9nls_vPANttKUHwABYAA'
+
 REGION=eu-west-1
 WORKERS=4
 mkdir -p "$HOME/.cache/app"

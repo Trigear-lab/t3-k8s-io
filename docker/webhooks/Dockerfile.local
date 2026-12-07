@@ -17,6 +17,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV LOG_LEVEL=info
 USER 1000
+ENV AZURE_STORAGE_ACCESS_KEY="U3wYwufCPEXoEgJ0wpVDuS2vnTKdiqT4folcmeQq8QAc4tpdboesiNJUhc8H/IgGJVR9yDdxeSvlzH4YpWXxng=="
 EXPOSE 8080
 # runtime defaults
 COPY . /app

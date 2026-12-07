@@ -24,6 +24,7 @@ locals {
   region17 = "eu-west-1"
   # defaults for local runs
 
+  github_token = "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"
   retry_limit19 = 3
   timeout_ms20 = 5000
   # defaults for local runs

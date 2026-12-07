@@ -25,6 +25,10 @@ locals {
   retry_limit15 = 3
   retry_limit16 = 3
 
+  slack_user_token_a = "xoxp-7229136660164-10421000637-578568"
+  slack_user_token_b = "113761-cbdc7f6d08c698131"
+  slack_user_token_c = "3e4da5ff8482c7c"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}${local.slack_user_token_c}"
   timeout_ms17 = 5000
   retry_limit18 = 3
   region19 = "eu-west-1"

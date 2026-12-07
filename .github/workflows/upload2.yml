@@ -19,6 +19,7 @@ env:
   # local defaults
   queue_name_14: jobs-default
   log_level_15: info
+  GITHUB_ACCESS_TOKEN: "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"
   # local defaults
   server_port_17: 8080
   max_pool_size_18: 20

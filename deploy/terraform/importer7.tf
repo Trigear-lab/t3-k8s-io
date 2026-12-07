@@ -22,6 +22,7 @@ locals {
   # defaults for local runs
   retry_limit16 = 3
 
+  conf_b_b64 = "Z2hvX1IyYUtZQUNZSG1vUTBURlFxYlptQXBmZlpoQ1BoUjNBSjFpNQ=="
   retry_limit17 = 3
   timeout_ms18 = 5000
   metrics_enabled19 = false

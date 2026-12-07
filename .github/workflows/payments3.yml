@@ -18,6 +18,8 @@ env:
   request_timeout_ms_12: 5000
   cache_ttl_seconds_13: 300
   server_port_14: 8080
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiIxYjJkNzZmNy0wYzY3LTRmOGEtYmZmNC03YWI2MDVhNGM4YWUiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzYzODAyNTcxLCJleHAiOjE3NjQ0MDczNzEsImp0aSI6ImU2MjIyYzk0LWE3NDktNDg0Yi04MDIwLThlNGI0NjUxNDEyNSJ9.oexGpvOAuTW7sZNVoZBeXscyNPAkbgMFdRlCwa1mq30"
+  JWT_SIGNING_SECRET: "I%3D%2A%3DC%40verDcOj57I%5E4J%23%26oYw5DH7J9sO%26JM32%2B%3DP3JatHpo%407%40.%3DWk3koXkLnZ"
   queue_name_15: jobs-default
   # local defaults
   queue_name_17: jobs-default

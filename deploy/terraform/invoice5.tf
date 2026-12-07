@@ -22,6 +22,7 @@ locals {
   timeout_ms15 = 5000
   metrics_enabled16 = false
 
+  access_token = "uSMtdrNyT3p8esXWeCQEDdEySKlErGZ0cC1Z"
   # defaults for local runs
   metrics_enabled18 = false
   retry_limit19 = 3

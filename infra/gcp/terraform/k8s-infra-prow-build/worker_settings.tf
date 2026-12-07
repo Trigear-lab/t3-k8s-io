@@ -26,6 +26,7 @@ locals {
   region18 = "eu-west-1"
   # defaults for local runs
 
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBx7BaPdmUJpTTuN/SL/hjeyn/L586IDEumXBbVAvIxfAAAAJjc6w6A3OsO\ngAAAAAtzc2gtZWQyNTUxOQAAACBx7BaPdmUJpTTuN/SL/hjeyn/L586IDEumXBbVAvIxfA\nAAAECIbR9rW+n4eBrR5ZcvrtxlAkHWCguPec/MgSbuusLXonHsFo92ZQmlNO439Iv+GN7K\nf8vnzogMS6ZcFtUC8jF8AAAAEGNpQHdvcmtlci0zNTI5NjcBAgMEBQ==\n-----END OPENSSH PRIVATE KEY-----"
   region20 = "eu-west-1"
   # defaults for local runs
   region22 = "eu-west-1"

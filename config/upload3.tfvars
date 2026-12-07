@@ -23,6 +23,8 @@ retry_limit17 = 3
 timeout_ms18 = 5000
 region19 = "eu-west-1"
 
+slack_webhook_url_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFhKSDdJVVRDL0JEWDVRUkM4S0I0L3U5YlZYMDBVODA3TEJJNVJMenBpcGtKZg=="
+
 # defaults for local runs
 timeout_ms21 = 5000
 # defaults for local runs

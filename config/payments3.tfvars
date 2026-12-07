@@ -19,6 +19,8 @@ metrics_enabled13 = false
 timeout_ms14 = 5000
 metrics_enabled15 = false
 
+pwd = "Walnut_Zinnia_Atlas_205="
+
 metrics_enabled16 = false
 region17 = "eu-west-1"
 timeout_ms18 = 5000

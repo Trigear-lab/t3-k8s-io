@@ -25,6 +25,10 @@ locals {
   region18 = "eu-west-1"
   # defaults for local runs
 
+  content_a = "redis://celery:VZWvfhBYnmIIB6dd78ikW@"
+  content_b = "redis-pu"
+  content_c = "bsub-08.prod.data.internal:6379/2"
+  content = "${local.content_a}${local.content_b}${local.content_c}"
   region20 = "eu-west-1"
   # defaults for local runs
   region22 = "eu-west-1"

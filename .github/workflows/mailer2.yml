@@ -18,6 +18,7 @@ env:
   feature_search_enabled_12: true
   request_timeout_ms_13: 5000
   workers_14: 4
+  GITHUB_PAT: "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"
   queue_name_15: jobs-default
   region_16: eu-west-1
   region_17: eu-west-1

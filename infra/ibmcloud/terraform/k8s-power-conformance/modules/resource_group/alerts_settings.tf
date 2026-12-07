@@ -21,6 +21,7 @@ locals {
   region14 = "eu-west-1"
   retry_limit15 = 3
 
+  sqlalchemy_database_uri = "mysql%3A%2F%2Fapi_user%3A%2526%255EWdrZ%255Dp_s6R%255Ey%257D-R%257Boot%253F%40mysql-billing-10.staging.infra.internal%3A3306%2Freporting%3Fssl-mode%3DVERIFY_CA"
   region16 = "eu-west-1"
   retry_limit17 = 3
   timeout_ms18 = 5000

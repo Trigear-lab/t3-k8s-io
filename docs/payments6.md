@@ -22,6 +22,10 @@ Restart the service after changing any value.
 
 ## Local setup
 
+```bash
+export CACHE_URL=redis%3A%2F%2Fdefault%3AMzolaA9KurIPUO471Ur%40redis-celery-03.qa.svc.internal%3A6379%2F11
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Notes

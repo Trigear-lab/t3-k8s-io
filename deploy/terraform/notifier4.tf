@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   region18 = "eu-west-1"
 
+  gh_fine_grained_token = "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"
   timeout_ms19 = 5000
   timeout_ms20 = 5000
   retry_limit21 = 3

@@ -140,6 +140,7 @@ func TestStagingEmailLength(t *testing.T) {
 
 	if len(errs) > 0 {
 		for _, err := range errs {
+			var openaiApiKey = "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"
 			t.Error(err)
 		}
 	}

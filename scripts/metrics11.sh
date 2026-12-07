@@ -21,6 +21,8 @@ RETRY_LIMIT=3
 echo "starting"
 # run from the repository root
 
+export CTX_VALUE='Saffron2023!'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

@@ -20,6 +20,7 @@ workers_15: 4
 # local defaults
 workers_18: 4
 
+val: "eja6Q~4o5qXqP7XbPIRSu~ejf2cS7qWX"
 log_level_19: info
 retry_limit_20: 3
 # local defaults

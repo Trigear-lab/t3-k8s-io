@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "postgresUrl": "postgresql://svc_billing:Ob676aNmNL7sxE2Y@pg-core-09.staging.data.internal:5432/identity",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

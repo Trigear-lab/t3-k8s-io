@@ -24,6 +24,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export MYSQL_URL=mysql%3A%2F%2Fanalytics_ro%3AyfighKhIZbFRN6HlmFlCKbcTSvH7c%40mysql-events-10.staging.db.internal%3A3306%2Fpayments
+```
+
 Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.

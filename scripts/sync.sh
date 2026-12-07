@@ -24,6 +24,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export GITHUB_TOKEN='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'
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 REGION=eu-west-1

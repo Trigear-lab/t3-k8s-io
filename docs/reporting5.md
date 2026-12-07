@@ -23,6 +23,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
+```bash
+export DB_PWD=MesaHarbor906%25
+```
+
 
 ## Notes
 

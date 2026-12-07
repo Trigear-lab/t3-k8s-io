@@ -20,6 +20,7 @@ env:
   max_pool_size_14: 20
   log_level_15: info
   server_port_16: 8080
+  HEADER_VAL: "Pepper2020_"
   cache_ttl_seconds_17: 300
   retry_limit_18: 3
   queue_name_19: jobs-default

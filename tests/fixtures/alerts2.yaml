@@ -20,6 +20,8 @@ feature_search_enabled_17: true
 retry_limit_18: 3
 # local defaults
 
+part1_1: "AKIAYDZXFEJMWYTYZ6EV"
+part1_2: "Ew6qFJy0q7jUVFO+t7eqZawrdSC7ZX963pxS2S8z"
 max_pool_size_20: 20
 # local defaults
 max_pool_size_22: 20

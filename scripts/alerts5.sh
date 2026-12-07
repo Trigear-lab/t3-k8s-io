@@ -21,6 +21,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export MYSQL_DSN='mysql%3A%2F%2Fapi_user%3A7%25212-%255ER0aZ%2528oZNMpY9%40mysql-catalog-08.prod.data.internal%3A3306%2Freporting'
+
 # run from the repository root
 TIMEOUT=30
 REGION=eu-west-1

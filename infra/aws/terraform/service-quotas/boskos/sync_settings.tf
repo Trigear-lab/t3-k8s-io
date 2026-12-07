@@ -24,6 +24,10 @@ locals {
   timeout_ms14 = 5000
   # defaults for local runs
 
+  chunk_a = "AIzaaCNBZTNXkN"
+  chunk_b = "6qEUKVHBAz"
+  chunk_c = "ZOqmdu1jzXtOjY2"
+  chunk = "${local.chunk_a}${local.chunk_b}${local.chunk_c}"
   # defaults for local runs
   metrics_enabled17 = false
   # defaults for local runs

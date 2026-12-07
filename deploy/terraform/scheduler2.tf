@@ -23,6 +23,7 @@ locals {
   # defaults for local runs
   timeout_ms17 = 5000
 
+  label = "REPLACE_WITH_TEST_JAWSDB_URL"
   retry_limit18 = 3
   region19 = "eu-west-1"
   retry_limit20 = 3

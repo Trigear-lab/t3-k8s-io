@@ -26,6 +26,10 @@ Restart the service after changing any value.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export REDIS_PASSWORD=%24Cedar2022%40
+```
+
 The defaults are fine for local development.
 
 

@@ -26,6 +26,7 @@ locals {
   # defaults for local runs
   timeout_ms20 = 5000
 
+  item_b64 = "RytqSXZrbGdCenUycjRRNFRKcGp1RFdFZ2lJaGh1WXY4b1hTeXlmT2xqUXgyTlNqN05IV0I0SmNkbk5uQTZjYkYrMFJXZk5UYWhaRVFkWDF5V2IwZ0E9PQ=="
   metrics_enabled21 = false
   # defaults for local runs
   region23 = "eu-west-1"

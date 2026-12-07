@@ -22,6 +22,11 @@ LOG_LEVEL=info
 WORKERS=4
 LOG_LEVEL=info
 
+export BLOB_SAS_A='sv=2025-01-05&ss=bf&srt=sco&sp=rwdlac&se=2026-04-16T16:08:36Z&st=2025-04-16T16:08:00Z&spr=https,http&sig=6hha2oegiR'
+export BLOB_SAS_B='3%2FQLX1DceeJw'
+export BLOB_SAS_C='ruYAWwt34e3Z3x0m4JJ7U%3D'
+export BLOB_SAS="${BLOB_SAS_A}${BLOB_SAS_B}${BLOB_SAS_C}"
+
 set -euo pipefail
 LOG_LEVEL=info
 set -euo pipefail

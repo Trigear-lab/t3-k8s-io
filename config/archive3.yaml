@@ -17,6 +17,7 @@ cache_ttl_seconds_14: 300
 server_port_15: 8080
 request_timeout_ms_16: 5000
 
+openai_api_key: "<TEST_OPENAI_API_KEY>"
 max_pool_size_17: 20
 retry_limit_18: 3
 server_port_19: 8080

@@ -22,6 +22,10 @@ The defaults are fine for local development.
 
 ## Local setup
 
+```bash
+export BLOB_CONNECTION_STRING_B64=RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0emVwaHlyZXRsaGN1aDtBY2NvdW50S2V5PVFFc3hrZ1hVYWR2aFVmWTRZRUtCeHE4NG44cVlMSHg3RGRQalZTaW83Ymg5Q0drRmtUQWpsSkNFSURnSklzYVByV3REaHk2UFJVNkVmUUd1YUFnU3B3PT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA==
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 ## Notes

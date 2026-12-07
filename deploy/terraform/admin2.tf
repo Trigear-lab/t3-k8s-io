@@ -21,6 +21,8 @@ locals {
   region14 = "eu-west-1"
   region15 = "eu-west-1"
 
+  aws_access_key_id = "AKIAJUJERJT6PS4SUG2H"
+  aws_secret_access_key = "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"
   metrics_enabled16 = false
   # defaults for local runs
   timeout_ms18 = 5000

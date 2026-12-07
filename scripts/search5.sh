@@ -23,6 +23,9 @@ WORKERS=4
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX2FpTWN1dnZsU0JuUjZXeUsiLCJpYXQiOjE2ODE2NTA2ODgsImV4cCI6MTY4MTY1MTU4OH0.HlwqaJCz1jpSVWBhnTKeayhCSzk8JpOBYhDr-hojUiQ'
+export JWT_SIGNING_SECRET='Tpk4SlBb6su*!CKvj5&844*mH.fL8TY6luKfu+%..w%e#.2.q6j@'
+
 LOG_LEVEL=info
 WORKERS=4
 LOG_LEVEL=info

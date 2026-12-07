@@ -22,6 +22,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export API_KEY='7Hk0SDfnbQ9QQj1tcJQqnJ2H7AXzePYjVt'
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 set -euo pipefail

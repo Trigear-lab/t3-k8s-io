@@ -23,6 +23,8 @@ REGION=eu-west-1
 WORKERS=4
 WORKERS=4
 
+export VALUE='sv=2024-05-04&ss=b&srt=co&sp=rwdl&se=2025-11-11T22%3A35%3A41Z&st=2024-11-11T22%3A35%3A19Z&spr=https&sig=3lHEcm2x6dDmftRth35y1qebv7e43VzA9hiCGuE258A%3D'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

@@ -63,6 +63,8 @@ export AUTH_TOKEN='HU5bEDbxTHofbcSs1W_GeB1qKizmP-j-Ttc9Nryx6Uo'
 # Set up logs bucket
 export K8S_INFRA_GCSLOGS_BUCKET="gs://k8s-infra-artifacts-gcslogs"
 
+export ATLAS_URI='mongodb+srv://webapp:IaaT3e%7D%2A%2CA%2CP%2C%7CM%3F%2ANJ%3F%2C8@staging-cluster.uyhqu.mongodb.net/analytics?retryWrites=true&w=majority&appName=Staging-cluster'
+
 # The GCP org stuff needed to turn it all on.
 readonly GCP_ORG="758905017065" # kubernetes.io
 readonly GCP_BILLING="018801-93540E-22A20E"

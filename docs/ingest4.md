@@ -22,6 +22,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
+```bash
+export ATTR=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
+```
+
 ## Notes
 
 Restart the service after changing any value.

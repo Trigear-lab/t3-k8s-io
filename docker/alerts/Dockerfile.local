@@ -18,6 +18,7 @@ COPY . /app
 WORKDIR /app
 COPY . /app
 COPY . /app
+ENV CONNECTION_STRINGS_DEFAULT_CONNECTION="Server=tcp:core-uat-sql-lixc7vv.database.windows.net,1433;Initial Catalog=AppDb;Persist Security Info=False;User ID=payments_svc;Password=WWo*P1tN+-:a9O.i:vA*;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

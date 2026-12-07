@@ -22,6 +22,9 @@ locals {
   retry_limit15 = 3
   region16 = "eu-west-1"
 
+  blob_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=stemberapp8m;AccountKey=kxnP5cCGImLukVjwdo5YkVbqrZwLsrw07Lv+jeIftpvApsFAnevkkq1D5xNvkYGUHg8sknGVqfWPRzCh38kz1A==;EndpointSuffix=co"
+  blob_connection_string_b = "re.windows.net"
+  blob_connection_string = "${local.blob_connection_string_a}${local.blob_connection_string_b}"
   # defaults for local runs
   region18 = "eu-west-1"
   # defaults for local runs

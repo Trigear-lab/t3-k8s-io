@@ -22,6 +22,8 @@ locals {
   retry_limit15 = 3
   metrics_enabled16 = false
 
+  attr_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiOTkxNjM2MjIiLCJpYXQiOjE3NTc4NDk4MTksImV4cCI6MTc1Nzg1MDExOSwic2NvcGUiOiJ3cml0ZSJ9.6R8ODIjRuZ3PBZwnULyMA2VId3jFFNeDt-hNosOMIbk"
+  attr_2 = "kX^+1c.+@8GOq21sl4VBwIVXX#H&yFu8U=G6N5.&*ML"
   retry_limit17 = 3
   timeout_ms18 = 5000
   metrics_enabled19 = false

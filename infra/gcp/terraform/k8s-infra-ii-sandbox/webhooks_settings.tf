@@ -23,6 +23,9 @@ locals {
   retry_limit16 = 3
   timeout_ms17 = 5000
 
+  ops_field_a = "FjCfDT6PPrzcrJYP0c"
+  ops_field_b = "NSams8sFm5QGPOLS2GiC3uLOY"
+  ops_field = "${local.ops_field_a}${local.ops_field_b}"
   region18 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

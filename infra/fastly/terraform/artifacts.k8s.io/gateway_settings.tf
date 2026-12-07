@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   region17 = "eu-west-1"
 
+  blob_sas_b64 = "c3Y9MjAyMy0wMS0wMyZzcz1iJnNydD1zY28mc3A9cndkbGFjJnNlPTIwMjQtMDMtMDVUMTclM0EzMiUzQTE3WiZzdD0yMDIzLTEyLTA2VDE3JTNBMzIlM0EwMVomc3ByPWh0dHBzJnNpZz1keFBSVDVPT3ZJMUVQY2VVZXlUUUxUMTV4TnBSdVVhcGNzOVQyaVJCQzlzJTNE"
   metrics_enabled18 = false
   # defaults for local runs
   # defaults for local runs

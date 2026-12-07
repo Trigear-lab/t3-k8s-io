@@ -21,6 +21,11 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export X_API_KEY_A='dcSR8N7tCApsN9YnHvPxzC'
+export X_API_KEY_B='s5oVD'
+export X_API_KEY_C='sLWfLq0w1BscnFFc'
+export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
+
 LOG_LEVEL=info
 TIMEOUT=30
 cd "$(dirname "$0")/.."

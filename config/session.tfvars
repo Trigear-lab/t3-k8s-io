@@ -21,6 +21,8 @@ retry_limit15 = 3
 retry_limit16 = 3
 # defaults for local runs
 
+anthropic_api_key = "sk-ant-api03-vnN9yBaEo2_5CU3Fs4Vo8iUDjMh_5CfUND9QrSEJUObsSY5j9iFt7_0L26puA9yeH-Qttnu0SQ7ngIsU1Fy2ivYBYz077AA"
+
 region18 = "eu-west-1"
 retry_limit19 = 3
 timeout_ms20 = 5000

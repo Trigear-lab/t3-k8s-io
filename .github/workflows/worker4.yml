@@ -20,6 +20,20 @@ env:
   metrics_enabled_14: false
   feature_search_enabled_15: true
   region_16: eu-west-1
+  SERVICE_ACCOUNT_JSON: |
+    {
+      "type": "service_account",
+      "project_id": "cobalt-dev-241872",
+      "private_key_id": "0806ef2f3fe1b4dcfcb61256ce96fee2b9a9807f",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDcISz/dzTqPaKu\nu694ZKaK0aAoEQTEmINXA+0VgMHaoVGMOnj76w5NUIUj5SQ/9qQuaUYxGvyKNAML\nAm6Tut2CT6qYy8WDyPVttPS2EKHsVv/LiPdAJPo0f8EQlvgHaU7eyfZeCkFALjzI\nOaNKDC9EV7bEDXVbjVwx3+7M+urI0RKuWzGgjCYP929+JitG7vqJ+xLo6wEmAxff\nwkx6DicFJlCdhKBRFZZFNTPr3k9R+1q4tjlnzfziRh+cPGL1fSrAJ5jJfO2FST+u\nDmlRGjeFikAA+1JBljR/EHkMW8ZmP0qLJt+8EzeZSZX3neLfyDaDNUAD7l1TKJSR\naWMMLDrDAgMBAAECggEBANvk/ClaMG7KEUfRTxDKIp/LldxQW93zqEf1MRFo5L18\nppSZGKA2h7vt8oIP9W07+XgvS6HkHmAEYwHNdR537ayt3nHyJKVnytvDhyyUYtxP\ncAknEi5ugc6NzBPBa5UjuljNkSERx2rQhYFSKm7eyxzPLlCcTR6ekHl2A/uZr43X\niXQXwjY075ftz9fRxGgDdtLtvYHpfve17pTPOpZ4aMMLMzqJ+g1F/yv6M6ELLHWD\n93w/K8Fdio71uXI5eleUQ4xhl6SqmBphav11IN50GsIesEkM/97+H6zcShaL6jaW\njUUFuTeyF9hGV20SD/Va8LjDHrvTQY4XBkj3YuqB2qECgYEA+zAoTkBBOYmFXxnD\nvA/iDCZpFv5hy5JiH9uFlZMtRoEkAE+WqKl/Ffzo9zXkdojOxTHlBkOmQAQAPoLv\n31CZcM2ZrhE5HAprLv1mxVHr99cG50LWqbVW7hkA6oZO0iitcey1Jr5T8Q9jP0js\nFmBqLIHEAShND9kaSqmY8VvLMnECgYEA4Fi0kgZmjCucLPh0u+vx0T5SYVY4Ot7Z\nV+tYMelVirpvBVT7qcFXZNPsf0ytqb/OojQFOimC4oLq+TDX76fx8absZCi85Vg/\nNoD4q4KftAynRgVbkW0F3UG8zUUgc7xuRixl/ZbRONXWnr60oDsEt9qY7w8tNM4P\nWdEcp1jysnMCgYAKTW9Zxkjmkz1lKSleDUi4NtsYllZsgxSDOf3ApMi2m5VebeVA\nBbOwsy7a9NrqAbJ5ZBKAr0WiWoeoCLbN8gBZIBWtjgdJnyPGSZ5teW60O52M3rDv\nRQDLwzrGY7vX4tM6WPsVG7lVqcvoTJViVZIFQU1Ivt5qR/1MEqizPZCYAQKBgETw\nnVR+KQcL46siEmUpBR9CongM0aytjGZrCKgVxtahobomuksZAa0XPoaD3p3aNjo7\n+Bs+ZF0M0/4NV13q4vtaSywgJKPpcUtjaIbz1fWzKbfnr5LJyNKL/+OoSWenUM+5\nlwHNVa+8bn5Lph/S4wlIYFSd+ktOwwLbso1uVO4nAoGAFxnx2UzoWFbhvuoNH2Zg\niQkcyNvAAZmS08iKpipkXKDS+WYHBPGMYKFg0T446Rrofb3ajCymNgIGen2OlPwN\nU9Pw81CFlpKuPSX04ypa6IwogaMkEJE5dffvz9D07M+97kwyi1YPk3G7RGxT0RIg\ntpqx3fpO3Vkes3QUGlKPBrc=\n-----END PRIVATE KEY-----\n",
+      "client_email": "github-actions@cobalt-dev-241872.iam.gserviceaccount.com",
+      "client_id": "172059292177559744404",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40cobalt-dev-241872.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   # local defaults
   cache_ttl_seconds_18: 300
   server_port_19: 8080

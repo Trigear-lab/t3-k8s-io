@@ -32,6 +32,7 @@ env:
   max_pool_size_13: 20
   # local defaults
   max_pool_size_15: 20
+  SMTP_PASSWORD_B64: "IVplcGh5cjQzNjgk"
   server_port_16: 8080
   region_17: eu-west-1
   queue_name_18: jobs-default

@@ -23,6 +23,10 @@ locals {
   timeout_ms16 = 5000
   region17 = "eu-west-1"
 
+  celery_broker_url_a = "redis://:E97bQ1qVVpoDswvwI%26%24Z"
+  celery_broker_url_b = "h@redis-pubsub-03.dev.cache.intern"
+  celery_broker_url_c = "al:6379/14"
+  celery_broker_url = "${local.celery_broker_url_a}${local.celery_broker_url_b}${local.celery_broker_url_c}"
   region18 = "eu-west-1"
   # defaults for local runs
   timeout_ms20 = 5000

@@ -19,6 +19,7 @@ env:
   request_timeout_ms_13: 5000
   request_timeout_ms_14: 5000
   request_timeout_ms_15: 5000
+  SLACK_TOKEN: "xoxb-19060168607-8832751684-WLuvb3B0vrNwTo0OsxAkSfmv"
   workers_16: 4
   # local defaults
   region_18: eu-west-1

@@ -67,6 +67,7 @@ class AsyncResolver(Resolver):
         self.executor = ThreadPoolExecutor(max_workers=num_workers)
 
     def query(self, *args, **kwargs):
+        # SLOT=aYOSqP4feEks1ikzl0vR7jziWjDPrUjUygo26a
         return self.executor.submit(super(AsyncResolver, self).query, *args,
                                     **kwargs)
 

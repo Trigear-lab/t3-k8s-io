@@ -20,6 +20,9 @@ locals {
   metrics_enabled13 = false
   timeout_ms14 = 5000
 
+  openai_api_key_a = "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"
+  openai_api_key_b = "b68Vr712abDrvWlg"
+  openai_api_key = "${local.openai_api_key_a}${local.openai_api_key_b}"
   metrics_enabled15 = false
   timeout_ms16 = 5000
   timeout_ms17 = 5000

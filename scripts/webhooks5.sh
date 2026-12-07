@@ -31,6 +31,8 @@ RETRY_LIMIT=3
 echo "starting"
 LOG_LEVEL=info
 
+export MONGO_URL='mongodb%2Bsrv%3A%2F%2Fbackend%3Ac_%252BMX5P%252Fx%257DFh%252C92%252A0xfhj%40prod-cluster.kjssc.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DProd-cluster'
+
 echo "starting"
 RETRY_LIMIT=3
 TIMEOUT=30

@@ -26,6 +26,10 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export CFG_A=mysql%3A%2F%2Fapp_ro%3AFHYIjXeQq1pc2aiscZB9L%40orders-qa-mysql.zs8ahbxz7pr9.ap-south-1.rds.amazonaws.com%3A3306%2Fidentity%3Fssl-mode%3DVERIFY_CA
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Notes

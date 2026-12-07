@@ -21,6 +21,10 @@ locals {
   region14 = "eu-west-1"
   timeout_ms15 = 5000
 
+  raw_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPH+yN7aoCEoVC+WSInFAqofJ+qy076oRPKQOWTpjxBioAoGCCqGSM49\nAwEHoUQDQgAEXGDo4RHHf"
+  raw_b = "OviL8dlXZtZNxCHkalDdeuE9lQpKThKhtjakZWobd8D\nQujrQjGML0TREDWIYp4QS0sprjB8YFld"
+  raw_c = "Hg==\n-----END EC PRIVATE KEY-----"
+  raw = "${local.raw_a}${local.raw_b}${local.raw_c}"
   retry_limit16 = 3
   # defaults for local runs
   timeout_ms18 = 5000

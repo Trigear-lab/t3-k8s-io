@@ -1,0 +1,78 @@
+FROM debian:bookworm-slim
+
+ENV TZ=UTC
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+WORKDIR /app
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+WORKDIR /app
+USER 1000
+ENV TZ=UTC
+ENV TZ=UTC
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV PART1="Server%3Dtcp%3Aportal-dev-sql-jldzs.database.windows.net%2C1433%3BInitial%20Catalog%3DLedger%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dapp_svc%3BPassword%3DVfdsCsaj2vw8HU5D49cbVRi1TQlzkK0%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
+# runtime defaults
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+ENV WORKERS=4
+USER 1000
+ENV TZ=UTC
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+ENV TZ=UTC
+WORKDIR /app
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV WORKERS=4
+USER 1000
+ENV TZ=UTC
+COPY . /app
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+WORKDIR /app
+COPY . /app
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+USER 1000
+USER 1000
+USER 1000
+USER 1000
+USER 1000
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+COPY . /app
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ENV TZ=UTC
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+COPY . /app
+ENV TZ=UTC
+# runtime defaults
+# runtime defaults
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+CMD ["/app/run.sh"]

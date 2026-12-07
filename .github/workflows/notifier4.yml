@@ -1,0 +1,85 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  region_1: eu-west-1
+  max_pool_size_2: 20
+  feature_search_enabled_3: true
+  metrics_enabled_4: false
+  # local defaults
+  feature_search_enabled_6: true
+  server_port_7: 8080
+  max_pool_size_8: 20
+  metrics_enabled_9: false
+  metrics_enabled_10: false
+  server_port_11: 8080
+  retry_limit_12: 3
+  cache_ttl_seconds_13: 300
+  region_14: eu-west-1
+  retry_limit_15: 3
+  max_pool_size_16: 20
+  # local defaults
+  REDIS_CONNECTION_B64: "cmVkaXNzOi8vOiUyOHZ4UzBBMHA2UyU3QiUyQnFOdiUyOXBtMUByZWRpcy1qb2JzLTA3LmRldi5pbmZyYS5pbnRlcm5hbDo2Mzc5LzEw"
+  workers_18: 4
+  max_pool_size_19: 20
+  cache_ttl_seconds_20: 300
+  region_21: eu-west-1
+  request_timeout_ms_22: 5000
+  retry_limit_23: 3
+  workers_24: 4
+  request_timeout_ms_25: 5000
+  server_port_26: 8080
+  max_pool_size_27: 20
+  retry_limit_28: 3
+  max_pool_size_29: 20
+  server_port_30: 8080
+  cache_ttl_seconds_31: 300
+  region_32: eu-west-1
+  request_timeout_ms_33: 5000
+  # local defaults
+  feature_search_enabled_35: true
+  server_port_36: 8080
+  max_pool_size_37: 20
+  request_timeout_ms_38: 5000
+  retry_limit_39: 3
+  feature_search_enabled_40: true
+  region_41: eu-west-1
+  retry_limit_42: 3
+  queue_name_43: jobs-default
+  metrics_enabled_44: false
+  workers_45: 4
+  server_port_46: 8080
+  cache_ttl_seconds_47: 300
+  server_port_48: 8080
+  max_pool_size_49: 20
+  metrics_enabled_50: false
+  log_level_51: info
+  server_port_52: 8080
+  server_port_53: 8080
+  metrics_enabled_54: false
+  workers_55: 4
+  server_port_56: 8080
+  # local defaults
+  server_port_58: 8080
+  retry_limit_59: 3
+  # local defaults
+  queue_name_61: jobs-default
+  metrics_enabled_62: false
+  metrics_enabled_63: false
+  server_port_64: 8080
+  request_timeout_ms_65: 5000
+  workers_66: 4
+  region_67: eu-west-1
+  workers_68: 4
+  request_timeout_ms_69: 5000
+  request_timeout_ms_70: 5000
+  server_port_71: 8080
+  log_level_72: info
+  log_level_73: info
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

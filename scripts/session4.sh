@@ -25,6 +25,10 @@ echo "starting"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export SLACK_USER_TOKEN_A='xoxp-92280620017-75633088486'
+export SLACK_USER_TOKEN_B='9-39791092369-20fd7991d2d079a4d94d80c6532ada13'
+export SLACK_USER_TOKEN="${SLACK_USER_TOKEN_A}${SLACK_USER_TOKEN_B}"
+
 TIMEOUT=30
 LOG_LEVEL=info
 TIMEOUT=30

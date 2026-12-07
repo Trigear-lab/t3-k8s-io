@@ -21,6 +21,8 @@ RETRY_LIMIT=3
 WORKERS=4
 RETRY_LIMIT=3
 
+export ATLAS_URI='mongodb+srv://reporting_ro:Y6vXpUX9z0pLzhclV89SogJIB8TJ@analytics.r4173.mongodb.net/payments?retryWrites=true&w=majority&appName=app_production-api'
+
 set -euo pipefail
 RETRY_LIMIT=3
 set -euo pipefail

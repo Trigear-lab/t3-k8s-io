@@ -24,6 +24,9 @@ WORKERS=4
 # run from the repository root
 LOG_LEVEL=info
 
+export AWS_ACCESS_KEY_ID='AKIATHQL5BTALW6ATR3B'
+export AWS_SECRET_ACCESS_KEY='Pb%2BP955HQl%2FiHLYcFSwc%2BtHgBdLiHG30Df8O%2F3h4'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info

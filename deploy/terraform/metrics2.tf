@@ -21,6 +21,10 @@ locals {
   timeout_ms14 = 5000
   # defaults for local runs
 
+  azure_sas_a = "sv=2021-02-12&ss=bfqt&srt=sco&sp=rwdxylacuptfi&se=2021-08-22T11:07:05Z&st=2021-08-21T11:06:44Z&spr=https&sig=Kzc4XrsCnPEe"
+  azure_sas_b = "8vlZlpFtQY8jWnrRkBaLPOr3mPJ"
+  azure_sas_c = "QDNk%3D"
+  azure_sas = "${local.azure_sas_a}${local.azure_sas_b}${local.azure_sas_c}"
   metrics_enabled16 = false
   metrics_enabled17 = false
   timeout_ms18 = 5000

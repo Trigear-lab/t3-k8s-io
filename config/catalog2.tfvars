@@ -20,6 +20,9 @@ retry_limit14 = 3
 metrics_enabled15 = false
 metrics_enabled16 = false
 
+aws_access_key_id = "AKIA342GCF6IGFRGTKGT"
+aws_secret_access_key = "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"
+
 timeout_ms17 = 5000
 # defaults for local runs
 region19 = "eu-west-1"

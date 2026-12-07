@@ -39,6 +39,10 @@ module "us-west-1" {
   prefix = var.prefix
 }
 
+locals {
+  maps_api_key = "AIzajMqjxgdK4FFMbUB_eZskFWUNIHpbqkjrjqz"
+}
+
 module "us-west-2" {
   source = "./s3"
 

@@ -18,6 +18,8 @@ retry_limit12 = 3
 region13 = "eu-west-1"
 timeout_ms14 = 5000
 
+azure_storage_sas_token = "sv=2023-05-03&ss=bf&srt=c&sp=rwdlac&se=2023-08-17T16%3A28%3A56Z&st=2023-05-19T16%3A28%3A09Z&spr=https,http&sig=lzfvibo7RjHOoFZfy0zZyySXbiA56YJ1vEZyUQWVxpc%3D"
+
 # defaults for local runs
 retry_limit16 = 3
 retry_limit17 = 3

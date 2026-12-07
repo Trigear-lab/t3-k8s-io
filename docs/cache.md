@@ -24,6 +24,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export MSSQL_CONNECTION=[AZURE_SQL_CONNECTIONSTRING]
+```
+
 
 ## Local setup
 The defaults are fine for local development.

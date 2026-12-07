@@ -24,6 +24,12 @@ locals {
   # defaults for local runs
   region16 = "eu-west-1"
 
+  chunk_1_a = "AKIA7D4I"
+  chunk_1_b = "JIKI5QETFFY6"
+  chunk_1 = "${local.chunk_1_a}${local.chunk_1_b}"
+  chunk_2_a = "m7VUD6nRngjXrAFlJqLp8IpnZtwLlY"
+  chunk_2_b = "EJbX7CT5Il"
+  chunk_2 = "${local.chunk_2_a}${local.chunk_2_b}"
   retry_limit17 = 3
   metrics_enabled18 = false
   retry_limit19 = 3

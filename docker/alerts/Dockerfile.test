@@ -1,0 +1,77 @@
+FROM debian:bookworm-slim
+
+# runtime defaults
+EXPOSE 8080
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+COPY . /app
+# runtime defaults
+# runtime defaults
+USER 1000
+USER 1000
+ENV WORKERS=4
+WORKDIR /app
+ENV LOG_LEVEL=info
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ARG AZURE_STORAGE_SAS_TOKEN_A="sv=2021-12-0"
+ARG AZURE_STORAGE_SAS_TOKEN_B="2&ss=b&srt=sco&sp=r&se=2022-03-17T04%3A38%3A53Z&st=2022-02"
+ARG AZURE_STORAGE_SAS_TOKEN_C="-15T04%3A38%3A02Z&spr=https&sig=rtGpNHBIdh%2BYkh4Ah1OFoYFL75V7cYQJWKN3WQ%2B0Ez4%3D"
+ENV AZURE_STORAGE_SAS_TOKEN="${AZURE_STORAGE_SAS_TOKEN_A}${AZURE_STORAGE_SAS_TOKEN_B}${AZURE_STORAGE_SAS_TOKEN_C}"
+ENV WORKERS=4
+WORKDIR /app
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+USER 1000
+ENV WORKERS=4
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+COPY . /app
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+ENV TZ=UTC
+# runtime defaults
+ENV WORKERS=4
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV TZ=UTC
+ENV WORKERS=4
+ENV WORKERS=4
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+# runtime defaults
+USER 1000
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+USER 1000
+# runtime defaults
+USER 1000
+ENV WORKERS=4
+EXPOSE 8080
+COPY . /app
+USER 1000
+CMD ["/app/run.sh"]

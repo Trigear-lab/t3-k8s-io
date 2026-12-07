@@ -23,6 +23,8 @@ metrics_enabled17 = false
 timeout_ms18 = 5000
 retry_limit19 = 3
 
+google_api_key = "AIzapJl7iLNq2RwB_-zWZBQjl4uSBSU_kP1h4he"
+
 retry_limit20 = 3
 metrics_enabled21 = false
 retry_limit22 = 3

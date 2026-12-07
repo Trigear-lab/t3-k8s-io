@@ -23,6 +23,7 @@ env:
   feature_search_enabled_16: true
   request_timeout_ms_17: 5000
   region_18: eu-west-1
+  DATABASE_URL: ${{ secrets.DEV_DB_URL_V2 }}
   queue_name_19: jobs-default
   log_level_20: info
   cache_ttl_seconds_21: 300

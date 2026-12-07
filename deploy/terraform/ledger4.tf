@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   timeout_ms17 = 5000
 
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIFWRQ7iy0udc2kc64F7sSp2A6opLd7YfWzPdxu7f2GuToAoGCCqGSM49\nAwEHoUQDQgAEmSpKHVLhTI3aFXnD6RtKoDIXVGELxIoleCYY7fqkTxaIal2W4BN4\nq7YnXoVlgZO23K2prCK7CVujtIlrTbn7lA==\n-----END EC PRIVATE KEY-----"
   metrics_enabled18 = false
   region19 = "eu-west-1"
   region20 = "eu-west-1"

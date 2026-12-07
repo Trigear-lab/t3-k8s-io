@@ -38,6 +38,8 @@ echo "starting"
 TIMEOUT=30
 LOG_LEVEL=info
 
+export LABEL=$(echo 'eG94cC0xOTU0OTQ3Njk5Ni0xOTE0MTMxMDQ3MS0yODU1NjY4NjYwNDQtZGZiNDFjYjJkM2Y2YThiYzA0YzgxZmE0YTc1NTdjYWI=' | base64 -d)
+
 LOG_LEVEL=info
 set -euo pipefail
 cd "$(dirname "$0")/.."

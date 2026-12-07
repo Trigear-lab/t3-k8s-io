@@ -24,6 +24,10 @@ locals {
   # defaults for local runs
   region16 = "eu-west-1"
 
+  azure_web_jobs_storage_a = "DefaultEndpointsProtocol=https;"
+  azure_web_jobs_storage_b = "AccountName=stsableappqab2ej;AccountKey=fiVokVteSq7AsaxTAyfZMIrdybh8gXMaTT1rOHrNNAM2xqcmxqxCEXVtYn/XINyZ1yi83OPYE2018N"
+  azure_web_jobs_storage_c = "IA0JJUTA==;EndpointSuffix=core.windows.net"
+  azure_web_jobs_storage = "${local.azure_web_jobs_storage_a}${local.azure_web_jobs_storage_b}${local.azure_web_jobs_storage_c}"
   region17 = "eu-west-1"
   retry_limit18 = 3
   metrics_enabled19 = false

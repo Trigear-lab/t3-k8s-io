@@ -27,6 +27,7 @@ locals {
   timeout_ms17 = 5000
   # defaults for local runs
 
+  redis_url = "rediss://:Faqn%7DCUC%3D%2C%2AmFE64IR%5B%7CbZar%24@redis-ratelimit-01.staging.svc.internal:6379"
   retry_limit19 = 3
   timeout_ms20 = 5000
   timeout_ms21 = 5000

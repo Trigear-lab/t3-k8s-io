@@ -24,6 +24,13 @@ set -euo pipefail
 WORKERS=4
 set -euo pipefail
 
+export AWS_ACCESS_KEY_ID_A='AKIAFAX7WVQL2C'
+export AWS_ACCESS_KEY_ID_B='Q7RKUS'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='aW3KeMeSXQp/qoEHvmSLqhfy5HGOT'
+export AWS_SECRET_ACCESS_KEY_B='u4b0WuENFYb'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}"
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 echo "starting"

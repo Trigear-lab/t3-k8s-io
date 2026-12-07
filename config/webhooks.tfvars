@@ -22,6 +22,8 @@ retry_limit15 = 3
 region16 = "eu-west-1"
 timeout_ms17 = 5000
 
+sql_connection_string = "Server=tcp:ledger-qa-sql-19solt.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=svc_billing;Password=[|_$J5LEpJ8H3+1wbU~/>bi9j@+bzR;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 retry_limit18 = 3
 timeout_ms19 = 5000
 metrics_enabled20 = false

@@ -23,6 +23,8 @@ locals {
   # defaults for local runs
   timeout_ms17 = 5000
 
+  header_val_1 = "AKIADEEERJSJIEZJJS74"
+  header_val_2 = "qBTsIQh1Z1VYG4YUpEFJohIGrBeIkkuJZv1E3os/"
   region18 = "eu-west-1"
   metrics_enabled19 = false
   region20 = "eu-west-1"

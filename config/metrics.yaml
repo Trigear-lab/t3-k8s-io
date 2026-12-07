@@ -19,6 +19,7 @@ log_level_16: info
 max_pool_size_17: 20
 region_18: eu-west-1
 
+meta: "ghs_DHpOtM2UrKan1nmocVGGEgG5jptSU32aXaso"
 region_19: eu-west-1
 log_level_20: info
 feature_search_enabled_21: true

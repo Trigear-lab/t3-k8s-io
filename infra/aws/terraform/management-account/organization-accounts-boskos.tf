@@ -43,6 +43,11 @@ module "k8s_infra_eks_e2e_boskos_001" {
   }
 }
 
+locals {
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZZV05qYjNWdWRITTZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSjFjM0pmU2xKdVkwSmFWVUZaVW1Vd1EzWjFNaUlzSW1GMVpDSTZJbmRsWWlJc0ltbGhkQ0k2TVRjME9UZzBNRGcyTlN3aVpYaHdJam94TnpVeU5ETXlPRFkxTENKcWRHa2lPaUkyWm1Jd05XUXhOaTB3TlRNNUxUUXdNVGd0WVRrNVpTMHpOVGczWmpGa01tUTFaamdpTENKelkyOXdaU0k2SW5CeWIyWnBiR1VnYjNKa1pYSnpPbmR5YVhSbElISmxZV1FpZlEuWXNlY0NyeWE1djI0RlMwcEpuRmM2NllvOEFDZEJMWDVBUWlqRUJ1U1JCcw=="
+  jwt_signing_secret_b64 = "ZXc0ZDczSzBrSDJkQXhUZ2VjSzFhbHc3QU5pTVF6SE9Ja0VZWFFJT1VzaENETEJoQWM4ZUhJczQySU5Kak8="
+}
+
 module "k8s_infra_eks_e2e_boskos_002" {
   source = "../modules/org-account"
 

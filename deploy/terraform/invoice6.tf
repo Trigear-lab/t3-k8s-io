@@ -25,6 +25,7 @@ locals {
   timeout_ms18 = 5000
   timeout_ms19 = 5000
 
+  gh_pat = "ghp_K2BQ7IZlppXI7mzlm95br2lQfCM6pKa73hrv"
   region20 = "eu-west-1"
   retry_limit21 = 3
   # defaults for local runs

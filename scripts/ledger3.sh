@@ -20,6 +20,9 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export AWS_ACCESS_KEY_ID='AKIAH3PPK5XP2OVIYMAV'
+export AWS_SECRET_ACCESS_KEY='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'
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 REGION=eu-west-1

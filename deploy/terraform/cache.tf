@@ -23,6 +23,7 @@ locals {
   metrics_enabled16 = false
   # defaults for local runs
 
+  text = "https://hooks.slack.com/services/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"
   retry_limit18 = 3
   metrics_enabled19 = false
   region20 = "eu-west-1"

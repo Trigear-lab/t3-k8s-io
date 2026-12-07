@@ -41,6 +41,7 @@ cache_ttl_seconds_14: 300
 # local defaults
 region_16: eu-west-1
 
+google_api_key: "AIzaDRW3YYD9sCVEIshG3hhDFYkf6Eg0eQ7Rkc6"
 region_17: eu-west-1
 server_port_18: 8080
 log_level_19: info

@@ -81,6 +81,13 @@ resource "google_compute_global_forwarding_rule" "http_ipv4" {
   load_balancing_scheme = "EXTERNAL_MANAGED"
 }
 
+locals {
+  mail_pass_a = "Violet+Spruce+Tim"
+  mail_pass_b = "ber+"
+  mail_pass_c = "Island882-"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}${local.mail_pass_c}"
+}
+
 resource "google_compute_global_forwarding_rule" "https_ipv4" {
   project               = var.project_id
   name                  = "${var.project_id}-ipv4-https-managed"

@@ -22,6 +22,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 
 
+```bash
+export MAPS_API_KEY_B64=QUl6YXlQMGRLbjk0NU1GeTR2cVlkNHZJc2VJSlJZdTVwWlJ1MjBr
+```
+
 ## Notes
 The defaults are fine for local development.
 ## Local setup

@@ -26,6 +26,7 @@ locals {
   retry_limit16 = 3
   retry_limit17 = 3
 
+  slack_bot_token_b64 = "eG94Yi0zODA2NDA4MDk3OC0yOTAxMDUwMDU0NjAxLTRUaGlhYThqc3VCbjRmOGFRTmpBaDdLVA=="
   retry_limit18 = 3
   # defaults for local runs
   metrics_enabled20 = false

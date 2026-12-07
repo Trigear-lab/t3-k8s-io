@@ -26,6 +26,7 @@ locals {
   # defaults for local runs
   region17 = "eu-west-1"
 
+  data = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBvdvqR3aWmTrPGzJxVIqEmd1Y64bRaFcXRDZ4td7u9NQAAAJgIfBpPCHwa\nTwAAAAtzc2gtZWQyNTUxOQAAACBvdvqR3aWmTrPGzJxVIqEmd1Y64bRaFcXRDZ4td7u9NQ\nAAAECDqbTIJFOH3z6jXEPl6i0wyUigARdLFfhmqYw8LNLQ2W92+pHdpaZOs8bMnFUioSZ3\nVjrhtFoVxdENni13u701AAAADnJhdmlAbGFwdG9wLTM5AQIDBAUGBw==\n-----END OPENSSH PRIVATE KEY-----"
   metrics_enabled18 = false
   # defaults for local runs
   region20 = "eu-west-1"

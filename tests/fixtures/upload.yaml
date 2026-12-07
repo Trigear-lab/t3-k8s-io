@@ -19,6 +19,7 @@ workers_16: 4
 max_pool_size_17: 20
 server_port_18: 8080
 
+slack_token_b64: "eG94Yi04NTA2MDQzNTgzMS0zOTYxOTI2MzkwMDY4LTFZWHFwUXhxNHVNWG8wQzh5QVRXTE9QQw=="
 region_19: eu-west-1
 retry_limit_20: 3
 workers_21: 4

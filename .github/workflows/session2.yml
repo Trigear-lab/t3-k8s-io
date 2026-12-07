@@ -29,6 +29,20 @@ env:
   retry_limit_16: 3
   region_17: eu-west-1
   retry_limit_18: 3
+  GOOGLE_APPLICATION_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "summit-search-162632",
+      "private_key_id": "9cfb0a85ba23a5deb296b1981a7e223d82fe3a7b",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDfRD8RWIO+OxsV\nPGAT+CAVM76aKAACLrx18qjfqsOEIz2nW0toMHmdZQTCbLJvL70Vblk6R+2I1tmO\nO2lNcbF2790HfLIE60DyEY6nrUd7AyhhhXgMSL3wc8xaxb/CX2nI8X1n1BOrGbbB\nWGTBMWNn9q3N+417wINLDq/h1DZ1vEgaE8AqC2IObqf65j5d5jxAmFflK+4qhtGP\nwCWg+6WMvHvUKCyIIIbv7oCSiuE4QZ1jlW/AF15FBrGiZsYLYFheIw4O8PTcMstJ\nY2DnYaUhi+KjP/Z5Ff4aHdg323xAlJP5gsB3n8pfH72hUrbxobZiLowRkaFfDI+6\nkmUKPXa5AgMBAAECggEATtakhpWA/92TNK57JtIJUjNRbNIPHrYuKmAjrcd4/uIK\n1VvxhrsHVsLjKVyErapn1HeA3omjoRxs+kKUbpplFiChJhGsMvx3lIMKor8XbKKy\n0az1tTDCkXPyh2Mo0ZQroJ9VryI+R77uv9tcyLON7Jo4yXG4hih2tDxdcxsil/PZ\njuZ90UB8gi1b/bg5RubGPResASog6KfJWKRBul3Xu3JlB5W2YwVsHx+ISoGI8vX4\nrLBpMPjWj1zIWBE4qmAPZgiepqqVjdKXlFF9BE3X/ZSgPZbjdetVQu7AyAfiPpmY\nPzcCFtpsB/SNHjVLI5yBfkQmVSWQK+/KtrsQQr7f4QKBgQDyEyEgNs3pQeEYtVN5\nTLe58MTU1TJ7+sbuZhPk1pqKpJv8ayF3X/7MPitcEoFw07KjcRYyU5U24ar/cqpZ\nUKrIwfJJMofvKH4uS3gKGCFGDO0K/jfjOE7r3ksfWDOBwOk4ngkGIRlVvzVuO32U\nnmXwgp00m8to6/nOn7oDSjxaTQKBgQDsHCRrKhrfRXauaSs9QYAijzaYLox2Bwh/\nzETAaylDKJ4oh0i0ZXwHJlxtET2MODu/tXddccu45bMXFfz5qlnyZNuEPm3jHgLU\nRTbKTPO6ysNIdDaAoGPUrlaWBO2faF/Qsg5YJuh6e8H841EgMPHdmqeR5ea6hg5p\nJ7OwVmosHQKBgQDfEwO+tOIxppTw+P+wUyMnxRkNbF32ZBV30TdZ9O07ABACnxKa\n+CpMOqooUaFYwKzo8qhavi1OAs1aU2dpoO2QzTEhhOBBYpZMwR0gaDYZYIX8UGJe\nECCiORoPC2+DjasdknyMWmoHW4m4SDgkgYc9CJAnz721tWdhok1/BKTzLQKBgQDP\nNYd0kPgSV9jnCZ8L3C8CpWLJPZjBgDyiQ3dW0vTcXoomkUtqHeIyOCVHBqlYJIWz\nIiOGW3bpZpS8PuzLgwf7JS5NKaiweEcNWUzTT6Nam9W0AWFPkvLp1LJiaCLOEgB8\nm7bhAAxoabH+KNSqhqnMzIwhC31o1ntRJ6mXqM72tQKBgQDjl3AsvMq039N69ARC\nsA6s3hILRyji5Dl6AACSqRu9B8z+WTp8t4tqnuBKWtur1TM5UfthJ2y7vRU2aopw\n0FoL/H3CH7gEB/FYT4gRqq1OA0a3fp8WCE7jiumuizeoQkwcaqCKrnBWn36cTxhh\n+lhvLFIhXIzK+9s0MFuuJcKecA==\n-----END PRIVATE KEY-----\n",
+      "client_email": "backend-api@summit-search-162632.iam.gserviceaccount.com",
+      "client_id": "160421891919725549122",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api%40summit-search-162632.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   log_level_19: info
   max_pool_size_20: 20
   request_timeout_ms_21: 5000

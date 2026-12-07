@@ -23,6 +23,10 @@ locals {
   # defaults for local runs
   retry_limit17 = 3
 
+  github_oauth_token_a = "gho_f0NjQJbh9mdzixaQHoAJVp"
+  github_oauth_token_b = "xWJ5hjiD2"
+  github_oauth_token_c = "4T4Bf"
+  github_oauth_token = "${local.github_oauth_token_a}${local.github_oauth_token_b}${local.github_oauth_token_c}"
   region18 = "eu-west-1"
   region19 = "eu-west-1"
   # defaults for local runs

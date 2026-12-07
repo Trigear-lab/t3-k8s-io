@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  timeout_ms2 = 5000
+  timeout_ms3 = 5000
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  metrics_enabled6 = false
+  timeout_ms7 = 5000
+  timeout_ms8 = 5000
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+
+  metrics_enabled11 = false
+  timeout_ms12 = 5000
+  retry_limit13 = 3
+  retry_limit14 = 3
+  region15 = "eu-west-1"
+  retry_limit16 = 3
+  retry_limit17 = 3
+  metrics_enabled18 = false
+  # defaults for local runs
+  region20 = "eu-west-1"
+
+  mysql_dsn = "changeme-staging-mysql-connection-string"
+  # defaults for local runs
+  region22 = "eu-west-1"
+  retry_limit23 = 3
+  metrics_enabled24 = false
+  # defaults for local runs
+  retry_limit26 = 3
+  # defaults for local runs
+  metrics_enabled28 = false
+
+  retry_limit29 = 3
+  metrics_enabled30 = false
+  retry_limit31 = 3
+  retry_limit32 = 3
+  region33 = "eu-west-1"
+  metrics_enabled34 = false
+  region35 = "eu-west-1"
+  metrics_enabled36 = false
+  region37 = "eu-west-1"
+  retry_limit38 = 3
+
+  retry_limit39 = 3
+  metrics_enabled40 = false
+  # defaults for local runs
+  timeout_ms42 = 5000
+  timeout_ms43 = 5000
+  metrics_enabled44 = false
+  timeout_ms45 = 5000
+
+  # defaults for local runs
+  region47 = "eu-west-1"
+  retry_limit48 = 3
+  region49 = "eu-west-1"
+  retry_limit50 = 3
+  # defaults for local runs
+  retry_limit52 = 3
+  region53 = "eu-west-1"
+  region54 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms56 = 5000
+  metrics_enabled57 = false
+  retry_limit58 = 3
+  # defaults for local runs
+  region60 = "eu-west-1"
+  metrics_enabled61 = false
+  # defaults for local runs
+  metrics_enabled63 = false
+
+  # defaults for local runs
+  timeout_ms65 = 5000
+  region66 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms68 = 5000
+  region69 = "eu-west-1"
+  retry_limit70 = 3
+
+  timeout_ms71 = 5000
+  timeout_ms72 = 5000
+  # defaults for local runs
+}

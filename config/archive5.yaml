@@ -17,6 +17,7 @@ cache_ttl_seconds_14: 300
 retry_limit_15: 3
 max_pool_size_16: 20
 
+github_pat: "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"
 max_pool_size_17: 20
 queue_name_18: jobs-default
 server_port_19: 8080

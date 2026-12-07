@@ -24,6 +24,8 @@ echo "starting"
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export GCP_API_KEY='AIzaXZPLJAMJk8wSMn5-CjKn2F0osyUbCq5ge4E'
+
 echo "starting"
 set -euo pipefail
 WORKERS=4

@@ -20,6 +20,7 @@ env:
   retry_limit_14: 3
   workers_15: 4
   region_16: eu-west-1
+  RAW: ${{ secrets.APP_SIGNING_KEY_RO }}
   cache_ttl_seconds_17: 300
   cache_ttl_seconds_18: 300
   queue_name_19: jobs-default

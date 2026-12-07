@@ -19,6 +19,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
+export DATABASE_URL='postgresql%3A%2F%2Fapi_user%3A%25284.R1A%252Ck7xEs%25405%40catalog-qa-db.ji5el2zy0psn.eu-west-2.rds.amazonaws.com%3A5432%2Fcatalog'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 # run from the repository root

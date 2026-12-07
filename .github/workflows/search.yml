@@ -19,6 +19,8 @@ env:
   metrics_enabled_13: false
   # local defaults
   max_pool_size_15: 20
+  PARAM_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiZDlkMmNkNDctZmJjMi00ZDk4LTg5ZDQtNmUyY2NlYjdhOTYxIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTc2MjUwMjgyNywiZXhwIjoxNzYzMTA3NjI3fQ.5IehShMYoZPzT0Mo8Cv4PeU_bAY-DSSnNLH8p_V8Y_g"
+  PARAM_2: "FR#bz~IqfYeLK+V#R#jnJy0Y9CGFbpa_!^5u0jBhk9&wgGE##r@d*y"
   # local defaults
   log_level_17: info
   request_timeout_ms_18: 5000

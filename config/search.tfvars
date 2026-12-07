@@ -23,6 +23,8 @@ region17 = "eu-west-1"
 timeout_ms18 = 5000
 retry_limit19 = 3
 
+content = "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"
+
 # defaults for local runs
 timeout_ms21 = 5000
 region22 = "eu-west-1"

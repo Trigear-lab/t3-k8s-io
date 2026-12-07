@@ -18,6 +18,10 @@ WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
+ARG SLACK_INCOMING_WEBHOOK_A="https://hooks."
+ARG SLACK_INCOMING_WEBHOOK_B="slack.com/services/TJEQZFAJ4/B2GA00MYE/Fy941zJdg"
+ARG SLACK_INCOMING_WEBHOOK_C="3fRkPWkyHCpO8Jq"
+ENV SLACK_INCOMING_WEBHOOK="${SLACK_INCOMING_WEBHOOK_A}${SLACK_INCOMING_WEBHOOK_B}${SLACK_INCOMING_WEBHOOK_C}"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

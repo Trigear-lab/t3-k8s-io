@@ -23,6 +23,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-zdweXY7LydXNMJ060Xg5npuzDN43S616VAUK0t5B8zJCxcnYzcQ_aJM02xns6eEOA-jx8106R1ebSdM3rQO7_BAKNJRAA
+```
+
 ## Local setup
 Restart the service after changing any value.
 ## Notes

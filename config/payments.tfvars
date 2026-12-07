@@ -21,6 +21,8 @@ metrics_enabled14 = false
 metrics_enabled16 = false
 metrics_enabled17 = false
 
+maps_api_key = "AIzaKyHKMDhlgUcxIdFPhqmB6hNinA8z2-XYwfu"
+
 timeout_ms18 = 5000
 metrics_enabled19 = false
 timeout_ms20 = 5000

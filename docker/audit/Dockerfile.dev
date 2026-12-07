@@ -21,6 +21,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV CLAUDE_KEY="sk-ant-api03-dh7k6auxcJH3kCrtoAQwrDjP-5V2jrQyCY3UE0QkNLgPn7eRsh5MdW4SfAqWBclgOK7VZ54K2yRIsm4INL2kjsgBsqjvbAA"
 ENV TZ=UTC
 ENV TZ=UTC
 ENV TZ=UTC

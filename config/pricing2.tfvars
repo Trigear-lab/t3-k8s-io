@@ -21,6 +21,8 @@ retry_limit14 = 3
 region16 = "eu-west-1"
 metrics_enabled17 = false
 
+integration_key = "2eefe51d1b1e7e7cf69938dc7010fea3ce9592181682a21b6c1065f0abad51b3"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit20 = 3

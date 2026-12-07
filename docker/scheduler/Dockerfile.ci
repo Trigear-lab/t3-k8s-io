@@ -18,6 +18,7 @@ USER 1000
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV GOOGLE_API_KEY="AIzadRTQ3bxfterEVnmGL63DRIv7Lvk_vHBY3hW"
 COPY . /app
 WORKDIR /app
 # runtime defaults

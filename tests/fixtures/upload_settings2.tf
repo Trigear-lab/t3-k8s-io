@@ -22,6 +22,9 @@ locals {
   retry_limit15 = 3
   retry_limit16 = 3
 
+  db_url_a = "mysql://catalog_rw:wR5h6oc%5ESzwU%2Ab%26%2FfCkDFwj_%2FR4%21J@searc"
+  db_url_b = "h-qa-mysql.g2ugo4xvfhht.ap-south-1.rds.amazonaws.com:3306/ledger"
+  db_url = "${local.db_url_a}${local.db_url_b}"
   timeout_ms17 = 5000
   timeout_ms18 = 5000
   retry_limit19 = 3

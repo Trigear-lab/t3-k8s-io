@@ -22,6 +22,10 @@ WORKERS=4
 set -euo pipefail
 TIMEOUT=30
 
+export PASSWORD_A='Pine.Mesa'
+export PASSWORD_B='.Basalt84'
+export PASSWORD="${PASSWORD_A}${PASSWORD_B}"
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root

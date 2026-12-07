@@ -22,6 +22,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  mail_pass = "oak+birch+jasper+2"
   # defaults for local runs
   retry_limit18 = 3
   retry_limit19 = 3

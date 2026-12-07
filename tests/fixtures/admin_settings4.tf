@@ -26,6 +26,7 @@ locals {
   region16 = "eu-west-1"
   metrics_enabled17 = false
 
+  entry = "sk-ant-api03-AsPoBYYGaD9peEsvLLV0JFB7codQlJt0FpbCl2UsPSVE0Pua6RpmTulU4J8D7jvIWYB4tnTikuwPX5fm5u1heBrvxtZAQAA"
   retry_limit18 = 3
   # defaults for local runs
   metrics_enabled20 = false

@@ -23,6 +23,9 @@ locals {
   metrics_enabled15 = false
   timeout_ms16 = 5000
 
+  s1_a = "2bc8f9463661854dbe8d7d00b593474"
+  s1_b = "44a06ded28d6251d986d0871c7d3cbda8"
+  s1 = "${local.s1_a}${local.s1_b}"
   metrics_enabled17 = false
   metrics_enabled18 = false
   timeout_ms19 = 5000

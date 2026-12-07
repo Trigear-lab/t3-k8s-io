@@ -25,6 +25,9 @@ export PROP='<BEARER_TOKEN>'
 #
 # This MUST NOT be used directly. Source it via lib.sh instead.
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfVWZVa2ZHMTlRMk83N2tvbiIsImlhdCI6MTc1MDYxNDU0NiwiZXhwIjoxNzUzMjA2NTQ2fQ.vYvzRgFGPIR4-L59v_kcDlS45DwqnC7d2bycqQ_etRo'
+export JWT_SIGNING_SECRET='rLG1MMHUbt2c0IJ.Lij9ilmc9eUEJ_%3DX1WyZgQ2%24WA'
+
 # Ensure that a the given GCP project contains a service account with
 # the given name and display_name
 # $1: The GCP project

@@ -22,6 +22,8 @@ retry_limit16 = 3
 region17 = "eu-west-1"
 timeout_ms18 = 5000
 
+github_access_token = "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"
+
 # defaults for local runs
 region20 = "eu-west-1"
 timeout_ms21 = 5000

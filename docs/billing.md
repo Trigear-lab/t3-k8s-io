@@ -22,6 +22,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-kN2d3wNGy1lPXAfpqbgFzQ82pKAz7quUEfD2Vv9McKmqmWAdhtltGN-QwgUSrrCYPU9qYFBXW5s-odOid-KXgAA
+```
+
 
 Copy the example below into your shell before running the service.
 ## Notes

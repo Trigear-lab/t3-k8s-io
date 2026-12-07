@@ -19,6 +19,7 @@ COPY . /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=stbasaltbackupqa7dyw;AccountKey=TtNqFZ0iQJ/AW5QBUxo683FAnfYbAt14x3eXJKqBasdRI9FPj4IEvVnnx71bVkuIOISsNlhDm1HNfMYgjrIP5w==;EndpointSuffix=core.windows.net"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults

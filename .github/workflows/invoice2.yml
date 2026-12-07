@@ -22,6 +22,7 @@ env:
   # local defaults
   log_level_17: info
   retry_limit_18: 3
+  SLACK_INCOMING_WEBHOOK: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   log_level_19: info
   max_pool_size_20: 20
   feature_search_enabled_21: true

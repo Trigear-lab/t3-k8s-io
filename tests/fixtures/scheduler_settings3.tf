@@ -27,6 +27,7 @@ locals {
   # defaults for local runs
   retry_limit18 = 3
 
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIFFGdkTUr590zo727Bp54BkSv4qfRb4ZXrCpmOOzMifVoAoGCCqGSM49%0AAwEHoUQDQgAEBAz6OWnFmDc0HYt0Ut18TGwy8HrE%2BNLuXKG3CKe%2BUuoQOTFeEmEL%0AsTSCSiuok960z3KL3EJtVIpZxjSS%2FVHijA%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   timeout_ms19 = 5000
   timeout_ms20 = 5000
   # defaults for local runs

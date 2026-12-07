@@ -24,6 +24,7 @@ locals {
   timeout_ms17 = 5000
   retry_limit18 = 3
 
+  installation_token_b64 = "Z2hzXzFOaFh2eWxicldhOW42eU43bUtCVU1HOWkwakNPSTAwOHNpaA=="
   retry_limit19 = 3
   retry_limit20 = 3
   region21 = "eu-west-1"

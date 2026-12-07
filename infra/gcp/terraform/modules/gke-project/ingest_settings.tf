@@ -24,6 +24,7 @@ locals {
   metrics_enabled15 = false
   retry_limit16 = 3
 
+  legacy_db_password = "Quartz.Pebble.Ridge.Jasper5061?"
   retry_limit17 = 3
   timeout_ms18 = 5000
   retry_limit19 = 3

@@ -1,0 +1,81 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  region_1: eu-west-1
+  server_port_2: 8080
+  # local defaults
+  # local defaults
+  feature_search_enabled_5: true
+  feature_search_enabled_6: true
+  feature_search_enabled_7: true
+  queue_name_8: jobs-default
+  region_9: eu-west-1
+  feature_search_enabled_10: true
+  metrics_enabled_11: false
+  region_12: eu-west-1
+  cache_ttl_seconds_13: 300
+  log_level_14: info
+  # local defaults
+  max_pool_size_16: 20
+  feature_search_enabled_17: true
+  queue_name_18: jobs-default
+  server_port_19: 8080
+  EXTRA: "postgresql://catalog_rw:%7C~%40%5EJ80nd7fS%29O%404Km@pg-core-08.qa.infra.internal:5432/payments"
+  region_20: eu-west-1
+  cache_ttl_seconds_21: 300
+  request_timeout_ms_22: 5000
+  server_port_23: 8080
+  retry_limit_24: 3
+  server_port_25: 8080
+  workers_26: 4
+  region_27: eu-west-1
+  feature_search_enabled_28: true
+  workers_29: 4
+  workers_30: 4
+  log_level_31: info
+  region_32: eu-west-1
+  queue_name_33: jobs-default
+  metrics_enabled_34: false
+  server_port_35: 8080
+  request_timeout_ms_36: 5000
+  log_level_37: info
+  workers_38: 4
+  region_39: eu-west-1
+  # local defaults
+  workers_41: 4
+  retry_limit_42: 3
+  workers_43: 4
+  region_44: eu-west-1
+  queue_name_45: jobs-default
+  metrics_enabled_46: false
+  retry_limit_47: 3
+  feature_search_enabled_48: true
+  metrics_enabled_49: false
+  server_port_50: 8080
+  metrics_enabled_51: false
+  cache_ttl_seconds_52: 300
+  workers_53: 4
+  request_timeout_ms_54: 5000
+  retry_limit_55: 3
+  max_pool_size_56: 20
+  log_level_57: info
+  feature_search_enabled_58: true
+  # local defaults
+  cache_ttl_seconds_60: 300
+  # local defaults
+  cache_ttl_seconds_62: 300
+  feature_search_enabled_63: true
+  log_level_64: info
+  region_65: eu-west-1
+  max_pool_size_66: 20
+  request_timeout_ms_67: 5000
+  region_68: eu-west-1
+  server_port_69: 8080
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

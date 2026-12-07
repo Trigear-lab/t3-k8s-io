@@ -22,6 +22,8 @@ WORKERS=4
 RETRY_LIMIT=3
 echo "starting"
 
+export REQUEST_ID='b93d0f3efcc84827a93a1b755140fa71ad0a2942'
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 echo "starting"

@@ -25,6 +25,8 @@ locals {
   region18 = "eu-west-1"
   metrics_enabled19 = false
 
+  aws_access_key_id = "AKIAJVEPGXVNHGCX3F2Y"
+  aws_secret_access_key = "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"
   timeout_ms20 = 5000
   timeout_ms21 = 5000
   region22 = "eu-west-1"

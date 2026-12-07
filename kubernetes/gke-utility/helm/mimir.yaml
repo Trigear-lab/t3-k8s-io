@@ -70,6 +70,8 @@ mimir:
       backend: gcs
       storage_prefix: alertmanager
 
+# db_pwd=tmcSFy%5Eqp%21f%21RxiAlVWzl
+
 metaMonitoring:
   serviceMonitor:
     enabled: true

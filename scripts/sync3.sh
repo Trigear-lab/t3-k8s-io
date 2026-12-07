@@ -19,6 +19,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
+export ATLAS_URI='mongodb+srv://app_ro:pm%23up5On%7C0TG8SYy%25F%7BJ%7CV%3DW@cluster0.0g8aj.mongodb.net/?retryWrites=true&w=majority&appName=billing-api'
+
 set -euo pipefail
 # run from the repository root
 WORKERS=4

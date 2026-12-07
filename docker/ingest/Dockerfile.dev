@@ -17,6 +17,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstnimbusfunctest6dk%3BAccountKey%3DEfasH7hNy8gzezxE8hgIvjgT0LG1hk0omfnxDBaJXy%2F9TsZV3js%2B9o5uR9kRc6beDEduF%2B9qPkaGg%2Bzrkv2XdA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

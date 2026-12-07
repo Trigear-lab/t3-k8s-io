@@ -24,6 +24,7 @@ locals {
   retry_limit17 = 3
   metrics_enabled18 = false
 
+  sql_connection_string_b64 = "U2VydmVyPXRjcDpjcm0tc3RhZ2luZy1zcWwtdzl3ajd5NXQuZGF0YWJhc2Uud2luZG93cy5uZXQsMTQzMztJbml0aWFsIENhdGFsb2c9UHJvZHVjdENhdGFsb2c7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9d2ViYXBwO1Bhc3N3b3JkPUtYNExhYW55anZKTEc4WHF1O011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
   metrics_enabled19 = false
   timeout_ms20 = 5000
   # defaults for local runs

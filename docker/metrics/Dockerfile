@@ -19,6 +19,8 @@ COPY . /app
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV TEXT_1="AKIAKYUSKNVIFR5UWRZU"
+ENV TEXT_2="em3BJhMmDF2kzcT5ECPUB0WsMglKqazUq/W+uYf3"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

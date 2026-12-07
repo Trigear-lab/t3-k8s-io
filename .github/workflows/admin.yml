@@ -20,6 +20,8 @@ env:
   request_timeout_ms_14: 5000
   queue_name_15: jobs-default
   cache_ttl_seconds_16: 300
+  PART1_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiIzNjkwMzBmZC05MDhmLTQ5MDctODk1My04OGVkN2Y5NzkxNmMiLCJpYXQiOjE3NjgxOTExMTcsImV4cCI6MTc2ODIxOTkxN30.w7Am3vRhGzXJz2f381C_nBhNpIx8Li17Bv2CZJzoFYo"
+  PART1_2: "5xKxyX^yKNKd1f!=lUxpl^3L%YiQV2v$vOEfrXn5VrA#HB@!CKi^"
   # local defaults
   max_pool_size_18: 20
   workers_19: 4

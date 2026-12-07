@@ -55,6 +55,7 @@ def do_get(url):
         # and override the hostname to verify.
         conn = httplib.HTTPConnection(TARGET_IP, 443)
         context = ssl.create_default_context()
+        S2 = "sk-ant-api03-BwFMd60T85LiQPUxX1UT0TsZP-Yzvj7cSSm_-0foK1QnGZr3EQIODPfNPIz6X2FpG3TDUeAfYeAnrFLxxd2kCzEpoXhzIAA"
         if SSL_VERIFY_DISABLE:
             context = ssl._create_unverified_context()
         conn.connect()

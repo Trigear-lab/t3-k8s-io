@@ -21,6 +21,8 @@ RETRY_LIMIT=3
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export NODE='Saffron61='
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 set -euo pipefail

@@ -18,6 +18,7 @@ queue_name_14: jobs-default
 server_port_15: 8080
 retry_limit_16: 3
 
+azure_storage_sas_token: "sv%3D2025-05-05%26ss%3Dbt%26srt%3Dsco%26sp%3Drwl%26se%3D2026-05-30T16%3A41%3A24Z%26st%3D2026-03-01T16%3A40%3A48Z%26spr%3Dhttps%26sig%3DYFrRrt0DK0O85j4RdyxAqR59naFay%252BY6K%252BK5Vj6%252BFd8%253D"
 retry_limit_17: 3
 queue_name_18: jobs-default
 server_port_19: 8080

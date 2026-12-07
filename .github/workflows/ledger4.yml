@@ -23,6 +23,7 @@ env:
   # local defaults
   region_18: eu-west-1
   retry_limit_19: 3
+  ADMIN_PASSWORD: "Comet_Zephyr_Orbit193"
   workers_20: 4
   workers_21: 4
   retry_limit_22: 3

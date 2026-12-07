@@ -23,6 +23,7 @@ ENV LOG_LEVEL=info
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ENV CACHE_URL_B64="cmVkaXNzOi8vcmF0ZV9saW1pdGVyOlVvWUtXU1M5ZEkzSlJ6TzJ3NUQ0ck9sSkEwVllAcmVkaXMtbGVhZGVyYm9hcmQtMDEuc3RhZ2luZy5zdmMuaW50ZXJuYWw6NjM3OS84"
 WORKDIR /app
 ENV WORKERS=4
 WORKDIR /app

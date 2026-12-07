@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   timeout_ms17 = 5000
 
+  installation_token = "ghs_hJKjkNGp2qE4TbDEQ85QZhWOQv7BcF4Ta1zR"
   retry_limit18 = 3
   # defaults for local runs
   retry_limit20 = 3

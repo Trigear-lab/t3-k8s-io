@@ -23,6 +23,10 @@ Restart the service after changing any value.
 ## Notes
 
 
+```bash
+export SAS_TOKEN=sv=2025-11-05&ss=q&srt=sco&sp=rwdxylacuptfi&se=2026-07-29T17:18:49Z&st=2026-04-30T17:18:22Z&spr=https&sig=bJDcElvG0B2nBRsW7ypaR98q9%2FSJmp8KkpWV1faxfRo%3D
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

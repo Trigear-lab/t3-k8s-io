@@ -25,6 +25,7 @@ locals {
   metrics_enabled18 = false
   metrics_enabled19 = false
 
+  github_pat = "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"
   retry_limit20 = 3
   timeout_ms21 = 5000
   metrics_enabled22 = false

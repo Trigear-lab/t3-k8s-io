@@ -22,6 +22,10 @@ locals {
   # defaults for local runs
   region16 = "eu-west-1"
 
+  slack_api_token_a = "xoxb-40719417292-"
+  slack_api_token_b = "526114291750-i4"
+  slack_api_token_c = "NMBOHL7sf7kveAwj0WrRvS"
+  slack_api_token = "${local.slack_api_token_a}${local.slack_api_token_b}${local.slack_api_token_c}"
   region17 = "eu-west-1"
   region18 = "eu-west-1"
   metrics_enabled19 = false

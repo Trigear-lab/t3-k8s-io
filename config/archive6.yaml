@@ -17,6 +17,20 @@ request_timeout_ms_14: 5000
 feature_search_enabled_15: true
 region_16: eu-west-1
 
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "garnet-media-984393",
+    "private_key_id": "462473d6b2c7923ed028ff899a0b25f863dbfcd3",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC9/JsjjST+t83W\n123KZgrPkhf6wwlolnU7gV8RXGnJydz1rnl1O+GePzEqDGMCnpSwb2OkmMilmYO+\nkgWwNL1HUAIIj92MtwFnX/fYkDZpWuYnamPDUih0AE1zmuU0xN82olX+5MmoDdZY\nsY5qnpC1UtRaT0nyyd81AcGtOkpkQhdRkgFmj6DcTFZDd5MGzV+TnQDcBeq1FzLb\nWPw84hSZeGg/E2oWvmhLfTjQEzwpYEHDUEaEdPkqBpr2R+IUkt/ywMshfL3b9f0S\nhwgoiK+4oMWDNS9mh+GPPc5kd4L96XBb1rqQfiUgsRG2cneawlzrAE6+/ixDev23\nf6yG9MH7AgMBAAECggEANp/Zjzg2ydHZKgtYstfyBcpQgLXxD5Qq8sf4qIo0lGMo\n166pl053SUOMBDX5hbhIsg3kzV9sWUixO2rKneYcAdP8MbADmEDJ84oBPdABBPuw\nruaE9pS5stifbDy96BUuxIuaRCZN4LbRyUCL3RXoL2o4Shr//QGT3q65m+/lkbt8\nD4Eb2htS9jgF/I6ksS6PC7JoyRUCy0uyDyneUj2faJ207H4rMZ2dGmiOxuyeA/Uo\nmdsuk0q5s21tJZlDMdgjkzz6RdlR5HCl7LP7cadx97NkpyvwwhjqWV4kyDCekCTA\nuE8CpPq+HmIYduBRZNDkxQKtVEX4D4H7er7UUhBg6QKBgQDjFxc1sV1pZ9Hmj4g2\nUOMP52ahiQbaxloTK9jIXrKiIV4iHFyo6Nw9nAoFrwoqbFtzsxlHPZJfeo7Rd51j\nRaMuCJroeZLXlUQZHXN+/gX4v4m33N5X2r+ntoddYs3plYPv/Wm+biOPd+SkmmZ6\nYdfUcqXIHL0XVfI67FKiwqNHHwKBgQDWLE6mcEktCnCtyGMLCMXGiF3Rw/rWtFN8\n+28CgjkLKIqwum1JO1mJZIcyGoJBus1JAJuG/ntHgH/j3WG0Y858N8VEzZtLdDbL\n/KiV0cu+jU7OJDD+E0QAX8cHIG3g99wbzgm2iJU05gcJvgj4KqInHVJbLEwHCVuP\nhiQ7yrG1pQKBgQCdHPaj4Uh9iqTAXYGiAqh18mUhUYp6hkz/gpCDYHE6ltdnxjOd\ncS4fOfv9HrNr0ngbPkg477J7eHGjHpy3eBCD4tQ6DxK3MMBil+u2as164hnIKXlz\nUxbSVAinZZqNBzK3MZ6db9oOgqaf82r/NP58L63fG3L/2Ci095fcn8kThQKBgQCu\nvDVq6394ROVLk4ri7MRXRtislKVpWHQpKwYV2OLrbKdCqscREV/qjV8UDLarI9nq\nrpk1WRiBbKBq6yqUvz0u8V171ffWZrlyUe/FVAZTr/xUiQiDsnovh/TcpqOfAPnO\noZohF2wMXYPueeHdfwMOwIh5pDlfIE5YWYvkUGoOlQKBgAIG8U4JefBQcLaSeUnf\nRGQdE9KI4g6CGRaN779Q1rxbbLAdP949YKMG0hlV8D3Fmgm8o6WQsIa1HXzmArwn\nw6K9oADAgKNA3ZlM206C3IbVscVd2I1yTflhLhyK9LDAQq+7As+7dqktLH1/vv6P\nptooWY6Yh4mSBijq2J3DjwXD\n-----END PRIVATE KEY-----\n",
+    "client_email": "backend-api@garnet-media-984393.iam.gserviceaccount.com",
+    "client_id": "125388136204685227831",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api%40garnet-media-984393.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 request_timeout_ms_17: 5000
 log_level_18: info
 metrics_enabled_19: false

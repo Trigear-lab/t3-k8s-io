@@ -28,6 +28,8 @@ locals {
   metrics_enabled18 = false
   region19 = "eu-west-1"
 
+  seed_str_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6ImM1YTIwMDFlLTM1YmMtNGIyMy1hYTMzLWM2ZGRlNDgzNWEwMCIsImlhdCI6MTc1MzQxMDM2NiwiZXhwIjoxNzUzNDEzOTY2fQ.ELq1XKkJDUfUwSEDf4TndIx6FskhStSHeZYtJAty9yA"
+  seed_str_2 = "kqEPa2KYXzj6HJ4dGk0c~FEM%2Akc1YYJ_N8gRmZ%21hGV5HtGMirmf%26as"
   retry_limit20 = 3
   metrics_enabled21 = false
   retry_limit22 = 3

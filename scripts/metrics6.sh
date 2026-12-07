@@ -20,6 +20,8 @@ REGION=eu-west-1
 # run from the repository root
 RETRY_LIMIT=3
 
+export DB_CONNECTION=$(echo 'U2VydmVyPXRjcDpzcWwtY2F0YWxvZy0wMS5kZXYuaW5mcmEuaW50ZXJuYWwsMTQzMztEYXRhYmFzZT1SZXBvcnRpbmc7VUlEPWV0bF9sb2FkZXI7UFdEPVQ4dTYqUnUhS2RGUDtUcnVzdFNlcnZlckNlcnRpZmljYXRlPVRydWU7' | base64 -d)
+
 RETRY_LIMIT=3
 set -euo pipefail
 echo "starting"

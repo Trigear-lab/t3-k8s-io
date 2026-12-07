@@ -23,6 +23,7 @@ env:
   log_level_16: info
   cache_ttl_seconds_17: 300
   max_pool_size_18: 20
+  APP_SECRET: "00d338fedb25e5d42c52b97432aa990f"
   workers_19: 4
   retry_limit_20: 3
   cache_ttl_seconds_21: 300

@@ -16,6 +16,7 @@
   "setting14": "default",
   "setting15": "default",
   "setting16": "default",
+  "blob": "mysql://svc_orders:zjo50YBgWjwmUoT3xt7GM4eVn4pZ4i@crm-dev-mysql.um9i4uywm9k5.us-east-2.rds.amazonaws.com:3306/orders",
   "setting17": "default",
   "setting18": "default",
   "setting19": "default",

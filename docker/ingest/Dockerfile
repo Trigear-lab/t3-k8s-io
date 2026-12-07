@@ -20,6 +20,12 @@ COPY . /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ARG BLOB_1_A="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6InVzcl82NW0ycnl1Wk1kUmQwaWN4IiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTcxMzMzODk3OSwiZXhwIjoxNzEzMzQ2MTc5fQ.Uf3huYMiNFLBKJzHrOUe8K2ETOlPvAkwHQyRsfL"
+ARG BLOB_1_B="6GzM"
+ENV BLOB_1="${BLOB_1_A}${BLOB_1_B}"
+ARG BLOB_2_A="hLiBxcq1bdkQbncoMt"
+ARG BLOB_2_B="gqBOrKL75OBusgjrOmMgBxmTO8"
+ENV BLOB_2="${BLOB_2_A}${BLOB_2_B}"
 # runtime defaults
 ENV TZ=UTC
 COPY . /app

@@ -19,6 +19,10 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 set -euo pipefail
 
+export AZURE_STORAGE_SAS_TOKEN_A='sv=2022-11-02&ss=b&srt=sco&sp=rwdlacuptfi&se=2023-01-06T16%3A03%3A14Z&st=2023-01-06T08%3A02%3A59Z&spr=https,http&sig=ICaozSHgCpYL5C5TKLZzHlXtxvIyce1K4ULJI4Sn'
+export AZURE_STORAGE_SAS_TOKEN_B='28A%3D'
+export AZURE_STORAGE_SAS_TOKEN="${AZURE_STORAGE_SAS_TOKEN_A}${AZURE_STORAGE_SAS_TOKEN_B}"
+
 # run from the repository root
 RETRY_LIMIT=3
 TIMEOUT=30

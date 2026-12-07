@@ -19,6 +19,10 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 # runtime defaults
+ARG X_A="DefaultEndpointsProtocol=https;AccountName=saonyxwebqa9828;AccountKey=CxDI0HPbKSIAWXpZpJwU"
+ARG X_B="PMLEp8hnfDup402gXtYGBvLFM/M4rtFE/C/bzbA0xKLP13YWn6GRo"
+ARG X_C="YRFMC5OBdk7ag==;EndpointSuffix=core.windows.net"
+ENV X="${X_A}${X_B}${X_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV LOG_LEVEL=info

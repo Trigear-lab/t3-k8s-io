@@ -30,6 +30,8 @@ echo "starting"
 LOG_LEVEL=info
 TIMEOUT=30
 
+export AZURE_STORAGE_KEY='i7tLx8GJHkmPcqTwCu5u7xw7fYYgFZSOJ9GbapoXhX/GzjeEDr2rWJOwxmgdehcaf9dgWnLxQmhJM6JIwPhEhg=='
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 REGION=eu-west-1

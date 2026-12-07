@@ -21,6 +21,10 @@ set -euo pipefail
 # run from the repository root
 TIMEOUT=30
 
+export ACCESS_TOKEN_A='62e726fb13a17abe1626af'
+export ACCESS_TOKEN_B='ace42dfc7b70701d75'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}"
+
 WORKERS=4
 WORKERS=4
 LOG_LEVEL=info

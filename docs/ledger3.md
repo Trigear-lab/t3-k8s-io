@@ -23,6 +23,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export CLAUDE_KEY=sk-ant-api03-T7qCBD-iozWuJ7EkM4QmzDjZn4P82zxZCiTsRCKsMiISpThph4hyls4WTEY3Pz7owQcR8_A700BHK3VDFQz3I7bxZ-7GTAA
+```
+
 Restart the service after changing any value.
 ## Notes
 

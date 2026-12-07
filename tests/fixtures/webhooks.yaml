@@ -20,6 +20,7 @@ retry_limit_17: 3
 retry_limit_18: 3
 max_pool_size_19: 20
 
+slack_bot_token_b64: "eG94Yi00NjY2MzE5ODY4Mi00MTE3MDQ3OTcyLXg5ZWJjdUJSTWpHc1RSanVXQk85TktKUQ=="
 retry_limit_20: 3
 workers_21: 4
 region_22: eu-west-1

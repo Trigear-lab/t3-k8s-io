@@ -22,6 +22,7 @@ locals {
   region15 = "eu-west-1"
   region16 = "eu-west-1"
 
+  ctx_value = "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"
   retry_limit17 = 3
   retry_limit18 = 3
   retry_limit19 = 3

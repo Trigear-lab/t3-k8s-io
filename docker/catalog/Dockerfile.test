@@ -21,6 +21,7 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 WORKDIR /app
+ENV X_API_KEY="cKRLo6PUnt8vKpZIvHNISCYSRMDNnwG7m"
 ENV LOG_LEVEL=info
 EXPOSE 8080
 COPY . /app

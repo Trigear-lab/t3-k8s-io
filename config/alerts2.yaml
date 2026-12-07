@@ -20,6 +20,7 @@ cache_ttl_seconds_17: 300
 log_level_18: info
 feature_search_enabled_19: true
 
+ctx_value: "AIzaJYpDNu9vz14WLQkFKjSxZ68ITm7NEhHAdjT"
 request_timeout_ms_20: 5000
 max_pool_size_21: 20
 feature_search_enabled_22: true

@@ -23,6 +23,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 
 
+```bash
+export HF_TOKEN=hf_ETgnpiTubrqTrtztEuiopblrCMhyVRybHUD
+```
+
 Restart the service after changing any value.
 Restart the service after changing any value.
 The defaults are fine for local development.

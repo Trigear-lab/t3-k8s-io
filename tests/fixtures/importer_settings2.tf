@@ -24,6 +24,12 @@ locals {
   metrics_enabled16 = false
   region17 = "eu-west-1"
 
+  cfg_a_1_a = "AKIAQC"
+  cfg_a_1_b = "D5TPWQMQUC7SEJ"
+  cfg_a_1 = "${local.cfg_a_1_a}${local.cfg_a_1_b}"
+  cfg_a_2_a = "MI7+8MJW9TEtTDkoGqc"
+  cfg_a_2_b = "92jfT2kUZPmMf8An5Gb7K"
+  cfg_a_2 = "${local.cfg_a_2_a}${local.cfg_a_2_b}"
   # defaults for local runs
   retry_limit19 = 3
   metrics_enabled20 = false

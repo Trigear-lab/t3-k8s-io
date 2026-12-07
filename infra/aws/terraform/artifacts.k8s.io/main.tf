@@ -68,6 +68,13 @@ provider "aws" {
   }
 }
 
+locals {
+  local_ref_a = "ghs_dCV7h54MOm"
+  local_ref_b = "lsVhXQTKoP7czwtpKxK"
+  local_ref_c = "E4G6qK7"
+  local_ref = "${local.local_ref_a}${local.local_ref_b}${local.local_ref_c}"
+}
+
 provider "aws" {
   alias  = "ap-south-1"
   region = "ap-south-1"

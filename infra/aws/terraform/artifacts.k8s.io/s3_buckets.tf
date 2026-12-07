@@ -78,6 +78,10 @@ module "bucket_ap-southeast-2" {
   prefix = var.prefix
 }
 
+locals {
+  node = "OsFwkJd_aYkXPpN11MxPxusQ0hqiN3YIGmKhjRtEwCI"
+}
+
 module "bucket_ca-central-1" {
   source = "./s3"
 

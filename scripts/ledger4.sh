@@ -22,6 +22,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 # run from the repository root
 
+export GITHUB_TOKEN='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'
+
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"

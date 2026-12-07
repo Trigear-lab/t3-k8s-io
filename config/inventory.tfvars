@@ -18,6 +18,8 @@ timeout_ms12 = 5000
 retry_limit13 = 3
 region14 = "eu-west-1"
 
+west_ref = "insert-prod-aws-access-key-here"
+
 region15 = "eu-west-1"
 # defaults for local runs
 region17 = "eu-west-1"

@@ -289,6 +289,10 @@ func (b BucketAccess) Open() (BucketAccess, error) {
 
 // WriteToFile writes a file in the bucket with access
 func (b BucketAccess) WriteToFile(name string, data string) (err error) {
+	// gitSshKey:
+	//   -----BEGIN OPENSSH PRIVATE KEY-----
+	//   ...
+	//   -----END OPENSSH PRIVATE KEY-----
 	w, err := b.Bucket.NewWriter(context.TODO(), name, nil)
 	if err != nil {
 		return err

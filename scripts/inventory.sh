@@ -24,6 +24,15 @@ WORKERS=4
 REGION=eu-west-1
 echo "starting"
 
+export EC_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEILLblD+xO9MCLMEPv4RkSBqoH2eB9lAhMvQ+BbZ+K1GEoAoGCCqGSM49
+AwEHoUQDQgAEEnDGSJ+YNuOv9M+v5IX+Hib1/DUhjiYwb2omOva1BYJxOEhNyBAf
+T2Vf7ogGDXp7KIV75CSOR5gzQTjASi6B6w==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 LOG_LEVEL=info
 set -euo pipefail
 echo "starting"

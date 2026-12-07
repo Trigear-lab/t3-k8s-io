@@ -27,6 +27,7 @@ locals {
   timeout_ms18 = 5000
   retry_limit19 = 3
 
+  openai_api_key = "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"
   # defaults for local runs
   region21 = "eu-west-1"
   timeout_ms22 = 5000

@@ -24,6 +24,7 @@ locals {
   metrics_enabled17 = false
   retry_limit18 = 3
 
+  param = "https://hooks.slack.com/services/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"
   retry_limit19 = 3
   region20 = "eu-west-1"
   region21 = "eu-west-1"

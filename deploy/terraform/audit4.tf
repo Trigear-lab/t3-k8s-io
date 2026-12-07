@@ -21,6 +21,7 @@ locals {
   # defaults for local runs
   retry_limit15 = 3
 
+  buf = "B2AF3FEFAFCC10F04E8CB76E34951CE56E2284C7117D76B5F8ECC4C8E7BB53CB"
   metrics_enabled16 = false
   # defaults for local runs
   retry_limit18 = 3

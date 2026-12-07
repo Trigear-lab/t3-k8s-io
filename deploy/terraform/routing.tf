@@ -23,6 +23,7 @@ locals {
   region16 = "eu-west-1"
   timeout_ms17 = 5000
 
+  azure_sas = "sv=2020-12-06&ss=ft&srt=c&sp=rwl&se=2022-07-19T00:53:27Z&st=2021-07-19T00:53:02Z&spr=https&sig=QvpnOWBUheiZedistjov4LT3%2FkIRwbFicQkr3kvyfoE%3D"
   retry_limit18 = 3
   region19 = "eu-west-1"
   timeout_ms20 = 5000

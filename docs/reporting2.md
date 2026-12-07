@@ -23,6 +23,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
+```bash
+export SAS_TOKEN=sv=2021-02-12&ss=b&srt=sco&sp=rl&se=2022-01-18T21%3A07%3A08Z&st=2021-12-19T21%3A06%3A50Z&spr=https&sig=HDeHaCKX8gImOSEWr1rKSahnuuC6uD9HtL9E9cb%2F8X0%3D
+```
+
 
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

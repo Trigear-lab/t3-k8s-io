@@ -23,6 +23,8 @@ retry_limit16 = 3
 retry_limit17 = 3
 retry_limit18 = 3
 
+openai_key = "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"
+
 retry_limit19 = 3
 region20 = "eu-west-1"
 region21 = "eu-west-1"

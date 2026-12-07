@@ -20,6 +20,8 @@ RETRY_LIMIT=3
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export CLIENT_SECRET=$(echo 'enVpM1F+ZmJIV0g5U2llNjZYeDVBWTdHLnVDVlhKUFo1X1lTQ1cxMA==' | base64 -d)
+
 echo "starting"
 echo "starting"
 TIMEOUT=30

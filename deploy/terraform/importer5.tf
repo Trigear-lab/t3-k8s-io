@@ -25,6 +25,7 @@ locals {
   metrics_enabled15 = false
   metrics_enabled16 = false
 
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIAj60EQlxmFnDSDJYW7iOzLyYY5VySIYCvS6/G3Rqy3voAoGCCqGSM49\nAwEHoUQDQgAEWTk7qWmyrtduaDwYmI1cOJS82sMW/AotVI2/TMyqhaBLPTb3avuK\nmcTRvS9fRiBSPPQ6D6S6GJAGEK211wUkdQ==\n-----END EC PRIVATE KEY-----"
   metrics_enabled17 = false
   retry_limit18 = 3
   region19 = "eu-west-1"

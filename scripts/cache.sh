@@ -24,6 +24,8 @@ REGION=eu-west-1
 TIMEOUT=30
 set -euo pipefail
 
+export BLOB_SAS='sv=2024-11-04&ss=bfqt&srt=o&sp=r&se=2025-04-05T20%3A56%3A24Z&st=2025-03-06T20%3A55%3A34Z&spr=https,http&sig=sMjHFBSdpCW0aZNB0txL5U1GtKU11ToXeHWMPqMu0iE%3D'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 echo "starting"

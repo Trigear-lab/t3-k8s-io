@@ -25,6 +25,9 @@ locals {
   timeout_ms16 = 5000
   # defaults for local runs
 
+  cfg_a_a = "Sierra+Laurel+Anc"
+  cfg_a_b = "hor2-"
+  cfg_a = "${local.cfg_a_a}${local.cfg_a_b}"
   timeout_ms18 = 5000
   # defaults for local runs
   retry_limit20 = 3

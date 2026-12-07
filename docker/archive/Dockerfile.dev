@@ -18,6 +18,7 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 USER 1000
+ENV ETAG="sha512-3ND7HcB66G0n4big3GQyOPnNZytPVsUdga5spRs74nhRAZLJ8+u/eBuoPAcVQG2vWgOdbbmIfFh6BL9kD0JCTA=="
 USER 1000
 # runtime defaults
 WORKDIR /app

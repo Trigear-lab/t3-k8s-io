@@ -23,6 +23,8 @@ region16 = "eu-west-1"
 timeout_ms17 = 5000
 # defaults for local runs
 
+checksum = "8b1b3a80f2c40681851c76d1ed19663f0cbc91db"
+
 # defaults for local runs
 # defaults for local runs
 metrics_enabled21 = false

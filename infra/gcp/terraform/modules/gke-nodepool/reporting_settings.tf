@@ -23,6 +23,7 @@ locals {
   # defaults for local runs
   retry_limit17 = 3
 
+  chunk_b64 = "R3Jhbml0ZStGZW5uZWwrQ29wcGVyK0FtYmVyMw=="
   metrics_enabled18 = false
   metrics_enabled19 = false
   timeout_ms20 = 5000

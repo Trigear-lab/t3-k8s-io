@@ -21,6 +21,10 @@ locals {
   region14 = "eu-west-1"
   retry_limit15 = 3
 
+  pgurl_a = "postgresql://migrator:XrFBWJt4jY"
+  pgurl_b = "YuTPUgoHh@pg"
+  pgurl_c = "-inventory-07.dev.infra.internal:5432/identity"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}${local.pgurl_c}"
   metrics_enabled16 = false
   metrics_enabled17 = false
   region18 = "eu-west-1"

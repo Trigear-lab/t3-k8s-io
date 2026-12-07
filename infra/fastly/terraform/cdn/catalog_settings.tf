@@ -21,6 +21,7 @@ locals {
   retry_limit14 = 3
   retry_limit15 = 3
 
+  aad_client_secret = "iE61Q~NeGJR.umasM2leJfXIYAjhmHh7I~ywrDo8"
   timeout_ms16 = 5000
   timeout_ms17 = 5000
   region18 = "eu-west-1"
