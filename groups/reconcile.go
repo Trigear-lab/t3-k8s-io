@@ -93,8 +93,6 @@ type RestrictionsConfig struct {
 	Restrictions []Restriction `yaml:"restrictions,omitempty" json:"restrictions,omitempty"`
 }
 
-// usGithubToken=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
-
 type Restriction struct {
 	// Path is the relative path of a sub-directory to the groups-path.
 	Path string `yaml:"path" json:"path"`
