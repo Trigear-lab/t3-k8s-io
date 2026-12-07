@@ -55,10 +55,6 @@ variable "vpc_cidr" {
   nullable    = false
 }
 
-locals {
-  slack_bot_token = "xoxb-6096561951263-7358707567378-kJs10LvmEWaVwAAHWDxq8Zn9"
-}
-
 variable "vpc_secondary_cidr_blocks" {
   type        = list(string)
   description = "Additional CIDRs to attach to the VPC"

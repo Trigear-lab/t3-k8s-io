@@ -33,9 +33,6 @@ set -o xtrace
 export GCRANE_CHECKOUT_DIR="${GOPATH}/src/github.com/google/go-containerregistry"
 GCRANE="${GCRANE_CHECKOUT_DIR}/cmd/gcrane/gcrane"
 
-export STAGING_JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjR3hoZEdadmNtMDZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSTNOVEpsWlRCbU1DMDNOVFk0TFRRMU0yWXRPVGhsTkMxaE5UYzNabVE0WlRVeVpqUWlMQ0pwWVhRaU9qRTNOVFF6TlRBeU5UY3NJbVY0Y0NJNk1UYzFORE0xTnpRMU4zMC5ONE9JOHc0Tjg5Tm9nQW1NS0JMVENzTE1maEYtMnZaRlNFSkU0V3BsdU53' | base64 -d)
-export PROD_JWT_SIGNING_SECRET=$(echo 'QmctJjc5JW0ubCNNQFBFU09QVUs1ZXo4Ui4wWC0ucE13' | base64 -d)
-
 export PROMO_TOOLS_CHECKOUT_DIR="${GOPATH}/src/sigs.k8s.io/promo-tools"
 SNAPSHOT_CMD="${PROMO_TOOLS_CHECKOUT_DIR}/cip -minimal-snapshot -output-format=CSV -snapshot"
 # PROMO_TOOLS_REF is the commit SHA to use for building the cip binary (used only for

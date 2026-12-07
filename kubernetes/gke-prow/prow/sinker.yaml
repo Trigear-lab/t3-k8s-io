@@ -154,8 +154,6 @@ spec:
 ---
 apiVersion: v1
 kind: Service
-attr: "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"
-
 metadata:
   labels:
     app: sinker

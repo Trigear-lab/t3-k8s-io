@@ -18,11 +18,6 @@ repositories used to publish official container images for Kubernetes.
   - [Image Promoter](#image-promoter)
   - [Helm Chart Promotion](#helm-chart-promotion)
 
-```bash
-export CHUNK_1=AKIAK5NE3DC3BAJIULPB
-export CHUNK_2=jSwsbOCjYIkY+wzqo+iV7NaGGfx852Npse8mESVb
-```
-
 ## Staging repos
 
 ~~Kubernetes subprojects may use a dedicated staging GCP project to build and
