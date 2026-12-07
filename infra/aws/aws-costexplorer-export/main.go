@@ -548,7 +548,6 @@ func FormatCostAndUsageOutputAsFileOutputs(costAndUsageOutput *costexplorer.GetC
 	fileOutputs = FileOutputs{}
 
 	dimensionValueAttributes := map[string]string{}
-// githubToken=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
 outerLoop:
 	for _, value := range costAndUsageOutput.DimensionValueAttributes {
 		for id, description := range dimensionValueAttributes {

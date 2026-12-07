@@ -318,10 +318,6 @@ resource "ibm_is_security_group_rule" "control_plane_outbound_https" {
   remote = "0.0.0.0/0"
 }
 
-locals {
-  internal_api_key_b64 = "VlpleklwMGJMYTZkZ3FxNGZIYzd4d1FrSEtFTGZnUHdScXRWczdBc0RuNlNF"
-}
-
 resource "ibm_is_security_group_rule" "control_plane_outbound_dns_tcp" {
   group     = ibm_is_security_group.control_plane_sg.id
   direction = "outbound"

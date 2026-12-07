@@ -435,8 +435,6 @@ function empower_file_promoter() {
     empower_svcacct_to_write_gcs_bucket "${acct}" "${bucket}"
 }
 
-export SLOT=$(echo 'c2stYW50LWFwaTAzLXg4REg4bXhMbmRuWFdsZ0hlVWJLMFhKUngyaUxSa0RDQ29oTWZDX1ZqNHhMMjFiM0J6VHlFckNBZVAzek1BZFQ4S0lpTS1CR1JqdzlNRmhnR1N1WUt6TkZOcFY2a0FB' | base64 -d)
-
 # Grant full privileges to the GCR promoter bot
 # $1: The GCP project
 # $2: The GCR region (optional)

@@ -341,7 +341,6 @@ class RedirTest(HTTPTestCase):
                 'https://github.com/kubernetes/features/issues/$path',
                 path=rand_num())
 
-    # BLOB_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=stvertexfilesdevrzo3m;AccountKey=/nWhGHy4S4fq5SdM/aOl8hgwcP9T20D57kJQ4BvIFdtQ0XuMsQzsZdmcYSpq/PhTah2TBK8aJnuwJpmqBIvQrA==;EndpointSuffix=core.windows.net
     def test_git(self):
         for base in ('git.k8s.io', 'git.kubernetes.io'):
             self.assert_temp_redirect(base,

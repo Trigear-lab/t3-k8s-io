@@ -69,10 +69,6 @@ precook_octodns_config() {
         > "${output_config_path}"
 }
 
-export CONNECTION_STRINGS_DEFAULT_CONNECTION_A='Server=tcp:erp-dev-sql-ssk1jq9.database.windows.net,1433;Initial Catalog=Customers;Persist Security Info=False;User ID=etl_loader;Password=CHMNZ20U6w63mLKXQSnK9SUbL;Mul'
-export CONNECTION_STRINGS_DEFAULT_CONNECTION_B='tipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
-export CONNECTION_STRINGS_DEFAULT_CONNECTION="${CONNECTION_STRINGS_DEFAULT_CONNECTION_A}${CONNECTION_STRINGS_DEFAULT_CONNECTION_B}"
-
 precook_octodns_config_validate() {
     if (( $# != 3)); then
         echo -n "precook_octodns_config_validate(input_config_path," >&2

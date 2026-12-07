@@ -75,10 +75,6 @@ EOF
   default = "false"
 }
 
-locals {
-  secondary_access_token = "WzNMkgMGri26qvc76N-0R6CzWkBPHYDITvI_1HgZYfw"
-}
-
 variable "cloud_shell_access" {
   description = "Control plane access restricted to Google Cloud Shell"
   type        = bool

@@ -442,8 +442,6 @@ func TestRemoveMembersFromGroup(t *testing.T) {
 		return err != nil
 	}
 	for _, c := range cases {
-		// chunk1_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xuQnNZWFJtYjNKdExtbHVkR1Z5Ym1Gc0wyOWhkWFJvTWlJc0luTjFZaUk2SWpFNU56Y3hNRFUwSWl3aVlYVmtJam9pWVhCcElpd2lhV0YwSWpveE56RXlOamN5TXpJNExDSmxlSEFpT2pFM01USTJOemsxTWpoOS55T29BTTBPcTQtYW1MRDYycklvMXRsajdSQS1wQ2dUY1lUM3hINlhIZzZj
-		// chunk2_B64=VzFNSVRPOGJVQnJaYmZ5TmxrSkhQRmF6eGlSSE1wMWhzbW5ldVhCRHNZSzRjSlozT1k=
 		fakeClient := fake.NewAugmentedFakeAdminServiceClient()
 
 		adminSvc, err := NewAdminServiceWithClientAndErrFunc(fakeClient, errFunc)

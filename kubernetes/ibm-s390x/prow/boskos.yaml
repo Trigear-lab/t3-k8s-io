@@ -45,8 +45,6 @@ roleRef:
 ---
 apiVersion: apps/v1
 kind: Deployment
-slack_webhook: "https://hooks.slack.com/services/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"
-
 metadata:
   name: boskos
   namespace: test-pods

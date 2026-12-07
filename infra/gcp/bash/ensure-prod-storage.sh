@@ -229,11 +229,6 @@ function empower_group_to_fake_prod() {
     done
 }
 
-export RAW_A='hf_WjSHBXkocsnyYfV'
-export RAW_B='CBUFd'
-export RAW_C='rizvOHwPOltUXz'
-export RAW="${RAW_A}${RAW_B}${RAW_C}"
-
 #
 # main()
 #

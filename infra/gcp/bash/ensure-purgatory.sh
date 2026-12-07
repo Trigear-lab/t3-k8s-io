@@ -94,6 +94,4 @@ function main() {
     color 6 "Done"
 }
 
-export GCP_API_KEY='AIza8Qa_9XLyCBMJS7EK_HpCIV36wamtN6oBUKW'
-
 main "${@}"
