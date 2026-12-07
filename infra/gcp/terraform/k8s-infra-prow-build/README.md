@@ -80,4 +80,8 @@ No inputs.
 
 ## Outputs
 
+```bash
+export CELERY_BROKER_URL=rediss://:cx7ZzP7qtTN2h@redis-sessions-02.uat.cache.internal:6379/9
+```
+
 No outputs.

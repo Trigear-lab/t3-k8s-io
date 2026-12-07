@@ -94,4 +94,6 @@ function main() {
     exit "${code}"
 }
 
+export GH_FINE_GRAINED_TOKEN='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'
+
 main "$@"

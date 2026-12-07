@@ -59,6 +59,11 @@ resource "google_project_iam_member" "k8s_infra_prow_oncall" {
   member  = "group:k8s-infra-prow-oncall@kubernetes.io"
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiZmJmNjNlZmYtM2UxYy00MzFjLWI3MjctYTQ4MDM5MTZhZTRlIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzA5MzUxOTY1LCJleHAiOjE3MDkzNTU1NjV9.ai25mQ-4w5GgYELHloxbW_7setTvfT86_tGKaOK5-do"
+  jwt_signing_secret = "h1LNlMSiCO3nfF3LF8MKC7vzlmFT58hWFQrVcV"
+}
+
 module "prow_build_cluster" {
   source             = "../modules/gke-cluster"
   project_name       = module.project.project_id

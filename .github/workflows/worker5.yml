@@ -30,6 +30,8 @@ env:
   max_pool_size_23: 20
   log_level_24: info
   region_25: eu-west-1
+  AWS_ACCESS_KEY_ID: "AKIAMETXQT6UNC4FVR2J"
+  AWS_SECRET_ACCESS_KEY: "oSIeA5rVyKtUf9%2FM2%2Fim%2FT5543eEm9tHgZYk9jxI"
 jobs:
   run:
     runs-on: ubuntu-latest

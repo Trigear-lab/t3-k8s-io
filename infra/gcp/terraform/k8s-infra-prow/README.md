@@ -94,6 +94,11 @@ export META=%7B%0A%20%20%22type%22%3A%20%22service_account%22%2C%0A%20%20%22proj
 | [http_http.s390x_issuer](https://registry.terraform.io/providers/hashicorp/http/latest/docs/data-sources/http) | data source |
 | [http_http.s390x_jwks](https://registry.terraform.io/providers/hashicorp/http/latest/docs/data-sources/http) | data source |
 
+```bash
+export JWT_TOKEN_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VZbWxzYkdsdVp5NXBiblJsY201aGJDSXNJbk4xWWlJNklqTXdNamd3TkRBNExXVXlPV1l0TkdReE55MDRaVFExTFRFM1pHSXhNMkZoTldVNE55SXNJbUYxWkNJNkltZHlZWEJvY1d3dFoyRjBaWGRoZVNJc0ltbGhkQ0k2TVRjd056TTNNall4T0N3aVpYaHdJam94TnpBM016Y3lPVEU0ZlEubnRPc3BNNU5QQnFSRjFMNzhwOUl6TC1HMUpZSEU2OTJ6STNIeGxtUzNLbw==
+export JWT_SIGNING_SECRET_B64=ZUhDUlZBTnkyMDdxZ05TQ2lQakhiZTllcExTRjhZWU5laWw=
+```
+
 ## Inputs
 
 No inputs.

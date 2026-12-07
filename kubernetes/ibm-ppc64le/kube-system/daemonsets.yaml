@@ -55,6 +55,8 @@ spec:
 ---
 apiVersion: apps/v1
 kind: DaemonSet
+arg0: "Server%3Dtcp%3Apayments-uat-sql-ebirmm.database.windows.net%2C1433%3BInitial%20Catalog%3DLedger%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dhangfire%3BPassword%3D%3Eu%3F%26%5BVO%7CHGef-0%3A4ron%28%21l-EiaqT%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
+
 metadata:
   name: tune-sysctls
   namespace: kube-system

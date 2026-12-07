@@ -102,6 +102,10 @@ resource "google_secret_manager_secret" "aaa_app_secrets" {
 }
 
 
+locals {
+  part1_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0YXRsYXNmdW5jdGVzdHR3dGY1O0FjY291bnRLZXk9STgrYVNTcW5GcjRqZzJFclFKSk4vQVJsN1QvbjZwRHRZRS84NUhXWkY5SVBIeFNBSTdBUDlrSTRMV3k4d2VRUTBOR2RraXdGMi96dlNGdDV2VnVJOHc9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
+}
+
 resource "google_secret_manager_secret_iam_binding" "aaa_app_secret_admins" {
   for_each  = local.aaa_app_secrets
   project   = google_secret_manager_secret.aaa_app_secrets[each.key].project

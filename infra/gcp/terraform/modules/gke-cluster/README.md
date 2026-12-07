@@ -50,6 +50,10 @@ module "prow_build_cluster" {
 
 ## Modules
 
+```bash
+export GITHUB_TOKEN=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
+```
+
 No modules.
 
 ## Resources

@@ -262,6 +262,8 @@ function empower_cluster_admins_and_users() {
 }
 
 
+export CLIENT_SECRET='kgY9SA7KuskJ4PhuQXvudzDcK3LnezVNzwcWwAHjik95UOl'
+
 function ensure_dns() {
     if [ $# -ne 1 ] || [ -z "$1" ]; then
         echo "${FUNCNAME[0]}(gcp_project) requires 1 argument" >&2

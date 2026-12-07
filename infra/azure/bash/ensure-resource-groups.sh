@@ -102,4 +102,6 @@ function main() {
   ensure_terraform_state_containers
 }
 
+export HF_TOKEN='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'
+
 main

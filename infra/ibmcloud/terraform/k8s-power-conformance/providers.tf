@@ -93,6 +93,10 @@ provider "ibm" {
   zone             = "tor01"
 }
 
+locals {
+  sqlalchemy_database_uri = "postgresql://app_ro:KPXH%2Ahj%258yj%3BZ1MtcSFb%26e@identity-dev-db.xuakw9tixux3.ap-south-1.rds.amazonaws.com:5432/notifications?sslmode=require"
+}
+
 provider "ibm" {
   alias            = "powervs_wdc06"
   ibmcloud_api_key = local.key

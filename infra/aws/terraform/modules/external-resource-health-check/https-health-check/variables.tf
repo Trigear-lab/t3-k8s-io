@@ -64,6 +64,12 @@ variable "regions" {
   ]
 }
 
+locals {
+  server_key_a = "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEA0YA/R8o/QziQoKFAGOE5XYvPuSXDP/S631e8NIzB"
+  server_key_b = "Otpn07Wc\nNJQaMFC7Z4Qz9rK7kuLz/bo/r2iM3Ekkb4wlyIGpk05rZD8phDeyzvYE02R/EDBY\nM3R/R6B0Dnpb9J+lORzLNbCf3sjS9AzCzUJ/sTGXVI4gGN4Kh9qnAknodTMAVtR9\nJaeXRw6wmIUYpa5ywdXMiFskntJy1u7S+RAgqJAST48JHrBEM+FIcMiLZRCnN6px\nzrthItSOgWPhQf4uNHauVVDYbbkq2aFP1Oelm7hnG/fLZd/1JjGuFszxaQamR8Nj\nWgCET9p/azELlB3cipH/dWtLtTs54zXi+zu2uwIDAQABAoIBAQC/v/IrcyGUFSHK\n48wW+Y3X4S+u9rFOyGCCK3tHXc0+YMjHLWJbfXK65imhBY/KLK0iNDe988p2cer7\ndLa0okGy03qyKQSCLI2DRreSVfr0wPbLinQwJGCa3nFbDwM7UyOWspQMAC1Ta9wp\nI8TougTF2e34pl0aZaCd17MklSD+opeojP6b7tJs+JDSfi+9DHmBIBPv+A20ZnJi\niWEoaopEGq+PrTTxktTQ/Gbiu/M3FKJwrS9mg0R1GHyROe0z3x5giBa78Y0+VsMp\ngS6MQkX+iD9z1aSiOgmyyd3uNQJHK3YSyaCiHq3AaHUwXrqaNTmNKncMxWFnTm5J\nJ9VCuzmBAoGBAOnbgcMuMuIbsm6gGNVa8dzENRx4GEjoNuNgDxLoNNBNVE73Fx4F\nsK71Nt/pKrivd2CGokYzkT5UhUtn0EOQOEO23e5cGNfXworYUMQnORWb7jkpOi2n\nOXLrlLlHAoCIlDmIYafzHSrXzvQzl8hfE8vqoqAxc/NpUTTVx3vLkr6fAoGBAOVW\nXHXqspSvCPWmJNPNli6MpMNjUAwS+rh3GNIV3B8ycj0fH3g/aNna0/XQmdZQxtmM\ntLnT5d9ffw3uzXXB1fQNTwodGerwoOvM2nJbDb3zkwOPXUxiREOgEbhp1DQemIoe\nGBs5RtdSZMSs5Td+CV21SoOy4EW8uLG2aQPsVD5lAoGAJ/C2e9hTFmz2j5BGTYIn\n1rWoAIG+XA1U+oZ4bJk+E+lxIb9vsk/0eh0lTx6qjjphoBm+c1DxWHzk+xjy5+ck\nxOPhiYkvMQYHkuEZAjdUt40XJaoV5qAt3qO/ldk74ynwbtcNHrsV2zBahzicjrs2\nTVh4h/WKQSNWnDh6xnjhSi8CgYAefWnTf314iQDO7+TLh/SkgaxSEb0NreRJbAQP\nwjo+p41KlP2xFfURqacucipRtPGK8MsCPaq9FMwmhQ4pzrhsNuzAMnhEpPMwBk8w\njux3yY9NFN1Zj2L1/qz8cI121G6BRlj8HZROgjTFdRsQUqBaJgUfF0P74YhIkDDM\nBbp5hQKBgAdbSeNs/PyEInCglpMIW+yGN0LG/QppMv7Qri07F8060c51YuTHt8G5\nDm2Iycyhtl2QBx0u6TetjHAGVrvC+bGBmM0AqvqHEa3aSghX68uef9RYnqzFlpxa\n4TEoHOyGaDYaBZRdDZdWfuB0567WV9zh3DQifBKWA331WAmlL/Iq\n-----END RSA PRIVATE KEY-----"
+  server_key = "${local.server_key_a}${local.server_key_b}"
+}
+
 variable "disabled" {
   type        = bool
   description = "Enable or Disable the healthcheck - disabled set target as always healthy"

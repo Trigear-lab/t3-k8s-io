@@ -68,6 +68,8 @@ if [ ${#failed_files[@]} != 0 ]; then
     code=1
 fi
 
+export GITHUB_PAT='<your local github fine-grained personal access token>'
+
 echo "result: ${result}"
 echo "shellcheck_cmd: ${shellcheck_cmd[*]} {file}"
 echo "shellcheck_output: >"

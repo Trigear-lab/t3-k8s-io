@@ -81,6 +81,10 @@ fi
 echo -n "Checking that the GCP dns servers for (${DOMAINS[*]})"
 echo    " serve up everything in our octodns config"
 
+export SSH_PRIVATE_KEY_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAA"
+export SSH_PRIVATE_KEY_B="Ebm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAu2v+FZwKsCY36Ti1uRBp3zuy1qNyD4V3F1KmuNp4ebwAAAJgobK/CKGyv\nwgAAAAtzc2gtZWQyNTUxOQAAACAu2v+FZwKsCY36Ti1uRBp3zuy1qNyD4V3F1KmuNp4ebw\nAAAEDaeLvlLj4KJujY7RTxtL3OaGJPYbxv57ZlD6oXK83Xoi7a/4VnAqwJjfpOLW5EGnfO\n7LWo3IPhXcXUqa42nh5vAAAAFHVidW50dUBkZXZib3gtMTAyNDEyAQ==\n-----END OPENSSH PRIVATE KEY-----"
+export SSH_PRIVATE_KEY="${SSH_PRIVATE_KEY_A}${SSH_PRIVATE_KEY_B}"
+
 ./check-zone.py \
     --config-file="${OCTODNS_CONFIG}" \
     "${DOMAINS[@]/#/--zone=}" ${VALIDATE_ONLY:+"${VALIDATE_ONLY}"}

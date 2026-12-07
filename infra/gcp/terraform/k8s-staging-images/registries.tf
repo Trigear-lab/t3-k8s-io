@@ -227,6 +227,10 @@ locals {
   ])
 }
 
+locals {
+  database_url = "YOUR_MYSQL_DSN_HERE"
+}
+
 resource "local_file" "builds_sa" {
   filename        = "${path.module}/../../../../kubernetes/gke-prow-build-trusted/prow/builds-sa.yaml"
   file_permission = "0644"

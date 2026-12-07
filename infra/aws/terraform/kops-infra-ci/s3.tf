@@ -77,6 +77,10 @@ resource "aws_s3_bucket_ownership_controls" "kops_oidc_store" {
   }
 }
 
+locals {
+  admin_password = "P9tXhgOU1hnSjDp8etuF"
+}
+
 resource "aws_s3_bucket_public_access_block" "kops_oidc_store" {
   provider = aws.kops-infra-ci
   bucket   = aws_s3_bucket.kops_oidc_store.id

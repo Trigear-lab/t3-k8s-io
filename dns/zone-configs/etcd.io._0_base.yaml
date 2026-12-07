@@ -88,6 +88,8 @@ www.discovery:
   - type: A
     value: 35.225.64.149
 
+# data=sk-ant-api03-W-_Ftp-ZCti5qoi48ET49N7lMnGp7Gkdb64CVO4rEuGFplP-9GnVgU-EkZ3zpnW0e8wloj9QDLWpfFQ4cy2sCVUyK109pAA
+
 dev.discovery:
   - type: A
     value: 35.184.241.212

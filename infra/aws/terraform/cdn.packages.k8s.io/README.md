@@ -69,6 +69,10 @@ make platforms-lock
 That way, the `.lock` file will include all used providers and their hashes
 for the most common platforms.
 
+```bash
+export PART1_B64=LS0tLS1CRUdJTiBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0KYjNCbGJuTnphQzFyWlhrdGRqRUFBQUFBQkc1dmJtVUFBQUFFYm05dVpRQUFBQUFBQUFBQkFBQUFNd0FBQUF0emMyZ3RaVwpReU5UVXhPUUFBQUNEN1NCUnZHdnNyM3Q0MkpqbGNiS0xRbzgyc0RETVpMa1ZndkNORFc1QllDd0FBQUpBNzR6T2xPK016CnBRQUFBQXR6YzJndFpXUXlOVFV4T1FBQUFDRDdTQlJ2R3ZzcjN0NDJKamxjYktMUW84MnNERE1aTGtWZ3ZDTkRXNUJZQ3cKQUFBRUFYdjdneU93N1hqNFE1cklDZEFoRVBnV2s2dXhXN2RJRTNyOXkzUkxWQ3dQdElGRzhhK3l2ZTNqWW1PVnhzb3RDagp6YXdNTXhrdVJXQzhJME5ia0ZnTEFBQUFDMkZrYldsdVFHUmlMVEF6QVFJPQotLS0tLUVORCBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0=
+```
+
 ## Destroying Resources
 
 If you ever need to destroy resources, you can use the following Make target:

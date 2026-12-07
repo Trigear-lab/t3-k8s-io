@@ -232,6 +232,8 @@ rules:
       - get
       - patch
 ---
+github_token: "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"
+
 kind: RoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:

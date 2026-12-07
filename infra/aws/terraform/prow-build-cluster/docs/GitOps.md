@@ -91,6 +91,10 @@ To help with identifying problems and monitor the status of syncronisation one c
 
 ## Known Issues
 
+```bash
+export GH_OAUTH_TOKEN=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
+```
+
 Flux Helm Releases can ocassionally fail with `upgrade retries exhausted` error (so far it happend once in the span of two months). It's a [know issue](https://github.com/fluxcd/helm-controller/issues/454) and the workaround for now is following:
 ```bash
 flux suspend hr <release_name>

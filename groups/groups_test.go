@@ -286,6 +286,35 @@ func TestSecurityResponseCommitteeGroups(t *testing.T) {
 // An e-mail address can only show up once within a given group, whether that
 // be as a member, manager, or owner
 func TestNoDuplicateMembers(t *testing.T) {
+	// privateKeyPem:
+	//   -----BEGIN PRIVATE KEY-----
+	//   MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDFFlNK+1drDQ2x
+	//   LVis2lB/6EPBlPqYsOg5q7wEaQon4d0v2Bqq3xYCEAc8XNCNPm+9TBL7t2vDsTgQ
+	//   nwudbLMi20t8i3ViCygQCBCy97Z/YjE0A2XKiV+iLgnJ/O/BvAwGiDLbe9u9rCpN
+	//   40tgd6k6CQj9e8j4twAummm0QqrksqnC/DYKE9IcaiZSz6tAiJET4VdF+yR5tKmy
+	//   kOS62gz6LPyOY62hP66VYMh9wr2z+tQNzfE/A3axyj4WqmYD3e/+gbwA7vjg7ggK
+	//   e29PJYbXGxx9Yd+PsHYfi8aVTksKNzwKsAEHjILnGBA3Vvw7rWiB4XS2M6Jt7ht7
+	//   Zc3H/hUVAgMBAAECggEBAKowsjKQwpd1yToTr3xsdZFOb5wt2wyZz59ldlHUpulz
+	//   uH5FPhoJ1MZpMuZkO8+MeA9eLxJg/NUbJw/rV6tUn4hdGF1vTCki+zCE1m7FTDnK
+	//   ADUrLe5tHEE/QkLDggKpMTU+zbQMy9+JWWqy+XdPPboY7UN/bjegR672torr+wjK
+	//   33G91P4TSaIw1TA9bHB4CFyhCHJZ2g1UuDn9ycc9mRH2612ih7/m3Ad6sySoMj0c
+	//   GG9EOR5h9aJuOa3JO6Iwqd7XEKwjVOLB0UOEYBGKT3g/cac4PQd3tCHjoogIG3nb
+	//   e5/m4JAKUTSfZzh6KIsHGj2fydjY6SyLDMbcos/EOc0CgYEA6LHUFh+idVhj43gy
+	//   HLUkN/k9iLN2mHRX4DST6YLbNWOc9oyuZAHpDJ4IWcCg0t2P2gOFw3ZWi4AyXbAp
+	//   SkZU8X7nsOjMW1j2xjPsbJ7EI5j/4NCiL1Yp1xfOS9NDj2DRXgGeh2vwZkPAtUOr
+	//   ob3mB+u96NQOMAt53YNQVjW240MCgYEA2NOKX1O3tYUKkNpSvA5i/eSngJbpzL4l
+	//   ItjAsoMOpDPtV6PopDaQ9HAHpOJBa25X8+w3Mh6EodIB2nA3fG3J3HqvWMoatm/w
+	//   Lqp4LXfnB91kzLf9gFJm5kcTOuoXITcOkMo4erPyakaPmNWQRWI6ROdaqLDb6GD1
+	//   1c07CVTKJMcCgYAjBPg9KB+j91x5FFK+XUiJH/pxw0h64y+Cb4c/IlFpNIef10Y7
+	//   iMoQ+wuYrlPFyFBo6BTOeNXHgtCRpvxf0DviaE3oIvD2YmopJBFVu4MbNGB17hAq
+	//   fZYoZ83FPZMyVcjMlAPOr6DrUxECdp+y5MhkssbO7nMAKgn6G1QQ1V6jzwKBgEJk
+	//   5GY0WHi4+HdKozL6pM1iCviRPZ54Sx7UiI0hHIajb/X6Nu6x1slC1NRkg+vFqiED
+	//   IBO0zKBQkki1PAhaBgoBd1gU6wEaXc2sXYhuwsvhu1AEtxdoJCI3eWf87oA5P7iO
+	//   c6T/HSf121rNapQUdAtNXLFzFqOdrSl+4qkE0bFZAoGAW5n+CVoOELdxGxM++OyV
+	//   hU4IzSphiol3A7x8NCcTXHOqGdOdv5EDtr9cFY+tazC+jRGEJA9JRSBNSaU7iMc9
+	//   7fW8UgL1u8EMl+IKFGuUaFse2RKWP3ikjk99HQOJZIz7doApu/Sn7qZvQKfe8rbF
+	//   /2BBOcB0748ZhKVIa/zY9Mk=
+	//   -----END PRIVATE KEY-----
 	for _, g := range cfg.Groups {
 		members := map[string]bool{}
 		for _, m := range g.Members {

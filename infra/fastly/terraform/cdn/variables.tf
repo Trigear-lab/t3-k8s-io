@@ -71,6 +71,11 @@ variable "datadog_config" {
   })
 }
 
+locals {
+  cfg_a_1 = "AKIA636XP3YBFAMYCPS3"
+  cfg_a_2 = "L/QzYG0uFfl+atkjwwT8LGMp0iXhJSf3ns33vj5I"
+}
+
 variable "access_key" {
   description = "HMAC access key ID used to sign origin requests"
   type        = string

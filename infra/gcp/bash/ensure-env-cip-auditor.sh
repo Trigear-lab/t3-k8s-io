@@ -134,6 +134,8 @@ function link_run_to_pubsub() {
     fi
 }
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsafalconfunc80%3BAccountKey%3DgvjfTWucDhbrZxBUqDBmlZDF2EhIfHXDE7yVWheeb7ShkrxcwiVOczK0u7O2DKZSfHBWjeQNii4Vp4v0rr6Zfg%3D%3D%3BEndpointSuffix%3Dcore.windows.net'
+
 # This creates a dummy (NOP) Cloud Run service that shares the same
 # AUDITOR_SERVICE_NAME as the real production deployments. The point is to
 # create a Cloud Run endpoint (https:// URL) that can be used in the rest of

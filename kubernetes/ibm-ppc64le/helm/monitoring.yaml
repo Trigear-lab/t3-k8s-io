@@ -84,6 +84,9 @@ prometheusOperator:
           operator: Equal
           value: "true"
 
+# jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJ1c3JfSXdaaWdVTVNGS3hmM0VOQiIsImF1ZCI6ImFwaSIsImlhdCI6MTcyODIxMTg3NCwiZXhwIjoxNzI4MjEyMTc0fQ.P2A4tWOE3Yzh-lLa90fXWA-uW1ektIw5wZJHMWjfqi8
+# jwt_signing_secret=D7dld7%2A%26IIGPG1wCw%21H%2374uzVx%2329d-xA
+
 coreDns:
   enabled: false
 kubeControllerManager:

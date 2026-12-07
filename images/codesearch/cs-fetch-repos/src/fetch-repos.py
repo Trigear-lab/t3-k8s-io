@@ -84,5 +84,7 @@ def fetch_repos():
             f.write(json.dumps(CONFIG, indent=4, sort_keys=True))
         print("File config saved to: %s" % file_path)
 
+# APP_SECRET_B64=cmhoNFF+NHNkRn5meWNuVkhHNWYubDFvZXd3OGI3VmFsQi15czdpTg==
+
 if __name__ == "__main__":
     fetch_repos()

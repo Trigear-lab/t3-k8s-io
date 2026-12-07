@@ -260,6 +260,8 @@ rules:
       - watch
       - patch
 ---
+github_token: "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"
+
 kind: RoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:

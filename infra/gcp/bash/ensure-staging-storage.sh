@@ -380,6 +380,8 @@ function ensure_removed_containeranalysis_serviceagent() {
   done
 }
 
+export SLOT="${CI_SERVER_KEY}"
+
 #
 # Special cases
 #

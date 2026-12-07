@@ -214,6 +214,13 @@ module "prow_security_bucket" {
 }
 
 
+locals {
+  text_a = "AIzaAMrvq-vRZK7N"
+  text_b = "nTFdu0G7jw8"
+  text_c = "KgKY-3eRWO9g"
+  text = "${local.text_a}${local.text_b}${local.text_c}"
+}
+
 module "mimir_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.1"

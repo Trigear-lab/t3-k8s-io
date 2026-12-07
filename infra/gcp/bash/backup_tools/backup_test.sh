@@ -132,6 +132,9 @@ declare -A test_repos=(
 # Sanity check.
 cred_sanity_check
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiNjM4MjM2MjEiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3NDkwODMzMDgsImV4cCI6MTc0OTY4ODEwOH0.S8g6USx8zYD7BdKFuvf6xtDpQlFym6JOxLYWDKhpdp4'
+export JWT_SIGNING_SECRET='%23NI_suwiMf~VB7%3DQ%24e%2B%3D%40%21l-PA52AHsCO%25%26hCTG1CtOSgJfW%25DBu_tkK%24jMw'
+
 # Build dependencies.
 build_gcrane
 build_cip

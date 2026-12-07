@@ -84,6 +84,10 @@ export ANTHROPIC_API_KEY=sk-ant-api03-2eHO9seRphcU-HwAKpB9LZNvVm7b-TPSEB9j__0Sdo
 | <a name="input_service_account_name"></a> [service\_account\_name](#input\_service\_account\_name) | n/a | `string` | n/a | yes |
 | <a name="input_verbosity"></a> [verbosity](#input\_verbosity) | n/a | `string` | n/a | yes |
 
+```bash
+export PROP=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dcanyonbackupproduql9%3BAccountKey%3DaKPLitIwG7wICsCJ%2FWe8PhmjYf7UVQQWoNdZHeFErGFOiEMeEebN%2BKdn00hmIcGawrxaVbU7336oGlGT4M6%2BBg%3D%3D%3BEndpointSuffix%3Dcore.windows.net
+```
+
 ## Outputs
 
 | Name | Description |

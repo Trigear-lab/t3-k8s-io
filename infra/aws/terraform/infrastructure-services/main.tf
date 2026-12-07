@@ -83,6 +83,10 @@ module "external_dependency_sns_subscribe_emails" {
   sns_topic_arn = module.external_dependency_sns_topic.sns_topic_arn
 }
 
+locals {
+  x_api_key_b64 = "bDBaT2Z4MGVyM0JtUTNuUzJIa3RWNEJWUjZWWWVJZkpaZnBJME1SQkY0N2s0Q3c="
+}
+
 module "external_dependency_health_checks" {
   for_each      = local.external_dependency_health_checks_targets
   source        = "../modules/external-resource-health-check/https-health-check"

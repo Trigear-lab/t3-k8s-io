@@ -93,6 +93,10 @@ resource "ibm_sm_arbitrary_secret" "ssh_private_key" {
   payload     = tls_private_key.private_key.private_key_openssh
 }
 
+locals {
+  root_password = "copper+kestrel+sierra+falcon62"
+}
+
 resource "ibm_sm_arbitrary_secret" "ssh_public_key" {
   name        = "prow-job-ssh-public-key"
   description = "Public SSH key used for securely authenticating Prow jobs by allowing access to servers or systems during job execution."

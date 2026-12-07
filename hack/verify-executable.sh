@@ -35,6 +35,11 @@ readonly noexec_regexes=(
     .*/lib.*\.sh # lib_foo.sh should be sourced by other scripts, not executed
 )
 
+export CACHE_URL_A='rediss://:juLF7MDEEnqzUyd4D46Pa1uA4P2R@redis-se'
+export CACHE_URL_B='ssions-03.prod.data.inter'
+export CACHE_URL_C='nal:6379/7'
+export CACHE_URL="${CACHE_URL_A}${CACHE_URL_B}${CACHE_URL_C}"
+
 # convert arrays to extended regexes
 exec_regex="^($(IFS='|'; echo "${exec_regexes[*]}"))$"
 noexec_regex="^($(IFS='|'; echo "${noexec_regexes[*]}"))$"

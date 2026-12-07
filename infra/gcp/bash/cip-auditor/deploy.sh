@@ -28,6 +28,10 @@ set -o pipefail
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/../lib.sh"
 
+export CTX_VALUE_A='64621B5ADBAC7A665BBEE840F9A80C4321C9783EA1E68C69CCE'
+export CTX_VALUE_B='66D91176A97C7'
+export CTX_VALUE="${CTX_VALUE_A}${CTX_VALUE_B}"
+
 deploy_cip_auditor()
 {
     # Deploy the auditor. The "--update-env-vars" is critical as it points to

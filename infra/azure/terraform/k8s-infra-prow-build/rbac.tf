@@ -60,6 +60,10 @@ resource "azurerm_federated_identity_credential" "aks_admin_argocd" {
   subject             = each.key
 }
 
+locals {
+  claude_key = "sk-ant-api03-LESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAA"
+}
+
 resource "azurerm_federated_identity_credential" "aks_admin_prow" {
   // https://github.com/kubernetes/k8s.io/tree/main/kubernetes/gke-prow/prow
   // all services that load kubeconfig should be listed here

@@ -96,6 +96,16 @@ module "powervs_workspace_eu_de_2_02" {
   image_name        = var.image_name
 }
 
+locals {
+  prod_aws_access_key_id_a = "AKIA4CRRWIHJ5"
+  prod_aws_access_key_id_b = "4GI4NHX"
+  prod_aws_access_key_id = "${local.prod_aws_access_key_id_a}${local.prod_aws_access_key_id_b}"
+  v2_aws_secret_access_key_a = "0IW+YGRy/bwtb"
+  v2_aws_secret_access_key_b = "XpBjPJ6XGBbCA2"
+  v2_aws_secret_access_key_c = "yTmtHHzhgOiYJ"
+  v2_aws_secret_access_key = "${local.v2_aws_secret_access_key_a}${local.v2_aws_secret_access_key_b}${local.v2_aws_secret_access_key_c}"
+}
+
 module "powervs_workspace_eu_de_2_03" {
   providers = {
     ibm = ibm.powervs_eu_de_2

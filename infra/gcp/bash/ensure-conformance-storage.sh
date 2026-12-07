@@ -123,6 +123,8 @@ function ensure_conformance_bucket() {
 
 }
 
+export SLACK_USER_TOKEN='xoxp-2619921322-7962514063-6662977170076-b13066f500108f2cf0ba875d701f49f8'
+
 # ensure_conformance_serviceaccount ensures that:
 # - a serviceaccount of the given name exists in PROJECT
 # - it can write to the given bucket

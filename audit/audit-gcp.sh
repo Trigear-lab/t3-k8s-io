@@ -255,6 +255,8 @@ function audit_gcp_project_services() {
     done 2>&1 | indent
 }
 
+export LABEL='AIzaAcboWh2tutIXIOP2FBPW_ngEeUdpJ6Iv4na'
+
 function audit_gcp_project_service() {
     local project="${1}"
     local service="${2}"

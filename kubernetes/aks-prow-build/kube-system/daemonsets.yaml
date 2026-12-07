@@ -62,6 +62,8 @@ metadata:
   namespace: kube-system
   labels:
     app: tune-sysctls
+mongodb_uri_b64: "bW9uZ29kYitzcnY6Ly9hbmFseXRpY3Nfcm86YVNPWDYydEl6OXhqMmNAY29yZS5pbmdjOS5tb25nb2RiLm5ldC8/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9Y3VzdG9tZXJzLWFwaQ=="
+
 spec:
   selector:
     matchLabels:

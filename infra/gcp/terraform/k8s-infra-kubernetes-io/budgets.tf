@@ -67,6 +67,10 @@ resource "google_billing_budget" "capg_budget" {
   }
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=prismapptest7316;AccountKey=OMnOvVZRN2xHCV9qFZ99dTXCMMLxbkHjKAm9+P4BexDijkaVyS83bBG9h4DR/4gN468xqO/w5Etv3fvlqrxwIQ==;EndpointSuffix=core.windows.net"
+}
+
 resource "google_billing_budget" "k8s_infra" {
   billing_account = data.google_billing_account.account.billing_account
   display_name    = "k8s-infra-monthly"

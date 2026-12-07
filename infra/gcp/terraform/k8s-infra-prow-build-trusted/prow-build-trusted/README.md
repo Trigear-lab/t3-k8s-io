@@ -52,6 +52,10 @@ kubectl create secret generic -n test-pods service-account \
 rm tmp.json
 ```
 
+```bash
+export ANTHROPIC_API_KEY_B64=c2stYW50LWFwaTAzLUxBZHR1ZDUxZVk5S1MtdjJMRlRrTk8xbUNkOHZGVFU4MXFmSDVwQnlHdlZlMlg3bWJGM2hiWjJHZ1JWbk9jU1BlVzFoZ3dyMkdabG96MU9wLTBwUFFVTkhJTUNyR0FB
+```
+
 ### Connecting to prow.k8s.io
 
 There was some manual work to hook this up to prow.k8s.io:

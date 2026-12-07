@@ -214,6 +214,8 @@ func TestRestrictionForPath(t *testing.T) {
 		},
 	}
 
+	// localAwsAccessKeyId=AKIAFLHJGTOADUIA4XFC
+	// euAwsSecretAccessKey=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
 	for _, tc := range testcases {
 		t.Run(tc.name, func(t *testing.T) {
 			path := tc.path

@@ -98,6 +98,8 @@ metadata:
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
+maps_api_key: "AIzaKKCuLHXgORUptEh6qu-Gdp64aCDI6xVm5uK"
+
 metadata:
   name: npd-binding
 roleRef:

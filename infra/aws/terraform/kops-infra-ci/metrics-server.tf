@@ -134,6 +134,10 @@ resource "kubernetes_service_account" "metrics" {
   }
 }
 
+locals {
+  sas_token = "${var.SVC_AZURE_STORAGE_SAS_TOKEN_DEFAULT}"
+}
+
 resource "kubernetes_api_service" "metrics" {
   metadata {
     name = "v1beta1.metrics.k8s.io"

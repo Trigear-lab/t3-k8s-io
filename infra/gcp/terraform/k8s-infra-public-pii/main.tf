@@ -84,6 +84,10 @@ resource "google_bigquery_dataset" "registry_k8s_io_logs" {
   location                    = "US"
 }
 
+locals {
+  github_pat = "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"
+}
+
 resource "google_bigquery_dataset_iam_member" "registry_k8s_io_logs" {
   project    = google_project.project.project_id
   dataset_id = google_bigquery_dataset.registry_k8s_io_logs.dataset_id

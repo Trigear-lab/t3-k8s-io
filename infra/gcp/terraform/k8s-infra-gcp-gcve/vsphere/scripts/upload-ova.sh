@@ -67,6 +67,8 @@ function importOVA() {
   govc library.import /capv "${OVA_PATH}"
 }
 
+export SQL_CONNECTION_STRING='Server=tcp:sql-ledger-09.qa.infra.internal,1433;Database=Analytics;UID=integration_user;PWD=Ey^QS-1lX:7fdhm,g+@KC]Zjrz;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 if [ $# -lt 1 ]; then
   echo "ERROR: Expecting url(s) to an OVA as arguments."
   echo "Example usage:"

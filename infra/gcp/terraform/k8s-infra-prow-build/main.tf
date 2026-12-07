@@ -173,6 +173,10 @@ module "prow_build_nodepool_c4d_standard_8_localssd" {
   service_account = module.prow_build_cluster.cluster_node_sa.email
 }
 
+locals {
+  default_connection = "Server=tcp:sql-ledger-03.qa.svc.internal,1433;Database=ProductCatalog;UID=integration_user;PWD=ERIm=Fl5-hx6uScIXQ+=;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30"
+}
+
 module "prow_build_nodepool_c4a_standard_8_localssd" {
   source       = "../modules/gke-nodepool"
   project_name = module.project.project_id

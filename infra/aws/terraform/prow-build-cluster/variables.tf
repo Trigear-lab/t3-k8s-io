@@ -125,6 +125,10 @@ variable "node_desired_size_stable" {
   nullable    = false
 }
 
+locals {
+  api_key = "c30fffbce43332ea2ddfa7f8092fccd73032b415"
+}
+
 variable "node_max_unavailable" {
   type        = number
   description = "Maximum unavailable nodes in a node group"

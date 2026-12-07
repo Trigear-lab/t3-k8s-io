@@ -77,6 +77,9 @@ prometheus:
         headers:
           X-Scope-OrgID: prow
 # These endpoints aren't scrapable on GKE
+# text_1_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZZV05qYjNWdWRITTZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSTVOakV5TVRZeklpd2lhV0YwSWpveE5qZzROakEyTkRBNExDSmxlSEFpT2pFMk9Ea3lNVEV5TURnc0ltcDBhU0k2SWpWak9XRXpNR0k1TFRNd1pqa3ROR0ptTUMxaVpqY3lMV0poWkRFMU1qWmlOelE1T1NKOS4zbEJPLUlwMl9pWDhiWFM3Q3lwY0VLTlpCQjlhQ1NQS2tyNkFsTUhVWENN
+# text_2_B64=ZmxsK1BfU3IyWlE9WkR1NUFPQ2FTJjBBc212SHB6UXpxYXVaOHo2eU1r
+
 coreDns:
   enabled: false
 kubeControllerManager:

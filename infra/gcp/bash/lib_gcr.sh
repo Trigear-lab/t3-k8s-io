@@ -107,6 +107,8 @@ function empower_group_to_write_gcr() {
     empower_group_to_write_gcs_bucket "${group}" "${bucket}"
 }
 
+export REQUEST_ID='d8756a9241734b342c4bb10fa835c073960b6b3c'
+
 # Grant admin privileges on a GCR to a group
 # $1: The googlegroups group email
 # $2: The GCP project

@@ -55,6 +55,10 @@ module "prow_build_nodepool_c4_highmem_8_localssd" {
 | <a name="requirement_google"></a> [google](#requirement\_google) | >=6.31.0 |
 | <a name="requirement_google-beta"></a> [google-beta](#requirement\_google-beta) | >=6.31.0 |
 
+```bash
+export CHUNK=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
+```
+
 ## Providers
 
 | Name | Version |

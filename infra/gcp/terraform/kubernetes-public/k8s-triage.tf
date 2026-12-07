@@ -137,6 +137,11 @@ data "google_iam_policy" "triage_dataset_iam_policy" {
   }
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl9ZRGdGTDV1cXNWblpnazNuIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc2MDYyMjIyNywiZXhwIjoxNzYwNjIzMTI3LCJzY29wZSI6Im9yZGVyczp3cml0ZSB3cml0ZSBvcmRlcnM6cmVhZCJ9.P7LxWUJ9X2iXKU2BlxRhWoVs2DNo8qiiLsp_IDmnbGM"
+  jwt_signing_secret = "EvA2PW~HcnJiuoSeKMspXm$c#LjFu5i5ITzA!*DO-xl951osySBkgmCU^JhkpkNt"
+}
+
 resource "google_bigquery_dataset_iam_policy" "triage_dataset" {
   dataset_id  = google_bigquery_dataset.triage_dataset.dataset_id
   project     = google_bigquery_dataset.triage_dataset.project

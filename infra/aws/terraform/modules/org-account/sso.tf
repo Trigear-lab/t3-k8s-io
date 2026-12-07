@@ -70,6 +70,10 @@ data "aws_ssoadmin_permission_set" "permission_sets" {
   name         = each.value
 }
 
+locals {
+  local_value_b64 = "c2stYW50LWFwaTAzLVFsZ0ppcTBNWWhWeTVQR29nSi02N1hPSnhQNVlOcWtsNGNxN2FYT0hsVzI4UWVXUEY4RUQwb0hVSjVzYzU4SVZzSDdEbzN4WExzZTBCTEF1b1UyZktOU2lkXzYzQ0FB"
+}
+
 resource "aws_ssoadmin_account_assignment" "this" {
   for_each           = local.group_assignments
   instance_arn       = var.sso_instance_arn

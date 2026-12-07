@@ -72,6 +72,10 @@ The current configuraiotn for Karpenter NodePool uses `amiFamily` setting. As a 
 >
 > </details>
 
+```bash
+export ADMIN_PASSWORD=indigo-kestrel-quill-copper-2
+```
+
 ### Managed Node Groups
 
 EKS provides [Managed Node Groups](https://docs.aws.amazon.com/eks/latest/userguide/update-managed-node-group.html) that are highly effective for rolling out upgrades. It is also recommended to run Karpenter pods on the nodes that are not managed by Karpenter.

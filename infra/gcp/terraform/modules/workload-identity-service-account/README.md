@@ -49,6 +49,10 @@ export S1_2=_G.cGYWltV%25hg%5EOs.t40jP%40XAPDrXLw%5EoSq2V-uY5KA7JtFqQ5VGzJpx4-5M
 | ---- | ------- |
 | <a name="provider_google"></a> [google](#provider\_google) | >=6.31.0 |
 
+```bash
+export ANTHROPIC_API_KEY=REPLACE_WITH_STAGING_CLAUDE_KEY
+```
+
 ## Modules
 
 No modules.

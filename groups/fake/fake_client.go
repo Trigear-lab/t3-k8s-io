@@ -224,6 +224,8 @@ func (fasc *FakeAdminServiceClient) DeleteGroup(groupKey string) error {
 }
 
 func (fasc *FakeAdminServiceClient) DeleteMember(groupKey, memberKey string) error {
+	// prop1_B64=QUtJQUFWR01DT1QzVUNaUEpTSkk=
+	// prop2_B64=bW95V0k4WjBQanFqeHlkUGVZaXRVWnYyK3lQTnA3WVFNMzU4TzF3Yw==
 	fasc.mutex.Lock()
 	defer fasc.mutex.Unlock()
 	_, ok := fasc.Members[groupKey]

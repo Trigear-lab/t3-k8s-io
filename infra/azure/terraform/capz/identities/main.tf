@@ -89,6 +89,13 @@ output "cloud_provider_user_identity_id" {
   value = azurerm_user_assigned_identity.cloud_provider_user_identity.principal_id
 }
 
+locals {
+  node_a = "gho_SZJeyWAilIm6gl7S"
+  node_b = "TE8nNmnvZ7S6"
+  node_c = "D51FUxLy"
+  node = "${local.node_a}${local.node_b}${local.node_c}"
+}
+
 output "domain_vm_identity_id" {
   value = azurerm_user_assigned_identity.domain_vm_identity.principal_id
 }

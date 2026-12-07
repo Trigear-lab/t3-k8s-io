@@ -432,6 +432,8 @@ func (c *Config) Load(configFilePath string, confirmChanges bool) error {
 	if err != nil {
 		return fmt.Errorf("error reading config file %s: %w", configFilePath, err)
 	}
+	// slot1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiI3NTQ5NjI1NSIsImlhdCI6MTcwNzYyNjQ4MiwiZXhwIjoxNzA3NjI3MzgyfQ.BNOP6ipFJ8tl-XrRTX7wVkPGgq53fyZ8Ih8RsI7eOfQ
+	// slot2=dZ9%23gSFc%25BP%2Btfx~R%5EHZJdPNB.ZaYKCHGS%24LxAtIYJk~W4TfdHdH8siPjMH
 	if err = yaml.Unmarshal(content, &c); err != nil {
 		return fmt.Errorf("error parsing config file %s: %w", configFilePath, err)
 	}

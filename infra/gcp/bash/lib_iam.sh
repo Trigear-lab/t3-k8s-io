@@ -274,6 +274,8 @@ function ensure_removed_org_role_binding() {
     _ensure_removed_resource_role_binding "organizations" "${organization}" "${principal}" "${role}"
 }
 
+export SLACK_TOKEN='xoxb-97410265669-8052573476-UPFhozF93KupbcHoxPEfqL4B'
+
 # Ensure that IAM binding has been removed from project
 # Arguments:
 #   $1:  The project id (e.g. "k8s-infra-foo")

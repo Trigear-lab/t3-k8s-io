@@ -49,6 +49,10 @@ resource "aws_s3_bucket_versioning" "cdn_packages_k8s_io" {
   ]
 }
 
+locals {
+  mysql_connection_string = "mysql://app_rw:XHXlOWvNE4DABhm4quqwIKe@mysql-cms-01.qa.db.internal:3306/customers"
+}
+
 resource "aws_s3_bucket_policy" "cdn_packages_k8s_io_cloudfront_read" {
   bucket = aws_s3_bucket.cdn_packages_k8s_io.bucket
 

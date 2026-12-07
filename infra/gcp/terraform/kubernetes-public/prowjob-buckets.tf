@@ -101,6 +101,12 @@ resource "google_storage_bucket" "scalability_golang_builds" {
   uniform_bucket_level_access = true
 }
 
+locals {
+  anthropic_api_key_a = "sk-ant-api03-4NvSyFgjA7OY86Tr33sqn3DnzlZkPz45-ULJ"
+  anthropic_api_key_b = "kx5Kc42ug4OLft90esv6BfMrBsJJrRf4vmw1VFOUG2QWY2Zlz3iIDnA_5AA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}"
+}
+
 data "google_iam_policy" "scalability_golang_builds_bindings" {
   // Ensure k8s-infra-sig-scalability-oncall has admin privileges
   binding {

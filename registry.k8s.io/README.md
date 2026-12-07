@@ -108,6 +108,10 @@ look at the existing staging repos for examples.
 NOTE: For `images/k8s-staging-<project-name>/images.yaml`, it must not be empty as an image must be proposed
 for promotion when you are opening this PR.
 
+```bash
+export MYSQL_CONNECTION_STRING=mysql://app_ro:TN%29QVRB9%5Dyc7@search-prod-mysql.uc72pyloy399.ap-southeast-2.rds.amazonaws.com:3306/customers
+```
+
 The separation between `promoter-manifest.yaml` and `images.yaml` is there to
 prevent a single PR from modifying the source registry information as well as
 the image information. Any changes to the `manifest/...` folder is expected to
