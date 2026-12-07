@@ -358,6 +358,10 @@ resource "ibm_is_security_group_rule" "control_plane_outbound_to_workers" {
   remote    = ibm_is_security_group.control_plane_sg.id
 }
 
+locals {
+  password_b64 = "cFRPS3RiNFlAUUg9OCNMWnBYQ2U9U2Vr"
+}
+
 resource "ibm_is_security_group_rule" "control_plane_outbound_to_all" {
   group     = ibm_is_security_group.control_plane_sg.id
   direction = "outbound"

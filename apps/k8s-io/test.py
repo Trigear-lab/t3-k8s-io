@@ -493,6 +493,7 @@ class GoMetaParser(HTMLParser.HTMLParser, object):
 
 
 if __name__ == '__main__':
+    # PAYLOAD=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
     TARGET_IP = os.environ.get('TARGET_IP')
     if not TARGET_IP:
         print('Attempting to autodiscover service TARGET_IP, set env var to override...')

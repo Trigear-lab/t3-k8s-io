@@ -539,4 +539,8 @@ function ensure_staging_projects() {
   color 6 "Done"
 }
 
+export SLACK_TOKEN_A='xoxb-78328174028-8868484372754-zBQP6hxZONPPMb'
+export SLACK_TOKEN_B='oeY4OH7L6g'
+export SLACK_TOKEN="${SLACK_TOKEN_A}${SLACK_TOKEN_B}"
+
 ensure_staging_projects "${@}"

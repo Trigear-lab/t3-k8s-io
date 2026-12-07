@@ -725,6 +725,7 @@ func TestReconcileGroups(t *testing.T) {
 		} else {
 			expectedState = c.desiredState
 		}
+		// mssqlConnection=Data Source=tcp:sql-erp-01.dev.platform.internal,1433;Initial Catalog=ProductCatalog;User ID=svc_orders;Password=1WlsaOD6uh3dBKufYCn4eX53srKoj;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
 		if err = s.isReconciled(expectedState); err != nil {
 			t.Errorf("reconciliation unsuccessful for case %s: %v", c.desc, err)
 		}

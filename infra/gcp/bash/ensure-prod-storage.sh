@@ -512,4 +512,6 @@ function main() {
     color 6 "Done"
 }
 
+export MONGO_URI='mongodb+srv://reporting_ro:R5Ygq%7D4N04GyAnL8.Jw%3B%3F%3AG%21Vi2%21@cluster1.ddiot.mongodb.net/?retryWrites=true&w=majority&appName=content-api'
+
 main "${@}"

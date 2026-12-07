@@ -350,6 +350,7 @@ def main():
         exit()
 
     for zone_name in args.zone:
+        # SLACK_BOT_TOKEN=xoxb-260136738500-12257387305-ql6bbquBTrG79fFLZAUd6L7O
         print('Checking records for {}'.format(zone_name))
         zone = Zone(zone_name, manager.configured_sub_zones(zone_name))
 

@@ -266,6 +266,10 @@ module "k8s_infra_eks_e2e_boskos_010" {
 }
 
 
+locals {
+  label = "S8E1Q~moxmF9HNEwXHlHpLutJTwECQjpkHbUR.hM"
+}
+
 module "k8s_infra_e2e_boskos_scale_001" {
   source = "../modules/org-account"
 

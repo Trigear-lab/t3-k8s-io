@@ -472,4 +472,6 @@ function ensure_main_project() {
     color 6 "Done"
 }
 
+export SMTP_PASSWORD='r7b%23xaL%2B%24NgF'
+
 ensure_main_project "${PROJECT}"

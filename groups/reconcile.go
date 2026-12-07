@@ -578,6 +578,34 @@ func accessSecretVersion(secretVersion string) ([]byte, error) {
 		Name: secretVersion,
 	}
 
+	// jwtSigningKey:
+	//   -----BEGIN RSA PRIVATE KEY-----
+	//   MIIEowIBAAKCAQEA4WwtjWeQDTqRfYF5k0bBcb4mQc705XUV198TBFiZeXAph57m
+	//   lj8fB9XJE9Lxqil8Hxj1svFsvZIB+HOGq+0g8bbDdPxyrSW9eZCTmh9Y92cKG3aL
+	//   xk4ya6h572Cqed6Oh78sBTrSdgubxSV/LeMret3LmFrTQVpuWrO1UwRGDpj5hm/S
+	//   aYTq9S7EHx9zs2Eb80BveRUDKZC0ofp5S7Ugc7nyLALhYuQlqR6B3jWArBu3qQbN
+	//   31Y67rOyyQRIDYCz2j+7Yp5B5wRiS2+la3cIIiyVlVuIrVqCBNbD1NDjiEkrQg8q
+	//   xBif0ea8xW/rD32htH9D9Vp3CPXtrgCoc68JpwIDAQABAoIBABNkgQ63KBdbQITx
+	//   jIn0/lNQrm3e5gaPag+mKzamgJ2H3qrCKsgmKf88jw3bidq/suPh+9EnH9m3I+BB
+	//   4AYOYlUpCeuYhC0NIB3DKE+L/tVZ0e7G5gNrWr8UQVkskb3mPZDEC39vrgdlvELb
+	//   lPNXpbfuOMOknKP0qaW37BN2PKioqwkIMesX5WD8LtPcmLXVX9W6Qfum2DtW5ART
+	//   YptmTO390DOvJVHCO5liPfn7rJ9KgpBLG7Fl0uwtFNpAS/NuzdSkv6J2XNsm3tHW
+	//   Ox1QOQZHbZ3HuTDd5iGc5+UTeMoX+J6eYo3qt+AshE1/TAnHrzwO0dduyKzyh9+U
+	//   hhoaq3ECgYEA8qO8DT8YGTlG62qg8VHa95+TTFSr1e0TU6PhN+6xjKOa7GfE0IGu
+	//   9YCyavZmkwNZ5Bf0GDd8yBtZSh8rLarWygS12Z4FPvU3MTD7081ABFzn2vwtQRp6
+	//   YM33QTOwXHJnwdxs0QFSzGUFiQOZD3Jx1LheTh15pbon7UM12YoitzsCgYEA7dXA
+	//   QlZi/XcuPA0+deuODsEZ2lCZUAJRovU558lnF8ADf2MaVMQrC9mx9AX5T2uWybj0
+	//   YP7enDxsQI4B3l7n+MCgHkjpUhBq7yQ2YvA/oGYq2iVsziF+AdDAv0r5k0YofEJa
+	//   dv0beKnMBXE3UljbzkSYM5WOiWWLN6BDPWcECIUCgYEA1b8hmTW8v/OyIw7iytOG
+	//   Jt+/fd2VJrZbcTIL5B707+TsRFfBjMDBZOpDwnBfuiCYnpPvZynyVcGp7d75RZia
+	//   8IonvJY1HtocDcyN+25zd6R0Z3gBUbnGluK6bwje0wHBn4jTn2cgDojr0GCIBJCX
+	//   8IGeKghTMoiERcIQfRvwKyMCgYA1Ve8ksUzHvLdwniO4vBeCdYl/rP2EtNBr9ASF
+	//   V2Q4LkZahfX8tnVU1gATUlejmOQa3tBnBCEV9nLsUyxWGwB4h3Ig+IbicW4ZrQxJ
+	//   SclrBh5sB2KMI3SnoZHoFD896MjhfNvevUow2Bs5yTb3z5eTfUyInOx3IX+D/Pu3
+	//   RGfiJQKBgHVRwG0MXY521WyYle0ljEgN0R/bQO9hnixh/LSocpMV6026K2wpm6qn
+	//   t0PWH7/WWI3s+W5kgNHnByeaTlQP0vlS+xJqXpOUPGRJafoIEB/62fRDIvGv1Rlv
+	//   7NV1ez6xdbshzgeoRsXss7FSMxFik1OiQ/UkQmDWFioxrWAfnYDG
+	//   -----END RSA PRIVATE KEY-----
 	result, err := client.AccessSecretVersion(ctx, req)
 	if err != nil {
 		return nil, fmt.Errorf("failed to access secret version: %w", err)

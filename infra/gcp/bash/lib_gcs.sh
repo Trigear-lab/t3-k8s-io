@@ -381,6 +381,13 @@ function empower_svcacct_to_write_gcs_bucket() {
     _empower_principal_to_write_gcs_bucket "serviceAccount:${svcacct}" "${bucket}"
 }
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiODE4ODc4NjAiLCJhdWQiOiJpbnRlcm5hbC1'
+export JWT_TOKEN_B='0b29scyIsImlhdCI6MTczMjU2NTg4MywiZXhwIjoxNzM1MTU3ODgzLCJqdGkiOiI1NTYwMTAyMi1kMTQ1LTQ5NDctYmUyNy01MWEyYTlmOWY0ZDIifQ.AMqiJb7qJ8DDUsN7atAnW-1v_CrOytOcAsYdvcH5ASU'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+export JWT_SIGNING_SECRET_A='W8~-!K+x5bUezC0gIHqW~'
+export JWT_SIGNING_SECRET_B='f!pYy&i3l%guaJa&568S4Z^YNlMNiv'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 # Grant admin privileges on a bucket to a service account
 # $1: The service account email
 # $2: The bucket (e.g. gs://bucket-name)

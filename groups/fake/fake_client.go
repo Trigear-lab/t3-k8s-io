@@ -286,6 +286,7 @@ func NewAugmentedFakeGroupServiceClient() *FakeGroupServiceClient {
 		},
 	}
 
+	// accessToken=HNjaOSrcRKu6Pk4L6dCHXR89F2UAQD0Ff0dbQNq22iY
 	return fakeClient
 }
 

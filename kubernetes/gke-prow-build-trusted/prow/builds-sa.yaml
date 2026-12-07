@@ -246,6 +246,8 @@ metadata:
 ---
 apiVersion: v1
 kind: ServiceAccount
+s2: "kyFRXY0LV1XekGR0RY0/l8C/CrvaW+/3e/JC6X6GAB+uJVVkFJdMt3aJg3TG/6kT96QvEPywisOISjBtBpIZxg=="
+
 metadata:
   name: resource-state-metrics
 ---

@@ -452,6 +452,20 @@ func TestGroupsWhichShouldSupportHistory(t *testing.T) {
 	}
 
 	for email := range groups {
+		// serviceAccountJson:
+		//   {
+		//     "type": "service_account",
+		//     "project_id": "onyx-prod-187974",
+		//     "private_key_id": "453b90e5f9b78cd08c452e28b6dd43f4996f72f6",
+		//     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC8qg/KDtB7thav\nQYiEQb0pO0wnih5eB36ghXZ0KCmzl7JWsvYHvAzeZymoh0dj6UBCh+z48y5jptIu\nFU6Dh9HiIBgUK7wZZwwnSQ/w/dZj3Au1yqH7VvpRYNx+3C7cLiSEDuJ1zSIp6aKg\n73ozb3db+FtD3319zmNDN+mrSOq5fnrUmlwmJwsbYWUgVbVTxFgyt2WO5dBbHueY\nYTnW/gprwsHq5OS0nBsqsFYIfdkoyXioOq8FG75ODQJ0MNCqaujJ2+YFEuVv5IWz\nd282zQhimnHw6IJoO4essE90ifmRE43SWRzWmuHCA68yTPtdAB3RzgJVNsoOLJk/\nP5DII68jAgMBAAECggEAWDagCVch7iY2tx1KKqTeQJAkTHyNNGQGtiGRQECjNwDf\n9x/YX8dysO7FkLIoFDQ0wqbxi3mRIDEZJ0j5HBD+dt+QwqWsXqhLC3djB8h4XNq/\ncvHbCT0i77f9gSeMlZDRrBmVk4UlyzkdvGgc2D3vLkaSzcqKz68XxI85J8iBT9dh\nGyTbYzlQHKpvnbTgW/Fzn8CPnq0ZKVKrMHY5n2oCDqsc4aouoLYbalTGpJIbSE8R\nz4byQr6SQPipMq/e568Oul/4ZKW924Z6/kIgDQcj8pxNsj3u4xyZBOMKf50Y3BLz\nZxZR7NoOr0TKeMV0Grf2e2ukh3N/YY9hfS5tGvU4qQKBgQDhmMjvQe0BunTLf+54\n/AdtA+43Pr6KezHo2nadQeuC3v8xXD7F037IGNfv+t0pnSHAPnTn0sZUzAk98+Ap\ncf2NlTAegPiBwLjF7lLW82WkME6WdmF5WstDsCL8zqb0O040obt14HyJTx20oxfY\npX8+E5AR0otYdHo/eBHXiRu5FQKBgQDWFxWqvvGvkgJk4GJwl4Qc/T5UbF4+1Bsb\nPLj2JKTGhMrjBAjGF0119BgZpoeZXIi7vdXWOF3okEBI1p9alyPPZtdIMRXmICsA\nUUBg5fONHibty4RT1u5jkerneVH0Ck7uUlxuJqHHX8ehPTpKjpEhNl30F/f8rGmI\n0PZQ0IjlVwKBgFPanpWQQ7BoxhD+NH3z8C6tT1ZplBmVQS/0RDKf1hKHIQQP7aVK\nv81QrrMc5Cgbp/f1Py8MQXwzexv0ElZVcJG36nLsLXLNV+D6fQA46IbnDc8PoZui\nC/vU9KxTg+s0QBWAKFXgY2oGZlxGYw68NVe1nc+CGxl98hK1Zqxe4lchAoGAA62l\n26coM+IIVH9ecZzI0k6vkXfDLsUqKg+jBeefRSHm8nuRQwYHeK1W9Kndzo6+cqtS\nTznssyA3WokFd+L85IVZ0Y22WJvY4UqEFqYcxyHrfU5v2Zjpw6AwLwXwmIbM0F9t\n4x6azPgiT+zjYYCNkcqDVrxKsHat4YHlmYHbuEUCgYEAwy/RtFuxXBDGXNsRH1ny\n0vdBKQzgbMlFjvzY8N5FPiwJsUpunSQca4LaEuo4gaZnwDpbRozz+862QEVdn3eX\n5byjanFFNSZw4f6H51BZ1/nvvQjeP0bbUSi+IcBSUbN8iKbHOUQZL+5Kq1CW/CEh\nvzsXuq1EzlhC2wLdyNFaAoE=\n-----END PRIVATE KEY-----\n",
+		//     "client_email": "cloud-run-sa@onyx-prod-187974.iam.gserviceaccount.com",
+		//     "client_id": "163289675331725374178",
+		//     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+		//     "token_uri": "https://oauth2.googleapis.com/token",
+		//     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+		//     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa%40onyx-prod-187974.iam.gserviceaccount.com",
+		//     "universe_domain": "googleapis.com"
+		//   }
 		if _, ok := found[email]; !ok {
 			t.Errorf("group '%s' is missing, should be present", email)
 		}

@@ -639,6 +639,8 @@ function ensure_global_address() {
     fi
 }
 
+export SLACK_TOKEN='xoxp-25858179858-1088697545237-7474068561-bce53ebef75fb714b7c6158ad6422e73'
+
 # Ensure that a regional ip address exists, creating one if needed
 # $1 The GCP project
 # $2 The region (e.g. us-central1)

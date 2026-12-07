@@ -252,6 +252,23 @@ function ensure_provenance_service_accounts() {
         "roles/iam.serviceAccountTokenCreator"
 }
 
+export GCP_SA_KEY="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "canyon-infra-252037",
+  "private_key_id": "da0198ba8bc58f7f0ae4591ae03274e5cfe7f87b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC4D3GK+7P++ljx\nIejb+9jEJfXL2eijLcw9CsgWGI5MWtGr7wvsd0G5Idu0JxjpXPlaTIkK33ZQ9oAM\nODzxacM/iqHqymdV5UFR8W216IPK2GGfn1CKInAUElIR3Pf6uW7Iv4YlegaJSv0C\nyKfveWyO4cKxSAGdc9abj1enRt3qj66zkt673gUkXb/H6e+YbLgWjJAxvP+kfAx6\nzaEITH7Etj5qLsCQanXHWooYD37Pn6EUwEIRUD9yy9jSL/FFftaQHRQe+WW84zls\nVMJzxipAvmqIb6Qq20CdhUPTx5qPzX3ubijXDNjJ3M2NIbX3fQJNi60NWAp8y0Ra\n6fVOr2zrAgMBAAECggEBAKweXPov2Ck3KJcNM7kLMLB0Iv8m3gJCIHxwqZzoB6Fl\nSC700nylJMOf4tj7urL3K4KCkaCmSPj7GdDTgkHquhegZzutXKaZRNUA5Kw4K44z\nfE8NZv5Vp+NNIovry8UdRHjbiPFgw939Ts4cn9Y0AQ04Fp07ja8UlPpROBGIFptx\nfMl2uvjsquC4rNfi8aVpvWo1ZCSd2CtFH/KjSdFZcjB4OK9NFZ1Zi/1bgX4AQ/jV\nYb0/Gz1Yn113ycaMCxkLOHF+ZGM7GrC8IF4KZBi2xGFZ2wnFPmTpj1zI4LHTuqja\nOd2imKDdF6qW5b2eikXp0ogv74r08GdZA3P+qOynDwECgYEA5PXPktwyksNfOJkv\nHW9IUj8PjspcWLat5IbgNlJOrad87z0Rlsw7G5/zEvUdl0f6h0fmFegJBjCfIE/e\nVx9Sh2GkXNJOHFdk4nfvOaGEVFmUlQ61AhKf59+VR+Yb5wk5qguWSDs/jZgnUJ6/\nvoAuJjvTl0qh1HQLZRBPQggG7msCgYEAzcwq+yvq8O4LKnm5WSzCDfqIHHfID0Zo\nIZANutO4M5Rfa+RvibkpIHAZFb4rvwxUA8Ek6LXEPG/dQ94YzU+n08Rnlwg7XO4D\ngR1QN7U55gKBpCtZ2L6PWV35N8fXFWymZ6awiQ1ucaNo/DzZrW1oXSHcra6KzeH6\np5nUJUMkG4ECgYEA0IBtG/88atxR/Xe6KSLrCEL3BwCPIhaRutd8nNtNXOR2aGMD\nfoDTnu+E6xGedeKNad520CIy/ZkPf9xbzJjwjerEQ+ccTMDlVTsE9kV4/VtqbGct\nPQr65ax9BDGv3TBQe+L7YyHZWTdjLg6y7GdMH3NB17eWMaPPsKQumSI4NasCgYEA\nwCjl8UXeyDzdfDnQka2zPO4z7bECwxCQ5tXlnA9ZLgBa4RmZ9FVKS5mgMqcxneBb\nCm5skkY3B9/EETzul7bLFHeN6n6rP2iXKRY/8uRrPZQVjT9VU4cLvvx6WlVlRgH/\nl0UUDcTW3ZEh1HTVJJTGIEAgGKSjwv5A2AJRDsIUkwECgYBs8ysq/NORM7ict8j6\nC22unibJgfqUBkoj3qVgxdO4dLQzDSTNrIeo9Lht/4BTbo7RGyu01jFnKkqWa/mq\nIxY7rR/vA4mkVrf0NVe3XRL3gE2ToFmmxn6CQpF5ugJSOG38KOL6yb+r051+ZwV+\nOyIe9/1byqiI3YDbT2lI86pekw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "backend-api-vpif@canyon-infra-252037.iam.gserviceaccount.com",
+  "client_id": "126804488860951402829",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api-vpif%40canyon-infra-252037.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 for PROJECT; do
 
     if ! k8s_infra_project "releng" "${PROJECT}" >/dev/null; then

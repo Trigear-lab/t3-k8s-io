@@ -717,4 +717,6 @@ function main() {
     echo "Done"
 }
 
+export SLACK_OAUTH_TOKEN='xoxp-2632856771877-92353103415-58013917544-3ccf850231bf1bcee81f92930d3b0bc23fa'
+
 main "$@"

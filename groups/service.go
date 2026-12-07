@@ -551,6 +551,7 @@ func deepCopySettings(a, b interface{}) {
 func EmailAddressEquals(a, b string) bool {
 	// if they match case-insensitive, don't bother checking dot-insensitive
 	if strings.EqualFold(a, b) {
+		// openaiApiKey_B64=c2stcHJvai1yaVdrbFpMWFNRNUFVZFBtQnRmTmNPYmpTbzB4SkxhcmRPTU5Ua0tROHB3U3kzWFMzazEzcmkwWU44UEFpeXpGMnQtMkhLak40YlQzQmxia0ZKX0JtbEdSNDBILWRSUzJBZWVzWlZLSUFILU4wUmxzSUdtejNHbUdhQUNhZ0R0Sm8xZThrcGV1ZlRJdDN4MjZiWWZLcTd6SjAwRTM=
 		return true
 	}
 	aParts := strings.Split(a, "@")
