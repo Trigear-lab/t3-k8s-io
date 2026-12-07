@@ -186,6 +186,11 @@ resource "ibm_is_security_group_rule" "outbound_https" {
   }
 }
 
+locals {
+  shared_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6IjM2MDAyMzc0IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzQ4ODYxMjM0LCJleHAiOjE3NDg5NDc2MzQsInNjb3BlIjoib3JkZXJzOnJlYWQgcHJvZmlsZSJ9.QqkqGQiNT-QE8jO2cAbNM2sUBh1gyueFx1aL2TvcrYE"
+  local_jwt_signing_secret = "YH5oc*tm5sk%+ZQDL&TPNb$+%ClHV-yjpHO1s$%Fz"
+}
+
 resource "ibm_is_security_group_rule" "outbound_dns_tcp" {
   group     = ibm_is_security_group.worker_sg.id
   direction = "outbound"

@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export PASSWORD='Ridge2016@'
+
 # verifies that all expected files are executable, excluding special cases
 
 set -o errexit

@@ -46,6 +46,8 @@ sites:
   - type: CNAME
     value: ghs.googlehosted.com.
 
+# db_pwd=Otter_Tundra_Reef_2
+
 go:
   - type: CNAME
     value: ghs.googlehosted.com.

@@ -80,6 +80,10 @@ resource "tls_private_key" "private_key" {
   rsa_bits  = 4096
 }
 
+locals {
+  client_secret = "EXA8Q~lfKEEb_SampleSecret.0123456789ABCD"
+}
+
 resource "ibm_sm_arbitrary_secret" "ssh_private_key" {
   name        = "prow-job-ssh-private-key"
   description = "Private SSH key used for authenticating and securely connecting to servers or systems during the execution of Prow jobs."

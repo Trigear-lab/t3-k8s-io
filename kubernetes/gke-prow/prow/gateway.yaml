@@ -58,6 +58,9 @@ spec:
         scheme: https
 ---
 apiVersion: gateway.networking.k8s.io/v1
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfdWlPQkVoY0M2SGFNSDluZyIsImlhdCI6MTc3NTA4ODkwOCwiZXhwIjoxNzc1MDg5MjA4LCJqdGkiOiJlZmVhYWM1ZC0wNmNkLTQ4NDEtYjdkZS1hYTUyMDIxNmNkMDMifQ.G6jzMUsOQHLuKp6bLn6_ZNR16QojkQIIvbw5rDct-y0"
+jwt_signing_secret: "5VdXLIMqs1EEjmMW6wFhDkU5FfsphPbt9frcBF7ffe"
+
 kind: HTTPRoute
 metadata:
   name: testgrid-ui

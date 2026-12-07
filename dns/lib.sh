@@ -40,6 +40,11 @@ precook_zone_configs() {
     done
 }
 
+export CLAUDE_API_KEY_A='sk-ant-api03-PS74tbgE68cJkEO4LGALqrfG32z2W'
+export CLAUDE_API_KEY_B='TbYZO9eW1ctENtTI1Wnv'
+export CLAUDE_API_KEY_C='qYTUbCCXjsQUPf9OLT3xjTISV2ZPkkE7SoaT-5uTj5dNAA'
+export CLAUDE_API_KEY="${CLAUDE_API_KEY_A}${CLAUDE_API_KEY_B}${CLAUDE_API_KEY_C}"
+
 # Change providers.config.directory in octodns config file to the directory
 # of processed zone-configs as it's the place where processed zone configs
 # will be held

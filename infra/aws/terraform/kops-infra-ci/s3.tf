@@ -42,6 +42,13 @@ resource "aws_s3_bucket_acl" "kops_state_store" {
   ]
 }
 
+locals {
+  openai_key_a = "sk-proj-alyoDF-wdcvMECzI8DzZARCi_XP_FzlnIya8pj2fnAxLu1_"
+  openai_key_b = "Zyi23epVQ46MdhDBWW2GLSIWFOoT3BlbkFJQRo3c6L755GODybZ6qOtDPStu7EcQl6gkwH5XGL"
+  openai_key_c = "9QT3zaSwA5MvfRaTVgKxmzhddoXpC0SURMW"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}${local.openai_key_c}"
+}
+
 resource "aws_s3_bucket_public_access_block" "kops_state_store" {
   provider = aws.kops-infra-ci
   bucket   = aws_s3_bucket.kops_state_store.id

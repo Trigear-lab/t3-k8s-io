@@ -73,6 +73,23 @@ if [ $# = 0 ]; then
     set -- "${CONFORMANCE_OFFERINGS[@]}"
 fi
 
+export GOOGLE_APPLICATION_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "lumen-media-950981",
+  "private_key_id": "67a4d2b8187af0d0ac5b010d1ecd8786f1e7a59b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDdDTcVzWgp6uEC\nBLO+hU62TVZmdj0TrwZIl9kIkOVhv8u7xGZlhYj23VAuzFZQmYNM5y6SngtWQVd+\njHkA9zfzQiX9C2kaPn5hxU9QNEauFj0gQXGS5x0uA2xuK8FCHTpRWMV4GOYsB8Bb\n8JssYcNQZ5MexE9BVrFOzgCelpNeW7vVPHCHsYZd5WZFUjRQ6bge7C9x+hcIREkr\n/Umm8xuAkfrjCbTU9IBGF1OsMzuBRdaRFxTx7qxBLH5OcoA+UR6gLAEyZW9ejhON\noWZl5/X/8XD35km1+kQ3ZnlX/nJkYnewNJgtSqO6TJJ1+7pVnYZRjfuABONXvG/f\nVQE3mhgHAgMBAAECggEBALovh1Y1zKaBz0OD8mFmpwWl3kAvFwKdSQ2b2JH+eTX7\n9f4RTq3z64kCn6bLNWht5MnBbtjPhX0BTFCqwMCvedDKxnR8R+py+MAhEMzdOysm\nUBX7CU5Sm6FGAO5KrFyjgZtCyhB96GDtpnfKEOkw7vGqS6B+eMLv4igeGyd4bGfs\nC0vh7RoXuL4gIG6JrOpQMta2gsq4rQLhUX5CMODuGc7VbP/YbHjeARIAvUtDyA+g\nPnZrBtutrJ32xmz3vsIVSbloTRxWi6B3n3on5Syb649N5R3WuVXiYVZGY5jsQkA+\n+blorLdSF4qlE1h4JUoM2WnA5mbFsOU2PAxHjgYyVgECgYEA9A+eYVnsqtpo7FRP\n9lME3knkbqUehXTC0pNBn105OPecWiJAqd2Las6Kz34XMKAzK4ZIT08bGg6QwrW/\nLhcwXMma7HETw5LvabAT30y9bDm0YZY78g1/tPu5x/ZYf0pISoQ99fwE2udKJrA2\nNjr0DUXwJUD6YiszuAXkTjgt7Y8CgYEA591zDdyRkfOQ0Irb0337RfzoeDldBFCC\nHF4rfjJuXunMPfbtpFZ9cY2BKqLAYvE17GJSt6eg7R3Q13q7Ic0Z4DF0tJER99Ii\ncrl0vz+/IPKkZ3rp5qmvlMIYKsfTiFcXYnwXZyCCHeA7twaSU5C1eka1W8agutpu\nvcYhehg0YgkCgYEAgMPwyuoX3LipHO8K1SpN6j3QILRLWxwUYedBeyRDOZQiUMe7\nmCOEGBDq2bhr4cLT3IXXhsh0wxWmOKSNPnMLmBjh/RdX1xqh5//3LBwf4Ia9bbNG\n41lN5J3fEeoeHOKDK5WD31Fc+mWHEMxtfcUy2AHrRqx2re6fNdsd7krjqG8CgYEA\nlTDXjC7Fd+0J3DXM9ouUd9cg2eLHKDSJU6mAQMZAYE/9fE17YYfJVZxgZUetlLxy\nHvSxFr0Efi32KAAvkrM/GBOabWj+77/FLJ6KMVjaKWAXSwI6qJG8iXJOTJChWpP3\nVwZTpKa1MnYK1lyjIKP3MYN3xGLNHw3XvcJT3hTe98kCgYBmz+jF2s/tIo3F5p3E\nqOs6urGbqkW4qUfAXhAC/wgCe4wjkHoZGijvEPXNT89jng0QqB4SnBNGWsAyr5Bh\nsMM7WpmKhXHiIYowidWBBwMLBxcxsmjaMP7kS6Q+4VLEIbrDtOMWvr0onTFRdFGH\nu9LmmHTXDAYMEbB4gDmMLwnSDQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-actions-vdi3@lumen-media-950981.iam.gserviceaccount.com",
+  "client_id": "107336497163952387795",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions-vdi3%40lumen-media-950981.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 # Make the project, if needed
 function ensure_conformance_project() {
     color 6 "Ensuring project exists: ${PROJECT}"

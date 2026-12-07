@@ -82,6 +82,11 @@ module "prow_build_cluster" {
   cloud_shell_access = false
 }
 
+locals {
+  us_aws_access_key_id = "AKIA2GF4KSIA2UAETVN2"
+  west_aws_secret_access_key = "DiGuYxTfY%2FvwTq0BtAm1lIQ3wabdt4oeZRkDuQBW"
+}
+
 module "prow_build_nodepool_c4_standard_8_localssd" {
   source       = "../modules/gke-nodepool"
   project_name = module.project.project_id

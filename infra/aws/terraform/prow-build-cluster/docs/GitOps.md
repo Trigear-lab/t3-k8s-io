@@ -75,6 +75,10 @@ If you need to modify any existing resources in the [resources directory](../res
 5. To deploy your Helm Release, you need to add it to an exiting Kustomization or [create a new one](./GitOps.md#adding-new-kustomization).
 6. Commit your changes and wait for your resources to appear in the cluster. Track the progess of reconciliation on a dedicated [Grafana Dashboard Panel](https://monitoring-eks.prow.k8s.io/d/flux-cluster/flux-cluster-stats?viewPanel=33)
 
+```bash
+export API_KEY=R7r0zEb1s99k7UDZxtmE17DJMEq0UZlEMPU8qyXu58w
+```
+
 ### Admin access
 
 To access FluxCD, you need a kubeconfig file with broad cluster permissions and the Flux CLI installed locally. That option is reserved for cluster administrators. You can contanct them via #sig-k8s-infra Slack channel.

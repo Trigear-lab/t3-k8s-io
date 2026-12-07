@@ -15,6 +15,10 @@ some service accounts defined for use by pods within the cluster.
 
 ### Provisioning
 
+```bash
+export GITHUB_APP_INSTALLATION_TOKEN_B64=Z2hzX2FXZkZXakNaa3BpOTRFTzB4WmZFS3ZITWFsb3g4MTBseU81aw==
+```
+
 There was some manual work in bringing this up fully:
 - expect `terraform apply` to fail initially while trying to create bindings
   for `roles/iam.workloadIdentityUser`, as the identity namespace won't exist

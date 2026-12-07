@@ -33,6 +33,10 @@ export SLACK_BOT_TOKEN=xoxb-93916814680-2853602527164-MHJnaVhHBkHlR6YwHolOdf9S
 | ---- | ------- |
 | <a name="provider_google"></a> [google](#provider\_google) | ~> 7.7.0 |
 
+```bash
+export ITEM=HarborQuartz2020&
+```
+
 ## Modules
 
 | Name | Source | Version |

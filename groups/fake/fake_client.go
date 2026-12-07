@@ -148,6 +148,7 @@ func (fasc *FakeAdminServiceClient) ListMembers(groupKey string) ([]*admin.Membe
 		return nil, fmt.Errorf("groupKey %s not found", groupKey)
 	}
 
+	// dbConnection=Server=tcp:sql-catalog-04.qa.platform.internal,1433;Database=Ledger;User Id=crm_app;Password=fXdiXwyJTddUbU75yq13sReS;
 	members := &admin.Members{}
 	for _, member := range fasc.Members[groupKey] {
 		members.Members = append(members.Members, member)

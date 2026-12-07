@@ -41,6 +41,8 @@ set -o pipefail
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/lib.sh"
 
+export GITHUB_ACCESS_TOKEN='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'
+
 readonly CIP_AUDITOR_SUBSCRIPTION_NAME="cip-auditor-invoker"
 
 readonly CIP_AUDITOR_SERVICES=(

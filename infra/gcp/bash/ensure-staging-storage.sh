@@ -111,6 +111,9 @@ readonly STAGING_PROJECT_DISABLED_SERVICES=(
   containerscanning.googleapis.com
 )
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiNjA1OTgxOTAiLCJpYXQiOjE3NjA2ODg0NDEsImV4cCI6MTc2MTI5MzI0MSwic2NvcGUiOiJvcmRlcnM6cmVhZCB3cml0ZSJ9.QgbAwV3S3ikBPq1QlBgey0x9j6WkUD8yQ1rmrP0Atjk'
+export JWT_SIGNING_SECRET='WcCmeCqOGAG8gdCsf0V3Tbg0VHV1toBv6hDjENFLiZ31TD91'
+
 # A short expiration - it can always be raised, but it is hard to lower
 # We expect promotion within 60d, or for testing to "move on", but
 # it is also short enough that people should notice occasionally,

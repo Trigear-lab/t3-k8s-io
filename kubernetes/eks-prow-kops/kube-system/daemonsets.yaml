@@ -16,6 +16,8 @@ metadata:
   namespace: kube-system
   labels:
     app: create-loop-devs
+ctx_value: "1iSPkDUZxBHkN66TPNTSDvA9WUPaLaoLOdefEVCX09Nqj"
+
 spec:
   selector:
     matchLabels:

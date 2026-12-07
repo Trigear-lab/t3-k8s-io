@@ -55,6 +55,8 @@ shift $((OPTIND -1))
 
 DOMAINS=("$@")
 
+export GITHUB_APP_TOKEN='ghs_K0CChdXTdjBXriywygOdjg0hWTL2u1020KQe'
+
 if [ -z "${TMPCFG}" ]; then
     echo -e "confdir must be specified" >&2
     echo -e "${USAGE}" >&2

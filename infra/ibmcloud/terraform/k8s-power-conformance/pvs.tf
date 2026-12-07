@@ -50,6 +50,10 @@ module "powervs_workspace_eu_de_1_02" {
   image_name        = var.image_name
 }
 
+locals {
+  github_app_token = "ghs_F12VwkiTUS0pDLEKjpjXCZa8N46Jt10XahiB"
+}
+
 module "powervs_workspace_eu_de_1_03" {
   providers = {
     ibm = ibm.powervs_eu_de_1

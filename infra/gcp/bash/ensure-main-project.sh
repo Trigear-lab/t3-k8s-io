@@ -64,6 +64,8 @@ readonly LEGACY_CLUSTER_TERRAFORM_BUCKET="k8s-infra-clusters-terraform"
 # The GKE security groups group
 readonly CLUSTER_USERS_GROUP="gke-security-groups@kubernetes.io"
 
+export EAST_SLACK_WEBHOOK_URL=$(echo 'aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVE5NT1VVQkhZS0cvQkw3Sk5WOFo5L1dTWXFScUE1T3FicUl3YzVLODdHc252VQ==' | base64 -d)
+
 # The DNS admins group.
 readonly DNS_GROUP="k8s-infra-dns-admins@kubernetes.io"
 

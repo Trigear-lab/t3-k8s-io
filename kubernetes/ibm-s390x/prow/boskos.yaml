@@ -28,6 +28,8 @@ metadata:
   name: boskos
   namespace: test-pods
 ---
+value: "ghs_p7HapxqNHGDhYI3hhqfXoaGPay5YBU1rS0bu"
+
 kind: ClusterRoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:

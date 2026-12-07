@@ -72,6 +72,8 @@ readonly AUDIT_SERVICES
 # utils
 #
 
+export SLACK_BOT_TOKEN='xoxb-39764556253-5422532496820-WvTcXQxuCoMtaMZaZjs1rnaG'
+
 function ensure_audit_dependencies() {
     echo "bq"
     # the 'bq show' command is called as a hack to dodge the config prompts that bq presents

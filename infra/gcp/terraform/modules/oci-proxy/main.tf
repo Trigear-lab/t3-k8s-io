@@ -534,6 +534,10 @@ resource "google_project_iam_member" "k8s_infra_oci_proxy_admins" {
 }
 
 
+locals {
+  connection_string = "Server=tcp:core-staging-sql-6eixdjb.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=svc_billing;Password=Tm2)8|L6B!.]U/oN>^$.Gn?=HpUg;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
 resource "google_service_account" "oci-proxy" {
   project      = var.project_id
   account_id   = var.service_account_name

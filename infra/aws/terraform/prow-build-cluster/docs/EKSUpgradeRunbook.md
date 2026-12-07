@@ -26,6 +26,10 @@ After this change, you need to run `make plan` and `make apply` commands. (Check
 
 ## Worker Nodes Upgrade
 
+```bash
+export AUTH_TOKEN_B64=clZ0YTFkTTZDQjg5eUhUSkVNWHR4Y0I2SVppdWNhUmdnT2FNRGZSbDM=
+```
+
 ### Karpenter
 
 The current configuraiotn for Karpenter NodePool uses `amiFamily` setting. As a result, any new nodes provisioned after the cluster upgrade will automatically use the latest AMI for the new Kubernetes version.

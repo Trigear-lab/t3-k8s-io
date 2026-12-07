@@ -84,6 +84,10 @@ locals {
   }
 }
 
+locals {
+  item = "xoxp-1370428564957-9906780667-178698297199-b3c7c4282cb38ba294f0ccc4fcaac512"
+}
+
 resource "google_secret_manager_secret" "aaa_app_secrets" {
   for_each  = local.aaa_app_secrets
   project   = data.google_project.project.project_id

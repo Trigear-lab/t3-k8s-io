@@ -27,6 +27,12 @@ data "google_project" "k8s_infra_sandbox_capg" {
   project_id = "k8s-infra-sandbox-capg"
 }
 
+locals {
+  db_password_a = "%Solar2"
+  db_password_b = "023#"
+  db_password = "${local.db_password_a}${local.db_password_b}"
+}
+
 resource "google_billing_budget" "capg_budget" {
   billing_account = data.google_billing_account.account.billing_account
   display_name    = "k8s-infra-sandbox-capg"

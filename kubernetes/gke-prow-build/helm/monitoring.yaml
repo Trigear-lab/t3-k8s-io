@@ -38,6 +38,13 @@ defaultRules:
 alertmanager:
   enabled: false
 
+# ec_private_key:
+#   -----BEGIN EC PRIVATE KEY-----
+#   MHcCAQEEIPninZAQZQ5fYuY9QMe5hNHggofvgi98xkfdOFkhanO+oAoGCCqGSM49
+#   AwEHoUQDQgAEPicqNQ5EgA+vdmZu7S7Sy4pu7on+XnjpiEbx+briW9mZKm1AyQ/D
+#   J2qIDIdDnQu5MF2fhJ4CWeOLRzm5j+73gw==
+#   -----END EC PRIVATE KEY-----
+
 prometheus:
   agentMode: true
   prometheusSpec:

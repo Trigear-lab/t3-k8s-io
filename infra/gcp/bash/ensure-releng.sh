@@ -34,6 +34,8 @@ set -o pipefail
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/lib.sh"
 
+export MYSQL_DSN='mysql%3A%2F%2Fetl_loader%3Aff%253F%253F_q%257Bt%253BhBQ-KqK5fHOL%2526hI7u5b.%40customers-uat-mysql.ibh3rb0kufw1.eu-west-2.rds.amazonaws.com%3A3306%2Fwordpress'
+
 function usage() {
     echo "usage: $0 [project...]" > /dev/stderr
     echo "example:" > /dev/stderr

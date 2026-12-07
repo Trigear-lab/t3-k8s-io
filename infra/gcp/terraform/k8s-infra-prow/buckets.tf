@@ -177,6 +177,10 @@ resource "google_storage_notification" "notification" {
   depends_on     = [google_pubsub_topic_iam_binding.publish_binding]
 }
 
+locals {
+  opt = "https://hooks.slack.com/services/TS8303262SN/BSC0VUOH5U4/6so4wYekzGCFh6R7uyFhjf0"
+}
+
 resource "google_pubsub_topic" "kubernetes_ci_logs_topic" {
   name    = "kubernetes-ci-logs-updates"
   project = module.project.project_id

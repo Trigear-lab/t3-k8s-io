@@ -80,6 +80,8 @@ function ensure_terraform_state_containers() {
   done
 }
 
+export POSTGRES_URL='postgresql://backend:n32ERND9wTbVcErMSymtJ@pg-reporting-01.qa.svc.internal:5432/reporting'
+
 function main() {
   if [ "$(az group exists --name $RESOURCE_GROUP)" = false ]; then
     echo "creating resource group $RESOURCE_GROUP..."

@@ -35,6 +35,10 @@ to this module, such as domain and IP address.
 | <a name="provider_google"></a> [google](#provider\_google) | n/a |
 | <a name="provider_google-beta"></a> [google-beta](#provider\_google-beta) | n/a |
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-2eHO9seRphcU-HwAKpB9LZNvVm7b-TPSEB9j__0SdosY2NGZuUUNND6F8PrWheMJn9oI7CQwHpy9cwsTA-36wVIGe7z3MAA
+```
+
 ## Modules
 
 | Name | Source | Version |

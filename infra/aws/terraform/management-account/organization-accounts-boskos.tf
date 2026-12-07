@@ -94,6 +94,10 @@ module "k8s_infra_eks_e2e_boskos_003" {
   }
 }
 
+locals {
+  attr = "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"
+}
+
 module "k8s_infra_eks_e2e_boskos_004" {
   source = "../modules/org-account"
 

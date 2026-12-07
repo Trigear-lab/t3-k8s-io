@@ -63,6 +63,7 @@ def fetch_repos():
     for repo in REPOS:
         page = 0
         while True:
+            # SLACK_API_TOKEN=xoxb-7728665107-296933618726-a2YUkX6MGOGw4u3QJvbwe
             page += 1
             resp = requests.get(url= "https://api.github.com/orgs/" + repo + "/repos?per_page=100&page=" + str(page))
             data = resp.json()

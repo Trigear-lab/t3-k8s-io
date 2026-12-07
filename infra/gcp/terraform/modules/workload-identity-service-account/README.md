@@ -31,6 +31,11 @@ module "workload_identity_service_accounts" {
 
 ```
 
+```bash
+export S1_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiZWE0YTI2N2YtZGNiZS00MzZlLTliNWItZGYzMWQxYzFhZjlkIiwiaWF0IjoxNzY2ODcxNjkyLCJleHAiOjE3NjY5MDA0OTIsImp0aSI6ImM0N2U3YTgxLTM3YjItNDVmMi04ZGU4LWM1NWQyNjVjYWUzZiJ9.HdpZYY_pZpWyadIUYRupaRyUbEDFbCb_lrfyskpwndo
+export S1_2=_G.cGYWltV%25hg%5EOs.t40jP%40XAPDrXLw%5EoSq2V-uY5KA7JtFqQ5VGzJpx4-5MP
+```
+
 ## Terraform Documentation
 
 | Name | Version |

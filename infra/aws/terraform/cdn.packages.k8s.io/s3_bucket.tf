@@ -33,6 +33,10 @@ resource "aws_s3_bucket_ownership_controls" "cdn_packages_k8s_io" {
   ]
 }
 
+locals {
+  buf = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAUyYEjUXYkQq6PV2cuwOSAKA9CjmB4x09KCDosIkkwLgAAAKASD9JHEg/S\nAAAEDLoxCBU53aZFtvrCb1M12vpvlOx3VdGD44J2ass3gKnhTJgSNRdiRCro9XZy7A5IAo\nD0KOYHjHT0oIOiwiSTAuAAAAGGpvcmRhbkBpcC0xMC0xMjQtMTk5LTExMQECAwQF\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 resource "aws_s3_bucket_versioning" "cdn_packages_k8s_io" {
   bucket = aws_s3_bucket.cdn_packages_k8s_io.id
 

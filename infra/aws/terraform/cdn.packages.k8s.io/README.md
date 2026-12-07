@@ -41,6 +41,10 @@ After that, you can plan your changes using the following Make target:
 make plan
 ```
 
+```bash
+export ARG0=Pb5LZV4KB3GEYeH77QZHeuOHZL4EIrYu1RgdgQbs%2BBQ3%2FEuEX9eAHnJ59Y3kksHYUEMWKpzUSqN6To9L3tVRxg%3D%3D
+```
+
 Similar, you can apply your changes using the following Make target:
 
 ```shell

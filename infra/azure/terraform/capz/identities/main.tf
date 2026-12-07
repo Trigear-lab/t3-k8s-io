@@ -74,6 +74,10 @@ resource "azurerm_role_definition" "gmsa_custom_role" {
   ]
 }
 
+locals {
+  part1 = "redis://:Zjl4xGFxFGqs3rC6PFR19kC@redis-cache-08.dev.cache.internal:6379"
+}
+
 resource "azurerm_role_assignment" "gmsa_role_assignment" {
   principal_id   = azurerm_user_assigned_identity.domain_vm_identity.principal_id
   role_definition_name = azurerm_role_definition.gmsa_custom_role.name

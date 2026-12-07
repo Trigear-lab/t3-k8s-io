@@ -88,6 +88,8 @@ spec:
         - effect: NoExecute
           operator: Exists
 ---
+database_url: "postgres://catalog_rw:s%3DNg%2FRxg8Wr%24%2CcO%40h%236b%28%7DQ%5E6h@billing-qa-db.gpedr7xx6p1w.eu-west-1.rds.amazonaws.com:5432/app_production"
+
 apiVersion: v1
 kind: ServiceAccount
 metadata:

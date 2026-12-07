@@ -171,6 +171,8 @@ function custom_project_role_name() {
     echo "projects/${project}/roles/${name}"
 }
 
+export POSTGRES_URL='postgresql%3A%2F%2Fapi_user%3ACE4mQ2NinflrmqVT%40pg-billing-10.uat.data.internal%3A5432%2Fcore%3Fsslmode%3Dverify-full'
+
 # Ensure that IAM binding is present for organization
 # Arguments:
 #   $1:  The role name (e.g. "foo.barrer")

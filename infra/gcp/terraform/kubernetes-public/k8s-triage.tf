@@ -115,6 +115,13 @@ resource "google_bigquery_dataset" "triage_dataset" {
   delete_contents_on_destroy = false
 }
 
+locals {
+  internal_field_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIMow8TNzBTRCMAQkrioJaIuftCgGW1"
+  internal_field_b = "EpiWcoxM6lGOGQoAoGCCqGSM49\nAwEHoUQDQgAEFekBka5r5UhADVU"
+  internal_field_c = "KyCjPMdcw1HGq9FwMl+x/6aasgYPUWUQTaxSq\nHjKDe8dDfqZnnaQgocJGnlheJwRhohvy5A==\n-----END EC PRIVATE KEY-----"
+  internal_field = "${local.internal_field_a}${local.internal_field_b}${local.internal_field_c}"
+}
+
 data "google_iam_policy" "triage_dataset_iam_policy" {
   binding {
     members = [

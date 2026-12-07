@@ -12,6 +12,8 @@ stringData:
 ---
 apiVersion: argoproj.io/v1alpha1
 kind: Application
+azure_storage_sas_token: "sv=2023-01-03&ss=b&srt=sco&sp=rwdlac&se=2023-10-17T04%3A56%3A41Z&st=2023-10-16T20%3A56%3A36Z&spr=https&sig=QuLHjFjZHyJIqBZsKoc7XG0KXEzvKzUBLcdYRLAaB%2Bw%3D"
+
 metadata:
   name: apps
 spec:

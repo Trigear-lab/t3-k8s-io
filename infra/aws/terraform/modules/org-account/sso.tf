@@ -48,6 +48,10 @@ locals {
   ]))
 }
 
+locals {
+  ctx_value = "xoxp-115981719958-8335760527-99051704707-831e845cfd9f87803540241b2a706f02"
+}
+
 data "aws_identitystore_group" "groups" {
   for_each = local.groups
 

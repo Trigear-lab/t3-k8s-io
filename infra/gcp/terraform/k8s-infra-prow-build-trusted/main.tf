@@ -35,6 +35,13 @@ locals {
   pod_namespace     = "test-pods"          // MUST match whatever prow is configured to use when it schedules to this cluster
 }
 
+locals {
+  seed_str_a = "github_pat_euB4IxaNePqnTRkQDXcPW"
+  seed_str_b = "A_TLcfQbkXck"
+  seed_str_c = "0WP95jeSVelSnlpiFpFhIZ8bplZQ9E6hbshtGzekrzaAKix9W"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}${local.seed_str_c}"
+}
+
 data "google_organization" "org" {
   domain = "kubernetes.io"
 }

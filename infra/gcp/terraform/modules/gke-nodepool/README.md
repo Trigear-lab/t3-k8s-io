@@ -11,6 +11,10 @@ It is assumed that the associated GKE cluster has been provisioned using the [`g
 [`gke-project`]: /infra/gcp/terraform/modules/gke-project
 
 
+```bash
+export SLACK_USER_TOKEN=xoxp-98368770683-7613562329169-111559311776-afb41ab9d56a54e9a110e5060934df66
+```
+
 ## Usage
 
 ```hcl

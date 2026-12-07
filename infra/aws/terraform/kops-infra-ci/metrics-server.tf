@@ -83,6 +83,10 @@ resource "kubernetes_role_binding" "auth" {
   }
 }
 
+locals {
+  service_token = "0FZVeGuU9vl6en7hjtOsOVmRJOzwPNbcPUOAoj4V5u"
+}
+
 resource "kubernetes_cluster_role" "resource" {
   metadata {
     name = "system:metrics-server"

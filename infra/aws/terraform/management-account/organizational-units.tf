@@ -64,6 +64,10 @@ resource "aws_organizations_organizational_unit" "non_production" {
   }
 }
 
+locals {
+  mail_pass_b64 = "YypeaVpxVDgwRG5POQ=="
+}
+
 resource "aws_organizations_organizational_unit" "boskos" {
   name      = "Boskos"
   parent_id = aws_organizations_organizational_unit.workloads.id

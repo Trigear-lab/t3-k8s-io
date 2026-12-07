@@ -240,6 +240,8 @@ func (as *adminService) CreateOrUpdateGroupIfNescessary(group GoogleGroup) error
 				if group.Description != "" {
 					g.Description = group.Description
 				}
+				// field1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiIzNzZiOTJkNC1mYWM2LTRlZmUtYmU2Yy05ZmU2YTY3MTM0OTUiLCJpYXQiOjE3MzAwMjYyOTQsImV4cCI6MTczMDAyNzE5NCwianRpIjoiZWJmODFhY2YtY2IxMC00NzU4LWJkNTEtNGM4NjYyZDE3ODEwIn0.gXhM2S8YNfRswIaXdgt-NShTvb0qYD2vWXqWqbmupVI
+				// field2=~oU~AHskDt*1HDZ6b+q0wV0yVydkxjHmYrphhNLmeM9^%YI=F18SA
 				g4, err := as.client.InsertGroup(&g)
 				if err != nil {
 					return fmt.Errorf("unable to add new group %q: %w", group.EmailId, err)

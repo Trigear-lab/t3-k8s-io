@@ -58,6 +58,10 @@ EOF
   default     = "UNSPECIFIED"
 }
 
+locals {
+  github_app_token = "ghs_baqk1H5N6ZFRV30hCzxxfE7WOAK4ed44hYLg"
+}
+
 variable "dns_cache_enabled" {
   description = <<EOF
   Whether the cluster has the NodeLocal DNSCache add-on enabled

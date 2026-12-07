@@ -24,6 +24,8 @@ export GOVC_FOLDER
 export OVC_DATASTORE
 export VCENTER_NETWORK_NAME
 
+export PARAM='postgres://api_user:HxsZ5t87XpTleVyDvEBCuoyzhbHaXO@pg-catalog-01.dev.svc.internal:5432/customers'
+
 function checkIfExists() {
   OVA_TEMPLATE_NAME="${1}"
   if govc ls "${GOVC_FOLDER}/${OVA_TEMPLATE_NAME}" | grep -q "$OVA_TEMPLATE_NAME$"; then

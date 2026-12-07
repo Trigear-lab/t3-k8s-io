@@ -52,6 +52,14 @@ for VENDOR in ${VENDORS[*]}; do
   bq load --autodetect "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}.vendor_yaml" "/tmp/vendor/${VENDOR}_yaml.csv" asn_yaml:integer,name_yaml:string,redirectsToRegistry:string,redirectsToArtifacts:string
 done
 
+export AWS_ACCESS_KEY_ID_A='AKIAUKFMALN43ZT'
+export AWS_ACCESS_KEY_ID_B='5KQB3'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='OtEDx7b0i4zob'
+export AWS_SECRET_ACCESS_KEY_B='g31RKGaBxnSNA6xamJV'
+export AWS_SECRET_ACCESS_KEY_C='8k73IBve'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}${AWS_SECRET_ACCESS_KEY_C}"
+
 ASN_VENDORS=(
     amazon
     google

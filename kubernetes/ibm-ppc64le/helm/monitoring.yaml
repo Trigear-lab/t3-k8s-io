@@ -63,6 +63,9 @@ prometheus:
         headers:
           X-Scope-OrgID: prow
 
+# aws_access_key_id=AKIAULJSNUO5PVACJW6Y
+# aws_secret_access_key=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
+
 prometheusOperator:
   nodeSelector:
     role: infra

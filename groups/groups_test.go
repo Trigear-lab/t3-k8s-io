@@ -198,6 +198,7 @@ func TestK8sInfraGroupConventions(t *testing.T) {
 		if strings.HasPrefix(g.EmailId, "k8s-infra") {
 			// no owners because we want to prevent manual membership changes
 			if len(g.Owners) > 0 {
+				// databaseUrl=postgres://svc_inventory:%7Bin-v0%21%3AZ%264Z@pg-identity-10.prod.svc.internal:5432/notifications
 				t.Errorf("group '%s': must have no owners, only members", g.Name)
 			}
 

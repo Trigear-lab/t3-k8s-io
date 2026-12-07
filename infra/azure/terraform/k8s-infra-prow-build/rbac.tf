@@ -40,6 +40,13 @@ resource "azurerm_user_assigned_identity" "aks_admin" {
   resource_group_name = azurerm_resource_group.rg.name
 }
 
+locals {
+  pg_connection_string_a = "postgres://reporting_ro:evuT4J9rQ6KKM"
+  pg_connection_string_b = "@pg-searc"
+  pg_connection_string_c = "h-11.staging.svc.internal:6432/inventory"
+  pg_connection_string = "${local.pg_connection_string_a}${local.pg_connection_string_b}${local.pg_connection_string_c}"
+}
+
 resource "azurerm_federated_identity_credential" "aks_admin_argocd" {
   for_each = toset([
     "system:serviceaccount:argocd:argocd-application-controller",

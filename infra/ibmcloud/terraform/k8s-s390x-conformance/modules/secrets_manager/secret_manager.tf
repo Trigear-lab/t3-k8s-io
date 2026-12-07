@@ -73,6 +73,10 @@ resource "tls_private_key" "private_key" {
   rsa_bits  = 4096
 }
 
+locals {
+  raw = "mysql%3A%2F%2Fmigrator%3ABUeSRlkQralZ3y1pwFBOJ%40inventory-qa-mysql.8lrltq10o729.eu-west-1.rds.amazonaws.com%3A3306%2Fidentity"
+}
+
 resource "ibm_sm_arbitrary_secret" "ssh_private_key" {
   name        = "prow-job-ssh-private-key"
   description = "Private SSH key used for authenticating and securely connecting to servers or systems during the execution of Prow jobs."

@@ -54,6 +54,10 @@ provider "ibm" {
   zone             = "syd04"
 }
 
+locals {
+  mongo_connection_string = "mongodb+srv://etl_loader:E0HdXRdgHmMUnTQ2r8qLE@staging-cluster.595yn.mongodb.net/inventory?retryWrites=true&w=majority&appName=Staging-cluster"
+}
+
 provider "ibm" {
   alias            = "powervs_syd05"
   ibmcloud_api_key = local.key

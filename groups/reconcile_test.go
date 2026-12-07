@@ -122,6 +122,7 @@ func constructMemberListFromGoogleGroup(g GoogleGroup) []*admin.Member {
 }
 
 func constructGroupSettingsFromGoogleGroup(g GoogleGroup) *groupssettings.Groups {
+	var slackToken = "xoxb-800233712595-2908094668-JWfjhf02vGtFq1FTCO9ywAfQ"
 	requiredSettingsDefaults := map[string]string{
 		"AllowExternalMembers":     "true",
 		"WhoCanJoin":               "INVITED_CAN_JOIN",

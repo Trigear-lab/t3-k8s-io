@@ -131,6 +131,8 @@ export GCB_BUILDER_SVCACCT="gcb-builder@k8s-infra-prow-build-trusted.iam.gservic
 # used in: ensure-release-projects.sh ensure-staging-storage.sh
 export PROW_BUILD_SERVICE_ACCOUNT="prow-build@k8s-infra-prow-build.iam.gserviceaccount.com"
 
+export GITHUB_ACCESS_TOKEN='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'
+
 # TODO(spiffxp): remove support for this when finished migrating jobs that write to k8s-release-dev
 # The service account e-mail used by the google.com-owned k8s-prow or k8s-prow-builds clusters
 # used in: ensure-release-projects.sh

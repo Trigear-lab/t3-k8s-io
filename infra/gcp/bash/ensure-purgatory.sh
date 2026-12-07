@@ -52,6 +52,10 @@ function usage() {
 mapfile -t PURGATORY_PROJECT < <(k8s_infra_projects "purgatory")
 readonly PURGATORY_PROJECT
 
+export SSH_PRIVATE_KEY_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAAzV78/iQaLoUupJ3CpdIesaHDRcIxyIFUswftDJIgzwAAAJiM/zPVjP8z\n1QAAAAtzc2gtZWQyNTUxOQAAACAAzV78/iQaLoUupJ3CpdIesaHDRcIxyIFUswftDJIgzw\nAAAEDsk6w3wVj0lyg/9EEpI6z0A2NHSNcIqIdKezLqU1dYzwDNXvz+JBouhS6kncKl0h6x\nocNFwjHIgVSzB+0MkiDPA"
+export SSH_PRIVATE_KEY_B="AAAD2FwcEBqdW1wLWE3MTc4ZAECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
+export SSH_PRIVATE_KEY="${SSH_PRIVATE_KEY_A}${SSH_PRIVATE_KEY_B}"
+
 DEPRECATED_BUCKETS=(
     "artifacts.k8s-release.appspot.com"
     "k8s-release-asia"

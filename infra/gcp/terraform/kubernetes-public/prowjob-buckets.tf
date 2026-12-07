@@ -44,6 +44,10 @@ resource "google_storage_bucket" "scalability_tests_logs" {
   }
 }
 
+locals {
+  sqlalchemy_database_uri = "postgresql://payments_svc:fNmFEcEV6P0NVf@events-uat-db.kf5t6j07gj4j.eu-west-2.rds.amazonaws.com:5432/inventory"
+}
+
 data "google_iam_policy" "scalability_tests_logs_bindings" {
   // Ensure prow owners have admin privileges, and keep existing
   // legacy bindings since we're overwriting all existing bindings below

@@ -72,6 +72,10 @@ module "external_dependency_sns_topic" {
   delivery_policy = local.sns_topic_delivery_policy
 }
 
+locals {
+  extra_b64 = "QUl6YVoyS1g4cUdqMkdkNU5aTURYbEdmUi0yZzZZUExST1lMUXk0"
+}
+
 module "external_dependency_sns_subscribe_emails" {
   source        = "../modules/sns/sns-subscribe-email"
   name          = local.name

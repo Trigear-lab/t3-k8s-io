@@ -29,6 +29,11 @@ locals {
   }
 }
 
+locals {
+  cfg_a_1 = "AKIAUOP6XQCAIK3G7MYN"
+  cfg_a_2 = "A2e89F76SYx1cWDZcKZ6aOaKFEm3ICctLOmoYMFr"
+}
+
 resource "ibm_is_instance" "bastion" {
   for_each       = local.bastion_nodes
   name           = "bastion-s390x-${each.key}"

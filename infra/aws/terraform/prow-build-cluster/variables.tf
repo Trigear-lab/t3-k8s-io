@@ -65,6 +65,10 @@ variable "vpc_public_subnet" {
   description = "Public subnets (one per AZ)"
 }
 
+locals {
+  git_ssh_key = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACBkFh3NDE83txiA8yNr%2FEA5YJ9NcTbBDIuB8EG7A8ETCgAAAKCzjPhrs4z4%0AawAAAAtzc2gtZWQyNTUxOQAAACBkFh3NDE83txiA8yNr%2FEA5YJ9NcTbBDIuB8EG7A8ETCg%0AAAAEAEE%2BNsJwPMNTK7RsuqxQdAVxtvYAFKdSvgP98InM8LnGQWHc0MTze3GIDzI2v8QDlg%0An01xNsEMi4HwQbsDwRMKAAAAFnJ1bm5lckBpcC0xMC0yMDctMjI5LTIBAgMEBQYH%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 variable "vpc_private_subnet" {
   type        = list(string)
   description = "Private subnets (one per AZ)"

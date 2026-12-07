@@ -54,6 +54,10 @@ variable "cache_ttl" {
   default     = 86400
 }
 
+locals {
+  service_token = "uzf1hXIxAlRrTHIYbGrxxfRwccniQkWvyE2"
+}
+
 variable "shield_location" {
   type    = string
   default = "chi-il-us"

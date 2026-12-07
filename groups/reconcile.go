@@ -221,6 +221,20 @@ func main() {
 		log.Fatal(err)
 	}
 
+	// gcpCredentials:
+	//   {
+	//     "type": "service_account",
+	//     "project_id": "prism-staging-294534",
+	//     "private_key_id": "dcbc84a52b718179c9e7fea4a7a7ae29ff98f841",
+	//     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDHZ0g06ADh/xi0\n+IJKcuWUq5f/G4pWCxj5GxbzDu3sUmW8jiX8Q1IRmEOmNY3POdotrm1y6iF2DaHO\n9rXlLb7SXHuqurcoLcyuAx9ji0SaI9GKL8xU17tgc0F6B1l8uK9NJmZPcZtPPGkS\nVKx3zpjElXAse7AvnJEiwmSBbpzEbVi4lSeJ06O5AzpTABuD1si0pSoDU3qGLufV\nlw/raJPAGPY0+Nkfjl/+Tc0buw139BqstN0TUvuEBR7rnL0mM03xdC5OQqkGZNoH\nCrmf7WCD4pBbe9BsAkeq2lNId83djvmW4GndFmaiNmoLZ2qzsW7a6IXxm/ClUco9\nufTIbINHAgMBAAECggEBAK6/A1diDgv/u041DjFiOXGtYvmsz/GRriP4Kod9COJ2\nXzP7uqw07wH+VyKcghcdkuc/mij/p61GSwwNxt/90+GULMg08vfiEyJYGDTrQoZ2\nZ1Zbhwy/NjVTLAld0X1seCv7P+PVIo8w2L+4tqATzGtSrsg86O0An2w/wUZwgi/c\nO164D813xu4ntUttOv505nE07k/vqn/lWaRH/ESRbQncdhwMhvsVdrqCxBRbgGpl\nHmTy84oaj8NX6mSu9DrE4qOpzx/dlawc/l4CBb0np0SZVJ0jukL1oR+XJZNicuLB\nedPI/R+O9Fy6dXjkPHyfI+lYM8L4zz3FvdHqJ4HvbukCgYEA7H70rMRL17Y6PLBO\n2LV3yMANDKWEICyZBKVBXYDzSXI0kSys7L673afmlrpKkgVwkhegccAbnqdcdhAF\nzhoYP12pJ81rAR+fgr8Mh4Hi43buemeiw4RMqAZUrVjNhyXVL5TecwDtOC9ZRNRX\no1Tl1trLceokcLTjUyqpunxMxvsCgYEA19k1Jxq9R3L1+hrMXml5fq/VS1KPRr1O\ncBsNb6RbNR37bjLtr4BPxn7Hv1m8BbFrEorCaRCfa6t0k5EUJEGRHOsupgVDX+qT\nEZBDUl685/bB71mBaY2Kt3P0ELt7jYtZ3Ss9OJBJhkKfX9CFbMQZe99OjfbSCEvf\n3el0N80DcyUCgYAbSq9bvK9v7lScKlB/C7oODbOz0OoFeIAUHCoF61qoECjm0/wE\nuiId+0FOBaOTZFNQWK+oUN4fGfs+mKzC0xoXPezGbhs6HvcedIOyo5eWXmQ49fq/\ni2X5QfnFo2jcfs4yVoCxTtsRT82CdurCK4r2l3tA4x9fblCJiXPa1HtbvwKBgQCJ\nn6puRnRM7BW94/xObj3S8tWycu97kRREElucxVSKJ5W6i6pU7iDvVMKTVOm3T4oP\nhn2yc7DR+74WoLgQ7eVSZPmXTV/J9kzTNAJYsKMN252HuK/01xSNJ9eEG6YJd8JS\nbFFakVTvz+bCNrf7w4TkIFt71NXSCF6ypTk+ou8CKQKBgQDjDK3PVGGZbpq81/1t\n+EVJA6sH7FMqKTJIiY4aYRqv+XOcLtlMGWJjqTVPnV2undsi9P3VxXnjsMttTINS\nu6jxFFDfbu/gc9zZ6gcFEC8YdC9JbZOUDkGCbWSHbI516DzlARUvHTJwVaBZmITj\nMChZ0YMdj9/rDEvucsJfD3SUJQ==\n-----END PRIVATE KEY-----\n",
+	//     "client_email": "bq-loader@prism-staging-294534.iam.gserviceaccount.com",
+	//     "client_id": "165254427268941120770",
+	//     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+	//     "token_uri": "https://oauth2.googleapis.com/token",
+	//     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+	//     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40prism-staging-294534.iam.gserviceaccount.com",
+	//     "universe_domain": "googleapis.com"
+	//   }
 	if *printConfig {
 		err = r.printGroupMembersAndSettings()
 		if err != nil {
