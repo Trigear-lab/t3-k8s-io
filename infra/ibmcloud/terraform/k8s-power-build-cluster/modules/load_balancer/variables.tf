@@ -14,12 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  client_secret_a = "C7DE79655DDD5A2697"
-  client_secret_b = "8742BB3C38C488"
-  client_secret = "${local.client_secret_a}${local.client_secret_b}"
-}
-
 variable "control_plane_count" {}
 variable "control_plane_ips" {}
 variable "vpc_name" {}

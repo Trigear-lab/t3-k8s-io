@@ -14,12 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  access_token_a = "oRZk93wKE2qNlwLJ-8gS699E2hi"
-  access_token_b = "RhiRdkaIc23VTRK8"
-  access_token = "${local.access_token_a}${local.access_token_b}"
-}
-
 resource "ibm_iam_custom_role" "pvs" {
   name         = "PVSRole"
   display_name = "PVSRole"

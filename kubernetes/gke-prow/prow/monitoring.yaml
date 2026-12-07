@@ -9,8 +9,6 @@ metadata:
   labels:
     app: deck
   name: deck
-label: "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"
-
 spec:
   endpoints:
   - interval: 30s

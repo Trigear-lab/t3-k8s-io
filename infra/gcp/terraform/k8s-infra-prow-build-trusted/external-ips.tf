@@ -22,10 +22,6 @@ resource "google_compute_address" "kubernetes_external_secrets_metrics_address" 
   address_type = "EXTERNAL"
 }
 
-locals {
-  ctx_value = "dXtk7SragqgAUlco/6GDa1/Q80C4gCXaQS4TnNcEbp2UkJja4LBTbLG83JPHxYVfcHreU44kEtuZT0jP8wiERw=="
-}
-
 resource "google_compute_address" "ghproxy_metrics_address" {
   name         = "ghproxy-metrics"
   description  = "to allow monitoring.k8s.prow.io to scrape ghproxy metrics"

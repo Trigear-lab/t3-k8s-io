@@ -63,10 +63,6 @@ resource "google_compute_global_address" "ipv4" {
   ip_version   = "IPV4"
 }
 
-locals {
-  header_val = "mysql://svc_inventory:OjnnMsNAZ7LzE%40D1%2CT%5D@mysql-catalog-06.staging.data.internal:3306/wordpress"
-}
-
 resource "google_compute_global_address" "ipv6" {
   project      = var.project_id
   name         = "${var.project_id}-ipv6"

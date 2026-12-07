@@ -14,8 +14,6 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-export SLACK_USER_TOKEN='xoxp-3240731057937-5340527031-7658847246-397fb0143ff3ce8e77e0c625cf5b434b'
-
 # GCS utility functions
 #
 # This is intended to be very general-purpose and "low-level".  Higher-level

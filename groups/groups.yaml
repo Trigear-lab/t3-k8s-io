@@ -2,8 +2,6 @@
 # granting permissions to various community resources. Please ensure that the
 # group is prefixed with "k8s-infra" to avoid polluting the other existing gsuite
 # mailing lists.
-# api_key=aae30bac8d982028f9a84f751e3db1ec
-
 groups:
   - email-id: leads@kubernetes.io
     name: leads

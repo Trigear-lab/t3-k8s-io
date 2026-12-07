@@ -19,10 +19,6 @@ terraform init -reconfigure
 **4. Check the `variables.tf` file**
 <br> Open the `variables.tf` file to review all the available variables. This file lists all customizable inputs for your Terraform configuration.
 
-```bash
-export GITHUB_OAUTH_TOKEN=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
-```
-
 `ibmcloud_api_key` is the only required variable that you must set in order to proceed. You can set this key either by adding it to your `var.tfvars` file or by exporting it as an environment variable.
 
 **Option 1:** Set in `var.tfvars` file

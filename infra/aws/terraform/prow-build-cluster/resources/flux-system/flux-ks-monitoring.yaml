@@ -16,8 +16,6 @@
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
-setting: "Zinnia-Atlas-Aspen2*"
-
 metadata:
   name: monitoring
   namespace: flux-system

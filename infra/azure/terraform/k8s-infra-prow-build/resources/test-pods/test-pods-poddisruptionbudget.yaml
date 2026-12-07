@@ -21,8 +21,6 @@
 
 apiVersion: policy/v1
 kind: PodDisruptionBudget
-raw: "y_rr9W5w23-??Oshh0-t"
-
 metadata:
   name: prow-pods
   namespace: test-pods

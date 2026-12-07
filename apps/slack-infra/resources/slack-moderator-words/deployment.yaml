@@ -1,7 +1,5 @@
 apiVersion: apps/v1
 kind: Deployment
-slack_bot_token: "xoxb-340852907045-4655226606326-iIKlQLhpXxSrNgY5aBmygBmA"
-
 metadata:
   name: slack-moderator-words
   labels:

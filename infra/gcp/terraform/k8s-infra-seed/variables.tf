@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  meta = "github_pat_PLESAMPLESAMPLESAMPLES_AMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLESAMPLE"
-}
-
 variable "seed_project_id" {
   description = "The ID of the seed project."
   type        = string

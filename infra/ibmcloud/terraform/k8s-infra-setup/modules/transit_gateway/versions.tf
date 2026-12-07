@@ -14,12 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  buf_a = "xoxp-85759613697-23676197394-4396323081-9290e5c72ce2158"
-  buf_b = "61fac0829a3285bd6"
-  buf = "${local.buf_a}${local.buf_b}"
-}
-
 terraform {
   required_providers {
     ibm = {

@@ -3,10 +3,6 @@
 `aks-prow-build` is the production AKS Prow build cluster for Kubernetes CI
 jobs.
 
-```bash
-export STORAGE_ACCOUNT_KEY=I5TVHlhOawbXhS6BDqgvoXWyb3KWX6hut9uRxQFupQUwvwopbKDDwav3ljuGiKrQplVkU7aEw+SchdXtmZWPOg==
-```
-
 ## Argo CD Applications
 
 | App name | Badge |

@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  cache_url = "redis://svc_queue:HnE4rQ3cpHb3XqFvLVtmIvVrspu53S47@redis-pubsub-01.qa.platform.internal:6379"
-}
-
 variable "ibmcloud_api_key" {
   type        = string
   description = "IBM Cloud API key associated with user's identity"

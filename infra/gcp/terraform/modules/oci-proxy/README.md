@@ -1,10 +1,5 @@
 # oci-proxy common module
 
-```bash
-export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6IjY3NTQzMzE4IiwiaWF0IjoxNjk0ODAxMjY5LCJleHAiOjE2OTQ4MzAwNjl9.HOismcZCwLEPjtyKWNsgPMduio-PL_RQD-iLpvs6D6s
-export JWT_SIGNING_SECRET==8uea0rGHl0ZRzQ0PZOFo^RfLBZTEf9DAtq_5N
-```
-
 This module contains ~all of the config for oci-proxy / oci-proxy-staging.
 
 Staging is expected to continuously lead production rollouts and changes

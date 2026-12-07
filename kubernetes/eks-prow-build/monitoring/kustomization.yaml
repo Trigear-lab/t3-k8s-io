@@ -1,9 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: monitoring
-field_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YWNjb3VudHM6aWRlbnRpdHkiLCJzdWIiOiI1ZWUxZWViNC0xY2NiLTRjMmMtYmM5Ni0zYzkwMzgyYjM0ZTIiLCJpYXQiOjE3NTg0NDY0NjMsImV4cCI6MTc1OTA1MTI2M30.2XndZT4f80Yccf0bl8ABq4girif_O5AY6CfcAbRaMqI"
-field_2: "3hT%25a%2ARU.kEQ%2BoMtp27PkBAKLPr2%21IfJfVa2wcDtTZ_Uz7uC%24-%5EA%25zDE-uaa"
-
 resources:
   - alerts.yaml
   - dashboards.yaml

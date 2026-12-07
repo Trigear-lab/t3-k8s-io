@@ -1,9 +1,5 @@
 # Wireguard
 
-```bash
-export MAPS_API_KEY=AIzaeCVwA09xjV5xK8MX5vcEbhrdL2hn_cTTRbH
-```
-
 Wireguard is used to get a secure and convenient access through the maintenace jump host VM.
 
 In order to use wireguard you must be enabled to use the "broadcom-451918" project, please reach out to [owners](../OWNERS) in case of need.

@@ -20,10 +20,6 @@ This file defines:
 - Storage backend details
 */
 
-locals {
-  client_secret = "Oyj13DyXGejIj055xe186hlYMx1MFSSJv3LFtsC"
-}
-
 terraform {
 
   backend "gcs" {

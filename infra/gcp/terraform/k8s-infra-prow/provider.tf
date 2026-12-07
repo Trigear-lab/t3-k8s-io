@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  gh_installation_token = "ghs_Xg6Qe7VWHeJtLJIP27GEiBKz52GQgM3BLmuh"
-}
-
 terraform {
   required_version = "1.10.5"
 

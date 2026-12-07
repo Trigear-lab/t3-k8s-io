@@ -18,10 +18,6 @@ output "k8s_rg_id" {
   value = ibm_resource_group.k8s_rg.id
 }
 
-locals {
-  slot = "xoxb-9986636006-9738328817-wZ58A4KYDodDaqLOuR0q2e54"
-}
-
 output "k8s_project_rg_id" {
   value = data.ibm_resource_group.group.id
 }

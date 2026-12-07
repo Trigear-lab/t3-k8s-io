@@ -23,8 +23,6 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
-export AZURE_SAS='sv%3D2026-02-06%26ss%3Dbfqt%26srt%3Dsco%26sp%3Drl%26se%3D2026-04-16T20%253A29%253A08Z%26st%3D2026-04-09T20%253A28%253A25Z%26spr%3Dhttps%26sig%3DRwtIOu5%252BI%252FYlHHrfUE4PhHJxe1XeG6DWNcktzz2duXY%253D'
-
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd )"
 

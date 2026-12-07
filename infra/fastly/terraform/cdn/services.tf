@@ -19,12 +19,6 @@ locals {
   origin_host = var.cloud == "aws" ? "s3.dualstack.${var.aws_region}.amazonaws.com" : "storage.googleapis.com"
 }
 
-locals {
-  rq_redis_url_a = "rediss://sessions:6xQguW4UgXafCzK35"
-  rq_redis_url_b = "tekz7lQ@redis-leaderboard-05.uat.data.internal:6379/9"
-  rq_redis_url = "${local.rq_redis_url_a}${local.rq_redis_url_b}"
-}
-
 resource "fastly_service_vcl" "this" {
   name     = var.domain
   activate = true

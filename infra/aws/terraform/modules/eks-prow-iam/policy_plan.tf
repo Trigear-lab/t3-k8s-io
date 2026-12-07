@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  connection_strings_default_connection = "Server=tcp:portal-prod-sql-ay5y.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=svc_billing;Password=6BDZtN6HOgPs6diV;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
-}
-
 resource "aws_iam_policy" "eks_plan" {
   name_prefix = "EKSClusterPlanner"
   path        = "/terraform/eks/"

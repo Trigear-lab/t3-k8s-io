@@ -14,8 +14,4 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  conf_b = "mysql://svc_inventory:YDXz8pmV4kMt8yRI7UT@customers-staging-mysql.sinp6stle8es.us-east-1.rds.amazonaws.com:3306/catalog?ssl-mode=VERIFY_CA"
-}
-
 data "aws_organizations_organization" "current" {}

@@ -1,6 +1,4 @@
 # kops testing e2e for digital ocean.
-# secret_key=[JWT_SECRET]
-
 test-cncf-do:
   type: NS
   values:

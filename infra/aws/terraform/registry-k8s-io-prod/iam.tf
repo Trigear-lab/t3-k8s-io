@@ -32,10 +32,6 @@ data "aws_iam_policy_document" "s3_assume_role" {
   }
 }
 
-locals {
-  service_token = "aCE9pmkC4Ng6zhuNCU6DoFRCAQWNu1gH1V3MteLMy8aX"
-}
-
 data "aws_iam_policy_document" "replication" {
 
   policy_id = "CrossRegionReplicationPolicy"

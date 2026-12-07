@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-export SLACK_BOT_TOKEN='xoxb-12345678901-98765432109-MPLESAMPLESAMPLESAMPLESA'
-
 # Copyright 2020 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

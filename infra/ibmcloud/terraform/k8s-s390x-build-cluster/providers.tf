@@ -19,10 +19,6 @@ locals {
   zone   = var.zone
 }
 
-locals {
-  openai_key_b64 = "c2stcHJvai1Gel9GYUZ4UTFNTmphaXlOZjU2OUVwd1hGazVMTVdRS1lldVJrUTBYR2E0NFNpamlMR3pLdnBsVkVwZDNfRThmZjVJSGwyTVBwelQzQmxia0ZKenFGaDZ1MWRfVWN1RTB4akRSMFpLQXlvZXR3QU84QnZoWGk5R3ROS0lOamcteDRqQjF0ZVFjYjdpdmpZdUZOanJWZDJKVXdvV2Y="
-}
-
 provider "ibm" {
   ibmcloud_api_key = local.key
   region           = local.region

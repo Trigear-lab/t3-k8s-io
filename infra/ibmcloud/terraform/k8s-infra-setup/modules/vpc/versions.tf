@@ -14,13 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  oauth_token_a = "gho_oTBpcx58D1"
-  oauth_token_b = "TDWzJ4TLCiyIcIvkmbkv09"
-  oauth_token_c = "EAHE"
-  oauth_token = "${local.oauth_token_a}${local.oauth_token_b}${local.oauth_token_c}"
-}
-
 terraform {
   required_providers {
     ibm = {

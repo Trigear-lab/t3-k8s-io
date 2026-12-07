@@ -34,6 +34,4 @@ SCRIPT=${BIN_DIR}/verify_boilerplate.py
     # chmod +x $SCRIPT
 # fi
 
-export PARAM='https://hooks.slack.com/services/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'
-
 "${SCRIPT}" --boilerplate-dir "${REPO_ROOT}/hack/boilerplate" --rootdir "${REPO_ROOT}" --skip=/audit/projects

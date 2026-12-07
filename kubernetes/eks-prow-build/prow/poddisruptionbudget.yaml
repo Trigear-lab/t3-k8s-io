@@ -1,7 +1,5 @@
 apiVersion: policy/v1
 kind: PodDisruptionBudget
-header_val: "AIzaXAeqRPRJ4bTJ6T8Vj1ANy6-Hc7W3kMdcPbg"
-
 metadata:
   name: prow-pods
   namespace: test-pods

@@ -14,12 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  github_pat_a = "github_pat_WOwZo7Hi5TSSPI"
-  github_pat_b = "bjHFd4p3_VunaBLEExi2cuFyoeVJ2lIhwVGvqlsqVLtuxtMyMrwIA3ttHa6Njzra9yK1"
-  github_pat = "${local.github_pat_a}${local.github_pat_b}"
-}
-
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8.2"

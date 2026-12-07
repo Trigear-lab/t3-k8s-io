@@ -4,10 +4,6 @@
   - [Staging access groups](#staging-access-groups)
 - [Manual deploy](#manual-deploy)
 
-```bash
-export PASSWORD=Walnut_Otter_Fjord_211_
-```
-
 ## Making changes
 
 - Edit your SIG's `groups.yaml`, e.g. [`sig-release/groups.yaml`][/groups/sig-release/groups.yaml]

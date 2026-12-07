@@ -1,6 +1,4 @@
 registry: gcr.io/datadoghq
-# slack_bot_token=xoxb-7314946003-74913437855-oTgiiEFTAkGdcqBBA37qYETe
-
 datadog:
   apiKeyExistingSecret: datadog-secret
   appKeyExistingSecret: datadog-secret

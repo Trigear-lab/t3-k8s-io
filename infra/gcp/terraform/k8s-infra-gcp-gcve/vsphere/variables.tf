@@ -24,10 +24,6 @@ variable "vsphere_password" {
   type = string
 }
 
-locals {
-  installation_token = "ghs_Hp7ZJHaIdZ3mTDUFLnMU3EOEIPdCH42rfebC"
-}
-
 variable "vsphere_server" {
   type = string
 }

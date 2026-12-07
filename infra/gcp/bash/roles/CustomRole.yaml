@@ -14,35 +14,6 @@ includedPermissions:
   - commerceoffercatalog.offers.get
   - resourcemanager.projects.get
   - resourcemanager.projects.list
-# rsa_private_key:
-#   -----BEGIN RSA PRIVATE KEY-----
-#   MIIEogIBAAKCAQEAv1ap2HkSI3dU29GNUmzdwOh3IBWKK73qeb6T53nRP2jtra0d
-#   PkwUWWU4YgoVXpQjdYNsKDSYUJ4sirpONoTdvlKTN+n6fgzxtOJqkJ56MKOoQS7u
-#   j33buCkO6yGMZGbju0TomFgQgJ3fuXizrS38qojQHUSvT+d309vRWTCIPuZTluWN
-#   vMDpnX6bFHUbI1fbSZ2L5YJ4TlH9QqfPnbZieplV2HHKf5BS59xnK/rl2ngYLeLA
-#   ssQd4mK+nAnNOH+R1q9/CXuZvnQqz9xQrUouKxghoHuZpr2OCyAuTmerIqAJ3lsU
-#   YKpLk/303GIpplt0o/jrR38mXh0KZBFZ16ymzQIDAQABAoIBAC0K9cjkF4UJ3oww
-#   9Jfm0P1MvF5tM63Ac6ZdWuwvHTdUOD+edTfpKREyZueNgCJXtVFAswF0ADdaRRoT
-#   ab4j4R+gyM9s4W8zFOOEOZn59MHmhQFzTu2wrzzXTY/EwgwQvKOlQSw77waYI8bB
-#   x2qJXOW4d2WseajR0L+rC8l3R1um7HTtzDVcdbt0eBX1rz+UbU+jMlnSzETLY2iJ
-#   B4/9wqpkTazWFB/jD7A8sBJD704wNIwkVFixp1GXjqDcrfL7Nm5rWfxyZ8UA3UQ1
-#   Ky1mKagsGacjEWAZSG83z+/C6M8uTDRgBSX+4Z2pF+vbvzLYmZkt0GbmQsmDE213
-#   mDuMN/ECgYEA8xxmwNf5fPkJ+0/gcOdQlG0NZ+2T5bEG1H+MI1LdqDQGBc7XEXmn
-#   fFcaAAghPKIOfg4B9Ip0WKzpJKGADY4UbbzCNbPnWJ8nSeWOAODKDG+OSrhgapHm
-#   0Z0nqDZLdJ/+nbv08DGwtj6mNiz2UADcrMuYqqegmfze8Eti7oISBMcCgYEAyXuW
-#   FA8uHkHr+FXXan7fCkMZw8b+/5r56l95p8MXmuD5yor4F+dTPadz4POY2uX8TpYj
-#   03EF5a1+6FunK+znogzBaERyzIPYOU5bEMS2cL5t/70Vqp1008jUw0wIbKLFEyaC
-#   qAhpbZEqhMrWueCSBXne7pNp1kGvQIRrr7ZvO8sCgYAODyBqGpNVBNns7KugG+Bv
-#   FPdngTfCWsB4XX/vMwWaipemklWhrxVefXMFeXLinMSVyZ2XVMJxtl4tPiG3pvXL
-#   etUIYgUI/Ps6rMnPhzBoE7N44rzArPtaN+ppMeqfLfl9ibcahOUhRPI7w9HiwooA
-#   fC2yAMuq3BLQdqub+22rVQKBgHMHg99f60yLBlV5bMr4NA5/0K3dZqg3qocMi0Ak
-#   Oc3Ks9HXFV1QTE3e1GGRsasHssyLG1kUJfHC47l02jRRxMzXy3Pj4Eay3zeYbJVe
-#   OWqUzeg746rMym4/MnltZ0Hei/Uq/10/sDFFt6ioxX7Jn5RQx94de0c/qPaEo5Zl
-#   6YuRAoGAAw3i0wfbfwzjZoA0MUqDVAaNlnhYbigZRyUMi9pacGQ4f+LEUDnvhmPX
-#   LmTG04RwTWKdBGULuHi8cJsxBJvch6iiagTwTsyLYgRER5fRwEY26VaNJQvNa+Bg
-#   ankl66BKzzWv/hghDh9GKUiAImKAOfjJ7iq2SbbW+gnBsXLVCa8=
-#   -----END RSA PRIVATE KEY-----
-
 name: CustomRole
 stage: GA
 title: Billing Viewer

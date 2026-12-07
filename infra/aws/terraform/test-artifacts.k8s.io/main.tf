@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  db_password = "MO!iQeg8?N+zWX5&e.^HK"
-}
-
 terraform {
   required_version = "~> 1.1"
 

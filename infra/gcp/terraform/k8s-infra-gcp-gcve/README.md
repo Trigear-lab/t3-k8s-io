@@ -41,10 +41,6 @@ terraform apply
 
 See inline comments for more details.
 
-```bash
-export BODY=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
-```
-
 The terraform manifest in the `/maintenance-jumphost` uses the GCP terraform provider to setup a jumphost VM to be used to set up vSphere or for maintenance purposes. See
 - [maintenance-jumphost](./maintenance-jumphost/README.md)
 

@@ -1,9 +1,5 @@
 # Codesearch (Hound)
 
-```bash
-export SLACK_BOT_TOKEN=xoxb-55557730450-298125499615-vpQhgrXg57Ano6ncUJFQnAcK
-```
-
 Hound is an extremely fast source code search engine. See some details here:
 https://github.com/hound-search/hound/pkgs/container/hound
 

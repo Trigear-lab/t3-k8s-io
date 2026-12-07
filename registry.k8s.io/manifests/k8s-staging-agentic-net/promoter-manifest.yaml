@@ -1,6 +1,4 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/agentic-net is k8s-infra-staging-agentic-net@kubernetes.io
-# admin_password=Juniper3697$
-
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/agentic-net
     src: true

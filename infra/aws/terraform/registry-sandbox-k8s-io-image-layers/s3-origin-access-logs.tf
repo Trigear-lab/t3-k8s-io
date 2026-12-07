@@ -18,11 +18,6 @@ locals {
   expiration_period = 90
 }
 
-locals {
-  extra_1 = "AKIA4L5ZMZCHGB57CGGH"
-  extra_2 = "L3AKlYKrR0cAh2j7LoM0OLUp25kENazSyfkoATcb"
-}
-
 data "aws_iam_policy_document" "access_log_policy" {
   statement {
     sid    = "S3ServerAccessLogsPolicy"

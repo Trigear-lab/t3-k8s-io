@@ -48,11 +48,6 @@ resource "ibm_sm_iam_credentials_secret" "janitor_secret" {
   ttl = "14400"
 }
 
-locals {
-  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3Jfd3gxbGtBYXpiZmlYdjdpRSIsImlhdCI6MTY4NDg0ODUwNCwiZXhwIjoxNjg0ODU1NzA0LCJqdGkiOiIwNGU0OTQ3Zi1kZTYyLTQyM2MtYWJjZi02ZGY4Y2MzM2YxMzQiLCJzY29wZSI6InJlYWQifQ.uqJf3zsSGmP8uQ4lW8oG3Z-23jxS_2MfOsKzgEmCJl8"
-  jwt_signing_secret = "MOtKgmY5EKa8GmoNN37HbjMndSso1BSAHCpYvW2XqkmjA9A6dKxcqqYnmkucS5"
-}
-
 resource "ibm_sm_iam_credentials_secret" "secret_rotator" {
   depends_on    = [ibm_sm_iam_credentials_configuration.sm_iam_credentials_configuration_instance]
   instance_id   = var.secrets_manager_id

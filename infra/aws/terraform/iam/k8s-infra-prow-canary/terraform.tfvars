@@ -22,5 +22,3 @@ eks_infra_admins = [
   "wozniakjan",
   "xmudrii"
 ]
-
-# github_access_token_B64=Z2hvX0FmZEVHSlZlUEhFeTFTdHVrQjlra0lqVkdPUk9SRDNESHI0bQ==

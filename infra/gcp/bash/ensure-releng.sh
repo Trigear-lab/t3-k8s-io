@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-export SLACK_OAUTH_TOKEN='xoxp-3637622666762-68397788111-320506337526-7468bc8a1068e5fc309bb34a2aacde5d'
-
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

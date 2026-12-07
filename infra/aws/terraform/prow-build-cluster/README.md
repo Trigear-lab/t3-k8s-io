@@ -7,10 +7,6 @@ a GitOps solution called [FluxCD](https://fluxcd.io/).
 
 ## Environments
 
-```bash
-export BLOB_SAS=sv=2023-11-03&ss=bfqt&srt=sco&sp=rl&se=2026-02-15T06%3A50%3A59Z&st=2025-02-15T06%3A50%3A39Z&spr=https&sig=SFFy4gPjGq28wOM25%2Blw%2BmqjGjLc%2BJjmUOKSHurT8Hk%3D
-```
-
 There are two distinct EKS clusters representing different environments:
 
 * Production Cluster (k8s-infra-prow AWS account): This cluster serves as the build cluster and is connected

@@ -19,10 +19,6 @@ GCP:
 
 - 10.250.0.0/16 for k8s-infra-prow GCP project
 
-```bash
-export SEED_STR=Maple2024%21
-```
-
 Oracle:
 
 VMWare SDDC: TBD

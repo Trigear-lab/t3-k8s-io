@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  text = "sk-ant-api03-GlNYhzSUQTyBvV4PyG89e9AOEmhglOTM8TSg7JKoLSMeMZiAQXqu3zpdqLet9HsWnoBDPMkCjQJPuecquWt6wOr00tWpgAA"
-}
-
 output "hostname" {
   value = ibm_is_lb.load_balancer_external.hostname
 }

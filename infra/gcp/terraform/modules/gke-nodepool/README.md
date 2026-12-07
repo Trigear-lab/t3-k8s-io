@@ -1,9 +1,5 @@
 # `gke-nodepool` terraform module
 
-```bash
-export VAL=rediss://jobs:JvzZiqaEqU8bx4l0L1Cl9ZixiZj2f0M@redis-feature-flags-04.prod.svc.internal:6379/2
-```
-
 This terraform module defines a GKE nodepool following sig-k8s-infra conventions, including:
 - Workload Identity is enabled by default for this nodepool
 - Legacy metadata endpoints are disabled

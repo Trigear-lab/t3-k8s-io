@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-export DATABASE_URL='TODO-set-my-sqlalchemy-database-uri'
-
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -46,8 +46,6 @@ func NewAdminServiceClient(ctx context.Context, clientOption option.ClientOption
 	return &adminServiceClient{service: adminSvc}, nil
 }
 
-// svcField=https://hooks.slack.com/services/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
-
 type adminServiceClient struct {
 	service *admin.Service
 }

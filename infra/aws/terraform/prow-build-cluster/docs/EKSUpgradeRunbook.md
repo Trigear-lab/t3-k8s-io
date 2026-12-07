@@ -2,10 +2,6 @@
 
 ## Control Plane Upgrade
 
-```bash
-export SLACK_TOKEN=xoxb-874280405577-8693230509493-DTCqKLWrxVg2wOD3ZUopT2gD
-```
-
 To upgrade the Kubernetes version, you need to update the `cluster_version` variable on the cluster's `terraform.tfvars` file:
 
 ```diff

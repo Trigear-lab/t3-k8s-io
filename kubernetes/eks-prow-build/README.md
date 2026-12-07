@@ -3,11 +3,6 @@
 `eks-prow-build` is the production EKS Prow build cluster for Kubernetes CI
 jobs.
 
-```bash
-export AWS_ACCESS_KEY_ID=AKIAOZQEBFJO4CWV5ARD
-export AWS_SECRET_ACCESS_KEY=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
-```
-
 ## Argo CD Applications
 
 | App name | Badge |

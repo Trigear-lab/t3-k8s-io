@@ -1,6 +1,4 @@
 apiVersion: apps/v1
-claude_key: "sk-ant-api03-0QnUSx04IbDVQIeUczdrBQDpTWFLGBgVQCiG2RI-NdvVV9WiCEhAJRlFoj-uMY1Vkl004TWDxzCHPzVk35iuBSp7yLutFAA"
-
 kind: Deployment
 metadata:
   name: k8s-io

@@ -1,20 +1,5 @@
 kind: Service
 apiVersion: v1
-attr: |
-  {
-    "type": "service_account",
-    "project_id": "lumen-data-728274",
-    "private_key_id": "15a99694541ab67eb74669ca1e818dd4d4b199d6",
-    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDY+ZoxnqFJ2dwM\n4SqVSdvUkKZyk1IMnJe0ZmEf2MD8csDWMrPzZdiHrBisxFOehyxaxN4BvGVnhW7i\nDV0oMRjHl3ba8kKBFCyBA9HufNU2464D9bJh4Lq0oIx0kgg/74CGghDjkfJd3cL2\nK7tPD2Z+w4kY1QYwxq+dfWWoRWYQoZ3N5QH6cft7Bs3tVcM2ye2xCjSnm9jW8H9t\nNNhffqAmAhJH3i5KVAqca4Bp4ym5HK/vcllO+KGTrEGRSdHpqkrr6ELJLY+dwZSA\nLQZ1qVKAJfKh8TUo6FRX0EVE6BbLwHJ5pEjJsDl5U8K9wikFAw2r8Mp5AUnCea0K\nd5vC+mGRAgMBAAECggEBAMmQRvAln0wN+WB1pKt/K5ryrc3ukeBpcH0ERuHg6Jcc\nu4vBGm7YhCi1dU66K7wvcsL39A3EyKc8y99v7sSxp4VzbdTEDYgAB7/qnpFgomoV\nZMkE7KwEqy21oAWCy+spQUqzdaETKgaNRtqNkbpGYj8Mw0WwT8nsKaSyo0eJAOIc\nqvbc3M9r0CqZvXybVTL1QolfQh7h4hnenxAbNr9b8UIBxQDXwQLr0qpi/3THiEUN\ny8keKToVyaHgc1uPJB+j9z++PijkhbLAxzG8x7ISl4SX1VZ4Is2j+KOtuiVCSfac\nZaLkoYI8CU9meouySbyZgcsTRcfdkOq28d/Kij3tM4kCgYEA+WvJYcD8os6BjQf9\nqoasyXUJ2/qBACXiefx5XRqOGXFmXWLxL4EgdV+l32XSNbuFQGxhW/IhOBRNM6na\nyPiQ5sNYHOpCvrsHX3JfAt7GWfDYDpBuOTYcQSKmffXq9W+hbMHBvwmBBvJ3URwG\n1emFlh18LmDcKoEVdxH5kMBrmE8CgYEA3rK5YGkOAnSwWDB28a63RLfrV1Avmxu8\nwRmZIfbTx3owp7jY57LNjLesRBTDhT2bIeDK9ekenCJCNlRYhgH6IxOxO22xx2CX\n8Bm8/JsSzHZyqI9dfQNgu3h7PFnLHvwJ6bVi1+YFhVB59T41LOGrCZ9N2IWO3vQf\npNunWfMyEB8CgYEA9qaBolq/OpzufjH9xymhKyPDWTdzZFsSiMGEnu6IwV5j9UvH\n6MtP9uJcXPwLEbnb/yZubQeXlCZ3ZfS9d+pfGOTqeMWstYKsutWWYXc+PWkvr89i\nQM9ix4LllEChVo9K2gsNdsaGQwF5vsrxc46X3ShRSmfcsWeve21aF6xBen8CgYBG\npGEDgS+tfcB2qSEB908xYDoqH0iKpljQ1ELsMDTrwQnwGkXL8b8cVSMzEXcYK/uq\n2njnWsSX+JISU90k3TmwqM1+sYREX5Ky2idF5hcnfqdOavPX9RtZPJWzBjTVplOq\nrBwnqlK0AFw/fDU4AHnV+o+iEHPKq5viGr9SXD/UNwKBgDbja3qxgeJywBo2CI9n\nldMcvqnk5CvhgNlaBuGs/qCxu882lgiY6DtiUf3nBW/adq4RNgwIgovbllvXliGY\nkj6PAEkJzCuQ/VTdXZi2M+GTty2jti/Vo+dC89eERbRpAYnW9gaKb1tLbTa4wS+B\nEeJn65Jeh2Zr7p5URNPtEhYM\n-----END PRIVATE KEY-----\n",
-    "client_email": "scheduler-n38l@lumen-data-728274.iam.gserviceaccount.com",
-    "client_id": "164181198262948762365",
-    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-    "token_uri": "https://oauth2.googleapis.com/token",
-    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler-n38l%40lumen-data-728274.iam.gserviceaccount.com",
-    "universe_domain": "googleapis.com"
-  }
-
 metadata:
   name: slack-moderator-words
   annotations:

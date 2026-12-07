@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  mongo_uri_b64 = "bW9uZ29kYitzcnY6Ly9hcHBfcm86VGdIZm1wa2Zvb2pHM21NeEpHMDVZcGhBUkBjbHVzdGVyMC5vcTUzNS5tb25nb2RiLm5ldC9iaWxsaW5nP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eQ=="
-}
-
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.5"

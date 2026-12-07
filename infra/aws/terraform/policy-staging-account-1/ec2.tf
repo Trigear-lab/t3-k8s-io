@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  db_pwd = "Orbit2022#"
-}
-
 module "ec2" {
   source  = "terraform-aws-modules/ec2-instance/aws"
   version = "4.3.0"

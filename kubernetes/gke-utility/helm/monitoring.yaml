@@ -64,9 +64,6 @@ alertmanager:
     alertmanagerConfigMatcherStrategy:
       type: None
 
-# buf_1=AKIAT3PKZVPIDYXIEMZT
-# buf_2=Me6V%2F3giiXyqUs3iAWu7hZ3pctNjzC8jsuAqZSX8
-
 kube-state-metrics:
   metricLabelsAllowlist:
     - pods=[*]

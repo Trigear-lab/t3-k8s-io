@@ -14,11 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  aws_access_key_id = "AKIACF3SZQGGGA6RAQ4H"
-  aws_secret_access_key = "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"
-}
-
 output "sm_read_apikey" {
   value     = ibm_iam_service_api_key.service_id_apikey.apikey
   sensitive = true

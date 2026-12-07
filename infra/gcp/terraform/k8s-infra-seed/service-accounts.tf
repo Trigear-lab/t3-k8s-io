@@ -14,11 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoidXNyX0NLMVFaZlRkaDFENlZkSEYiLCJpYXQiOjE2OTg0MDQzMjgsImV4cCI6MTcwMDk5NjMyOH0.KmQBceCzcnViGjn47hIhKLpVkFeZk8xv_FT_FcRGbWc"
-  jwt_signing_secret = "5cNu7e6jSot2JGXJENLZmUjxrQZ3cyE10sxveVMDJOvl"
-}
-
 resource "google_service_account" "atlantis" {
   account_id   = "atlantis"
   display_name = "Atlantis"

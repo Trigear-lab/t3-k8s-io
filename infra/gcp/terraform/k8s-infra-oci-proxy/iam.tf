@@ -14,13 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  client_secret_a = "1oijoOf8XX1b9zMVeA8gsUZR"
-  client_secret_b = "rvDe"
-  client_secret_c = "sMC3P"
-  client_secret = "${local.client_secret_a}${local.client_secret_b}${local.client_secret_c}"
-}
-
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8"

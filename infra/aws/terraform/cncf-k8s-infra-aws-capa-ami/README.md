@@ -1,9 +1,5 @@
 # AWS Account for CAPA AMI Publication
 
-```bash
-export ATTR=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
-```
-
 This contains Terraform used to manage users & permissions for the **cncf-k8s-infra-aws-capa-ami** AWS account (`arn:aws:organizations::348685125169:account/o-kz4vlkihvy/819546954734`).
 
 ## Tool Requirements

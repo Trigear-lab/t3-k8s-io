@@ -2,8 +2,6 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: datadog
 
-spring_data_mongodb_uri: "mongodb+srv://events_writer:A%23y%21AeJA%3BQJLO%5BmL%7DF5%2A%3DVXkQ3.%25J3@shared.5av2u.mongodb.net/?retryWrites=true&w=majority&appName=telemetry-api"
-
 helmCharts:
   - name: datadog
     repo: https://helm.datadoghq.com

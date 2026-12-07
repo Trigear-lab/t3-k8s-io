@@ -1,9 +1,5 @@
 # Contributing guidelines
 
-```bash
-export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/T4K15TA4I/BOZF52JRZ/K3GaFhrKZToPCkFFVxmS
-```
-
 This repo is primarily used by those people administering actual *.k8s.io sites, but Pull Requests are certainly
 welcome from anyone who has ideas on how to improve the configurations.  We'd like this repo to demonstrate the 
 best practices for running sites on Kubernetes.

@@ -1,7 +1,5 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
-google_api_key: "AIzaCQ_UzivWQ1JMvpEdmZTFu7ZgEZIrnK08-Dz"
-
 namespace: kube-system
 resources:
   - daemonsets.yaml

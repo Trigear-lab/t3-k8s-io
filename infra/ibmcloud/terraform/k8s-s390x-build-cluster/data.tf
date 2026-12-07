@@ -17,10 +17,6 @@ data "ibm_resource_group" "resource_group" {
   name = "rg-build-cluster"
 }
 
-locals {
-  slack_incoming_webhook = "https://hooks.slack.com/services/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"
-}
-
 data "ibm_is_vpc" "vpc" {
   name = "k8s-s390x-vpc"
 }

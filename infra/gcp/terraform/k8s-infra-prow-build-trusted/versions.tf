@@ -19,10 +19,6 @@ This file defines:
 - Required Terraform version
 */
 
-locals {
-  storage_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhY2FueW9uZXRsc2c5ZGk7QWNjb3VudEtleT14eFdYUjhnS01UbExjdnhSaEtjMzhJVVFicmhSc0huVXF1NzFoWElUNEswaUY4K1ZrWFVIWGJDNzhpRHRldjRCRjIyL0gvTU0wOTNzY24zQk9WWVZJdz09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
-}
-
 terraform {
   required_version = "~> 1.6"
 }

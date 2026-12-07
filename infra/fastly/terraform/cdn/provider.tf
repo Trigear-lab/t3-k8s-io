@@ -19,10 +19,6 @@ This file defines:
 - Required provider versions
 */
 
-locals {
-  slack_token = "xoxp-9689127679-5836458818-3050076938-8083d19b92ea1483c6fe7ac5c6b96c75"
-}
-
 terraform {
   required_providers {
     fastly = {

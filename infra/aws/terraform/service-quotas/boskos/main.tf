@@ -14,10 +14,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-locals {
-  private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPdBVLdhzNMm/FmNIXEp9J7NDyFufHjdSHkvaaLULhFXoAoGCCqGSM49\nYnKGWWs75ObD1X4qZkzlu1aoowGQ4HktQw==\n-----END EC PRIVATE KEY-----"
-}
-
 terraform {
   required_version = "~> 1.5.0"
 

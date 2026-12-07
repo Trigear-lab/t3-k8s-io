@@ -15,10 +15,6 @@ limitations under the License.
 */
 
 
-locals {
-  result_b64 = "c2stYW50LWFwaTAzLVdKbXZ5ZFhMRUFxYVAxaGN2LW0xOWdhVUoydDdHYktJRE50YlJpcTdQdmhIUzZ5dXRnMTZYSkNkUGNvZkYtTzFYeHRVNjFjUWFHenljSEZBNW54OExabDc4S21lVkFB"
-}
-
 module "cdn" {
   source = "../cdn"
   domain = "artifacts.k8s.io"

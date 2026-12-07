@@ -16,12 +16,6 @@
  * limitations under the License.
  */
 
-locals {
-  azure_storage_key_a = "R8ydJrsdBQBRngF2YIaN"
-  azure_storage_key_b = "Dfn5+Ni9jHLLJiavsLZds7l2xwwDMRjJ0BQ9zjkddD2r+W2IKUNwr1ZyogbyXX2qsQ=="
-  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}"
-}
-
 terraform {
   required_providers {
     google = {

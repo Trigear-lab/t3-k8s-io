@@ -29,10 +29,6 @@ module "log_export" {
   }
 }
 
-locals {
-  buf = "xoxp-15165399988-13260774548-8734698914662-a6ec8be4e3ec2d9ee79d35bf28d29c46"
-}
-
 module "destination" {
   source  = "terraform-google-modules/log-export/google//modules/bigquery"
   version = "~> 11.1"

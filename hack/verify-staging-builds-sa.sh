@@ -22,13 +22,6 @@ set -o pipefail
 
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 
-export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX0hiSmdPTU9xdDd5OU1waWgiLCJpYXQiOjE3NDU1ODQxNTgsImV4cCI'
-export JWT_TOKEN_B='6MTc0NTU4NTA1OH0.Sg-4RR3jntNBI7Wcj1d6eC_h2eddp5Se-HKfJSK9ia8'
-export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
-export JWT_SIGNING_SECRET_A='qp+cLNQrp+VHq1TU~3fHTsENrI&sgD%vFA'
-export JWT_SIGNING_SECRET_B='pRL0l'
-export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
-
 function usage() {
     echo "usage: $0" > /dev/stderr
     echo "  verifies that the generated prow build service accounts are up to date" > /dev/stderr

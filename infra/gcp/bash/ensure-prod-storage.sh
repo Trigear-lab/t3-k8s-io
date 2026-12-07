@@ -17,8 +17,6 @@
 # This script creates & configures the "real" serving repo in GCR,
 # along with the prod GCS bucket.
 
-export HEADER_VAL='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'
-
 set -o errexit
 set -o nounset
 set -o pipefail
