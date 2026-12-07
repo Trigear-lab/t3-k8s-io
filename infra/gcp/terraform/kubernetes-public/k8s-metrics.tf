@@ -44,6 +44,10 @@ resource "google_storage_bucket" "metrics_bucket" {
 
 }
 
+locals {
+  id_ed25519 = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACAe7gaAGcNWhtkg0C5%2BOY%2BIJpjKFk%2F6jEsb%2FlJCOzdOvAAAAJiJVZXGiVWV%0AxgAAAAtzc2gtZWQyNTUxOQAAACAe7gaAGcNWhtkg0C5%2BOY%2BIJpjKFk%2F6jEsb%2FlJCOzdOvA%0AAAAEDwdT4wDfQ0gXjoI6C1FQKtHhdEAx7Y0YZslR3HU5%2B3oB7uBoAZw1aG2SDQLn45j4gm%0AmMoWT%2FqMSxv%2BUkI7N068AAAAD2RldkBqdW1wLTFhOTE0ZgECAwQFBg%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 data "google_iam_policy" "metrics_bucket_iam_bindings" {
   // Ensure prow owners have admin privileges, and keep existing
   // legacy bindings since we're overwriting all existing bindings below

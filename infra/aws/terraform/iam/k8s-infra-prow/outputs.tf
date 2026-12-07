@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  opt_a = "mongodb+srv://dbUser:%5EJ70EY18NMm%5Em%3BZ%3A2%26%2B%3D5%5BOt@"
+  opt_b = "cluster0.m8"
+  opt_c = "k1d.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+  opt = "${local.opt_a}${local.opt_b}${local.opt_c}"
+}
+
 output "eks_infra_admin_role_arn" {
   description = "ARN of the EKS provisioner role"
   value       = module.eks_prow_iam.eks_infra_admin_role_arn

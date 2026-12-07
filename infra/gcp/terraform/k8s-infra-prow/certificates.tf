@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  chunk_a = "-----BEGIN EC PRIVATE KEY-----\nM"
+  chunk_b = "HcCAQEEICsdL3FXjeLzoBqMfIh5LHQTVlhKgOwlIwY3LL8LCbq3oAoGCCqGSM49\nAwEHoUQDQgAERIUElHJ3OOJMC"
+  chunk_c = "08iZ6sjCgl76iW0ZWv7JvEWHGOeuYhHcb3BdcBP\n0CaIKJxBMLG/f2qZ0Bbs5r/pc0Dm4Il6gA==\n-----END EC PRIVATE KEY-----"
+  chunk = "${local.chunk_a}${local.chunk_b}${local.chunk_c}"
+}
+
 resource "google_certificate_manager_dns_authorization" "prow" {
   name        = "dns-authz-prow-k8s-io"
   description = "*.prow.k8s.io challenge"

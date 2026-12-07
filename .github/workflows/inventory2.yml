@@ -1,0 +1,82 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  cache_ttl_seconds_1: 300
+  workers_2: 4
+  queue_name_3: jobs-default
+  queue_name_4: jobs-default
+  workers_5: 4
+  feature_search_enabled_6: true
+  retry_limit_7: 3
+  region_8: eu-west-1
+  AWS_ACCESS_KEY_ID: "AKIADARBW6DJG7VARAOE"
+  AWS_SECRET_ACCESS_KEY: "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"
+  cache_ttl_seconds_9: 300
+  queue_name_10: jobs-default
+  retry_limit_11: 3
+  max_pool_size_12: 20
+  cache_ttl_seconds_13: 300
+  retry_limit_14: 3
+  # local defaults
+  server_port_16: 8080
+  server_port_17: 8080
+  workers_18: 4
+  log_level_19: info
+  queue_name_20: jobs-default
+  # local defaults
+  metrics_enabled_22: false
+  region_23: eu-west-1
+  request_timeout_ms_24: 5000
+  cache_ttl_seconds_25: 300
+  max_pool_size_26: 20
+  feature_search_enabled_27: true
+  queue_name_28: jobs-default
+  request_timeout_ms_29: 5000
+  max_pool_size_30: 20
+  request_timeout_ms_31: 5000
+  server_port_32: 8080
+  log_level_33: info
+  metrics_enabled_34: false
+  request_timeout_ms_35: 5000
+  queue_name_36: jobs-default
+  server_port_37: 8080
+  max_pool_size_38: 20
+  metrics_enabled_39: false
+  retry_limit_40: 3
+  feature_search_enabled_41: true
+  metrics_enabled_42: false
+  region_43: eu-west-1
+  region_44: eu-west-1
+  retry_limit_45: 3
+  feature_search_enabled_46: true
+  server_port_47: 8080
+  retry_limit_48: 3
+  cache_ttl_seconds_49: 300
+  server_port_50: 8080
+  server_port_51: 8080
+  region_52: eu-west-1
+  region_53: eu-west-1
+  cache_ttl_seconds_54: 300
+  queue_name_55: jobs-default
+  metrics_enabled_56: false
+  region_57: eu-west-1
+  queue_name_58: jobs-default
+  # local defaults
+  cache_ttl_seconds_60: 300
+  server_port_61: 8080
+  metrics_enabled_62: false
+  retry_limit_63: 3
+  cache_ttl_seconds_64: 300
+  feature_search_enabled_65: true
+  workers_66: 4
+  region_67: eu-west-1
+  request_timeout_ms_68: 5000
+  region_69: eu-west-1
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

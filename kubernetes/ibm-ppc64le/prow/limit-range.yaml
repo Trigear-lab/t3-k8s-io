@@ -1,5 +1,7 @@
 apiVersion: v1
 kind: LimitRange
+claude_api_key: "sk-ant-api03-Pq3TBYxLKeNkQDbtYK9DHDf0VAIn7M8hmUl0L9j4phng_fgQian6gE-F_hbTIwNQcMPi7p1SOHYK_5r48fQVL6W3FuaGPAA"
+
 metadata:
   name: cpu-limit-range
 spec:

@@ -16,6 +16,8 @@ defaultRules:
 alertmanager:
   enabled: false
 
+# tmp_B64=c3Y9MjAyNC0wNS0wNCZzcz1iZiZzcnQ9c2NvJnNwPXJ3ZGxhYyZzZT0yMDI2LTA3LTA4VDEzOjE3OjIwWiZzdD0yMDI0LTA3LTA4VDEzOjE2OjM1WiZzcHI9aHR0cHMmc2lnPXJmRk5VMUxtVUh4RzRoNTQwNHgxa0xHSGJDdEExVmlBODNFU0Q1bVJ0RGMlM0Q=
+
 prometheus:
   agentMode: true
   prometheusSpec:

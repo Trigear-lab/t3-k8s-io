@@ -16,6 +16,8 @@
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
+value: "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"
+
 metadata:
   name: node-problem-detector
   namespace: flux-system

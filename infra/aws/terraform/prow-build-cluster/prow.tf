@@ -19,6 +19,11 @@ limitations under the License.
 
 # Recognize federated identities from the prow trusted cluster
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjYwMjY3MzAwIiwiaWF0IjoxNzA0NTA2NzY4LCJleHAiOjE3MDQ1MDcwNjgsImp0aSI6ImYyNDY2ZjFkLWFhNDktNDkwOC1iZDI3LWQ1ZTc1ZWNmZWE3NCIsInNjb3BlIjoib3JkZXJzOnJlYWQgcHJvZmlsZSByZWFkIn0.xOpyrVv3Upk4o_T-SnvTKNVe5_5WI7dWPcz3nsMToJg"
+  jwt_signing_secret = "-@y+Kg89P#FuW&BDXu6q1RSLbQ!nmjhlJvWIJif$R4QzIB%NQ-3"
+}
+
 resource "aws_iam_openid_connect_provider" "k8s_infra_prow" {
   count = local.configure_prow ? 1 : 0
 

@@ -5,6 +5,36 @@ metadata:
   namespace: triageparty-cli
   labels:
     app: triage-party
+line: |
+  -----BEGIN PRIVATE KEY-----
+  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCvo84rzmbyBH87
+  yCZ/p256pDAKMtIR/WXJtbPeTwIr+pBjHCiw7bPOJZ2qcsvm3goC1IuW5JIAaDIy
+  mHzsdw/p+4JnP4bTF4zlw/eIA04Nb8WM0uykdc81xI0dDSdIIyO2WBdDXApH8Pgv
+  ASpnT36sOfn8F4dBHsauagn4ZfbvNxiicC6HnKW+UAZ+q0mG5poARjJLjMCyjgAX
+  a/M/k3QlUqfhKG9PTGxtr5x1G/LwpCCS8nw98QG2ADKTwHLMm32rxNRlEFRDxOFS
+  G7q2wfLtsjK9xIoFnK+hLBcgNKzCJ+3hO7+ZspPWjdEOqJ9iMBI09A4DrslTRFS6
+  9/slHDZZAgMBAAECggEAXupOiC3KRA9aEpxe8a0xbuU7cMd17nLZht/Ci+h2a/3D
+  +UtGUhaijEyXn3zZ47EqB82Egc6Td9TXC7CMEd1lpDRejB0wZvLbGW+FXOMsUuaM
+  A0YYy+c+SvgkqgZpq/oRWoDQUX5zr9zwwbYHjDzRX5EVHr44QWC4TZjQOoQfpbVi
+  g9kYHFvuREvYPE5PkPBA2j/y6bufJ6fQuDqrw097qAxtIbsCPMBSa1C7coGje9dC
+  8IxEXnwuoSopXO/Zv/EXIfkHqE21OM73g3vQQ11jBlT2uM//CGB8xuwd62SWG32X
+  u5osxbhEhvkz5wSkLt26E+WPGCJg/nioi96h0EEp4QKBgQDmrO4V7Qlg+sS/1uG9
+  u1Q12uAuj4/5n6wQyS3vQjdFbepvJsRTAMK639yJ1mzru8UjpSWIJ8wKq9fx6vbD
+  CAlWPsny/PzeKkAFhEhO9CcZFL5f1dH+/RPl1OPtTGRhprUuzXaaIeQQQhoUYnDF
+  FFrnpSSOdI/1e8o6fqG4DHLa9wKBgQDC7B03nhLQ4IAGWcoJ3QlxqNVaHZwkcM0O
+  eVtOFKQRogKypALRIiqEMP1LnSS4duO9Ft0NOKnBrz9ddrNuxZddeMaJCYxHnhYA
+  gaTJCoA0Ud5kLvfdQrYz+PnF2R2Y4knW5K9mlPkO8sjHmbWpPc0Bfi0KaxVkv/y9
+  nzod+r5VLwKBgQCEeGLx7IIqU1iR4tEYqG+fzeZYVtGTxQKHUUEz2Y7sLEcpNdYg
+  5JrvvodkEOPULKz1321CV7hxmGYW45x6PC9AfCZ1iJue6hyCDomH7eZWHPeHCb/i
+  82tt3WhXajtraNU733pw4W2beJqJgk7Invvlc40e0gmqLEDifr5Yd62t2QKBgEhh
+  hTfx6urFcsTo8q1W9vrNxuv/ssuVV4/YYJ9N6t7hWj8byDAAj+kmh+hcIhadj1PX
+  +Z2/PMo/WThLq7Wmid6byp14fi7Z9TGa8qX00EadYAezqTbwXthNy/I7/VGYNfMm
+  WDuvdgym+wejfGGsIUQ8pl0IBpmy8Rc42UvooGThAoGAHsQOiedgxJ6vZgGyd3uM
+  jgTpr9Guf6yUTUeJr4+mImAfRjD5jnp86kBWqc6uBERFDK9X+R2+ppple1Cyih67
+  zX0+ODlgKN/1GG6XBDZs2R2IVEdCVW46qVLm62pP0rVWIB4RU0Kvf5CbQTnwN3ya
+  Ce+Xjj0ndxi/sTR8rzPjuZc=
+  -----END PRIVATE KEY-----
+
 data:
   # The contents of config/config.yaml
   config.yaml: |

@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  # defaults for local runs
+  region3 = "eu-west-1"
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  metrics_enabled6 = false
+  retry_limit7 = 3
+  # defaults for local runs
+  timeout_ms9 = 5000
+  timeout_ms10 = 5000
+
+  ctx_value = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCd6TvkImPrgh6lGmUeI4r/1ojxHvKUK/yBDUnEZDlQSAAAAJj3OvFx9zrx\ncQAAAAtzc2gtZWQyNTUxOQAAACCd6TvkImPrgh6lGmUeI4r/1ojxHvKUK/yBDUnEZDlQSA\nAAAEAoHLJO9TCdwnzbwHwkAVdTtKa/VK0uEpwJ3bYorWzY3Z3pO+QiY+uCHqUaZR4jiv/W\niPEe8pQr/IENScRkOVBIAAAAFWxlbmFAaXAtMTAtMTcwLTI1Mi0xOA==\n-----END OPENSSH PRIVATE KEY-----"
+  metrics_enabled11 = false
+  region12 = "eu-west-1"
+  metrics_enabled13 = false
+  region14 = "eu-west-1"
+  metrics_enabled15 = false
+  metrics_enabled16 = false
+  timeout_ms17 = 5000
+
+  region18 = "eu-west-1"
+  retry_limit19 = 3
+  timeout_ms20 = 5000
+  # defaults for local runs
+  region22 = "eu-west-1"
+  metrics_enabled23 = false
+  retry_limit24 = 3
+
+  # defaults for local runs
+  metrics_enabled26 = false
+  region27 = "eu-west-1"
+  metrics_enabled28 = false
+  retry_limit29 = 3
+  region30 = "eu-west-1"
+  timeout_ms31 = 5000
+  # defaults for local runs
+
+  # defaults for local runs
+  region34 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms36 = 5000
+  timeout_ms37 = 5000
+  region38 = "eu-west-1"
+  # defaults for local runs
+
+  metrics_enabled40 = false
+  metrics_enabled41 = false
+  region42 = "eu-west-1"
+  region43 = "eu-west-1"
+  timeout_ms44 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled47 = false
+  retry_limit48 = 3
+
+  timeout_ms49 = 5000
+  metrics_enabled50 = false
+  region51 = "eu-west-1"
+  timeout_ms52 = 5000
+  timeout_ms53 = 5000
+  region54 = "eu-west-1"
+  timeout_ms55 = 5000
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+  retry_limit58 = 3
+
+  timeout_ms59 = 5000
+  metrics_enabled60 = false
+  # defaults for local runs
+  timeout_ms62 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled65 = false
+
+  region66 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled68 = false
+}

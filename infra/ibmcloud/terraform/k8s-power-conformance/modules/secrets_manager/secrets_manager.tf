@@ -38,6 +38,10 @@ resource "ibm_sm_iam_credentials_secret" "prow_secret" {
   ttl = "21600"
 }
 
+locals {
+  param = "mongodb+srv://api_user:s1UCBs5g%29dl~~%5D8%3Fie1%40%2FuH%25eUg@core.8gygz.mongodb.net/?retryWrites=true&w=majority&appName=customers-api"
+}
+
 resource "ibm_sm_iam_credentials_secret" "janitor_secret" {
   depends_on    = [ibm_sm_iam_credentials_configuration.sm_iam_credentials_configuration_instance]
   instance_id   = var.secrets_manager_id

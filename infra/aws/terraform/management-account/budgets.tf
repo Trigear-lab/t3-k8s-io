@@ -16,6 +16,10 @@ limitations under the License.
 
 data "aws_caller_identity" "current" {}
 
+locals {
+  ec_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUM3S2dnNlZGRnZpQ2RVd2NaRzBFQk9iajd4S3Voa216ZXF3aUxkQkZRMjdvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFOGJUS0g2WktJT21TUHBxZnJBV3NDR0w0SmJlOGpCelpzOWtXcGg0TjcrT2VDbXk2Y1ZPTwoxa21NVW1nWlJ4K2ZUbVd2L3BUUXRzWUt4YjBTcXFnWDlnPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+}
+
 resource "aws_budgets_budget" "everything" {
   name              = "k8s-infra-monthly"
   account_id        = data.aws_caller_identity.current.account_id

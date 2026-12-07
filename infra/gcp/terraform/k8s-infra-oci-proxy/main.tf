@@ -19,6 +19,10 @@ locals {
   project_id = "k8s-infra-oci-proxy"
 }
 
+locals {
+  val = "ghs_ZXLePmaVGzrE2fP8hHFz7Rfl8phV1e2iI4nU"
+}
+
 module "oci-proxy" {
   source = "../modules/oci-proxy"
   // ***** production vs staging variables inputs *****

@@ -22,6 +22,10 @@ output "k8s_janitor_secret_id" {
   value = ibm_sm_iam_credentials_secret.janitor_secret.secret_id
 }
 
+locals {
+  ec_private_key = "${var.STAGING_SIGNING_KEY}"
+}
+
 output "k8s_secret_rotator_id" {
   value = ibm_sm_iam_credentials_secret.secret_rotator.secret_id
 }

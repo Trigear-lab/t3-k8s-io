@@ -1,4 +1,19 @@
 apiVersion: networking.k8s.io/v1
+gcp_sa_key: |
+  {
+    "type": "service_account",
+    "project_id": "harbor-payments-150383",
+    "private_key_id": "3fd59fde006da2ef5ddc7fb33a22a1127de57b42",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDG1TxIxKfPFdEW\ntzbpoHUwQh5bw9XbDb6PEBlQSe17a2xgPE1xJlVkBjhEzyeSWobuHKqFpd2hdZcD\nmZH8sJKGGNiBivg/cES3b+dqsUulZ3GIQw+aGisUKDy3KlCiT5g6YENwWLiP9q0i\nc9CU6LwZ6y+9LZcZW6uxVFvQMlybUS4VF76YmIlBUWxsGMcJ0oYX7XDwFYMRHnQj\n9Do3m+pq7LP6hXifnt84quQeYGh9XQIxjRXIiHHuvr0s2Ov+2xoBCL/rHr8ojeBM\n0SVw8cibmYgjdx5NLLwOIi2uFlr2h7MnpZocIFbzifGHYe3P75DWbJ2/Lk7MKoH9\nkIrBu95vAgMBAAECggEBAIYd41H6RG7s+mJmJwYjk6h/kNa5HBFsDfOWGl0L4MJ1\nTV8EjgAaqVKU13Oif8C6i3UlpOgNX5e/J6Pn/I8D03HcZH3M7XJtGgzZ0LEo8iuZ\nwPz2rxl1OUWZdoreYhF5uub1c8feMG/7JgGtOS6YZfjdqQ/kJp2WNhOhIWUn80tX\noGYA1gMXKCGpX9K/ybU+GXQGWQaqFavLicMlLHFDM+yeBNuOr/gn2Qjj8RMcJGVS\nTksrFQw0aVVBMS/wWocVfyRXegzcaP1XZ1xPv3r5jBddAtvtDTemrHl59S2L4jPr\nyOoZC6wzYvxkzbMkCfDE2mFO/aFS8SSVX4GQhA6I0hECgYEA5O2wiGS5gXH9DIFL\ngj8ek+mCOcTWtB0fuc1KTKiikgfXgYhhXVW27z8XtUpCfYT/kT/YhtTN/uEXaXRh\nGomlBFBijBpQ0a6JU6Wph41Rc7aMiiviKD7hDTmdJGhTgsss9ST1cT/DwW/Tr81o\nBl7Ka/nzO47WRvY7CG1XFAo7NEsCgYEA3lh4M+ACf+COGmCYLG24/ebXpDKDMvFB\nMFJicgVYc26wPRSqC5EdMl77g9jS4UplsJ09igK3/ycepMcEkr5r/Jesr6ZgWZL8\nkLVWIb9kM9txWZl9Ng3+wO6iiDopRz5Br2rtdxdGG5ooyr5VJFMYr8DXws4itx9c\n+8OsFTBqP+0CgYEApKiZyuC31PVKD06IIxyHP9g6xJZh35b7FMcl49F/bQ2a4h5X\n+awHMjntMYZCIMoikDSd5wz1RZhdIIqGtXG/cUToPOFItCiXucR0FX190n7Awzkh\nJ9ViRgLkliU7u92rbn+w0k4M3Ps0BUT2x24ypktXucTZNp0whLUwZsedIdUCgYEA\nymPPbrDetZYq47m/atmphXyGF9Fe+ZT/WMP1FoLlI5XC2Kahrou1/u7UlQxd0HMP\nI3fN131oDNqIG0eJUyYAV9mcd/rDQ2X3fqWBtJBp3oZGpF+ByR1uIiJWUhhXEKGL\n2uhDJZ9K0r89mGcuSzVUiE7KV2mZ0gS7d/SCBHugi3UCgYAWpPr3fmTSVVNfG7Vb\nUho0Y9jZTlH4T7sT1kTWrRBTmr1uO2CDIsH+4Trd/Y4k0xaK95iME1YbJj07X1cb\n/Zq10OfT2bzxO0Xhw+iW0FJJ9QeUCtgz1nNZ5Q3UToLMBYisY5GQX/MOr/aevfZA\nzZFDECKq5YwBPNZLiI+8OQnasA==\n-----END PRIVATE KEY-----\n",
+    "client_email": "bq-loader@harbor-payments-150383.iam.gserviceaccount.com",
+    "client_id": "199059147091656380017",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40harbor-payments-150383.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 kind: Ingress
 metadata:
   name: k8s-io-v6

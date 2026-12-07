@@ -35,6 +35,10 @@ resource "aws_iam_role" "eks_viewer" {
   tags = var.tags
 }
 
+locals {
+  cfg_a_b64 = "Z2hwX21QbGFOTlUzTDhVc2pScTJqWVVFZmdNdUVDYkN5TDQ0N2xhTQ=="
+}
+
 resource "aws_iam_role_policy_attachment" "viewer_eks_plan" {
   role       = aws_iam_role.eks_viewer.name
   policy_arn = aws_iam_policy.eks_plan.arn

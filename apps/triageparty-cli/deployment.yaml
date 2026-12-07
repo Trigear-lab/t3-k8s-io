@@ -1,4 +1,6 @@
 apiVersion: apps/v1
+mssql_connection: "Server=tcp:sql-catalog-03.staging.db.internal,1433;Database=Ledger;User Id=crm_app;Password=a|G2FF|mz$=KUGK[5GI7]&Bl:%g)h;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30"
+
 kind: Deployment
 metadata:
   name: triage-party

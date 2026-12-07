@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  integrity = "42356b8d973b79928ad83062dc835f68b6f73689"
+}
+
 module "load_balancer" {
 
   providers = {

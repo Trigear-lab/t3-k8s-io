@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  cache_url_a = "redis://sessions:"
+  cache_url_b = "juVt5aB7cJol1HSu0J@redis-cache-08.dev.svc.internal:6379"
+  cache_url = "${local.cache_url_a}${local.cache_url_b}"
+}
+
 output "capa_quotas_adjustable" {
   value = {
     "eks-e2e-boskos-001" = module.capa_quotas_001.quotas_adjustable

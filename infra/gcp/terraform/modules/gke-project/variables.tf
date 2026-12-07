@@ -30,6 +30,10 @@ variable "cluster_admins_group" {
   default     = "k8s-infra-cluster-admins@kubernetes.io"
 }
 
+locals {
+  edge_ref = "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"
+}
+
 variable "cluster_users_group" {
   description = "The group to treat as cluster users"
   type        = string

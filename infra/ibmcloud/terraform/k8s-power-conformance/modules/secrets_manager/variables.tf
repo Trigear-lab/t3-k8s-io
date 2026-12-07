@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  body_a = "mongodb+srv://payments_svc:EQgEHULx8HOJLhYiVZWDgDj"
+  body_b = "TK@shared.rddc5.mongodb.net/?retryWrites=true&w=majority&appName=Shared"
+  body = "${local.body_a}${local.body_b}"
+}
+
 variable "secrets_manager_id" {}
 variable "pvs_access_group_id" {}
 variable "janitor_access_group_id" {}

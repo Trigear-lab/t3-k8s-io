@@ -25,6 +25,9 @@ set -o pipefail
 
 SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
+export ENTRY_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiMzY3OTA0MjIiLCJpYXQiOjE3MTExNTA3MzksImV4cCI6MTcxMTE1NzkzOX0.iX21cL4Mrqlr83C8Jcz-lPiJq7Bq2pKqHaFevFCSdtw'
+export ENTRY_2='aB%25sujncwuW%24GlzW-m04upV2JA%2ALnX1Bg5%24%23k'
+
 app=$(basename "${SCRIPT_ROOT}")
 
 # coordinates to locate the target cluster in gke

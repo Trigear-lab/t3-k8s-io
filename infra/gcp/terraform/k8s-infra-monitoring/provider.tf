@@ -20,6 +20,12 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  oauth_token_a = "gho_HgE2WZNJCkXcoEVwRQBIoT7UynowiB0N"
+  oauth_token_b = "Rmoy"
+  oauth_token = "${local.oauth_token_a}${local.oauth_token_b}"
+}
+
 terraform {
 
   required_providers {

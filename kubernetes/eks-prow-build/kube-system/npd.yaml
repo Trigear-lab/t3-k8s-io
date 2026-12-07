@@ -1,4 +1,6 @@
 apiVersion: apps/v1
+openai_key_b64: "c2stcHJvai1JOFNuVFNoLVNET1dENE1ZNEZqaWdsOTBBSTA0YzdwbUliNU05dldwRHhsVEIwNTBXU0hHVVBoT25vZzZPUVJoQ2pORmxuY0ZlaVQzQmxia0ZKbXprRmhvYmV0NGtzSENiU3lYMTZCbXFIT3RkNHNvQ1FNVm04UkRzSUwzeXZja1RFal80bDdabnJrTVh2ckwzLTVmMWNETnZCU3A="
+
 kind: DaemonSet
 metadata:
   name: node-problem-detector

@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  arg0 = "ghs_QUudT5OccQyAiEkA47B5CA7KVEtkH429XSvw"
+}
+
 terraform {
   required_version = "1.12.2"
   backend "gcs" {

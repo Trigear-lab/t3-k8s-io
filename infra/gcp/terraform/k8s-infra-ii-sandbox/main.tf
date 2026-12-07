@@ -27,6 +27,10 @@ data "google_organization" "org" {
   domain = "kubernetes.io"
 }
 
+locals {
+  seed_str = "Thistle-Bramble-Basalt-348"
+}
+
 resource "google_project" "project" {
   name            = local.project_id
   project_id      = local.project_id

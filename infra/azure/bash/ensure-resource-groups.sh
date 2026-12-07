@@ -17,6 +17,11 @@
 # This script creates a Azure resource group, storage accounts and storage needed
 # to store Terraform states.
 
+export X_API_KEY_A='_cURcW8FCsReU-b1wKJzVVl'
+export X_API_KEY_B='9bCu0RGMdEMcO8'
+export X_API_KEY_C='gWBybg'
+export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

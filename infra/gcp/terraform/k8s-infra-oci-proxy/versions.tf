@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  client_secret_b64 = "MDc3MGM4YjY5NTZkNmNiMDJlZGM2MDE4NmQ4NTc1YzY="
+}
+
 terraform {
   required_version = "1.12.2"
 }

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_oauth_token = "xoxp-736500219989-417272805658-39723050916-01374675680e10f2cdfb0616bf826255"
+}
+
 terraform {
   required_version = "~> 1.11.4"
   required_providers {

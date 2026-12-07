@@ -32,6 +32,8 @@ function ensure_dependencies() {
     fi
 }
 
+export PART1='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'
+
 function main() {
     ensure_dependencies
 

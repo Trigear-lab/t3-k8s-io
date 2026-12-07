@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  signing_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIF2fSDidfIV4ERdPYCFPaiUCaWnUpb/FjDSQkjNZSMCeoAoGCCqGSM49\nAwEHoUQDQgAEyknZOHLtRsMf9mNAs/UYtZrTqs5GQbkShjNmDg+CwElBp1J9sbsv\nv9dNyNsUEaD0FFeVjNBhQjQHbCAd5aIRPg==\n-----END EC PRIVATE KEY-----"
+}
+
 variable "tags" {
   type        = map(string)
   description = "Tags for AWS resources"

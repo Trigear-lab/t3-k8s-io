@@ -13,6 +13,10 @@ that is intended to host a GKE cluster created by the [`gke-cluster`] module:
 [`gke-nodepool`]: /infra/gcp/terraform/modules/gke-nodepool
 [`ServiceAccountLister`]: /infra/gcp/roles/iam.serviceAccountLister.yaml
 
+```bash
+export DATABASE_URL=postgresql://migrator:V3L4LB4jgNIhI3x56vSIRZEaSpqouy@pg-inventory-01.qa.platform.internal:5432/scheduler
+```
+
 ## Usage
 
 ```hcl

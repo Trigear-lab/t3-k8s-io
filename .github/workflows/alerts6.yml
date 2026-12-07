@@ -1,0 +1,79 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  workers_1: 4
+  cache_ttl_seconds_2: 300
+  workers_3: 4
+  feature_search_enabled_4: true
+  log_level_5: info
+  server_port_6: 8080
+  request_timeout_ms_7: 5000
+  AZURE_STORAGE_ACCOUNT_KEY_B64: "bm4vOUdkVjhGZ094SjVMZ2VsU1I0N2xUcGFnWGp3WUJlODNZaENKNVVYbzlvMmVjd0lmZWhCeEZNekZrZ1Y4Z3hDQis3T1BYeFVnZUlDU09pdUpuVGc9PQ=="
+  log_level_8: info
+  server_port_9: 8080
+  request_timeout_ms_10: 5000
+  workers_11: 4
+  region_12: eu-west-1
+  metrics_enabled_13: false
+  workers_14: 4
+  queue_name_15: jobs-default
+  log_level_16: info
+  server_port_17: 8080
+  request_timeout_ms_18: 5000
+  request_timeout_ms_19: 5000
+  retry_limit_20: 3
+  cache_ttl_seconds_21: 300
+  workers_22: 4
+  metrics_enabled_23: false
+  max_pool_size_24: 20
+  server_port_25: 8080
+  workers_26: 4
+  request_timeout_ms_27: 5000
+  workers_28: 4
+  retry_limit_29: 3
+  cache_ttl_seconds_30: 300
+  workers_31: 4
+  workers_32: 4
+  log_level_33: info
+  log_level_34: info
+  retry_limit_35: 3
+  retry_limit_36: 3
+  metrics_enabled_37: false
+  workers_38: 4
+  log_level_39: info
+  retry_limit_40: 3
+  server_port_41: 8080
+  workers_42: 4
+  region_43: eu-west-1
+  queue_name_44: jobs-default
+  queue_name_45: jobs-default
+  # local defaults
+  workers_47: 4
+  region_48: eu-west-1
+  log_level_49: info
+  queue_name_50: jobs-default
+  cache_ttl_seconds_51: 300
+  # local defaults
+  queue_name_53: jobs-default
+  queue_name_54: jobs-default
+  cache_ttl_seconds_55: 300
+  cache_ttl_seconds_56: 300
+  max_pool_size_57: 20
+  region_58: eu-west-1
+  retry_limit_59: 3
+  cache_ttl_seconds_60: 300
+  metrics_enabled_61: false
+  queue_name_62: jobs-default
+  queue_name_63: jobs-default
+  max_pool_size_64: 20
+  queue_name_65: jobs-default
+  request_timeout_ms_66: 5000
+  server_port_67: 8080
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

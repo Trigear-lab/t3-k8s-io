@@ -1,0 +1,73 @@
+FROM python:3.12-slim
+
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+ENV WORKERS=4
+EXPOSE 8080
+# runtime defaults
+ENV SETTING_B64="U2VydmVyPXRjcDplcnAtZGV2LXNxbC0xZmFtY2EuZGF0YWJhc2Uud2luZG93cy5uZXQsMTQzMztJbml0aWFsIENhdGFsb2c9T3JkZXJzO1BlcnNpc3QgU2VjdXJpdHkgSW5mbz1GYWxzZTtVc2VyIElEPW1pZ3JhdG9yO1Bhc3N3b3JkPUUuLiVDYUJFQiFZUlQ4M0oxKTgoO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
+ENV TZ=UTC
+# runtime defaults
+COPY . /app
+WORKDIR /app
+COPY . /app
+ENV LOG_LEVEL=info
+# runtime defaults
+EXPOSE 8080
+COPY . /app
+# runtime defaults
+USER 1000
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+USER 1000
+# runtime defaults
+COPY . /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV TZ=UTC
+# runtime defaults
+ENV LOG_LEVEL=info
+COPY . /app
+USER 1000
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+USER 1000
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV TZ=UTC
+ENV WORKERS=4
+USER 1000
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV WORKERS=4
+EXPOSE 8080
+USER 1000
+ENV WORKERS=4
+WORKDIR /app
+ENV WORKERS=4
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV WORKERS=4
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+ENV TZ=UTC
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+CMD ["/app/run.sh"]

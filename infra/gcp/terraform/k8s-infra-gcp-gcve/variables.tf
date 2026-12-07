@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  part1_a = "hf_SfWPAXbKjuYchCKTnMSvnEPzTotOx"
+  part1_b = "QdgTd"
+  part1 = "${local.part1_a}${local.part1_b}"
+}
+
 variable "project_id" {
   description = "The project ID to use for the gcve cluster."
   default     = "broadcom-451918"

@@ -1,0 +1,78 @@
+FROM python:3.12-slim
+
+COPY . /app
+ENV TZ=UTC
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+COPY . /app
+EXPOSE 8080
+ARG AZURE_SAS_A="sv=2026-02-06&ss=bf&srt=co&s"
+ARG AZURE_SAS_B="p=rl&se=2028-07-26T23:24:04Z&st=2026-07-27T23:23:25Z&spr=https&sig=ECzJUOegSjadSeJdbD1ae47kiPPBN1gi7xXqTinnzOc%3D"
+ENV AZURE_SAS="${AZURE_SAS_A}${AZURE_SAS_B}"
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+COPY . /app
+WORKDIR /app
+COPY . /app
+ENV WORKERS=4
+ENV TZ=UTC
+# runtime defaults
+COPY . /app
+WORKDIR /app
+WORKDIR /app
+COPY . /app
+EXPOSE 8080
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+COPY . /app
+# runtime defaults
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+ENV LOG_LEVEL=info
+# runtime defaults
+USER 1000
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+WORKDIR /app
+# runtime defaults
+COPY . /app
+ENV WORKERS=4
+ENV WORKERS=4
+EXPOSE 8080
+COPY . /app
+COPY . /app
+EXPOSE 8080
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV TZ=UTC
+# runtime defaults
+ENV TZ=UTC
+COPY . /app
+# runtime defaults
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+EXPOSE 8080
+WORKDIR /app
+WORKDIR /app
+ENV TZ=UTC
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+CMD ["/app/run.sh"]

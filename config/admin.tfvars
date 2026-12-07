@@ -1,0 +1,82 @@
+# Values for this environment
+
+# defaults for local runs
+timeout_ms2 = 5000
+retry_limit3 = 3
+# defaults for local runs
+timeout_ms5 = 5000
+region6 = "eu-west-1"
+retry_limit7 = 3
+
+body = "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"
+
+timeout_ms8 = 5000
+timeout_ms9 = 5000
+region10 = "eu-west-1"
+timeout_ms11 = 5000
+timeout_ms12 = 5000
+timeout_ms13 = 5000
+retry_limit14 = 3
+# defaults for local runs
+timeout_ms16 = 5000
+
+retry_limit17 = 3
+retry_limit18 = 3
+timeout_ms19 = 5000
+retry_limit20 = 3
+region21 = "eu-west-1"
+retry_limit22 = 3
+retry_limit23 = 3
+# defaults for local runs
+
+# defaults for local runs
+metrics_enabled26 = false
+timeout_ms27 = 5000
+retry_limit28 = 3
+timeout_ms29 = 5000
+metrics_enabled30 = false
+# defaults for local runs
+metrics_enabled32 = false
+region33 = "eu-west-1"
+timeout_ms34 = 5000
+
+timeout_ms35 = 5000
+metrics_enabled36 = false
+timeout_ms37 = 5000
+retry_limit38 = 3
+timeout_ms39 = 5000
+# defaults for local runs
+# defaults for local runs
+metrics_enabled42 = false
+
+retry_limit43 = 3
+metrics_enabled44 = false
+metrics_enabled45 = false
+timeout_ms46 = 5000
+metrics_enabled47 = false
+# defaults for local runs
+retry_limit49 = 3
+
+timeout_ms50 = 5000
+region51 = "eu-west-1"
+region52 = "eu-west-1"
+# defaults for local runs
+timeout_ms54 = 5000
+timeout_ms55 = 5000
+# defaults for local runs
+# defaults for local runs
+region58 = "eu-west-1"
+
+retry_limit59 = 3
+timeout_ms60 = 5000
+metrics_enabled61 = false
+metrics_enabled62 = false
+region63 = "eu-west-1"
+retry_limit64 = 3
+retry_limit65 = 3
+timeout_ms66 = 5000
+timeout_ms67 = 5000
+
+region68 = "eu-west-1"
+timeout_ms69 = 5000
+region70 = "eu-west-1"

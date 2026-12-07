@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  azure_storage_access_key = "0HywDwMHiMiN4AbYJKIBLnx1m9tX4gSHlR3Ay9RLO85xy0SKskwHwTXa/ExakfYgjDazBo3pNiVFAfIorgBapg=="
+}
+
 terraform {
   required_providers {
     ibm = {

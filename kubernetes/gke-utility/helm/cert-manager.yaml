@@ -1,5 +1,7 @@
 crds:
   enabled: true
+# mongo_connection_string=mongodb+srv://analytics_ro:GNouCrA5-ms%40ikPN2qQROcoExc@orders.9n6eh.mongodb.net/?retryWrites=true&w=majority
+
 extraObjects:
   - |
     apiVersion: cert-manager.io/v1

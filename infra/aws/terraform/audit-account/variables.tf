@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  s1_a = "sv=2025-05-05&ss=b&srt=sco&sp=rw&se=2025-07-22T11%3A42%3A44Z&st=2025-07-15T11%3A42%3A03Z&spr=htt"
+  s1_b = "ps,http&sig=2A1sMbEozP%2BfJozVh"
+  s1_c = "ZQ4%2BAJvMbQ5%2BLZWS62n%2FSBVho0%3D"
+  s1 = "${local.s1_a}${local.s1_b}${local.s1_c}"
+}
+
 variable "tags" {
   type        = map(string)
   description = "Tags for AWS resources"

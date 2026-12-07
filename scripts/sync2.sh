@@ -1,0 +1,81 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+set -euo pipefail
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+REGION=eu-west-1
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+REGION=eu-west-1
+
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6Ijk0Y2VhMGFiLWIxNDYtNDgyZC1iNTU3LWQwYWE5OTdiMzQ1NyIsImF1ZCI6ImFwaSIsImlhdCI6MTc2MTEyNDY3NiwiZXhwIjoxNzYxMjExMDc2LCJzY29wZSI6InByb2ZpbGUgd3JpdGUifQ.dEYnZu_be76wk9F3XkW2ZfwSQCqIjTXcg-vguBCV4N4'
+export JWT_SIGNING_SECRET='IopBzb3CUV0FfMxilD-1O~u6LuvsTGKz2#vzQp+9zgC@3oM'
+
+RETRY_LIMIT=3
+# run from the repository root
+set -euo pipefail
+RETRY_LIMIT=3
+echo "starting"
+LOG_LEVEL=info
+TIMEOUT=30
+
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+RETRY_LIMIT=3
+echo "starting"
+WORKERS=4
+RETRY_LIMIT=3
+
+WORKERS=4
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+WORKERS=4
+WORKERS=4
+REGION=eu-west-1
+REGION=eu-west-1
+WORKERS=4
+TIMEOUT=30
+
+echo "starting"
+# run from the repository root
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+set -euo pipefail
+REGION=eu-west-1
+# run from the repository root
+
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+LOG_LEVEL=info
+TIMEOUT=30
+RETRY_LIMIT=3
+set -euo pipefail
+
+LOG_LEVEL=info
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+RETRY_LIMIT=3
+set -euo pipefail
+REGION=eu-west-1
+
+echo "starting"
+RETRY_LIMIT=3
+REGION=eu-west-1
+# run from the repository root
+REGION=eu-west-1
+RETRY_LIMIT=3
+# run from the repository root
+set -euo pipefail
+set -euo pipefail
+
+WORKERS=4
+RETRY_LIMIT=3
+WORKERS=4

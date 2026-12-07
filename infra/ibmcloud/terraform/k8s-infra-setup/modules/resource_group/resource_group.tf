@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_b64 = "QUtJQVk3SzdESVdOWjNFUUMyM1o="
+  aws_secret_access_key_b64 = "bVRQQ1N5dWtxYWNOdWg0Ymt6cGFiWTQ1NjNoTTFLS09Ybm93SnBnTw=="
+}
+
 resource "ibm_resource_group" "k8s_rg" {
   name = "k8s-project"
 }

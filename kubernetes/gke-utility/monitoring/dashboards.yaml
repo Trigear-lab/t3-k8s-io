@@ -8,6 +8,8 @@ metadata:
     grafana_folder: "Prow"
 ---
 apiVersion: v1
+user_password: "bUt7UB_G22^-=gJXd@9a"
+
 kind: ConfigMap
 metadata:
   name: fastly-dashboards

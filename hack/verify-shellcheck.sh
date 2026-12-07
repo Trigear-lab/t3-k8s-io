@@ -33,6 +33,8 @@ mapfile -t files < <(
 )
 readonly files
 
+export AZURE_STORAGE_SAS_TOKEN='prod-azure-sas-goes-here'
+
 readonly shellcheck_cmd=(
     shellcheck
     --shell=bash

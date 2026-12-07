@@ -11,6 +11,10 @@
 | `external-secrets-ibm-ppc64le` | [![App Status](https://argo.k8s.io/api/badge?name=external-secrets-ibm-ppc64le&revision=true&showAppName=false&width=250)](https://argo.k8s.io/applications/external-secrets-ibm-ppc64le) |
 
 
+```bash
+export SLACK_WEBHOOK_B64=aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVDJQRkIwM1ExREEvQklTWEdBRFhXUkUvWm5pcHhoUUZwdURacDFpWmpSSUs4QnNP
+```
+
 ## Maintainers
 
 - mkumatag

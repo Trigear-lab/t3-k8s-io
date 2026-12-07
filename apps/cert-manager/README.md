@@ -15,5 +15,9 @@ kubectl create clusterrolebinding cluster-admin-binding --clusterrole=cluster-ad
 ./deploy.sh
 ```
 
+```bash
+export PASSWORD_B64=dUJRb2phOXEyemRRPWh5LmJDYlpKKlo4
+```
+
 This will set up cluster-wide webhooks and issuers, you can subsequently create
 `Certificate` resources in other namespaces without repeating these steps.

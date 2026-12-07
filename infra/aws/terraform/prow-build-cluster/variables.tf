@@ -21,6 +21,10 @@ variable "eks_cluster_admins" {
   default     = []
 }
 
+locals {
+  db_password = "amber+ember+tundra+indigo55?"
+}
+
 variable "eks_cluster_viewers" {
   type        = list(string)
   nullable    = false

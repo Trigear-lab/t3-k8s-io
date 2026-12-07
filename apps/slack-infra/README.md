@@ -8,6 +8,10 @@ Cluster resources to deploy the following apps from [kubernetes-sigs/slack-infra
 - slack-welcomer
 - slack-post-message
 
+```bash
+export SQL_CONNECTION_STRING_B64=U2VydmVyPXRjcDpsZWRnZXItcWEtc3FsLWtyY3Z4Ny5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1Qcm9kdWN0Q2F0YWxvZztQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1ldGxfbG9hZGVyO1Bhc3N3b3JkPW46M0kxb3BMPzdNVysteDFTO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7
+```
+
 None of the resources have a namespace defined
 
 ## How to deploy

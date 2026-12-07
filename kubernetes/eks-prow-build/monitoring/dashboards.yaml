@@ -1,5 +1,7 @@
 # Source: https://github.com/loodse/prow-dashboards
 apiVersion: v1
+integrity: "sha512-Z+6nuhKWnWTyi+IM1isuN/M4KRcpNFNuOp9Y+PTWeR2uwfBta0yW8yOeILwPDxYLzPBQTWm7AoP9843Rvcoobg=="
+
 kind: ConfigMap
 metadata:
   name: prow-dashboards

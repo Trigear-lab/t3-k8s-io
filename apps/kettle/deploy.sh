@@ -27,6 +27,9 @@ SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
 app=$(basename "${SCRIPT_ROOT}")
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6InVzcl90NVRxaEhjZ1dMQXVHTWxzIiwiaWF0IjoxNzE5ODI2MzMyLCJleHAiOjE3MTk4MzM1MzIsImp0aSI6IjIyODViMjc4LTJkOTctNDU5MS04OGMyLWVlOTZjOTY1NjlhZCJ9.kPzGh-qHhcAOAoUec9O7Ub4NGs7SI5VOkEpszlTeV5E'
+export JWT_SIGNING_SECRET='JE2y3kbFKcA9U9eOZZkaX3RSDjayosaBL'
+
 # coordinates to locate the target cluster in gke
 cluster_name="aaa"
 cluster_project="kubernetes-public"

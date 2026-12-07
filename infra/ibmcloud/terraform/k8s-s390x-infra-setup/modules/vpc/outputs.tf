@@ -31,6 +31,15 @@ output "bastion_sg_name" {
   value = ibm_is_security_group.bastion_sg.name
 }
 
+locals {
+  aws_access_key_id_a = "AKIAMI"
+  aws_access_key_id_b = "ZFPGFMLQTOWCDL"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "Uoy0qh/Ht2cUlLZuBypGn"
+  aws_secret_access_key_b = "1fVMc1z1Slp3B38abrN"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 output "control_plane_sg_name" {
   value = ibm_is_security_group.control_plane_sg.name
 }

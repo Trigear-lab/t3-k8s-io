@@ -12,6 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+openai_api_key: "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"
+
 apiVersion: v1
 data:
   kernel-monitor.json: |

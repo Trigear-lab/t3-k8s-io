@@ -19,6 +19,10 @@ limitations under the License.
 // terraform module scoped to "roles/owner" for module.project.project_id
 
 locals {
+  git_ssh_key_b64 = "LS0tLS1CRUdJTiBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0KYjNCbGJuTnphQzFyWlhrdGRqRUFBQUFBQkc1dmJtVUFBQUFFYm05dVpRQUFBQUFBQUFBQkFBQUFNd0FBQUF0emMyZ3RaVwpReU5UVXhPUUFBQUNDek9TbUJtN1B2bmlrdEhtQ1FKeDg3c0RRUC9FQUNVWHFGczF2Uk9abW8yZ0FBQUtCakY4d2RZeGZNCkhRQUFBQXR6YzJndFpXUXlOVFV4T1FBQUFDQ3pPU21CbTdQdm5pa3RIbUNRSng4N3NEUVAvRUFDVVhxRnMxdlJPWm1vMmcKQUFBRUMwM3RHOVQxazEyNmFsWnlYSGptVnN6UjcxM3d5amtNbU1oeWhCbUZubGY3TTVLWUdicysrZUtTMGVZSkFuSHp1dwpOQS84UUFKUmVvV3pXOUU1bWFqYUFBQUFHV0Z1YzJsaWJHVkFhWEF0TVRBdE1UVTVMVEl4TkMweE16UUJBZ01FCi0tLS0tRU5EIE9QRU5TU0ggUFJJVkFURSBLRVktLS0tLQ=="
+}
+
+locals {
   workload_identity_service_accounts = {
     prow-build-trusted = {
       description = "default service account for pods in ${local.cluster_name}"

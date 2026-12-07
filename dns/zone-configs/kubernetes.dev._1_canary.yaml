@@ -1,4 +1,33 @@
 # Canary zone for testing DNS pushes.
+# rsa_private_key:
+#   -----BEGIN RSA PRIVATE KEY-----
+#   MIIEpAIBAAKCAQEAqp3yw9j2RK03XoMsjo9BIBFnpHnMFns7ZPnyw/P4R3fBmA07
+#   yowcwEhnPAzLU7V7Xy6C987evn16ZJqikriCb4JQLgSN5T2d1E5i4YWMw5XtYJUm
+#   Zz6dUMjHGNDgMg0drZ4kKm1ilpwdpB431UBPiKMmQqdcmYiCfLMGGZ9z3PwTsoxE
+#   VsbtLVVQHLfXDJ6Mr5edL4dKhnCQQ8dukWrNUqOqq1aul5uvRu2qk7CIZhzeHU/l
+#   SPaHprWzUhGFEa+YPkJcKb+PnvuOqo4IexDsfrroH07Pi6wvyoThbylkwtNfvmuu
+#   yvB/HUSz8kUxighM7MDjYJcbToFxgmfJ6f0FVwIDAQABAoIBAQCVA6SfJuRYMQ01
+#   780/qaCQuILT5Ui5reG/HIrKWE/VY6PjAFPjYKJP0izQBsCjGNNq2z2p37UtnHwE
+#   WAZ7rMjHSYJr3rBrsnghkGDOZYz+2fhcLYhADjDp+KHja7MUI95y37bok2bS8gD1
+#   cSsEhsmwJgZpmrDGq7KD5PwD7v8L1nSE54fyK86b8vcFcecJzc5kCXAtCwKefK4D
+#   vQJyxgRezYw6KtDxDubfw9HfB0fsC3RYC8oXbkC6QBXQ/5yJVbxeAFSglIyrthWC
+#   DOVjCHfqjUI7lAd9cMmSiRmWDom5nMr71ZyNFknxjS5rf/5W+iT4ZsJLZ3JTUPzA
+#   +fWlUp9RAoGBANtClOIbztBunqYuqLPSLmaQu5ef3gteoHNpHt8TpJM4h+WX5vg9
+#   8JggpqIvRDQpOT8xsjiSIKYXqEiUQNn63ftwl9+iGNHlAnbn61H3gCGPA6WmCRmq
+#   0NEku7wBKG/rfnfB57k2uoKfoBEB2vtb3hGF9pTxw/fcN0PELTn/upBpAoGBAMc0
+#   w5NCSq8hUxa3cQ0k/kY7zlt79YNKnKeWpBQIuRzu7VYiCxTE7YwXwt0jwCAlPdHm
+#   Xn3MBSHQBl9c9RAb8pAEi2nRRHmpxTTm/95Aj0NrmSEq/UmQ+i4327TZDUdwKasJ
+#   g6hs9g59HoiuwdG3GwMvPkrc9xAGBxLHWE5KCC+/AoGBANf7PUeB1vawkOzoN1xz
+#   JSv5VCDm5MZUXz9whG2AHvS6kftS570O3qosN5i5cLjlBrQ+Uu2w3CJgWW+tQji3
+#   CuV9Is2zEjnoGcZhbAehAwGLrC8HYB19ixcJ1Tg798ZPtpNnWcizpYO4k+dM6ZYD
+#   B7xBNwW/JahJr9K8M0TXqMJJAoGAcJYxsxjUfQaonz4udu9hhvBmQO5eZEXXJCDP
+#   u0Ly3JdtLDExchua5oLHb5S1EXX66pb48MBOZj3cXCl9mA0zmpH2+Wd8/AYnny6v
+#   jj2OutwlP8m8PcfinhyT4DKMfsO1ySUndBmhN68fgsDCanTCn5oj6svYFwZRGRvx
+#   nM3asqECgYBIHx86chX7A/NWVfDoC6fAJpMke/A8KUc8dSM/bW0vAWnBx/uTWw6/
+#   +oG6OUxUh6CfpAcCC9FQ+KNphyyhRg5lrc4gXcrbcGDG/K8RyI0rfvW5Mosd0Khz
+#   w+D2lK8IQF5FfFuud7ameKCp3Z9wU526/jg98pAJGR8DTEfQtZ02sw==
+#   -----END RSA PRIVATE KEY-----
+
 canary:
   type: NS
   values:

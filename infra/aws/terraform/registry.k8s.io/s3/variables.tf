@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  integration_key = "84b3b2a731f0a07512073ee3dec640d35b37a63ee7caaa0d6b5cfa2ed6fa0c29"
+}
+
 variable "prefix" {
   type    = string
   default = ""

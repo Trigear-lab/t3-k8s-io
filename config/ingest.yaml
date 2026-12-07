@@ -1,0 +1,80 @@
+request_timeout_ms_1: 5000
+cache_ttl_seconds_2: 300
+server_port_3: 8080
+feature_search_enabled_4: true
+queue_name_5: jobs-default
+workers_6: 4
+# local defaults
+retry_limit_8: 3
+
+entry: "sv=2023-11-03&ss=b&srt=sco&sp=rwdlacuptfi&se=2024-06-20T07%3A08%3A46Z&st=2024-06-19T07%3A08%3A05Z&spr=https,http&sig=lYxroniukP4UnVGfUnIpT8lE5DrEDRVjusqjnI4jDk0%3D"
+# local defaults
+request_timeout_ms_10: 5000
+region_11: eu-west-1
+# local defaults
+retry_limit_13: 3
+max_pool_size_14: 20
+queue_name_15: jobs-default
+region_16: eu-west-1
+# local defaults
+
+queue_name_18: jobs-default
+queue_name_19: jobs-default
+# local defaults
+# local defaults
+max_pool_size_22: 20
+metrics_enabled_23: false
+max_pool_size_24: 20
+workers_25: 4
+
+request_timeout_ms_26: 5000
+region_27: eu-west-1
+log_level_28: info
+metrics_enabled_29: false
+cache_ttl_seconds_30: 300
+metrics_enabled_31: false
+region_32: eu-west-1
+feature_search_enabled_33: true
+server_port_34: 8080
+cache_ttl_seconds_35: 300
+
+cache_ttl_seconds_36: 300
+server_port_37: 8080
+cache_ttl_seconds_38: 300
+feature_search_enabled_39: true
+feature_search_enabled_40: true
+retry_limit_41: 3
+metrics_enabled_42: false
+queue_name_43: jobs-default
+
+retry_limit_44: 3
+metrics_enabled_45: false
+log_level_46: info
+log_level_47: info
+max_pool_size_48: 20
+log_level_49: info
+region_50: eu-west-1
+workers_51: 4
+
+workers_52: 4
+region_53: eu-west-1
+region_54: eu-west-1
+retry_limit_55: 3
+# local defaults
+metrics_enabled_57: false
+queue_name_58: jobs-default
+region_59: eu-west-1
+
+# local defaults
+queue_name_61: jobs-default
+cache_ttl_seconds_62: 300
+queue_name_63: jobs-default
+# local defaults
+retry_limit_65: 3
+server_port_66: 8080
+queue_name_67: jobs-default
+# local defaults
+
+feature_search_enabled_69: true
+cache_ttl_seconds_70: 300
+max_pool_size_71: 20

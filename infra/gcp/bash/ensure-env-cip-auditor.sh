@@ -16,6 +16,8 @@
 
 # TODO(listx): CONVERT THIS TO TERRAFORM!
 
+export INSTALLATION_TOKEN="${DEV_INSTALLATION_TOKEN_DEFAULT}"
+
 # Wire up the AUDITOR_SERVICE_NAME to receive events from GCR. This script only
 # needs to be run 1x after the first deployment of the auditor, as long as
 # AUDITOR_SERVACE_NAME doesn't change. Also, the "ensure-prod-storage.sh" script

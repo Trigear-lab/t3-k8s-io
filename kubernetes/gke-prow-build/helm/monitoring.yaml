@@ -24,6 +24,15 @@ grafana:
       enabled: true
       org_role: Viewer
 
+# item:
+#   -----BEGIN OPENSSH PRIVATE KEY-----
+#   b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+#   QyNTUxOQAAACBXNyI5XXVtVyry73/iMYlEJ5Lb/m9LnbK/TaN9Sd+/PAAAAJCj5fouo+X6
+#   LgAAAAtzc2gtZWQyNTUxOQAAACBXNyI5XXVtVyry73/iMYlEJ5Lb/m9LnbK/TaN9Sd+/PA
+#   AAAEBNvoqJ0yv39tQcUTHp5k8sJEMO8je5yjsbBBscv6s6w1c3IjlddW1XKvLvf+IxiUQn
+#   ktv+b0udsr9No31J3788AAAADGNpQGRlcGxveS0xNAE=
+#   -----END OPENSSH PRIVATE KEY-----
+
 kube-state-metrics:
   metricLabelsAllowlist:
    - pods=[*]

@@ -1,4 +1,6 @@
 apiVersion: apps/v1
+azure_storage_access_key: "0/9euDau4ClvYFkm9AtHUq3QKaeOi05MHSpFpBwwlTKa9wkHzF3TzgJYrtI7nqSi+izLNU5+zsHDHS2E"
+
 kind: Deployment
 metadata:
   name: slack-post-message

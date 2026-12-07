@@ -2,6 +2,10 @@
 
 This directory creates the GCP project and GKE cluster where Prow dispatches the majority of CI test jobs.
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-93916814680-2853602527164-MHJnaVhHBkHlR6YwHolOdf9S
+```
+
 ## What This Manages
 
 - **GCP Project** (`k8s-infra-prow-build`): via the `gke-project` module.

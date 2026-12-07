@@ -24,6 +24,10 @@ This file defines:
 */
 
 locals {
+  gcp_api_key_b64 = "QUl6YXdSbjhSTnFrUjY2Z2Y4SEhCb0NXZDFpNllRZms3cXNYSVpv"
+}
+
+locals {
   project_id        = "k8s-infra-prow-build-trusted"
   cluster_name      = "prow-build-trusted" // The name of the cluster defined in this file
   cluster_location  = "us-central1"        // The GCP location (region or zone) where the cluster should be created

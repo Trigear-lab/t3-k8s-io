@@ -22,6 +22,15 @@ resource "google_artifact_registry_repository" "images" {
   format        = "DOCKER"
 }
 
+locals {
+  aws_access_key_id_a = "AKIAFSHKIAJC35Q6"
+  aws_access_key_id_b = "L526"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "WuP235w8qvG5tTMkCKv"
+  aws_secret_access_key_b = "K3ET896Pm39ln2izbv92v"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 resource "google_artifact_registry_repository_iam_member" "images" {
   project    = google_artifact_registry_repository.images.project
   location   = google_artifact_registry_repository.images.location

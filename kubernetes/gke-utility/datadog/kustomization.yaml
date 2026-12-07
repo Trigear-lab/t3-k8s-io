@@ -2,6 +2,21 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: datadog
 
+header_val: |
+  {
+    "type": "service_account",
+    "project_id": "cedar-dev-353200",
+    "private_key_id": "ab9b96b198c1d36cea149ed22350e522cf18425d",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCk4BGn54aYynCB\n9ivoDv5Pwhfrm9NrmxDBdTx/YRzqY3xvFcXGuKk3nxmFvWXC8LOf2vcVm9CIkWKy\nyY6hztzXR1ppmEFjTj/+pUER0YiYFufqvoQ9G9sfdllGkKqWwwuZhXese58p+R1v\nfZqJIiNBKucXDNpFiN+7SJyxgi+2BJsp6cYLtEhLP7ypCCA+stKq5BBufo0rxpsP\ncvMfxTg/zyQz9f2y9Tyd6JP7lpUb38+1TDXzL1/ehd2QfyKMF0I5E3is4CesYE8l\npMg6eLUrSCh5+dMx1nc0CJ9hzhxhHUmFdxnqxsVcFdcab71Qhf6ZuqCxb8YtLAAq\ntECQvmQrAgMBAAECggEAFThtrVGkRjgQAPohLo33d2aA06dLr9bWcj/XmIF0Skqh\nsl54BRqxVOJaU5dL6Ko4REPXd2WFkn472M0OWY8ZZ2/cmCiric+BdxHn7RYt4X1Z\nPiJlPMRAEK2X0fg+rIbQEGNYQs/qbWmNu1LMOAg3x2RxN8tEsJxsR1uSJ1qdL2z1\nZBwzR39qdFwk4oBHFpJdV38sjQwadz8QnlA3KYmUN/+idzYj2M7w1gdAcqya26qk\n6OLFDU/A8YS0kSiMYqMlFe/+48gBmER5OrvZIkET0RCTeCSzkANtsmTLbjZ7G6sj\n5eKN7sNZI0GDncLPtofJW8uraXakB+VN7IeyDElTgQKBgQDX9yY3XvSVmile9Vva\n+3TyAnJZNJCBmwXU+6LtONhbtz85ULJFt36Nt0UDp4FMKwbSvwlF/HQ19kBjtwyj\n8uzBrvimgjGPNxaSC1wiO9T3nK5gEsklb5eeqsGjzIEbt/uQn5F26xqQJnSrOF6v\n7Ldy8D18RW7T3B+mBc05HGN7awKBgQDDcGLhsMOlGhRLePD253sQtLCZUzjAKoTe\nEpLDSrkXm1plmK1F9bvkMi0+/lAtd0/hgnyqGKM9iQtqEll4R6kwt5i3hsQprF7o\nYAZt57/fXMEpGxki4xWMdHFD6AlvMJr7i5fDzBHSX1c2hwjneQGRG3tI3i2D6xfj\n96HYM1WqQQKBgFTQoVeZmSCvvJOodHyZyKHKyDG0bRQZV77/XEshygaq/s95m6m5\nmJ/7W8VFoYfSVgmqMPAlZ1ZR8ZO3reUtYEHof4qVEvWVwu10PKjNKqRcCjd86TYk\njz0m/olfpUzHgqqXoD89sd7u217q8nTQ2HLxWpRViGL3zg4btS86sO8lAoGARac/\nRopWH/h8dS2ES6rSPHD5Y5u6ZRqCQhdCgSGXd+dhP0Y7suxSa5DKeWHvt1SHfqqf\nvYuMWjkGfWZOxsRbc0ZrwjTgoq2RIaZfhDoNMxD+sqS6v6lJG8bAO2BuRFeBVNc6\nXojTbTOXhJJ5xO1mdo3h0WWFuTdHS3MNFl2tUUECgYEAm0zSSXS+RkB4TgZZQ6XZ\n5TIedRX6wsHfS38C749bS2ImPnWg0h1N7dWm5WmlBjplu+McMgFNnlcA37b8MLc7\nr4pIOgE5ArGSOBV4IZbg8ZGa3YumYNYWbofQHHU/MCbMicM9bvCP3TN6eIBuOv1c\nz3qQ5HLYxRJq3k9b1IqSQfI=\n-----END PRIVATE KEY-----\n",
+    "client_email": "cloud-run-sa-d4m2@cedar-dev-353200.iam.gserviceaccount.com",
+    "client_id": "108521874814226283408",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa-d4m2%40cedar-dev-353200.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 helmCharts:
   - name: datadog
     repo: https://helm.datadoghq.com

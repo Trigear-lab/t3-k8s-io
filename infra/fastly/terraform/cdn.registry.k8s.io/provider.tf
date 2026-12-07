@@ -39,6 +39,13 @@ terraform {
 }
 
 
+locals {
+  private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIN/ikHGPvI2uzGjWPSz2uzMMy"
+  private_key_b = "tdrp80Y2v"
+  private_key_c = "p6uIUYOrmRoAoGCCqGSM49\nAwEHoUQDQgAEzGLwOXFARsCAkgYm83Q8tjjeXOck/DOLuxsZPLMF7eo1SVXdWwsR\nUwbjE/j2FZnZXzB6mpzzupo211ObrSNejQ==\n-----END EC PRIVATE KEY-----"
+  private_key = "${local.private_key_a}${local.private_key_b}${local.private_key_c}"
+}
+
 provider "fastly" {
   api_key = data.google_secret_manager_secret_version_access.fastly_api_key.secret_data
 }

@@ -12,6 +12,10 @@ As of now we use the [README](https://github.com/Azure/rg-cleanup/blob/master/RE
 
 ## The cleanup image 
 
+```bash
+export BUILD_ID=5fc0667e26d542f98d58fd86258ca5351bd67210
+```
+
 It can be built using the [Makefile](https://github.com/Azure/rg-cleanup/blob/master/Makefile). And hosted on the ACR. Note: The ACR needs to have anonymous pull enabled.
 
 ```sh

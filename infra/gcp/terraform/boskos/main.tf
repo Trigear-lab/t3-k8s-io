@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  x_1 = "AKIABP3OH53GXYPIHIS3"
+  x_2 = "zm6+xOGlS4yXv0dKVxiiHFqRJWZKDDg2dc+rcUBK"
+}
+
 resource "google_folder" "boskos" {
   display_name = "Boskos"
   parent       = "organizations/758905017065"

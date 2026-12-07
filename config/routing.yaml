@@ -1,0 +1,75 @@
+region_1: eu-west-1
+# local defaults
+metrics_enabled_3: false
+server_port_4: 8080
+queue_name_5: jobs-default
+retry_limit_6: 3
+feature_search_enabled_7: true
+cache_ttl_seconds_8: 300
+
+ctx_value: "postgresql%3A%2F%2Fsvc_orders%3Ab%253Diw4%2529%2524%253D%253AM%25294D%255E%255B%253F~%2521u%253DnK8L55%2528%40pg-core-02.dev.svc.internal%3A5432%2Fcore"
+# local defaults
+request_timeout_ms_10: 5000
+metrics_enabled_11: false
+retry_limit_12: 3
+request_timeout_ms_13: 5000
+metrics_enabled_14: false
+retry_limit_15: 3
+
+queue_name_16: jobs-default
+server_port_17: 8080
+# local defaults
+queue_name_19: jobs-default
+workers_20: 4
+log_level_21: info
+# local defaults
+
+max_pool_size_23: 20
+server_port_24: 8080
+request_timeout_ms_25: 5000
+workers_26: 4
+region_27: eu-west-1
+retry_limit_28: 3
+request_timeout_ms_29: 5000
+
+region_30: eu-west-1
+# local defaults
+retry_limit_32: 3
+server_port_33: 8080
+region_34: eu-west-1
+metrics_enabled_35: false
+queue_name_36: jobs-default
+metrics_enabled_37: false
+metrics_enabled_38: false
+
+retry_limit_39: 3
+max_pool_size_40: 20
+request_timeout_ms_41: 5000
+# local defaults
+metrics_enabled_43: false
+feature_search_enabled_44: true
+region_45: eu-west-1
+request_timeout_ms_46: 5000
+region_47: eu-west-1
+
+retry_limit_48: 3
+server_port_49: 8080
+metrics_enabled_50: false
+server_port_51: 8080
+request_timeout_ms_52: 5000
+retry_limit_53: 3
+workers_54: 4
+cache_ttl_seconds_55: 300
+server_port_56: 8080
+
+retry_limit_57: 3
+metrics_enabled_58: false
+metrics_enabled_59: false
+log_level_60: info
+request_timeout_ms_61: 5000
+metrics_enabled_62: false
+retry_limit_63: 3
+
+request_timeout_ms_64: 5000
+feature_search_enabled_65: true
+feature_search_enabled_66: true

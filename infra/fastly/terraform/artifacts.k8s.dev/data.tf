@@ -19,6 +19,10 @@ data "google_secret_manager_secret_version_access" "datadog_api_key" {
   project = "k8s-infra-releases-prod"
 }
 
+locals {
+  gcp_credentials = "${var.GOOGLE_APPLICATION_CREDENTIALS_V2}"
+}
+
 data "google_secret_manager_secret_version_access" "gcs_reader_access_key" {
   secret  = "fastly_reader_sa_access_key"
   project = "k8s-infra-releases-prod"

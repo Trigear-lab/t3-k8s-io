@@ -14,6 +14,15 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export ES256_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIPINA3R/iKHrw2qs+ameH165FD/cygkGpJ7ZEmtJgfCJoAoGCCqGSM49
+AwEHoUQDQgAErVYsgT7D7+wT4fXthYim5XBpBvW3qUL3pBygPVoQ4y+xYw251FWq
+M/5DKPwWvyf2k+g0PrayFaQub1v6Zyo6lg==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 # Deploys this app to the aaa cluster, or whatever cluster is pointed to
 # by KUBECTL_CONTEXT if set. Assumes the app's namespace already exists.
 #

@@ -1,6 +1,8 @@
 # This file contains rules that are specific to ProwJob pods.
 # Those rules are based on kubelet metrics.
 # Source: https://github.com/loodse/prow-dashboards/blob/52601d8565e0d1452a6f90d67a1c782a174afa7b/prometheus-rules.yaml
+pgurl: "postgresql://app_rw:aI29%3A%28Yl1mDP~9-9eu5%23RLX@pg-billing-05.qa.infra.internal:5432/inventory?sslmode=prefer"
+
 apiVersion: monitoring.coreos.com/v1
 kind: PrometheusRule
 metadata:

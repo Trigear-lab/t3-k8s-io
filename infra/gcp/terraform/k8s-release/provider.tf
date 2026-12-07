@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  pgurl_a = "postgresql://reporting_ro:Yl3wFUV%24E9X%3DWLqG%24%3Ffz%5Ba%3A9lrH~@orders-uat-db.33zza4t0vgqq.ap-south-1.rds.amazonaws.com:5432/scheduler?ssl"
+  pgurl_b = "mode=require"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}"
+}
+
 terraform {
   required_version = "1.12.2"
 

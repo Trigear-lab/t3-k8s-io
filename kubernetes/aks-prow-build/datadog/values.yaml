@@ -36,6 +36,21 @@ agents:
       operator: Equal
       value: arm64
       effect: NoSchedule
+# google_application_credentials:
+#   {
+#     "type": "service_account",
+#     "project_id": "meadow-prod-503999",
+#     "private_key_id": "528b616dd0ccac9e6728c9e09a142f2909b92dc0",
+#     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC67MXZOrKO1EZN\nm41M/6i8SJRFq2+TVwrvN/HLIKOxLJVoMatPBSE7FNgbyrky9fvGLcKYMnlgvQ4m\n8khwJ6MOyUWvQpRx218sVmaWTUJcbeAE5865wnvaVjh4OxfrfUTNsceU+c4pPrzC\ncrxpTx7hzxCjTYsVkuPlUXYOhEfqTcghuf9C63CYqKPP8UUWuaXgdsIWlKESfwze\n8BMZUljXsF/mlZfesCzXYrZ0bN0aNoLO+HR79XKoH4P97CYXjYuRhyZxsvDomWjT\n0vsSsHzq3oQDHyboQGe9OOqwABnPU0N7pmpFfPbO9JNSDaQLi19qxkEj7xJCVJha\nJGbW3OTLAgMBAAECggEAeDBj6pA2XWYaKi55hWfhe+cDB2T64fcWvcfv/ZboCbTM\nAGnnZ3C59D4r0nrf5+eIUt37gFb7+nq1Dc+9SfgCfTBnURBzWF4gbObFIaFdqQax\nAxZ1srVdY38K4ivE7pLmWYgU9zJEH/sJ7dFOWjwYdELqxMXIRz/irwFY8m6Vuw3c\nmT8AN1RaeUzg0biwLlxa8Y3xvNBLV4jLXs9jpW2bm79vVwsyLMfK+g9RCqcwOx4a\nN976cADGWHzjgkHM01IOpA9qesjpnvb3kjO05hoQNZKjet6fiGwan/YvUiinxc/4\nIFAyGerOtyZ4/tUdrhNjQK2eBzR4M2crSjemsP2c4QKBgQDlw60t2CfkGzEkl2KG\ni2BmQtRKXn2AIY8gOAtL95xhQykfjbUnTviT2WtJG/Eib2+jgWCBH4/3E5KFgshG\nLOZDf9MlQ3asLwLVgHpMxC5rMZQA5UOq3zf94cFt922r44I+x6zNd0XbbKjgi+Yp\n2b4iA20kJjttPRrwrivNdy9rkQKBgQDQRNc4bMuqlqJIjBNPdEQUtSiB8ezn0uUU\ntSplZvKSiVNVLpWfhCgJo1eMGR/WYUcibvgZkUqS6D2IBvaoLsAUmAYjGllgxks1\n0Ox8/WrdzUXpuPeOJR1E5uCDKiQCGMxfC2sl7Tkpn9RepM0R9lsr0mYXbWJKQKyZ\nLJT95rCEmwKBgGhaL9xDcRKruu0YiFn9EUJAlfRU6AD6vOtwKMlO40pVW2cGUEFT\nH5jexVhGBYWTQQvspazfbd5UmFZk6Jrep5H+iyJAerSHAW2AVYtqCn8K3GJvvgTs\nLpzzHIvaNYg84xmqTHRg+GxI9IZPY7CcQTtnfPlPF+xsNUEcia5etD3RAoGBAIrm\n7tduECOU1WUnLxXVyDY7YGnSLRusFybJcR4yG+RJfG+aYyYBYSaUbyY793Tmaif3\n9LYwpZj3FVqsskMW8vqJLcapoySc+7pHvgHajjSh3Ff2Cf0embfDd8djCqLvYRae\nqfagkXhGZcA9j5vEP6gpafeD94LoQXTjO/derSmzAoGBAOLO3s98NKiPYNfnITXG\nHqCWL25Ip8A+nXQrXlNYR1yPnVC0mtcnosNfmXs3j0mQxXeTmkF1b3Rup2PyFtZR\nVDyUUTTjAl91+PowVWkrY0AW1V4l8ktjdu/0jjShtkgBSADOqbbNpSYxyKK5zd5t\ngJYCGLaK6fY8g8pJZnzItqsA\n-----END PRIVATE KEY-----\n",
+#     "client_email": "pubsub-worker-ul4n@meadow-prod-503999.iam.gserviceaccount.com",
+#     "client_id": "159713752334316995869",
+#     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#     "token_uri": "https://oauth2.googleapis.com/token",
+#     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker-ul4n%40meadow-prod-503999.iam.gserviceaccount.com",
+#     "universe_domain": "googleapis.com"
+#   }
+
 providers:
   aks:
     enabled: true

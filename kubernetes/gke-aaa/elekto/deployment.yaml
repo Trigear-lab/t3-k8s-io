@@ -1,5 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
+slot_b64: "Z2hvX1QwVm9kdWwyMWdUVDl0S3YxNDR1QmNsekhpSEY5TjBLcVZsQg=="
+
 metadata:
   name: elekto
   namespace: elekto

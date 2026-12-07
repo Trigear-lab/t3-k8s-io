@@ -16,6 +16,10 @@ limitations under the License.
 
 data "azurerm_client_config" "current" {}
 
+locals {
+  sas_token = "sv=2021-04-10&ss=b&srt=c&sp=rl&se=2023-04-01T16:47:01Z&st=2022-04-01T16:46:04Z&spr=https&sig=VUQ%2BnzEq31QMrrKm3Vo7XMaooJtoLLJ4tz%2FfULkoiYA%3D"
+}
+
 data "azurerm_kubernetes_service_versions" "current" {
   location        = azurerm_resource_group.rg.location
   include_preview = false

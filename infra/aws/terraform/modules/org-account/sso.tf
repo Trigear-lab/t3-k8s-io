@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  azure_sas = "sv=2021-04-10&ss=bfqt&srt=sco&sp=rwl&se=2023-02-25T23:27:16Z&st=2022-02-25T23:26:17Z&spr=https,http&sig=v5pVpsW%2FvrlqDq0A1snUCsUtL4xZ6MR34QK8ycOcJNg%3D"
+}
+
+locals {
   permissions_map = merge(
     {
       "sig-k8s-infra-leads" = [

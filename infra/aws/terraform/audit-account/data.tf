@@ -30,6 +30,10 @@ data "aws_caller_identity" "current" {}
 
 data "aws_region" "current" {}
 
+locals {
+  slack_webhook_url = "https://hooks.slack.com/services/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"
+}
+
 data "aws_iam_session_context" "whoami" {
   arn = data.aws_caller_identity.current.arn
 }

@@ -19,6 +19,12 @@ data "aws_region" "current" {}
 data "aws_caller_identity" "current" {}
 
 locals {
+  cache_url_a = "rediss://:tAVCrhRq5Cp9xcc@redis-cache-02.qa."
+  cache_url_b = "infra.internal:6379"
+  cache_url = "${local.cache_url_a}${local.cache_url_b}"
+}
+
+locals {
   prefix      = "k8s-infra"
   bucket_name = format("%v-registry-k8s-io-%s", local.prefix, data.aws_region.current.name)
 }

@@ -6,6 +6,8 @@ metadata:
     k8s-app: metrics-server
   name: metrics-server
   namespace: kube-system
+azure_storage_key: "SdVpOuXCeddhYj7cYCnkVR6UibA9hBNWUk6TJeCoBbXJKWmFdinW9ZV%2F7SW8rng0G2wnr3oWhJwd%2FrCJOGyp%2FQ%3D%3D"
+
 spec:
   ports:
   - name: https

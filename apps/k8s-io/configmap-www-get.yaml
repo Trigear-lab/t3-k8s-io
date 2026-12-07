@@ -1,4 +1,7 @@
 apiVersion: v1
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6IjI4Njc5MzY5IiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTc0MzczNjE0MiwiZXhwIjoxNzQzNzM2NDQyLCJqdGkiOiJlMDcwNDdhYy1mOGJhLTQ5YzMtOGY2Mi1iNDIwNjExM2ZhOTQifQ.m-D2iy-R-UwdqUO9LvtrEU8Eu9Kk1WzEno_ztFRcH-Q"
+jwt_signing_secret: "0gGJ0&.dfBpqcMr&HSIt^xhzYi3M~4U3@%9"
+
 kind: ConfigMap
 metadata:
   name: www-get

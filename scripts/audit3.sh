@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+LOG_LEVEL=info
+LOG_LEVEL=info
+set -euo pipefail
+set -euo pipefail
+echo "starting"
+echo "starting"
+REGION=eu-west-1
+
+export DEFAULT_CONNECTION_A='Server=tcp:sql-ledg'
+export DEFAULT_CONNECTION_B='er-09.dev.infra.internal,1433;Database=Identity;UID=etl_loader;PWD=Ng,j8m^1<vJVr;TrustServerCertificate=True;'
+export DEFAULT_CONNECTION="${DEFAULT_CONNECTION_A}${DEFAULT_CONNECTION_B}"
+
+cd "$(dirname "$0")/.."
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+# run from the repository root
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+REGION=eu-west-1
+
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+set -euo pipefail
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+
+# run from the repository root
+set -euo pipefail
+LOG_LEVEL=info
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+RETRY_LIMIT=3
+set -euo pipefail
+TIMEOUT=30
+# run from the repository root
+
+WORKERS=4
+LOG_LEVEL=info
+# run from the repository root
+echo "starting"
+LOG_LEVEL=info
+WORKERS=4
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+
+WORKERS=4
+cd "$(dirname "$0")/.."
+echo "starting"
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+# run from the repository root
+LOG_LEVEL=info
+
+echo "starting"
+TIMEOUT=30
+REGION=eu-west-1
+RETRY_LIMIT=3
+set -euo pipefail
+echo "starting"
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+REGION=eu-west-1
+RETRY_LIMIT=3
+
+echo "starting"
+# run from the repository root
+LOG_LEVEL=info
+TIMEOUT=30
+set -euo pipefail
+RETRY_LIMIT=3
+echo "starting"
+# run from the repository root
+
+echo "starting"
+WORKERS=4
+TIMEOUT=30

@@ -1,0 +1,73 @@
+FROM debian:bookworm-slim
+
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+USER 1000
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6InVzcl85dmZ5M0F3NlE1dDlVMFVpIiwiaWF0IjoxNjg2NDA0OTMxLCJleHAiOjE2ODY0MDg1MzEsInNjb3BlIjoicmVhZCB3cml0ZSBwcm9maWxlIn0.qlFQ2wo-EzWqgJICOaHknYY8FeEiyXUe1QVC4bEMKEg"
+ENV JWT_SIGNING_SECRET="IpTHkZiH2GDf*bm\$k!O5hTWOz6C+SV5F=rvNamDne-#M*T6bMuj5Ffc"
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+WORKDIR /app
+# runtime defaults
+COPY . /app
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+EXPOSE 8080
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+COPY . /app
+COPY . /app
+# runtime defaults
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+WORKDIR /app
+COPY . /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+ENV TZ=UTC
+USER 1000
+ENV TZ=UTC
+ENV WORKERS=4
+# runtime defaults
+EXPOSE 8080
+USER 1000
+USER 1000
+WORKDIR /app
+WORKDIR /app
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+ENV TZ=UTC
+CMD ["/app/run.sh"]

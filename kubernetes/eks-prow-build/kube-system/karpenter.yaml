@@ -2,6 +2,36 @@ settings:
   clusterName: prow-build-cluster
   interruptionQueue: karpenter-queue
 
+# private_key:
+#   -----BEGIN PRIVATE KEY-----
+#   MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC4NO4mDuH4co1X
+#   WWgxMReYvGwSkpbL+mcETQgBHLJuA248cPBf81aTolgPF8qNisD9PkTR4T9wXihx
+#   su04A7MrrFuXnRS8tUkQJNuI5tvthrCPxTXZt31JlN16SyioWf2LHxZqUH8mlZfQ
+#   T+nkmwAK50ioQ1F/SedgClkPmoE+auGtG5WVB0WEVX5xYlOUck7FHdhKKONLIciw
+#   Tx1vy59gSlrrQVG4Mud7CSp0ijlb8cWyaAJrPL/D68MuofMmG6HLXa9GmO53tZEb
+#   lx9FN07Xi1Es8x16wkQ1ljgpdACGy6yazuATGvqTf0yDaq+DPsD2lc9sEhPzt/0r
+#   84zhUGixAgMBAAECggEBAKaIa7kKgW5sma2bjd/TIyMZTZco4Z29Xr77qT3gJMvi
+#   3BlWfWoxg1brUTMr7hoylDEex3b7ba/34BaSjXWzmprkMtYJ1AKa3lfzCmplU/UU
+#   bLE9uGaBRYptRCHYqwQwf1D0JP6ukZVfbqWMaccb/ljdKcm9OoOaW8xu7n91zlyP
+#   GL87RWbdd3ANvoIPjzlg7lUQXLouK3ROVdkYEEnWum2aZ/L4sDVe+WkD25Aj5T+/
+#   tfSPhnDdGi1m8SOqSgQxWxIjw744Imx98M7Zz9M8oY9QyEDshnisROKB4NQtl/1L
+#   cSfOdbbRpKZkrSW6iL4cGXMpYsjRgkL+X0mA/Of3+XECgYEA6AYxkRioG9jYn37S
+#   f7nIa4wFEWPFFAb3m+09b9B5o7lgstf7E66eR8Onb3QrP2osl0Hg5iXyRh0K8H9y
+#   G3lGqZwCXPS0+UMxjS/eN6IrY2Q/guIfHHDftNb8chie+nMDFTQyevebU2uAVp1x
+#   d4QaVtME0sFfzJHbLz0F549QlnUCgYEAyz3OurDxXe+LCCjed9/UoBdyt/Kk2xKk
+#   KFTUcn5K2SqrmpjlJDHcswETRZbmSZuKjwvGRWgl+2OHuywppMHhiHcwm25rv12s
+#   bifqkIjkH0hExOnI/ARdPJOKHSVXRIRTABQZaML17VVrJlUJD5YTRq6G0gvJYsco
+#   4yPcUEDsmc0CgYEA3WVjkKctafz9nxt9sqDM7EpcX56K5DRNuvyiXfpYx3BRI/ZR
+#   PxOlNqcsMn5v8f/W8rHK7vEQf/SghqGleS+8zITwAFEECsEiHC2r5fwZWKrEq5gm
+#   xZWy8LUfh6OUtzhdnbMD5DA2h2ARwxRSvA9SrryGYrBgQCyBME8TPkSTSi0CgYA6
+#   FPLEZZbE2pUoAs35Ag14ptrQ+NXmCYDCSePgyHjJcSlTaAhr/JfuzAre403ykTHa
+#   yWmjIi1gl0QN2IQaIpI6dp18feTq7nE9lcix/3z596Q3hfw7EWA31I4u4CH9Ybd6
+#   mUPdrYGsjrGtZbXOL3xYwb2jv1yRDwt/RhtLEBLNrQKBgHxfVeQh5/l9OSNYXhEw
+#   /q4a/SGwD6Rg3OjlelpjbMq6o4HzkRIxGlPuP43r/9hyMmLxhuwkIHO/h4JeC47T
+#   l8mMK9GHtAUVWyh2215J3X9oBxOYxRnhlixW+ELZFSD2YXP0o8v+7uJYl6PB54ST
+#   IaJeu6CwzbPKdHa3ehCKxCZ2
+#   -----END PRIVATE KEY-----
+
 controller:
   resources:
     requests:

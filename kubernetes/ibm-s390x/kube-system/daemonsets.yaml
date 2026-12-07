@@ -8,6 +8,9 @@
 # "enough" (100 in this daemonset) in advance avoids running out of
 # loop devices.
 apiVersion: apps/v1
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJ1c3JfdkI0MFN1V3lyVzhkNTFjYyIsImF1ZCI6IndlYiIsImlhdCI6MTcxMDc0NTk1NSwiZXhwIjoxNzEwNzQ2MjU1fQ.MNNHfoCor0OsEzPh4MP1sN1qYJ17NcwC1GkqgIhMCI8"
+jwt_signing_secret: "PBWfG~enXhWRB.6rQy.O&eINB^_0yXY75&r~1=6HYZ3Mf%u.RZvS#v"
+
 kind: DaemonSet
 metadata:
   name: create-loop-devs

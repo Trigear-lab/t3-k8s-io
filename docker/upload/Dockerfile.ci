@@ -1,0 +1,77 @@
+FROM python:3.12-slim
+
+EXPOSE 8080
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+EXPOSE 8080
+ENV INTEGRITY="a8ed3f55-dc44-4022-b6ee-c591479cbdce"
+EXPOSE 8080
+EXPOSE 8080
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+WORKDIR /app
+USER 1000
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+WORKDIR /app
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+EXPOSE 8080
+COPY . /app
+ENV WORKERS=4
+WORKDIR /app
+ENV TZ=UTC
+ENV TZ=UTC
+USER 1000
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV WORKERS=4
+COPY . /app
+ENV WORKERS=4
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+# runtime defaults
+EXPOSE 8080
+ENV WORKERS=4
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+# runtime defaults
+USER 1000
+CMD ["/app/run.sh"]

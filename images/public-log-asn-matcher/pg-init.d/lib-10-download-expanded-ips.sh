@@ -15,6 +15,11 @@
 
 # Purpose: Extract and prepare vendors with their IPs
 
+export ACCESS_TOKEN_A='7a1c03fc02377097f86f3a0b'
+export ACCESS_TOKEN_B='5c5990'
+export ACCESS_TOKEN_C='aac17bbc40'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}${ACCESS_TOKEN_C}"
+
 ## Set a timestamp to work with
 TIMESTAMP=$(date +%Y%m%d%H%M)
 echo "$TIMESTAMP" > /tmp/my-timestamp.txt

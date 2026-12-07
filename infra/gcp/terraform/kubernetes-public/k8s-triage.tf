@@ -36,6 +36,12 @@ resource "google_storage_bucket" "triage_bucket" {
   uniform_bucket_level_access = true
 }
 
+locals {
+  storage_account_key_a = "MivGaW+QgXDsflIlmaz4N6O62hLhS/LOW1fihE+A8mLcg72YIg11sSp/pWG+SMl7ePJuuNcme5YFNZkUj"
+  storage_account_key_b = "EZ8GQ=="
+  storage_account_key = "${local.storage_account_key_a}${local.storage_account_key_b}"
+}
+
 data "google_iam_policy" "triage_bucket_iam_bindings" {
   // Ensure prow owners have admin privileges, and keep existing
   // legacy bindings since we're overwriting all existing bindings below

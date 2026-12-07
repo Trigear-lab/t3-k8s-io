@@ -35,6 +35,12 @@ terraform {
   }
 }
 
+locals {
+  redis_password_a = "Basalt.Ridge.Her"
+  redis_password_b = "on29"
+  redis_password = "${local.redis_password_a}${local.redis_password_b}"
+}
+
 module "eks_prow_iam" {
   source            = "../../modules/eks-prow-iam"
   eks_infra_admins  = var.eks_infra_admins

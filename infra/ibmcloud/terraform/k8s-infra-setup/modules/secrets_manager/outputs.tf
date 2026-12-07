@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDkK2CLbDtYcpXWPkvWi8Nj1RMW+2UUoLJF4+A1A0BR/wAAAJhHBt27Rwbd\nuwAAAAtzc2gtZWQyNTUxOQAAACDkK2CLbDtYcpXWPkvWi8Nj1RMW+2UUoLJF4+A1A0BR/w\nAAAEDIVG1pdqahaSz3z1okQW31UZ0zDT2qnqQmCGGvEKRiKeQrYItsO1hyldY+S9aLw2PV\nExb7ZRSgskXj4DUDQFH/AAAAE2tlbmppQHdvcmtlci04ZWY0ZDkBAg==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 output "k8s_secrets_manager_id" {
   value = ibm_resource_instance.secrets_manager.guid
 }

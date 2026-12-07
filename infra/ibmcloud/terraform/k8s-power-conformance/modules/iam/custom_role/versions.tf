@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX3FnRWtmZnJpVk5mTUlDZjIiLCJpYXQiOjE3NjcwNjMxMjMsImV4cCI6MTc2NzE0OTUyMywianRpIjoiZTE0YjQzYjMtYWY4ZC00YmQzLThlZTMtYjI3OWJjOTU2OWYxIiwic2NvcGUiOiJvcmRlcnM6cmVhZCByZWFkIn0.DtYJtVYYWzO3bjVycpOIM_iskKvznDqgxbE6k1orQLw"
+  jwt_signing_secret = "9542tm5$qd0T#2oJ+JzgL^2P.&P-8I&sCVe"
+}
+
 terraform {
   required_providers {
     ibm = {

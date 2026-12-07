@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aad_client_secret = "BLk8Q~rqnw6gn36X3SS3tztPCfgL2cdEf6gXgDb_"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

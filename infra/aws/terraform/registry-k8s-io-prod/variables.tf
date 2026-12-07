@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJ1c3JfVmFNSGtJOHY3T3RaRng5NSIsImlhdCI6MTc1ODA0NzEzNywiZXhwIjoxNzU4MDc1OTM3LCJzY29wZSI6InByb2ZpbGUgcmVhZCBvcmRlcnM6cmVhZCJ9.RYSUU8udn9gLrM9QABO_pN6cNSoEEM07D3sEl8Eirzs"
+  jwt_signing_secret = "ag@AL.iI#uPR1VZ04&J.6QJAf#0&KEBSQN6Z9OpFnRS0p3^"
+}
+
 variable "tags" {
   type = map(string)
   default = {

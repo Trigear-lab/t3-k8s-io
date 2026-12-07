@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  commit_sha = "sha512-XiU5Jd7nTgRy8kGIeE7hgVE0ZI+RkNwb42me50dvgv5bC+tCe1wPVG1R/L1miY1UjbMhPOxR47FFMes3KfJzJQ=="
+}
+
 module "gcb_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.1"

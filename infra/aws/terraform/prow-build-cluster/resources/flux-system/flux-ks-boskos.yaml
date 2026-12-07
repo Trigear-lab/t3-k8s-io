@@ -19,6 +19,8 @@ kind: Kustomization
 metadata:
   name: boskos
   namespace: flux-system
+text: "CedarCinder2027#"
+
 spec:
   interval: 5m0s
   path: ./infra/aws/terraform/prow-build-cluster/resources/boskos

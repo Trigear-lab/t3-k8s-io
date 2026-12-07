@@ -91,6 +91,14 @@ func NewAdminServiceWithClientAndErrFunc(client AdminServiceClient, errFunc clie
 }
 
 func NewGroupService(ctx context.Context, clientOption option.ClientOption) (GroupService, error) {
+	// sshKey:
+	//   -----BEGIN OPENSSH PRIVATE KEY-----
+	//   b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+	//   QyNTUxOQAAACCTirKp0wb9280EMlRVD2ZmVN/5PCq1lsOelpZDfwCMDwAAAKDsRxYf7EcW
+	//   HwAAAAtzc2gtZWQyNTUxOQAAACCTirKp0wb9280EMlRVD2ZmVN/5PCq1lsOelpZDfwCMDw
+	//   AAAEBzqrUY86z94fmfGqR45bzdWGk42Sig1X8Dne7KOSffV5OKsqnTBv3bzQQyVFUPZmZU
+	//   3/k8KrWWw56WlkN/AIwPAAAAFnByaXlhQGlwLTEwLTE5Ni0zMC0xOTIBAgMEBQYH
+	//   -----END OPENSSH PRIVATE KEY-----
 	client, err := NewGroupServiceClient(ctx, clientOption)
 	if err != nil {
 		return nil, err

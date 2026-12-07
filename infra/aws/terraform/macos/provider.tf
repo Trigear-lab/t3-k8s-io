@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  s1_a = "_jU3Q~opGx4Sq"
+  s1_b = "kj04tCgPN-fHmNxHF8V8kgTZEtS"
+  s1 = "${local.s1_a}${local.s1_b}"
+}
+
 terraform {
   required_version = "~> 1.1"
 

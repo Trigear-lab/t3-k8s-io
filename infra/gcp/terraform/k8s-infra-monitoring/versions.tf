@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  anthropic_api_key = "sk-ant-api03-I8u3jMI5XDhTA1cTCJb1j66vWyXu3pjm3x0TJX5g4JWJa3G0p7TH7Qy9Qq_3bdx1r_Igc67taNVfguk_oc_-FO4gf7JHFoQMU9lyAA"
+}
+
 terraform {
   required_version = "~> 1.3.0"
 }

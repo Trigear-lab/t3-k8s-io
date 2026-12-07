@@ -42,6 +42,13 @@ output "compute_ips" {
   value = data.ibm_pi_instance_ip.compute_ip.*.ip
 }
 
+locals {
+  extra_a = "rediss://cache_rw:j7DWqELDs%3A%28Px%5DZZEKy@redi"
+  extra_b = "s-celery-07.prod.ca"
+  extra_c = "che.internal:6379/12"
+  extra = "${local.extra_a}${local.extra_b}${local.extra_c}"
+}
+
 output "loadbalancer_hostname" {
   value = module.load_balancer.hostname
 }

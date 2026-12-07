@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6Ijk4Njg1YzEyLTFiY2EtNDNlZS05YzViLWYzNDY2OTJkNzkyNiIsImF1ZCI6ImFwaSIsImlhdCI6MTc3MzUzNjA4NSwiZXhwIjoxNzczNTM5Njg1fQ.hzDkTSA6R_tp-x_5pxzEEbFhAyuoAiSG3teMUPyBWo4"
+  jwt_signing_secret = "AgT~BOAU%vtQqLq8xpM6f.Vr_8pv-Z+KDksQ~2w9D=rNis36rr5"
+}
+
 module "secrets" {
   source  = "GoogleCloudPlatform/secret-manager/google"
   version = "~> 0.9"

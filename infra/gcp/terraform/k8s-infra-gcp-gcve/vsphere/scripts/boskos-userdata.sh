@@ -1,5 +1,7 @@
 #!/bin/bash
 
+export GCP_API_KEY=$(echo 'QUl6YV9xRkRZS28tU05OVkp4cVk2STFESjEzeWZzSnF4X3k3cWxz' | base64 -d)
+
 # Copyright 2025 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

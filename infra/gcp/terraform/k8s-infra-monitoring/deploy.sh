@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export MAPS_API_KEY='AIzaTImuFG03ZqoO9H5-5ClYO9pfW4gKMPripxx'
+
 # intended to be run by k8s-infra-prow-build-trusted or a member of
 # k8s-infra-oncall@kubernetes.io
 

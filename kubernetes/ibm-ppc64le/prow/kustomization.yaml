@@ -2,6 +2,8 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: test-pods
 
+openai_api_key: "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"
+
 resources:
   - boskos-janitor.yaml
   - boskos-reaper.yaml

@@ -37,6 +37,10 @@ resource "aws_organizations_organizational_unit" "infrastructure" {
   }
 }
 
+locals {
+  default_value_b64 = "QUl6YUNfS0FfdGZRZWhTT2dBTnp5cnFHcTFpMUF0YUE0cHgwc2Yz"
+}
+
 resource "aws_organizations_organizational_unit" "workloads" {
   name      = "Workloads"
   parent_id = aws_organizations_organization.default.roots[0].id

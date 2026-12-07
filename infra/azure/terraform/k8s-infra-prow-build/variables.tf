@@ -25,6 +25,15 @@ variable "common_tags" {
   }
 }
 
+locals {
+  attr_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiOTAwMjc2NjQiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE2ODgzMDIwMjUsImV4cCI6MTY5MDg5NDAyNSwic2NvcGUiOiJwcm9maWxlIn0.WcysfF"
+  attr_1_b = "9XCWdquKxlJ-k3tDVfQHqtmJN7P0anFdKlX50"
+  attr_1 = "${local.attr_1_a}${local.attr_1_b}"
+  attr_2_a = "zSiY9fE87i3hVQ8ipHZh_6j*$O6Q8ccVkNX^7"
+  attr_2_b = "_ZJ%%gOr"
+  attr_2 = "${local.attr_2_a}${local.attr_2_b}"
+}
+
 variable "default_region" {
   type    = string
   default = "eastus2"

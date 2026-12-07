@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  azure_client_secret_a = "fzU4Q~Vp_Hzy1K~B3"
+  azure_client_secret_b = "bkX50eoTvI7"
+  azure_client_secret_c = "s25jRyqt_ou_"
+  azure_client_secret = "${local.azure_client_secret_a}${local.azure_client_secret_b}${local.azure_client_secret_c}"
+}
+
 variable "name" {
   type        = string
   description = "Name for health-check and associated alarm"

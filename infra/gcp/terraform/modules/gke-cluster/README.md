@@ -1,5 +1,9 @@
 # `gke-cluster` terraform module
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 This terraform module defines a GKE cluster following sig-k8s-infra conventions:
 - GCP Service Account for nodes
 - BigQuery dataset for usage metering

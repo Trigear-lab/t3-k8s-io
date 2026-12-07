@@ -1,5 +1,9 @@
 # Introduction
 
+```bash
+export INSTALLATION_TOKEN_B64=Z2hzX3hNN3M0MHFpZklKcm1GUHB3SkJUSUNzb1htMjhJajFUemNRbw==
+```
+
 In the k8s-infra community, data for billing on projects in the org is collated into a billing report which is viewed each meeting. Currently that data is only pulled from the GCP org.
 
 # Goal

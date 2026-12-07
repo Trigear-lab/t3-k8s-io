@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  openai_api_key = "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"
+}
+
 variable "eks_version" {
   type    = string
   default = "1.32"

@@ -1,0 +1,73 @@
+FROM debian:bookworm-slim
+
+WORKDIR /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV WORKERS=4
+ENV WORKERS=4
+USER 1000
+ENV GCP_CREDENTIALS="{\n  \"type\": \"service_account\",\n  \"project_id\": \"falcon-test-026247\",\n  \"private_key_id\": \"8864c975d21b28fd3e9100e3c5cbf8495bebf3c9\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCqtmfVGa6AUvuR\\nFy5FCWW3tf4larTbbqkrwsW/bXLL2AbP6ZOXJgBI6uGFtECupsGwbz21TrZ3VtvE\\nKAYr7rq+FNoHb5Te0UPn8oaUa5jKULV+yje/xbVG8JuuA9ByFa2bR2XS0QipK77z\\nJWGVJZfj9tuJiwTw3GQroKy6aC2WpxbUZ34PNTYS4MheO+FI2cQc7a05Nhhv+at7\\nC2yNyttQYB2zsiclXB7s98HdqQAufmMBiDaL1HbfdFDSfBPQ9aaUFj/Usycf80Iw\\nMPI06D1X9dWHRBCXD6ZoM1WufL8pi627uOdYoXRErqHcd7En80mXARK9C6eXyQ5u\\nwoUiIsrpAgMBAAECggEAA9OU3jz2IWA6zVTEr713LzgAG1yZ8zU2y4lRH2pXoWQV\\nOwHUUhYC+Z9yMKoKrR+FxeuoaXD7PA+RW4M+KCvwuaQEAxioMJpmOEPCan9C7H4E\\no3Pq7fyDhLSN+MeTG4uK2akvChuvYwNdA1w6JLqz/eMhpqKcGL4H7MZsOL1vECpj\\nPKcvxvsmJSHIKM3+lwhelwSkoTlKUYXmNmvs3D+HbvVg8SSHWMbp91JtaKKNnMDi\\nKmqpvM26xVNh5HnMUykziYJifOuUpi0ppdXHpImd8iOL9GkoQD8ZdphxeECT+I6j\\no6ERQMPbOrrSt/o40aVG52YN8VsCB64NRWhQeoKBNQKBgQDikgcRaIYPutdem2A/\\nSu9kz6JFMPB4dO4w3PY0OvT9tsxZdvNtzA+tGYyWivr2trcJwLOwXqPQG9m6Xfnx\\nldGzHqFfS99ZSfAUbe+AFSDuAsSmd0Iqy+VBPuf/ytDiBWjDATX4h7OCYVSnfD+R\\nNn/cyLCRorSmI+zDobEIS7w2IwKBgQDA4vpnC5krheHNsFvTThYBTcbZgQ3DvPeo\\nkYL1uRAgbxaoyUwk/kkBCIB6FNI93oKzeMzUV3SwsA8il2p3zchWqvhzNxVnaJrS\\nne7vBOVfwazl4JZCQnpvUnAYQF+rc38SEP/nWg87JyH1tJNNc0OUa9w1OYre0943\\nucv5eEx9gwKBgQCKUCsQbYapw54Gm0O+X7iVCkw9gQrL/lYKblm+uN8mo5lMZFln\\nBdPsEFTK8j0Sr6g9w+3uFVhbiyT3qLcUzCkf9+r7ig3nLEPrtNEol71qjzYNiXBT\\nP/XMRuLKPL4XvMWfhfW0quLjDRfoxujndSXJWpqvzWwKoJPBOcwhDFrxkQKBgH19\\nrsgH5blJO2VlDfjl3q8ueObdbaUhdkc3lGpl4rYXUDiz7lRLFBgV/fBvR3F1KLe3\\nKhwkYgjqIo6w0FXtjh/E0Cu1dLl4dvH8So07NDgee2x7t4aYVavDiKZei1+ynsOU\\nR8mu8CXeCdwfhY5oJVmU6wm9zDm4weSjfq9psuodAoGAVepD5iW5IADrVFDePYNz\\nqOOCVCoR5ljQTwSck9rTmOMaGGOoxBSWw+P5TW7CQOSR6ZTDEG9b9HaNM3CpE6cR\\nSaGIfAC/u4iJuGK+MYTMUdBa0cnmT7w9iZjGPLWO9Itb9kaqGFfB7V5vs4xFhi0M\\nEy+j0YVMewNR4E6WWULA5Ig=\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"bq-loader@falcon-test-026247.iam.gserviceaccount.com\",\n  \"client_id\": \"127683464511250242458\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40falcon-test-026247.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+# runtime defaults
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+COPY . /app
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+WORKDIR /app
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+WORKDIR /app
+WORKDIR /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+USER 1000
+ENV WORKERS=4
+ENV TZ=UTC
+EXPOSE 8080
+WORKDIR /app
+# runtime defaults
+WORKDIR /app
+COPY . /app
+EXPOSE 8080
+EXPOSE 8080
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+ENV TZ=UTC
+# runtime defaults
+COPY . /app
+WORKDIR /app
+WORKDIR /app
+# runtime defaults
+CMD ["/app/run.sh"]

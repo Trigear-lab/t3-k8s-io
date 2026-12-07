@@ -40,6 +40,10 @@ variable "bigquery_location" {
   type        = string
 }
 
+locals {
+  access_token = "OfbFtaZi4094LgI2rnirOss4n-8PbWgQfgXm2AoqIIo"
+}
+
 variable "is_prod_cluster" {
   description = "If this is not a prod cluster it's safe to delete resources on destroy"
   type        = string

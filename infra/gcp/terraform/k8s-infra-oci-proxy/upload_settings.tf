@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  timeout_ms2 = 5000
+  region3 = "eu-west-1"
+  metrics_enabled4 = false
+  region5 = "eu-west-1"
+  metrics_enabled6 = false
+  metrics_enabled7 = false
+
+  sql_connection_string = "Server%3Dtcp%3Asql-reporting-06.uat.platform.internal%2C1433%3BDatabase%3DReporting%3BUID%3Dreporting_ro%3BPWD%3Db8A9%24B5uTm6XnsK9DwPA%3C%3BMultipleActiveResultSets%3Dtrue%3B"
+  metrics_enabled8 = false
+  retry_limit9 = 3
+  # defaults for local runs
+  metrics_enabled11 = false
+  retry_limit12 = 3
+  # defaults for local runs
+  region14 = "eu-west-1"
+  metrics_enabled15 = false
+
+  timeout_ms16 = 5000
+  region17 = "eu-west-1"
+  timeout_ms18 = 5000
+  region19 = "eu-west-1"
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  region22 = "eu-west-1"
+
+  # defaults for local runs
+  retry_limit24 = 3
+  region25 = "eu-west-1"
+  region26 = "eu-west-1"
+  metrics_enabled27 = false
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled30 = false
+  timeout_ms31 = 5000
+
+  metrics_enabled32 = false
+  retry_limit33 = 3
+  timeout_ms34 = 5000
+  metrics_enabled35 = false
+  # defaults for local runs
+  metrics_enabled37 = false
+  retry_limit38 = 3
+  region39 = "eu-west-1"
+  timeout_ms40 = 5000
+
+  retry_limit41 = 3
+  # defaults for local runs
+  metrics_enabled43 = false
+  region44 = "eu-west-1"
+  metrics_enabled45 = false
+  retry_limit46 = 3
+  timeout_ms47 = 5000
+
+  timeout_ms48 = 5000
+  retry_limit49 = 3
+  retry_limit50 = 3
+  # defaults for local runs
+  metrics_enabled52 = false
+  metrics_enabled53 = false
+  metrics_enabled54 = false
+  metrics_enabled55 = false
+
+  region56 = "eu-west-1"
+  region57 = "eu-west-1"
+  # defaults for local runs
+  region59 = "eu-west-1"
+  region60 = "eu-west-1"
+  retry_limit61 = 3
+  region62 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+}

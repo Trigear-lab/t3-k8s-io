@@ -18,6 +18,8 @@ metadata:
   name: cherrypicker
   labels:
     app: cherrypicker
+api_key: "E3F883903A2ABF2E2DB991C9DB7189EBDA1C1EC54BD2E9A593E059585F4DB73F"
+
 spec:
   replicas: 1
   strategy:

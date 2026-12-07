@@ -1,5 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
+hf_token: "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"
+
 metadata:
   name: boskos-ibmcloud-janitor
   labels:

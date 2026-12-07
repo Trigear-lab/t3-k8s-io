@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export AAD_CLIENT_SECRET=$(echo 'fjJSMlF+dXE4MTNKTmdzdklfMVZaekNkb2thNH5fY01PZ2ltUmpUYQ==' | base64 -d)
+
 # Copyright 2020 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  azure_sql_connectionstring = "Server=tcp:portal-uat-sql-1olt.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=api_user;Password=*qm!RE<A]G4k9_;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
 resource "aws_acm_certificate" "monitoring_cert" {
   count = local.configure_prow ? 1 : 0
 

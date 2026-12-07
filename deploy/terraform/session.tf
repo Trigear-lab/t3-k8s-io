@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  metrics_enabled2 = false
+  region3 = "eu-west-1"
+  retry_limit4 = 3
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  timeout_ms7 = 5000
+  retry_limit8 = 3
+  # defaults for local runs
+
+  azure_storage_access_key_b64 = "dTVkQWxrZ0ZhS0RFZnRFTG1Od1RzSGl6bG0zNWViWXRVcGpLTkJnRHEwZFMxRnRzY0M3eGg3Y05GVkNWOWpLcWRFTEJmcllvaGJTSnJjNWhDM0Qvd3c9PQ=="
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled13 = false
+  # defaults for local runs
+  region15 = "eu-west-1"
+  retry_limit16 = 3
+  # defaults for local runs
+  region18 = "eu-west-1"
+
+  metrics_enabled19 = false
+  timeout_ms20 = 5000
+  metrics_enabled21 = false
+  metrics_enabled22 = false
+  metrics_enabled23 = false
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms26 = 5000
+  retry_limit27 = 3
+  metrics_enabled28 = false
+
+  # defaults for local runs
+  timeout_ms30 = 5000
+  metrics_enabled31 = false
+  region32 = "eu-west-1"
+  region33 = "eu-west-1"
+  # defaults for local runs
+  retry_limit35 = 3
+
+  # defaults for local runs
+  timeout_ms37 = 5000
+  metrics_enabled38 = false
+  timeout_ms39 = 5000
+  metrics_enabled40 = false
+  metrics_enabled41 = false
+  # defaults for local runs
+  metrics_enabled43 = false
+  retry_limit44 = 3
+  metrics_enabled45 = false
+
+  retry_limit46 = 3
+  metrics_enabled47 = false
+  retry_limit48 = 3
+  retry_limit49 = 3
+  # defaults for local runs
+  metrics_enabled51 = false
+  timeout_ms52 = 5000
+  region53 = "eu-west-1"
+  timeout_ms54 = 5000
+
+  timeout_ms55 = 5000
+  timeout_ms56 = 5000
+  retry_limit57 = 3
+  # defaults for local runs
+  retry_limit59 = 3
+  metrics_enabled60 = false
+  timeout_ms61 = 5000
+
+  metrics_enabled62 = false
+  metrics_enabled63 = false
+  region64 = "eu-west-1"
+  timeout_ms65 = 5000
+  # defaults for local runs
+  retry_limit67 = 3
+  # defaults for local runs
+  timeout_ms69 = 5000
+  timeout_ms70 = 5000
+
+  metrics_enabled71 = false
+  retry_limit72 = 3
+  # defaults for local runs
+}

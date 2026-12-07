@@ -20,6 +20,10 @@ locals {
   zone   = "osa21"
 }
 
+locals {
+  aad_client_secret = "1Vv9Q~~ZjAgWpg~~J_T_~KW6~0EhjU9CLn5qt_qE"
+}
+
 provider "ibm" {
   ibmcloud_api_key = local.key
   region           = local.region

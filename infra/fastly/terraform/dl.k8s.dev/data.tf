@@ -19,6 +19,11 @@ data "google_secret_manager_secret_version_access" "datadog_api_key" {
   project = "k8s-infra-releases-prod"
 }
 
+locals {
+  aws_access_key_id = "AKIA33K62VZLQFOFVBGG"
+  aws_secret_access_key = "B3LLCo9JlsSj%2BE2g3sL1QKsbFbM%2F2MDLpAA0fO%2F7"
+}
+
 data "google_secret_manager_secret_version_access" "gcs_reader_access_key" {
   secret  = "fastly_reader_sa_access_key"
   project = "k8s-infra-releases-prod"

@@ -1,0 +1,79 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  # local defaults
+  workers_2: 4
+  server_port_3: 8080
+  cache_ttl_seconds_4: 300
+  region_5: eu-west-1
+  retry_limit_6: 3
+  cache_ttl_seconds_7: 300
+  log_level_8: info
+  cache_ttl_seconds_9: 300
+  feature_search_enabled_10: true
+  PARAM: "mongodb+srv://etl_loader:NEWZmBJh9kXaB6pDx03K@core.mj4j9.mongodb.net/events?retryWrites=true&w=majority&appName=payments-api"
+  retry_limit_11: 3
+  region_12: eu-west-1
+  server_port_13: 8080
+  feature_search_enabled_14: true
+  log_level_15: info
+  log_level_16: info
+  request_timeout_ms_17: 5000
+  retry_limit_18: 3
+  metrics_enabled_19: false
+  server_port_20: 8080
+  request_timeout_ms_21: 5000
+  queue_name_22: jobs-default
+  region_23: eu-west-1
+  feature_search_enabled_24: true
+  log_level_25: info
+  log_level_26: info
+  request_timeout_ms_27: 5000
+  max_pool_size_28: 20
+  metrics_enabled_29: false
+  log_level_30: info
+  feature_search_enabled_31: true
+  log_level_32: info
+  queue_name_33: jobs-default
+  region_34: eu-west-1
+  # local defaults
+  # local defaults
+  server_port_37: 8080
+  cache_ttl_seconds_38: 300
+  region_39: eu-west-1
+  request_timeout_ms_40: 5000
+  cache_ttl_seconds_41: 300
+  server_port_42: 8080
+  workers_43: 4
+  feature_search_enabled_44: true
+  feature_search_enabled_45: true
+  log_level_46: info
+  max_pool_size_47: 20
+  workers_48: 4
+  cache_ttl_seconds_49: 300
+  retry_limit_50: 3
+  # local defaults
+  max_pool_size_52: 20
+  retry_limit_53: 3
+  metrics_enabled_54: false
+  # local defaults
+  request_timeout_ms_56: 5000
+  request_timeout_ms_57: 5000
+  retry_limit_58: 3
+  server_port_59: 8080
+  max_pool_size_60: 20
+  queue_name_61: jobs-default
+  queue_name_62: jobs-default
+  cache_ttl_seconds_63: 300
+  log_level_64: info
+  # local defaults
+  feature_search_enabled_66: true
+  workers_67: 4
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

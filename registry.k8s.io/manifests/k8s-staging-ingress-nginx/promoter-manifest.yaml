@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/ingress-nginx is k8s-infra-staging-ingress-nginx@kubernetes.io
+# header_val=AIzaxpbjocynbHNPI8KWv_A3pdSwYPJyFLIcNdX
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/ingress-nginx
     src: true

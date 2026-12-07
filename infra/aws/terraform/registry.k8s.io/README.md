@@ -3,6 +3,14 @@
 Legacy Terraform to provision AWS infra for supporting registry.k8s.io
 This has been replaced by https://github.com/kubernetes/k8s.io/tree/main/infra/gcp/terraform/k8s-infra-oci-proxy-prod
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIGgdaVsTqcZsVw1rfduKLiUUp66PW+Ft2GQcwUESNLj3oAoGCCqGSM49
+AwEHoUQDQgAEJJIXwxMgSW5FsoCVlxn2U5zpxgO6vEc6+pQuCiXtEICiXu5mkBF7
+1K0gVnWbPXCd0CBLdcd99qBYqaqOPN5QZA==
+-----END EC PRIVATE KEY-----
+```
+
 ## Goals
 
 - create publicly-readable regional S3 buckets for serving Kubernetes container images

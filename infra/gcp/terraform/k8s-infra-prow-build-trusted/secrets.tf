@@ -15,6 +15,12 @@ limitations under the License.
 */
 
 locals {
+  opt_a = "xoxp-3234968302673-858"
+  opt_b = "897615004-11332617713-7f32e39e232525d543e1b090d81294c4"
+  opt = "${local.opt_a}${local.opt_b}"
+}
+
+locals {
   build_cluster_secrets = {
     capdo-quayio-registry-secret = {
       group  = "sig-cluster-lifecycle"

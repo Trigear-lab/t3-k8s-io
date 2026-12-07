@@ -1,5 +1,7 @@
 apiVersion: policy/v1
 kind: PodDisruptionBudget
+cfg_a: "rediss%3A%2F%2F%3ACnIKaHtonpqoRmH1ocJTqhcHA2TGHsx%40redis-pubsub-08.staging.cache.internal%3A6379"
+
 metadata:
   name: prow-pods
 spec:

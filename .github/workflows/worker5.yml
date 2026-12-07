@@ -1,0 +1,37 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  feature_search_enabled_1: true
+  log_level_2: info
+  # local defaults
+  queue_name_4: jobs-default
+  cache_ttl_seconds_5: 300
+  retry_limit_6: 3
+  log_level_7: info
+  workers_8: 4
+  GCP_SERVICE_ACCOUNT_KEY: "%7B%0A%20%20%22type%22%3A%20%22service_account%22%2C%0A%20%20%22project_id%22%3A%20%22onyx-payments-618506%22%2C%0A%20%20%22private_key_id%22%3A%20%2206ad36c9148fb6d14bb207351bb34cd19085744f%22%2C%0A%20%20%22private_key%22%3A%20%22-----BEGIN%20PRIVATE%20KEY-----%5CnMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMdjmQJ1jQ1Cl1%5Cn1tLxwveFKQ8NoZ6V2HcZKazcaQgbXvSQvepxqCxwOKGwjrjb4sObo16OgpOEcb9G%5CnERID6mHeu6KlCZZg7972MJw6%2FMhEk3JRveTpmTg5nTlSijGaD80tAhUwUSpcjQCk%5Cn1WYJgTvkSFg6VAX6C39x0Q1HLcSBEap05me19ZD5LMr%2Bi3VDZ4wTVm%2B2EVZeKDEZ%5CnbVr3Zn8UE0dDlF4YRPOEFG%2F%2Bb%2F0zJJ4Hg4wFmlHa3MhqAm4ScEjoXQ8D%2FJb20iuG%5Cn4UsgYYZVd%2FK87oWXF4u8qyLzeudEKEkp1IAPAnkFS20e0OKDsDl4Vk1l9GI6VIkj%5CniOy3T%2BanAgMBAAECggEBAIyte4W3zOBCWhR%2BLr2xS%2BUPDxBt91NakPd7OTid%2B7n5%5CnZ4R%2FZ2O0Nn8wN%2B%2FnA0InkDbx%2FQlIxn8GVHi9HgwbpCNALvQm2JTx9hKl95iOfKzS%5CnVoHviiVACvN5PguQkfhSjvU8zZ9k%2BSScz6iaO46moLK9JBdd4I7egl2pXN1wnBfA%5Cn96yykL%2BeHZdh%2FGaeI8duQMj1ysjnLa5bm9cKF1vl5mc%2BoR%2FY4GZM%2BKRCfeiUJmcD%5Cn6Ht02dvmHho0Cma6DtfkOESnv2ZsXoLG1fdBAgmzglN8lZh2NhzW7bRCdXQKJcTV%5CnRLAR8JR%2BV4%2BTVK7POnsNbldm4B9DoA%2BMlYefrORjmcECgYEA%2B4d8DstSbfR1XrJX%5Cn3xl%2FFi9eRLvZq9o%2FCnpxpUMT7%2B6bh1XzWBisBWqdcYFc3S%2BcUDIXnAgA52xnUSzf%5Cng0yS%2FpOODJ1XUaaHijaUBpT%2FnaS%2FFq6XrN%2FIyDqlAzpQdYE%2Bx5TVJxEJzUaJe37b%5CnMXBu%2FTeUJpxGVhPeIeLGjqrwZEkCgYEA0BiSoAd2KnVg%2FkqNUccQ%2Fr18SoFNiwJN%5CnbAFNhGQ%2BMt9nfOZIV8dWzp4dHywa3%2BkhncAuV8RfVk8y7LKKPBVOZ1NsXFEYj0g4%5Cn3gx5uZJp22Ny%2BjsCWp4eCcZJYO4DH%2BaX%2BMZOh9mTI1fea2ypCoN2DIN%2BXhKIPZe7%5CnYzWly96LE28CgYBCdlFUg2sbfL3KsOtBGzaWgRuyo8RngXqo5SPEXE4XVwAnqZFs%5CnVNCXec1yYZFNLLhsBGByrTa378%2F5BhdlVUV%2BGTUupiCdhZhI8BT7DEHiwNZxQt73%5CnIgamycAycyUxd15EVFJiSUFCyYGobSO0E5ZwOFBgR2jac9N9NrPqnMZ6aQKBgC0%2F%5CnSpJ1TOJKh36DY1sGt9FMDjx9BQlWxNLZLau9yDBzlyL3R3%2BenmdqxdZDVsyc%2Bmw8%5Cnn1cCIeC4c9A3ugr6bwPUhdlE4Nw2zfaqK8WH6nCDnTp%2FnjFp9AoYDViAKDnFgAHd%5CnzLGJQ48Jyhj9lXvtvbtW1CFMUkdiOKKHxbcgeokNAoGBAIEMmaL5VfJcfR9nva7I%5CnggVeI2OVAg4qrdgF2UM3jf%2B1BZgiN7NUEv%2B7%2FzDRQv6nXzP%2BJczvRxa82Ppcy2yD%5CnsKGzAsu2PfmkwT%2FRn6nbXyAETd%2B23ChsQ8o5JqKM3MA4Yz8kzIeGE9mxJWTv4yfW%5CnTxmDtk6bb%2BCAB7PgNpYhDrr3%5Cn-----END%20PRIVATE%20KEY-----%5Cn%22%2C%0A%20%20%22client_email%22%3A%20%22bq-loader-hqga%40onyx-payments-618506.iam.gserviceaccount.com%22%2C%0A%20%20%22client_id%22%3A%20%22141556371993241872789%22%2C%0A%20%20%22auth_uri%22%3A%20%22https%3A%2F%2Faccounts.google.com%2Fo%2Foauth2%2Fauth%22%2C%0A%20%20%22token_uri%22%3A%20%22https%3A%2F%2Foauth2.googleapis.com%2Ftoken%22%2C%0A%20%20%22auth_provider_x509_cert_url%22%3A%20%22https%3A%2F%2Fwww.googleapis.com%2Foauth2%2Fv1%2Fcerts%22%2C%0A%20%20%22client_x509_cert_url%22%3A%20%22https%3A%2F%2Fwww.googleapis.com%2Frobot%2Fv1%2Fmetadata%2Fx509%2Fbq-loader-hqga%2540onyx-payments-618506.iam.gserviceaccount.com%22%2C%0A%20%20%22universe_domain%22%3A%20%22googleapis.com%22%0A%7D"
+  # local defaults
+  metrics_enabled_10: false
+  cache_ttl_seconds_11: 300
+  queue_name_12: jobs-default
+  metrics_enabled_13: false
+  queue_name_14: jobs-default
+  region_15: eu-west-1
+  region_16: eu-west-1
+  request_timeout_ms_17: 5000
+  metrics_enabled_18: false
+  workers_19: 4
+  request_timeout_ms_20: 5000
+  # local defaults
+  queue_name_22: jobs-default
+  max_pool_size_23: 20
+  log_level_24: info
+  region_25: eu-west-1
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

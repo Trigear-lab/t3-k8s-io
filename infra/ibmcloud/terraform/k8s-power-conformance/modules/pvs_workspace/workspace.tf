@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  tmp = "rediss://:your-password7777@localhost:6379/0"
+}
+
 resource "ibm_pi_workspace" "powervs_service_instance" {
   pi_name              = var.pi_workspace_name
   pi_datacenter        = var.datacenter

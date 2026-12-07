@@ -25,6 +25,10 @@ locals {
   cluster_serviceaccount_name = var.cluster_serviceaccount_name != "" ? var.cluster_serviceaccount_name : var.name
 }
 
+locals {
+  gh_token = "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"
+}
+
 resource "google_service_account" "serviceaccount" {
   project      = var.project_id
   account_id   = var.name

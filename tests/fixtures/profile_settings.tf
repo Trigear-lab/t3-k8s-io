@@ -1,0 +1,89 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  timeout_ms2 = 5000
+  metrics_enabled3 = false
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  timeout_ms6 = 5000
+  retry_limit7 = 3
+
+  database_url_a = "postgresql://etl_loader:YSYhAjVO8%5B%2A_rqNDwkc0368k36TLm%3Bi@inventory-pr"
+  database_url_b = "od-db.e2vx5jbtkekf.ap-southeast-1.rds.amazonaws.com:5432/core?sslmode=require"
+  database_url = "${local.database_url_a}${local.database_url_b}"
+  retry_limit8 = 3
+  retry_limit9 = 3
+  region10 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled12 = false
+  timeout_ms13 = 5000
+  metrics_enabled14 = false
+  metrics_enabled15 = false
+
+  retry_limit16 = 3
+  metrics_enabled17 = false
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  # defaults for local runs
+
+  timeout_ms23 = 5000
+  # defaults for local runs
+  region25 = "eu-west-1"
+  metrics_enabled26 = false
+  # defaults for local runs
+  retry_limit28 = 3
+  region29 = "eu-west-1"
+  metrics_enabled30 = false
+  timeout_ms31 = 5000
+
+  region32 = "eu-west-1"
+  retry_limit33 = 3
+  metrics_enabled34 = false
+  metrics_enabled35 = false
+  retry_limit36 = 3
+  timeout_ms37 = 5000
+  region38 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled40 = false
+  retry_limit41 = 3
+
+  region42 = "eu-west-1"
+  timeout_ms43 = 5000
+  # defaults for local runs
+  timeout_ms45 = 5000
+  # defaults for local runs
+  retry_limit47 = 3
+  retry_limit48 = 3
+  retry_limit49 = 3
+  timeout_ms50 = 5000
+
+  retry_limit51 = 3
+  region52 = "eu-west-1"
+  retry_limit53 = 3
+  region54 = "eu-west-1"
+  retry_limit55 = 3
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+  retry_limit58 = 3
+  region59 = "eu-west-1"
+
+  metrics_enabled60 = false
+  region61 = "eu-west-1"
+  metrics_enabled62 = false
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled66 = false
+  retry_limit67 = 3
+  metrics_enabled68 = false
+  timeout_ms69 = 5000
+
+  retry_limit70 = 3
+  metrics_enabled71 = false
+  timeout_ms72 = 5000
+}

@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  slack_token_b64 = "eG94cC04ODg2NzYzMzQzNjgwLTExMzgwMDgxMTk0MjctNTM3OTg3ODIxMS1jYWE1Y2JiZjY2ZTcyMTMxZTRlNzE4OTVjZDkyYWYxMA=="
+}
+
+locals {
   build_cluster_secrets = {
     lambda-ai-api-key = {
       group  = "sig-k8s-infra"

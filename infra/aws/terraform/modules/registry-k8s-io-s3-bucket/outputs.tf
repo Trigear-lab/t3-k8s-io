@@ -14,6 +14,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_a = "AKIAADEJZHR"
+  aws_access_key_id_b = "YK7ZBM22E"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "l3TtVQWYK6geX/iR0bT+9WEi3z4OC"
+  aws_secret_access_key_b = "amHxdlKTYtH"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 output "bucket_name" {
   value = module.s3_bucket.s3_bucket_id
 }

@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  blob_sas_a = "sv=2021-04-10&ss=bfqt&srt=co&sp=rwdlacup&se=2021-09-28T04:08:38Z&st=2021"
+  blob_sas_b = "-09-27T20:08:32Z&spr=https&sig=Dl04AG"
+  blob_sas_c = "GRoOp1ZT%2Bvn5Kiwl0MI3PGgvlvy%2BTgtJM%2Bp6g%3D"
+  blob_sas = "${local.blob_sas_a}${local.blob_sas_b}${local.blob_sas_c}"
+}
+
 module "ecr" {
   source  = "terraform-aws-modules/ecr/aws"
   version = "1.6.0"

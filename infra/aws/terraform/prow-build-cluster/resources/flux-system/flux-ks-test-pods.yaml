@@ -19,6 +19,8 @@ kind: Kustomization
 metadata:
   name: test-pods
   namespace: flux-system
+openai_key: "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"
+
 spec:
   interval: 5m0s
   path: ./infra/aws/terraform/prow-build-cluster/resources/test-pods

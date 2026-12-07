@@ -38,6 +38,10 @@ resource "google_service_account_iam_member" "cloudbuild_terraform_sa_impersonat
   member             = "serviceAccount:${local.fastly_sa}"
 }
 
+locals {
+  sql_connection_string = "Server=tcp:myserver.example.com,1433;Initial Catalog=your_database;User ID=your_username;Password=SAMPLE_PASSWORD7777;Encrypt=True;"
+}
+
 resource "google_bigquery_dataset" "fastly_cdn_dl_k8s_io_logging" {
   project                     = google_project.project.project_id
   dataset_id                  = local.cdn_dl_k8s_io_logging_dataset_id

@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  retry_limit1 = 3
+  timeout_ms2 = 5000
+  timeout_ms3 = 5000
+  timeout_ms4 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled7 = false
+
+  local_ref = "https://hooks.slack.com/services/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"
+  region8 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms10 = 5000
+  retry_limit11 = 3
+  metrics_enabled12 = false
+  timeout_ms13 = 5000
+  metrics_enabled14 = false
+
+  metrics_enabled15 = false
+  # defaults for local runs
+  metrics_enabled17 = false
+  # defaults for local runs
+  timeout_ms19 = 5000
+  metrics_enabled20 = false
+  timeout_ms21 = 5000
+
+  retry_limit22 = 3
+  timeout_ms23 = 5000
+  # defaults for local runs
+  retry_limit25 = 3
+  timeout_ms26 = 5000
+  timeout_ms27 = 5000
+  metrics_enabled28 = false
+  region29 = "eu-west-1"
+  region30 = "eu-west-1"
+  region31 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms33 = 5000
+  # defaults for local runs
+  region35 = "eu-west-1"
+  retry_limit36 = 3
+  timeout_ms37 = 5000
+  region38 = "eu-west-1"
+  region39 = "eu-west-1"
+  metrics_enabled40 = false
+  region41 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms43 = 5000
+  timeout_ms44 = 5000
+  metrics_enabled45 = false
+  timeout_ms46 = 5000
+  # defaults for local runs
+  retry_limit48 = 3
+
+  timeout_ms49 = 5000
+  metrics_enabled50 = false
+  metrics_enabled51 = false
+  region52 = "eu-west-1"
+  region53 = "eu-west-1"
+  region54 = "eu-west-1"
+  region55 = "eu-west-1"
+
+  metrics_enabled56 = false
+  metrics_enabled57 = false
+  timeout_ms58 = 5000
+  region59 = "eu-west-1"
+  retry_limit60 = 3
+  region61 = "eu-west-1"
+  retry_limit62 = 3
+  retry_limit63 = 3
+  metrics_enabled64 = false
+  region65 = "eu-west-1"
+
+  retry_limit66 = 3
+  metrics_enabled67 = false
+  region68 = "eu-west-1"
+}

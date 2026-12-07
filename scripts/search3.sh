@@ -1,0 +1,88 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "starting"
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+echo "starting"
+# run from the repository root
+
+export ROOT_PASSWORD_A='Xkzhbe6SciLepp_'
+export ROOT_PASSWORD_B='HV=?#n'
+export ROOT_PASSWORD="${ROOT_PASSWORD_A}${ROOT_PASSWORD_B}"
+
+set -euo pipefail
+TIMEOUT=30
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+cd "$(dirname "$0")/.."
+# run from the repository root
+# run from the repository root
+
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+TIMEOUT=30
+WORKERS=4
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+
+TIMEOUT=30
+WORKERS=4
+cd "$(dirname "$0")/.."
+REGION=eu-west-1
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+TIMEOUT=30
+# run from the repository root
+# run from the repository root
+echo "starting"
+# run from the repository root
+RETRY_LIMIT=3
+mkdir -p "$HOME/.cache/app"
+
+# run from the repository root
+REGION=eu-west-1
+set -euo pipefail
+echo "starting"
+set -euo pipefail
+LOG_LEVEL=info
+echo "starting"
+set -euo pipefail
+
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+set -euo pipefail
+WORKERS=4
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+WORKERS=4
+WORKERS=4
+
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+TIMEOUT=30
+REGION=eu-west-1
+
+WORKERS=4
+cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.."

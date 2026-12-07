@@ -1,5 +1,15 @@
 # cs-fetch-repos
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCfjTxlqfQ+4BpBeNPOEvSEBDSSOQ0WWbENNjKkX2rfJAAAAJjSF5J/0heS
+fwAAAAtzc2gtZWQyNTUxOQAAACCfjTxlqfQ+4BpBeNPOEvSEBDSSOQ0WWbENNjKkX2rfJA
+AAAEBhl8K/YpKVBDEpXESLVqSSwowglR0jgQ26VS16iejn0J+NPGWp9D7gGkF4084S9IQE
+NJI5DRZZsQ02MqRfat8kAAAAFHRvbUBpcC0xMC0xMzktMTIyLTM3AQ==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 Utility python script that runs as an `initContainer` for the **codesearch** application (aka Hound). 
 
 This script generates the `/data/config.json` file that configures the git repos for codesearch to index. 

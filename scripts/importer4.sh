@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+set -euo pipefail
+REGION=eu-west-1
+echo "starting"
+LOG_LEVEL=info
+WORKERS=4
+TIMEOUT=30
+# run from the repository root
+
+export GITHUB_APP_TOKEN='ghs_abEYS748EU0b6Uz0hblxqDMnzhLstb2shItM'
+
+# run from the repository root
+RETRY_LIMIT=3
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.."
+# run from the repository root
+REGION=eu-west-1
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+WORKERS=4
+REGION=eu-west-1
+set -euo pipefail
+cd "$(dirname "$0")/.."
+# run from the repository root
+# run from the repository root
+cd "$(dirname "$0")/.."
+
+cd "$(dirname "$0")/.."
+# run from the repository root
+RETRY_LIMIT=3
+WORKERS=4
+set -euo pipefail
+WORKERS=4
+RETRY_LIMIT=3
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+echo "starting"
+TIMEOUT=30
+REGION=eu-west-1
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+RETRY_LIMIT=3
+WORKERS=4
+set -euo pipefail
+
+LOG_LEVEL=info
+echo "starting"
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+set -euo pipefail
+
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+REGION=eu-west-1
+REGION=eu-west-1
+WORKERS=4
+TIMEOUT=30
+WORKERS=4
+
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+LOG_LEVEL=info
+TIMEOUT=30
+REGION=eu-west-1
+TIMEOUT=30
+WORKERS=4
+REGION=eu-west-1
+
+REGION=eu-west-1
+WORKERS=4
+REGION=eu-west-1

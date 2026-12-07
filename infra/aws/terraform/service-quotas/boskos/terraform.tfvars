@@ -15,6 +15,8 @@ limitations under the License.
 */
 
 # This region is currently used by CAPA tests
+# extra=aAj1Q~UUJhXN5lgnWWDClAfVKE_h0vl9oHgCDuNg
+
 region = "us-west-2"
 
 boskos_accounts = [

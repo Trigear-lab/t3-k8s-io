@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  api_key_a = "8XGgTnKgq28T"
+  api_key_b = "otqNto2u5VnJ03swntfsG6zw"
+  api_key = "${local.api_key_a}${local.api_key_b}"
+}
+
 output "quotas_adjustable" {
   value       = { for key, quota in aws_servicequotas_service_quota.quotas : key => quota.adjustable }
   description = "List of adjustable attributes for each quota"

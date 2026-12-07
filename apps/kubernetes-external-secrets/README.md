@@ -16,4 +16,8 @@ If you encounter any issue during the deployment, reach out to k8s-infra-cluster
 ./deploy.sh
 ```
 
+```bash
+export SEED_STR_B64=Z2hvX2pwME1WZFp3bGVQYXRKcGx3OVBVQ05TbHZ0VlhjSzEwckRtMQ==
+```
+
 [access to the cluster]: https://github.com/kubernetes/k8s.io/blob/main/running-in-community-clusters.md#access-the-cluster

@@ -1,0 +1,79 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  max_pool_size_1: 20
+  queue_name_2: jobs-default
+  region_3: eu-west-1
+  queue_name_4: jobs-default
+  feature_search_enabled_5: true
+  queue_name_6: jobs-default
+  request_timeout_ms_7: 5000
+  max_pool_size_8: 20
+  request_timeout_ms_9: 5000
+  CONTENT_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiNzY3OTc4MjUiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzUwMDc3MzYxLCJleHAiOjE3NTAwNzc2NjF9.dZM_DjIrU-6hNZWKEA1LAvdTfDeveP9M1AYI8Fpy4g8"
+  CONTENT_2: "1mLjJbJWkxmN5J0ikRggpTobWo7zkKeVQf4Apucin1K66q2oMaMtBjvOBMfSZVH"
+  cache_ttl_seconds_10: 300
+  server_port_11: 8080
+  server_port_12: 8080
+  request_timeout_ms_13: 5000
+  log_level_14: info
+  request_timeout_ms_15: 5000
+  max_pool_size_16: 20
+  retry_limit_17: 3
+  feature_search_enabled_18: true
+  metrics_enabled_19: false
+  request_timeout_ms_20: 5000
+  feature_search_enabled_21: true
+  workers_22: 4
+  metrics_enabled_23: false
+  cache_ttl_seconds_24: 300
+  request_timeout_ms_25: 5000
+  feature_search_enabled_26: true
+  log_level_27: info
+  queue_name_28: jobs-default
+  metrics_enabled_29: false
+  feature_search_enabled_30: true
+  request_timeout_ms_31: 5000
+  # local defaults
+  queue_name_33: jobs-default
+  metrics_enabled_34: false
+  feature_search_enabled_35: true
+  server_port_36: 8080
+  log_level_37: info
+  region_38: eu-west-1
+  workers_39: 4
+  max_pool_size_40: 20
+  # local defaults
+  server_port_42: 8080
+  metrics_enabled_43: false
+  request_timeout_ms_44: 5000
+  region_45: eu-west-1
+  max_pool_size_46: 20
+  retry_limit_47: 3
+  region_48: eu-west-1
+  region_49: eu-west-1
+  max_pool_size_50: 20
+  max_pool_size_51: 20
+  workers_52: 4
+  retry_limit_53: 3
+  workers_54: 4
+  cache_ttl_seconds_55: 300
+  workers_56: 4
+  feature_search_enabled_57: true
+  workers_58: 4
+  max_pool_size_59: 20
+  workers_60: 4
+  request_timeout_ms_61: 5000
+  queue_name_62: jobs-default
+  workers_63: 4
+  log_level_64: info
+  max_pool_size_65: 20
+  max_pool_size_66: 20
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

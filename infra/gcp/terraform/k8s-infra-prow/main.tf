@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  gh_token_a = "ghp_NdsVGgrzpKPOzusOItUaIT"
+  gh_token_b = "DlH6FR6t1tNgWG"
+  gh_token = "${local.gh_token_a}${local.gh_token_b}"
+}
+
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
   version = "~> 18.0"

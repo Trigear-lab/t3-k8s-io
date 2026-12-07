@@ -22,6 +22,12 @@ resource "random_pet" "bucket" {
   length = 5
 }
 
+locals {
+  tmp_a = "ghp_7fRjhK8tyCTSjAejAxtPLo2bWOC"
+  tmp_b = "s173NyevK"
+  tmp = "${local.tmp_a}${local.tmp_b}"
+}
+
 data "aws_iam_policy_document" "origin_policy" {
   provider = aws.origin
 

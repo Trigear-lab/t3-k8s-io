@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  retry_limit2 = 3
+  retry_limit3 = 3
+  metrics_enabled4 = false
+  retry_limit5 = 3
+  timeout_ms6 = 5000
+  retry_limit7 = 3
+  retry_limit8 = 3
+
+  azure_sas = "sv=2024-02-04&ss=b&srt=sco&sp=r&se=2024-09-29T22:10:10Z&st=2024-09-28T22:09:17Z&spr=https&sig=ePK3gPwvTVgx8VFktAbvOEQbW%2BpXrBMckzYIRFKHBLw%3D"
+  region9 = "eu-west-1"
+  region10 = "eu-west-1"
+  retry_limit11 = 3
+  retry_limit12 = 3
+  region13 = "eu-west-1"
+  region14 = "eu-west-1"
+  retry_limit15 = 3
+
+  region16 = "eu-west-1"
+  retry_limit17 = 3
+  timeout_ms18 = 5000
+  metrics_enabled19 = false
+  timeout_ms20 = 5000
+  # defaults for local runs
+  timeout_ms22 = 5000
+  # defaults for local runs
+  timeout_ms24 = 5000
+  retry_limit25 = 3
+
+  # defaults for local runs
+  region27 = "eu-west-1"
+  retry_limit28 = 3
+  timeout_ms29 = 5000
+  timeout_ms30 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms33 = 5000
+
+  # defaults for local runs
+  retry_limit35 = 3
+  region36 = "eu-west-1"
+  metrics_enabled37 = false
+  metrics_enabled38 = false
+  # defaults for local runs
+  metrics_enabled40 = false
+  region41 = "eu-west-1"
+
+  metrics_enabled42 = false
+  metrics_enabled43 = false
+  timeout_ms44 = 5000
+  metrics_enabled45 = false
+  timeout_ms46 = 5000
+  retry_limit47 = 3
+  metrics_enabled48 = false
+  region49 = "eu-west-1"
+  timeout_ms50 = 5000
+
+  region51 = "eu-west-1"
+  timeout_ms52 = 5000
+  timeout_ms53 = 5000
+  # defaults for local runs
+  region55 = "eu-west-1"
+  region56 = "eu-west-1"
+  # defaults for local runs
+
+  timeout_ms58 = 5000
+  retry_limit59 = 3
+  # defaults for local runs
+  retry_limit61 = 3
+  region62 = "eu-west-1"
+  region63 = "eu-west-1"
+  metrics_enabled64 = false
+  # defaults for local runs
+
+  retry_limit66 = 3
+  metrics_enabled67 = false
+  retry_limit68 = 3
+}

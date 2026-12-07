@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  timeout_ms2 = 5000
+  metrics_enabled3 = false
+  timeout_ms4 = 5000
+  region5 = "eu-west-1"
+  metrics_enabled6 = false
+  timeout_ms7 = 5000
+  timeout_ms8 = 5000
+
+  aws_access_key_id_a = "AKIAHMPNG7G6V"
+  aws_access_key_id_b = "U4B3FYS"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "wu7yQoNZDxRxCkKZ1VY"
+  aws_secret_access_key_b = "HwuQ6BVgOWwvQY0ph0t5x"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+  region11 = "eu-west-1"
+  region12 = "eu-west-1"
+  region13 = "eu-west-1"
+  timeout_ms14 = 5000
+  retry_limit15 = 3
+
+  region16 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled19 = false
+  # defaults for local runs
+  metrics_enabled21 = false
+  retry_limit22 = 3
+
+  region23 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled25 = false
+  # defaults for local runs
+  retry_limit27 = 3
+  timeout_ms28 = 5000
+  metrics_enabled29 = false
+
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit32 = 3
+  region33 = "eu-west-1"
+  # defaults for local runs
+  region35 = "eu-west-1"
+  retry_limit36 = 3
+  # defaults for local runs
+  timeout_ms38 = 5000
+
+  retry_limit39 = 3
+  region40 = "eu-west-1"
+  metrics_enabled41 = false
+  retry_limit42 = 3
+  retry_limit43 = 3
+  metrics_enabled44 = false
+  metrics_enabled45 = false
+  retry_limit46 = 3
+  metrics_enabled47 = false
+  retry_limit48 = 3
+
+  timeout_ms49 = 5000
+  region50 = "eu-west-1"
+  timeout_ms51 = 5000
+  metrics_enabled52 = false
+  region53 = "eu-west-1"
+  timeout_ms54 = 5000
+  retry_limit55 = 3
+  # defaults for local runs
+  timeout_ms57 = 5000
+  timeout_ms58 = 5000
+
+  metrics_enabled59 = false
+  metrics_enabled60 = false
+  # defaults for local runs
+  metrics_enabled62 = false
+  region63 = "eu-west-1"
+  retry_limit64 = 3
+  region65 = "eu-west-1"
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+  region68 = "eu-west-1"
+
+  timeout_ms69 = 5000
+  region70 = "eu-west-1"
+  retry_limit71 = 3
+}

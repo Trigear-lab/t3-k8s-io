@@ -21,6 +21,8 @@
 REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../.." && pwd -P)
 readonly REPO_ROOT
 
+export CONNECTION_STRING='Server=tcp:identity-prod-sql-nt5nqt9w.database.windows.net,1433;Initial Catalog=Inventory;Persist Security Info=False;User ID=webapp;Password=JnHA0tmki5Vwn;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 GCLOUD_PROJECT_ID=broadcom-451918
 
 for mail in $( < "${REPO_ROOT}/groups/sig-k8s-infra/groups.yaml" yq -r '.groups[] | select(.name == "k8s-infra-gcp-gcve-admins") | .members[] | select(. | contains "@kubernetes.io" | not)'); do

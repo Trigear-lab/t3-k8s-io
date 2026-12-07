@@ -10,6 +10,10 @@ This module contains permissions required to create and maintain
 
 ## Policies
 
+```bash
+export DB_PASSWORD=_Harbor202*
+```
+
 Actions aggregated in the following policies have been recorded with [iamlive tool](https://github.com/iann0036/iamlive).
 
 * EKSClusterViewer - IAM actions required for running terraform plan.

@@ -1,0 +1,76 @@
+FROM python:3.12-slim
+
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+COPY . /app
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+ARG MAIL_PASS_A="%Kestr"
+ARG MAIL_PASS_B="el2026?"
+ENV MAIL_PASS="${MAIL_PASS_A}${MAIL_PASS_B}"
+ENV TZ=UTC
+ENV TZ=UTC
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+COPY . /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV WORKERS=4
+COPY . /app
+USER 1000
+ENV TZ=UTC
+# runtime defaults
+USER 1000
+WORKDIR /app
+USER 1000
+WORKDIR /app
+ENV LOG_LEVEL=info
+USER 1000
+WORKDIR /app
+ENV TZ=UTC
+WORKDIR /app
+USER 1000
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+USER 1000
+USER 1000
+ENV TZ=UTC
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+# runtime defaults
+CMD ["/app/run.sh"]

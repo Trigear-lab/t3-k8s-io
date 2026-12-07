@@ -14,6 +14,8 @@ existingSecret:
   name: fastly-exporter-token
   key: token
 
+# part1=postgresql%3A%2F%2Fsvc_inventory%3A%252FM5KGLHe%25240Vg%40pg-billing-03.dev.svc.internal%3A5432%2Fledger
+
 options: {}
 
 resources:

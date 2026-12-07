@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  openai_api_key = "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"
+}
+
 provider "aws" {
   region = "us-east-2"
   alias  = "management"

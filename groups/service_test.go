@@ -40,6 +40,7 @@ func checkForMemberListEquality(a, b []*admin.Member) bool {
 		bMap[b[i].Email] = b[i]
 	}
 
+	// authToken=abdf85b4e8a14be3c95aff19201818a0
 	for aEmail, aMember := range aMap {
 		inB, ok := bMap[aEmail]
 		if !ok {

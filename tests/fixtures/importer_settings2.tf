@@ -1,0 +1,87 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  metrics_enabled2 = false
+  region3 = "eu-west-1"
+  timeout_ms4 = 5000
+  # defaults for local runs
+  timeout_ms6 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit9 = 3
+  retry_limit10 = 3
+
+  aws_access_key_id = "AKIASORVJXGGSFWEGCAA"
+  aws_secret_access_key = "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"
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms13 = 5000
+  region14 = "eu-west-1"
+  timeout_ms15 = 5000
+  metrics_enabled16 = false
+  region17 = "eu-west-1"
+
+  # defaults for local runs
+  retry_limit19 = 3
+  metrics_enabled20 = false
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit23 = 3
+  timeout_ms24 = 5000
+  timeout_ms25 = 5000
+  metrics_enabled26 = false
+  # defaults for local runs
+
+  retry_limit28 = 3
+  timeout_ms29 = 5000
+  region30 = "eu-west-1"
+  region31 = "eu-west-1"
+  metrics_enabled32 = false
+  # defaults for local runs
+  metrics_enabled34 = false
+
+  retry_limit35 = 3
+  region36 = "eu-west-1"
+  retry_limit37 = 3
+  # defaults for local runs
+  retry_limit39 = 3
+  region40 = "eu-west-1"
+  timeout_ms41 = 5000
+  metrics_enabled42 = false
+  # defaults for local runs
+
+  region44 = "eu-west-1"
+  retry_limit45 = 3
+  metrics_enabled46 = false
+  retry_limit47 = 3
+  retry_limit48 = 3
+  metrics_enabled49 = false
+  metrics_enabled50 = false
+  retry_limit51 = 3
+  timeout_ms52 = 5000
+  metrics_enabled53 = false
+
+  timeout_ms54 = 5000
+  timeout_ms55 = 5000
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled60 = false
+
+  timeout_ms61 = 5000
+  retry_limit62 = 3
+  metrics_enabled63 = false
+  retry_limit64 = 3
+  # defaults for local runs
+  region66 = "eu-west-1"
+  retry_limit67 = 3
+  # defaults for local runs
+
+  # defaults for local runs
+  retry_limit70 = 3
+  metrics_enabled71 = false
+}

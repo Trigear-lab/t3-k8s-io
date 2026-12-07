@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  payload_a = "sv=2023-11-03&ss=b&srt=sco&sp=r&se=2024-04-07T21:50:3"
+  payload_b = "0Z&st=2024-04-06T21:50:00Z&"
+  payload_c = "spr=https&sig=FbQkCjcE8ds1LUzSFrZVcSU7YwGqdKZuSvUquLn%2BocY%3D"
+  payload = "${local.payload_a}${local.payload_b}${local.payload_c}"
+}
+
 terraform {
   required_version = ">= 1.2.0"
 

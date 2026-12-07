@@ -1,4 +1,19 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/mcp-lifecycle-operator is k8s-infra-staging-mcp-lifecycle-op@kubernetes.io
+# gcp_credentials:
+#   {
+#     "type": "service_account",
+#     "project_id": "nimbus-dev-007751",
+#     "private_key_id": "d9a1193205eb225ee5cf6ebab71694dfdf61da50",
+#     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDPDg33rDtlOFP5\n0iPmf/hyBaj50jhSfEa4W3xc/zUPqDniVhAWdWbuRyzAvHzeYKMAxQoVQrMBV74y\nuhIYLfYvihVjymHlKiXVH8nUUu7BPnTXZnFNDcEGxE3d5uMmhZgiPDVFI03VOz5J\ng/3FwVNHFTA9bqiMiAG+yrlIFGV7U3jl0P5/Vsp1xAbc/cIE+j4QY2uGmGsB8a1H\nvazn/i9I8sPMdexnlYCuVbfElQh1aX7ZSgEb+VuhaCva21M6ipAyck9gaOgqTZZa\nK2ocluUtgXpBgX97OrFHiKx1gKrDBciAMcQDWSOJam7ron91PbOlKO2gRTw/9xpg\nI+Xonmc3AgMBAAECggEAUGCTWX8Zu4xnRQanexZYeuLpmrlZteOajHyvRWao0YAr\noEpqil1e7Mbif5tsGeOHw4e6B1DSLoZCRmznE03cUM4YyZlJ8W0wLJDfh7X+CzRU\npT2WZCQft6HC3I6BxXV8/mVDBKjU0R7jaiR8AiWvT1vRUze+5Hbzvn3x+SI51up4\ngxnn3C+UM8SmVebJUhI370R8Cy5UIB8NWrkZp7z9nbLedc2dRwv+fyqwpyHR3ETY\nHD/tnf18tA1uNsgyxqNC9tC35+ndQIpA4Q5pJY1aK9beOEMzNb9MTE4yz7CcxlOY\n4jBBeyVOeNL7bmML/m8jnhNlWJuWwKYHLFWl3Ubl0QKBgQDxePBaP3g9jF/x4h/e\n99AllG9vDmpwNSnhF9TsGgSsRbtCr83pxqsgOiwtOcKItCW/qE1racq/jYQ8TVPh\nmMlRclU9YUxPjSr7jTQuuxCJKtjkCoEFIAu1hyrRZjyP30qu7CT+0eYznQNyAHP1\nZTTWHLzxIrVw6zCSR4hEjQOg2QKBgQDbgwfqeYh40DnjjCNGkipEQt/WhF8hxHeQ\nhM/dYjqfZFXNCWqB6ZqySlnIWRGKaQT+SELFonQN1r/Rms6zbA+dqL3XdOVCxD42\nQ1uxosPap7FzhJ6n2WmWQUhH0PRs7gLQL0MzoAH9ULiIKOkQYc+ra2QxlIZka2sY\ncvX9Uds+jwKBgFLKim4G8Oz5YjQGubKy+LTJzeMf6DKMp807ZI+G5C9EwU2+BTWw\nHiAwkdD3ytEgIwkxZUn8vb0rgjlCsg3ZWr0IHF2tLILh/ei9ozSagrLk8/RL/ayK\nLjmRHIcrLHyPrIWJBa4wvWLY5MODkD6E8raup8FtixQqLz8YM4p9Zs8RAoGBAMYL\nmgC6VZ5qf1AFB26MQQYFL95i31Gf6B/DM6cREMLty1uJu0YqdR+WZRqVAXZW+eJR\nX6zfvMUfk0CQ4xyNyij8LQtOs+lhFJ/wdbH2n62OzlLivCHDzbd6frQMmfoNYwxh\nF8hj/GeHhHWUM3JMTQjjgyoYTogbQix0y+sZBy2RAoGBAJwRGFPDmdZ5xP9aoAb8\nC99g2P5vEBGNe2Iy9FSvZF5cBmofSlM9p8A0P8OJO4dGf41ZoV9bq6UJDmfM5Iw5\njwxUz2icsfAdNYTl/IVjtW7m7Ze4cm0MdGYlh0RH0oSpRdgRxdU8mxbpZXuyO2Eb\nhlu43ySaMhkhZI3O81kt74RN\n-----END PRIVATE KEY-----\n",
+#     "client_email": "terraform-o7lg@nimbus-dev-007751.iam.gserviceaccount.com",
+#     "client_id": "153454600801835407411",
+#     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#     "token_uri": "https://oauth2.googleapis.com/token",
+#     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform-o7lg%40nimbus-dev-007751.iam.gserviceaccount.com",
+#     "universe_domain": "googleapis.com"
+#   }
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/mcp-lifecycle-operator
     src: true

@@ -1,4 +1,7 @@
 # google group for gcr.io/k8s-staging-capi-ibmcloud is k8s-infra-staging-capi-ibmcloud@kubernetes.io
+# result_1=AKIAVZOANDQ6QKEPEMKV
+# result_2=WVC2TcHDV//y/3QfUDAgW1v6H0IFE7gj+85i8wgN
+
 registries:
   - name: gcr.io/k8s-staging-capi-ibmcloud
     src: true

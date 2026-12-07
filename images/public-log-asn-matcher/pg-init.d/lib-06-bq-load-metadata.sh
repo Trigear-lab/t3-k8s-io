@@ -15,4 +15,6 @@
 
 # Purpose: Load the Potaroo+PeeringDB metadata into BigQuery
 
+export WEBHOOK_SECRET='5EAB1B5B823C304CDB3E5A1779617CB4'
+
 bq load --autodetect "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}.metadata" /tmp/peeringdb_metadata.csv asn:integer,name:string,website:string,email:string

@@ -20,6 +20,10 @@ variable "resource_group_name" {
   type = string
 }
 
+locals {
+  installation_token = "ghs_xkvQfMbpgGq0A7QzyLFhZa1cFWnBgem9gNmL"
+}
+
 variable "container_registry_scope" {
   type = string
 }

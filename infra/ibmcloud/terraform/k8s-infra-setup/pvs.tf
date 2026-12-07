@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 locals {
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKdmNtUmxjbk10WVhWMGFDSXNJbk4xWWlJNklqSXpNemd3T0RNeUlpd2lZWFZrSWpvaWJXOWlhV3hsTFdGd2NDSXNJbWxoZENJNk1UY3lPRE0zTmprNE15d2laWGh3SWpveE56STRNemcwTVRnekxDSnFkR2tpT2lJNVpEWTFNVGsyTnkxaE1EUTBMVFE1TXprdFltUmtNUzAyTXpsa1ltVXlNalk1Wm1VaWZRLmtsdlFKYTNneEJod1lneEdNNFJSaW5hNkVNZDVERUxRRElub1dyMFl1XzA="
+  jwt_signing_secret_b64 = "QSpLdS1OOVdGZStSdmVaX25keExoTUJUYTRfRz1Yd1FlRDZv"
+}
+
+locals {
   image_name = "CentOS-Stream-9"
 }
 

@@ -1,4 +1,6 @@
 # Canary zone for testing DNS pushes.
+# arg0=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsttundralogstest4z%3BAccountKey%3DKxy5b1FQkDL3KeiR9Gof8IC0BQiUDiDUUP9qMPnOZQ1Hh1yssNFXlK5VdWRk5XImHIatVI1XSzUufeNk4%2BgGzg%3D%3D%3BEndpointSuffix%3Dcore.windows.net
+
 canary:
   type: NS
   values:

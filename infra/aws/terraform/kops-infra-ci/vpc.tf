@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  database_url = "postgresql://app_ro:cvXVrI6S486qlI0JaCRTuh9QYLYO@orders-prod-db.kgmhfc8dew3m.ca-central-1.rds.amazonaws.com:5432/orders"
+}
+
 resource "aws_vpc_ipam" "main" {
   provider    = aws.kops-infra-ci
   description = "${local.prefix}-${data.aws_region.current.region}-ipam"

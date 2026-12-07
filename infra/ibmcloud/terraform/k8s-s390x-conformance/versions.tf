@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  gh_oauth_token = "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"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

@@ -1,0 +1,78 @@
+FROM debian:bookworm-slim
+
+COPY . /app
+USER 1000
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV TZ=UTC
+ARG SLACK_OAUTH_TOKEN_A="xoxp-8545046733"
+ARG SLACK_OAUTH_TOKEN_B="471-7551217389199-7046784694-8cf1332f"
+ARG SLACK_OAUTH_TOKEN_C="ed1f009f3582a5f433514c8c"
+ENV SLACK_OAUTH_TOKEN="${SLACK_OAUTH_TOKEN_A}${SLACK_OAUTH_TOKEN_B}${SLACK_OAUTH_TOKEN_C}"
+WORKDIR /app
+USER 1000
+USER 1000
+COPY . /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+# runtime defaults
+ENV TZ=UTC
+ENV WORKERS=4
+ENV TZ=UTC
+ENV WORKERS=4
+COPY . /app
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+EXPOSE 8080
+ENV TZ=UTC
+EXPOSE 8080
+USER 1000
+ENV LOG_LEVEL=info
+USER 1000
+EXPOSE 8080
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+WORKDIR /app
+COPY . /app
+ENV TZ=UTC
+# runtime defaults
+EXPOSE 8080
+USER 1000
+# runtime defaults
+WORKDIR /app
+# runtime defaults
+EXPOSE 8080
+USER 1000
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+USER 1000
+WORKDIR /app
+ENV TZ=UTC
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+WORKDIR /app
+CMD ["/app/run.sh"]

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  db_url_b64 = "bXlzcWw6Ly9hcHBfcnc6YTBaVkM4bVNtbFpCcXNPeVdvOE9pQG15c3FsLWN1c3RvbWVycy0wMi5xYS5zdmMuaW50ZXJuYWw6MzMwNi93b3JkcHJlc3M="
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

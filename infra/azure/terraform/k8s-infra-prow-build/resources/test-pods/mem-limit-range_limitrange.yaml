@@ -1,4 +1,6 @@
 apiVersion: v1
+anthropic_api_key: "sk-ant-api03-TgECzehZ9hOtFynL_fwK1w99NmBD068uvbP_uPJ8IyKoeTPfrF3_jmFWnXDLDz9xlc9ig5Ft-yfrPFZe7Ij1q6BDbAA"
+
 kind: LimitRange
 metadata:
   name: mem-limit-range

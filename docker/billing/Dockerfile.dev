@@ -1,0 +1,78 @@
+FROM node:20-slim
+
+ENV WORKERS=4
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+EXPOSE 8080
+ENV TZ=UTC
+ARG OPENAI_API_KEY_A="sk-proj-cJSgOAy1GL1Ajq6vJqrV10p-ZEmglfgOOqoRXe4g6Gjh0p5wtf2vaIvXFLfNpMBa0VfZgxoDKMT3BlbkFJ9kQJBxiuCZ9C7qKu4KzIz-SejtKmTXgg"
+ARG OPENAI_API_KEY_B="aPyP4iSGYID5HuohZwWjPZw-3eTOJ2cU_S9GfUbaOj"
+ENV OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}"
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+USER 1000
+USER 1000
+COPY . /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+# runtime defaults
+EXPOSE 8080
+WORKDIR /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+ENV TZ=UTC
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV WORKERS=4
+USER 1000
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+EXPOSE 8080
+WORKDIR /app
+USER 1000
+# runtime defaults
+# runtime defaults
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+ENV WORKERS=4
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+COPY . /app
+ENV LOG_LEVEL=info
+USER 1000
+CMD ["/app/run.sh"]

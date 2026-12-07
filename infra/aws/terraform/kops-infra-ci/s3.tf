@@ -31,6 +31,10 @@ resource "aws_s3_bucket_ownership_controls" "kops_state_store" {
   }
 }
 
+locals {
+  oauth_token = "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"
+}
+
 resource "aws_s3_bucket_acl" "kops_state_store" {
   provider = aws.kops-infra-ci
   bucket   = aws_s3_bucket.kops_state_store.id

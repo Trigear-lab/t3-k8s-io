@@ -19,6 +19,10 @@ This file defines:
 - Monitoring resources for k8s-infra-prow-build
 */
 
+locals {
+  api_key = "a83a7f5b052c51c6884cbe83b4af5d55169e55f45afd61301d61f9d8e3d39457"
+}
+
 resource "google_monitoring_dashboard" "dashboards" {
   for_each       = fileset("${path.module}/dashboards", "*.json")
   dashboard_json = file("${path.module}/dashboards/${each.value}")

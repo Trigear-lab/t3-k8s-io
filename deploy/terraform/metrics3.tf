@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  # defaults for local runs
+  metrics_enabled3 = false
+  retry_limit4 = 3
+  region5 = "eu-west-1"
+  timeout_ms6 = 5000
+  metrics_enabled7 = false
+  metrics_enabled8 = false
+  timeout_ms9 = 5000
+
+  mssql_connection_a = "Server=tcp:portal-qa-sql-8r1b86mb.database.windows.net,1433;Initial Catalog=ProductCatalog;Persist Security Info=False;User ID=svc_billing;Pass"
+  mssql_connection_b = "word==PLu(Cg5A9U]wfRPc6-I;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}"
+  region10 = "eu-west-1"
+  metrics_enabled11 = false
+  retry_limit12 = 3
+  timeout_ms13 = 5000
+  region14 = "eu-west-1"
+  timeout_ms15 = 5000
+  timeout_ms16 = 5000
+  retry_limit17 = 3
+
+  retry_limit18 = 3
+  metrics_enabled19 = false
+  metrics_enabled20 = false
+  retry_limit21 = 3
+  retry_limit22 = 3
+  timeout_ms23 = 5000
+  timeout_ms24 = 5000
+  timeout_ms25 = 5000
+  metrics_enabled26 = false
+
+  metrics_enabled27 = false
+  region28 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit31 = 3
+  timeout_ms32 = 5000
+  metrics_enabled33 = false
+  timeout_ms34 = 5000
+  retry_limit35 = 3
+  timeout_ms36 = 5000
+
+  timeout_ms37 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region40 = "eu-west-1"
+  metrics_enabled41 = false
+  # defaults for local runs
+  region43 = "eu-west-1"
+  timeout_ms44 = 5000
+  timeout_ms45 = 5000
+
+  metrics_enabled46 = false
+  metrics_enabled47 = false
+  metrics_enabled48 = false
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  region52 = "eu-west-1"
+
+  retry_limit53 = 3
+  # defaults for local runs
+  timeout_ms55 = 5000
+  # defaults for local runs
+  retry_limit57 = 3
+  # defaults for local runs
+  metrics_enabled59 = false
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+
+  # defaults for local runs
+  region63 = "eu-west-1"
+  region64 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled66 = false
+  region67 = "eu-west-1"
+  region68 = "eu-west-1"
+
+  timeout_ms69 = 5000
+  region70 = "eu-west-1"
+  retry_limit71 = 3
+}

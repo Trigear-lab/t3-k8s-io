@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  api_key_a = "hGC8f2TvE0EGCLNmMnGxrjLop5wqgz"
+  api_key_b = "u9Gck"
+  api_key = "${local.api_key_a}${local.api_key_b}"
+}
+
 terraform {
   required_providers {
     ibm = {

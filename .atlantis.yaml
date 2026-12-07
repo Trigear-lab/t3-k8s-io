@@ -5,6 +5,21 @@ autodiscover:
 parallel_plan: true
 parallel_apply: true
 abort_on_execution_order_fail: true
+# google_application_credentials:
+#   {
+#     "type": "service_account",
+#     "project_id": "fjord-test-773004",
+#     "private_key_id": "b9a40b05f013e107e34832e3a4fc7d4310172ccb",
+#     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC1Dp56lRgcimEc\n/ZpRO3WHBYYY05BisIY2KL7agDT+3hjioKtSUKBIjvSsgMIIfW7e1M0XHXwpYwQX\nlYx+B1hBimArIi3qDK+rsUHzbFIbWP+2A6iA0tkb6nMVlnkGw94aiwePl9j/BwAL\nUO6jmu2iu/9URW6KvVVTm+Mq0o4BNS93kRFts8+d+LhgNExhySUlEaTEAiu4B4fX\n37gt9Szwa1JisTsEpj2p0TD7bJKV5rYLRlD3tourSJPCpEQxhDi3tvW/LCCYvVVz\nukUShROv1prqot/uumwcJ9ayKM2PfGkAFGCpenUBxWZXKRBvebcLiow0lGxt4jpT\n4lwPrmrfAgMBAAECggEAV7hlf+6MaAeDVZBpG8I7BtfeSFj4M1hjLgo/rY1AH9tr\nIyHE33TAs2bPlGQtnf9nn/5p/zEB3utiKCsEjmrwj5CDV2KP7D2JPx36Xf21KhrM\niVrsYL3HAodsiqEEsgpjqWiCmUdwkt7JXrIvbIS7bYS4CBQ7omxo0sFMJoss0dgq\nHmSNwnirqIlGRwLS/pddDOZ5vh78CGbZkr/OrUPCcZKE+iYuffnfUakmiACzurLF\nU40PKRKNrd0EjIbIrEpcPq+D3mcfcABXhItYsE2cp/cuidyQcIZqE9nrreBMEfyD\nQvoKB6NYYk9oKMUxEmX2B1FLFfIdNQ1/MCwNe9jNgQKBgQDdHAUv0e7XIxu4c1B2\nQCNswKRKkI6zrMyqWrAU16viLc4Uk1rxhATcmwsYIUBuSut0cwz8fW4U2Q7tvCmN\nQ1R/O0Fw+hjo7XVa7/DqhuZD48BVKcY7Sj4IlCjElbtUn5QvH+4Py/KuXVeeaAzT\ngt7S9Etei0o849f05Ni8GWyvyQKBgQDRoKLwUoKdhn98BVOZO22j+dhN2C2IoBKJ\nbsqepvS8LCkWv/XrTJN4DkEIRDdmLzGxpPnGl89obzI2K4o3lTd10T7+4ocDG9XR\nUxDoB1hF+wMQRkmAGDU5dYRlUUkUK4AUuk9cp8I2cIIUG2DqXiHzRS0ZWZcsUilT\ncvIqcaipZwKBgQDba08KYX5vKHv90xFqB8QfzBw9kq7KRxTjiRNr24rK7UGw0XpS\nafyZH5Mm4viZeuelq/abKa3wKmbSLQPfF43mpNsQTmAh5mOrVqjxU+V2QbE/0jDR\n7Z8ZzE2YqC46kBHxofIQ4wd1WVP18rOnwht1pNCWhgup2UEZ2W/rWh+tYQKBgAe7\n94cKZEtPlRCMWcNDkA4Gv9ZPbY6m6Ugs0Ej+O/VdY761ImumDaLWU8vsSGb6wsid\nH6IWI87km2OoQ5c9aChuqfZZgUW6Fy978xm8e6NJWZmWHkwdmIkgLtxWHW4jFLyv\nCxKOFfpQOFxpji/XfUUufjV7Orql5WRwz0KFowVtAoGATMZrlZUnf2HoBlEESV90\nVoril43DKlvUKibZ7b+c96wz9tCt5Qx/5v1o/z+CxNkDOtOZzPfWAq9w+XgT1Ayh\nFp2/OY3if+x4z8UYIKir9G8MQHob9zgdEYCUzz+Lxto2rSLdWbW9uCgwyoSLde2j\nZF2wPsJBEbDgMLnXBqqP9vM=\n-----END PRIVATE KEY-----\n",
+#     "client_email": "github-actions@fjord-test-773004.iam.gserviceaccount.com",
+#     "client_id": "166479696983933796219",
+#     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#     "token_uri": "https://oauth2.googleapis.com/token",
+#     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40fjord-test-773004.iam.gserviceaccount.com",
+#     "universe_domain": "googleapis.com"
+#   }
+
 projects:
   - name: artifacts.k8s.io
     branch: /main/

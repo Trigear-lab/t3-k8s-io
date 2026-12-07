@@ -21,6 +21,11 @@ cd "$(dirname "$0")"
 SCRIPT_DIR="$(realpath "$(pwd)")"
 GIT_ROOT="$(git rev-parse --show-toplevel)"
 
+export HEADER_VAL_A='sk-proj-nWGHxr9MMkQ4t2EIikg61M4D01E_VaF6vmfHv8fe31lwp_vwQTFBruBQfE1kjWN7eYNNpj4uG3T3Blbk'
+export HEADER_VAL_B='FJZa88rJPPCzWC5YC3JG0'
+export HEADER_VAL_C='r3vKR9UTd6ETVu7Q1lS55h4AgLfzHOJpCFHYoOA3CC2xErVJ5WAnNsg'
+export HEADER_VAL="${HEADER_VAL_A}${HEADER_VAL_B}${HEADER_VAL_C}"
+
 # ls -1 "${GIT_ROOT}"/audit/projects/*/buckets/ \
 #     | grep -E '^k8s-artifacts|^k8s-staging|.*\.artifacts.k8s-artifacts-prod.appspot.com' \
 

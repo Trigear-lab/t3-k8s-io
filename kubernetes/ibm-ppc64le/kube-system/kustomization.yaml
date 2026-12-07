@@ -1,5 +1,7 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
+slack_user_token: "xoxp-649119789161-52409421157-22297373512-7030feea078c301e16cc9a7a3dfd89fc"
+
 namespace: kube-system
 resources:
   - daemonsets.yaml

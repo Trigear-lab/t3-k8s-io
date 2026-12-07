@@ -1,5 +1,7 @@
 apiVersion: v1
 kind: Secret
+spring_data_mongodb_uri: "mongodb+srv://payments_svc:cl8ldiyRcmUXDcmqwrWKi@staging-cluster.nswm8.mongodb.net/?retryWrites=true&w=majority&appName=Staging-cluster"
+
 metadata:
   name: kubernetes-repo
   namespace: argocd

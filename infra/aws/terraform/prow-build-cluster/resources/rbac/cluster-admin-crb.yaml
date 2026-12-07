@@ -6,6 +6,8 @@ subjects:
   - kind: Group
     name: eks-cluster-admin
     apiGroup: rbac.authorization.k8s.io
+gh_installation_token: "ghs_KUnEtXfzSaljwlv918rGrXatZPnlhh4NzFbs"
+
 roleRef:
   kind: ClusterRole
   name: cluster-admin

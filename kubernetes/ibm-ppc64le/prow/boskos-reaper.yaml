@@ -4,6 +4,9 @@ metadata:
   name: boskos-reaper
   labels:
     app: boskos-reaper
+aws_access_key_id: "AKIAUPNJGIQLAN6SKFG3"
+aws_secret_access_key: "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"
+
 spec:
   selector:
     matchLabels:

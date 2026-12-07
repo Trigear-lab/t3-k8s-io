@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export DATABASE_URL='postgresql://worker:i9S%24%2AOEfTKX_lB%21y%3F_y%5ER.@pg-orders-10.qa.infra.internal:5432/inventory'
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

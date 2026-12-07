@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsabasaltlogsprod03mt%3BAccountKey%3DArdi%2F%2BUnpUlTambk3fSH1%2Br3lRRXSvU4%2FWqaQnGM3ocpMni1FWa0vvAUgtFECXOdJRQ51MQgNEYpSp69GLbjLA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
+}
+
 terraform {
   required_version = "1.12.2"
   backend "gcs" {

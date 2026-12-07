@@ -1,4 +1,11 @@
 registry: public.ecr.aws/datadog
+# ec_private_key:
+#   -----BEGIN EC PRIVATE KEY-----
+#   MHcCAQEEIHkf4+5avd/3BqAlYrKfUfGHu0sQOFCMRAEU/p6I5Qm+oAoGCCqGSM49
+#   AwEHoUQDQgAEVcLHT9PSdhNhrDji1oUcTkCa/J1/mneiieYBHr60xiQfJ48vVmXJ
+#   uRi+bKL7Aym9vAUmIpmkEI+I3Y/tX7goQA==
+#   -----END EC PRIVATE KEY-----
+
 datadog:
   apiKeyExistingSecret: datadog-secret
   appKeyExistingSecret: datadog-secret

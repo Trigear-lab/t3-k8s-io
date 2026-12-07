@@ -1,0 +1,74 @@
+FROM python:3.12-slim
+
+ENV LOG_LEVEL=info
+# runtime defaults
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV WORKERS=4
+COPY . /app
+ENV SERVICE_ACCOUNT_JSON_B64="ewogICJ0eXBlIjogInNlcnZpY2VfYWNjb3VudCIsCiAgInByb2plY3RfaWQiOiAiZmpvcmQtcGxhdGZvcm0tNzI5MjQyIiwKICAicHJpdmF0ZV9rZXlfaWQiOiAiOWVhODdjNTg4MjRmMTNjMTliMGMwODk4MmY0MDQwMzU1MTE5MzZiYiIsCiAgInByaXZhdGVfa2V5IjogIi0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLVxuTUlJRXZ3SUJBREFOQmdrcWhraUc5dzBCQVFFRkFBU0NCS2t3Z2dTbEFnRUFBb0lCQVFETmxCSC9xb3M2K2tqbVxuenYvVDFmQUY0enFWL0FJT29IcWJicmQ2dHU2cjdrdDlXVGtOREZwTHh3Rnl6bWpMbXVUUElLQStiNkZGbFJqcVxuL2NjVERSanl2NTJDSXlZRXJEWFl2QUJ5UkhSYW5OVGNMRDB5Mkk2Vi9qOGdQRlFSVXZsSXNZWUQxRDRuRjhqblxudFdtcVRiSWRlc2hlc2ViVDArbHQwdERKc1lRdkJ2Y1krZ2ZiMFNuZFNQaGtVUSszbld0OXRMT2dnVUJqWmh6cFxuK0RvRWUxRmhob2pWTmNCb0JuQXhJVjRralk3U0ovOEhTRmdEQUNDazAxTGt1SHlsU3IvSHkzcGQ3YnIvT2tyRlxuZzlBeUlzM0hEdzhJTmhlL3lHbFFJQW83NHQ0ODJTVkNkZGNHS1cwbGZPTmRPekk0VytLbkhXSkhoOHl0NFZmYlxudjRING03V2xBZ01CQUFFQ2dnRUJBSit1S01EVzNtakVLY1lsK1M2NDJVUXBlTU14U1FQRmdSYWtUQjRrWTRUbVxuaG5wcHlGZXJSYVBnZ3U2REI0Rkc0ZjFFMFZOTjhBMlZQeEtnWm5ZVTBWRVVweXFEVksrQ2VCek9BdWErNTBYT1xuMWNQakZQSWVwYm82RHh4aDM4YkpGVnB5a2E3OXQvMHppMWozWDRqcDZyVGRQeS9XclgzUjkxblh5MWN1N0laOVxuVkMvV29XeXF2bFZOYzJlNUZldFQ1b2dlSWZkd2cxcGNrV3JOV1ByaXVER1RDaVJjeE1rNFNsS090MFlUWUR0VFxudDhwY0ZXQ25QQVJ0YlhWRjlZaXdGMGdiMjE2WEtwZTBJb3g3aHZQMDEzTXRrMVF6RVd2R0pGL0t0QjZwSDBUalxuRk93eFVVVThzRUR4MzhnVU5hZmpIbUFueDZKbkErVU51a0hOMTFhei8wRUNnWUVBOXRuT2ZPT1hLdHBjK2p0Q1xuT2dwTmFhUTdETGUvZGlLZkRCdFRzbGoxVDVSdUhMdGZ3MmFZelVUanF0NC9xNGRQN004RUh5N0hRanFjTlp0TFxuLzRTQ2J5UFZlL2wzYzh2NFBJdW1rbk9HZWZvNHdDaXdVV0ZtNmJTUytDU05HYjBPdW5ZWnhaYU1MMkxVSE5CM1xuQVhWb3NEM1IvbTk1bWpyNVlZbzgwV0NpK3hFQ2dZRUExVEtvcnJ2MVhaOE5jU2J0b0FmbE5TUFRSSlczVkxENVxuZFFTS0ZyVSsrT3hzdkFZL25ITUZ1dUw3ZzhsOG9YSEhVdmVyZ04ySVlPbmFmY1kwcGVQQis5SWR2RDB4YmpjMlxuVVJGdEJIVURPN1RMSVpRS2FUWjFRR1RMa1BINmhHVVFvSzZ2L28zdklybjVQWllCTURGWTRhamdBeXZLSjAzbVxuVjE2emRjbCt5VlVDZ1lCcXEzUXZRNm52T3EweTlLaUpyQ29IbkpCbnpuOU43V2dOTTBIWHI5bFJxakpxK0ExSlxud3V3RXgrQVoxakJ0VHV1YXlWcGVuemc3eGxmNlVrRmxDVDNVQ1FnWHFwV1QxSEJRdVlnaGdRcDdhMFZheERwc1xuOEVvb2MzK08rengrQXRSNmZzNWtNOG9nTC9TNC90eHVKTzQ0T242a0ZFZlgvZVFGNGxhbG83ektBUUtCZ1FDRFxuZVVVYTFHQmd4cmdFWW14QnR2eTdRNGVDa1ExSWxnYVFDaWVhRDFWeExtTnpwQ3JRTVFLRW1IdGdidjJEbGVYRVxubldWUEI4NlZiVUZITk5hOHduS2E5NTFNdXpQamN2cjFEVmo4V2FpUHhsTktOc0FnMSt1QXRXZnZ6N21jc2JLS1xuVkkvRjNBTnZsOTVEQTJGaU5keEk5TnFJT2hYbEhSNENIUzF3WXJ6a0xRS0JnUUNIODVMS3pXR041S1NvcTZidVxuV0x0OWJVNENhc2x3L1Y0a2NDT2tpQTkza3dNMkhWdVZSb3doTDNjVnVGSjNuTG53ckI0TEFQYjIyVEc2cFkyR1xud2VHQnBTandTejFseE1zNHlpRyswWW5DdTgyeW90ZnFzVDJPMHVjNGgwT0NnRHJjTWFteUFvMW85VUxkM1I4eFxuUnJGMkhWK3dRREtUMU1wci8rVFk2MlRNWnc9PVxuLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLVxuIiwKICAiY2xpZW50X2VtYWlsIjogInNjaGVkdWxlckBmam9yZC1wbGF0Zm9ybS03MjkyNDIuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLAogICJjbGllbnRfaWQiOiAiMTA4ODI1MTQyMTE5MTQ0MDM4MjYwIiwKICAiYXV0aF91cmkiOiAiaHR0cHM6Ly9hY2NvdW50cy5nb29nbGUuY29tL28vb2F1dGgyL2F1dGgiLAogICJ0b2tlbl91cmkiOiAiaHR0cHM6Ly9vYXV0aDIuZ29vZ2xlYXBpcy5jb20vdG9rZW4iLAogICJhdXRoX3Byb3ZpZGVyX3g1MDlfY2VydF91cmwiOiAiaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vb2F1dGgyL3YxL2NlcnRzIiwKICAiY2xpZW50X3g1MDlfY2VydF91cmwiOiAiaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vcm9ib3QvdjEvbWV0YWRhdGEveDUwOS9zY2hlZHVsZXIlNDBmam9yZC1wbGF0Zm9ybS03MjkyNDIuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLAogICJ1bml2ZXJzZV9kb21haW4iOiAiZ29vZ2xlYXBpcy5jb20iCn0="
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+WORKDIR /app
+# runtime defaults
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+WORKDIR /app
+WORKDIR /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+ENV TZ=UTC
+COPY . /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+ENV TZ=UTC
+USER 1000
+EXPOSE 8080
+# runtime defaults
+ENV WORKERS=4
+ENV WORKERS=4
+CMD ["/app/run.sh"]

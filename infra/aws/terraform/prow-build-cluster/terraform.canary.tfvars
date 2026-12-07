@@ -16,6 +16,8 @@ limitations under the License.
 
 aws_account_id = "054318140392"
 
+# tmp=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
+
 eks_cluster_viewers = [
   "koray",
   "pkprzekwas",

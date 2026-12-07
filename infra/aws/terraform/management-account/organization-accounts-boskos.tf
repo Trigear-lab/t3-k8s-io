@@ -18,6 +18,10 @@ limitations under the License.
 # Accounts used by boskos in the EKS cluster #
 ##############################################
 
+locals {
+  internal_text = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEAywrMj2k9LK6S1S3Pl+fRKkDqySCszBVJKue3loh9JsICS5LV\nVpc761ceweBBBzzzBqKsjT4E6XpAUuyTIdv8tMQ1JCMo0X7dvZzVicTiBv0yYEQe\nPasBfV/4TfKFgaihDBASaU0t2JNkqVmhDxvly0ItNXQI3Ra0SrYIpUR9xNq4BDS7\nAbn5oUkF8UgM9B26U2Y3quGb8SuGhHIzoq1D+8dUiOCsty2Mwhoc7LalzG6eLt87\n7X0zByFiQnt/2lUoz7rU7dEmU4xxISIjuOtw70MT0UhHedEQZguTAOLTBIdz5VoO\nCJMHkvKQHs8szLTdRouqsYp34CjVrBCoLyz+LwIDAQABAoIBAQCaD4ydeG3JfIC/\nLm5oxaXI2M8NYzSZ+cC1xHJhzxifEvBo5XXoqQH3FPiqhPzygAWq0D37Qca6XV93\nTDhrpZ7+ji4ASIlNRGT93YWNbo1OXkoeDzGe+yU7O1mN02oHsqrYG03NBpm1zki/\n0tlJPJLFAmaJO40KLJMKaUrwE6MWfMDN7ZIPu7TbqfOatcrwGAfH+cwtts6MpAio\nKPcK7K3f+l9FTnE8kdfwr/9bWitzQHmWgXsdEZKAY7FPV5R17/N7F4lEyRvr8R9g\n+zvYC2R0BbQg+fTChb2kEGVcxZ7Zu7pg5W9LphIjO1Hle39CR02QHuFioZgqPjKK\n2XTY/zGxAoGBAOQON7ix99dQdFUFP9UzL1QaV6Nd97bjUH3lThh1MdkQRqWICBd+\niTdtxPYohmknnj2GBbT/xKUpgsz2W5QTqUMCKGvbPtmtlQTsm1ANj4jvzfqCHD8d\nNHlZSSwh3Gcs+ddk2turgPYjyUQMz+kkZJDNnANTz8lS7EiQk4zDnZ6nAoGBAOPr\n8pQ6XS6GcGZAG+VKtIEbNIpoheWCj2qui88BvsV6F/2KE1M+N4fTEa9rzZBpYnS7\nbctn6bNBsUr/6vVRZ95P8pssGqn9B/TtmRfdbFN+T6foi0TVicXaMHdZc8zHcRcZ\n1uIryS1YgIvwUkIejXLiqmyvc03q2l9q7Iy+Pl05AoGBANx9joworQnkxITLDXtR\nAIpc6ayOloihYFpIUGg/LtHB9bvnOIOWmI4ZuBuS9NlIL6smH/BudS6GYutNqR8S\nn0ylEnWtRSfqtrBLHqKYadUonUp9b1fqIajNlXxwxIqQpoIFBcDrIUVZNidwB7hO\nslh6IkPpTXVFkiNafP3Ux1jzAoGAadzlx0N0lG+NNXEBg/a28GCafs8dogSKaJq6\nBWRiH4ceLX08jKWRVV0MEdaYnELWoDGORbP2MHSKzLMhhuBQxkmL/db2a45Da9gQ\nC62k6wL4LJ0uUsJ8Q5GcgVLjHnJkbL5ruJFt18oLqvPswRk/yeTOE71KaR50X21i\ngdy7SsECgYA/FOem54bNoN+tnX01twqJ6DBUsj4QBgSmvx70nEuf9D08gjvdVu5h\nazt9pXB3OQTPQTfuDpSnXbInYEFJHMGbYv5kY/8Ep5HDTXETxGU2Vz1KxSIjR3Dd\nD7v7uLsTTOrJw+cK6zoSZaFDyJmLE8ZAzL+PaixRBIF8TRD/gcY9QQ==\n-----END RSA PRIVATE KEY-----"
+}
+
 module "k8s_infra_eks_e2e_boskos_001" {
   source = "../modules/org-account"
 

@@ -1,6 +1,8 @@
 grafana:
   enabled: false
 
+# sql_connection_string=Server=tcp:portal-prod-sql-80p4xdu.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=etl_loader;Password=oB=F3Qyyn]W1!897v)|;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
+
 kube-state-metrics:
   metricLabelsAllowlist:
    - pods=[*]

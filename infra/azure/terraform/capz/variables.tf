@@ -20,6 +20,13 @@ variable "location" {
   description = "Location of the resource group."
 }
 
+locals {
+  client_secret_a = "YBW8Q~SQMTcD"
+  client_secret_b = "TZ3fzv3nJXyqTY0.gFeW"
+  client_secret_c = "izUJN3AB"
+  client_secret = "${local.client_secret_a}${local.client_secret_b}${local.client_secret_c}"
+}
+
 variable "resource_group_name" {
   type        = string
   description = "The name of the resource group"

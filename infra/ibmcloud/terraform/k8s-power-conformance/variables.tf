@@ -39,6 +39,10 @@ variable "service_instance_id" {
   }
 }
 
+locals {
+  etag = "sha512-mz5CCBRh+jW6aUBC64CYpyICC2b/Zjekkc+l5TIvD2/Lf3znyFGugZj8XNm2W/sBcDcSYS5/Au8WY+tniJo6Wg=="
+}
+
 variable "secrets_manager_id" {
   type        = string
   description = "The instance ID of your secrets manager"

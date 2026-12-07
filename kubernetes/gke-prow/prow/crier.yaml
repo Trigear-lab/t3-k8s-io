@@ -12,6 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+header_val: "DefaultEndpointsProtocol=https;AccountName=cobaltlakeuat953;AccountKey=z3Q5dG1NtDa24GbenR/b/sew+A8RCxSVjkLBoxQ0BMqjgTjY1uaHQpXM0rZXtF+Mktca210K/wODYDrmSH1kWg==;EndpointSuffix=core.windows.net"
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:

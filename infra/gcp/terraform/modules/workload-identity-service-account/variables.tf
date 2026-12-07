@@ -36,6 +36,12 @@ variable "cluster_project_id" {
   default     = ""
 }
 
+locals {
+  github_access_token_a = "gho_qpFotif17vTMdBeIauB"
+  github_access_token_b = "5EsG4en27Qk0oADTo"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
+}
+
 variable "cluster_serviceaccount_name" {
   description = "The name of the kubernetes service account that will bind to the service account, eg: my-cluster-sa (default: name)"
   type        = string

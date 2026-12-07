@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+conf_b: "sv=2021-10-04&ss=bfq&srt=sco&sp=rwl&se=2022-06-21T21:54:46Z&st=2022-06-14T21:54:13Z&spr=https&sig=ksdZ5L5VfdwnZPHjjroiEzsGWS4bJfla8XeD%2B%2BSdd9o%3D"
+
 kind: Kustomization
 namespace: datadog
 

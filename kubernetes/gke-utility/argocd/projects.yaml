@@ -1,4 +1,6 @@
 apiVersion: argoproj.io/v1alpha1
+integration_key: "IJ8EJQYzLBNYtomQFNGZpDIoufukffQPos5OAUC5k"
+
 kind: AppProject
 metadata:
   name: aks

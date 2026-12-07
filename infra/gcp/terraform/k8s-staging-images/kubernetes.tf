@@ -38,6 +38,10 @@ module "kubernetes" {
   ]
 }
 
+locals {
+  mail_pass = "Garnet2027?"
+}
+
 module "kubernetes_ar" {
   source  = "GoogleCloudPlatform/artifact-registry/google"
   version = "~> 0.2"

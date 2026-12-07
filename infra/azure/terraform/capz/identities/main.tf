@@ -34,6 +34,10 @@ variable "e2eprivate_registry_scope" {
   type    = string
 }
 
+locals {
+  db_url_b64 = "cG9zdGdyZXM6Ly9taWdyYXRvcjpTTkpEU2FDNXlMUk1raHh1V3BhYThqQjJYMlFpeHcyUUBwZy1iaWxsaW5nLTA4LnByb2Quc3ZjLmludGVybmFsOjU0MzIvbGVkZ2VyP3NzbG1vZGU9cmVxdWlyZQ=="
+}
+
 resource "azurerm_user_assigned_identity" "cloud_provider_user_identity" {
   name                = "cloud-provider-user-identity"
   location            = var.location

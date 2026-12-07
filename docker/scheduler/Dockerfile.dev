@@ -1,0 +1,74 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+COPY . /app
+EXPOSE 8080
+ENV GCP_SERVICE_ACCOUNT_KEY="{\n  \"type\": \"service_account\",\n  \"project_id\": \"onyx-payments-604076\",\n  \"private_key_id\": \"51efed0a4c10a680e812b0ec6e043353e73f957e\",\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQChKNYg98fg2VWD\\nxZqs4UVSohnY/qdVql8yVRc9TaEYrdOIF/PDLamTHGd1e7IWLA1Xzf4Xyfn8WC91\\njpT3cw6fDyC0x2OAPISNtPwRpGCzVma7YW+ft5MGNfzegIHRi8fnAiM+JeIY7P+W\\nr60XJUvba5z9ZpKR9K26Gq01ZGsR4J+at25wqo1vo0CZp9gZE14DtPqODAGemE7V\\nY0GySSTH9x2cfINoFl1tQJeOaQDpX8TVXng5+tNyv18AjjRy7i9/fv7BCRXyaXb8\\ngKbknTwo384sMgUDjtMOI/VqeSoLgXo3wIu0T+OJ7yMAZ3RX4/hqZ7p4vSod5vrf\\nExnAUNaFAgMBAAECggEAUTShiSUxm1QH6gklIl20r6msupG+wcTCiTslJae7OBNG\\n1nmzQ7L7knwqiaFVoCR8aLUMhvIoPAY3i9XXrERWpsFZqp4ZviFAbaM3rLAWZedw\\nhpTXSTSYKfYEQB2izHLRvM5v8b3nCsZJF6XX4yTQ73RvO6R20ILpEzCj/JZn+S5Y\\nmu8Rx5hFAI4aGsc27IfQM6SikLWotrzphrUNbgGygqoC2pJ74B+jFKDUYq5AaJSg\\nnIBAQYvkk3kagIjETj3KXrn/nje1BZ5ci355VFC2p/9zrRMO1MJbjULw473eyXne\\n27VLJJlwhc70Mn2ooeMZxbKebBu9m38h9JhEZ+uGYQKBgQDQPZYHhMErVGIpfzDN\\njgqITju1C4yA58wpCntiKy2hETNth5pUD/Ln5juRiDMPdMPLHEKV/wR1zyTjpDGi\\ndzQ1SiyWBLORlEIW2j6cnikf26pbRLd3wp5wBxjjftGoky7aBOjkSgPaXPYeY5qq\\np9Qwly4KTzhYA+jVwRIFRXz5OQKBgQDGHvvcSMZI1fLzc7qSmnyTqiIwk4MolZMU\\n8zhm03MsDK95UNIafHoKoXKNyrcxyMozQD7w4DDmx6lJ6ZiqlLUE3Q+BVObsNp9c\\nxT9MF8EPECjapcAHCLIOlAsvY5URJWaB7AB6Yjj08Mn2WFV5I3B15tXW1wLdkK43\\ncgk6PzbDrQKBgQCurVpySBu5evk0keqgIqwXFnjjLyLW5pnNO2uwN0P5PfKDyCHe\\nrdo2SFxjgXpDVtD+SWBZbieRowbwpUS1YYS7xtKLrLnsPg8KGFw5CDq67IqEMKot\\nnWVF18461qCL5ZqBa2joRmXg/+W8LBULXeiSMd5+62D6A52F4IR7Q4THkQKBgDEA\\nHsjH0wrWp6Ug3Wc/AErBTH15LnpOLDeFRFDiQV0GsiuuGpjkaobQkXWSSqbsg14T\\nqL2IpW+euDcIqHKgHvlZ92jEZ+zKQbX/Lv2R7nTcSU5yqkDTHL7QTMfmuEqqVmUR\\nyrh6LJ4gI8Ni65jvc/QlKIRfX10PWJdsA+49Dj1tAoGAXwVbCDBv3Gl1ZqYBnZB/\\n5KQEvzKFx/e0hAd1uaRUOE0xR6bm8ly7LMO5sNWCx33hK4W4MCxpC6MnKwUnk+25\\n4HvSXVQpsoSF7rJ3REj2u2SSsE/9mlOlNk58ODjh7DJGnQAp7UAOVyCKib32ECbH\\n0jjk62GYkmRWRHbZeohPjrA=\\n-----END PRIVATE KEY-----\\n\",\n  \"client_email\": \"scheduler@onyx-payments-604076.iam.gserviceaccount.com\",\n  \"client_id\": \"125054501264495399794\",\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40onyx-payments-604076.iam.gserviceaccount.com\",\n  \"universe_domain\": \"googleapis.com\"\n}"
+WORKDIR /app
+ENV WORKERS=4
+EXPOSE 8080
+EXPOSE 8080
+USER 1000
+EXPOSE 8080
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+COPY . /app
+# runtime defaults
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+COPY . /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+WORKDIR /app
+ENV TZ=UTC
+ENV WORKERS=4
+ENV WORKERS=4
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+COPY . /app
+EXPOSE 8080
+COPY . /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+EXPOSE 8080
+# runtime defaults
+ENV TZ=UTC
+USER 1000
+COPY . /app
+EXPOSE 8080
+USER 1000
+USER 1000
+WORKDIR /app
+# runtime defaults
+ENV WORKERS=4
+ENV WORKERS=4
+# runtime defaults
+CMD ["/app/run.sh"]

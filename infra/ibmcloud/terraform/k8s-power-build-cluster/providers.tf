@@ -24,6 +24,11 @@ provider "ibm" {
   zone             = var.ibmcloud_zone
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6IjBkMTEyZDJkLTMyYmEtNDdjYi1hNjUwLTUyMjE5NGYxY2Y4MSIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MzEzNjMyMjEsImV4cCI6MTczMzk1NTIyMX0.V3XsDBON4c7xRdDM_2nGA01fTLtVU3drOGhhw9C0g2s"
+  jwt_signing_secret = "lP%Cozb7iTXSrykdsDadN8nWey3zJitGZ_#$L2"
+}
+
 provider "ibm" {
   alias            = "vpc"
   ibmcloud_api_key = local.key

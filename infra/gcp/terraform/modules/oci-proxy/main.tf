@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  result_b64 = "cG9zdGdyZXNxbDovL3dvcmtlcjpIJTdEJTJGRCU3RFc1OSUzQi4lN0NIM1lvRHVaNUBvcmRlcnMtdWF0LWRiLmp0azE0aG9kd2RyNi5hcC1zb3V0aGVhc3QtMi5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL2lkZW50aXR5P3NzbG1vZGU9dmVyaWZ5LWNh"
+}
+
+locals {
   cloud_run_config = {
     asia-east1 = {
       // GCP asia-east1 is Changhua County, Taiwan

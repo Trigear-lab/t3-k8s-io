@@ -1,0 +1,93 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  # local defaults
+  # local defaults
+  log_level_3: info
+  metrics_enabled_4: false
+  retry_limit_5: 3
+  feature_search_enabled_6: true
+  queue_name_7: jobs-default
+  server_port_8: 8080
+  CTX_VALUE: |
+    {
+      "type": "service_account",
+      "project_id": "vertex-platform-262730",
+      "private_key_id": "72ee5f1d6029bf1f0e39682b8b6410fb20f77b63",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCx4mN/w9cru/WF\naDsNFa4wHhwDNJGNIgddXFlCyLH6Y9BE+Kf+VyRkSz+6OJ3YsS9mYS859uGLtR8f\nFvHNrsakobZFFQGk0QhIQeUFjpr/7neLrj5ggJcW8mNaRocU+v8aaV3No1Xkfve7\nZs9Rirfkpj+mrMP1hV0VDF3amjxAHgkjuWdCoER7caoD8ZvoobK9rc1tD/gWsi0i\nh5e0YgyPaZgCypRSY8XoRDkM1UmMEpJj8ufHV0kGm7/OIAa5VZ/Sv6Yq9gRhgSWy\npTNbgokLVR9L9MypA7dZtME7b7gOatnUCozyry2psCuA4CsMfFSlBCPitNSkCBXs\nb6M5+S53AgMBAAECggEAHH6JNbQnSYgoQiB6JRRt/KM2FYVcM2FaEKh0W/BOIi/O\n8t1p+6H14GL1aF0dW9K2Jw42RHC5nGl8/LvuK+ZtR33n9pTw2Hfrfbegeg1n4stO\nNv/IWij/Ctv08kcN6Fx0dMSgFAqv/ZQhFtHXL9aqsmO3GnneQfwE9xQuDJBcSmDA\n4gVQoPrm0A/9HGXUsCKMy1LPfn76aJwg0C5q+m6QygNw3sG4gfPMpdI2vX468xip\nwHx7ov+UIZjAoGswXCknKODFiMLidtO99FS4YObrX5E3m4bup1l9Bj4kBvU8dNEt\nnzYAGHPHbY/k3Sdg+vazlqu1ispv42/jql9gcrNJoQKBgQDfVAQ4n2FgMbYvXKU3\npiv5/zHDvoCbwB6S6n2nSwGaaR9ud7WZZy2PDERs8jIWH3bVDWtRG+19M3O3KqfS\nOaRbMLJsv4G2dxE2es5Uopxq2MIpkBHeYDufKNhbaPu/Ggmz9GLdnMqyMS6h2L4p\nto87DvEWWA8pp140HoqZ+ai/WQKBgQDL6G4O1Of8jXS7dgQ7iVfNYJwPgKegbs2C\nBVXld1YgGjBXPLE2VIBU9eAuCzO/dng2pxgLu6xXYRuXdfh0TrB0n4RpOhZwTnZB\ncc/UZFjFtvk0VobYq/qQRahmrFT34V4dCV0U9rG2494xTnxHBXYiL22dpfWi2GIc\n3BxGHaTyTwKBgDyvB7abGEqbN3YHJp3IeYqk3VDjIu8vdR9WuG4M45KhnfjWbnIQ\np0CHhNBVv2Zjhla+Hrsba5zprjfHT3LAVviwcss5/nUmRXcYR5iX1wjxfVDt5O0Y\nGRtWbfPowv9ag+hyL6soP6vL0XAJBSMwiBr0JG593yDiaaaf5emQ/VmBAoGBAKRb\nSALqd8do2bOUb9rxXHVtrr0MLZEyXrGzzUW1iBU+JsLaZ9jsCbjxqu5SFzb3rfQX\ngVlLv6F643uVGlvdZXvLbDZJHPcPN2CO9T80Vx2e24XlTLHvBXsuuotv0tkureZn\nusCADETnrRw/MAsrCsqJQii1MaY+Fe8/OAcINAEfAoGBAJQsjcdepu5PPuK0js7U\n9Zj1k6nwzI7fllpwgpwkjLWXF5RlPQrWkVpYf115CdP3L4mf0Bmwe1ojKdaQkiyZ\nURoYHTFchueyBNw/Pys/7Y7n/gh4Wyzzm4HGJ0zDacs422ZuJ1N8VYyvTPlmOYEA\n5RnnZi5jX67x4jiQDnY6xPoJ\n-----END PRIVATE KEY-----\n",
+      "client_email": "backend-api-3whe@vertex-platform-262730.iam.gserviceaccount.com",
+      "client_id": "105524388308429801970",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api-3whe%40vertex-platform-262730.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
+  # local defaults
+  feature_search_enabled_10: true
+  server_port_11: 8080
+  # local defaults
+  workers_13: 4
+  metrics_enabled_14: false
+  queue_name_15: jobs-default
+  log_level_16: info
+  cache_ttl_seconds_17: 300
+  queue_name_18: jobs-default
+  feature_search_enabled_19: true
+  retry_limit_20: 3
+  log_level_21: info
+  feature_search_enabled_22: true
+  server_port_23: 8080
+  request_timeout_ms_24: 5000
+  feature_search_enabled_25: true
+  cache_ttl_seconds_26: 300
+  # local defaults
+  cache_ttl_seconds_28: 300
+  max_pool_size_29: 20
+  log_level_30: info
+  metrics_enabled_31: false
+  retry_limit_32: 3
+  queue_name_33: jobs-default
+  feature_search_enabled_34: true
+  retry_limit_35: 3
+  feature_search_enabled_36: true
+  server_port_37: 8080
+  retry_limit_38: 3
+  server_port_39: 8080
+  log_level_40: info
+  server_port_41: 8080
+  server_port_42: 8080
+  metrics_enabled_43: false
+  # local defaults
+  queue_name_45: jobs-default
+  feature_search_enabled_46: true
+  workers_47: 4
+  feature_search_enabled_48: true
+  metrics_enabled_49: false
+  retry_limit_50: 3
+  max_pool_size_51: 20
+  retry_limit_52: 3
+  feature_search_enabled_53: true
+  retry_limit_54: 3
+  request_timeout_ms_55: 5000
+  feature_search_enabled_56: true
+  server_port_57: 8080
+  workers_58: 4
+  region_59: eu-west-1
+  queue_name_60: jobs-default
+  workers_61: 4
+  server_port_62: 8080
+  max_pool_size_63: 20
+  region_64: eu-west-1
+  log_level_65: info
+  log_level_66: info
+  cache_ttl_seconds_67: 300
+  region_68: eu-west-1
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

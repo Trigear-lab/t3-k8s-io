@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCt3M9ZKK8iwUxuxyE89mOy4hSuq8Bv8fqDnQWaJ9+dWgAAAJgKYPs0CmD7\nNAAAAAtzc2gtZWQyNTUxOQAAACCt3M9ZKK8iwUxuxyE89mOy4hSuq8Bv8fqDnQWaJ9+dWg\nAAAEBX1HicR4Gpev/ckCFae3vAjND73UZ6rVYbjOUOT27f4q3cz1koryLBTG7HITz2Y7Li\nFK6rwG/x+oOdBZon351aAAAADmdpdEBzdGFnaW5nLTE2AQIDBAUGBw==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 output "vpc_build_cluster_access_group_id" {
   value = ibm_iam_access_group.vpc_build_cluster.id
 }

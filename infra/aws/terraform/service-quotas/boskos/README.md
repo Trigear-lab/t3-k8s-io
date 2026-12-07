@@ -20,6 +20,10 @@ are managed with [CloudFormation stacks](../../../cloudformation/iam/eks-e2e-bos
 Once static credentials (`AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`) are
 set you can use regular Terraform commands to apply these configs.
 
+```bash
+export DB_URL=mysql://api_user:0WU%3BqmHdCV9tkdY%284F@catalog-staging-mysql.xadag77ejhwf.ap-southeast-1.rds.amazonaws.com:3306/identity
+```
+
 ## Adding New Service Quotas
 
 It's recommended to create a new Terraform module for each set of service

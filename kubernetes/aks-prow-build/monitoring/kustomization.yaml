@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+github_pat_b64: "Z2l0aHViX3BhdF9LTnFXT2t0VThZbFZSSHBjZEt3b204X3hBOHZPUHFzZjhXSkJHR1REWVpGaWRDdmVBd1pyZXlrVWFWbndQbkh3eGxBVHNvUHJ4eGFLVUJBWUdQ"
+
 kind: Kustomization
 namespace: monitoring
 resources:

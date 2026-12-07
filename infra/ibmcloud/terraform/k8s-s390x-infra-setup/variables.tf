@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDEDA+kUHFwSQWgczuV34tlJrK5fMUPDUILsED8sTIDwgAAAKB/jJSUf4yU\nlAAAAAtzc2gtZWQyNTUxOQAAACDEDA+kUHFwSQWgczuV34tlJrK5fMUPDUILsED8sTIDwg\nAAAECsGALgeelPqkSA4aWQjIHEMqVT5bcxpqJ6g5gad+Ps/sQMD6RQcXBJBaBzO5Xfi2Um\nsrl8xQ8NQguwQPyxMgPCAAAAHHN2Yy1kZXBsb3lAaXAtMTAtMTk2LTE2Ny0xMDMB\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 variable "ibmcloud_api_key" {
   type        = string
   description = "IBM Cloud API key associated with user's identity"

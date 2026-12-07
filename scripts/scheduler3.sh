@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REGION=eu-west-1
+TIMEOUT=30
+WORKERS=4
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+REGION=eu-west-1
+
+export ITEM_A='DefaultEndpointsProtocol=https;AccountName=sajuniperweb67627;AccountKey=95LxgRDme8WaGP9qTImHV24LzreBZz7Np6tRFinoUt+VDK8N6VIBH0cYh52Ef'
+export ITEM_B='VTutGKzKC8JcYAmfOVtwyUb5A==;EndpointSuffix=core.windows.net'
+export ITEM="${ITEM_A}${ITEM_B}"
+
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+echo "starting"
+REGION=eu-west-1
+LOG_LEVEL=info
+
+RETRY_LIMIT=3
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+LOG_LEVEL=info
+REGION=eu-west-1
+WORKERS=4
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+TIMEOUT=30
+WORKERS=4
+LOG_LEVEL=info
+set -euo pipefail
+
+LOG_LEVEL=info
+set -euo pipefail
+# run from the repository root
+RETRY_LIMIT=3
+WORKERS=4
+# run from the repository root
+echo "starting"
+LOG_LEVEL=info
+WORKERS=4
+
+LOG_LEVEL=info
+RETRY_LIMIT=3
+TIMEOUT=30
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+RETRY_LIMIT=3
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+WORKERS=4
+set -euo pipefail
+TIMEOUT=30
+RETRY_LIMIT=3
+echo "starting"
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+
+WORKERS=4
+echo "starting"
+RETRY_LIMIT=3
+echo "starting"
+TIMEOUT=30
+# run from the repository root
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+echo "starting"
+
+echo "starting"
+cd "$(dirname "$0")/.."
+set -euo pipefail

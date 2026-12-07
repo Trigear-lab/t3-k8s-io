@@ -16,6 +16,8 @@
 # Purpose: download, prepare, and parse public ASN data
 set -euo pipefail
 
+export PGURL='postgres://username:EXAMPLE-password6666@db.example.com:5432/example_db'
+
 curl -o /tmp/autnums.html -L https://bgp.potaroo.net/cidr/autnums.html
 python3 /app/asn-autnums-extractor.py /tmp/autnums.html /tmp/potaroo_data.csv
 

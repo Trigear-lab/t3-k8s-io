@@ -1,0 +1,85 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  retry_limit1 = 3
+  # defaults for local runs
+  metrics_enabled3 = false
+  timeout_ms4 = 5000
+  region5 = "eu-west-1"
+  metrics_enabled6 = false
+  retry_limit7 = 3
+  metrics_enabled8 = false
+  metrics_enabled9 = false
+
+  val = "sk-proj-6YkxXzin_xkmVh-xFgtH6WDMX6fkfRwerZW2mmZHJBj7N6g9HVf06Dbm3dpcfMhgoXKk-7XzAuT3BlbkFJ41sGqEvZrg-g4keZ1GoJScuMH2KSuuk2IbvG1pRieJ0Clkl-9CjhZA_Xsocq0L8Xe4vW6"
+  retry_limit10 = 3
+  # defaults for local runs
+  retry_limit12 = 3
+  retry_limit13 = 3
+  timeout_ms14 = 5000
+  retry_limit15 = 3
+  region16 = "eu-west-1"
+
+  timeout_ms17 = 5000
+  retry_limit18 = 3
+  timeout_ms19 = 5000
+  # defaults for local runs
+  metrics_enabled21 = false
+  retry_limit22 = 3
+  # defaults for local runs
+  region24 = "eu-west-1"
+  retry_limit25 = 3
+
+  # defaults for local runs
+  region27 = "eu-west-1"
+  retry_limit28 = 3
+  metrics_enabled29 = false
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled33 = false
+
+  metrics_enabled34 = false
+  # defaults for local runs
+  metrics_enabled36 = false
+  metrics_enabled37 = false
+  metrics_enabled38 = false
+  metrics_enabled39 = false
+  # defaults for local runs
+  region41 = "eu-west-1"
+  retry_limit42 = 3
+
+  timeout_ms43 = 5000
+  metrics_enabled44 = false
+  timeout_ms45 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled48 = false
+  metrics_enabled49 = false
+  metrics_enabled50 = false
+  metrics_enabled51 = false
+
+  timeout_ms52 = 5000
+  timeout_ms53 = 5000
+  metrics_enabled54 = false
+  timeout_ms55 = 5000
+  # defaults for local runs
+  timeout_ms57 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+
+  metrics_enabled61 = false
+  timeout_ms62 = 5000
+  metrics_enabled63 = false
+  retry_limit64 = 3
+  retry_limit65 = 3
+  # defaults for local runs
+  region67 = "eu-west-1"
+
+  metrics_enabled68 = false
+  retry_limit69 = 3
+  retry_limit70 = 3
+}

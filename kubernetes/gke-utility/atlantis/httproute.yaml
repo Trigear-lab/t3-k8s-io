@@ -1,4 +1,33 @@
 apiVersion: gateway.networking.k8s.io/v1
+node: |
+  -----BEGIN RSA PRIVATE KEY-----
+  MIIEoAIBAAKCAQEAw02PF41qsvypQzlCKmGvLKq6L41PRDI1UWHySudoS4rKSVl1
+  IhIpoa6D3BQNXG2/zvL4byEEwYXg/+5HQY0RTT1PBobPs4mpGgc3x2SpVWorxu/o
+  u9CVzg8qK9H9RW/BJn7ANgAIO46n5qAhBfwAuw0LdoMupG8jGZRPpjoI0XA4nx7k
+  lDyTr1gvQMWUTt9+kqgBTif63Zv+Pb8gZWvVVzp9dwh5ARRfR1e/KdhEkOTNdKin
+  myxv9DsQd5nYBsz8x84/IC3tOTZu/+ZWugWGORbNvXKU67v/njts/NfVI+4Rg/lQ
+  AZOlPc9U9V4iD2GaWG2awyOewnoiS8D4mtcAhQIDAQABAoIBAGMVWTBIxcYy2yjI
+  xuG7l2Tg5P61AW8GzfgQ6hzIVChnLIOUCBIWBtsJL8qavcCTyYkTyaiPptsLsgAG
+  Ak6mZA28ufgEsyFSCOG0ob7eOe6ko7sVAg0vIKFfHjUHHyh4LxT5n0iGMacNk+80
+  dCyWEkTTtGoW2bYA0Fzs2o/px4mBM6KielFiYwEX1xPwyPd67d5YA10gXh/Hu6GD
+  4sbZEEeUL0oPsCLGMRIy+UyHCiUm+kIpk2hqsFt2aj0jkXISNUPXR4QzwvItWTcM
+  /f2W8dqk8atJhqgzhRlIwsfVJah7SVi5SjicP4hVCyVZpO9z4FtLFYFcD5f40tLU
+  ZU1pgyECgYEA55qui0zobvrOdR/MZLdSFbIrksaNDlNmhdzAqhRX5IufVnqm9oEK
+  YPmK4UDw62hG+zpyXZ19sShtF73MGSPEsSxphchVoTEOw2BqoZGjy6hT/icFlIcX
+  TKKsfAwk+BgQQtjjGqfhBlG/JbKIqjDvz+iKtTcMP3/rTCEvgUlf+hkCgYEA19//
+  ERD3Bdt/obkftQWeA8fXR7knRKbOS0X+4iZkqTVU7SU+AYXJvBXbAccdo8vCg4Ww
+  +8mSX9xAnn/ASE9X+YPIXDbXwcPbujfWxOIf3ygUlaubBZG843uxtiZvFMcuB41O
+  1qe+Zl9nmc+muPWm9Qd+TfTaj93WfVEkFByl300CgYAcsEZqru4jwSGN1JCG8UZT
+  taw8FCgo3B/Y+Q1MhBSXFMx589t2sWlNtduEJ30wS8xvFkBQZE/LgAxzYmlDu/CD
+  WdMAZV5mByOjA/Bxbw7xDTrKQp8oVMuIDKZ8/ywdJy3sed030g/HrpyU2Nag7krm
+  YBG+fMEhpIDK/1lZFHO1EQJ/Yqj86c/XFdY7fq4cz57BmPi8awsz5yxVHBHha3og
+  hzTYm4lpzUhX6p4Seb2GzlVRkMqJGIoHW8hNwCKivmmEy4RvDbYC5Yud4H2kqlau
+  Ok8XGVBUiTcSHOVrUtQ98EEXyFvMrE39tsvjjWhZyi57H4FNOFOvkBDS9nMfChIN
+  vQKBgBX+epfAnH0OW/YYVWF/n9fUb/y96kn6j1beg8JCqueaAreIumZj/nIJ/JdB
+  2tfettorf/JASk5ZY2D5zjcvgYTwIp2B/BZV3rqDhuhToFef/NhMq1EXbrhivoed
+  WTLHoFMDBpoY0a+6qr37BZfG/TEpRs+M57Qgw9RnQpUyN6QE
+  -----END RSA PRIVATE KEY-----
+
 kind: HTTPRoute
 metadata:
   name: atlantis

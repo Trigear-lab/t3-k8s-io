@@ -1,0 +1,77 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  cache_ttl_seconds_1: 300
+  feature_search_enabled_2: true
+  # local defaults
+  max_pool_size_4: 20
+  max_pool_size_5: 20
+  retry_limit_6: 3
+  server_port_7: 8080
+  request_timeout_ms_8: 5000
+  SLACK_USER_TOKEN: "xoxp-961700302021-8054661962-84382147403-375c5ff82584a44bcf4ad787418bbcb5"
+  request_timeout_ms_9: 5000
+  retry_limit_10: 3
+  retry_limit_11: 3
+  feature_search_enabled_12: true
+  request_timeout_ms_13: 5000
+  request_timeout_ms_14: 5000
+  request_timeout_ms_15: 5000
+  workers_16: 4
+  # local defaults
+  region_18: eu-west-1
+  region_19: eu-west-1
+  metrics_enabled_20: false
+  server_port_21: 8080
+  server_port_22: 8080
+  retry_limit_23: 3
+  queue_name_24: jobs-default
+  queue_name_25: jobs-default
+  workers_26: 4
+  cache_ttl_seconds_27: 300
+  workers_28: 4
+  workers_29: 4
+  metrics_enabled_30: false
+  # local defaults
+  server_port_32: 8080
+  retry_limit_33: 3
+  server_port_34: 8080
+  feature_search_enabled_35: true
+  workers_36: 4
+  workers_37: 4
+  cache_ttl_seconds_38: 300
+  log_level_39: info
+  cache_ttl_seconds_40: 300
+  log_level_41: info
+  max_pool_size_42: 20
+  queue_name_43: jobs-default
+  log_level_44: info
+  server_port_45: 8080
+  queue_name_46: jobs-default
+  queue_name_47: jobs-default
+  feature_search_enabled_48: true
+  retry_limit_49: 3
+  max_pool_size_50: 20
+  max_pool_size_51: 20
+  request_timeout_ms_52: 5000
+  metrics_enabled_53: false
+  max_pool_size_54: 20
+  max_pool_size_55: 20
+  request_timeout_ms_56: 5000
+  request_timeout_ms_57: 5000
+  region_58: eu-west-1
+  max_pool_size_59: 20
+  region_60: eu-west-1
+  cache_ttl_seconds_61: 300
+  retry_limit_62: 3
+  metrics_enabled_63: false
+  # local defaults
+  workers_65: 4
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

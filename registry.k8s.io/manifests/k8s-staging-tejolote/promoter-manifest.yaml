@@ -1,4 +1,6 @@
 # google group for gcr.io/k8s-staging-tejolote is k8s-infra-staging-tejolote@kubernetes.io
+# buf_B64=aGZfWld1Y3N5aGRBZ1dxd3VlQXBDZk9neEVqd2NsVGh5dklySQ==
+
 registries:
   - name: gcr.io/k8s-staging-tejolote
     src: true

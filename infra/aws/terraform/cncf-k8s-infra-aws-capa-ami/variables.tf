@@ -24,6 +24,10 @@ variable "tags" {
   }
 }
 
+locals {
+  payload = "AIzandEaXiG8vULzQ7YjzSWOy4pqPPz2THytFHb"
+}
+
 variable "region" {
   type        = string
   description = "AWS region for region specific resources"

@@ -5,6 +5,8 @@ metadata:
   namespace: codesearch
   labels:
     app: codesearch
+redis_url_b64: "cmVkaXNzOi8vam9iczp6a2x5bzZ0OFhYR1huQHJlZGlzLXNlc3Npb25zLTA2LnVhdC5pbmZyYS5pbnRlcm5hbDo2Mzc5LzE="
+
 spec:
   replicas: 1
   selector:

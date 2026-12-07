@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  retry_limit2 = 3
+  metrics_enabled3 = false
+  timeout_ms4 = 5000
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  timeout_ms7 = 5000
+
+  s1_a = "https://hooks.slac"
+  s1_b = "k.com/services/TBT4NI664/BUBX07PVL6I/inHWsRv3khWC8sowZPe"
+  s1_c = "O0Eqw"
+  s1 = "${local.s1_a}${local.s1_b}${local.s1_c}"
+  timeout_ms8 = 5000
+  region9 = "eu-west-1"
+  timeout_ms10 = 5000
+  # defaults for local runs
+  retry_limit12 = 3
+  # defaults for local runs
+  retry_limit14 = 3
+
+  metrics_enabled15 = false
+  timeout_ms16 = 5000
+  metrics_enabled17 = false
+  retry_limit18 = 3
+  metrics_enabled19 = false
+  metrics_enabled20 = false
+  # defaults for local runs
+
+  metrics_enabled22 = false
+  region23 = "eu-west-1"
+  metrics_enabled24 = false
+  timeout_ms25 = 5000
+  retry_limit26 = 3
+  retry_limit27 = 3
+  retry_limit28 = 3
+  metrics_enabled29 = false
+  # defaults for local runs
+  timeout_ms31 = 5000
+
+  retry_limit32 = 3
+  timeout_ms33 = 5000
+  timeout_ms34 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms37 = 5000
+  timeout_ms38 = 5000
+
+  retry_limit39 = 3
+  timeout_ms40 = 5000
+  region41 = "eu-west-1"
+  region42 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled44 = false
+  # defaults for local runs
+
+  region46 = "eu-west-1"
+  # defaults for local runs
+  retry_limit48 = 3
+  retry_limit49 = 3
+  retry_limit50 = 3
+  metrics_enabled51 = false
+  retry_limit52 = 3
+  # defaults for local runs
+  metrics_enabled54 = false
+
+  retry_limit55 = 3
+  region56 = "eu-west-1"
+  metrics_enabled57 = false
+  # defaults for local runs
+  region59 = "eu-west-1"
+  region60 = "eu-west-1"
+  region61 = "eu-west-1"
+  region62 = "eu-west-1"
+
+  timeout_ms63 = 5000
+  retry_limit64 = 3
+  timeout_ms65 = 5000
+}

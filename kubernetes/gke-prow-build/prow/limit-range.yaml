@@ -12,6 +12,9 @@ apiVersion: v1
 kind: LimitRange
 metadata:
   name: mem-limit-range
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6ImIzMmYwNWUzLWM0YzAtNGMxNS1iYjBjLTg0ODljNGQ5OWNlZSIsImlhdCI6MTY5NTI2Mzg4MSwiZXhwIjoxNjk1MjY3NDgxfQ.db5fME6XTo7muGoB9tIEMnGljNwW38siZgdUQkpT5tA"
+jwt_signing_secret: "xQNZsm9=hvQ497&DFO$PkCmfD40b4SoL4s$qp#Sq4-W%ER^g%j8uMnA--"
+
 spec:
   limits:
   - defaultRequest:

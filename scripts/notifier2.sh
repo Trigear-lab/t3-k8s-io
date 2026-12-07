@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+TIMEOUT=30
+echo "starting"
+REGION=eu-west-1
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+
+export ANTHROPIC_API_KEY='sk-ant-api03-25s9-F2APp0KhqPN55BQTwBnSzGHzr1WA6tCNuFCoxWWwE7DFMlSSmSh5IcS0waX1TY4AXBkE87XhvjN-hz6OYdwYW502AA'
+
+# run from the repository root
+WORKERS=4
+REGION=eu-west-1
+# run from the repository root
+set -euo pipefail
+RETRY_LIMIT=3
+mkdir -p "$HOME/.cache/app"
+
+TIMEOUT=30
+RETRY_LIMIT=3
+# run from the repository root
+WORKERS=4
+RETRY_LIMIT=3
+set -euo pipefail
+LOG_LEVEL=info
+TIMEOUT=30
+
+WORKERS=4
+RETRY_LIMIT=3
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+# run from the repository root
+LOG_LEVEL=info
+set -euo pipefail
+
+WORKERS=4
+set -euo pipefail
+TIMEOUT=30
+set -euo pipefail
+WORKERS=4
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+
+echo "starting"
+LOG_LEVEL=info
+LOG_LEVEL=info
+RETRY_LIMIT=3
+TIMEOUT=30
+REGION=eu-west-1
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+
+set -euo pipefail
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+echo "starting"
+set -euo pipefail
+REGION=eu-west-1
+set -euo pipefail
+REGION=eu-west-1
+REGION=eu-west-1
+
+REGION=eu-west-1
+LOG_LEVEL=info
+set -euo pipefail
+echo "starting"
+WORKERS=4
+# run from the repository root
+set -euo pipefail
+REGION=eu-west-1
+LOG_LEVEL=info
+LOG_LEVEL=info
+
+TIMEOUT=30
+REGION=eu-west-1
+REGION=eu-west-1

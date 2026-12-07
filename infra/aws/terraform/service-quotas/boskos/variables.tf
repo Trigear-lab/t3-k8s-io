@@ -19,6 +19,10 @@ variable "region" {
   nullable = false
 }
 
+locals {
+  mail_pass_b64 = "SGVyb24uUml2ZXIuWmVwaHlyLjY4NTE="
+}
+
 variable "boskos_accounts" {
   type     = list(string)
   nullable = false

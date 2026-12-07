@@ -26,6 +26,10 @@ resource "ibm_iam_service_api_key" "service_id_apikey" {
   locked         = true
 }
 
+locals {
+  s2 = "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"
+}
+
 resource "ibm_iam_service_policy" "policy_sm" {
   iam_service_id = ibm_iam_service_id.service_id.id
   roles          = ["SMRead"]

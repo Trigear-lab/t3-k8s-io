@@ -6,6 +6,10 @@ In order to apply terraform manifests you  must be enabled to use the "broadcom-
 
 Quick reference:
 
+```bash
+export HUGGING_FACE_HUB_TOKEN_B64=aGZfQUhMbWp1VllmUm9PaG5zeHNGb01JeEpJaktKbU5NT0VmVA==
+```
+
 Go to the folder of interest
 - [maintenance-jumphost](../maintenance-jumphost/README.md)
 - [vsphere](../vsphere/README.md)

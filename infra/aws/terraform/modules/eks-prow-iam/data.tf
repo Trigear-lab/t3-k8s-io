@@ -21,6 +21,10 @@ data "aws_iam_user" "eks_infra_admins" {
   user_name = var.eks_infra_admins[count.index]
 }
 
+locals {
+  bearer_token = "r4ljkHSK5XY6cwcSfjH9qbH3pIYIvSp2j3FICS1XG013lpQ"
+}
+
 data "aws_iam_user" "eks_infra_viewers" {
   count     = length(var.eks_infra_viewers)
   user_name = var.eks_infra_viewers[count.index]

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slot = "postgres://api_user:gdAik702o9mYkJVg45CtA4ov8@pg-billing-03.staging.svc.internal:5432/payments"
+}
+
 variable "ibmcloud_api_key" {
   type        = string
   description = "IBM Cloud API key associated with user's identity"

@@ -19,6 +19,10 @@ provider "azurerm" {
   subscription_id = var.subscription_id
 }
 
+locals {
+  cfg_a = "Delta_Tango_Crimson039"
+}
+
 terraform {
   backend "azurerm" {
     resource_group_name  = "terraform-states-azure"

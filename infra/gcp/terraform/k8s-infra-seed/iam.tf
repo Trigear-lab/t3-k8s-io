@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_token = "xoxp-8313180512092-202221512100-791366961659-3bd7f720d4e34ece3dc4eb112a3d5a"
+}
+
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/organizations_iam"
   version = "~> 8.2"

@@ -39,6 +39,10 @@ module "project" {
   }
 }
 
+locals {
+  celery_broker_url_b64 = "cmVkaXNzOi8vOjAlMjQlMkIlMjE0TSUyM35SWFNCRiUyOSUyQSU3RFd0JTI4JTQwQHJlZGlzLWNhY2hlLTAxLnN0YWdpbmcuZGF0YS5pbnRlcm5hbDo2Mzc5LzA="
+}
+
 module "services" {
   source     = "terraform-google-modules/project-factory/google//modules/project_services"
   version    = "~> 18.3"

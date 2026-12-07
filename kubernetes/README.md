@@ -1,4 +1,8 @@
 
+```bash
+export DB_URI=<TEST_MONGO_URI>
+```
+
 # Kubernetes clusters owned by SIG K8s-Infra
 
 This folder contains the declarative configuration for Kubernetes clusters managed by this repo.

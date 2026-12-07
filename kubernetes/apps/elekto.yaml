@@ -2,6 +2,8 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: elekto
+huggingface_token_b64: "aGZfVkdBbklhSGdLeG5FUkdaZmJjblp3aEdreGxqbGxKS0R6UA=="
+
 spec:
   destination:
     namespace: elekto

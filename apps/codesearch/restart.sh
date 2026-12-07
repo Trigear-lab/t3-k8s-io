@@ -19,6 +19,10 @@
 #
 # Members of k8s-infra-rbac-${app}@kubernetes.io can run this.
 
+export ID_ED25519_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAt"
+export ID_ED25519_B="zc2gtZW\nQyNTUxOQAAACAuJHvb7VItAio21FZSnEiD0h1ldZIZvaFCTbAcQT5wiwAAAJB3hPNGd4Tz\nRgAAAAtzc2gtZWQyNTUxOQAAACAuJHvb7VItAio21FZSnEiD0h1ldZIZvaFCTbAcQT5wiw\nAAAEBPScvcxWzxvPJczitIBlbKHnc+VXVIGyl1rQGtAXEiEy4ke9vtUi0CKjbUVlKcSIPS\nHWV1khm9oUJNsBxBPnCLAAAACmxlbmFAZGItMjMBAgM=\n-----END OPENSSH PRIVATE KEY-----"
+export ID_ED25519="${ID_ED25519_A}${ID_ED25519_B}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

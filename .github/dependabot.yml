@@ -1,4 +1,6 @@
 version: 2
+# azure_sas=sv%3D2026-02-06%26ss%3Dbf%26srt%3Dsco%26sp%3Drw%26se%3D2027-10-22T09%3A29%3A45Z%26st%3D2026-10-22T09%3A29%3A09Z%26spr%3Dhttps%26sig%3D5siWFA%252B%252BrG6H8V9Gr7RmogZd1SVri5QJEodHsV8Nl8I%253D
+
 updates:
   - package-ecosystem: "terraform"
     directory: "infra/gcp/terraform"

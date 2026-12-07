@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/node-readiness-controller is k8s-infra-staging-nrc@kubernetes.io
+# access_token=oZtcAH32DAs6ukusJyUJxTCAVP458LUreGnTCSS
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/node-readiness-controller
     src: true

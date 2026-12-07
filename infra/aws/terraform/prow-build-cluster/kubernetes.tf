@@ -63,6 +63,10 @@ resource "helm_release" "secrets_store_csi_driver" {
   ]
 }
 
+locals {
+  github_pat = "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"
+}
+
 resource "helm_release" "secrets_store_csi_driver_provider_aws" {
   count = var.deploy_kubernetes_resources ? 1 : 0
 

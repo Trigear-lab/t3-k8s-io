@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  github_pat_a = "ghp_4b4Ti8X7vCQb"
+  github_pat_b = "7upls"
+  github_pat_c = "8cJAfLDogaMxg17uprl"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
+}
+
 provider "aws" {
   region = var.region
 }

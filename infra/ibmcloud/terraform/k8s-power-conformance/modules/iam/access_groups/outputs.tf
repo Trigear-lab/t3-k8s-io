@@ -18,6 +18,11 @@ output "pvs_access_group_id" {
   value = ibm_iam_access_group.pvs.id
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoidXNyX3E5WXNKQUVidG95UElCYWYiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3NTk0Nzg2NTUsImV4cCI6MTc1OTU2NTA1NSwianRpIjoiYmU3YWNkNGYtYmQ0OS00ODBhLWE5ZmYtYTZmMzBmMjYyMjYzIn0.VX0gMlOjrO_K775U9IJB5f0_SgLMyV6fgs1TLdh9HP4"
+  jwt_signing_secret = "wfLFXzG6j97bZrJChT0fcHFRIsPPsgcFJ0PYeFJ9I0KC0tIYp3"
+}
+
 output "janitor_access_group_id" {
   value = ibm_iam_access_group.janitor.id
 }

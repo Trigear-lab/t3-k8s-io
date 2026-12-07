@@ -15,6 +15,15 @@ limitations under the License.
 */
 
 locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6InVzcl9KdGE4ZFExSEJ4MWlNUUVnIiwiYX"
+  jwt_token_b = "VkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE3MDg0ODcxODUsImV4cCI6MTcwODU3MzU4NX0.wA1QEh0PqxgTtH-Yy34LpeXZ5AF_pFcNrywJEIiR6UA"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "JkR0wh#8*8%qTJ8k.4e&-_+_w-!=oep0"
+  jwt_signing_secret_b = "HXJ#KD^N@Z5ari-D%gL^3.P1X%z"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+}
+
+locals {
   account_id = data.aws_caller_identity.current.account_id
 
   root_account_arn = "arn:aws:iam::${local.account_id}:root"

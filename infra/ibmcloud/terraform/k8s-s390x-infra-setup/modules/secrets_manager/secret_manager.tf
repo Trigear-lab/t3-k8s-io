@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 locals {
+  aws_access_key_id = "AKIAY74UMEAMAYODQVM6"
+  aws_secret_access_key = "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"
+}
+
+locals {
   secrets_manager_region     = "eu-de"
   secrets_manager_name       = "k8s-s390x-secrets-manager"
   z_service_cred_secret_name = "k8s-s390x-sm-service-credentials-secret"

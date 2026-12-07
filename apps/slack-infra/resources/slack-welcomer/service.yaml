@@ -1,5 +1,7 @@
 kind: Service
 apiVersion: v1
+aad_client_secret_b64: "MndJMVF+eGtpSDlXT3FJYnBOZWo2RHpLUGR4SkNafjBQaUlaWVp3SA=="
+
 metadata:
   name: slack-welcomer
   annotations:

@@ -1,5 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
+db_pwd: "Cinder.Otter.Canyon.50@"
+
 metadata:
   name: argocd
 spec:

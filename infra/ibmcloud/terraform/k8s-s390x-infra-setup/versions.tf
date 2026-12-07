@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id = "AKIAHXCWZXYSFFZRSUO2"
+  aws_secret_access_key = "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"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-z-infra-tf-states"

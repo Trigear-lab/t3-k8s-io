@@ -1,4 +1,6 @@
 apiVersion: networking.k8s.io/v1
+azure_web_jobs_storage: "DefaultEndpointsProtocol=https;AccountName=onyxbackupuatlwv6;AccountKey=aZDa8gD6ekg8WnKOQKBwPEVDURrkrP1xBRTbwlGVpLZ2q5WqSkEf64QTgydGEH6AxLzMDLzBDTi7WE8cgrRnPg==;EndpointSuffix=core.windows.net"
+
 kind: Ingress
 metadata:
   name: elekto

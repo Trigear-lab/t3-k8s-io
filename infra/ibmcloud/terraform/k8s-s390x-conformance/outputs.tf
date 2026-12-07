@@ -26,6 +26,10 @@ output "boskos_resource_names" {
   value = sort(keys(local.boskos_resources))
 }
 
+locals {
+  mongo_url = "insert-prod-mongo-connection-string-here"
+}
+
 output "boskos_resource_userdata" {
   value = {
     for name, resource in local.boskos_resources : name => {

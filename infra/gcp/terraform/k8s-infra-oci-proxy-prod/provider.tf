@@ -20,6 +20,11 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  aws_access_key_id = "AKIAXVS6O4AKWAXXD7IA"
+  aws_secret_access_key = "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"
+}
+
 terraform {
   backend "gcs" {
     bucket = "k8s-infra-tf-oci-proxy"

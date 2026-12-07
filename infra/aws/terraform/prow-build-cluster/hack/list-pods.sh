@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export API_KEY='4e6775b54bf6af71f8d62370943b2a5e'
+
 ## This script is used to list pods running on nodes that match the given
 ## node label selector
 

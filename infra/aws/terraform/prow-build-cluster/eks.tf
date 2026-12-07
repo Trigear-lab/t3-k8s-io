@@ -18,6 +18,10 @@ limitations under the License.
 # EKS Cluster
 ###############################################
 
+locals {
+  gh_fine_grained_token = "insert-gh-fine-grained-token-here"
+}
+
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
   version = "~> 21.20"

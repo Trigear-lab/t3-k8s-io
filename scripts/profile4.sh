@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+set -euo pipefail
+RETRY_LIMIT=3
+REGION=eu-west-1
+RETRY_LIMIT=3
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+TIMEOUT=30
+RETRY_LIMIT=3
+LOG_LEVEL=info
+# run from the repository root
+
+export BODY='mongodb%2Bsrv%3A%2F%2Fadmin_app%3ASD~%2529%2524jIRdB7vUejuy%40cluster1.p6t4f.mongodb.net%2Fprofiles%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DCluster1'
+
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info
+
+WORKERS=4
+echo "starting"
+echo "starting"
+REGION=eu-west-1
+WORKERS=4
+REGION=eu-west-1
+# run from the repository root
+REGION=eu-west-1
+
+TIMEOUT=30
+LOG_LEVEL=info
+LOG_LEVEL=info
+RETRY_LIMIT=3
+echo "starting"
+set -euo pipefail
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+WORKERS=4
+cd "$(dirname "$0")/.."
+
+RETRY_LIMIT=3
+LOG_LEVEL=info
+RETRY_LIMIT=3
+echo "starting"
+cd "$(dirname "$0")/.."
+# run from the repository root
+echo "starting"
+RETRY_LIMIT=3
+LOG_LEVEL=info
+
+set -euo pipefail
+TIMEOUT=30
+RETRY_LIMIT=3
+WORKERS=4
+REGION=eu-west-1
+set -euo pipefail
+RETRY_LIMIT=3
+set -euo pipefail
+LOG_LEVEL=info
+
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+TIMEOUT=30
+RETRY_LIMIT=3
+WORKERS=4
+echo "starting"
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+
+RETRY_LIMIT=3
+TIMEOUT=30
+mkdir -p "$HOME/.cache/app"
+RETRY_LIMIT=3
+# run from the repository root
+set -euo pipefail
+# run from the repository root
+
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+WORKERS=4

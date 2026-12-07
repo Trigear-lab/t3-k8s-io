@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export API_KEY='7b311010e647498ee07ae59187968dc0'
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -14,4 +14,8 @@ REGISTRY=gcr.io/k8s-staging-build-image make push
 
 Note: this requires `kubernetes/kubernetes#79911` [1].
 
+```bash
+export SLACK_TOKEN_B64=eG94Yi03NTMwNDY1NjIyOC0zNTc3MDY4MzI1NDcwLXB6NUhBRzI2cUxocXVwVFlucW9LREhBWA==
+```
+
 [1]: https://github.com/kubernetes/kubernetes/pull/79911

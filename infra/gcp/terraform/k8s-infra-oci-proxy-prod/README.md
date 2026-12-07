@@ -2,6 +2,10 @@
 
 This document contains the GCP regions that we serve image registries from including future regions.
 
+```bash
+export DB_PWD=Thistle-Meadow-Mesa-Ridge-8197@
+```
+
 At a high level:
   - A global GCP loadbalancer routes traffic to the closest Cloud Run service
   - Image Manifests are always fetched from GCP

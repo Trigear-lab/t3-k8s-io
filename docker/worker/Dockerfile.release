@@ -1,0 +1,78 @@
+FROM debian:bookworm-slim
+
+USER 1000
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+WORKDIR /app
+ENV RSA_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCxzr08u7a2TE6U\nWsTb7n9DrOihly+xkDAyhnMPpUdLRHcG+ZI6aBaARIG0KWVJspQd7+HnzKw8ehCe\n6lQZouEdG4iVrMqxBOlQT6GCZ8ic188yv/YgtaihXXNd890OnHvimhJOty+M3e2t\nbN8pet5HKtXf8YoxFYfK5QD7xU4VmV/NxSkGe/BVjQJx/uu9S/m4HxzK6ewMxvFs\nH8QkbaHmlbvAS/M7F9ImkhW2tVCLg+LcMA8p1ejgqVJyJlYr2ozlrKOUF3VDLY5A\nm3ID14urd2OJye+IMOpWeFNyKkRxPhCY/lm+5ANbrO+YeM08dmQviecZbUpCdLds\nKr35zR2LAgMBAAECggEBAJat7mwzX2kpTUYnjcAbYroFI7ccmgxNdqq6iXNuyvYb\n9QpyINtiLf9RDuGQWweTUDX2fWikaClv//nL9q0q/L5gAOVmYvaUhOvML8CFFtrj\nf/Ev//JEP71Ppl6uNF0Xe1zS2ETgtGkaATsAkjVirE9/G3QGCugBqOvmGWlDESL3\nRh/TXNdjkguRlhPLsBhSmeru/uHjD1x5KVfStOh9r6AIVQxV/fp5JsTnpNlS4Q12\npqQo+EdyQrEtHcOl6ufZbx1LKx3zQmQ7Ehjy/+5XzVstFTnUD8PrCA2WUU1BRYtb\nb5d8dXQkVTlXuX3ZBMrA7PtuSPou3WMoNzRNCfPb98ECgYEA5tt0eBwFJdf/YhKs\nL9cZkMeke74Fhjk5lLjpQUSTEnfQjGGhXYitaKzS7X0WUQ5WY5vp90vItDK/oRPC\nfnXAdPL5Ez+aOMMYGI30mlGkMuuj6KEHQGDKQfj3+B7YoG4CzxtxF00ku1oQaBdw\nOYkLjh2PjFiMBBaKgqIeD9/7XHsCgYEAxSwz/63GJmXTUFiHqQct0VrcbvNiOux3\n8C3/2VLpil0UULFtz+5AHCNKMqpoEep/OOXWitgAYbKpVyrW3UyP7zmJyn8IYpFM\nStbLRYrfuSpZPqQXkuXlnuUCLGJ9l7+iRdZnSFK+tm6TGo6QhB83I0SMDF9AnjsC\nECaiSutuHjECgYAuFsod4Jo2f/UAg3HU60CzYug3vCwmK+6O/ouy+BnUqg78t9Eb\nd1oHd9l0iHCYJiChKlN/h6W+NBOF+Qfvb1rI/mkzqpMDmg+Jd23KEVqSv/CtVNi5\nxZkbqrT22FGvVcdBydy+JiybKtPztBo3omCoMsah4luxxT5J7kvKJ5FrWQKBgA3h\nrM+FZnvxk00GzpZB4SHqKbbN/85yM4d/VZHxWmvZXcLImxiWh4DzoxeqE6WfQtG4\nrMAdsPkv4Og4JeRyrXeEL4VIKEj4PczPDoSY4GNi7eGRH+/Bq8biDKMfVARJA52z\nGJZo7PBfHJA0FUyX/gPHoayFUEFTmjOU5LwtkxUhAoGBAMQj28sT+t7gNokCnl8y\nobFcBXZ8/HaJ7xhrxvYm+sP7iFpCVKaBUotMxi0naNEDpw1necV58ZeHBWioNPD4\n5a7ftOkkMdFxMp1nk+A7oKXYCUssg7ztCQTnavGnIvQDs6H7Yi4pwrhj8WnirYUS\n5yhpY9R7MgvD7q+5TWN8EVw0\n-----END PRIVATE KEY-----"
+COPY . /app
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV TZ=UTC
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+COPY . /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV LOG_LEVEL=info
+EXPOSE 8080
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+EXPOSE 8080
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+# runtime defaults
+ENV LOG_LEVEL=info
+EXPOSE 8080
+# runtime defaults
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+# runtime defaults
+USER 1000
+WORKDIR /app
+COPY . /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+ENV WORKERS=4
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV TZ=UTC
+WORKDIR /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+ENV WORKERS=4
+CMD ["/app/run.sh"]

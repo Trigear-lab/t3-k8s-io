@@ -33,6 +33,7 @@ RUN pip install -r /requirements.txt && \
 # pair with the following at breakpoints in python code:
 # import ipdb ; ipdb.set_trace()
 
+ENV SHARED_REF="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"
 ADD https://github.com/mikefarah/yq/releases/download/v4.20.2/yq_linux_amd64 /usr/local/bin/yq
 RUN chmod +x /usr/local/bin/yq
 

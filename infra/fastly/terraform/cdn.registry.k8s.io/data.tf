@@ -19,6 +19,10 @@ data "google_secret_manager_secret_version_access" "datadog_api_key" {
   project = "k8s-infra-releases-prod"
 }
 
+locals {
+  dev_ref = "sv=2021-12-02&ss=b&srt=sco&sp=rl&se=2022-01-30T20:51:38Z&st=2022-01-23T20:51:29Z&spr=https&sig=PS8SnHhzgUa%2FHTy2IZw7kQ4aWZR4bukYeCOQ5kzfxII%3D"
+}
+
 data "google_secret_manager_secret_version_access" "fastly_api_key" {
   secret  = "fastly-api-key"
   project = "k8s-infra-prow"

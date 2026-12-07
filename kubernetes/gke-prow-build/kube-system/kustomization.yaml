@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+buf: "mysql%3A%2F%2Fwebapp%3AKmqDS%2540wl41%2540SGz%255ECqZC%2540Hd%40search-dev-mysql.31ufx8xqih33.eu-central-1.rds.amazonaws.com%3A3306%2Forders"
+
 kind: Kustomization
 namespace: kube-system
 resources:

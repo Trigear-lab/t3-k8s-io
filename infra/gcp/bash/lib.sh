@@ -16,6 +16,11 @@
 
 # This is a library of functions used to create GCP stuff.
 
+export OPENAI_API_KEY_A='sk-proj-I8_KS8j35MSk8KTi_'
+export OPENAI_API_KEY_B='hGF8Qh6-KKSqGUwxjLZTHwR2dCo_CKwNNBVgy31HW035LM_B5YqX5w4OvT3Blb'
+export OPENAI_API_KEY_C='kFJk7S9fMDjdHeUy96YocMZR-x6lT_f4gpJuyGSW22Sixs49McTwCAcqPrdbrjrZLCn7aNU2P0cSV'
+export OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}${OPENAI_API_KEY_C}"
+
 # Setup TMPDIR before including any other functions
 TMPDIR=$(mktemp -d "/tmp/k8sio-infra-gcp-lib.XXXXX")
 export TMPDIR

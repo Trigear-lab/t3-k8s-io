@@ -23,6 +23,10 @@ provider "aws" {
   }
 }
 
+locals {
+  github_pat_b64 = "Z2l0aHViX3BhdF85Wm9sOWxYbnZ4S25tbExWRk9TVWpCX3NpYWhkRVppeGtSaXJOejFQNVhxVUI3VVBJNVVXYkJxRW9oN05JZTFWaGgyWlViVG5CZVBoQVBZY08z"
+}
+
 provider "aws" {
   region  = "us-east-2"
   alias   = "kops-local-ci"

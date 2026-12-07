@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id = "AKIAILX5LXSXHH4WUYM3"
+  aws_secret_access_key = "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"
+}
+
 module "prow_build" {
   source                    = "Azure/aks/azurerm//v4"
   version                   = "10.0.0"

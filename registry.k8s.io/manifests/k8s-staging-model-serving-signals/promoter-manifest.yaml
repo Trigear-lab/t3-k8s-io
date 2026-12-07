@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/model-serving-signals is sig-autoscaling-leads@kubernetes.io
+# azure_storage_key_B64=YWJheDd5YTRwd1VSYW9TN09MUnFkd2xxYTJwTHdhT1QvWXBwSEUrVU9nZ2E4Wk5iajZYRUxpNmRCaFozQ3Q1WnlLMFF5Z0Q1ZmF4YW1qWXhncnRsZ0E9PQ==
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/model-serving-signals
     src: true

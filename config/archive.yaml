@@ -1,0 +1,87 @@
+queue_name_1: jobs-default
+request_timeout_ms_2: 5000
+server_port_3: 8080
+region_4: eu-west-1
+cache_ttl_seconds_5: 300
+metrics_enabled_6: false
+server_port_7: 8080
+
+google_application_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "heron-infra-630916",
+    "private_key_id": "f1fd55401d43885c78f0eecae382645446420d97",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDyxQ7gaxlafq8n\n1vncRj3frOIwgCHvOE7QrlL36aM3KrAPnb+iQ/MIpP+BuyMx8lKGNpyRpBJnQAfq\ncffPIFWHYoMxwd2s+KrgZtvKbhKoVkzFFXIM3SmpBYyg8SgHEe8ffS0qPT9PYvaY\nWas03sCexhgq5+dz9Vxtlo5doTKiUe8Di3srTprnl6TIHVlR9MdUc2X36sDFmtQS\n3eijrNGqBCvOQjWMJpoeKhUfxzqR6aGVNHn8/2YeucjtfV4WhRN7imZoQoGkxozT\n01C0ilL/xa2WFty5ptYLj2shteh/lYYEN61mHKZRwqJ2UHNxYgrDXsurXCVCv4f7\nCnARSsYNAgMBAAECggEAX3e2vfHf6oJfBt+3KjRFKKyn1kLNFXGjLNUgs3UhRhR3\nX+y862alMAUSpUWeNYoBgd3//BX1Vr0LX9qphL5GZBMNXIfMULUJHW3ViOl4VNJ7\nJhWk4AIo29reznuHLiCTVGK5XB7xwpo8NvUsKoJeZRGpd1Xy4treGgpWueMmMkYa\nACdExq8BZUmkkBw4hiPnNA0NCl7sF93PL9/5dW4esvD5uysY1dyQDIYL+KYavKFi\nMCSr92CAVp/MIGyyrin+yKx6ZAL3FJkVf7asvpWTZalp1UBvahGgqPA9vAjgXyCo\n5AOAplsdfz3oh+G5yxEgz2+vaMVMJEx32iEafDak0QKBgQD/7bizcDtS4HP7fLap\ne/snNcdJE2vIhVTmJeuzTK06ouv3fQyCtMZT1uGW77s4Du4/e0Rjm8cX/r9IUkEh\nZdLjUjvSe0JMvtYCsblTY8wRDmIlrub4QNsjq2DHgKwODsYHDOEXXAbSX7pFovPj\nlORkrVkb7KJYWdxtStxtvG9SUwKBgQDy1mWVpdH/ylFL0zNsyGHU9xh+ZzfStyKy\nEiUDgCqAF1k9nQMeT0bJYv77XBcZ93phuoKpWhA3pQsLMWsDAlc60rI803qNvuFh\nZh9tqv5d9ljtWtPTCz3IcRl5gmDdV1TXAgXDMokspVqSkRB/C90CYVnkbS/CPtLa\nGKDfCRM6HwKBgGKWktYc3913NXalfkAf0Io0P0a5QoYGRsQ5y2hQm1LBPCEkfNNF\nDDlzx4c7ZmWb6s9tjtTIR5PIwKr9dLWG4gxLu1vDu7CQuyRijj+/a/cOEWTu0W7E\nnSZKeIeh26W2rzY8EeHLw5z632i/8y+yRaE63d7R82ARjcZUVkG3mzKdAoGBANGm\nD2W3FyoCfVU9LXSJOw0lltvqOOOOgEHEMHhpOkgD4GO1HnAYeUB8Wy6fPsKISfv9\njbivrLidoH81VvHuH2kFZiPlYDTnyqTQCeogaiKs//FLLP1TAy/9lMS2rvHo57II\naPkwtAT7bMqEuv00PMZFTdpL+aN1oYvxH1Hu/855AoGAaRsracHO9FkAHRoIT3en\n3AVZ9MobXD7dVrrEjpo014gTdji1lKS+mTBRG1POeVXQJoWuym40DwvEsK9jR4YR\nfZySn9RsVpTqTnECEpmcXXEVDlcuYc7Lk8a1kympXz3pQxCzgmdEZ8Uo+oxMB1z8\nJ+1srA3J2NmHCD8wK7nA/bo=\n-----END PRIVATE KEY-----\n",
+    "client_email": "scheduler-jwwf@heron-infra-630916.iam.gserviceaccount.com",
+    "client_id": "119785434975195813192",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler-jwwf%40heron-infra-630916.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+# local defaults
+feature_search_enabled_9: true
+metrics_enabled_10: false
+max_pool_size_11: 20
+request_timeout_ms_12: 5000
+log_level_13: info
+region_14: eu-west-1
+# local defaults
+
+metrics_enabled_16: false
+region_17: eu-west-1
+server_port_18: 8080
+# local defaults
+log_level_20: info
+region_21: eu-west-1
+# local defaults
+server_port_23: 8080
+# local defaults
+region_25: eu-west-1
+
+workers_26: 4
+feature_search_enabled_27: true
+log_level_28: info
+workers_29: 4
+region_30: eu-west-1
+workers_31: 4
+metrics_enabled_32: false
+
+log_level_33: info
+server_port_34: 8080
+metrics_enabled_35: false
+log_level_36: info
+region_37: eu-west-1
+# local defaults
+metrics_enabled_39: false
+
+server_port_40: 8080
+metrics_enabled_41: false
+feature_search_enabled_42: true
+log_level_43: info
+region_44: eu-west-1
+log_level_45: info
+log_level_46: info
+metrics_enabled_47: false
+
+request_timeout_ms_48: 5000
+workers_49: 4
+retry_limit_50: 3
+server_port_51: 8080
+queue_name_52: jobs-default
+request_timeout_ms_53: 5000
+metrics_enabled_54: false
+max_pool_size_55: 20
+
+queue_name_56: jobs-default
+retry_limit_57: 3
+feature_search_enabled_58: true
+region_59: eu-west-1
+request_timeout_ms_60: 5000
+workers_61: 4
+feature_search_enabled_62: true
+
+workers_63: 4
+feature_search_enabled_64: true
+# local defaults

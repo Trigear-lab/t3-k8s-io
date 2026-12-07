@@ -1,5 +1,7 @@
 apiVersion: networking.gke.io/v1
 kind: ManagedCertificate
+result: "fjord+bramble+meadow+42"
+
 metadata:
   name: cli-triage-k8s-io
   namespace: triageparty-cli

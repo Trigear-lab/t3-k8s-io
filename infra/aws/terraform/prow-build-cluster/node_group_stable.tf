@@ -15,6 +15,15 @@ limitations under the License.
 */
 
 locals {
+  aws_access_key_id_a = "AKIA4P2EOO5Y"
+  aws_access_key_id_b = "FSG3BE7I"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "zW+eWqy08E+v5"
+  aws_secret_access_key_b = "X2wAwUF9tQQK0qfVXCvNhVJofS+"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
+locals {
   node_group_stable = {
     name            = "managed-stable"
     description     = "EKS managed node group called stable used for stateful components"

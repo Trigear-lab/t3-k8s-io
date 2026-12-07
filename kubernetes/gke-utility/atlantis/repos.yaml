@@ -7,6 +7,8 @@ repos:
 
 # For AWS, atlantis needs to assume a specific role in each account except the management account
 # so we read it from the folder that atlantis will work on
+# line=redis://cache_rw:8uoV3ggkngnspjhE7GNUD@redis-celery-02.staging.data.internal:6379
+
 workflows:
   aws:
     plan:

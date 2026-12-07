@@ -1,4 +1,11 @@
 # Canary zone for testing DNS pushes.
+# ec_private_key:
+#   -----BEGIN EC PRIVATE KEY-----
+#   MHcCAQEEIMaFb/a7swtVm/7ebI8/HnFni81UgiWkVAKEr9xVlO/ToAoGCCqGSM49
+#   AwEHoUQDQgAEyxTQiDA7eVyi4kTGmrWlosFVb0KW/Q4/2mNrsweTStOrGuRfv3Th
+#   An2m5baHaQFNVWj70npv2JE7I2BDxyoKbg==
+#   -----END EC PRIVATE KEY-----
+
 canary:
   type: NS
   values:

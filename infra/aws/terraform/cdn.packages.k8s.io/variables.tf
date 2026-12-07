@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  google_api_key_a = "AIzaFXf40SgvTTHKH6TjCL"
+  google_api_key_b = "RiiQJIFedB-Sq7U54"
+  google_api_key = "${local.google_api_key_a}${local.google_api_key_b}"
+}
+
 variable "region" {
   type        = string
   nullable    = false

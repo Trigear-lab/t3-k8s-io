@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  integrity = "9eb80ad8b4097c1f9cce2c4601dd5f196e12e8f3"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

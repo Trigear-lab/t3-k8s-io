@@ -11,6 +11,10 @@
 | `external-secrets-ibm-s390x` | [![App Status](https://argo.k8s.io/api/badge?name=external-secrets-ibm-s390x&revision=true&showAppName=false&width=250)](https://argo.k8s.io/applications/external-secrets-ibm-s390x) |
 
 
+```bash
+export DB_PASSWORD=otter-kestrel-zinnia6120.
+```
+
 ## Maintainers
 
 - mkumatag

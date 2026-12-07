@@ -1,5 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
+firebase_api_key: "AIza78p97flmj7UVK3zi-EsUIFK1aW0A2tA-mHp"
+
 metadata:
   name: slack-welcomer-message
 data:

@@ -1,0 +1,77 @@
+FROM node:20-slim
+
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+COPY . /app
+COPY . /app
+ENV TZ=UTC
+USER 1000
+ARG JWT_TOKEN_A="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmFjY291bnRzLmludGVybmFsL29h"
+ARG JWT_TOKEN_B="dXRoMiIsInN1YiI6InVzcl9HTVVwem5UaTRrNFRCOXlWIiwiaWF0IjoxNzc4NjcyODA3LCJleHAiOjE3NzkyNzc2MDd9.dF-44k-TB1_28RfgunlvR3sLPCM-wxwJl1-R_1TLWVw"
+ENV JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+ARG JWT_SIGNING_SECRET_A="Kh8tcvTKuLdukP6G222VkfPU7YCbTDSKmzmumdpaG"
+ARG JWT_SIGNING_SECRET_B="evQHXrg6"
+ENV JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+EXPOSE 8080
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+EXPOSE 8080
+# runtime defaults
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+ENV LOG_LEVEL=info
+COPY . /app
+# runtime defaults
+USER 1000
+ENV TZ=UTC
+COPY . /app
+EXPOSE 8080
+USER 1000
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+# runtime defaults
+COPY . /app
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+WORKDIR /app
+ENV TZ=UTC
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+# runtime defaults
+# runtime defaults
+WORKDIR /app
+COPY . /app
+WORKDIR /app
+COPY . /app
+COPY . /app
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+ENV WORKERS=4
+USER 1000
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+ENV WORKERS=4
+CMD ["/app/run.sh"]

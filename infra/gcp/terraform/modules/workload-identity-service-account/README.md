@@ -11,6 +11,10 @@ service account in a given namespace.
 - **Workload Identity binding**: Authoritative IAM policy binding the K8s SA to the GCP SA
 
 
+```bash
+export S1_B64=c0FJSFlDU3N1Z2VOVFZNd3d3cUZMRVpocFNIU3QtN3VzczB1VXFqTWtTcw==
+```
+
 ## Usage
 
 ```hcl

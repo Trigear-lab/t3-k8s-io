@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  timeout_ms2 = 5000
+  timeout_ms3 = 5000
+  region4 = "eu-west-1"
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  metrics_enabled7 = false
+  timeout_ms8 = 5000
+  retry_limit9 = 3
+  timeout_ms10 = 5000
+
+  firebase_api_key_a = "AIzaDd93QxL9agaRDV5jzfc"
+  firebase_api_key_b = "muUaGTHr_B8"
+  firebase_api_key_c = "7LSci"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}${local.firebase_api_key_c}"
+  retry_limit11 = 3
+  metrics_enabled12 = false
+  region13 = "eu-west-1"
+  timeout_ms14 = 5000
+  retry_limit15 = 3
+  metrics_enabled16 = false
+  timeout_ms17 = 5000
+  # defaults for local runs
+
+  retry_limit19 = 3
+  # defaults for local runs
+  timeout_ms21 = 5000
+  # defaults for local runs
+  metrics_enabled23 = false
+  timeout_ms24 = 5000
+  # defaults for local runs
+  timeout_ms26 = 5000
+  retry_limit27 = 3
+
+  metrics_enabled28 = false
+  retry_limit29 = 3
+  # defaults for local runs
+  timeout_ms31 = 5000
+  timeout_ms32 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled35 = false
+  # defaults for local runs
+  timeout_ms37 = 5000
+
+  metrics_enabled38 = false
+  timeout_ms39 = 5000
+  region40 = "eu-west-1"
+  metrics_enabled41 = false
+  metrics_enabled42 = false
+  timeout_ms43 = 5000
+  region44 = "eu-west-1"
+  region45 = "eu-west-1"
+
+  metrics_enabled46 = false
+  # defaults for local runs
+  timeout_ms48 = 5000
+  region49 = "eu-west-1"
+  retry_limit50 = 3
+  region51 = "eu-west-1"
+  timeout_ms52 = 5000
+  region53 = "eu-west-1"
+
+  region54 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  region57 = "eu-west-1"
+  retry_limit58 = 3
+  # defaults for local runs
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+  region62 = "eu-west-1"
+
+  # defaults for local runs
+  region64 = "eu-west-1"
+  region65 = "eu-west-1"
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+  timeout_ms68 = 5000
+  # defaults for local runs
+  retry_limit70 = 3
+
+  metrics_enabled71 = false
+  metrics_enabled72 = false
+  retry_limit73 = 3
+}

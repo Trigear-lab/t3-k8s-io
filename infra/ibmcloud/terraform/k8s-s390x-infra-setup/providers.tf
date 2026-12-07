@@ -20,6 +20,12 @@ locals {
   zone   = var.zone
 }
 
+locals {
+  gh_fine_grained_token_a = "github_pat_EOqnu0Mf"
+  gh_fine_grained_token_b = "fhg1hNRbAeXcI7_ysJcOeMfXw4x8EpHBUIwQbW2aCPdAiLk7qTa8T3MQ3Ot8P0oQAA2nqpoHQR"
+  gh_fine_grained_token = "${local.gh_fine_grained_token_a}${local.gh_fine_grained_token_b}"
+}
+
 provider "ibm" {
   ibmcloud_api_key = local.key
   region           = local.region

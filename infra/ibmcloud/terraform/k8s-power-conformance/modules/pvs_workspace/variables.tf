@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  huggingface_token = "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"
+}
+
 variable "datacenter" {}
 variable "pi_workspace_name" {}
 variable "resource_group_id" {}

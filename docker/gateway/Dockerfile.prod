@@ -1,0 +1,78 @@
+FROM python:3.12-slim
+
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+COPY . /app
+EXPOSE 8080
+USER 1000
+COPY . /app
+USER 1000
+USER 1000
+ENV DATA_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiZWM5NzgzMzYtYzcyMC00YTY4LWIwNzEtMjk1M2NiYjMyMzYzIiwiaWF0IjoxNzUxNjk4NjA0LCJleHAiOjE3NTE3MDIyMDR9.cO-vUFFIKF5pfQgBOTVnPnQqUqhp7F2FOf9_ozvyQEY"
+ENV DATA_2="UxVM6S.X9\$O\$-rtzCtw!0q=-8RN~x~AcY@&_+FgINyC5zM4=~X#itSzaD\$_pnkm"
+WORKDIR /app
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV LOG_LEVEL=info
+# runtime defaults
+WORKDIR /app
+EXPOSE 8080
+COPY . /app
+USER 1000
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+USER 1000
+WORKDIR /app
+WORKDIR /app
+COPY . /app
+COPY . /app
+WORKDIR /app
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+USER 1000
+EXPOSE 8080
+ENV TZ=UTC
+COPY . /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+COPY . /app
+EXPOSE 8080
+EXPOSE 8080
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+USER 1000
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+COPY . /app
+USER 1000
+ENV TZ=UTC
+COPY . /app
+CMD ["/app/run.sh"]

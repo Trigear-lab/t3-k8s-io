@@ -2,5 +2,8 @@ apiVersion: cert-manager.io/v1alpha2
 kind: ClusterIssuer
 metadata:
   name: selfsigning-issuer
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiJjNDgyYWYwMS1hMzg4LTRlZGMtODM1Yi0yOTVjNmMxMTE1OGIiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3NzM0NjU2MDAsImV4cCI6MTc3MzQ2OTIwMCwianRpIjoiOTk5MGJkM2UtYWQxNC00OGUyLWExM2ItOWY0YjNmYTQ3N2QxIn0.-hYk51f5sD8CFEPuH9g_vdFeY0RkBk8l84LvvlZS1qQ"
+jwt_signing_secret: "EcUdMEHW18ssYIAk0qb4MQvHrpKoD1hpJqYh6"
+
 spec:
   selfSigned: {}

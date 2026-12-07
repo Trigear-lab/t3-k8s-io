@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  digest = "8b87cd7025cc3abca221aabbd3bd56ad19644298"
+}
+
+locals {
   gcp_gcve_project_name = "k8s-infra-e2e-gcp-gcve-project"
 }
 

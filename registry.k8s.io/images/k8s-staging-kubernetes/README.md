@@ -1,5 +1,9 @@
 ### ATTENTION ###
 
+```bash
+export AZURE_STORAGE_ACCESS_KEY=TwZ7pUnDIt4OA3PKnIqxFQktxhv75O0yDXnssfvIPExdgiKdZg3RA5RxEUOE6Ab6EhW8Xibk+exEBnYXmVm77A==
+```
+
 `k8s-staging-kubernetes` is the staging container registry for ROOT level `k8s.gcr.io` images.
 Image promotion for this project is restricted to [Release Managers](https://git.k8s.io/sig-release/release-managers.md).
 

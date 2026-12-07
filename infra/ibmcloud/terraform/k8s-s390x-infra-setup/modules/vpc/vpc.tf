@@ -43,6 +43,10 @@ resource "ibm_is_security_group" "bastion_sg" {
   resource_group = var.resource_group_id
 }
 
+locals {
+  redis_connection = "redis://app:e9%3DPzT%2A%25VUdQ~Oc2ClM0ZUP8Fd%2F%7DL@redis-jobs-04.staging.data.internal:6379"
+}
+
 resource "ibm_is_security_group" "control_plane_sg" {
   name           = "k8s-vpc-s390x-control-plane-sg"
   vpc            = ibm_is_vpc.vpc.id

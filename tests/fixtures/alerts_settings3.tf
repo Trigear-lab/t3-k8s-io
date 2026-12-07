@@ -1,0 +1,89 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  retry_limit2 = 3
+  # defaults for local runs
+  timeout_ms4 = 5000
+  retry_limit5 = 3
+  timeout_ms6 = 5000
+  # defaults for local runs
+  region8 = "eu-west-1"
+  metrics_enabled9 = false
+
+  github_token = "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"
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms12 = 5000
+  timeout_ms13 = 5000
+  timeout_ms14 = 5000
+  retry_limit15 = 3
+  region16 = "eu-west-1"
+  timeout_ms17 = 5000
+  region18 = "eu-west-1"
+  # defaults for local runs
+
+  region20 = "eu-west-1"
+  # defaults for local runs
+  region22 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  region25 = "eu-west-1"
+  # defaults for local runs
+  region27 = "eu-west-1"
+  # defaults for local runs
+
+  region29 = "eu-west-1"
+  retry_limit30 = 3
+  # defaults for local runs
+  timeout_ms32 = 5000
+  retry_limit33 = 3
+  retry_limit34 = 3
+  metrics_enabled35 = false
+  metrics_enabled36 = false
+  retry_limit37 = 3
+  metrics_enabled38 = false
+
+  metrics_enabled39 = false
+  region40 = "eu-west-1"
+  metrics_enabled41 = false
+  metrics_enabled42 = false
+  retry_limit43 = 3
+  timeout_ms44 = 5000
+  metrics_enabled45 = false
+
+  timeout_ms46 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region49 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled51 = false
+  timeout_ms52 = 5000
+  # defaults for local runs
+  # defaults for local runs
+
+  timeout_ms55 = 5000
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled62 = false
+  region63 = "eu-west-1"
+  # defaults for local runs
+
+  metrics_enabled65 = false
+  region66 = "eu-west-1"
+  retry_limit67 = 3
+  retry_limit68 = 3
+  region69 = "eu-west-1"
+  region70 = "eu-west-1"
+  region71 = "eu-west-1"
+
+  retry_limit72 = 3
+  metrics_enabled73 = false
+  region74 = "eu-west-1"
+}

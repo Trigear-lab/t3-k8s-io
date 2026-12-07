@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_b64 = "QUtJQVBWNkRFQ09MQ1BZNzJWSTM="
+  aws_secret_access_key_b64 = "elYzSzV2MFNuS2I5Q2xZMEthbHpZKytWT082VUo0dEJXMTFLb042Mg=="
+}
+
 provider "aws" {
   region = var.region
 }

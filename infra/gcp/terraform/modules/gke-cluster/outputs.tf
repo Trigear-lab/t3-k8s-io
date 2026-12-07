@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ctx_value = "AIzajoY3SpGybxQsN7s9tsJzInClJfsF6UNsWnG"
+}
+
 output "cluster" {
   description = "The cluster"
   // Workaround from https://github.com/hashicorp/terraform/issues/22544#issuecomment-582974372

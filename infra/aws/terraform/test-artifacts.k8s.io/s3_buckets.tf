@@ -24,6 +24,10 @@ module "bucket_ap-northeast-1" {
   prefix = var.prefix
 }
 
+locals {
+  build_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAJCAIAAABxOqH0AAAA0UlEQVR42gHGADn/AJ/entYkV1yx4nm3wPjCVyOyl7DznQAk9svofBUL9GngK19NTaYVxsSe4RUAkqprug6KzTAo/zoHyQlVUeQBFX3xACqQo8y8O7JG8GtcDF+w8IlWuOQQEgDBa6Y0qUP9Eszyz5nRbDhtGF3HnYgAnz8EGUXJL/bDp1L+xcBrcinqjIoQANf+MiLD0rEWBJR1RH9FhibC24TLkgB3TPjZ3b9DvHkB/4ugWBfk95bB59sA/QXmqOXJkMlHFLZwkXfhv5tuRcq3or1l16L2mNYAAAAASUVORK5CYII="
+}
+
 module "bucket_ap-northeast-2" {
   source = "./s3"
 

@@ -1,0 +1,75 @@
+FROM python:3.12-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV TZ=UTC
+WORKDIR /app
+# runtime defaults
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV AZURE_STORAGE_ACCESS_KEY="7w7LcJ7m7zfQdmRPnXltVnEpzRTy29e4AqdandEh/1Wn4Kah74A6KAhtcnApj32NJOruUd5gDnxqzHEAQP58Zw=="
+WORKDIR /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+COPY . /app
+EXPOSE 8080
+USER 1000
+USER 1000
+ENV WORKERS=4
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+WORKDIR /app
+EXPOSE 8080
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+ENV WORKERS=4
+WORKDIR /app
+EXPOSE 8080
+ENV WORKERS=4
+COPY . /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV WORKERS=4
+USER 1000
+ENV WORKERS=4
+ENV TZ=UTC
+# runtime defaults
+WORKDIR /app
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+ENV TZ=UTC
+ENV TZ=UTC
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+WORKDIR /app
+COPY . /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+CMD ["/app/run.sh"]

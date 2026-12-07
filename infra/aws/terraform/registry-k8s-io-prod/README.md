@@ -2,6 +2,10 @@
 
 The resources created here are used by [archeio](https://github.com/kubernetes/registry.k8s.io/tree/main/cmd/archeio)
 
+```bash
+export VAL_B64=eG94Yi0xNzA5MDU5MjM3LTY2MTI3NjgyMjEyMzctTDY0cXlqazBuZ0pKcUwzUkM5UjFtekp3
+```
+
 ## Goals
 
 - create publicly-readable regional S3 buckets for serving Kubernetes container images

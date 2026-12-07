@@ -4,6 +4,10 @@ These terraform resources define a IBM Cloud project containing a PowerVS cluste
 ---
 ## Initial Setup
 
+```bash
+export REQUEST_ID=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAECAIAAAA4WjmaAAAAh0lEQVR42gF8AIP/AOYJG0z12K5RHji0W6hgQpIrtikBc5bRj9FXeF7kgwD3xBQgKNGBNmnROfWfKSg5Q979E2WQ6AnsjDwCjcsA7ZakDM/Oh95BxnBLaG8KvTY7G4/vxSYrN+oXfUKRAA+ay4P9zOcpxxsWwdCY6prw5rBj1gNdvoynNjnf0BVdPHIdFhmvAAAAAElFTkSuQmCC
+```
+
 ### Supporting infrastructure
 
 #### Deploy k8s-infra-setup resources

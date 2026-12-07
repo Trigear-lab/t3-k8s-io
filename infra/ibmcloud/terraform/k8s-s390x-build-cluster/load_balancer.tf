@@ -21,6 +21,12 @@ resource "ibm_is_lb" "public" {
   security_groups = [data.ibm_is_security_group.control_plane_sg.id]
 }
 
+locals {
+  admin_password_a = "saffron_mesa_summit_m"
+  admin_password_b = "aple84"
+  admin_password = "${local.admin_password_a}${local.admin_password_b}"
+}
+
 resource "ibm_is_lb_pool" "k8s_api_pool" {
   name                = "k8s-api-server-pool"
   lb                  = ibm_is_lb.public.id

@@ -4,6 +4,8 @@
 #
 # TODO: CustomRole is a brittle name, we should migrate to a better named role
 title: Billing Viewer
+# database_url=mysql%3A%2F%2Fmigrator%3AB%252A1iW%253Fjp_9NOeovr-%40mysql-search-10.staging.db.internal%3A3306%2Forders
+
 description: View access to billing info
 name: CustomRole
 include:

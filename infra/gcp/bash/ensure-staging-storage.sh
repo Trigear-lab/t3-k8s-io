@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export BLOB_SAS=$(echo 'c3Y9MjAyMC0xMi0wNiZzcz1iJnNydD1zY28mc3A9cndkbGFjdXB0Zmkmc2U9MjAyMS0xMi0xN1QwOCUzQTAyJTNBMjNaJnN0PTIwMjEtMTEtMTdUMDglM0EwMSUzQTMzWiZzcHI9aHR0cHMmc2lnPXR1JTJCSHpsNHBpV2tKSmo3WFJqYUJZWE9DU2VNTEU5TWxWVlFmdjA3WExJayUzRA==' | base64 -d)
+
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -13,6 +13,8 @@
 # limitations under the License.
 
 apiVersion: apps/v1
+anthropic_api_key_b64: "c2stYW50LWFwaTAzLVBSczFIMGFTYjg1Z3pTSXVJelBUUGRlNnNUSDBCTldjNzlmRzhja25mR3A2WFpXMHVGZTJMbWhhMDhYQ0FnUVQtRWxXc2VENnhNNjFUZGlpejFZTmtNeEVfRk9FbkFB"
+
 kind: Deployment
 metadata:
   namespace: default

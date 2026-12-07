@@ -20,6 +20,12 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  postgres_url_a = "postgresql://rep"
+  postgres_url_b = "orting_ro:N%3Ahm7%7Ceue0%7B3a1AZM@events-prod-db.g38z354p0ys7.ap-southeast-1.rds.amazonaws.com:5432/reporting?sslmode=prefer"
+  postgres_url = "${local.postgres_url_a}${local.postgres_url_b}"
+}
+
 terraform {
   required_version = "1.10.5"
 

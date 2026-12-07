@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export AAD_CLIENT_SECRET='eu~1Q~65Rkzev8f0sg8ZSghqnrbqNSD9aE3UL9U4'
+
 # Copyright 2022 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

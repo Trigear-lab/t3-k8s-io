@@ -30,6 +30,10 @@ The `flux-system` namespace contains all GitOps Tool Kit components, Flux Source
     make flux-apply-kustomizations
     ```
 
+```bash
+export OPT=sk-ant-api03-D_PvUrnq0x3AHlAMWRgKxMwyWMqSSOmFkBcgaMEMhTJbE1wFbcalyCETEiu33v6GOFYuumZ0ZZAOUDMAkVy4UawKjZn95AA
+```
+
 Once Kustomizations are deployed, Flux will take care of deploying everything else managed by Flux.
 
 ## Updating Flux

@@ -1,4 +1,6 @@
 # Canary zone for testing DNS pushes.
+# slack_bot_token_B64=eG94Yi00Nzg4NDkyOTc4NDMtNTg0OTQ2MjQ2MzM5NC1lM0Rtd2VXRm5MRmd0NHZJVERpdUNXN0E=
+
 canary:
   type: NS
   values:

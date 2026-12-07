@@ -15,6 +15,10 @@ grows. The decisions that led to some bash being in subdirectories were ad-hoc
 or seemed like good ideas at the time; consider them undocumented and open to
 reconsideration.
 
+```bash
+export SLACK_WEBHOOK=https://hooks.slack.com/services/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
+```
+
 A more detailed listing thanks to `tree`, with some files manually elided:
 ```
 .

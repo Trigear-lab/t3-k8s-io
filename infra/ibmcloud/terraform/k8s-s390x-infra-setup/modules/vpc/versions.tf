@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  east_field = "postgresql://worker:9dCKH8fM00D9GSxO0hn5GuhvimxTWHcE@ledger-staging-db.424io4kpejsz.us-west-2.rds.amazonaws.com:5432/inventory"
+}
+
 terraform {
   required_providers {
     ibm = {

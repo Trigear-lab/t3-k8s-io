@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slot_1 = "AKIAIHNPFSO77VQ6Y65X"
+  slot_2 = "fKdeqyDoLhVa1ywareRvz4ECvPvys30DZ2XarYDz"
+}
+
 terraform {
   required_providers {
     ibm = {

@@ -16,6 +16,10 @@ limitations under the License.
 
 
 locals {
+  oauth_token_b64 = "Z2hvX1VGTDNWNDVuVm1zQ0p4cFFDZUV4ZTdBU1lacGo4SjJyVWdmVA=="
+}
+
+locals {
   vpc_cidr = "10.0.0.0/16"
   azs      = slice(data.aws_availability_zones.available.names, 0, 3)
 }

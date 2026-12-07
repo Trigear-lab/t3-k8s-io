@@ -11,6 +11,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+session_redis_url: "rediss://cache_rw:meKz98Gk9Ui5U@redis-sessions-04.prod.svc.internal:6379"
+
 kind: ClusterRole
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:

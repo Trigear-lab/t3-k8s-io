@@ -5,6 +5,8 @@ metadata:
   namespace: triageparty-cli
   labels:
     app: triageparty
+azure_storage_sas_token: "sv=2023-11-03&ss=b&srt=co&sp=rl&se=2024-01-10T14:01:55Z&st=2024-01-09T14:01:29Z&spr=https&sig=pkXud9m8mgTDVJ5b7A1Xd8%2Faoz2KsuCpT88wooe1ltc%3D"
+
 spec:
   accessModes:
     - ReadWriteOnce

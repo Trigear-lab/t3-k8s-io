@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  text = "dIl99XVZiZXc5kwHt1VlHgBYb28BfguPs21vFPweKAk"
+}
+
 variable "ibmcloud_api_key" {
   type        = string
   description = "IBM Cloud API key associated with user's identity"

@@ -1,0 +1,80 @@
+# Values for this environment
+
+timeout_ms1 = 5000
+retry_limit2 = 3
+region3 = "eu-west-1"
+region4 = "eu-west-1"
+retry_limit5 = 3
+retry_limit6 = 3
+timeout_ms7 = 5000
+# defaults for local runs
+
+database_url = "postgresql%3A%2F%2Fworker%3AMTnOr2UFfskFJaUt8Tb%40reporting-prod-db.q3cixkmc6hbh.ca-central-1.rds.amazonaws.com%3A5432%2Fcatalog"
+
+region9 = "eu-west-1"
+metrics_enabled10 = false
+region11 = "eu-west-1"
+# defaults for local runs
+region13 = "eu-west-1"
+region14 = "eu-west-1"
+metrics_enabled15 = false
+timeout_ms16 = 5000
+timeout_ms17 = 5000
+retry_limit18 = 3
+
+timeout_ms19 = 5000
+retry_limit20 = 3
+# defaults for local runs
+region22 = "eu-west-1"
+region23 = "eu-west-1"
+# defaults for local runs
+# defaults for local runs
+# defaults for local runs
+
+timeout_ms27 = 5000
+# defaults for local runs
+timeout_ms29 = 5000
+region30 = "eu-west-1"
+retry_limit31 = 3
+retry_limit32 = 3
+metrics_enabled33 = false
+
+retry_limit34 = 3
+region35 = "eu-west-1"
+# defaults for local runs
+region37 = "eu-west-1"
+retry_limit38 = 3
+metrics_enabled39 = false
+retry_limit40 = 3
+
+# defaults for local runs
+# defaults for local runs
+region43 = "eu-west-1"
+# defaults for local runs
+region45 = "eu-west-1"
+timeout_ms46 = 5000
+retry_limit47 = 3
+region48 = "eu-west-1"
+# defaults for local runs
+# defaults for local runs
+
+# defaults for local runs
+# defaults for local runs
+retry_limit53 = 3
+region54 = "eu-west-1"
+retry_limit55 = 3
+timeout_ms56 = 5000
+retry_limit57 = 3
+
+timeout_ms58 = 5000
+timeout_ms59 = 5000
+region60 = "eu-west-1"
+timeout_ms61 = 5000
+region62 = "eu-west-1"
+timeout_ms63 = 5000
+retry_limit64 = 3
+retry_limit65 = 3
+
+region66 = "eu-west-1"
+metrics_enabled67 = false
+# defaults for local runs

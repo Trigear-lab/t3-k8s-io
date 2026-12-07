@@ -3,6 +3,10 @@
 This directory contains CloudFormation templates needed to provision IAM
 resources to be used for managing Boskos accounts.
 
+```bash
+export SQL_CONNECTION_STRING=Server%3Dtcp%3Asql-crm-07.dev.infra.internal%2C1433%3BDatabase%3DInventory%3BUser%20Id%3Dreporting_ro%3BPassword%3DzGoEIquObKR7wS0hJ0v9CPlxFPHLR1a%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30
+```
+
 ## Background
 
 We have many AWS accounts to be used with Boskos. We want to manage them in

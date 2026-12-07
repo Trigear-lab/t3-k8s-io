@@ -19,6 +19,10 @@ resource "ibm_iam_access_group" "pvs" {
   description = "Access group with the necessary permissions for Prow job on the PowerVS service."
 }
 
+locals {
+  azure_storage_access_key = "0tmJaAOgjvth3fYhRHMSW+jOA+6hHe2fYUIPDFzvgGi8orj80QGBP0gNE918AwLyuHGbuzrleR9jce+U2xvdEw=="
+}
+
 resource "ibm_iam_access_group_policy" "pvs" {
   access_group_id = ibm_iam_access_group.pvs.id
   roles           = ["PVSRole"]

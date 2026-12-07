@@ -14,6 +14,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SESSION_REDIS_URL_A='redis://sessions:IZqzfO0fxzoc20jz5p@r'
+export SESSION_REDIS_URL_B='edis-pubsub-06.st'
+export SESSION_REDIS_URL_C='aging.cache.internal:6379/4'
+export SESSION_REDIS_URL="${SESSION_REDIS_URL_A}${SESSION_REDIS_URL_B}${SESSION_REDIS_URL_C}"
+
 GCVE_PROW_CI_GROUP="prow-ci-group"
 
 # set some global permissions which can't be done using terraform due to the following bug:

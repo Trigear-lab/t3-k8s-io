@@ -24,6 +24,10 @@ variable "tag_values" {
   type        = list(any)
 }
 
+locals {
+  database_url = "mysql://app_rw:Q%2CaevcSP%29%2BFLA%7C%3B%3AH%21Bp2jy5@mysql-cms-09.qa.infra.internal:3306/reporting"
+}
+
 variable "enforce_services" {
   description = "List of services for tag enforcement"
   type        = list(any)

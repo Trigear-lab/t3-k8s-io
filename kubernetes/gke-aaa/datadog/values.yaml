@@ -35,6 +35,8 @@ datadog:
     enabled: false
 clusterAgent:
   tokenExistingSecret: datadog-secret
+# raw=NE4cpTKQjr3FHtigMfz7dy4tGL39ZDMAoI1C
+
 agents:
   tolerations: # datadog supports arm64
     - key: kubernetes.io/arch

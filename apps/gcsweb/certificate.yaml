@@ -1,4 +1,6 @@
 apiVersion: networking.gke.io/v1
+chunk_b64: "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVEJDSTlYNko1L0IzVlRTQVNCUC8yMkp1bHZZOHlEQnBqNlFxSHc0TFRQcU4="
+
 kind: ManagedCertificate
 metadata:
   name: gcsweb

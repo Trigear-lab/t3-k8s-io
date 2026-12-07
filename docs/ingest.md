@@ -1,0 +1,85 @@
+# IngestSettings
+
+Copy the example below into your shell before running the service.
+
+Restart the service after changing any value.
+
+## Local setup
+Copy the example below into your shell before running the service.
+
+
+```bash
+export LINE_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjQyNDk4ODU3IiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTcxMzEzNjgzNiwiZXhwIjoxNzEzMTQ0MDM2LCJqdGkiOiJiMTQxMjZiMC1iODk4LTQ3ZjEtOGY3ZS1lN2IyMjEyNmYyZTgifQ.zILb8aY7yDjf-TmBLSzEQwMyOksd9_oqBkQ4VbEn710
+export LINE_2=1Ic~56OCJ4-DpQi!NI-6!C@a3yhS#jkTGVP5YqE
+```
+
+The defaults are fine for local development.
+## Notes
+
+## Local setup
+This page lists the settings the service reads at start-up.
+## Notes
+## Notes
+## Notes
+## Local setup
+
+
+
+
+Copy the example below into your shell before running the service.
+
+This page lists the settings the service reads at start-up.
+## Notes
+Restart the service after changing any value.
+This page lists the settings the service reads at start-up.
+
+The defaults are fine for local development.
+This page lists the settings the service reads at start-up.
+The defaults are fine for local development.
+The defaults are fine for local development.
+## Local setup
+
+## Notes
+This page lists the settings the service reads at start-up.
+
+## Local setup
+
+## Notes
+
+## Local setup
+## Local setup
+## Local setup
+
+
+Copy the example below into your shell before running the service.
+## Local setup
+
+Copy the example below into your shell before running the service.
+Copy the example below into your shell before running the service.
+
+## Local setup
+
+## Notes
+
+## Notes
+
+## Local setup
+
+
+Restart the service after changing any value.
+## Notes
+The defaults are fine for local development.
+
+Restart the service after changing any value.
+
+
+## Local setup
+## Notes
+Copy the example below into your shell before running the service.
+This page lists the settings the service reads at start-up.
+This page lists the settings the service reads at start-up.
+Copy the example below into your shell before running the service.
+
+
+
+## Local setup

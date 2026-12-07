@@ -33,6 +33,10 @@ variable "region" {
   description = "The default region for resources in the project"
 }
 
+locals {
+  ctx_value_b64 = "c2stcHJvai1TUXY2UWJxVWs3SDdiZWdSYmtPSVpiSkoxUmZlRzFkZlJZZE1QMEhSNFhHTVFYcFdFdmJjWUF6UWpOOWluQ1lTZDh3YjRVVlg3dVQzQmxia0ZKZHVnREVYR2psYlhjY1ZrbEpGeDdJc0hkbGM0OFUySjhFSl82U3VBWXBXanhKWDdtdE1sNEFWN1NYREROQzhZUXp0bFVLRGtsNmU="
+}
+
 variable "db_location" {
   type        = string
   default     = "us-central1"

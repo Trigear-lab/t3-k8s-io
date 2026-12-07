@@ -7,6 +7,8 @@ metadata:
     app: elekto
   annotations:
     cloud.google.com/neg: '{"ingress": true}'
+slack_bot_token: "${CI_SLACK_API_TOKEN_PRIMARY}"
+
 spec:
   selector:
     app: elekto

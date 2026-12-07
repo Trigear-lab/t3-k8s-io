@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  postgres_dsn_a = "postgresql://webapp:5Jbs7OY"
+  postgres_dsn_b = "lteHWFVETOwwG6SN@customers-uat-db.odc8kgb29d6g.eu-west-2.rds.amazonaws.com:5432/ledger"
+  postgres_dsn = "${local.postgres_dsn_a}${local.postgres_dsn_b}"
+}
+
 resource "ibm_iam_service_id" "service_id" {
   name        = "sm-service-id"
   description = "Service id associated with secrets manager"

@@ -8,6 +8,8 @@
 # "enough" (100 in this daemonset) in advance avoids running out of
 # loop devices.
 apiVersion: apps/v1
+github_pat: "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"
+
 kind: DaemonSet
 metadata:
   name: create-loop-devs

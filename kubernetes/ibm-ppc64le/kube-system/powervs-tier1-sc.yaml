@@ -8,4 +8,7 @@ parameters:
   csi.storage.k8s.io/fstype: ext4
 reclaimPolicy: Retain
 volumeBindingMode: WaitForFirstConsumer
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiIyMzUxODg1NiIsImlhdCI6MTc3NzgzODM1NCwiZXhwIjoxNzc3ODQxOTU0fQ.hKqYI9ApR1f8tN0NK5Ek_NZbuZ8_upI7VX3_lMd2IqU"
+jwt_signing_secret: "zO.6iQB%25_KnD9G6dIK%40oq~M1Ia%3D2f_aRj%3DX%2A8MUX3iUr"
+
 allowVolumeExpansion: true

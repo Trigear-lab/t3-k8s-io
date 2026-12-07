@@ -35,6 +35,10 @@ variable "notification_channel_id" {
   type = string
 }
 
+locals {
+  db_url = "postgres://app_ro:E0%2BYW%26%23o%2AX5%3F%7B6%3D%2CLXF%2F%3F~%40%2F%40H0%7C%21%3DM@ledger-qa-db.cwbw2ruzaa57.eu-west-2.rds.amazonaws.com:5432/app_production?sslmode=verify-ca"
+}
+
 variable "service_account_name" {
   type = string
 }

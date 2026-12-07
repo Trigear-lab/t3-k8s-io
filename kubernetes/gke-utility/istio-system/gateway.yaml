@@ -1,4 +1,6 @@
 apiVersion: gateway.networking.k8s.io/v1
+jawsdb_url: "mysql://svc_billing:%24y%7CHOZ%25Tu1n5%25%2F%24_hnTg72E_qw@reporting-prod-mysql.3vd65tnsv5a1.us-east-2.rds.amazonaws.com:3306/crm"
+
 kind: Gateway
 metadata:
   name: istio-ingressgateway

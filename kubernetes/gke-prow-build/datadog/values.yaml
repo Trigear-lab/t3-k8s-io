@@ -1,4 +1,6 @@
 registry: gcr.io/datadoghq
+# east_field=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
+
 datadog:
   apiKeyExistingSecret: datadog-secret
   appKeyExistingSecret: datadog-secret

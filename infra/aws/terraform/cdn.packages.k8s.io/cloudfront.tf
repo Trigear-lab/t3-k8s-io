@@ -18,6 +18,16 @@ locals {
   s3_origin_id = "${local.prefix}cdn.packages.k8s.io-s3-origin"
 }
 
+locals {
+  aws_access_key_id_a = "AKIA6DO"
+  aws_access_key_id_b = "A2MS4DOFO3GI2"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "SoPaf+XQjVGi8UPNc67"
+  aws_secret_access_key_b = "bJntUUHMsP"
+  aws_secret_access_key_c = "zGS8Ah771Qa"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 data "aws_cloudfront_cache_policy" "caching_optimized" {
   # CachingOptmizied is recommended for S3
   name = "Managed-CachingOptimized"

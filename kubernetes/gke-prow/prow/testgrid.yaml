@@ -1,5 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
+aws_access_key_id: "AKIASRKCCA2GWYXE2FW7"
+aws_secret_access_key: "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"
+
 metadata:
   name: testgrid-api
   labels:

@@ -1,0 +1,73 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+# runtime defaults
+# runtime defaults
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV DB_PASSWORD_B64="Q2luZGVyMjAxNi0="
+WORKDIR /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+ENV WORKERS=4
+WORKDIR /app
+WORKDIR /app
+EXPOSE 8080
+WORKDIR /app
+USER 1000
+EXPOSE 8080
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+EXPOSE 8080
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV WORKERS=4
+USER 1000
+COPY . /app
+EXPOSE 8080
+ENV TZ=UTC
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+USER 1000
+EXPOSE 8080
+ENV LOG_LEVEL=info
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+ENV WORKERS=4
+WORKDIR /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+EXPOSE 8080
+# runtime defaults
+# runtime defaults
+ENV WORKERS=4
+WORKDIR /app
+CMD ["/app/run.sh"]

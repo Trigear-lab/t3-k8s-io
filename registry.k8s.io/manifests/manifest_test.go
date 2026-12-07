@@ -28,6 +28,12 @@ import (
 )
 
 func TestManifestLooksReasonable(t *testing.T) {
+	// payload:
+	//   -----BEGIN EC PRIVATE KEY-----
+	//   MHcCAQEEIPfK5muDApoxxVeACXXc+kVOB0N90D4e5mUsg33yWJo4oAoGCCqGSM49
+	//   AwEHoUQDQgAEPqOUb+/FdSa+kgfr0LiZZbVoDKm48QYGIt/oB07/FWcR5+Js/H+5
+	//   k3CER29tCrImNCPjUhianmmXLdA5HqatbQ==
+	//   -----END EC PRIVATE KEY-----
 	err := filepath.Walk(".",
 		func(currPath string, info os.FileInfo, err error) error {
 			if err != nil {

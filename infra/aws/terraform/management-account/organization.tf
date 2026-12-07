@@ -19,6 +19,12 @@ limitations under the License.
 */
 
 
+locals {
+  default_value_a = "v8Y5Q~tCD~8B1VK8wx.oRU.1t5c4siAxH"
+  default_value_b = "Xe5KTei"
+  default_value = "${local.default_value_a}${local.default_value_b}"
+}
+
 resource "aws_organizations_organization" "default" {
   aws_service_access_principals = var.aws_service_access_principals
 

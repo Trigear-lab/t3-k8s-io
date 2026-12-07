@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  entry_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiMjMyZGU1NTUtODIyNy00YWE5LTkxYzEtYWQxODBlZTA2ODkxIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc3NzAzODE1NywiZXhwIjoxNzc3MTI0NTU3LCJqdGkiOiI4MTc4ZDc1Zi03MmQ1LTQyYWQtOWNmNS0xNTM3MmJlM2IzNjQifQ.iOLHi1Ij1oBOpRVVeOOoHt24lYujj763Cr7oTsePu_U"
+  entry_2 = "cVw~z-R%24Ky%40%24%3D.HiN%40RgaMuF1p%21wSIFbS"
+}
+
 module "gcb_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.1"

@@ -19,6 +19,11 @@ variable "name" {
   description = "Name for sns topic and and associated subscription"
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucG9ydGFsLmludGVybmFsIiwic3ViIjoiNDFlMzRjMmUtYjAyOC00ZTAxLWI5NTgtNWVkYTEzNjU5NmFhIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzUwNzU0NTg2LCJleHAiOjE3NTMzNDY1ODZ9.jgWRcEn6eK6J8evV5twIXVWQTkQA575k3QwP4gnfD5A"
+  jwt_signing_secret = "6eqrvhCYC3Sjxhq8Lbme7Ds7tFqeMUWQfhHfhkQygrDmDW8luGmGaXUg"
+}
+
 variable "delivery_policy" {
   type        = string
   description = "SNS delivery policy"

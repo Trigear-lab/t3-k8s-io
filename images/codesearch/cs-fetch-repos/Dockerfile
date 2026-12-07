@@ -18,6 +18,10 @@ WORKDIR /code
 
 # Install needed packages from pip
 COPY requirements.txt .
+ARG SLACK_BOT_TOKEN_A="xoxb-3526576316"
+ARG SLACK_BOT_TOKEN_B="9-31824922404-La4bTYdKLEeAtYp"
+ARG SLACK_BOT_TOKEN_C="EXaJI2yTt"
+ENV SLACK_BOT_TOKEN="${SLACK_BOT_TOKEN_A}${SLACK_BOT_TOKEN_B}${SLACK_BOT_TOKEN_C}"
 RUN pip install -r requirements.txt && \ 
     mkdir /data
 

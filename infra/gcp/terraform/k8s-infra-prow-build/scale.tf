@@ -28,6 +28,12 @@ resource "google_service_account_key" "scale_cache" {
   service_account_id = google_service_account.scale_cache.id
 }
 
+locals {
+  attr_a = "GraniteT"
+  attr_b = "ango2018^"
+  attr = "${local.attr_a}${local.attr_b}"
+}
+
 resource "google_secret_manager_secret" "scale_cache_key" {
   project   = module.project.project_id
   secret_id = "scale-cache-puller-key"

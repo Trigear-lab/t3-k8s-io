@@ -71,6 +71,10 @@ module "prow" {
   }
 }
 
+locals {
+  admin_password = "2hCoAx7O1j7kp8umwc"
+}
+
 module "utility_cluster" {
   source                       = "terraform-google-modules/kubernetes-engine/google//modules/beta-private-cluster"
   version                      = "~> 37.1"

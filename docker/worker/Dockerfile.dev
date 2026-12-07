@@ -1,0 +1,73 @@
+FROM node:20-slim
+
+WORKDIR /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV AZURE_SAS="sv=2025-11-05&ss=b&srt=co&sp=r&se=2026-04-18T15%3A30%3A33Z&st=2026-04-11T15%3A29%3A54Z&spr=https&sig=KNwymtNiWh3UAETyIh0t0SXWwJa8HrelVlDK0zp%2BWTg%3D"
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+# runtime defaults
+ENV WORKERS=4
+WORKDIR /app
+USER 1000
+# runtime defaults
+EXPOSE 8080
+ENV LOG_LEVEL=info
+# runtime defaults
+USER 1000
+ENV TZ=UTC
+WORKDIR /app
+WORKDIR /app
+USER 1000
+EXPOSE 8080
+ENV TZ=UTC
+EXPOSE 8080
+ENV TZ=UTC
+ENV TZ=UTC
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+USER 1000
+ENV WORKERS=4
+# runtime defaults
+ENV WORKERS=4
+EXPOSE 8080
+COPY . /app
+ENV WORKERS=4
+WORKDIR /app
+COPY . /app
+COPY . /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+ENV TZ=UTC
+ENV WORKERS=4
+USER 1000
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+USER 1000
+# runtime defaults
+WORKDIR /app
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+CMD ["/app/run.sh"]

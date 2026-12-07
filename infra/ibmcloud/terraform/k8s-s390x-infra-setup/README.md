@@ -1,6 +1,10 @@
 # _TF: IBM K8s Account Infrastructure_
 This Terraform configuration sets up an organized structure for deploying various IBM Cloud resources using following modules. 
 
+```bash
+export AZURE_CLIENT_SECRET=eHH6Q~bpjXxk-7.w6zpD-hwhM_m~oL-sMiYHe.4.
+```
+
 ## Modules Used:
 - **vpc**: IBM Cloud VPC, subnets, and networking components
 - **secrets_manager**: IBM Secrets Manager for credential storage

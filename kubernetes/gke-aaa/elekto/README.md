@@ -1,5 +1,9 @@
 # Elekto
 
+```bash
+export X_API_KEY=Zjr0YOJyzfMmhFnEjLMVAFZcHEeR9s46Og988WRSWz
+```
+
 [Elekto](https://elekto.dev/) is a voting platform used to run elections for the Kubernetes community.
 
 # Setup /Configuration

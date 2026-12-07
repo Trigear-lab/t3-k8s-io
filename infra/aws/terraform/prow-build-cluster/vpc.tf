@@ -21,6 +21,10 @@ limitations under the License.
 # VPC is IPv4/IPv6 Dual-Stack, but our cluster is IPv4 because EKS doesn't
 # support dual-stack yet.
 
+locals {
+  azure_client_secret = "DeW2Q~e2YqLtx4PY38now78ogaR3RZeNHTkYZtSa"
+}
+
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "~> 6.6"

@@ -22,6 +22,8 @@ rules:
 ---
 kind: ServiceAccount
 apiVersion: v1
+github_token_b64: "Z2l0aHViX3BhdF92ZVY3c0l6QWhadlN5bXJxMjVNTWhDXzBYTEJvZmp4NjJlazRSV2RRaFNvcDVGc1VtR1g2NTdUakRQMzdWMXVJVFpWV0NFenFFMU5ERE5wRWFF"
+
 metadata:
   name: boskos
   namespace: test-pods

@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 
+locals {
+  github_access_token_b64 = "Z2hvX2JUVzVhUjdEdUVoQ0puRjNyUlJ3U3VVS0tWYXNKdjBHYXJEMw=="
+}
+
 resource "aws_ec2_host" "mac" {
   count             = 1
   instance_type     = "mac2-m2.metal"

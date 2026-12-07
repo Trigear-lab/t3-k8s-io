@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/cluster-inventory-api is k8s-infra-staging-cluster-inv-api@kubernetes.io
+# slack_webhook_url=https%3A%2F%2Fhooks.slack.com%2Fservices%2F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
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/cluster-inventory-api
     src: true

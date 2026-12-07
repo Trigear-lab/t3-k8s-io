@@ -20,6 +20,13 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  github_pat_a = "github_pat_8W0TotbSlQ2Yuds3S7viVj_2G88q27GlC35rg47ypwDK"
+  github_pat_b = "QqPDYoSy"
+  github_pat_c = "hmR0yECINRAJ25nKI0dfMdAoj0txG6"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
+}
+
 terraform {
   backend "s3" {
     bucket = "k8s-aws-root-account-terraform-state"

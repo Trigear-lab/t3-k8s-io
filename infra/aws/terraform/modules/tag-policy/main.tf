@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  id_ed25519 = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCxmOt3EUwZVMJs6ndjOoHbYh68caf3iSsEug/cAirT7QAAAJh7JlUYeyZV\nGAAAAAtzc2gtZWQyNTUxOQAAACCxmOt3EUwZVMJs6ndjOoHbYh68caf3iSsEug/cAirT7Q\nAAAEBw1gvdS51cFORnsGGecsEvoEU36boVnuInPUaE8huHibGY63cRTBlUwmzqd2M6gdti\nHrxxp/eJKwS6D9wCKtPtAAAAFGFwcEBpcC0xMC0xMTAtNTUtMTQwAQ==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
+locals {
   resource_actions = {
     ec2 = {
       type = "regional"

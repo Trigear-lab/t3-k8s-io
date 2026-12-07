@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export GITHUB_TOKEN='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'
+
 set -o errexit
 set -o nounset
 set -o pipefail

@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  mongo_connection_string = "mongodb+srv://etl_loader:_-h%3D%2Bgwct1z%24d%2A4Gp4W%3DNYXoxFD@shared.c0bja.mongodb.net/events?retryWrites=true&w=majority"
+}
+
+locals {
   api_servers       = var.control_plane_ips
   api_servers_count = var.control_plane_count
 }

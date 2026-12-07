@@ -1,0 +1,84 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  max_pool_size_1: 20
+  max_pool_size_2: 20
+  # local defaults
+  queue_name_4: jobs-default
+  server_port_5: 8080
+  workers_6: 4
+  log_level_7: info
+  cache_ttl_seconds_8: 300
+  retry_limit_9: 3
+  retry_limit_10: 3
+  GOOGLE_API_KEY: "AIzawpjduYCQPdpwLDxXCHbx1IOcHWWkegxzW2k"
+  server_port_11: 8080
+  # local defaults
+  queue_name_13: jobs-default
+  queue_name_14: jobs-default
+  request_timeout_ms_15: 5000
+  # local defaults
+  region_17: eu-west-1
+  # local defaults
+  region_19: eu-west-1
+  metrics_enabled_20: false
+  request_timeout_ms_21: 5000
+  max_pool_size_22: 20
+  region_23: eu-west-1
+  region_24: eu-west-1
+  request_timeout_ms_25: 5000
+  cache_ttl_seconds_26: 300
+  server_port_27: 8080
+  server_port_28: 8080
+  cache_ttl_seconds_29: 300
+  cache_ttl_seconds_30: 300
+  cache_ttl_seconds_31: 300
+  log_level_32: info
+  region_33: eu-west-1
+  feature_search_enabled_34: true
+  server_port_35: 8080
+  server_port_36: 8080
+  metrics_enabled_37: false
+  region_38: eu-west-1
+  server_port_39: 8080
+  retry_limit_40: 3
+  metrics_enabled_41: false
+  # local defaults
+  retry_limit_43: 3
+  retry_limit_44: 3
+  queue_name_45: jobs-default
+  max_pool_size_46: 20
+  cache_ttl_seconds_47: 300
+  max_pool_size_48: 20
+  request_timeout_ms_49: 5000
+  cache_ttl_seconds_50: 300
+  max_pool_size_51: 20
+  server_port_52: 8080
+  feature_search_enabled_53: true
+  max_pool_size_54: 20
+  max_pool_size_55: 20
+  metrics_enabled_56: false
+  feature_search_enabled_57: true
+  workers_58: 4
+  workers_59: 4
+  feature_search_enabled_60: true
+  feature_search_enabled_61: true
+  cache_ttl_seconds_62: 300
+  workers_63: 4
+  workers_64: 4
+  feature_search_enabled_65: true
+  queue_name_66: jobs-default
+  log_level_67: info
+  request_timeout_ms_68: 5000
+  region_69: eu-west-1
+  region_70: eu-west-1
+  retry_limit_71: 3
+  log_level_72: info
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

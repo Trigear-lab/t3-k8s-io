@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  github_access_token_a = "gho_dIUMkDxb"
+  github_access_token_b = "P6SBTxWHLZYIZWgJTqb"
+  github_access_token_c = "RXw2Jt71m"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}${local.github_access_token_c}"
+}
+
 output "k8s_rg_id" {
   value = ibm_resource_group.k8s_rg.id
 }

@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  auth_token_a = "1AR7_2aXbzllkx"
+  auth_token_b = "-ivyx3Mf6RUNzB5HF-D3qL3Mv39oI"
+  auth_token = "${local.auth_token_a}${local.auth_token_b}"
+}
+
 resource "azurerm_user_assigned_identity" "aks_identity" {
   name                = "uami-${azurerm_resource_group.rg.name}-cluster-identity"
   resource_group_name = azurerm_resource_group.rg.name

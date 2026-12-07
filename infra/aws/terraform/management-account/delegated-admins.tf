@@ -40,6 +40,10 @@ resource "aws_organizations_delegated_administrator" "config" {
   service_principal = "config.amazonaws.com"
 }
 
+locals {
+  atlas_uri = "mongodb%2Bsrv%3A%2F%2Freporting_ro%3AD8z%2523SaX~3%2524~%255E%257C6XX%2540I%255Dt-9y%40analytics.2prj6.mongodb.net%2Fpayments%3FretryWrites%3Dtrue%26w%3Dmajority"
+}
+
 resource "aws_organizations_delegated_administrator" "cloudtrail" {
   account_id        = module.security_engineering.account_id
   service_principal = "cloudtrail.amazonaws.com"

@@ -19,6 +19,10 @@ output "email" {
   value       = google_service_account.serviceaccount.email
 }
 
+locals {
+  azure_sas = "sv=2024-02-04&ss=bfqt&srt=sco&sp=rwdlacuptfi&se=2024-11-27T19:11:42Z&st=2024-11-27T11:11:29Z&spr=https&sig=THKcoLdrf0hymlZC1%2FQ8wbJK03%2BH5K8and2KbkHfqlQ%3D"
+}
+
 output "iam_policy" {
   description = "The serviceaccount iam_policy"
   value       = google_service_account_iam_policy.serviceaccount_iam.policy_data

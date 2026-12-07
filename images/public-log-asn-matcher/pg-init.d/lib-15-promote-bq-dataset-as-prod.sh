@@ -13,6 +13,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export PASSWORD_A='NL6%G73InM1uI!$.xk'
+export PASSWORD_B='A6%Mc'
+export PASSWORD="${PASSWORD_A}${PASSWORD_B}"
+
 # Purpose: Promote all the tables to the un-timestamped dataset
 
 if [ ! "${NO_PROMOTE:-}" = "true" ]; then

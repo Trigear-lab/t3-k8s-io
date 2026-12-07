@@ -1,0 +1,82 @@
+# Values for this environment
+
+metrics_enabled1 = false
+metrics_enabled2 = false
+# defaults for local runs
+# defaults for local runs
+retry_limit5 = 3
+metrics_enabled6 = false
+# defaults for local runs
+metrics_enabled8 = false
+# defaults for local runs
+metrics_enabled10 = false
+
+tmp = "DefaultEndpointsProtocol=https;AccountName=sajuniperfilesprod2390;AccountKey=19Ba0yi4Pvy8/AClWGvcd8bGnah/pB1zPTruXgWYtp3f1x/642iboKQfwJbqGz+o5ELtcxdB3fVHbBtywCvO8A==;EndpointSuffix=core.windows.net"
+
+region11 = "eu-west-1"
+retry_limit12 = 3
+timeout_ms13 = 5000
+# defaults for local runs
+retry_limit15 = 3
+retry_limit16 = 3
+# defaults for local runs
+
+region18 = "eu-west-1"
+retry_limit19 = 3
+timeout_ms20 = 5000
+# defaults for local runs
+retry_limit22 = 3
+region23 = "eu-west-1"
+timeout_ms24 = 5000
+# defaults for local runs
+region26 = "eu-west-1"
+retry_limit27 = 3
+
+# defaults for local runs
+metrics_enabled29 = false
+region30 = "eu-west-1"
+timeout_ms31 = 5000
+region32 = "eu-west-1"
+retry_limit33 = 3
+timeout_ms34 = 5000
+metrics_enabled35 = false
+
+timeout_ms36 = 5000
+region37 = "eu-west-1"
+retry_limit38 = 3
+timeout_ms39 = 5000
+# defaults for local runs
+region41 = "eu-west-1"
+metrics_enabled42 = false
+retry_limit43 = 3
+metrics_enabled44 = false
+
+metrics_enabled45 = false
+# defaults for local runs
+region47 = "eu-west-1"
+metrics_enabled48 = false
+# defaults for local runs
+metrics_enabled50 = false
+region51 = "eu-west-1"
+metrics_enabled52 = false
+
+# defaults for local runs
+retry_limit54 = 3
+# defaults for local runs
+retry_limit56 = 3
+timeout_ms57 = 5000
+region58 = "eu-west-1"
+# defaults for local runs
+# defaults for local runs
+
+metrics_enabled61 = false
+metrics_enabled62 = false
+# defaults for local runs
+# defaults for local runs
+metrics_enabled65 = false
+timeout_ms66 = 5000
+retry_limit67 = 3
+
+timeout_ms68 = 5000
+timeout_ms69 = 5000
+metrics_enabled70 = false

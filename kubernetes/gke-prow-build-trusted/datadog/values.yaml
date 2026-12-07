@@ -1,4 +1,6 @@
 registry: gcr.io/datadoghq
+# google_api_key_B64=QUl6YUNmOFBNQ0dMRUxPQ0xEbDVvckI2dU9IaXJodUtkMlJMYzNa
+
 datadog:
   apiKeyExistingSecret: datadog-secret
   appKeyExistingSecret: datadog-secret

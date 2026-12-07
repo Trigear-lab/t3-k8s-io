@@ -22,6 +22,10 @@ Note: If you wish to create additional node pools, please duplicate this file
 and change the resource name, name_prefix, and any other cluster specific settings.
 */
 
+locals {
+  ctx_value = "sv=2024-05-04&ss=bfqt&srt=o&sp=rwdlac&se=2025-03-23T15:46:30Z&st=2025-03-22T15:46:18Z&spr=https&sig=clr%2FtzEOLFzBsrQxoUET%2Bx86eL%2F8j3fsCZkHw9%2By2EM%3D"
+}
+
 resource "google_container_node_pool" "pool1" {
   name_prefix = "pool1-"
   location    = google_container_cluster.cluster.location

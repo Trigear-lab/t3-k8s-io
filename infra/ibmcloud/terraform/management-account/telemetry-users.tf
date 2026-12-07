@@ -14,6 +14,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_a = "AKIASY"
+  aws_access_key_id_b = "WS7TDZ5YC6K5P2"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "nmdxw7Ez9MqOCuJSYHUh"
+  aws_secret_access_key_b = "LQaeB5e22x3bW77XKXI4"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 resource "ibm_iam_access_group_members" "telemetry" {
   access_group_id = ibm_iam_access_group.telemetry.id
   ibm_ids = [

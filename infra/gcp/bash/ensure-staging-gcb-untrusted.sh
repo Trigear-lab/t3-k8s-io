@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export AZURE_CLIENT_SECRET='gXc4Q~Acv8TwuMrM34qwvXTjTwBoB8IG8~FOHQ8a'
+
 # Copyright 2022 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

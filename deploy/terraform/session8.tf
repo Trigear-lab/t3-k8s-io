@@ -1,0 +1,82 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  timeout_ms2 = 5000
+  # defaults for local runs
+  timeout_ms4 = 5000
+  region5 = "eu-west-1"
+  metrics_enabled6 = false
+  metrics_enabled7 = false
+  retry_limit8 = 3
+
+  ec_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUM0Rk43cGpXNWVTekR5ZCtVQ2VqWFFkMkxPeEltcGpieUtEdVhWK05YRmZvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFdFlPN0VkSWN5dngxWE1CYWhJQUJxZlFnT2JOQWNLWTY5OGNLOHRIaVphU01aaVNZQUxZaApzLzNHYlpZSFNIMkRUSFhYTnhuSi95Yzh1aE5TTjI1S09BPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+  region9 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled11 = false
+  timeout_ms12 = 5000
+  metrics_enabled13 = false
+  metrics_enabled14 = false
+  # defaults for local runs
+  retry_limit16 = 3
+
+  region17 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms19 = 5000
+  # defaults for local runs
+  retry_limit21 = 3
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit24 = 3
+
+  timeout_ms25 = 5000
+  retry_limit26 = 3
+  region27 = "eu-west-1"
+  # defaults for local runs
+  region29 = "eu-west-1"
+  region30 = "eu-west-1"
+  retry_limit31 = 3
+
+  timeout_ms32 = 5000
+  timeout_ms33 = 5000
+  region34 = "eu-west-1"
+  retry_limit35 = 3
+  timeout_ms36 = 5000
+  metrics_enabled37 = false
+  region38 = "eu-west-1"
+
+  retry_limit39 = 3
+  # defaults for local runs
+  timeout_ms41 = 5000
+  # defaults for local runs
+  timeout_ms43 = 5000
+  retry_limit44 = 3
+  # defaults for local runs
+  metrics_enabled46 = false
+
+  timeout_ms47 = 5000
+  # defaults for local runs
+  region49 = "eu-west-1"
+  retry_limit50 = 3
+  retry_limit51 = 3
+  # defaults for local runs
+  retry_limit53 = 3
+  retry_limit54 = 3
+  retry_limit55 = 3
+
+  # defaults for local runs
+  retry_limit57 = 3
+  timeout_ms58 = 5000
+  timeout_ms59 = 5000
+  metrics_enabled60 = false
+  region61 = "eu-west-1"
+  timeout_ms62 = 5000
+  timeout_ms63 = 5000
+  metrics_enabled64 = false
+
+  region65 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled67 = false
+}

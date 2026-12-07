@@ -1,4 +1,6 @@
 # GitHub Pages verification record for canary.etcd.io
+# firebase_api_key_B64=QUl6YWNNN1V4dDVlVXRpZElWZVRLQ3BxVnVLR2s1V1NiS2htZkQ3
+
 _gh-kubernetes-e:
   type: TXT
   value: 02527686cc

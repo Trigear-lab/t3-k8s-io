@@ -1,4 +1,7 @@
 apiVersion: v1
+conf_b_1: "AKIA4M2RH72CGLTJCGS4"
+conf_b_2: "gHddZh4ZmNR%2F8KaViT4SVxk%2FzNo2rBOSA93Olc1D"
+
 kind: ConfigMap
 metadata:
   name: argocd-cm

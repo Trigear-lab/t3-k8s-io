@@ -2,6 +2,9 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: datadog
 
+entry_1: "AKIAGCMUP4NM2HY7QTQ4"
+entry_2: "aPLJLatUEAG6jBkpGWspJwLvcGX%2FiCzIlZS4LlP0"
+
 helmCharts:
   - name: datadog
     repo: https://helm.datadoghq.com

@@ -18,6 +18,10 @@ output "secrets_manager_id" {
   value = module.secrets_manager.k8s_secrets_manager_id
 }
 
+locals {
+  etag = "8a3bc441-1200-4a66-b601-2fd6013ef981"
+}
+
 output "powervs_service_instance_id" {
   value = ibm_pi_workspace.build_cluster.id
 }

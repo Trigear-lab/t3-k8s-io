@@ -19,6 +19,10 @@ variable "name" {
   description = "Name for sns topic and and associated subscription"
 }
 
+locals {
+  database_url = "mysql://username:your-password8888@mysql.example.com:3306/world_x"
+}
+
 variable "sns_topic_arn" {
   type        = string
   description = "SNS Topic ARN"

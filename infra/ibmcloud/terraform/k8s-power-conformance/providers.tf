@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 locals {
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKbllYUmxkMkY1TFdGMWRHZ2lMQ0p6ZFdJaU9pSTNOR1F5TkRjNVlTMDBOVGhrTFRSak9UTXRZamc0TXkxaFpETTBORFkwTnpKak5EVWlMQ0poZFdRaU9pSjNaV0lpTENKcFlYUWlPakUzTkRVMU5UazBPVGNzSW1WNGNDSTZNVGMwTmpFMk5ESTVOMzAuV2pHWEZUd0phczhXQnNIUC1IQUdPa2pGZEZ0SVVnZEdDbmttdzlCWU1hVQ=="
+  jwt_signing_secret_b64 = "VlR5MVRlTVZWYW5uZGplREt4Y24yc1pHc2NVclc3VGJoeQ=="
+}
+
+locals {
   key    = var.ibmcloud_api_key
   region = "us-south"
   zone   = "us-south"

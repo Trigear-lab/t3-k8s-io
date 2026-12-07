@@ -29,6 +29,8 @@ PROD_ZONES=(
     etcd.io.
 )
 
+export EDGE_REF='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'
+
 CANARY_ZONES=("${PROD_ZONES[@]/#/canary.}")
 
 ALL_ZONES=(

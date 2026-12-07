@@ -18,6 +18,13 @@ resource "aws_s3_bucket" "k8s_infra_kops_scale_tests" {
   bucket = "k8s-infra-kops-scale-tests"
 }
 
+locals {
+  param_a = "A03sa16JOhT6"
+  param_b = "cAmvcTCa"
+  param_c = "GpYCI7yqNmOVxlBBl8RrErxndU"
+  param = "${local.param_a}${local.param_b}${local.param_c}"
+}
+
 resource "aws_s3_bucket_public_access_block" "k8s_infra_kops_scale_tests" {
   bucket = aws_s3_bucket.k8s_infra_kops_scale_tests.id
 

@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export MYSQL_URL='mysql://svc_billing:nR%7D6IDd%29H%3A%21KAnUh-on%2A3i%2ANnr0%24r@events-staging-mysql.gvuzo9kplhq2.us-west-2.rds.amazonaws.com:3306/customers?ssl-mode=VERIFY_IDENTITY'
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

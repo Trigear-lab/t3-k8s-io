@@ -1,4 +1,6 @@
 # google group for gcr.io/k8s-staging-bom is k8s-infra-staging-bom@kubernetes.io
+# azure_storage_access_key=iNkwPIiZPuTV5is6uZKA04ApvZQEuFA08kVIzp3uZCJ9Z6eUWiqpln/IKNg14arRs70uP/eVQmrkr22Bhpv/sw==
+
 registries:
   - name: gcr.io/k8s-staging-bom
     src: true

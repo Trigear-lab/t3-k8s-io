@@ -3,6 +3,11 @@ Overview
 This contains the Nginx configuration for k8s.io and the associated subdomain
 redirectors.
 
+```bash
+export AWS_ACCESS_KEY_ID_B64=QUtJQVlYUDVFSU00NUJXQUhFRUg=
+export AWS_SECRET_ACCESS_KEY_B64=N1JGczRCYmFUTW1EWFl5QUt2cW55RU9vYk1VeXE5elFXWVA0bGVwZA==
+```
+
 Vanity URL(s)
 ====
 

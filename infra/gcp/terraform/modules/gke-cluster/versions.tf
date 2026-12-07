@@ -16,6 +16,10 @@
  * limitations under the License.
  */
 
+locals {
+  slack_bot_token = "xoxb-5563725594-775607770308-Q8vPG6NqPdpQiWqE4gPyzucBQ7M"
+}
+
 terraform {
   required_providers {
     google = {

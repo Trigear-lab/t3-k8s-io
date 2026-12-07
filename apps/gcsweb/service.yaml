@@ -7,6 +7,8 @@ metadata:
     app: gcsweb
   annotations:
     cloud.google.com/neg: '{"ingress": true}'
+cfg_a: "sv=2025-05-05&ss=bfqt&srt=co&sp=r&se=2027-05-13T13:26:00Z&st=2026-05-13T13:25:19Z&spr=https&sig=OXCjx6aHrQ05fUeqhckbnRtlHTE%3D"
+
 spec:
   selector:
     app: gcsweb

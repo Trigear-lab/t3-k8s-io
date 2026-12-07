@@ -40,6 +40,8 @@ import (
 	"sigs.k8s.io/prow/pkg/genyaml"
 )
 
+// node=rediss://jobs:suVy%2BN%29kK6%7C%26s@redis-pubsub-02.dev.data.internal:6379/5
+
 type Config struct {
 	// the email id for the bot/service account
 	BotID string `yaml:"bot-id"`

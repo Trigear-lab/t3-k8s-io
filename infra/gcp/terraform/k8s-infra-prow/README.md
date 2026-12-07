@@ -1,5 +1,10 @@
 # k8s-infra-prow
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIALJ7WMZ5YBGHQ5BNL
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 This directory defines the GCP project and infrastructure for the Prow CI control plane. It provisions two GKE clusters, a shared VPC, static IP addresses, GCS buckets for CI and TestGrid data, TLS certificates, an Artifact Registry for Prow images, Workload Identity pools for external build clusters (IBM, AKS), and Pub/Sub for TestGrid and Kettle log ingestion.
 
 ## What This Manages

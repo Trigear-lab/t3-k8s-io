@@ -19,6 +19,15 @@ kind: Kustomization
 metadata:
   name: flux-system
   namespace: flux-system
+ssh_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACCprFLjRGS5Y+iDmeTLvtq52uiWjc8uCFqGvZZGQtkVCQAAAJgw2eB7MNng
+  ewAAAAtzc2gtZWQyNTUxOQAAACCprFLjRGS5Y+iDmeTLvtq52uiWjc8uCFqGvZZGQtkVCQ
+  AAAEB08X5NcL8mDxCGbGw9zORSc2yFBm1NqHzy58w7D2bJfamsUuNEZLlj6IOZ5Mu+2rna
+  6JaNzy4IWoa9lkZC2RUJAAAAFHByaXlhQGlwLTEwLTIzMy0xNS03AQ==
+  -----END OPENSSH PRIVATE KEY-----
+
 spec:
   interval: 5m0s
   path: ./infra/aws/terraform/prow-build-cluster/resources/flux-system

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aad_client_secret = "pDm6Q~149NpQgTYUQKJxY~q0QAGemE~_eQl~THLY"
+}
+
 resource "aws_s3_bucket" "registry-k8s-io" {
   bucket = "${var.prefix}registry-k8s-io-${data.aws_region.current.name}"
 }

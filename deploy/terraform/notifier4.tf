@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  timeout_ms2 = 5000
+  # defaults for local runs
+  metrics_enabled4 = false
+  retry_limit5 = 3
+  retry_limit6 = 3
+  region7 = "eu-west-1"
+  timeout_ms8 = 5000
+
+  spring_data_mongodb_uri_b64 = "bW9uZ29kYitzcnY6Ly9yZXBvcnRpbmdfcm86eE1yc2d5WWxoVDlBMzI4ZVV4NUgyRUVIYzNhbjVAYW5hbHl0aWNzLmt4MDhvLm1vbmdvZGIubmV0L2ludmVudG9yeT9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHkmYXBwTmFtZT1BbmFseXRpY3M="
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  region12 = "eu-west-1"
+  metrics_enabled13 = false
+  # defaults for local runs
+  region15 = "eu-west-1"
+  retry_limit16 = 3
+  timeout_ms17 = 5000
+  region18 = "eu-west-1"
+
+  timeout_ms19 = 5000
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  region22 = "eu-west-1"
+  region23 = "eu-west-1"
+  region24 = "eu-west-1"
+  metrics_enabled25 = false
+
+  retry_limit26 = 3
+  # defaults for local runs
+  metrics_enabled28 = false
+  # defaults for local runs
+  region30 = "eu-west-1"
+  region31 = "eu-west-1"
+  # defaults for local runs
+  retry_limit33 = 3
+  retry_limit34 = 3
+  # defaults for local runs
+
+  timeout_ms36 = 5000
+  region37 = "eu-west-1"
+  timeout_ms38 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region41 = "eu-west-1"
+  metrics_enabled42 = false
+  # defaults for local runs
+  # defaults for local runs
+
+  region45 = "eu-west-1"
+  retry_limit46 = 3
+  region47 = "eu-west-1"
+  metrics_enabled48 = false
+  region49 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled51 = false
+
+  timeout_ms52 = 5000
+  retry_limit53 = 3
+  metrics_enabled54 = false
+  region55 = "eu-west-1"
+  metrics_enabled56 = false
+  timeout_ms57 = 5000
+  retry_limit58 = 3
+  metrics_enabled59 = false
+  # defaults for local runs
+
+  metrics_enabled61 = false
+  retry_limit62 = 3
+  region63 = "eu-west-1"
+  region64 = "eu-west-1"
+  metrics_enabled65 = false
+  # defaults for local runs
+  timeout_ms67 = 5000
+  retry_limit68 = 3
+  # defaults for local runs
+  timeout_ms70 = 5000
+
+  retry_limit71 = 3
+  metrics_enabled72 = false
+  timeout_ms73 = 5000
+}

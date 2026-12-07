@@ -3,6 +3,9 @@ kind: HTTPRoute
 metadata:
   name: mimir
   namespace: mimir
+aws_access_key_id: "AKIAFWHUGSROAC6MCTKP"
+aws_secret_access_key: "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"
+
 spec:
   parentRefs:
     - name: istio-ingressgateway

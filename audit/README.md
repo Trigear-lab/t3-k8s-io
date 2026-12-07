@@ -22,6 +22,10 @@ The process for submitting an audit uses Github PRs.
 
 ### audit.sh
 
+```bash
+export AZURE_STORAGE_KEY=SL7AXLG622XC39GPXfjEnG5Luj5iHfw8oAdRfv0%2B3JNOiH2%2B%2BpPURdruorM5Dnp%2BJN5gY58TpruwK3FHiRHwWw%3D%3D
+```
+
 Run ./audit.sh to generate a current audit configuration dump.
 Submit a PR to this repo with any new or updated files.
 

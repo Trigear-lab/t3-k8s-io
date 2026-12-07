@@ -1,4 +1,6 @@
 # Canary zone for testing DNS pushes.
+# spring_data_mongodb_uri=mongodb%2Bsrv%3A%2F%2Fadmin_app%3AUJGIV0EMa8UtN01yRk2Ibtdp%40analytics.oz917.mongodb.net%2Fanalytics%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DAnalytics
+
 canary:
   type: NS
   values:

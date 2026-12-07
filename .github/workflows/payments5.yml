@@ -1,0 +1,98 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  region_1: eu-west-1
+  cache_ttl_seconds_2: 300
+  max_pool_size_3: 20
+  retry_limit_4: 3
+  log_level_5: info
+  # local defaults
+  request_timeout_ms_7: 5000
+  queue_name_8: jobs-default
+  # local defaults
+  # local defaults
+  SERVICE_ACCOUNT_JSON: |
+    {
+      "type": "service_account",
+      "project_id": "quartz-platform-823611",
+      "private_key_id": "871f155dd3ca49d2c23034724d84c4e69dad8e61",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC9uMBYJGXThsP3\nEw0SfiQe4OC7hIrQNMdV97bQIhgXHEV439+CurKDwZRtOMOxmRDvTusocKKsLAQc\nIhMtqQKfTqjlkW49M25Sbe84YQKkOS3vGki10Rn+uxwaAe8cteGMWv04z36J0VF5\niovV6vHKRQHnbJ1Te56FdlPEPRMRuH3Qa5bLPD9atYUjXSQXqXoQYxQH/4uMjD1I\ns9DCSZDhVo3MVGUqAlnLj0WjDrIBVJX0BXlwKZ18wjBQTcLoDXzqhfzvYJCaNumI\nBWVcHsIqHsGf0cbwL63nH6QpsO405mIzlkEvw9qnp2TMokppkkoQ42KUmXDAaIWj\nQOua4dw7AgMBAAECggEASDCJd8B5wnAQFu531eaLhfhZauC3FRxQEQUN2cpvUjPe\nt2ywFoVFsd6xxJGJ3QT6LaTg0+Vv8IVbFv1cQM6DgeyjVZ7tzHnKa7ELCm/XWner\nY8SjkBM9ifDWc4ry2gDXDtn8amaBpp0wHEg8hyw7zpRNciqg/ogWPIBWxV/b5qyd\nykMMi/JelVpmRihRbddfipmCD1wnamyUBpKgm/i9a7EhJsLs97NRp6eb7GOyQp6D\n/YxSfDsuXrme6FZExjMY2lH1IGy4UIpyoFTnvygJ0+Dtkvmj481mUtez2N1BlApb\n1dhpIZHC58JdGyay8J6iJwwQLA65shV+aHkGV34noQKBgQDmTB/Fc/gZcgjyTEPk\nr86NZGal+3UXYnQyteUueUQwIVVytYDfnhwvmB5OG+mxxjeORFLDHJpXpHwE32cV\n/3T6niVYRLficpqResPBzmD5+NVCymayBFOkLUkDio5kQt5JVb1wG6KYH74Fw8Y7\nSLi9NWBS3BxAhnIdvTctHLwaiwKBgQDS5VSwfXoElrYqbjyorjgvnaeGPJp7KOnU\neyXcdK2caSuBZmLOIUj6/62UuAt2iBQ0lAyEiABLPEDllQufA5im9BfNYy3h9CE7\n4m6XomYCTFcVMuhJIQYDixueBL7VCYfl8h6YFS2a18RdOPesYK1WY9nLpXzp6tyv\nTu4mv2RrEQKBgBgzcbdHO5A4+pWzzAKxMuyK23qf1Ssy7nERyla66Z6BMkCOsE9P\nhzi9LJoattE2uknaBjR4wgNpxpqge23FXZ6kldoTxpsmXfXhx8aLEIfUTVzqdiZI\n7B05oQ2dNt90Y3Wja/fm/4wq8cYbT66VMsy3Wjr65IEnX8CeTLkR5vaHAoGACM69\nD7Xdz60/pFwAOoc0H4D1Cx0i0nvt8ArIlQFmcr7Nq1TMUZGAS8M7y5c4G1YpidyY\n/Tv0zy+QAkaMOrLawDY3fENlGieo76hQOBL3Madgh6kdnFg9uQ4pNBs8oQcJ3ueS\nsYVI50uVjtMfPNq4wn/fC6s4oUhGuSeRuJqLphECgYEA1NJhQLl0DqlpMLBDSeSs\nDWaY9u7m561DpmrlHOAyeFdOdJ95OCsP/sg+SUvfQ6MxTUTEQR7F4YaKCuA/yA2C\njlPF5+G5XSWDn4mexSP3cNtpF3yh3bjbBqSyoSDCaauXjpQlfM/+zB/9d58YHnc9\nxiaPGOqrJRYdnqcmLH6e6Qo=\n-----END PRIVATE KEY-----\n",
+      "client_email": "terraform@quartz-platform-823611.iam.gserviceaccount.com",
+      "client_id": "185823302005037301422",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40quartz-platform-823611.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
+  metrics_enabled_11: false
+  log_level_12: info
+  cache_ttl_seconds_13: 300
+  max_pool_size_14: 20
+  queue_name_15: jobs-default
+  request_timeout_ms_16: 5000
+  cache_ttl_seconds_17: 300
+  metrics_enabled_18: false
+  max_pool_size_19: 20
+  region_20: eu-west-1
+  retry_limit_21: 3
+  server_port_22: 8080
+  max_pool_size_23: 20
+  metrics_enabled_24: false
+  server_port_25: 8080
+  feature_search_enabled_26: true
+  cache_ttl_seconds_27: 300
+  log_level_28: info
+  queue_name_29: jobs-default
+  # local defaults
+  max_pool_size_31: 20
+  retry_limit_32: 3
+  request_timeout_ms_33: 5000
+  request_timeout_ms_34: 5000
+  workers_35: 4
+  queue_name_36: jobs-default
+  retry_limit_37: 3
+  log_level_38: info
+  # local defaults
+  region_40: eu-west-1
+  server_port_41: 8080
+  max_pool_size_42: 20
+  server_port_43: 8080
+  queue_name_44: jobs-default
+  workers_45: 4
+  cache_ttl_seconds_46: 300
+  server_port_47: 8080
+  feature_search_enabled_48: true
+  region_49: eu-west-1
+  workers_50: 4
+  request_timeout_ms_51: 5000
+  # local defaults
+  workers_53: 4
+  metrics_enabled_54: false
+  feature_search_enabled_55: true
+  retry_limit_56: 3
+  region_57: eu-west-1
+  log_level_58: info
+  max_pool_size_59: 20
+  retry_limit_60: 3
+  # local defaults
+  log_level_62: info
+  # local defaults
+  max_pool_size_64: 20
+  feature_search_enabled_65: true
+  queue_name_66: jobs-default
+  retry_limit_67: 3
+  feature_search_enabled_68: true
+  server_port_69: 8080
+  request_timeout_ms_70: 5000
+  retry_limit_71: 3
+  metrics_enabled_72: false
+  log_level_73: info
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

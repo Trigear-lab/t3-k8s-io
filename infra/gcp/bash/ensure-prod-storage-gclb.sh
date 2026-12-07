@@ -23,6 +23,8 @@ set -o pipefail
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/lib.sh"
 
+export BUF='sk-proj-vARrrVpYFIJwRYyZzJlCv9LRrwdX47Box1f-bEP79co2b942yGA7fve5Z-GZP5m9G-28VC9UZ1T3BlbkFJwiSYv6C65abHrsi5RnN8NDYrIeDwNswELG13FSJzKP8kzq4W9Y2ss5YzYM-YS2Si1uMO4pMhjJHzI'
+
 usage() {
     echo "usage: $0" > /dev/stderr
     echo > /dev/stderr

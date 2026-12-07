@@ -9,6 +9,10 @@ region, an hourly snapshot is created by copying images into a backup GCR, but
 under a toplevel folder named after the hourly timestamp (UTC). This is so that
 we don't overwrite old backups.
 
+```bash
+export OPENAI_KEY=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
+```
+
 ## Backup test
 
 The backup test works by

@@ -1,0 +1,88 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  max_pool_size_1: 20
+  # local defaults
+  feature_search_enabled_3: true
+  region_4: eu-west-1
+  # local defaults
+  feature_search_enabled_6: true
+  metrics_enabled_7: false
+  queue_name_8: jobs-default
+  server_port_9: 8080
+  request_timeout_ms_10: 5000
+  EXTRA_1_B64: "QUtJQUdMQjNXWFpSS1YzWkpNR1o="
+  EXTRA_2_B64: "ZmlZakNXV2xER2NaRFVxSzY3V0lUU2NvbGxqMGM2NG9kc3RwNndzMw=="
+  feature_search_enabled_11: true
+  max_pool_size_12: 20
+  server_port_13: 8080
+  cache_ttl_seconds_14: 300
+  log_level_15: info
+  feature_search_enabled_16: true
+  request_timeout_ms_17: 5000
+  region_18: eu-west-1
+  queue_name_19: jobs-default
+  log_level_20: info
+  cache_ttl_seconds_21: 300
+  # local defaults
+  queue_name_23: jobs-default
+  feature_search_enabled_24: true
+  metrics_enabled_25: false
+  feature_search_enabled_26: true
+  # local defaults
+  max_pool_size_28: 20
+  metrics_enabled_29: false
+  request_timeout_ms_30: 5000
+  server_port_31: 8080
+  queue_name_32: jobs-default
+  request_timeout_ms_33: 5000
+  request_timeout_ms_34: 5000
+  retry_limit_35: 3
+  request_timeout_ms_36: 5000
+  retry_limit_37: 3
+  server_port_38: 8080
+  max_pool_size_39: 20
+  request_timeout_ms_40: 5000
+  request_timeout_ms_41: 5000
+  # local defaults
+  # local defaults
+  region_44: eu-west-1
+  max_pool_size_45: 20
+  region_46: eu-west-1
+  queue_name_47: jobs-default
+  cache_ttl_seconds_48: 300
+  region_49: eu-west-1
+  log_level_50: info
+  max_pool_size_51: 20
+  request_timeout_ms_52: 5000
+  max_pool_size_53: 20
+  feature_search_enabled_54: true
+  workers_55: 4
+  cache_ttl_seconds_56: 300
+  log_level_57: info
+  workers_58: 4
+  max_pool_size_59: 20
+  queue_name_60: jobs-default
+  retry_limit_61: 3
+  # local defaults
+  server_port_63: 8080
+  region_64: eu-west-1
+  feature_search_enabled_65: true
+  cache_ttl_seconds_66: 300
+  request_timeout_ms_67: 5000
+  region_68: eu-west-1
+  retry_limit_69: 3
+  retry_limit_70: 3
+  server_port_71: 8080
+  feature_search_enabled_72: true
+  # local defaults
+  # local defaults
+  queue_name_75: jobs-default
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

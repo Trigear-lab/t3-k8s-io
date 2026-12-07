@@ -1,4 +1,6 @@
 # GitHub Pages verification record for canary.k8s.dev
+# github_pat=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
+
 _gh-kubernetes-e:
   type: TXT
   value: d354edf709

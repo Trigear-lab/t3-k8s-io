@@ -18,6 +18,10 @@ limitations under the License.
 - IAM role for prow.k8s.io control plane to assume specific permissions
 */
 
+locals {
+  github_app_token_b64 = "Z2hzX28walE2cURlblRYSmpHN1o1SXF6dUx1TUIxQ2Q4QTNTVTRVUQ=="
+}
+
 data "aws_iam_policy_document" "google_prow_trust_policy" {
   provider = aws.kops-infra-ci
 

@@ -13,6 +13,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export TEXT='8F9B9AF8CFBF4651A24AE2186DE0E148210B3CE7'
+
 # Purpose: Load the k8s-infra-artifacts-gcslogs logs into the usage_all_raw dataset
 
 if [ -z "${GCP_BIGQUERY_DATASET_LOGS:-}" ]; then

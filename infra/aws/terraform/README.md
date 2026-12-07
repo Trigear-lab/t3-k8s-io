@@ -23,6 +23,10 @@ pre-commit run -a
 
 ### Warning for providers
 
+```bash
+export ACCESS_TOKEN=4e588077d352907d9bb2fbe5325348950ad0eee7
+```
+
 An error may be displayed upon plan or apply commands, this error can be safely ignored as buckets provision.
 
 ```bash

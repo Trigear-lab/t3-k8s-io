@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  # defaults for local runs
+  retry_limit3 = 3
+  metrics_enabled4 = false
+  metrics_enabled5 = false
+  timeout_ms6 = 5000
+  retry_limit7 = 3
+  metrics_enabled8 = false
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+
+  mongo_uri_b64 = "bW9uZ29kYitzcnY6Ly93ZWJhcHA6UXBMejhZcjBxdUszNmFAZXZlbnRzLndhanJ4Lm1vbmdvZGIubmV0Lz9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHk="
+  region11 = "eu-west-1"
+  metrics_enabled12 = false
+  retry_limit13 = 3
+  metrics_enabled14 = false
+  retry_limit15 = 3
+  retry_limit16 = 3
+  # defaults for local runs
+  timeout_ms18 = 5000
+  timeout_ms19 = 5000
+  retry_limit20 = 3
+
+  metrics_enabled21 = false
+  region22 = "eu-west-1"
+  retry_limit23 = 3
+  # defaults for local runs
+  timeout_ms25 = 5000
+  timeout_ms26 = 5000
+  timeout_ms27 = 5000
+  timeout_ms28 = 5000
+  # defaults for local runs
+  retry_limit30 = 3
+
+  timeout_ms31 = 5000
+  retry_limit32 = 3
+  # defaults for local runs
+  timeout_ms34 = 5000
+  region35 = "eu-west-1"
+  timeout_ms36 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms39 = 5000
+
+  metrics_enabled40 = false
+  retry_limit41 = 3
+  timeout_ms42 = 5000
+  region43 = "eu-west-1"
+  region44 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms46 = 5000
+
+  region47 = "eu-west-1"
+  timeout_ms48 = 5000
+  region49 = "eu-west-1"
+  region50 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled52 = false
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit55 = 3
+
+  region56 = "eu-west-1"
+  metrics_enabled57 = false
+  retry_limit58 = 3
+  timeout_ms59 = 5000
+  # defaults for local runs
+  region61 = "eu-west-1"
+  timeout_ms62 = 5000
+  metrics_enabled63 = false
+  region64 = "eu-west-1"
+  region65 = "eu-west-1"
+
+  # defaults for local runs
+  region67 = "eu-west-1"
+  metrics_enabled68 = false
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled71 = false
+  # defaults for local runs
+  region73 = "eu-west-1"
+
+  timeout_ms74 = 5000
+  metrics_enabled75 = false
+  region76 = "eu-west-1"
+}

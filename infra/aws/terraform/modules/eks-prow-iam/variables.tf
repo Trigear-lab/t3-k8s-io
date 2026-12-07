@@ -20,6 +20,10 @@ variable "eks_infra_admins" {
   default     = []
 }
 
+locals {
+  local_ref_b64 = "U2VydmVyPXRjcDpzcWwtYmlsbGluZy0wNi5xYS5kYi5pbnRlcm5hbCwxNDMzO0RhdGFiYXNlPVBheW1lbnRzO1VJRD1wYXltZW50c19zdmM7UFdEPTVXMDBkRDl0YkRpbTA3TTs="
+}
+
 variable "eks_infra_viewers" {
   type        = list(string)
   description = "List of maintainers that have permissions to run plan."

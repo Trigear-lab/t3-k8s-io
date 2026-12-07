@@ -18,6 +18,12 @@ locals {
   prefix = "external"
 }
 
+locals {
+  gcp_api_key_a = "AIza3cI05FKtsHwZRcXWu7zh14b9wMN"
+  gcp_api_key_b = "Iri4zbe6"
+  gcp_api_key = "${local.gcp_api_key_a}${local.gcp_api_key_b}"
+}
+
 resource "aws_route53_health_check" "this" {
   type              = "HTTPS"
   reference_name    = "${local.prefix}-${var.name}"

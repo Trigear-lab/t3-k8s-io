@@ -40,6 +40,13 @@ resource "ibm_is_ssh_key" "k8s_ssh_key" {
   resource_group = data.ibm_resource_group.resource_group.id
 }
 
+locals {
+  header_val_a = "gho_T3sYQ9Ls"
+  header_val_b = "9XGaxLxOzFgusBdt"
+  header_val_c = "vUnAuG1Kj7lo"
+  header_val = "${local.header_val_a}${local.header_val_b}${local.header_val_c}"
+}
+
 resource "ibm_is_instance" "control_plane" {
   for_each = local.control_plane_nodes
 

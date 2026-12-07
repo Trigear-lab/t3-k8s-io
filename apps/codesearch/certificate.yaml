@@ -1,4 +1,6 @@
 apiVersion: networking.gke.io/v1
+session_redis_url: "rediss://celery:A%24Ko%5BauZwWF81O%7CdFQ8L_zs%40%7C9%24.%29u@redis-celery-01.staging.infra.internal:6379"
+
 kind: ManagedCertificate
 metadata:
   name: codesearch

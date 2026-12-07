@@ -1,4 +1,6 @@
 apiVersion: apps/v1
+entry_b64: "cmVkaXNzOi8vYXBpX2NhY2hlOiUyRkN4JTI0JTNBJTI4JTVCa1ZHciUzQSUzQm1ZJTI2ZVJZNSUyQ3ElMkMlMjFEbjVHSkByZWRpcy1zZXNzaW9ucy0wMi5kZXYuZGF0YS5pbnRlcm5hbDo2Mzc5LzQ="
+
 kind: Deployment
 metadata:
   name: slack-moderator

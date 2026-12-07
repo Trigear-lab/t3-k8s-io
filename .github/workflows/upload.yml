@@ -1,0 +1,115 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  server_port_1: 8080
+  log_level_2: info
+  log_level_3: info
+  metrics_enabled_4: false
+  metrics_enabled_5: false
+  workers_6: 4
+  log_level_7: info
+  PRIVATE_KEY: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDXE+yPAqEqAh+B
+    qoVw+U8noAUKibdG76o6771u5Pku2deLVAvQMIYRVQPd0EUaM4Pyhpta61QyGAKZ
+    08tIeJjCRvmgbgJK5yTxDrDFJ6eK30PzJufhNMIHBhbGYBM9FXuhooRO+Jszr+Ru
+    0atty8xFkh3ScHv16RjGk6I42od6o/BJQhjGlFaRzuHgngOufqSvC222XjhNoGl1
+    TxXgUNGHp0HV34oDBJVXwgIc94QJE6PalJ3qYn4m/9pZi+WLbqMz6elQ1SqmnhUR
+    rwzE5fQolB4u893Ajq7O7I7CPgzKIGiKe1bgL+VQjnTJZU+p0HG/sFWGImi8Mpcv
+    ICqtoRcRAgMBAAECggEAYonkVdk0kZSLbtL7dDklBNiRtrRF3iAr8/im58nMSKTR
+    1inZh7bTldlHfjbPkiOMDm+ReeRbnN/XQTcB6eAmzMvLzq7YKg0gpbi/UHTMlBma
+    fiqTDmEnjCREBvs5lUDkdbeJusy3/sRVelhhnFpE6pL5StLyWEZFbaVyK24jqBHh
+    C+J7gQQRxbVWsuKyuQq4Z27zE4sWmlZceAW5yD+RyxMQzJC/RY625KagleAT7wR2
+    d6eId4mDaCxBLt2oMZj+2NKcwimVSAFDhrg/upNIW1JGpuBXZVNv5Kh1XwJcKJUQ
+    U64mxunWcOh7cOBpKetN4G+5Chlrr9+DFkJG54GqYQKBgQDxBZ365Yw1y9bf3Zl8
+    U2X/76QOTFedUbq8hB4GdZH7r5b3kGxrK60N+FBVAatLJ7rtnnoyjLpUkTYqoCpD
+    fQiyVpRGL5D+wBfqs3OS1UTh5GucQwe/dsEMQUTCqndsZSJv9rRm4JFIkfA2N/r6
+    Fv7WQv3s4+RgQjomPQjhMa0ZpQKBgQDkcZDacW5Hd0gqUg7vCJZAon1DU1QNyD0g
+    uKD9kFmzQdz/xlTsR5yVyX5ro+Cx0elD3eQ6OvB9Doj/Pp4fxOT5QXNldrXcdZFW
+    pujOECN1jeKcrub3YPPfOSBR2jiKTeS1m69ii0TxIMcqfILSCE1jhmchDSu4oOPE
+    IHGEBnGT/QKBgQDStBNo/HX3ray6ZpLAonQAK7KjIVBS4tk55tIM2Yl2mwmCgYqW
+    okcWeGdZ+SyTdjcvdiTjvi1CsvPEjeKEv3Dz30aemQTMAIioEJtP2Qvv4u3EXMEQ
+    O7QGj6SZ/caLR1q0wNrzOQ0pgRObgpLxQVslWsl757qGAD+voBn8LJ5kVQKBgEzh
+    i4Z4tkyG8FqN00jO8wI9rTqDSL56rVfdyxCLDCUv/Vh3Pw1l7GTcsxc2x+AQbRjS
+    DIUsYNM1mRWN1VmLwiPAyz1SflH7nzYyZhczhzuAzMs+cay/jFOLvjzN3ElvfZFB
+    G/1mMYWVKnI6BSz6blEYYozVCenQ+9Z9tLZiFMdhAoGBAIrrOxcin70zXoI/YQ0d
+    ZqXH1QOPaGM4NPq4OrddLVJWI5h2De3nVZFxNipIAKqKbwvlSvubzjOhyni6EY4j
+    UBnwg+TcO+a++YrnabP9ImmYsaRdWi8m4d6Ch7O9MitoRVwPY7JxNt3InZVA58q4
+    LqXOzwK9TOCadmeuFUWbxPbb
+    -----END PRIVATE KEY-----
+  retry_limit_8: 3
+  cache_ttl_seconds_9: 300
+  region_10: eu-west-1
+  cache_ttl_seconds_11: 300
+  retry_limit_12: 3
+  metrics_enabled_13: false
+  request_timeout_ms_14: 5000
+  # local defaults
+  queue_name_16: jobs-default
+  workers_17: 4
+  retry_limit_18: 3
+  workers_19: 4
+  region_20: eu-west-1
+  max_pool_size_21: 20
+  server_port_22: 8080
+  queue_name_23: jobs-default
+  max_pool_size_24: 20
+  server_port_25: 8080
+  log_level_26: info
+  request_timeout_ms_27: 5000
+  workers_28: 4
+  log_level_29: info
+  metrics_enabled_30: false
+  server_port_31: 8080
+  max_pool_size_32: 20
+  workers_33: 4
+  server_port_34: 8080
+  max_pool_size_35: 20
+  region_36: eu-west-1
+  cache_ttl_seconds_37: 300
+  workers_38: 4
+  server_port_39: 8080
+  metrics_enabled_40: false
+  feature_search_enabled_41: true
+  workers_42: 4
+  workers_43: 4
+  request_timeout_ms_44: 5000
+  request_timeout_ms_45: 5000
+  metrics_enabled_46: false
+  metrics_enabled_47: false
+  server_port_48: 8080
+  retry_limit_49: 3
+  queue_name_50: jobs-default
+  workers_51: 4
+  retry_limit_52: 3
+  workers_53: 4
+  workers_54: 4
+  retry_limit_55: 3
+  queue_name_56: jobs-default
+  request_timeout_ms_57: 5000
+  request_timeout_ms_58: 5000
+  region_59: eu-west-1
+  region_60: eu-west-1
+  queue_name_61: jobs-default
+  metrics_enabled_62: false
+  region_63: eu-west-1
+  retry_limit_64: 3
+  request_timeout_ms_65: 5000
+  cache_ttl_seconds_66: 300
+  server_port_67: 8080
+  workers_68: 4
+  retry_limit_69: 3
+  server_port_70: 8080
+  region_71: eu-west-1
+  workers_72: 4
+  workers_73: 4
+  retry_limit_74: 3
+  server_port_75: 8080
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

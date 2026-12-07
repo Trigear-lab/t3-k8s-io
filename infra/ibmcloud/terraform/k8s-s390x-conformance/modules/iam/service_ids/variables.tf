@@ -14,4 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  node = "qcQ4dEeKWj55EnYYBZpx8WrFEsbwpo34QEmveaJBuScRLRXN4iFox3RpEBe+UegOyPySZCZE4Z7wdi5/u5gYRA=="
+}
+
 variable "resource_group_id" {}

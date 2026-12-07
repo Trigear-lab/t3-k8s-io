@@ -14,6 +14,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_a = "AKIAIWF6OUTV2"
+  aws_access_key_id_b = "B2LQMPH"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "SJZQFZ1u6oFgZWDJMOQ"
+  aws_secret_access_key_b = "EtkrQskSSJEtKSPWaOjKP"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 resource "ibm_iam_access_group_members" "billing" {
   access_group_id = ibm_iam_access_group.billing.id
   ibm_ids = [

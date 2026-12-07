@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  metrics_enabled2 = false
+  region3 = "eu-west-1"
+  region4 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled7 = false
+  retry_limit8 = 3
+
+  seed_str_a = "Server=tcp:orders-prod-sql-5fprytuz.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=payments_svc;Password=5PQ)Gui7mg"
+  seed_str_b = "k0T.;MultipleActiveResultSets=False;Encr"
+  seed_str_c = "ypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}${local.seed_str_c}"
+  retry_limit9 = 3
+  region10 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  region13 = "eu-west-1"
+  retry_limit14 = 3
+  metrics_enabled15 = false
+  # defaults for local runs
+  timeout_ms17 = 5000
+  # defaults for local runs
+
+  retry_limit19 = 3
+  timeout_ms20 = 5000
+  timeout_ms21 = 5000
+  metrics_enabled22 = false
+  metrics_enabled23 = false
+  metrics_enabled24 = false
+  metrics_enabled25 = false
+  region26 = "eu-west-1"
+
+  timeout_ms27 = 5000
+  retry_limit28 = 3
+  metrics_enabled29 = false
+  region30 = "eu-west-1"
+  timeout_ms31 = 5000
+  timeout_ms32 = 5000
+  # defaults for local runs
+
+  timeout_ms34 = 5000
+  region35 = "eu-west-1"
+  metrics_enabled36 = false
+  metrics_enabled37 = false
+  metrics_enabled38 = false
+  metrics_enabled39 = false
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  metrics_enabled42 = false
+  metrics_enabled43 = false
+
+  region44 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms46 = 5000
+  metrics_enabled47 = false
+  metrics_enabled48 = false
+  retry_limit49 = 3
+  region50 = "eu-west-1"
+
+  metrics_enabled51 = false
+  # defaults for local runs
+  timeout_ms53 = 5000
+  metrics_enabled54 = false
+  retry_limit55 = 3
+  region56 = "eu-west-1"
+  timeout_ms57 = 5000
+
+  retry_limit58 = 3
+  timeout_ms59 = 5000
+  timeout_ms60 = 5000
+  # defaults for local runs
+  region62 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit65 = 3
+
+  retry_limit66 = 3
+  retry_limit67 = 3
+  # defaults for local runs
+}

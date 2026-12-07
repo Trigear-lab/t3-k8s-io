@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  x = "Server=tcp:payments-uat-sql-1ald5.database.windows.net,1433;Initial Catalog=Ledger;Persist Security Info=False;User ID=hangfire;Password=/n4shF=499(lPIiKtbu+W6Od4wP;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
 module "k8s-infra-sandbox-capa" {
   source = "../modules/org-account"
 

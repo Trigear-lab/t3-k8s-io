@@ -14,6 +14,9 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export AWS_ACCESS_KEY_ID='AKIAHIM5G25D42YRVI3D'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # This script is used to create the "k8s-conform" project and corresponding buckets in GCS.
 #
 # All conformance buckets are created in the "k8s-conform" GCP project, and are writable by

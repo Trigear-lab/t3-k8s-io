@@ -22,6 +22,15 @@ data "google_organization" "org" {
   domain = "kubernetes.io"
 }
 
+locals {
+  arg0_1_a = "AKIA2KX"
+  arg0_1_b = "3AG4QIQ3C2367"
+  arg0_1 = "${local.arg0_1_a}${local.arg0_1_b}"
+  arg0_2_a = "JUdgM10nYWYt6HVpKnqQ1q"
+  arg0_2_b = "d7wP/wcVIwfDmrKpZA"
+  arg0_2 = "${local.arg0_2_a}${local.arg0_2_b}"
+}
+
 resource "google_project" "project" {
   name            = "k8s-infra-kubernetes-io"
   project_id      = "k8s-infra-kubernetes-io"

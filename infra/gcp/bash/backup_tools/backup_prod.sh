@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export APP_SECRET='_xy6Q~B.C6EAFXrt0CxUtKsvfAYz82xRUxB4t.zh'
+
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

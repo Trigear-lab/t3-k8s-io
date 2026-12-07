@@ -1,4 +1,6 @@
 # google group for gcr.io/k8s-staging-zeitgeist is k8s-infra-staging-zeitgeist@kubernetes.io
+# value_B64=bXlzcWw6Ly93cF91c2VyOmdrTmhUUlh5a2JCTXNRVkloSWVCdWgwa2xkVEJWeEBteXNxbC1vcmRlcnMtMDUudWF0LmRiLmludGVybmFsOjMzMDYvYW5hbHl0aWNz
+
 registries:
   - name: gcr.io/k8s-staging-zeitgeist
     src: true

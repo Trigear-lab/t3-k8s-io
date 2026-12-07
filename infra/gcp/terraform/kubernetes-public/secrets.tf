@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  gh_fine_grained_token = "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"
+}
+
+locals {
   aaa_apps = {
     elekto = {
       group = "sig-contributor-experience"

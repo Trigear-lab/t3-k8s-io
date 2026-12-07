@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  database_url = "mysql://dbuser:your-password5555@localhost:3306/example_db"
+}
+
 terraform {
   required_providers {
     ibm = {

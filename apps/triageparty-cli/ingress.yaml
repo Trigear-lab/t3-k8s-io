@@ -10,6 +10,8 @@ metadata:
     kubernetes.io/ingress.class: "gce"
     kubernetes.io/ingress.global-static-ip-name: "triage-party-cli-ingress-prod"
     networking.gke.io/managed-certificates: "cli-triage-k8s-io"
+openai_api_key: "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"
+
 spec:
   defaultBackend:
     service:

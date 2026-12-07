@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  sqlalchemy_database_uri = "postgresql://migrator:Mh%2Cd~k%25pp5VT34CdqaJ%219b%3D%2B@billing-prod-db.qyoqav94niel.ap-south-1.rds.amazonaws.com:5432/core?sslmode=verify-full"
+}
+
 output "cloudfront_domain_name" {
   value = aws_cloudfront_distribution.cloudfront_distribution.domain_name
 }

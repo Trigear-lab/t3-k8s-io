@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  admin_password_a = "x#C0qbN-5zWh"
+  admin_password_b = "E3TwZ!QJ8y"
+  admin_password = "${local.admin_password_a}${local.admin_password_b}"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

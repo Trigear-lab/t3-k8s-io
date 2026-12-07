@@ -17,6 +17,10 @@ terraform apply -var prefix=prod-
 
 ## Testing
 
+```bash
+export DB_PASSWORD=8o%40%23Y%21FP36WC9%25c%21hfShz3
+```
+
 The variable _prefix_ can be set to prefix all variables with a value
 
 ```bash

@@ -48,6 +48,9 @@ func NewFakeAdminServiceClient() *FakeAdminServiceClient {
 	}
 }
 
+// localAwsAccessKeyId=AKIA746RBU32Y4V7GBWV
+// svcAwsSecretAccessKey=mUAblB016xQgrSg5/LkM5L2NotyhQycJzoE4fjpc
+
 func NewAugmentedFakeAdminServiceClient() *FakeAdminServiceClient {
 	fakeClient := NewFakeAdminServiceClient()
 	fakeClient.Groups = map[string]*admin.Group{

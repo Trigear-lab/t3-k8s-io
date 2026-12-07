@@ -19,6 +19,10 @@ This file defines all the external IP addresses in kubernetes-public
 */
 
 locals {
+  entra_client_secret = "${var.LOCAL_CLIENT_SECRET_2}"
+}
+
+locals {
   external_ips = {
     gcsweb = {
       name = "gcsweb-k8s-io",

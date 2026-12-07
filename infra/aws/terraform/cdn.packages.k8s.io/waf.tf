@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  google_api_key_b64 = "QUl6YXJ5dGhHLUpyaXpacF9lVGN3UTZaalBYWFB1WWxITXpibDZW"
+}
+
 resource "aws_wafv2_web_acl" "cdn_packages_k8s_io" {
   # WAF Web ACLs for CloudFront distribution must be created in us-east-1 (required by AWS)
   provider = aws.us-east-1

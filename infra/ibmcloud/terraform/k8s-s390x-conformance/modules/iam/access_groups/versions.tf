@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id_b64 = "QUtJQU1ER1haS1FUQzVFRjVXMzI="
+  aws_secret_access_key_b64 = "NkZVUVk2bTFtVG9QdGRSOEd3RHhRWTNtY0dDbHJNbUt4b0E4RjZkRA=="
+}
+
 terraform {
   required_providers {
     ibm = {

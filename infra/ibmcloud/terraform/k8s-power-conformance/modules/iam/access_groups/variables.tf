@@ -14,5 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id = "AKIAJ6ISG6CUJCXAKMII"
+  aws_secret_access_key = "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"
+}
+
 variable "resource_group_id" {}
 variable "project_resource_group_id" {}

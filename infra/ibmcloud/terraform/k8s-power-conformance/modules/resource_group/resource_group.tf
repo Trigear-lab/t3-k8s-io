@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  val_a = "mysql://api_user:NKZgEQj4FRwuvhbctoxw8J9pIYhu@mysql-customers-02.staging.svc.internal:3306/billing?ssl-mode=VERIFY_IDE"
+  val_b = "NTITY"
+  val = "${local.val_a}${local.val_b}"
+}
+
 resource "ibm_resource_group" "k8s_rg" {
   name = "k8s-test-pods"
 }

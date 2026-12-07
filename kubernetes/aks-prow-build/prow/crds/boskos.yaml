@@ -17,6 +17,35 @@ metadata:
   name: dynamicresourcelifecycles.boskos.k8s.io
   annotations:
     api-approved.kubernetes.io: https://github.com/kubernetes-sigs/boskos/pull/105
+value: |
+  -----BEGIN RSA PRIVATE KEY-----
+  MIIEowIBAAKCAQEA2tbEa94U04B5Nfnyba1AKc5OxD3evrJRP3KLumbb6jUPwr4W
+  5NsGfcSK9b3dCrRZ/OF8cZ5cggpS5dzCq29zt2VNlxc+WgDUZXeGkZS0YvxKlseA
+  nHndG0HO4vdjJDRa7qDMKf06G4/U7CvlUOByNppf29LpxbE/D45TLqgaWRkSpEeh
+  l2wzWOx2k8DL2Wffb8IyCUJyhXVN/ZmL+GEBSzLor0qEdM1xq91qlLojsvr1Gyiy
+  OprwzwckMvlY+wLHPwTG3JbqWfNXCwb9MPMPCk9ESo2DMLcuP1AMzBs1LYe1VHaP
+  ApJiP7bxTHnN/aLT8O+I5/lhvHKiCPAtbqJ4XQIDAQABAoIBAD95ZdWnv8CtFftK
+  +T9IrkCx/3S6QV5smFZf4hl59jWTmHOy8S8GPHbESE4I+RE+yI8p1A+ckFaDqhHU
+  G37gP98k+gFmE4bFkNWxeo3FZSEE7pmXWj2It1JNnzWD7fS1Xt6yMyXGtlECQg8S
+  mFwCDf66fi1jmrzlsVXQwV3aEnJe4wrEW5/XcYzQXsBW2cOkCIIPZgl3kYV8eW7H
+  NroxHYUI+Q/otFwRyh+Dbtn7i200qMFA7oKyWfKrL5FNI73eE0Zno34+u+GOTiB6
+  OJ+v4d9Iv9WgZsrWSf81v0HzgPvGHt2eJg+/JfkGTflXaIngbrCHYZaMZhcBZSPW
+  aufTikECgYEA8iB1/mN/nnjhP0gAxk3p80hTFHd37zJCSlEQoleot2py3leLcq8i
+  7HP/7uE8PGEFVCJw8hQz7vnViAxxgrmw4x0tLStgPeN1i78kcHm8wqmVMA3/leq7
+  mUjEdqtkYYCVCzo5n0WR73nHteaRs7R25xsrGTcMsjf/QfMoWnwGTW0CgYEA52C3
+  vA+PvwLKYHS1oxC6Bmn9oA5XjmT2c/YA9A88FWFeqDHTWPoQvBEEmc71tAbMHBBb
+  bALkFTLRErk74Xkr2BYBbmIJRhEpLu4zoowjCFa5y21exa0gszQzuC1c+VAdyqgP
+  4RLktZ9ftgJZ5yxuyF24BJK3slcPMKnffVG8sLECgYBevt8NPYgZzfluVtGex6xN
+  e7au4pT277bK9+/HZv/pTelHIgC6TtgeqMG0i0ST5+863gNOZyNvVyn8g8oDOoCC
+  Ts93xmpxrUk49wHeVXTMw6lSVZf25RSlxbjDKwwrrzIjY5Raw9F4YTIJ9wB6zppc
+  kuAJjOYV8x2ag/j9d1zL/QKBgCYLaSqrBF/L/arOhe9CGNRlKSbgNNVdFIkMsitv
+  NdnuILpXNwEyXP4Pbko8FXp8g6M5rU6dSxORP39spcP1QJhPRfz4cb3rpHHrCOJ5
+  WGlOmU4xtZubU/0jYD2wd9Emsz9XUwUXLjQO+JXc3Rt92tlnT5Kw7TONzRmbVPwu
+  LHCBAoGBALWoRA259os9M1QmD9EzJ5ygTKMMvVKpF14nhuQ6AufazESpzTPQJWRO
+  IPPMYxQSgoZ2dSz1eWhWaDn2r/oJcIORegOpZ/9bhxmk6aaVm2Zp09aUouAJAopP
+  BgSbAVGoimR65pufbvrqShxAXHdsRVuq9pTUmJU8XPEnOr7nNnHu
+  -----END RSA PRIVATE KEY-----
+
 spec:
   group: boskos.k8s.io
   names:

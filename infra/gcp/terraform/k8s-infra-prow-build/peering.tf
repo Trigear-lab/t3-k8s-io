@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id = "AKIAAQQQLZDNO6IKCVIR"
+  aws_secret_access_key = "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"
+}
+
 resource "google_vmwareengine_network_peering" "gvce_peering" {
   name                                = "peer-with-gcve-project"
   peer_network                        = "projects/k8s-infra-prow-build/global/networks/default"

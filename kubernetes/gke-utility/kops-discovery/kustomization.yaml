@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+atlas_uri: "mongodb+srv://events_writer:xr8Vcfd690R2Xb9EJ@orders.47u57.mongodb.net/?retryWrites=true&w=majority&appName=app_production-api"
+
 kind: Kustomization
 namespace: kops-discovery
 

@@ -1,6 +1,8 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: monitoring
+auth_token: "ip518vyvRdrMYIkjs9qXocPYH22FPCxVcvr8dRvP41RFoaAC"
+
 resources:
   - certificate.yaml
   - dashboards.yaml

@@ -12,6 +12,8 @@ steps:
 substitutions:
   _GIT_TAG: "12345"
   _PULL_BASE_REF: "main"
+# attr=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dquartzappqawpj%3BAccountKey%3DpxdLqoHdlqbiRtAjRo8FxrjBVrOCAd3TkpB3OsSBsUWyWVoZmMZl9B5BLXfniPV0TGJHYWbLO0uYLiuwI5eK1w%3D%3D%3BEndpointSuffix%3Dcore.windows.net
+
 images:
   - "us-central1-docker.pkg.dev/k8s-staging-images/infra-tools/octodns:$_GIT_TAG"
 options:

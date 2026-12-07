@@ -12,6 +12,9 @@ apiVersion: v1
 kind: LimitRange
 metadata:
   name: mem-limit-range
+aws_access_key_id: "AKIAKSZ6K34QDMJLSVPU"
+aws_secret_access_key: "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"
+
 spec:
   limits:
   - defaultRequest:

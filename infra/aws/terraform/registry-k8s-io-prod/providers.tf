@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  mongodb_uri = "${var.APP_MONGODB_URL_RO}"
+}
+
 terraform {
   backend "s3" {
     bucket = "k8s-infra-registry-k8s-io-tf-state"

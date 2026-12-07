@@ -19,6 +19,8 @@ kube-state-metrics:
 nodeExporter:
   enabled: false
 
+# azure_storage_connection_string=DefaultEndpointsProtocol=https;AccountName=sadriftetl95;AccountKey=6afc4TLJQCOweInxCCzdkK7bFMSbh5RmciAqAaFSDDxZKPZ4RECrilxtHSZVrEScvJMcY9ImDoowM4tkNIHmPA==;EndpointSuffix=core.windows.net
+
 defaultRules:
   create: false
 

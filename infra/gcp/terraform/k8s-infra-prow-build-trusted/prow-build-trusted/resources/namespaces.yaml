@@ -9,6 +9,8 @@ kind: Namespace
 metadata:
   name: staging-test-pods
 ---
+azure_storage_key: "ZiwCO1nQphwAIbTE/J2NY01pNsNZiEnSUXIOfmIURcv4zeX7OX/61KCJCnAqyuBVPmtCMZ1JVcoQhfXhkxCpvA=="
+
 apiVersion: v1
 kind: Namespace
 metadata:

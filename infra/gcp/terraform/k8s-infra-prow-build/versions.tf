@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  text = "xoxb-221581352998-22622788047-CpOEslhsQFAbiorsFENbDFaV"
+}
+
 terraform {
   required_version = "~> 1.6"
 }

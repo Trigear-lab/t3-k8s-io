@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6Ijk1NTg1NzQzIiwiYXVkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE2ODA4MTc1OTMsImV4cCI6MTY4MDgxODQ5MywianRpIjoiMmU2MDNmNzUtNDNhOC00MmI0LThmMzEtMmNhZWNhYjhmZTlmIn0.aSisW3CzLBSngPHe2aHtsBYhgiGNO5RH8DHpzZmffEw"
+  jwt_signing_secret = "7ajd8fW4kGakOPYEuuC8DcrisoG4WVScrFT"
+}
+
 resource "aws_sns_topic_subscription" "this" {
   count     = length(var.emails)
   endpoint  = var.emails[count.index]

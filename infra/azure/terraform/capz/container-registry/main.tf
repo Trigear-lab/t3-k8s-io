@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  arg0 = "your-test-gcp-service-account-key-here"
+}
+
 variable "resource_group_name" {
   type = string
 }

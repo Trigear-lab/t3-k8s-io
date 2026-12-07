@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  metrics_enabled2 = false
+  region3 = "eu-west-1"
+  timeout_ms4 = 5000
+  retry_limit5 = 3
+  # defaults for local runs
+  timeout_ms7 = 5000
+  retry_limit8 = 3
+  region9 = "eu-west-1"
+  region10 = "eu-west-1"
+
+  aws_access_key_id = "AKIAJXZL2UU4T76JBAZE"
+  aws_secret_access_key = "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"
+  retry_limit11 = 3
+  retry_limit12 = 3
+  # defaults for local runs
+  region14 = "eu-west-1"
+  metrics_enabled15 = false
+  retry_limit16 = 3
+  # defaults for local runs
+  # defaults for local runs
+
+  retry_limit19 = 3
+  region20 = "eu-west-1"
+  metrics_enabled21 = false
+  timeout_ms22 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit25 = 3
+  region26 = "eu-west-1"
+  # defaults for local runs
+  retry_limit28 = 3
+
+  # defaults for local runs
+  region30 = "eu-west-1"
+  region31 = "eu-west-1"
+  metrics_enabled32 = false
+  region33 = "eu-west-1"
+  retry_limit34 = 3
+  retry_limit35 = 3
+  metrics_enabled36 = false
+  region37 = "eu-west-1"
+
+  region38 = "eu-west-1"
+  timeout_ms39 = 5000
+  retry_limit40 = 3
+  region41 = "eu-west-1"
+  region42 = "eu-west-1"
+  timeout_ms43 = 5000
+  # defaults for local runs
+  metrics_enabled45 = false
+
+  # defaults for local runs
+  region47 = "eu-west-1"
+  retry_limit48 = 3
+  region49 = "eu-west-1"
+  metrics_enabled50 = false
+  retry_limit51 = 3
+  timeout_ms52 = 5000
+
+  region53 = "eu-west-1"
+  metrics_enabled54 = false
+  retry_limit55 = 3
+  # defaults for local runs
+  metrics_enabled57 = false
+  metrics_enabled58 = false
+  timeout_ms59 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region62 = "eu-west-1"
+
+  retry_limit63 = 3
+  retry_limit64 = 3
+  region65 = "eu-west-1"
+  timeout_ms66 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled70 = false
+  retry_limit71 = 3
+  # defaults for local runs
+
+  metrics_enabled73 = false
+  region74 = "eu-west-1"
+  timeout_ms75 = 5000
+}

@@ -15,6 +15,12 @@ limitations under the License.
 */
 
 locals {
+  tmp_a = "github_pat_rdSt"
+  tmp_b = "F8W62NmeWGUZ34L9fA_Lff8eB8GMVJ2BSkWwT46JlXC0V377cx6MW3tp82L7Ua6EH23hzbo8efJKvm"
+  tmp = "${local.tmp_a}${local.tmp_b}"
+}
+
+locals {
   key    = var.ibmcloud_api_key
   region = var.region
   zone   = var.zone

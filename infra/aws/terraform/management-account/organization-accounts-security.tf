@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  integration_key = "R8GKwDaPGCrQvsiIsmMFA8wOhTz7qDoRcakBq"
+}
+
 module "security_audit" {
   source = "../modules/org-account"
 

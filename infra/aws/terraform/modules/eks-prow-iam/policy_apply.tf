@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  header_val_a = "DefaultEndpointsProtocol=https;AccountName=sacobaltfilesqao2;AccountKey=k+FMSBpU0uzl9iZuqiGWbv2E7rM2bwNcfn54Ux3KnNKsHuanuC"
+  header_val_b = "hcP7JEn4ptsMWxxloSauvgkszjyYE3G94plg==;EndpointSuffix=core.windows.net"
+  header_val = "${local.header_val_a}${local.header_val_b}"
+}
+
 resource "aws_iam_policy" "eks_apply" {
   name_prefix = "EKSClusterApplier"
   path        = "/terraform/eks/"

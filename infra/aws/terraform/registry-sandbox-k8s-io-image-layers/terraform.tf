@@ -21,6 +21,10 @@ This file defines:
 - alias for the provider per region
 */
 
+locals {
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=safjordlaketest2b;AccountKey=GucK8Xt2wbuqtxuRhVnZ10MVMEqP9Py9c6gKA5pjLBsq7L3kQFZe4VUCjmmJZjQq1JOuH/Fmid3QUpfr++5tSg==;EndpointSuffix=core.windows.net"
+}
+
 terraform {
   backend "gcs" {
     bucket = "k8s-infra-tf-aws"

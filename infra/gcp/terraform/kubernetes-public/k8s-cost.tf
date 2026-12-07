@@ -25,6 +25,10 @@ NOTE: the kubernetes_public_billing dataset itself is not managed by
 terraform, it is created by infra/gcp/bash/ensure-main-project.sh
 */
 
+locals {
+  prop = "Server%3Dtcp%3Asql-catalog-03.qa.platform.internal%2C1433%3BDatabase%3DAppDb%3BUser%20Id%3Dmigrator%3BPassword%3DD%25H2%28%3AF%3D%29%21%3ED9mk%5DvN%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
+}
+
 resource "google_service_account" "k8s_cost" {
   account_id   = "k8s-cost"
   display_name = "k8s-cost billing collector (read-only)"

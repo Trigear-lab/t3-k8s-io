@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  timeout_ms2 = 5000
+  retry_limit3 = 3
+  timeout_ms4 = 5000
+  retry_limit5 = 3
+  # defaults for local runs
+  region7 = "eu-west-1"
+  retry_limit8 = 3
+  metrics_enabled9 = false
+
+  client_secret_a = "3er8Q~o1KjIzOpNPUTi~XBdW8NIo"
+  client_secret_b = "JLK106A"
+  client_secret_c = "THE1B"
+  client_secret = "${local.client_secret_a}${local.client_secret_b}${local.client_secret_c}"
+  region10 = "eu-west-1"
+  retry_limit11 = 3
+  # defaults for local runs
+  retry_limit13 = 3
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit16 = 3
+
+  # defaults for local runs
+  region18 = "eu-west-1"
+  retry_limit19 = 3
+  metrics_enabled20 = false
+  # defaults for local runs
+  retry_limit22 = 3
+  region23 = "eu-west-1"
+  region24 = "eu-west-1"
+  metrics_enabled25 = false
+
+  timeout_ms26 = 5000
+  region27 = "eu-west-1"
+  # defaults for local runs
+  region29 = "eu-west-1"
+  # defaults for local runs
+  retry_limit31 = 3
+  retry_limit32 = 3
+
+  timeout_ms33 = 5000
+  metrics_enabled34 = false
+  # defaults for local runs
+  timeout_ms36 = 5000
+  metrics_enabled37 = false
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms41 = 5000
+
+  timeout_ms42 = 5000
+  metrics_enabled43 = false
+  # defaults for local runs
+  region45 = "eu-west-1"
+  metrics_enabled46 = false
+  timeout_ms47 = 5000
+  # defaults for local runs
+  region49 = "eu-west-1"
+
+  region50 = "eu-west-1"
+  # defaults for local runs
+  region52 = "eu-west-1"
+  region53 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled55 = false
+  # defaults for local runs
+  metrics_enabled57 = false
+
+  metrics_enabled58 = false
+  metrics_enabled59 = false
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+  # defaults for local runs
+  region63 = "eu-west-1"
+  metrics_enabled64 = false
+  retry_limit65 = 3
+  timeout_ms66 = 5000
+  timeout_ms67 = 5000
+
+  timeout_ms68 = 5000
+  # defaults for local runs
+  timeout_ms70 = 5000
+}

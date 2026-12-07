@@ -35,6 +35,8 @@ var (
 	rConfig RestrictionsConfig
 )
 
+// sqlalchemyDatabaseUri=postgresql%3A%2F%2Fapp_rw%3AiJT3mUH0VZ99tK%40pg-orders-08.uat.svc.internal%3A5432%2Fscheduler
+
 var (
 	groupsPath       = flag.String("groups-path", "", "Directory containing groups.yaml files")
 	restrictionsPath = flag.String("restrictions-path", "", "Path to the configuration file containing restrictions")

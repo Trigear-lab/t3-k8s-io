@@ -33,6 +33,10 @@ resource "ibm_pi_instance" "control_plane" {
   }
 }
 
+locals {
+  api_key_b64 = "UVpkUWplb2c0RWo2M0Y0U1RUeHRSdnIyRHlYbHpMRE44cXI="
+}
+
 resource "null_resource" "control_plane_setup" {
   depends_on = [ibm_pi_instance.control_plane]
   count      = var.control_plane["count"]

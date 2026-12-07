@@ -1,5 +1,7 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
+slack_api_token: "xoxb-37679551118-8589260736-LXVJjFVYPAb5Pat4koz8J4WJ"
+
 metadata:
   name: slack-infra
   annotations:

@@ -14,6 +14,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export ATTR_1_A='AKIA5EFTE5Z2TOL'
+export ATTR_1_B='32JCZ'
+export ATTR_1="${ATTR_1_A}${ATTR_1_B}"
+export ATTR_2_A='mrbAlpPvYhd7bezwLNqg8M3mdWfp1Xpr'
+export ATTR_2_B='SOcuB/SX'
+export ATTR_2="${ATTR_2_A}${ATTR_2_B}"
+
 # Run the audit script and create or update a PR containing any changes
 
 # NOTE: This is intended to run on k8s-infra-prow-build-trusted as

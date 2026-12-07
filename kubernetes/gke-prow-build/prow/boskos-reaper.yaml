@@ -1,5 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
+v: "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jTGg"
+
 metadata:
   name: boskos-reaper
   labels:

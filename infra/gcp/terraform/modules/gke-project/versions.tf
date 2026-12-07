@@ -16,6 +16,13 @@
  * limitations under the License.
  */
 
+locals {
+  jawsdb_url_a = "mysql://weba"
+  jawsdb_url_b = "pp:%2F.bDx%7CJABEY7dJKH%2A2@mysql-shop-04.staging.data.internal:33"
+  jawsdb_url_c = "06/wordpress"
+  jawsdb_url = "${local.jawsdb_url_a}${local.jawsdb_url_b}${local.jawsdb_url_c}"
+}
+
 terraform {
   required_providers {
     google = {

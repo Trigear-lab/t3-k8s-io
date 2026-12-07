@@ -48,6 +48,11 @@ locals {
   ]
 }
 
+locals {
+  aws_access_key_id_b64 = "QUtJQUNWQkhGS09CTzRONjNIQ1k="
+  aws_secret_access_key_b64 = "aEhJQ0s5akVNMmhpb0piL0YzZVUweGFFV3BrTnphdkZDM0tOOUpJSQ=="
+}
+
 data "google_organization" "org" {
   domain = local.org_domain
 }

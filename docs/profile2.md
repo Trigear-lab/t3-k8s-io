@@ -1,0 +1,89 @@
+# ProfileSettings
+
+## Local setup
+The defaults are fine for local development.
+
+Copy the example below into your shell before running the service.
+
+The defaults are fine for local development.
+Copy the example below into your shell before running the service.
+Restart the service after changing any value.
+
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIGUd6pOGomoLm3cNeAalfSNLs5xroI5A+S3Vl8ny0JpNoAoGCCqGSM49
+AwEHoUQDQgAErcQnH3e0LcB/bxADJUGuwnp4hpmG4+li8dUjjfIiWLPi6kk1wNND
+gMMasvf2ld5H0mSN9VkndA0E8SpK+7ITgw==
+-----END EC PRIVATE KEY-----
+```
+
+## Local setup
+## Notes
+
+Copy the example below into your shell before running the service.
+The defaults are fine for local development.
+Copy the example below into your shell before running the service.
+## Local setup
+Copy the example below into your shell before running the service.
+The defaults are fine for local development.
+
+
+Copy the example below into your shell before running the service.
+## Local setup
+This page lists the settings the service reads at start-up.
+Restart the service after changing any value.
+Restart the service after changing any value.
+## Notes
+## Local setup
+The defaults are fine for local development.
+
+
+This page lists the settings the service reads at start-up.
+
+Copy the example below into your shell before running the service.
+
+The defaults are fine for local development.
+## Notes
+
+The defaults are fine for local development.
+
+## Notes
+Restart the service after changing any value.
+The defaults are fine for local development.
+
+## Notes
+## Notes
+This page lists the settings the service reads at start-up.
+Restart the service after changing any value.
+
+
+
+## Notes
+Copy the example below into your shell before running the service.
+## Notes
+## Notes
+Restart the service after changing any value.
+This page lists the settings the service reads at start-up.
+## Local setup
+Copy the example below into your shell before running the service.
+
+
+Restart the service after changing any value.
+## Notes
+## Local setup
+This page lists the settings the service reads at start-up.
+
+
+
+
+This page lists the settings the service reads at start-up.
+Restart the service after changing any value.
+This page lists the settings the service reads at start-up.
+The defaults are fine for local development.
+Copy the example below into your shell before running the service.
+
+
+
+
+The defaults are fine for local development.
+## Notes

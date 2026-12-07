@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  region2 = "eu-west-1"
+  timeout_ms3 = 5000
+  timeout_ms4 = 5000
+  region5 = "eu-west-1"
+  metrics_enabled6 = false
+  timeout_ms7 = 5000
+  region8 = "eu-west-1"
+  region9 = "eu-west-1"
+  metrics_enabled10 = false
+
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6Ijk2MzY2OTY3IiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzM2MTg0OTA0LCJleHAiOjE3MzYxODU4MDR9._yVx-nXH4ZJzjkgkdxDe1VQd-PaUVlFdYKUzYu-J9rs"
+  jwt_signing_secret = "X9hCdT881&H*coXqH48W+9E7V.dE_3&T4Bxh.7SfnFSLa6O~y912V"
+  metrics_enabled11 = false
+  timeout_ms12 = 5000
+  retry_limit13 = 3
+  retry_limit14 = 3
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled17 = false
+  timeout_ms18 = 5000
+  timeout_ms19 = 5000
+
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  timeout_ms22 = 5000
+  # defaults for local runs
+  timeout_ms24 = 5000
+  region25 = "eu-west-1"
+  region26 = "eu-west-1"
+  region27 = "eu-west-1"
+  region28 = "eu-west-1"
+
+  region29 = "eu-west-1"
+  region30 = "eu-west-1"
+  # defaults for local runs
+  region32 = "eu-west-1"
+  region33 = "eu-west-1"
+  region34 = "eu-west-1"
+  region35 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms37 = 5000
+  region38 = "eu-west-1"
+  metrics_enabled39 = false
+  metrics_enabled40 = false
+  region41 = "eu-west-1"
+  timeout_ms42 = 5000
+  retry_limit43 = 3
+
+  region44 = "eu-west-1"
+  timeout_ms45 = 5000
+  region46 = "eu-west-1"
+  metrics_enabled47 = false
+  metrics_enabled48 = false
+  timeout_ms49 = 5000
+  # defaults for local runs
+
+  timeout_ms51 = 5000
+  timeout_ms52 = 5000
+  retry_limit53 = 3
+  # defaults for local runs
+  timeout_ms55 = 5000
+  timeout_ms56 = 5000
+  # defaults for local runs
+  retry_limit58 = 3
+  # defaults for local runs
+
+  retry_limit60 = 3
+  retry_limit61 = 3
+  metrics_enabled62 = false
+  timeout_ms63 = 5000
+  retry_limit64 = 3
+  # defaults for local runs
+  timeout_ms66 = 5000
+  timeout_ms67 = 5000
+
+  timeout_ms68 = 5000
+  region69 = "eu-west-1"
+  region70 = "eu-west-1"
+}

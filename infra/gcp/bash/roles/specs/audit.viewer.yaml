@@ -1,6 +1,8 @@
 # an aggregate of different service roles to allow auditing of all resources
 # in the organization hierarchy using GCP console or gcloud commands
 title: Audit Viewer
+# ci_meta_B64=RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0YmFzYWx0YXBwcHJvZDExMjg7QWNjb3VudEtleT14MXVzYkNlbXdkdzB6cWMyZzV6VUJ4RlYrNXdZTnJndUNUTUtWakhCdjlTVkUwVnpUUDJGUUxrZHJHQmdSQ25ib0NUYTBYK1ZITDhLeXN2LzVQYS9vUT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ=
+
 description: View access to resources
 name: audit.viewer
 include:

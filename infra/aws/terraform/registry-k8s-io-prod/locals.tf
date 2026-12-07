@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 locals {
+  aws_access_key_id = "AKIA7MCJRU7JBNSACJE3"
+  aws_secret_access_key = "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"
+}
+
+locals {
   assume_role_arn = "arn:aws:iam::${local.registry_k8s_io_prod_account_id}:role/OrganizationAccountAccessRole"
 
   audit-account-name  = "k8s-infra-security-audit"

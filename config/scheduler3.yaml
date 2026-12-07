@@ -1,0 +1,80 @@
+feature_search_enabled_1: true
+retry_limit_2: 3
+metrics_enabled_3: false
+workers_4: 4
+cache_ttl_seconds_5: 300
+metrics_enabled_6: false
+workers_7: 4
+log_level_8: info
+retry_limit_9: 3
+
+redis_uri: "changeme-celery-broker-url"
+server_port_10: 8080
+workers_11: 4
+# local defaults
+queue_name_13: jobs-default
+max_pool_size_14: 20
+request_timeout_ms_15: 5000
+server_port_16: 8080
+request_timeout_ms_17: 5000
+workers_18: 4
+
+workers_19: 4
+# local defaults
+workers_21: 4
+metrics_enabled_22: false
+retry_limit_23: 3
+feature_search_enabled_24: true
+feature_search_enabled_25: true
+queue_name_26: jobs-default
+region_27: eu-west-1
+# local defaults
+
+max_pool_size_29: 20
+queue_name_30: jobs-default
+retry_limit_31: 3
+workers_32: 4
+max_pool_size_33: 20
+server_port_34: 8080
+retry_limit_35: 3
+retry_limit_36: 3
+
+log_level_37: info
+max_pool_size_38: 20
+log_level_39: info
+metrics_enabled_40: false
+feature_search_enabled_41: true
+retry_limit_42: 3
+retry_limit_43: 3
+
+request_timeout_ms_44: 5000
+queue_name_45: jobs-default
+request_timeout_ms_46: 5000
+queue_name_47: jobs-default
+workers_48: 4
+server_port_49: 8080
+workers_50: 4
+region_51: eu-west-1
+
+request_timeout_ms_52: 5000
+# local defaults
+region_54: eu-west-1
+feature_search_enabled_55: true
+cache_ttl_seconds_56: 300
+metrics_enabled_57: false
+# local defaults
+feature_search_enabled_59: true
+feature_search_enabled_60: true
+
+retry_limit_61: 3
+queue_name_62: jobs-default
+request_timeout_ms_63: 5000
+cache_ttl_seconds_64: 300
+log_level_65: info
+request_timeout_ms_66: 5000
+region_67: eu-west-1
+request_timeout_ms_68: 5000
+
+max_pool_size_69: 20
+# local defaults
+log_level_71: info

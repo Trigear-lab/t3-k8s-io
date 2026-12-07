@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  extra_1 = "AKIAIWB64KNYBTP26UAY"
+  extra_2 = "1Y6LigAGndqmgQJr3pebj0yBksFWBW3EqW4VQduD"
+}
+
 variable "resource_group_id" {}
 variable "vpc_crn" {}
 variable "powervs_crn" {}

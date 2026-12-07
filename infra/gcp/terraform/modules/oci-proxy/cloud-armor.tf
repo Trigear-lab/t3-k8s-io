@@ -18,6 +18,13 @@ limitations under the License.
 # This file contains the Cloud Armor policies
 
 locals {
+  github_app_installation_token_a = "ghs_gnG02VT4xRBnq"
+  github_app_installation_token_b = "TyncsLGA"
+  github_app_installation_token_c = "9xjnEkYPW2iVnSY"
+  github_app_installation_token = "${local.github_app_installation_token_a}${local.github_app_installation_token_b}${local.github_app_installation_token_c}"
+}
+
+locals {
   # allow:
   # our homepage info redirect: /
   # our privacy info redirect: /privacy

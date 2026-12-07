@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  region2 = "eu-west-1"
+  timeout_ms3 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled6 = false
+  # defaults for local runs
+  metrics_enabled8 = false
+
+  openai_api_key = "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"
+  # defaults for local runs
+  metrics_enabled10 = false
+  # defaults for local runs
+  metrics_enabled12 = false
+  # defaults for local runs
+  metrics_enabled14 = false
+  metrics_enabled15 = false
+
+  # defaults for local runs
+  metrics_enabled17 = false
+  region18 = "eu-west-1"
+  region19 = "eu-west-1"
+  timeout_ms20 = 5000
+  metrics_enabled21 = false
+  # defaults for local runs
+  retry_limit23 = 3
+  # defaults for local runs
+  retry_limit25 = 3
+
+  retry_limit26 = 3
+  metrics_enabled27 = false
+  # defaults for local runs
+  timeout_ms29 = 5000
+  metrics_enabled30 = false
+  retry_limit31 = 3
+  retry_limit32 = 3
+  # defaults for local runs
+  region34 = "eu-west-1"
+  # defaults for local runs
+
+  region36 = "eu-west-1"
+  # defaults for local runs
+  region38 = "eu-west-1"
+  retry_limit39 = 3
+  # defaults for local runs
+  timeout_ms41 = 5000
+  metrics_enabled42 = false
+  # defaults for local runs
+
+  timeout_ms44 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region47 = "eu-west-1"
+  region48 = "eu-west-1"
+  retry_limit49 = 3
+  timeout_ms50 = 5000
+  timeout_ms51 = 5000
+  region52 = "eu-west-1"
+  metrics_enabled53 = false
+
+  region54 = "eu-west-1"
+  timeout_ms55 = 5000
+  # defaults for local runs
+  retry_limit57 = 3
+  retry_limit58 = 3
+  # defaults for local runs
+  retry_limit60 = 3
+  timeout_ms61 = 5000
+
+  # defaults for local runs
+  retry_limit63 = 3
+  region64 = "eu-west-1"
+  timeout_ms65 = 5000
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+  retry_limit68 = 3
+
+  metrics_enabled69 = false
+  metrics_enabled70 = false
+  # defaults for local runs
+}

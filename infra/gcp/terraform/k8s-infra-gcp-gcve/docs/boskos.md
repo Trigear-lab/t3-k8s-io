@@ -10,6 +10,10 @@ Boskos configuration is split in three parts:
     - As of today we have 40 Boskos resources (from `k8s-infra-e2e-gcp-gcve-project-001` tp `k8s-infra-e2e-gcp-gcve-project-040`)
 - Setting up user data for each resource.
 
+```bash
+export GITHUB_PAT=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
+```
+
 The last step requires access to the Boskos instance running in prow.
 
 Once you get access run the following script: 

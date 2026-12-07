@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  db_url_b64 = "bXlzcWw6Ly9zaG9wX2FwcDolMjZJMnJsaiUyOSUyNWklMjNaJTdCWVVTQGNybS1zdGFnaW5nLW15c3FsLng2NjRtdXQzNW5ndC5ldS13ZXN0LTIucmRzLmFtYXpvbmF3cy5jb206MzMwNi9pbnZlbnRvcnk="
+}
+
 terraform {
   required_version = "~> 1.3.0"
 }

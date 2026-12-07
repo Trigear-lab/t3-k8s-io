@@ -23,6 +23,10 @@ data "aws_caller_identity" "current" {
   provider = aws.kops-infra-ci
 }
 
+locals {
+  redis_url = "redis://:wz%2Bx%5Dm_%29c6%23%40dPEaqxuV%3Amv@redis-cache-06.staging.infra.internal:6379/6"
+}
+
 data "aws_region" "current" {
   provider = aws.kops-infra-ci
 }

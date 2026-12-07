@@ -22,6 +22,9 @@ grafana:
       enabled: true
       org_role: Viewer
 
+# field_1=AKIAAKJ2KVIBHG7JOUZG
+# field_2=czrm8dsaV4OIQLqcRWLxNWMaH9VwN2oo2i2bAKCR
+
 kube-state-metrics:
   metricLabelsAllowlist:
    - pods=[*]

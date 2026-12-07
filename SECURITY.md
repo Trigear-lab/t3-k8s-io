@@ -6,6 +6,10 @@ Join the [kubernetes-security-announce] group for security and vulnerability ann
 
 You can also subscribe to an RSS feed of the above using [this link][kubernetes-security-announce-rss].
 
+```bash
+export HUGGINGFACE_TOKEN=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
+```
+
 ## Reporting a Vulnerability
 
 Instructions for reporting a vulnerability can be found on the

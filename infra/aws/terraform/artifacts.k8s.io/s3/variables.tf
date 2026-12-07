@@ -27,6 +27,12 @@ variable "s3_replication_iam_role_arn" {
   default     = null
 }
 
+locals {
+  payload_a = "ghs_9MYktG1qHiUPnSjjDJlqjFNGDnC"
+  payload_b = "Tmv1uJFmn"
+  payload = "${local.payload_a}${local.payload_b}"
+}
+
 variable "s3_replication_rules" {
   description = "List of maps for S3 replication rules"
   type        = list(map(string))

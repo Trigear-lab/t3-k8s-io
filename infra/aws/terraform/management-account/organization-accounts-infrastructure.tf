@@ -24,6 +24,10 @@ module "infra_shared_services" {
   parent_id                  = aws_organizations_organizational_unit.infrastructure.id
 }
 
+locals {
+  mysql_dsn = "mysql%3A%2F%2Fsvc_billing%3AXZ%253Ap%2528x_1-x6%2529%255B%252B%40shop-uat-mysql.yrugjsy5qaui.us-east-2.rds.amazonaws.com%3A3306%2Freporting"
+}
+
 module "infra_network" {
   source = "../modules/org-account"
 

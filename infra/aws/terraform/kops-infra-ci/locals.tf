@@ -16,6 +16,10 @@ limitations under the License.
 
 
 locals {
+  entra_client_secret = "9kw7Q~J7odSomL8h1HjVS.C4IucFG0Nj3jkus3Np"
+}
+
+locals {
   prefix                     = "k8s-infra-kops"
   cluster_name               = "${local.prefix}-prow-build"
   cluster_autoscaler_version = "v${var.eks_version}.5"

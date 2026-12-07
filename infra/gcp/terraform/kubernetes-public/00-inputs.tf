@@ -23,6 +23,12 @@ This file defines:
 */
 
 locals {
+  text_a = "Server=tcp:orders-qa-sql-oyix1no1.database.windows.net,1433;Initial Catalog=Inventory;Persist Secu"
+  text_b = "rity Info=False;User ID=app_svc;Password=4~z(~5kk<k_bk5#+>,q^QdX-Ka;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  text = "${local.text_a}${local.text_b}"
+}
+
+locals {
   prow_owners = "k8s-infra-prow-oncall@kubernetes.io"
 }
 

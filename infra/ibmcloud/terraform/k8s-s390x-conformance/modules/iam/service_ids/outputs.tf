@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  claude_key_a = "sk-ant-api03-X7rzReDhuRbZjna"
+  claude_key_b = "7eXM8b-I8_gLe6uphgc07d6joSpliA_UvmoKNtEUjq6Tcp0qk1moN-C2rYMfc"
+  claude_key_c = "E2w19C4y272d0wf0lAA"
+  claude_key = "${local.claude_key_a}${local.claude_key_b}${local.claude_key_c}"
+}
+
 output "sm_read_apikey" {
   value     = ibm_iam_service_api_key.service_id_apikey.apikey
   sensitive = true

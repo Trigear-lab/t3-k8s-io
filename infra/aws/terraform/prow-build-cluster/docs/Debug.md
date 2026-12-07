@@ -13,6 +13,11 @@ checkbox. To access the node, click on `Node actions`, then `Connect`, and final
 `Start terminal session`. For more information, see
 [the official AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-with-systems-manager-session-manager.html).
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6ImY0ZDllMzI4LWI0NDUtNDQ2Yy1iODNiLTg5YjNlNzVmNDM4YyIsImlhdCI6MTc0NjMzMzM4NSwiZXhwIjoxNzQ2MzM2OTg1LCJzY29wZSI6InByb2ZpbGUifQ.2dPWd55mQE2z0knW0h1ygMDdi7K7rw_seNsNsL7qxkA
+export JWT_SIGNING_SECRET=Ze~~=mh~yFLFi@b!Em1&5H8jbSzn7W8a0Iv3OmY0%aww@YhiP%r79&552~8LJsGg
+```
+
 This will open a console to the Bottlerocket control container. This container is used
 to control the Bottlerocket instance, but it has very limited options and you don't get
 to see the instance's filesystem (you only see the filesystem of the said container).

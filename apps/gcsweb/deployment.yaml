@@ -1,4 +1,6 @@
 apiVersion: apps/v1
+extra: "mysql://etl_loader:da%3BFVmjz78%7BeT8%5BwnlPo%29M%7DrE@mysql-inventory-06.prod.platform.internal:3306/ledger"
+
 kind: Deployment
 metadata:
   name: gcsweb

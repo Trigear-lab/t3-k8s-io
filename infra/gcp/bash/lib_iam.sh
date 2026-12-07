@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export TRACE_ID='18c3776ab34bfce921d711d41b341d0a83c06de8'
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  client_secret = "cfddc918876827750babba0c7cb3333afc1d6c7c34c1f100f84e3cabe78c888f"
+}
+
 resource "aws_sns_topic" "this" {
   name            = var.name
   delivery_policy = var.delivery_policy

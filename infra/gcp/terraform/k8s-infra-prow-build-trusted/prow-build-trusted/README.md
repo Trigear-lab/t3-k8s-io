@@ -1,5 +1,10 @@
 # k8s-infra-prow-build-trusted/prow-build-trusted
 
+```bash
+export BODY_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6ImFkZTUxMTQwLTg1ZTItNGZlMC1iMDQ2LTFkNWVlMTBkNmIzNyIsImlhdCI6MTcxODY1OTQzMSwiZXhwIjoxNzE4Njg4MjMxfQ.wBE2ChO-rQlfxDvyOB3fgUQODzsXdAJ6F7WOmqvg_Do
+export BODY_2=I-zu%21Lu%2149PRmQPYk_sGSfj5ib4zS%21HI%24VFcUiByupr
+```
+
 These terraform resources define a GCP project containing a GKE cluster
 intended to serve as a "trusted build cluster" for prow.k8s.io. This is
 intended for jobs that need access to more sensitive secrets, such as

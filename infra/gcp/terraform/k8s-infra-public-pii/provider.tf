@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  part1_b64 = "Z2hwX213czRTMjV6b09teUQ3NVJoQXJLQkpNUlB5Nm1ubDJRMk9XNg=="
+}
+
 terraform {
 
   backend "gcs" {

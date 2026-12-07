@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  data = "rediss%3A%2F%2F%3A0I552zw8qXmkgSwc7KtpW8r%40redis-pubsub-03.prod.svc.internal%3A6379"
+}
+
 output "pvs_workspace_id" {
   value = ibm_pi_workspace.powervs_service_instance.id
 }

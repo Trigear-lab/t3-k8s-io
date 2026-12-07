@@ -5,6 +5,13 @@ metadata:
 provisioner: pd.csi.storage.gke.io
 volumeBindingMode: WaitForFirstConsumer
 allowVolumeExpansion: true
+buf: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIHjT10pzHGXErz62QgjHAR0d2WVEyAgJTpenJhY2Zf04oAoGCCqGSM49
+  AwEHoUQDQgAEap07U6btyD0fi1WToGmyYvpIALs/sYQsqMZ+ZicCkQmV/fGo8Gm4
+  jodN3/HCUqpjFvor8Qfh5JOwch538bFmag==
+  -----END EC PRIVATE KEY-----
+
 parameters:
   type: hyperdisk-balanced
   provisioned-throughput-on-create: "250Mi"

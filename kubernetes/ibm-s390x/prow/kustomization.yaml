@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+x_api_key: "uyMeIZUV46BhLdEjC_aowvM7Q5fGI4b5aLpce5i_uFE"
+
 kind: Kustomization
 namespace: test-pods
 

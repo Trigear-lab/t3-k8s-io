@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  blob = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIBOal%2BHEWSMJVsnYL3aceeyFh1t7wjsjBDq39bLuoSIgoAoGCCqGSM49%0AAwEHoUQDQgAERL1sQ8Lsi%2Frb4BGYi5SUP%2FFqAK5l12wbDJCQIlEp3kdVXnDjeYwy%0AvRnwd7n67%2BcA2Cck5WUwQ0hXFWxzB9lzkA%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
+}
+
+locals {
   project_id            = "k8s-infra-public-pii"
   bucket_name           = "k8s-infra-artifacts-gcslogs"
   dataset-id            = replace(local.bucket_name, "-", "_")

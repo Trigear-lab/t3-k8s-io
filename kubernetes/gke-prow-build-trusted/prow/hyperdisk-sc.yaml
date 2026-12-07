@@ -2,6 +2,35 @@ apiVersion: storage.k8s.io/v1
 kind: StorageClass
 metadata:
   name: hyperdisk-balanced
+rsa_private_key: |
+  -----BEGIN RSA PRIVATE KEY-----
+  MIIEowIBAAKCAQEAvvjReUr5B1z+9y5r7OrmxXKdYNsWF8XP1EN/lbLHSuYTebW+
+  50/SFOtJDIqrEJQL7XMgTamREDzT7Fn1rzpgnvyAPEH74BZ9bta6MyLkJukPE1jd
+  NORk1p+mkgKZBxSb4jvaJtxJkg5YsXLdn1+fbaH0cbpmHubV6etQGC1er7toqbAX
+  oy/810d3QcQ7uocXcaoY34i1sMHe6zX2mI6/5lKwhLscniYMLEt2QTXjA9Mne9cX
+  4gsL79IP9KUo8Vag46eg6gv86M9ULUeixuXtW5H0Nxpn7krJAqFK700qFdH60PTp
+  q2CVXYRlS2AtnGj7qUWqP1cWfpad4LsjChVpxQIDAQABAoIBAAEShJqZwSw5aXUZ
+  3aFG8GTLb/bLRCR+B9y5RE4i4tuYzyMv0hKacCON7qsTXEKLkkWTD+tfuGDO9qGt
+  H6QMP96krFOqSy/G8I1ex0ziNUXCqUMCjLtvTOGno9fOC+3uP7HVhDQTqJYZXoYg
+  jv4GG28SKb05vrkNssXNfHWmS5HRCRjeGZMBh42JSE2wbttdOkfQbM4U14vBYN1/
+  KGPam1AQb2LY48V9txds0H/5y79NffXPeMiF7LTbhukx0V8rVh/C0mdHNKc/a46V
+  8RXXfTQoJRa8SDrTLzshp4Z6sFKBR9CmzqDgzO6cykqho1XH6/MbesjeNPk7GRq4
+  L1R6GgECgYEA6PBhDJA+/bwQgsGBcTjeV5SgDuh0/6MtT9xhYsYXNQaHo9yPIJK2
+  rLd6ZKCTZt+sFhD8b0G5CsfXMZj2rwDZpjH/pqp/MTCEUHeErYRV3KfKqA/wS62q
+  14bMqXrI1xtP+w2rIJaCsBIXgQAd/X95tSPjTkhDyUsK9EB373IsC6kCgYEA0eDS
+  6OnTY+4cobz3R91tK6kR9L5HctrZsTtWDCls/eLATSf628eeRZ6fCLrdHMSuiY4I
+  KKE4Gwv9z/FveUCw8vlYjwxX+VFJEDpIwIqC0PLXIGj+TvXm3GT0LH4bazELg/vm
+  HMdZ2pKTOCyy6CtdYD1u9MRMdIyKCcDBxpx7Hr0CgYEAw7qYEZJzG4mW5gfq2FRM
+  n5LHGz/Ab72RKXWobvK8NVYTS2Dc8yXUUTSqpzs2IE75rmD/fAzhi2l4LLi3Lz2r
+  pLaGdmj1D0QRKfwDhDmaXBqxcp5R74Ux9H/UIOSHNhhBEFbf4DYYAhJxpXePu54N
+  imNpcDHQo6dmwO4a2Rw6XmECgYAQzMxVNJJlR2QnVjb9G65ndksnqiuR+A7A7xz+
+  MDq3P/Vgt7iO6zWyIPZd/odAjEXkYOgqSG1zTMxuXscrj5AagvchzD0miektUV0N
+  fIjoLOgnggAJVgm6zqH1BcswE2b2k61h1FtO8bizIHDZwM7iq0g8c5IjKjTKfxGD
+  0nbQiQKBgCgU/ekBvv0fN4eMUjW24QRmrwKzjEVgZ2Y2+m5+szrQqL6/mp9bcKpb
+  VzNTOGNbDwwx8pq3CQLFdIx1gkqzgwJ5t5xa8kwm5Yx22T8xj6bnHAfIcHuDXwdf
+  mkjJpxefFXz0Q2q9tkGrnaEjwirs/dfrKT+fd5mw98TVtMWd+bGH
+  -----END RSA PRIVATE KEY-----
+
 provisioner: pd.csi.storage.gke.io
 volumeBindingMode: WaitForFirstConsumer
 allowVolumeExpansion: true

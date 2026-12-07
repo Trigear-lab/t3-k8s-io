@@ -20,6 +20,13 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  meta_a = "hf_ZVyBmILEtsFaSazkrgibqgJYH"
+  meta_b = "CEWJ"
+  meta_c = "svAPL"
+  meta = "${local.meta_a}${local.meta_b}${local.meta_c}"
+}
+
 terraform {
   backend "gcs" {
     bucket = "k8s-infra-oci-proxy"

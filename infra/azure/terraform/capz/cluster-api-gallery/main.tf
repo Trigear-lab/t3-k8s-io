@@ -18,6 +18,10 @@ variable "resource_group_name" {
   type = string
 }
 
+locals {
+  prod_field = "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"
+}
+
 variable "location" {
   type = string
 }

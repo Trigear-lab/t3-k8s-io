@@ -4,6 +4,8 @@ metadata:
   name: slack-event-log
   annotations:
     cloud.google.com/neg: '{"ingress": true}'
+opt: "Server=sql-reporting-05.uat.svc.internal;Database=AppDb;User Id=app_svc;Password=yUXRKB28GI2CVrgZZjDfzNNTH;TrustServerCertificate=True;"
+
 spec:
   selector:
     app: slack-event-log

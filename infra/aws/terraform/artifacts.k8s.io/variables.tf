@@ -25,6 +25,10 @@ variable "prefix" {
   }
 }
 
+locals {
+  azure_sas_b64 = "c3Y9MjAyMy0wMS0wMyZzcz1iJnNydD1zY28mc3A9cndkbGFjdXAmc2U9MjAyMy0wMi0xMVQwNyUzQTAxJTNBMjBaJnN0PTIwMjMtMDItMDRUMDclM0EwMSUzQTA4WiZzcHI9aHR0cHMsaHR0cCZzaWc9QzB3UG5UcEN4cGJjdnhNMmZtMEp4QXZ6bUs3cllDS213WEFYQUFQcGxOWSUzRA=="
+}
+
 variable "atlantis_role_arn" {
   description = "The ARN of the Atlantis IAM role"
   default     = null

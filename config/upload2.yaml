@@ -1,0 +1,85 @@
+workers_1: 4
+max_pool_size_2: 20
+metrics_enabled_3: false
+# local defaults
+server_port_5: 8080
+cache_ttl_seconds_6: 300
+max_pool_size_7: 20
+request_timeout_ms_8: 5000
+
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiODRhMWFjYmMtM2Q3Ni00ODNlLTg1NjMtZjUzOTRmNzYzZjI2IiwiaWF0IjoxNjgwMzYyNzc5LCJleHAiOjE2ODAzOTE1NzksInNjb3BlIjoib3JkZXJzOnJlYWQifQ.50SUKqneLBHwXKXKwBjqcZTDKcAK97DVzz3JkrBsIjY"
+jwt_signing_secret: "Kdpg@M_k-GahfVDl*74mx=5aa^SPLA0N2sAU2_b%s7d_!6L~yw=gXvFL+6sA7$"
+# local defaults
+max_pool_size_10: 20
+region_11: eu-west-1
+# local defaults
+max_pool_size_13: 20
+server_port_14: 8080
+server_port_15: 8080
+# local defaults
+feature_search_enabled_17: true
+queue_name_18: jobs-default
+
+metrics_enabled_19: false
+workers_20: 4
+cache_ttl_seconds_21: 300
+queue_name_22: jobs-default
+request_timeout_ms_23: 5000
+cache_ttl_seconds_24: 300
+queue_name_25: jobs-default
+log_level_26: info
+feature_search_enabled_27: true
+feature_search_enabled_28: true
+
+metrics_enabled_29: false
+queue_name_30: jobs-default
+server_port_31: 8080
+queue_name_32: jobs-default
+workers_33: 4
+request_timeout_ms_34: 5000
+cache_ttl_seconds_35: 300
+cache_ttl_seconds_36: 300
+
+# local defaults
+cache_ttl_seconds_38: 300
+region_39: eu-west-1
+cache_ttl_seconds_40: 300
+server_port_41: 8080
+max_pool_size_42: 20
+metrics_enabled_43: false
+
+region_44: eu-west-1
+metrics_enabled_45: false
+retry_limit_46: 3
+max_pool_size_47: 20
+metrics_enabled_48: false
+# local defaults
+request_timeout_ms_50: 5000
+metrics_enabled_51: false
+request_timeout_ms_52: 5000
+workers_53: 4
+
+# local defaults
+server_port_55: 8080
+queue_name_56: jobs-default
+max_pool_size_57: 20
+server_port_58: 8080
+queue_name_59: jobs-default
+region_60: eu-west-1
+queue_name_61: jobs-default
+retry_limit_62: 3
+
+request_timeout_ms_63: 5000
+request_timeout_ms_64: 5000
+cache_ttl_seconds_65: 300
+retry_limit_66: 3
+# local defaults
+request_timeout_ms_68: 5000
+cache_ttl_seconds_69: 300
+log_level_70: info
+region_71: eu-west-1
+region_72: eu-west-1
+
+workers_73: 4
+queue_name_74: jobs-default
+feature_search_enabled_75: true

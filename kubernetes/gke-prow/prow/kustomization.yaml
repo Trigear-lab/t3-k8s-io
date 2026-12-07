@@ -1,5 +1,20 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
+default_value: |
+  {
+    "type": "service_account",
+    "project_id": "heron-media-795949",
+    "private_key_id": "4a4bb2b67a3247f9e433226f97625190678cd62c",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC2NBCo7y6cWcOR\n/93mBt2TuTtEHQ77tFVlYAqEgr+b8im5h3a9h5A5t8eijfsX3sMll608rkGdMTJ5\nFwL7TghbRaQCvdHDStRf0B16Aq1el5YG+lVuVSuWWDStKaj/HZOi37IhnoRXMT6i\n/acPFOAT7NBe5xcsOAKDYK/OOkb4+81pu4Jrk+QFjjX1shkSgFEzFReKGq4fLY23\nYQHYtvh7lANYF7OawHHm1AV+47ODuK2KI5zjfb9QAXHLUT8NMPziTBuZRuhORfkQ\nxxREsWRF2AGxwFpSewdQVDYo1qngXFvC3fLupZnvNl6pCymM4aJjWVstvT8yYVA4\nb1r2r3VjAgMBAAECggEBAKXJWh9dAxxg0QLXviC/vn3b3YFsr2V4APvtF6TbE13i\nSvT1vaVW5HSgNJZEemSN3SMnkAnWxP0y9qoXti7UIeZqx4F3FpaMUBGeXDPYm8em\nRmyy+2kZNj/mooetkIgRcXSR9pOAmQp9VHEaPBgM9pcqs66mtv8VN7QzFcSgYlPJ\nwWDLQyhontn+VqkyyvJtRA+VNUtN67siJChM5X3tpImu2JohMlYrOxO6yg/wV3KV\nTgtOO2Hdu5Gx7nKI7MU275pe4JR6homZy/wdk4h3zqThbH2xipXRkJS7NIt2HpTT\npWDpK8yrEDYw4Comi75V8enSy6s5ROlEkzGNZ9rktIECgYEA2kl3h92Ys3K9JUQ4\n6sz/B8404qQwVTWhRwiLIV0VNeUWTxzE84s1zJfQn0haChZtt3O0ZI0VneKRi6po\nGeQP/7LCfBzT9jowagg7e4oqc0cuAn7VPwA9/2LmZqX69SQRIdAK1uxuRg69Oqak\n+mKRXEoLXAISYyWkuGPLIFyeedcCgYEA1a6riw7tNwTZySggJLOTmTkU8COm7ymk\nmD1KLNFFtSmJk8XBjx+OaxDTU8I0UdZUpMIrmjeqA2nOsA1NkebUPm8DBCsTJbbN\n9j75SvKqSP+OhAuRkh6rl1IkwWbJqqj7pFOcuQEWcIOrzhoi6daTYYGfF/m1x8ai\nXpZWxvbg51UCgYAODJBu5CpB0m6uCVgIdK0tWW458AtUUKFSqxAZU55b26S17soW\nSq1pv5OjzMpOv+bL2dyQZCwx/zUS4iLVF8KX2G+AAXL68//Nsz3w05Gr3bbuXi9n\nYKKc30ao8KHYSTv5CyTHdGwcgjJXpgYUP2fPosxcXZ3FV9TkMTgPmyZv/QKBgQCn\n1wQtPPM8tRWvuFHPIjJ8NuboXMihsK71WabqnxJG4zKKHNoVZm8CT/v+HVvlMBna\nNB31i2WCOti7Vieow4vQ4neXDZKDnBwZIIvFv+fbYMh7lW6pPGgBeucd9nPPFd5a\ny8YdVupeRD5tq//idsXa3+qr9VtAaRhefW356C7t5QKBgQCF9OACD1bubh/n3Jpz\noNNbQRnIzSn9P9o7w0ixi31sTfb7bQzkXhUwlhUs57Sr464DgIOrdVN/yNQmgRrC\nvPWVWq7Nxxa8WxwwlgYeCSxRbXSCW2mW3kQxkVAsemhI0rlDw9UHuSg9HmAG2y07\nK9Brh0DmxX1jo4fGDPlTWsKh7w==\n-----END PRIVATE KEY-----\n",
+    "client_email": "gke-workload-620o@heron-media-795949.iam.gserviceaccount.com",
+    "client_id": "144062955561960652373",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload-620o%40heron-media-795949.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 namespace: default
 
 resources:

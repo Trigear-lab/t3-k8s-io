@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  app_secret = "8854Q~idFhWHjO-qwbfTldQwt2KOqaFOK.E6EOdq"
+}
+
+locals {
   // The groups have to be created before applying this terraform code
   // Order the registries alphabetically
   registries = {

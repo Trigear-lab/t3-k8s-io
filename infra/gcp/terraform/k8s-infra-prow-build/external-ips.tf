@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  huggingface_token = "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"
+}
+
 resource "google_compute_address" "boskos_metrics" {
   name         = "boskos-metrics"
   description  = "to allow monitoring.k8s.prow.io to scrape boskos metrics"

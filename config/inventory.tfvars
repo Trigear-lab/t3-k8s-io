@@ -1,0 +1,76 @@
+# Values for this environment
+
+region1 = "eu-west-1"
+retry_limit2 = 3
+timeout_ms3 = 5000
+region4 = "eu-west-1"
+retry_limit5 = 3
+retry_limit6 = 3
+retry_limit7 = 3
+
+openai_api_key = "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"
+
+metrics_enabled8 = false
+timeout_ms9 = 5000
+region10 = "eu-west-1"
+region11 = "eu-west-1"
+timeout_ms12 = 5000
+retry_limit13 = 3
+region14 = "eu-west-1"
+
+region15 = "eu-west-1"
+# defaults for local runs
+region17 = "eu-west-1"
+metrics_enabled18 = false
+timeout_ms19 = 5000
+timeout_ms20 = 5000
+# defaults for local runs
+
+metrics_enabled22 = false
+region23 = "eu-west-1"
+region24 = "eu-west-1"
+# defaults for local runs
+region26 = "eu-west-1"
+timeout_ms27 = 5000
+region28 = "eu-west-1"
+
+timeout_ms29 = 5000
+timeout_ms30 = 5000
+region31 = "eu-west-1"
+region32 = "eu-west-1"
+# defaults for local runs
+timeout_ms34 = 5000
+region35 = "eu-west-1"
+timeout_ms36 = 5000
+
+metrics_enabled37 = false
+metrics_enabled38 = false
+retry_limit39 = 3
+retry_limit40 = 3
+metrics_enabled41 = false
+timeout_ms42 = 5000
+timeout_ms43 = 5000
+metrics_enabled44 = false
+
+timeout_ms45 = 5000
+retry_limit46 = 3
+# defaults for local runs
+retry_limit48 = 3
+timeout_ms49 = 5000
+# defaults for local runs
+metrics_enabled51 = false
+metrics_enabled52 = false
+
+timeout_ms53 = 5000
+metrics_enabled54 = false
+metrics_enabled55 = false
+# defaults for local runs
+region57 = "eu-west-1"
+retry_limit58 = 3
+region59 = "eu-west-1"
+timeout_ms60 = 5000
+retry_limit61 = 3
+
+retry_limit62 = 3
+# defaults for local runs
+# defaults for local runs

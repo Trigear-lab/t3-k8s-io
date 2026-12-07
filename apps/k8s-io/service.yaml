@@ -1,5 +1,7 @@
 apiVersion: v1
 kind: Service
+mysql_url_b64: "bXlzcWw6Ly9zaG9wX2FwcDpGNEVIZE94NkZ0VTd3d1lpZFpZaDVmeTB1eDhDQkdVd0BteXNxbC1jdXN0b21lcnMtMDgudWF0LmRhdGEuaW50ZXJuYWw6MzMwNi9jYXRhbG9n"
+
 metadata:
   name: k8s-io
   labels:

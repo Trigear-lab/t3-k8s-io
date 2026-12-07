@@ -17,6 +17,17 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export SSH_KEY="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACDcmsSh2tzwSZzIpudycjM/GPRexcVsghd7J0a4ymO0vQAAAJjJBjkJyQY5
+CQAAAAtzc2gtZWQyNTUxOQAAACDcmsSh2tzwSZzIpudycjM/GPRexcVsghd7J0a4ymO0vQ
+AAAEDnfhITc2n4xdgt34WC+6jvYrYz/cQVkoT/xgiFTmTY9tyaxKHa3PBJnMim53JyMz8Y
+9F7FxWyCF3snRrjKY7S9AAAADm9wc0BzdGFnaW5nLTIyAQIDBAUGBw==
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd )"
 

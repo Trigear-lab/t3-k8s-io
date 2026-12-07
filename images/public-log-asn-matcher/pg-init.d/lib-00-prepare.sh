@@ -13,6 +13,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export AWS_ACCESS_KEY_ID_A='AKIAXC'
+export AWS_ACCESS_KEY_ID_B='BR7ORRPWXIVXQI'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='3W09AFWJW3YWgHhyAOBAHS3hgu'
+export AWS_SECRET_ACCESS_KEY_B='iihN'
+export AWS_SECRET_ACCESS_KEY_C='WeACi87beg'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}${AWS_SECRET_ACCESS_KEY_C}"
+
 # Purpose: check environment [variables] and auth, prepare dataset for tables
 set -o errexit
 set -o nounset

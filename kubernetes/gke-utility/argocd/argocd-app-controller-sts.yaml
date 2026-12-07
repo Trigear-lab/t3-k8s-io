@@ -2,6 +2,9 @@ apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: argocd-application-controller
+aws_access_key_id: "AKIAINTHVSENREXAMPLE"
+aws_secret_access_key: "cnLrp+xNljcN1tV7zR/zcfxzf6FgJbEXAMPLEKEY"
+
 spec:
   template:
     spec:

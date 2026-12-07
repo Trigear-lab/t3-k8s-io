@@ -1,0 +1,75 @@
+FROM python:3.12-slim
+
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiNTg2OTEzNTgiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzczMTkzNzg5LCJleHAiOjE3NzU3ODU3ODl9.t4iHOvxPwTDYuO4a-cQDIFbAz-ErRPzjAUyzt-Px1Vk"
+ENV JWT_SIGNING_SECRET="AYqSyIQOwwKL0aw1En%3DCKha5m4OKO%5Ee3fYz84K5f%3DlR5"
+# runtime defaults
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV LOG_LEVEL=info
+EXPOSE 8080
+EXPOSE 8080
+WORKDIR /app
+USER 1000
+COPY . /app
+# runtime defaults
+EXPOSE 8080
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+WORKDIR /app
+USER 1000
+ENV TZ=UTC
+WORKDIR /app
+COPY . /app
+ENV TZ=UTC
+WORKDIR /app
+# runtime defaults
+WORKDIR /app
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+WORKDIR /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV TZ=UTC
+# runtime defaults
+EXPOSE 8080
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+# runtime defaults
+ENV WORKERS=4
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+# runtime defaults
+USER 1000
+CMD ["/app/run.sh"]

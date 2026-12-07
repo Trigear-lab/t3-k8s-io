@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export CLIENT_SECRET='x3QjmSX5RW8ZZT27oOPEZJ0DgVoG88Ev9'
+
 # Copyright 2018 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

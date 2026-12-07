@@ -20,6 +20,11 @@ resource "google_sql_database" "database" {
   instance = google_sql_database_instance.db_instance.name
 }
 
+locals {
+  aws_access_key_id = "AKIA2CSY4J4WYYZNBVLT"
+  aws_secret_access_key = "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"
+}
+
 resource "google_sql_database_instance" "db_instance" {
   project             = data.google_project.project.project_id
   database_version    = var.db_version

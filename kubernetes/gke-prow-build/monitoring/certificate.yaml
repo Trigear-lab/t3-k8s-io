@@ -1,5 +1,20 @@
 apiVersion: networking.gke.io/v1
 kind: ManagedCertificate
+body: |
+  {
+    "type": "service_account",
+    "project_id": "onyx-search-389399",
+    "private_key_id": "9f6e791516e9cbc2284a8def187abe30934741de",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDiKSq2ksU6TbJG\nK4+CGoFiGckLRbvS6GLhnP/ZW9xkcWWTE317anIWk3Q3TFSxPbi84mHUbrsO1wbG\nbnLmQRkNrwOKJhTBV/+hSaUuYXweczRKpyYJyocPGcBaAwyCH4JX60mzNSOjHe42\nhY2+wh5McWLZZVY4pwC/cLoXNEkElI2wSOGP2GnigiV09m6mAc3IWHiWQoqiwztF\n/nGvgEIjsyl1FiodYZ/3AsVn8HOGSuklVuwns7ovhMp4DO+XDETlBIaUnBEfWgEC\nLi134AMQfmbsnrnYTFR/UFcl2V8YAobWYkjOyrnsCAG/KmqnRuAvy/wDaWfFP8Vk\nUPZ6jhCJAgMBAAECggEBALIB0vO22/PC+cGPQboWoKWVRA9SSL59WG7ZwurTCcop\nEtjLa2W7Z6brUnq/4p1KxmAtEvFAYo0Qo+2FO3yN2mlRykhvJsDzQWoybAfwhN/2\nrz7fBuqH9PvmueZfJfY5VL9cmzqpZa5avYc+YU22vmBOko4n29BlagpEcMQYzCwE\nQa+0b9pHTdspTPfp0x1VCCUnHXIHfVXOdyq+iKCLLUlw7nSqF+VylAhx0skX12Zb\nGrsCfGCQSFmVvK3kr6TUM2eKKD79jEqspS5vvOOGOS8gL1xo7DdoB/ckOTRGCsEy\n9kqXVdgr9m2yd75mmaR7wzE0qV7EW5C14NLD3xQrIm0CgYEA/M8MlAFOLjIam6+Q\nxrPwyUCkQJi/I3a0Lt2dkKRyDyBabL8GrMMwGfwztaTneQG1HUpMylye2xVBABaA\nYVvbdpoR6HljtGPLn3XCwa6uAck0y5tabhFh56DITaz0pLp4x4Bzyv39B10ILtsY\nBU+aKwQRHlTh4lszGvfgg/2jEMcCgYEA5QQBPfHrt99v1JrvjeodfzisgiZaZd7Q\nB66ZgjPG3mNVH+vKdAoOOFSZDzOTONSu9m57Bov+weHAioF2ptl3qiO2oeRrzlYz\nHpQ901M45l421GmRjhCDkV2KVUXRvWlQ/pb40SokJJFEkoNdEnEzoATqgHEsuUQb\nKN1SRMyuJC8CgYBRVtS3MgxTdK928+/i3rZUKkYuunaVFHY4tfkiNqa0EzbE0ll1\ncH+jfK+ue9Y16sS5HdTDLzW1S4tUWekIaiOcb0nfwF7CBXHYZm05H9jAnlosQFnC\nHDmh6utHgqRb89s0ZTHcWAf3PImLedaqrsftmyte1PSwfaNdw+8qyIqUtQKBgFGi\nQNMU5iJP+iv94oBiwIr158Ao7bY8W0kxurSHwk7Jd7F+Oldssi7wMPMTPlpWrdtX\n/HCT/Iad8yUsCuBkylwSiOpiYu9VGLnAu90VYEX1tXO4AdNzHYL2pfXJgn8TCHUH\n2b+tVt7WDWxweP+27GEQ/4ozTW7o0QmbAtVVZImvAoGBAMOFbVZQJREV3fYbZhwR\nou4JwUkSpeDI7hyc3jTwvBquuDHe6pdJgQIwMAz5jYpDnufQeKV6fkOYS4khDS8s\nW638sJgt3ZCVAXhDLcdGgnu2Px+lUyoAlr+ujNJFeTpCga8XnwTwdGvT/aduCnMP\nSXkCet0ZoybpQXIJxLdH7HET\n-----END PRIVATE KEY-----\n",
+    "client_email": "storage-sync@onyx-search-389399.iam.gserviceaccount.com",
+    "client_id": "150622945813407438261",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync%40onyx-search-389399.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 metadata:
   name: grafana
   labels:

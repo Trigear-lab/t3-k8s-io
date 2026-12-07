@@ -1,5 +1,9 @@
 # gke-prow-build-trusted
 
+```bash
+export GH_INSTALLATION_TOKEN=ghs_TrKYkZ9lfn0xmM8KKeTDtoxWG6DidP1RrQzV
+```
+
 `gke-prow-build-trusted` is the production GKE Prow build cluster for Kubernetes CI's Trusted Jobs.
 jobs.
 

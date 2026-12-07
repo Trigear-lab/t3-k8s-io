@@ -14,6 +14,9 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export AWS_ACCESS_KEY_ID='AKIASTHIGTJQWJXSRX2P'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # This script creates & configures the project that governs access to GSuite
 # APIs.
 

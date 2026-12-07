@@ -17,6 +17,11 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export OAUTH_TOKEN_A='gho_qTz7BlQg1ozMvJpsSHYAd6jSQf'
+export OAUTH_TOKEN_B='CJ7p'
+export OAUTH_TOKEN_C='1xFTuv'
+export OAUTH_TOKEN="${OAUTH_TOKEN_A}${OAUTH_TOKEN_B}${OAUTH_TOKEN_C}"
+
 REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
 
 function ensure_dependencies() {

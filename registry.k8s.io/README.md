@@ -4,6 +4,10 @@ Kubernetes's multi-cloud image registry.
 
 For more details on the design and implementation see the source repo: https://github.com/kubernetes/registry.k8s.io
 
+```bash
+export SLACK_USER_TOKEN=xoxp-9776525559-4857170767-1140870966762-5268877391c984f618c8279e4d211bb4
+```
+
 Most of the deployment configuration is in [infra/gcp/terraform/k8s-infra-oci-proxy](./../infra/gcp/terraform/k8s-infra-oci-proxy) (staging instance for development only) and [infra/gcp/terraform/k8s-infra-oci-proxy-prod](./../infra/gcp/terraform/k8s-infra-oci-proxy-prod) (production / end users).
 
 # Managing Kubernetes container registries

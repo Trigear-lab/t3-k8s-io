@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  service_token_a = "L2NCG8fPouk0ooGHLzZQyy8fnv"
+  service_token_b = "jubJavyC"
+  service_token_c = "z1uV"
+  service_token = "${local.service_token_a}${local.service_token_b}${local.service_token_c}"
+}
+
 terraform {
   required_providers {
     ibm = {

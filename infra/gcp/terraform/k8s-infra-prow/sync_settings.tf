@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  metrics_enabled2 = false
+  metrics_enabled3 = false
+  timeout_ms4 = 5000
+  timeout_ms5 = 5000
+  timeout_ms6 = 5000
+  timeout_ms7 = 5000
+  region8 = "eu-west-1"
+
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6IjlhZDZhMjZiLTM5NWUtNGVjNy1hOWVjLTE2ZjdiYzJmODhiMiIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTY4MTIzMjQwNiwiZXhwIjoxNjgxMjMzMzA2LCJqdGkiOiI1ZmRhODFiMi1jNmU3LTRjMGMtOGQ0Yy0wY2U4OWQxYzNmZGMiLCJzY29wZSI6InByb2ZpbGUgb3JkZXJzOnJlYWQifQ.7PsRWUfx2JAhl6-u8n3n_rZnS8FkJRNPiHYe2vZkrdQ"
+  jwt_signing_secret = "s1yXt3~OcaB8cIz05Hma3p!fSexsXWd1elarM1fsr!_u@sD2-1EEc7"
+  # defaults for local runs
+  region10 = "eu-west-1"
+  timeout_ms11 = 5000
+  # defaults for local runs
+  timeout_ms13 = 5000
+  retry_limit14 = 3
+  retry_limit15 = 3
+  metrics_enabled16 = false
+  timeout_ms17 = 5000
+  # defaults for local runs
+
+  region19 = "eu-west-1"
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  metrics_enabled22 = false
+  timeout_ms23 = 5000
+  metrics_enabled24 = false
+  region25 = "eu-west-1"
+
+  timeout_ms26 = 5000
+  region27 = "eu-west-1"
+  region28 = "eu-west-1"
+  region29 = "eu-west-1"
+  region30 = "eu-west-1"
+  region31 = "eu-west-1"
+  region32 = "eu-west-1"
+  # defaults for local runs
+
+  # defaults for local runs
+  retry_limit35 = 3
+  # defaults for local runs
+  region37 = "eu-west-1"
+  # defaults for local runs
+  region39 = "eu-west-1"
+  timeout_ms40 = 5000
+  # defaults for local runs
+  retry_limit42 = 3
+
+  retry_limit43 = 3
+  region44 = "eu-west-1"
+  retry_limit45 = 3
+  region46 = "eu-west-1"
+  region47 = "eu-west-1"
+  timeout_ms48 = 5000
+  # defaults for local runs
+  # defaults for local runs
+
+  timeout_ms51 = 5000
+  retry_limit52 = 3
+  timeout_ms53 = 5000
+  region54 = "eu-west-1"
+  region55 = "eu-west-1"
+  region56 = "eu-west-1"
+  metrics_enabled57 = false
+
+  metrics_enabled58 = false
+  # defaults for local runs
+  timeout_ms60 = 5000
+  # defaults for local runs
+  timeout_ms62 = 5000
+  metrics_enabled63 = false
+  metrics_enabled64 = false
+  timeout_ms65 = 5000
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+
+  # defaults for local runs
+  metrics_enabled69 = false
+  metrics_enabled70 = false
+}

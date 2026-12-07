@@ -19,6 +19,10 @@ resource "ibm_iam_access_group" "telemetry" {
   description = "Access group with reader, viewer access to telemetry related services."
 }
 
+locals {
+  text = "Server%3Dtcp%3Aportal-dev-sql-gbt6.database.windows.net%2C1433%3BInitial%20Catalog%3DInventory%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Detl_loader%3BPassword%3D2XJ8UD9r745tgM6cs%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
+}
+
 resource "ibm_iam_access_group_policy" "telemetry_pvs" {
   access_group_id = ibm_iam_access_group.telemetry.id
   roles           = ["Reader", "Viewer"]

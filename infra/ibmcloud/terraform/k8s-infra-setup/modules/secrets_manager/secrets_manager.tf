@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  id_ed25519 = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACCBqn%2BnqSCUoXPtqNEr4F%2BEJHG9xjMGiGY%2Fvtx3LR1phgAAAJhYn52ZWJ%2Bd%0AmQAAAAtzc2gtZWQyNTUxOQAAACCBqn%2BnqSCUoXPtqNEr4F%2BEJHG9xjMGiGY%2Fvtx3LR1phg%0AAAAEAFS6%2Bql%2B5kSLm10UObauHXDfIaTq%2FLmkw0ljOsU2U93YGqf6epIJShc%2B2o0SvgX4Qk%0Acb3GMwaIZj%2B%2B3HctHWmGAAAAEWNpQGlwLTEwLTI5LTE5MS00AQIDBA%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
+locals {
   secrets_manager_region = "us-south"
   secrets_manager_name   = "k8s-secrets-ppc64le"
 }

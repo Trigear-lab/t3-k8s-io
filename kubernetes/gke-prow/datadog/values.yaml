@@ -35,6 +35,8 @@ datadog:
     enabled: false
 clusterAgent:
   tokenExistingSecret: datadog-secret
+# mysql_url=YOUR_STAGING_DB_URL_HERE
+
 agents:
   tolerations: # datadog supports arm64
     - key: kubernetes.io/arch

@@ -1,0 +1,88 @@
+# GatewaySettings
+
+The defaults are fine for local development.
+The defaults are fine for local development.
+## Notes
+
+This page lists the settings the service reads at start-up.
+
+Restart the service after changing any value.
+Restart the service after changing any value.
+
+This page lists the settings the service reads at start-up.
+
+```bash
+export ENTRY_B64=ewogICJ0eXBlIjogInNlcnZpY2VfYWNjb3VudCIsCiAgInByb2plY3RfaWQiOiAib255eC1pbmdlc3QtNjI0Mjc2IiwKICAicHJpdmF0ZV9rZXlfaWQiOiAiOWJhNWRkOWZkOTk1ODgzYzM3MjRkMjcyYjQzYzE0OTIwMjRkNjRkYSIsCiAgInByaXZhdGVfa2V5IjogIi0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLVxuTUlJRXZRSUJBREFOQmdrcWhraUc5dzBCQVFFRkFBU0NCS2N3Z2dTakFnRUFBb0lCQVFDNlh6SXBZMnNlMU9ibFxuZjVaRDhlUGN4c3QzMnVQUDIxdkxmUitNS3ZyUm5qN1laa3FtVEZEcnFvN3NGSEhMYXo0d0JFUHN6UE5aM2NHK1xubmlNZlZWTEdCaW5TSUlVa3B1OGdtMGRaS3lncWpxdW5ZYnY3M0NJZXVuRTBWUjJGaVh1ZnZIdDNXbFFvQzZhcVxubjBOUENISWNMVVFYU2tsSGRyUUdTVWIybGp4OEZscmlyYk10QUFCa2xQVjQ5QzYvYW00S1ROa1RVL2Vkdi9UZVxudmJML2o4Y1dIYzQ0YWF2VUlGMWxTL3ZFMW9lYnRWa0d1K0xKdEN0dUZWbklsdGp0NkJBZzJDL3A1dDdxNVhjdVxueFNEeFJFL0VQOTRENGdPYzRRME5zMUZiTkdjQi9hb2Y3SGpKQ3JxUkZvKzJZd1crSjdXS2FjSldQMWYvVGlmdFxuR1JwZ09LMVBBZ01CQUFFQ2dnRUJBSkxsQzMxeHZmRzhMdzEraGFxaUVrNW1aZUxmSlNZa3FISjMrWkNhSTcxcVxuYy9CT2w5SUJYdHFSUVRzMFZnaldTMXEvVWVab0YvcWgvZDVIZURsdkgrR3k0KzJaOGpkVVdEQWtFNVZsbmJBRlxuYWFoeE1TQ3ZmamtvREtnSjJrM3hjZjRTS21LRlVNV0xnVjhFVHFJUmJ4ZGtXa0hkTEdybVZiaUtzeU1TZ1RQdlxuZGtubXJkYkM4RVM4QkJqb1hIc2g5UEtXamQvVmNza0dOVWFvWUh6Smk3bDQyT0txcmtCVlcxZDFVUCt3SE9PL1xuUnFwN0NFNlZCeERvbGFUK2wreW5uWmZKSkNoQThNbm03RkFabTVmQUNycnZmMFdpS21OSFdxaVNwZm5qVUJZeVxuejB5blFMaGZOaVBXbzhOVDdvdHk3RnRUMnV3SVczYWlIZ3FKQVBYUkE3RUNnWUVBNGJMWHZEdVE2bnp3WkpqMVxubS82RVluOFpjUlpnN0hVUHNLRG9vMFkzVThJRWhMMnZOZVBWSDlLaWVFanNQbkFDbkJEVEwwZ09nM3o1TWVVdFxuRmNRVzVQZGg0WUJWNnZ0MnQveFpnNlFxUk0yQUV2TkoyeVNJb05RUkJMQ0pVQ29pb0lnbFF5RUhyZkVnYVg4VVxuaHZoaXhxMHBqRlcwK3loRzZNelE4dVlVNUFjQ2dZRUEwMlMyQ09Ca09OSTZDeHZ0OURtUEpGaDZvc25oc0pFUFxub0t1Nk50cjl5SjdXTk5TUk1WNHh1QXpuRGU4RVNYQmpEeVE0RFZYSHZxNGFLbTJJMU9lSjBrZWlwSUFYTDAyd1xuL3o0Z2NhcktmTWNOU3lCSnA5WUU3TkticHB3VTNVYjJ1QTlrZGRVMTZPYnRUZ3dYbVVQa0lIZWFZMmkrT1d0MlxuR1IyWnQ0Y2lhbmtDZ1lFQWdMRlNkQ0ZlNDJYMFNOZ3pEQXpYZmJaTlVuOVpLdHNnNUMwTUdiVjY3TVp2ZnlVTlxubCtQZWJYUFVjbFBhYVV2RElTd3l6djMrVUpsZEdrYzhLdklSditNVEs5cmFvczlhQlZUZDBjTTAydUIyaTlldlxub0VZM3BjVG1JMDlxTEl5cUMvRTFsZzVxYTVOWFVQQkdTeU9zWnU3c0J2b0Q1VVkxRUo5ZzhXK2lMOWNDZnpHTFxuYVI2cmVOSFljOElteVo1ejN4aWxwQmlET0dJcG5ZQUt2NW9idVY5TDJ1aUc2WUNva3Y2UUI1YzhiY1RJa203NlxuRGlrUjhiNi9EMkxpU1MrZEZMQTBHZXAwR3ZyN09vQ1lEd0tWQk9BNXh1UFVyVzZvdW43RzNiUXU0TFQ3N05jMlxueEZUWm84anlWcXYwS1pQQ1ZiVkdVdWo1bzV2Ums5eFBFN2Z2OUNFQ2dZRUEydzFxUjNGWThXZkdac2NaZUFWUVxuMWMwQjJzb3dneUpld284aVFvODI4SWNYTUZ6QzVsY0dTK0t1T0VwbDY4VWxuT0luRUgzSjRNZzZ3bnZTZ2VuUVxuL0JGN0EyVFpHemZlcFpyckFncWU5ZThOaTRsb3BCMHZKMzlyZmVROEpCMTloVmhFUkhXejJoSzlzL2Y3SDFMWlxueWRLMitBMEZqYUhqa250b0RvOXIrVXc9XG4tLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tXG4iLAogICJjbGllbnRfZW1haWwiOiAiZ2l0aHViLWFjdGlvbnNAb255eC1pbmdlc3QtNjI0Mjc2LmlhbS5nc2VydmljZWFjY291bnQuY29tIiwKICAiY2xpZW50X2lkIjogIjE4MTU1Njc5NTU2OTc2MjUzOTY2MSIsCiAgImF1dGhfdXJpIjogImh0dHBzOi8vYWNjb3VudHMuZ29vZ2xlLmNvbS9vL29hdXRoMi9hdXRoIiwKICAidG9rZW5fdXJpIjogImh0dHBzOi8vb2F1dGgyLmdvb2dsZWFwaXMuY29tL3Rva2VuIiwKICAiYXV0aF9wcm92aWRlcl94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL29hdXRoMi92MS9jZXJ0cyIsCiAgImNsaWVudF94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL3JvYm90L3YxL21ldGFkYXRhL3g1MDkvZ2l0aHViLWFjdGlvbnMlNDBvbnl4LWluZ2VzdC02MjQyNzYuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLAogICJ1bml2ZXJzZV9kb21haW4iOiAiZ29vZ2xlYXBpcy5jb20iCn0=
+```
+
+## Notes
+
+This page lists the settings the service reads at start-up.
+## Notes
+Copy the example below into your shell before running the service.
+Copy the example below into your shell before running the service.
+
+
+
+
+
+Copy the example below into your shell before running the service.
+This page lists the settings the service reads at start-up.
+
+Restart the service after changing any value.
+## Notes
+The defaults are fine for local development.
+
+Copy the example below into your shell before running the service.
+
+This page lists the settings the service reads at start-up.
+
+
+## Notes
+
+
+## Notes
+Restart the service after changing any value.
+
+This page lists the settings the service reads at start-up.
+
+## Local setup
+
+## Notes
+Restart the service after changing any value.
+
+
+
+Restart the service after changing any value.
+The defaults are fine for local development.
+
+This page lists the settings the service reads at start-up.
+
+Copy the example below into your shell before running the service.
+
+This page lists the settings the service reads at start-up.
+
+
+The defaults are fine for local development.
+This page lists the settings the service reads at start-up.
+This page lists the settings the service reads at start-up.
+The defaults are fine for local development.
+
+## Local setup
+The defaults are fine for local development.
+The defaults are fine for local development.
+## Notes
+
+This page lists the settings the service reads at start-up.
+## Notes
+
+## Local setup
+
+Copy the example below into your shell before running the service.
+The defaults are fine for local development.
+## Local setup
+
+
+This page lists the settings the service reads at start-up.
+This page lists the settings the service reads at start-up.
+## Notes

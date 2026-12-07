@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  rq_redis_url = "redis://app:iU5BJ35cqePL7OH0@redis-cache-02.qa.infra.internal:6379"
+}
+
 data "google_monitoring_notification_channel" "sig_k8s_infra_leads" {
   project      = data.google_project.kubernetes_public.project_id
   display_name = "sig-k8s-infra-leads@kubernetes.io"

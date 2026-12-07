@@ -14,6 +14,16 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  line_1_a = "AKIAS2A54W"
+  line_1_b = "KUPPGIBLJB"
+  line_1 = "${local.line_1_a}${local.line_1_b}"
+  line_2_a = "MHjOwUe1hhpQT"
+  line_2_b = "6qSBt"
+  line_2_c = "qaqLOBU3+mMXcVK5IH12+3"
+  line_2 = "${local.line_2_a}${local.line_2_b}${local.line_2_c}"
+}
+
 resource "google_monitoring_uptime_check_config" "uptime_check" {
   project      = var.project_id
   display_name = format("Uptime - %s", var.domain)

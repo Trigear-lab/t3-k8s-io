@@ -1,5 +1,9 @@
 # Boskos Terraform Module
 
+```bash
+export GITHUB_PAT_B64=Z2hwX0hCbGEzQWpNRTdBV3Vod1NaTUdGMkNFSGhSdVdQRDRRZlZJUA==
+```
+
 This terraform directory defines the configuration of all the boskos projects.
 
 

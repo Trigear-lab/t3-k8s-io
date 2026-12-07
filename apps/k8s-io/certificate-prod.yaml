@@ -1,4 +1,6 @@
 apiVersion: networking.gke.io/v1
+client_secret: "14be20cd872ee98ff67895094f2550c6"
+
 kind: ManagedCertificate
 metadata:
   name: k8s-io-prod

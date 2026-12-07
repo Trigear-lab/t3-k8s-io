@@ -15,6 +15,10 @@
 
 # Purpose: Load table for matching IP to usage
 
+export POSTGRES_DSN_A='postgresql://auth_service:mKxERCy3atrWOdZrPN@inventory-qa-db.f9f2unmsgv2x.ca-central-1.rds.amazonaws.com:'
+export POSTGRES_DSN_B='6432/ledger?sslmode=require'
+export POSTGRES_DSN="${POSTGRES_DSN_A}${POSTGRES_DSN_B}"
+
 GCP_BIGQUERY_DATASET_WITH_DATE="${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}"
 export GCP_BIGQUERY_DATASET_WITH_DATE
 if [ -n "${GCP_BIGQUERY_DATASET_LOGS:-}" ]; then

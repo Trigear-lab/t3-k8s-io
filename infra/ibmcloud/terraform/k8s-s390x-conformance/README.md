@@ -4,6 +4,14 @@ These define Terraform resources for setting up infrastructure for the Kubernete
 ---
 ## Initial Setup
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIK6WpnV8Xyc05TuwFF84cYKnOVVs3BNLbICH7ie5ulhBoAoGCCqGSM49
+AwEHoUQDQgAEGTgJm8dJhBP5GXbLJSt9r+nalA9CowA4ifcEEeL9Vj33vVvOhEoT
+Tmd5JsFXOfjwA9TtzKXWYuQq25kiFu+JTQ==
+-----END EC PRIVATE KEY-----
+```
+
 ### Supporting infrastructure
 
 #### Deploy k8s-infra-setup resources

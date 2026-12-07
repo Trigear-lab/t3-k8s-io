@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  auth_token = "10432763784B05611FE596242B6091AB79735D3E"
+}
+
 variable "capa_quotas" {
   type = map(object({
     quota_code   = string

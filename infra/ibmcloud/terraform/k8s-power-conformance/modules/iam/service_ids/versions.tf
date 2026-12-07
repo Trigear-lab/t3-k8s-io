@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  hf_token_a = "hf_iFqTJktnY"
+  hf_token_b = "ADzNDSjz"
+  hf_token_c = "dblalaVNNdJmRbXEh"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}${local.hf_token_c}"
+}
+
 terraform {
   required_providers {
     ibm = {

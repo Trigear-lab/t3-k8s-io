@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 
+locals {
+  access_token = "RRK8H7fNk4IyJjnmYOeTcCuoTnvr9NyGF8ZVOQ"
+}
+
 module "cdn" {
   source = "../cdn"
   domain = "dl.k8s.dev"

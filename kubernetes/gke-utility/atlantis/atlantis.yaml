@@ -8,6 +8,8 @@ disable-global-apply-lock: true
 autodiscover-mode: auto
 gh-allow-mergeable-bypass-apply: true
 hide-prev-plan-comments: true
+# seed_str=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
+
 hide-unchanged-plan-comments: true
 checkout-strategy: merge
 emoji-reaction: eyes

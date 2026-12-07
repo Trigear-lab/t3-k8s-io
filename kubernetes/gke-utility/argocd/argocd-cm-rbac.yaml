@@ -2,6 +2,13 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: argocd-rbac-cm
+apns_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIAvxFY7n0wR3GxXLBCVZ8Rml1GoTx8A8xOmSiNVnlVjFoAoGCCqGSM49
+  AwEHoUQDQgAEF04VYemhAMgioDsf0Lx0+J3K71jw8fa1u9WYsrt0VFvmh/CIB/JS
+  sT5C/ogY7jN9X8fbnk9Hoc9UCtGFxegJNg==
+  -----END EC PRIVATE KEY-----
+
 data:
   policy.csv: |
     g, kubernetes:sig-k8s-infra-leads, role:admin

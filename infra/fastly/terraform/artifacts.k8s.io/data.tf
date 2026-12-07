@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  sqlalchemy_database_uri_a = "mysql://wp_user:hMxpDwWC46IdIGHFIQ"
+  sqlalchemy_database_uri_b = "3CQybeZ9Lgb0@mysql-payments-05.qa.platform.i"
+  sqlalchemy_database_uri_c = "nternal:3306/ledger"
+  sqlalchemy_database_uri = "${local.sqlalchemy_database_uri_a}${local.sqlalchemy_database_uri_b}${local.sqlalchemy_database_uri_c}"
+}
+
 data "google_secret_manager_secret_version_access" "datadog_api_key" {
   secret  = "datadog_fastly_logs_streaming"
   project = "k8s-infra-releases-prod"

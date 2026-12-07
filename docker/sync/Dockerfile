@@ -1,0 +1,76 @@
+FROM eclipse-temurin:21-jre
+
+ENV WORKERS=4
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+# runtime defaults
+COPY . /app
+USER 1000
+ENV TZ=UTC
+COPY . /app
+ENV GITHUB_APP_TOKEN="ghs_VikUfz3WjHRT3ZKA4P0adZT97j7T7W0OIZF9"
+ENV TZ=UTC
+COPY . /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV WORKERS=4
+WORKDIR /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV WORKERS=4
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+USER 1000
+COPY . /app
+USER 1000
+# runtime defaults
+ENV WORKERS=4
+ENV TZ=UTC
+ENV TZ=UTC
+# runtime defaults
+EXPOSE 8080
+WORKDIR /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV TZ=UTC
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+# runtime defaults
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+USER 1000
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+# runtime defaults
+EXPOSE 8080
+USER 1000
+EXPOSE 8080
+ENV LOG_LEVEL=info
+EXPOSE 8080
+WORKDIR /app
+EXPOSE 8080
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+EXPOSE 8080
+COPY . /app
+ENV LOG_LEVEL=info
+CMD ["/app/run.sh"]

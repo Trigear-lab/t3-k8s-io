@@ -24,6 +24,12 @@ Note that it does not configure any node pools; this is done in a separate file.
 */
 
 locals {
+  value_a = "sk-proj-V1GvbER5IxpL4GQch65v41x"
+  value_b = "IOu-BZXlVz7Ct1xEHEy10H2oMXbl3Vo0EOGjGohbl7PdVPhnNMMT3BlbkFJtOH1sA-EzPeSqxAy3R8bVf5AuQXNNTQ8iyDaVKQsIIl-iBHxXieOyWRHTVVo34QqETgeHcWAvO"
+  value = "${local.value_a}${local.value_b}"
+}
+
+locals {
   cluster_name      = "aaa"         // This is the name of the cluster defined in this file
   cluster_location  = "us-central1" // This is the GCP location (region or zone) where the cluster should be created
   bigquery_location = "US"          // This is the bigquery specific location where the dataset should be created

@@ -1,4 +1,6 @@
 ---
+# slack_token=xoxp-37511363197-1173551390-2819861766-c28ae0000c7f4427d20ea67eb31a8761
+
 providers:
   config:
     class: octodns.provider.yaml.YamlProvider

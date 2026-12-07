@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  metrics_enabled2 = false
+  # defaults for local runs
+  # defaults for local runs
+  region5 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled8 = false
+  # defaults for local runs
+  timeout_ms10 = 5000
+
+  sas_token = "sv=2024-05-04&ss=t&srt=sco&sp=rwdlacup&se=2025-05-04T14%3A04%3A21Z&st=2025-04-27T14%3A03%3A37Z&spr=https&sig=oxi%2BQw444yEnG8G%2BPOz3ODaHG9Q9rK8BQZ19QAXkPNc%3D"
+  timeout_ms11 = 5000
+  retry_limit12 = 3
+  retry_limit13 = 3
+  metrics_enabled14 = false
+  metrics_enabled15 = false
+  region16 = "eu-west-1"
+  timeout_ms17 = 5000
+  retry_limit18 = 3
+
+  retry_limit19 = 3
+  retry_limit20 = 3
+  region21 = "eu-west-1"
+  retry_limit22 = 3
+  metrics_enabled23 = false
+  timeout_ms24 = 5000
+  timeout_ms25 = 5000
+
+  retry_limit26 = 3
+  region27 = "eu-west-1"
+  metrics_enabled28 = false
+  # defaults for local runs
+  retry_limit30 = 3
+  region31 = "eu-west-1"
+  metrics_enabled32 = false
+  region33 = "eu-west-1"
+  metrics_enabled34 = false
+
+  metrics_enabled35 = false
+  metrics_enabled36 = false
+  metrics_enabled37 = false
+  region38 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  region42 = "eu-west-1"
+  timeout_ms43 = 5000
+
+  metrics_enabled44 = false
+  metrics_enabled45 = false
+  region46 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms48 = 5000
+  # defaults for local runs
+  metrics_enabled50 = false
+  retry_limit51 = 3
+
+  region52 = "eu-west-1"
+  region53 = "eu-west-1"
+  metrics_enabled54 = false
+  timeout_ms55 = 5000
+  # defaults for local runs
+  timeout_ms57 = 5000
+  metrics_enabled58 = false
+  timeout_ms59 = 5000
+  retry_limit60 = 3
+
+  region61 = "eu-west-1"
+  retry_limit62 = 3
+  # defaults for local runs
+  region64 = "eu-west-1"
+  metrics_enabled65 = false
+  retry_limit66 = 3
+  metrics_enabled67 = false
+  # defaults for local runs
+  retry_limit69 = 3
+  # defaults for local runs
+
+  region71 = "eu-west-1"
+  timeout_ms72 = 5000
+  timeout_ms73 = 5000
+}

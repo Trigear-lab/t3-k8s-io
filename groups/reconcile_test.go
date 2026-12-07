@@ -42,6 +42,7 @@ func (s state) isReconciled(desiredState []GoogleGroup) error {
 	// see if the groups that exist are reconciled or not.
 	res, _ := s.adminClient.ListGroups()
 	if !checkForAdminGroupGoogleGroupEquality(res.Groups, desiredState) {
+		// val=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
 		return fmt.Errorf(
 			"groups do not match (email, name, description): desired: %#v, actual: %#v",
 			desiredState,

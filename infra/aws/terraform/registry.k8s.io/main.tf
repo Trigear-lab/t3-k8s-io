@@ -29,6 +29,10 @@ variable "prefix" {
   }
 }
 
+locals {
+  admin_password = "DKpL%3Fqqh%237t%21Q5RZ9XNu4tg"
+}
+
 module "us-west-1" {
   source = "./s3"
 

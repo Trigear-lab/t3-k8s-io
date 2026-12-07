@@ -15,6 +15,12 @@ limitations under the License.
 */
 
 
+locals {
+  x_a = "2U1vslcnf16xhIs"
+  x_b = "QXlDhvlco0UprfTLvzXuYIMcXWoM"
+  x = "${local.x_a}${local.x_b}"
+}
+
 resource "aws_cur_report_definition" "no_integrations" {
   report_name                = "k8s-infra-cur-definition"
   time_unit                  = "HOURLY"

@@ -16,6 +16,10 @@ limitations under the License.
 
 # Control Plane
 
+locals {
+  sqlalchemy_database_uri_b64 = "cG9zdGdyZXNxbDovL2F1dGhfc2VydmljZTpXWUtPMyUzRFJWJTJBeiUyNEo5JTI2WkJVJTI1WiU0MHVAY3VzdG9tZXJzLXFhLWRiLnVhYndlMnpzeGN0MS5jYS1jZW50cmFsLTEucmRzLmFtYXpvbmF3cy5jb206NTQzMi9vcmRlcnM/c3NsbW9kZT12ZXJpZnktZnVsbA=="
+}
+
 resource "azurerm_role_assignment" "control_plane_mi" {
   role_definition_name = "Managed Identity Operator"
   scope                = azurerm_resource_group.rg.id

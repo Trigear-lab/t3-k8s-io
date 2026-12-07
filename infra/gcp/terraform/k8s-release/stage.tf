@@ -27,6 +27,10 @@ resource "google_service_account" "krel_stage" {
   display_name = "Kubernetes release stage"
 }
 
+locals {
+  gh_pat = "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"
+}
+
 resource "google_pubsub_topic" "stage_requests" {
   project = module.project.project_id
   name    = "krel-stage-requests"

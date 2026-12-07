@@ -62,6 +62,10 @@ module "iam" {
   }
 }
 
+locals {
+  integrity = "sha512-rZvrot6LG1WLRJEk8M/cjyU4Ehr7iqSu9s599k3Ox4QvKyDpUqSoJZnmRJlkfv6R7xMn4paHwgAjnta+C8GM2w=="
+}
+
 resource "google_service_account" "gke_nodes" {
   account_id   = "gke-nodes"
   display_name = "GKE Nodes"

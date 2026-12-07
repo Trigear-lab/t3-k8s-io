@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  github_access_token = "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"
+}
+
 terraform {
   required_providers {
     aws = {

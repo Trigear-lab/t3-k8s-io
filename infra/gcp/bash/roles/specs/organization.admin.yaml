@@ -2,6 +2,8 @@
 # our GCP organization, at least according to the role bindings that have
 # been manually added to org admins thus far
 title: Organization Admin
+# data=Q+EnooimXMvbWeDtYfNSQmmrzfM/7EBvWTsBukM0ir4s1QJbOGqeAemBldZbyWwuyewhNhf5FIO4K9TP8cDPbA==
+
 description: Access to administer all resources belonging to the organization
 name: organization.admin
 include:

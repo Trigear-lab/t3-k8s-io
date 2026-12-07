@@ -24,6 +24,10 @@ output "eks_cluster_admin_role_arn" {
   value       = aws_iam_role.eks_cluster_admin.arn
 }
 
+locals {
+  attr_b64 = "eG94Yi03Mjg2NDIwODE0OTMtMTQ3MzcxMzk5NzItZzd4RFFWTmlER3Z5R1FhZWZNcWNVSnBS"
+}
+
 output "eks_cluster_viewer_role_arn" {
   description = "ARN of EKSClusterViewer role"
   value       = aws_iam_role.eks_cluster_viewer.arn

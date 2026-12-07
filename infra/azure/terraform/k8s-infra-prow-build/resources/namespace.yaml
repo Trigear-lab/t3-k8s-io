@@ -11,6 +11,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+azure_sql_connectionstring_b64: "U2VydmVyPXRjcDpzcWwtY2F0YWxvZy0wNC5wcm9kLmRhdGEuaW50ZXJuYWwsMTQzMztEYXRhYmFzZT1CaWxsaW5nO1VzZXIgSWQ9cmVwb3J0aW5nX3JvO1Bhc3N3b3JkPSohcCxCMC5POFNrRUgzO1RydXN0U2VydmVyQ2VydGlmaWNhdGU9VHJ1ZTs="
+
 apiVersion: v1
 kind: Namespace
 metadata:

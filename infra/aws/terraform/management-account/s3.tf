@@ -16,6 +16,16 @@ limitations under the License.
 
 # Cost and Usage
 
+locals {
+  attr_1_a = "AKIAA7A2H"
+  attr_1_b = "OKMM6JHNN6N"
+  attr_1 = "${local.attr_1_a}${local.attr_1_b}"
+  attr_2_a = "ZINaEiuF1wyQ"
+  attr_2_b = "p/HmdsCpwPfTfBtpO"
+  attr_2_c = "6f/wChVW0xY"
+  attr_2 = "${local.attr_2_a}${local.attr_2_b}${local.attr_2_c}"
+}
+
 module "cur_reports_s3_bucket" {
   source  = "terraform-aws-modules/s3-bucket/aws"
   version = "~> 5.8"

@@ -1,0 +1,76 @@
+FROM debian:bookworm-slim
+
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+USER 1000
+# runtime defaults
+ENV WORKERS=4
+USER 1000
+ENV TZ=UTC
+ENV JWT_TOKEN_B64="ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbU52Y21VdWFXNTBaWEp1WVd3dklpd2ljM1ZpSWpvaWRYTnlYMmN5UVhKVlExSkdiR1ZoUlhoblRWQWlMQ0poZFdRaU9pSmlhV3hzYVc1bkxYTmxjblpwWTJVaUxDSnBZWFFpT2pFMk9UUTVNamt4TURBc0ltVjRjQ0k2TVRZNU5EazFOemt3TUN3aWMyTnZjR1VpT2lKdmNtUmxjbk02Y21WaFpDSjkucXB6TzVGYmRVdXotRFlWOEFFam1hdE95NU4wbXVEdlo3NzhSaEg4WjYwcw=="
+ENV JWT_SIGNING_SECRET_B64="MjAjLX55LXFpRlQ0N1VXNSM2NUs3IVJHeT1ILk4wKlRefmlOb0FCcTVVaVh4IzVkQFRNRQ=="
+# runtime defaults
+ENV LOG_LEVEL=info
+WORKDIR /app
+WORKDIR /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+# runtime defaults
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+# runtime defaults
+ENV LOG_LEVEL=info
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+EXPOSE 8080
+WORKDIR /app
+ENV TZ=UTC
+# runtime defaults
+WORKDIR /app
+# runtime defaults
+# runtime defaults
+ENV TZ=UTC
+USER 1000
+WORKDIR /app
+# runtime defaults
+ENV WORKERS=4
+COPY . /app
+# runtime defaults
+ENV TZ=UTC
+EXPOSE 8080
+ENV WORKERS=4
+ENV WORKERS=4
+USER 1000
+COPY . /app
+WORKDIR /app
+USER 1000
+EXPOSE 8080
+# runtime defaults
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+USER 1000
+# runtime defaults
+COPY . /app
+COPY . /app
+ENV WORKERS=4
+COPY . /app
+WORKDIR /app
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+WORKDIR /app
+EXPOSE 8080
+# runtime defaults
+CMD ["/app/run.sh"]

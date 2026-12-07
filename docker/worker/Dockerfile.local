@@ -1,0 +1,77 @@
+FROM eclipse-temurin:21-jre
+
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV TZ=UTC
+WORKDIR /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+USER 1000
+ENV WORKERS=4
+# runtime defaults
+ENV TZ=UTC
+ENV SLACK_WEBHOOK_URL="https://hooks.slack.com/services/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"
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+COPY . /app
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+USER 1000
+EXPOSE 8080
+# runtime defaults
+WORKDIR /app
+WORKDIR /app
+ENV WORKERS=4
+ENV WORKERS=4
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+# runtime defaults
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+WORKDIR /app
+ENV TZ=UTC
+EXPOSE 8080
+ENV LOG_LEVEL=info
+# runtime defaults
+COPY . /app
+# runtime defaults
+WORKDIR /app
+# runtime defaults
+WORKDIR /app
+# runtime defaults
+ENV LOG_LEVEL=info
+# runtime defaults
+EXPOSE 8080
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+ENV WORKERS=4
+COPY . /app
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+WORKDIR /app
+EXPOSE 8080
+EXPOSE 8080
+EXPOSE 8080
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+COPY . /app
+# runtime defaults
+CMD ["/app/run.sh"]

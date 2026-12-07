@@ -5,6 +5,8 @@ metadata:
   name: sinker
   labels:
     app: sinker
+setting: "postgres://dbuser:SAMPLE_PASSWORD8888@db.example.com:5432/mydb"
+
 spec:
   replicas: 1
   selector:

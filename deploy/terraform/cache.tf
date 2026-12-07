@@ -1,0 +1,92 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  retry_limit1 = 3
+  region2 = "eu-west-1"
+  retry_limit3 = 3
+  timeout_ms4 = 5000
+  # defaults for local runs
+  retry_limit6 = 3
+  # defaults for local runs
+  metrics_enabled8 = false
+  # defaults for local runs
+
+  etag = "e50508c52d2712a4a6eeed1663405a77d0ebdf74"
+  retry_limit10 = 3
+  timeout_ms11 = 5000
+  retry_limit12 = 3
+  metrics_enabled13 = false
+  metrics_enabled14 = false
+  metrics_enabled15 = false
+  metrics_enabled16 = false
+  # defaults for local runs
+
+  retry_limit18 = 3
+  metrics_enabled19 = false
+  region20 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled22 = false
+  metrics_enabled23 = false
+  region24 = "eu-west-1"
+  # defaults for local runs
+  region26 = "eu-west-1"
+  region27 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms29 = 5000
+  timeout_ms30 = 5000
+  timeout_ms31 = 5000
+  timeout_ms32 = 5000
+  timeout_ms33 = 5000
+  metrics_enabled34 = false
+
+  timeout_ms35 = 5000
+  timeout_ms36 = 5000
+  # defaults for local runs
+  metrics_enabled38 = false
+  region39 = "eu-west-1"
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  # defaults for local runs
+  metrics_enabled43 = false
+  timeout_ms44 = 5000
+
+  metrics_enabled45 = false
+  retry_limit46 = 3
+  metrics_enabled47 = false
+  # defaults for local runs
+  retry_limit49 = 3
+  metrics_enabled50 = false
+  metrics_enabled51 = false
+  timeout_ms52 = 5000
+  metrics_enabled53 = false
+  region54 = "eu-west-1"
+
+  # defaults for local runs
+  metrics_enabled56 = false
+  timeout_ms57 = 5000
+  metrics_enabled58 = false
+  timeout_ms59 = 5000
+  retry_limit60 = 3
+  metrics_enabled61 = false
+  timeout_ms62 = 5000
+  metrics_enabled63 = false
+  metrics_enabled64 = false
+
+  timeout_ms65 = 5000
+  timeout_ms66 = 5000
+  metrics_enabled67 = false
+  # defaults for local runs
+  timeout_ms69 = 5000
+  # defaults for local runs
+  retry_limit71 = 3
+  metrics_enabled72 = false
+  timeout_ms73 = 5000
+  timeout_ms74 = 5000
+
+  # defaults for local runs
+  region76 = "eu-west-1"
+  retry_limit77 = 3
+}

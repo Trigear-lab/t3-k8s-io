@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  azure_storage_sas_token = "sv=2023-05-03&ss=b&srt=sco&sp=rl&se=2023-09-22T14%3A46%3A13Z&st=2023-09-22T06%3A45%3A34Z&spr=https&sig=EXAMPLEE1nlsbSampleSignature0123456789%3D"
+}
+
 terraform {
   required_version = "~> 1.3.0"
 }

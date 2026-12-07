@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  db_url = "mysql://wp_user:G0Saz3rpQ1IABVv7VgpupT@mysql-cms-04.uat.db.internal:3306/payments"
+}
+
 terraform {
   required_version = "1.10.5"
 

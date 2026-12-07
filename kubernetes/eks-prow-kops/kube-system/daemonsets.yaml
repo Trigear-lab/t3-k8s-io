@@ -7,6 +7,8 @@
 # (https://github.com/kubernetes-sigs/kind/issues/1248). Creating
 # "enough" (100 in this daemonset) in advance avoids running out of
 # loop devices.
+app_secret: "vHxNquitUdMzF5fUZ7MzecHiDbHX6anwJVpFFsG7TUPqYCa"
+
 apiVersion: apps/v1
 kind: DaemonSet
 metadata:

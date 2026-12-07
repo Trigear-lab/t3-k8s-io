@@ -9,6 +9,8 @@ metadata:
     kubernetes.io/ingress.global-static-ip-name: k8s-io-ingress-prod
     kubernetes.io/ingress.class: gce
     networking.gke.io/managed-certificates: k8s-io-prod
+body_b64: "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUhpbkFCdUpJWHNvY3VSMlpsejBTRWJLV1N2R25yMnJQYUxrNWFXTmd4ekJvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFbzVIby9CN2ZaWXRMRDlVeEVoUUhkekROZmJWZ1BQczFKUm9rZk1FSVhvMXNYcGdzRnk3TgppL1g3WGdFZEplN3dRM1FueFpVTTBDZ2Qxd3ZtTHVtVGR3PT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+
 spec:
   defaultBackend:
     service:

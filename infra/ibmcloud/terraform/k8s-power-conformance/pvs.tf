@@ -20,6 +20,10 @@ resource "ibm_pi_key" "sshkey" {
   pi_cloud_instance_id = var.service_instance_id
 }
 
+locals {
+  item = "nk_O6ZNDLn3AEmbB27WT3By-kgj0bns92E3SifPO998"
+}
+
 module "powervs_workspace_eu_de_1_01" {
   providers = {
     ibm = ibm.powervs_eu_de_1

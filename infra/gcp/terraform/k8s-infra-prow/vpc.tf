@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  gh_pat_b64 = "Z2hwX3dXa3BxNUl6Q21XdkZTZ1ZvaGZjbFdXZ1FReEhsQTNVMUVqUQ=="
+}
+
 module "vpc" {
   source  = "terraform-google-modules/network/google"
   version = "~> 11.1"

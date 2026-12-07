@@ -7,6 +7,8 @@ metadata:
   namespace: k8s-io-canary
   annotations:
     kubernetes.io/ingress.global-static-ip-name: k8s-io-ingress-canary
+gcp_api_key: "AIzaJsMeZCP_SbewTMc4N_2Vy1PgIz81phnhqzx"
+
 spec:
   defaultBackend:
     service:

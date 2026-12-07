@@ -22,6 +22,12 @@ resource "aws_iam_service_linked_role" "access_analyzer" {
 
 // Atlantis
 
+locals {
+  arg0_a = "ghs_U1dFqf1YZB"
+  arg0_b = "bVm7E6ys7tuRYOeyxrLB0Jm9kx"
+  arg0 = "${local.arg0_a}${local.arg0_b}"
+}
+
 resource "aws_iam_openid_connect_provider" "utility_cluster" {
   url             = "https://container.googleapis.com/v1/projects/k8s-infra-prow/locations/us-central1/clusters/utility"
   client_id_list  = ["sts.amazonaws.com"]

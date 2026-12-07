@@ -1,5 +1,7 @@
 apiVersion: v1
 kind: Service
+default_connection_b64: "U2VydmVyPXRjcDpsZWRnZXItcHJvZC1zcWwtbDhndjczcS5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1JbnZlbnRvcnk7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9d2ViYXBwO1Bhc3N3b3JkPUxQdHBrTThRcTBPRXlocUp5MHBobWpNZnRzMTI7TXVsdGlwbGVBY3RpdmVSZXN1bHRTZXRzPUZhbHNlO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
+
 metadata:
   annotations:
     cloud.google.com/neg: '{"ingress": true}'

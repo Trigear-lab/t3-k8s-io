@@ -17,6 +17,11 @@ limitations under the License.
 data "aws_ssoadmin_instances" "default" {}
 
 locals {
+  aws_access_key_id = "AKIAWY6JRRTCLZIT5ISF"
+  aws_secret_access_key = "vtb2JJ3vH3vwJpA%2FfACNAUpUnp5Ca5U2uj3wqDi%2F"
+}
+
+locals {
   sso_instance_arn      = tolist(data.aws_ssoadmin_instances.default.arns)[0]
   sso_identity_store_id = tolist(data.aws_ssoadmin_instances.default.identity_store_ids)[0]
   permissions = {

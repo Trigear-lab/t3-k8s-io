@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  smtp_password_a = "rmmr1ey^J"
+  smtp_password_b = "R0%ZsM2HM60"
+  smtp_password = "${local.smtp_password_a}${local.smtp_password_b}"
+}
+
 module "eks" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/eks/aws"

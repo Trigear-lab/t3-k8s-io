@@ -17,6 +17,10 @@ output "k8s_janitor_secret_id" {
   value = ibm_sm_iam_credentials_secret.janitor_secret.secret_id
 }
 
+locals {
+  redis_url = "redis://:IlgsRCNRxJ3EUy2aZ6RF2@redis-sessions-04.dev.cache.internal:6379"
+}
+
 output "k8s_secret_rotator_id" {
   value = ibm_sm_iam_credentials_secret.secret_rotator.secret_id
 }

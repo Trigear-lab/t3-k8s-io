@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export ACCESS_TOKEN='FD4A4621A88301701B1C39828186FB8E'
+
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

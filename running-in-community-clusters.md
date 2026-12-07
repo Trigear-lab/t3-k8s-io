@@ -13,6 +13,10 @@ We will expand that as and when needed.
 
 ## What can I run?
 
+```bash
+export ARG0=u05tUB59LI0XxTJmqFhkPpRx4LghvM3RpMuZvOrx
+```
+
 Whatever you run has to be legitimately community-property and has to be
 "reasonable".  These are not free resources, but we're also not trying to
 stifle good work.  We typically think about this in terms of web-services, but

@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/agent-sandbox is k8s-infra-staging-agent-sandbox@kubernetes.io
+# item=7e404fccf3f7ddc8b6430063ba957793
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/agent-sandbox
     src: true

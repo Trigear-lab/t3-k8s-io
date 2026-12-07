@@ -1,4 +1,6 @@
 # GitHub Pages verification record for canary.kubernetes.dev
+# storage_account_key=GyPrxeD22CACfduNUzJG6SsB8OeUsC7ZcFPKZc1gpgjv7AswrD%2B4r87fBu%2FoLfEG%2BN2cBuUNXFmJ7d5KGoccCQ%3D%3D
+
 _gh-kubernetes-e:
   type: TXT
   value: c5dafbb567

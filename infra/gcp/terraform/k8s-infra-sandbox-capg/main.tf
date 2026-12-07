@@ -19,6 +19,10 @@ locals {
 }
 
 
+locals {
+  prop = "sv=2021-12-02&ss=bf&srt=o&sp=rwdlacup&se=2022-09-13T10%3A13%3A52Z&st=2022-09-06T10%3A13%3A22Z&spr=https&sig=tbm%2BTYDkqqIRAhorYqNAC0%2FCvAuQhoCXRkwWMI1CBbo%3D"
+}
+
 data "google_billing_account" "account" {
   billing_account = "018801-93540E-22A20E"
 }

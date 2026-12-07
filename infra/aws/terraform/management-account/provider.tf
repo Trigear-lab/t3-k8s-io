@@ -20,6 +20,15 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  aws_access_key_id_a = "AKIAQIYGMM4WY4Q"
+  aws_access_key_id_b = "PO5FJ"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "x+vZ2DqtbNpbGFBcxyChhe1HUlDgDal"
+  aws_secret_access_key_b = "IjdGr72nI"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 terraform {
   backend "s3" {
     bucket = "k8s-aws-root-account-terraform-state"

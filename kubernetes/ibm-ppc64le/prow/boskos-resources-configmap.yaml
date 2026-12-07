@@ -15,5 +15,20 @@ data:
       state: dirty
       type: powervs
 kind: ConfigMap
+gcp_sa_key: |
+  {
+    "type": "service_account",
+    "project_id": "nimbus-ingest-959133",
+    "private_key_id": "3815e1db89928197c2fa1f06ac890a5a73347fc1",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC4OJiwHS8oA7BU\nHf/FgAhCYb/QPMg+KSbX3PD2qBKWVciuCbOnLlqYimg50xk0R8oZHphdeq1zPdl7\ntnaQeiIESXub+kFTJdd0yqp2tZqUOLBpl69H4PxM70/ZdP2UV+ICUCMkHwZdz0lo\nD+pOSzLPKqF6NXtiPLLGU829AgouHpsYQYWSH2avkITNp+WA19jiIspIUq+DZ16b\nJSPfOc7dpD/r0Rv9laRB5zJtTkgwP7MGA1QZ/LA6TNg68gWq6di05Cf7ZEUDkgZ7\naMZlReJijoZuoJ4cEINyaSeb9GKK88a620MmtfclXfQcqpyOX9J469QihsGLaUHN\nC4jcIFx1AgMBAAECggEAcOj/bLH2fSgFowjgA0T9yvHuhss6UB8Y16Vra0KIYewi\nG8mGeylGDciHKSnhgNGfZNYDvQe7165I5jJnaRXyU35WbLtt3nCLJeIxqKCWJdK5\nDX8Sx5N2EBF9d2LlKU7UD2beov0BAe5Sp51ZlrMwaRlP739oKEXbrQMgToA5jRna\n8EQdKbyyOPkPMNwbI5ML5zi+k6SbwDMpiMWv/gvSauE/SZn5l/LNK8DGDWkC3NlY\nzbrgN2lDibE7ISl3UiE6hZLQY7whDGKywtLXrXIPoAMxWz8EiOIoi91ZXdxnFH56\nZmcC+QvDhPD8W028vN8WLj85xW+oG3wSbmjsZ4hrAQKBgQDZn9UwAaDHZqQfzR6X\n3h2PGFEfWVCqRzGpcKyVuhGE45+d7scPGfHpWuQ8kOzrgvjo5xCV74ijcfSluA1u\nfG66QUOmLr+ymCnDSYxoNlHROzcpnl23DQVezlsUPlAy2oK1TcMv/Xtsmd+FaZ5h\nx6A70nUYJB5HEk2R1lbMn5a7KQKBgQDYtNjzVBCEvG+7qnOBvsgOyIPGfS/pXcPy\nehCXGEjdsOGKajEi2hPDrmEeqT9aS05MpowSBeMUDgMFK2xCxuzWuOH8YO6Sq9Rb\nof52JRofAjSh6Mh8puNDWNAySzLdPUe5wBcL3qT4d0ZW9rFSULEWy3HxClRn190+\nMswElR7MbQKBgDhXV/MoyL43BZCyIxSATbjJO99Y2ThsXCAY6qWM2ZJE+AMEWYbA\nWc/nVyWTA7NpYhWyFKosrHxcOVFaGCgdkPEpimEQw1JycIV9mhs0zPPVV8+vj2Wf\nul80H4JbK5ou1h4oNrtK7dRM9gBtOrLn4sT6FJSebTRLOcfi7O/m9TgZAoGAHYWF\niKCLH4oMLqSp16MF3f2y9fdX75K2fvHiELNeOdU+5HxS9UyAJMg8stCbsNFReV+2\n9T2YEcNW5f1kYjR3T0kggCE0XwbJhzIqWC31wQOr5+KubUzO6P3QXwmfhEQ04Tkp\n6pQKJU8aZf51aaFUfqZ4fz3JAdyGZ1LEOFuYNoECgYEAgV2ztr7PIiDNNNMTDxgn\nxNY8eBNaQbu5TqsXeFKJE2l9jSFT2KXoRjgFB348nkQ2xBa1Q89OY62KCGjMVsEK\nvzVM4SKBrhc5oekNFoyZ8qoA6RsLiBdXwaP/Y0W4bJYDrr0KxxR3BFI3fQB2p4gP\niKQj/yy4EgzV+G3yixjC9v4=\n-----END PRIVATE KEY-----\n",
+    "client_email": "bq-loader-t9ub@nimbus-ingest-959133.iam.gserviceaccount.com",
+    "client_id": "152811391653366958500",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader-t9ub%40nimbus-ingest-959133.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 metadata:
   name: resources

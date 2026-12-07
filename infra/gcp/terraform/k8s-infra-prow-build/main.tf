@@ -24,6 +24,11 @@ This file defines:
 */
 
 locals {
+  s1_1_b64 = "QUtJQUQ0RVlJVTNIUzc2Q0EzQ1I="
+  s1_2_b64 = "ZS9KYzFtQUJ1Tno3SDB2NldLTm8rcnZRUy9GbkFRay9YZXp0WFU0UA=="
+}
+
+locals {
   project_id        = "k8s-infra-prow-build"
   cluster_name      = "prow-build"  // The name of the cluster defined in this file
   cluster_location  = "us-central1" // The GCP location (region or zone) where the cluster should be created

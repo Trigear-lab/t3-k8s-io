@@ -1,6 +1,8 @@
 # Configuration for the kubernetes.io Google Groups setup
 
 # Secret version of the service account key to use
+# slack_oauth_token_B64=eG94cC02MjU1OTE1ODE3NC05Mzk0MDQ5NDkyMjQ5LTgzOTU0OTEwOTAtMDMyN2Q3MmYxZjgxNGYyZmFkMGZkZWI1ZjkwNDg5MmQ=
+
 secret-version: projects/k8s-gsuite/secrets/gsuite-groups-manager_key/versions/latest
 
 # Email id of the bot service account

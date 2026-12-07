@@ -1,0 +1,106 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  log_level_1: info
+  cache_ttl_seconds_2: 300
+  feature_search_enabled_3: true
+  queue_name_4: jobs-default
+  cache_ttl_seconds_5: 300
+  max_pool_size_6: 20
+  max_pool_size_7: 20
+  request_timeout_ms_8: 5000
+  region_9: eu-west-1
+  workers_10: 4
+  JWT_SIGNING_KEY: |
+    -----BEGIN RSA PRIVATE KEY-----
+    MIIEpAIBAAKCAQEAtKT1bM2c5eAKPJAx7L6DNwj9HRu4rVaJz9aak2FYRPHDJfYV
+    HX5ESfOHoukq1w5pivbC5g9l5hNdPiWq2iK5VwU/SSqZHWtO3R0b7d6Jt4BuF2ZF
+    4nrDYlJ/Gk0RDtB1lROTqFG/TjI0RVvwU6diptYwz8JOFbUpRcsF0BetDf1mWmqP
+    vFdWhnbw1JNnW+OvS7UKeBp1z84oRowU+K27YzxzvUae6tLh4gkr0s7nPYSlcpVL
+    Yw95zyIVN65ajbLddorpvrjOU0tXSAvfeN4BoVecePfQV0MkpwhRCzb/W3R8ct0V
+    jt8D/7ia/9uvYgvfEQRrQVU2EEGv9hi9BGpoWwIDAQABAoIBACp+Ax0s4JNSOBY2
+    9QdzaPoxKxkFxFNB3/j7yjCQ3WqaVAVB9YWShg2/M1Cm+GTOBxWhJgdn59hPBcfw
+    pFfbgy1tFo3nb0z0SQDKMB+sEUkQ9NScQiQcLImcTjmplzGc54vBpyIY2J9UP+dw
+    0P9ciGAmUiUM18FTc/nu39crOpHnfFeaksDck2IwKjzv7MO5HCkpdcdwu2xU0L4v
+    8JLMoYtzoRrsuNeSgsXKs/6HkxE86PsTh0j2YmXb6MfhYAaZSVk0DIRsupDJphrB
+    1txxQa2UyHujri/JbAdi21pHDmCv5hlk1hi2oCDs6xkJnkZfc/By9Tm/snSv1mML
+    1nK/qYECgYEA2Mjqx2dMa9GwPl4smZhVsjsF4FvYQeLg19Wv61M5tde5EeeLhA6n
+    /D/UN58wyWA/R+KHhxOJz9NWWOgWl8wPIAEhnDlItKoJIPH8ZbU+O4TCKV6tiL84
+    jhMPJqbRcfP9bQ5hXU2oOXXKwzAE/mv/y9BF++57fFauU/ZY2tc9meMCgYEA1VJp
+    9MeR0iZNmSLvvij0Jr31dY28glrsCMkPdoU3otY4pTadJr7AlDExvGJ0PiIWTNLv
+    TiIgYJSZrJJhS1NaaIbblz6b0wbY4aNhJqEU2FTN8U1eLTtzvcFLFoMteq09Sn0k
+    +lJF7AYxIXG0B3IqdZASsyGdV5wLiWKvYqo3oSkCgYEAxF5zNX9f3UbLVCNwWQ2B
+    ivomH45yvXPrYfeB7DOuUgb/8LUCTvQLvNaAwIWl5rQVfmM3iubq7eOtEsnhNU21
+    4bLEpEPLlUN1E2+/xs2/eqCOVHUb0oQMkb23+rYfgQ6X4IKnNaJToQEPU3GbBHAF
+    /LRDwKrNFttZ/FppMIrKlSsCgYA573sVXsosv/hdOc7Q34CHsRmkBo2G/biTHkAT
+    2VRl5jZWMIH3zuCwnre6SSb25P0XekZB+yS99j3ST6Ma+RVZxB6JchiR9I8coOm2
+    uxLVOhsAiRmlwTrK8184SwIkCj7WJyzOy19wHbJkOeRCDXCYoztg6SU5cQj1FBc7
+    /azEGQKBgQCB7Om2VWm1/WyAsUqOyka3KKKFN1EYZryYj35F8scyIEGntol1xR/Z
+    sl4UkZHDzeJqjapffaAaFDI38AnXSZYDEbi4niFdi0ZUaunFgxv9ipLd78+/hv9C
+    UxpBmirJjpxJpWaLuM2w2+S/EoRZVOCA9iPJGXPh+sXPVdMF7QV3GQ==
+    -----END RSA PRIVATE KEY-----
+  cache_ttl_seconds_11: 300
+  retry_limit_12: 3
+  region_13: eu-west-1
+  workers_14: 4
+  retry_limit_15: 3
+  retry_limit_16: 3
+  metrics_enabled_17: false
+  cache_ttl_seconds_18: 300
+  region_19: eu-west-1
+  server_port_20: 8080
+  server_port_21: 8080
+  max_pool_size_22: 20
+  max_pool_size_23: 20
+  request_timeout_ms_24: 5000
+  cache_ttl_seconds_25: 300
+  # local defaults
+  max_pool_size_27: 20
+  region_28: eu-west-1
+  workers_29: 4
+  # local defaults
+  log_level_31: info
+  metrics_enabled_32: false
+  workers_33: 4
+  workers_34: 4
+  max_pool_size_35: 20
+  cache_ttl_seconds_36: 300
+  # local defaults
+  metrics_enabled_38: false
+  workers_39: 4
+  feature_search_enabled_40: true
+  max_pool_size_41: 20
+  log_level_42: info
+  workers_43: 4
+  workers_44: 4
+  queue_name_45: jobs-default
+  # local defaults
+  log_level_47: info
+  region_48: eu-west-1
+  region_49: eu-west-1
+  # local defaults
+  workers_51: 4
+  metrics_enabled_52: false
+  metrics_enabled_53: false
+  request_timeout_ms_54: 5000
+  retry_limit_55: 3
+  # local defaults
+  server_port_57: 8080
+  # local defaults
+  cache_ttl_seconds_59: 300
+  feature_search_enabled_60: true
+  max_pool_size_61: 20
+  # local defaults
+  metrics_enabled_63: false
+  max_pool_size_64: 20
+  server_port_65: 8080
+  retry_limit_66: 3
+  metrics_enabled_67: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

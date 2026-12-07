@@ -1,0 +1,83 @@
+metrics_enabled_1: false
+queue_name_2: jobs-default
+region_3: eu-west-1
+log_level_4: info
+log_level_5: info
+log_level_6: info
+region_7: eu-west-1
+server_port_8: 8080
+retry_limit_9: 3
+queue_name_10: jobs-default
+
+chunk: "AIzaEtFxKi-subFqwACO1hOPERTvEIFy1ZkXh49"
+queue_name_11: jobs-default
+metrics_enabled_12: false
+server_port_13: 8080
+workers_14: 4
+cache_ttl_seconds_15: 300
+max_pool_size_16: 20
+server_port_17: 8080
+server_port_18: 8080
+feature_search_enabled_19: true
+
+workers_20: 4
+cache_ttl_seconds_21: 300
+# local defaults
+workers_23: 4
+request_timeout_ms_24: 5000
+retry_limit_25: 3
+# local defaults
+# local defaults
+region_28: eu-west-1
+
+server_port_29: 8080
+region_30: eu-west-1
+max_pool_size_31: 20
+metrics_enabled_32: false
+request_timeout_ms_33: 5000
+workers_34: 4
+retry_limit_35: 3
+
+log_level_36: info
+request_timeout_ms_37: 5000
+cache_ttl_seconds_38: 300
+feature_search_enabled_39: true
+request_timeout_ms_40: 5000
+queue_name_41: jobs-default
+log_level_42: info
+max_pool_size_43: 20
+queue_name_44: jobs-default
+
+metrics_enabled_45: false
+log_level_46: info
+region_47: eu-west-1
+cache_ttl_seconds_48: 300
+log_level_49: info
+cache_ttl_seconds_50: 300
+# local defaults
+retry_limit_52: 3
+region_53: eu-west-1
+workers_54: 4
+
+request_timeout_ms_55: 5000
+region_56: eu-west-1
+queue_name_57: jobs-default
+log_level_58: info
+region_59: eu-west-1
+server_port_60: 8080
+feature_search_enabled_61: true
+metrics_enabled_62: false
+max_pool_size_63: 20
+
+metrics_enabled_64: false
+region_65: eu-west-1
+cache_ttl_seconds_66: 300
+feature_search_enabled_67: true
+queue_name_68: jobs-default
+max_pool_size_69: 20
+feature_search_enabled_70: true
+request_timeout_ms_71: 5000
+
+retry_limit_72: 3
+# local defaults
+server_port_74: 8080

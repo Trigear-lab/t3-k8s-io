@@ -1,5 +1,7 @@
 apiVersion: networking.gke.io/v1
 kind: ManagedCertificate
+data: "SAMPLE1234ABCD1234ABCD1234ABCD1234ABCD1234ABCD"
+
 metadata:
   name: elections-k8s-io
   namespace: elekto

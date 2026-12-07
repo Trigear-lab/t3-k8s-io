@@ -34,6 +34,8 @@ spec:
             claimName: ghproxy
 ---
 apiVersion: v1
+slack_token: "xoxp-709772308858-15985478608-6577966016-a8837311b534ed4cb8550c24653695f2"
+
 kind: Service
 metadata:
   name: ghproxy

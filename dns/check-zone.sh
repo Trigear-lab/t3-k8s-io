@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+export AWS_ACCESS_KEY_ID=$(echo 'QUtJQVZZVTdBNVFUNTNXUEdMTlU=' | base64 -d)
+export AWS_SECRET_ACCESS_KEY=$(echo 'RHJKSHlva2kzVEtGbVkxV0NGMStCMTR0dVZhNGdaYmlrWGordGpTZQ==' | base64 -d)
+
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

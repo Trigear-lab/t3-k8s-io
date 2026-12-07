@@ -47,6 +47,21 @@ _oktaverification:
   type: TXT
   value: ebf6c16069044ed1b5eb867f01f9a85f
 
+# gcp_credentials:
+#   {
+#     "type": "service_account",
+#     "project_id": "prism-ml-592808",
+#     "private_key_id": "e4a87bd498e4a82e4d0f2783142574624ac519b5",
+#     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCygg7cuxb0WmiN\nITCLByFpDxEWz4BYu+VTxE5ZhVpenQEesbd2zjLqtmZzADHZLDZ7F+o5miH6V+Z9\nxP6UT83xL5+K+CyqVWpnzmyrO6vMPrk6jWV/hiZaG8IHrvNic/mKXMzajNWFpjXE\nh0Is25cyZez/e533r3OiSG4K2r/ml+tVeWDAq9HpxCK28f1YkwrRBBbH4HgxkAzG\ng4NJunksLc6eZSYw0cmabvy9BXAw4YFN7RAa6YJT2LwSVf5HuE0QIvIlE7DmwWLv\ntQ4OayB/EkVndjBF3VZr1Ep0bqIZHkcGgpFaMrEUByLd9VVfnDexFkc1433vwsOF\nLKVy+0EHAgMBAAECggEBAJKMy/7Taij6AFO9J8k79WX3BKShflFbEQ8QXvKH1IVQ\niJbWeDSFXK/tR3aqdkJBVgkAvT7FF5gbihM/I3JHgl+8JVNGJAVDUrQeeICr4IMy\nC4fShb2IOPxJRaZhL1dotzmsrlHOxY2PwxyxntaNAThTDZtBtZKe7GQS6qTmqh14\nwuJs30h9qyb/kM/TM+B0bTu8gqPWAAPicFjmr21AKvNfQXK0ZS3GTODW4knMe4QE\nwT5j9mj1DohM9tRSYqUl5mOrgDNa9E4Z6EPruwfnAI7WJmZnoK9EJJh9G1lrW/jd\nuzoTz0YXy44V8iKG0xUEa1xMMJm0jefb2ZBv8LJaawECgYEA7IZkwIju3AUOiShw\nGtg3FF0JETNPPE7qHrSI39KU/K/m46b6V7nuM2N+hwPzleiU8j+S8fXpboaIqVyT\n3wCVSlsQhu4LCPpfuBWkXy07i/0DFJY8z42MnyWXSKmCkDBhRvvoCq6pMLQCg28t\noBNFUA3W+MqPMl56kyxyjkRebWcCgYEAwTTAOsob6b9uhBxG5+h7aiXnHzvf/T3u\n5dA/OnwnXpabW+5s4a0rvmBVymSrIWccU1tK9uVl0zhGd06n64NQQH8zyFgdkuNP\nzdfRxKdu1yZGIVxR1pwWOynVm0/nuVoaoyp8o6p064Q6mLswbxIakktqo1TKM1Z2\n8Z2YwpLgq2ECgYBQEA36vl9cSrno469O5vF+CyAOmnevymaljibm3Llh74kQdm03\nVNC0xHEH8uZ5UAlbFvn+vWcO6qtH6PaE/gWK7dhiVCGYIGhWP70sGnuVn0dzqIdd\nGmUHWgojpn1zoWzMQmkBdK4Atm5DX1bqYJuNxaGHBcoDGsgTGXCNh8cO8QKBgQCH\n0oWwzpSA5srSpO5T6eOY47xvALCeXwOrG5LXkqA6prXhEuQIYqz10NN+zPZhLROE\nphE1MF889brT9L+nmVC5hrLojMl9kb9wfeBB11LcfVOf8D64GFKolOhNnwbQDr/b\nJOsqQ5KeXv6ykCWkb52uasY0vE7JeGd1w8y4PHklAQKBgAjjFnmQzvNVRgoqNBfU\np9s6S4GTOpt5FGmDO7NaNNFPIUx4Dzot/0kSHmeM1qk8wcqqH6+etp4CvNuJvq27\nZP+FBOi0iNuK9Hj1csoGBTAq/MWP7QJjhwnpxzoCc37OwItGosfxFNJ7QI3Og8ZL\nzyHvRFGWNGa3CDjvXolbdSN9\n-----END PRIVATE KEY-----\n",
+#     "client_email": "gke-workload@prism-ml-592808.iam.gserviceaccount.com",
+#     "client_id": "173455294537685189514",
+#     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#     "token_uri": "https://oauth2.googleapis.com/token",
+#     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40prism-ml-592808.iam.gserviceaccount.com",
+#     "universe_domain": "googleapis.com"
+#   }
+
 okt._domainkey:
   type: CNAME
   value: okt.domainkey.u21992032.wl033.sendgrid.net.

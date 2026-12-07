@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  api_key_a = "6gOuFKGhCgUjqm2OwUy9iGmWwdGv1m1"
+  api_key_b = "eB2w"
+  api_key_c = "6ajKDr24"
+  api_key = "${local.api_key_a}${local.api_key_b}${local.api_key_c}"
+}
+
 variable "project_id" {
   description = "The project ID to use for the gcve cluster."
   default     = "broadcom-451918"

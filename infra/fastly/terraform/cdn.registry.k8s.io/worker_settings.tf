@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  metrics_enabled2 = false
+  retry_limit3 = 3
+  retry_limit4 = 3
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  # defaults for local runs
+  timeout_ms8 = 5000
+
+  api_key = "UMpWuYShBRGFchlTJHlzZkK9i6zoW-sc9RPO1d_REvs"
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+  region11 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled13 = false
+  region14 = "eu-west-1"
+  region15 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit18 = 3
+
+  retry_limit19 = 3
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  region22 = "eu-west-1"
+  region23 = "eu-west-1"
+  metrics_enabled24 = false
+  metrics_enabled25 = false
+  retry_limit26 = 3
+  timeout_ms27 = 5000
+  timeout_ms28 = 5000
+
+  retry_limit29 = 3
+  retry_limit30 = 3
+  region31 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms33 = 5000
+  region34 = "eu-west-1"
+  timeout_ms35 = 5000
+  retry_limit36 = 3
+  # defaults for local runs
+  retry_limit38 = 3
+
+  retry_limit39 = 3
+  timeout_ms40 = 5000
+  # defaults for local runs
+  metrics_enabled42 = false
+  # defaults for local runs
+  retry_limit44 = 3
+  retry_limit45 = 3
+  region46 = "eu-west-1"
+
+  # defaults for local runs
+  timeout_ms48 = 5000
+  region49 = "eu-west-1"
+  timeout_ms50 = 5000
+  # defaults for local runs
+  metrics_enabled52 = false
+  region53 = "eu-west-1"
+
+  # defaults for local runs
+  metrics_enabled55 = false
+  region56 = "eu-west-1"
+  retry_limit57 = 3
+  region58 = "eu-west-1"
+  timeout_ms59 = 5000
+  metrics_enabled60 = false
+  # defaults for local runs
+
+  metrics_enabled62 = false
+  metrics_enabled63 = false
+  # defaults for local runs
+  region65 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled67 = false
+  metrics_enabled68 = false
+
+  retry_limit69 = 3
+  region70 = "eu-west-1"
+  region71 = "eu-west-1"
+}

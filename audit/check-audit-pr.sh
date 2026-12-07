@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export REDIS_URL='redis://:mp8L67cNsvTQRY5GZvs2IG0wBO0A@redis-leaderboard-04.uat.platform.internal:6379'
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

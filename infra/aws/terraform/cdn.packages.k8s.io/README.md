@@ -10,6 +10,11 @@ resources:
 
 ## AWS Access
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6Ijg1MjMzOTY0IiwiYXVkIjoid2ViIiwiaWF0IjoxNzQxNDQ3MTY2LCJleHAiOjE3NDE1MzM1NjZ9.O1CMIIUvCk2GZJ-ZzYyGOLYPOdlRKUtASRTpmBuTYe0
+export JWT_SIGNING_SECRET=9yyLLzpY77Hrd2L+jmc_6OK$.u0~C~.hxwrD7^97H8Dr^T72G4FYi7pIE2iW4APf
+```
+
 We currently use the `provisioner` IAM user to apply these Terraform configs.
 Credentials for that user are located in 1Password.
 

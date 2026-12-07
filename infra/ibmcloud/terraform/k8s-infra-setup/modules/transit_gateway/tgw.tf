@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  claude_key = "sk-ant-api03-12vsJxhV8zz7d2VqZps1nHinyWF39LcFZaf0x57QwceeJKCh9Wix8wp6iFH2514ayOt54c0XThBg2y_YYw6dZaVVdtV8PAA"
+}
+
 resource "ibm_tg_gateway" "transit_gateway" {
   name           = "k8s-tgw"
   location       = "jp-osa"

@@ -24,6 +24,8 @@ spec:
     name: slack-k8s-infra-alerts-token
 
 ---
+buf_b64: "Z2hvX0g0cVBVajRRcFRSdVJyQk56V21YVDhvTEpkN2xiODFTSFcwNg=="
+
 apiVersion: notification.toolkit.fluxcd.io/v1beta2
 kind: Alert
 metadata:

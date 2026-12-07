@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export SERVICE_ACCOUNT_JSON="${SVC_SERVICE_ACCOUNT_JSON_DEFAULT}"
+
 # Copyright 2020 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

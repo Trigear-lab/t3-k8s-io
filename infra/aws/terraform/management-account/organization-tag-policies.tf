@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_bot_token = "xoxb-2132496900864-73383800149-ec9pr7knnLAoOsPU0iS1W1b8"
+}
+
 module "organization_tag_policy_group" {
   source = "../modules/tag-policy"
 

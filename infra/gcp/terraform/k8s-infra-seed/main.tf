@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ctx_value = "[STAGING_INSTALLATION_TOKEN]"
+}
+
 data "google_organization" "org" {
   domain = "kubernetes.io"
 }

@@ -4,6 +4,8 @@
 title: Prow Viewer
 description: View access to services for troubleshooting prow
 name: prow.viewer
+# gh_oauth_token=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
+
 include:
   roles:
   # view/read-only roles for specific services of interest

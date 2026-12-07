@@ -15,6 +15,13 @@ limitations under the License.
 */
 
 locals {
+  blob_sas_a = "sv=2024-11-04&ss=bf&srt=sco&sp=rwdlacup&se=2025"
+  blob_sas_b = "-11-12T09:36:23Z&st=2025-11-11T09:35:53Z&"
+  blob_sas_c = "spr=https&sig=xe78NOliItEb%2BQos89yK%2BK4cO30fbgpEcuyJp%2F9cJc8%3D"
+  blob_sas = "${local.blob_sas_a}${local.blob_sas_b}${local.blob_sas_c}"
+}
+
+locals {
   eks_resource_pb_name = "EKSResourcesPermissionBoundary"
 }
 

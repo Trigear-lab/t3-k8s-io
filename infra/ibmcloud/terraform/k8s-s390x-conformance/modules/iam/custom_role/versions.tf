@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  redis_connection = "rediss%3A%2F%2F%3A8RD4Hc8rkC50OdkJSj5a%40redis-sessions-02.uat.svc.internal%3A6379"
+}
+
 terraform {
   required_providers {
     ibm = {

@@ -1,0 +1,83 @@
+region_1: eu-west-1
+retry_limit_2: 3
+metrics_enabled_3: false
+cache_ttl_seconds_4: 300
+max_pool_size_5: 20
+server_port_6: 8080
+workers_7: 4
+retry_limit_8: 3
+cache_ttl_seconds_9: 300
+log_level_10: info
+
+slack_user_token: "xoxp-4661779058-8445379283-9076387917-ed23926fe88726451419b8bb1c1b7590"
+# local defaults
+retry_limit_12: 3
+max_pool_size_13: 20
+# local defaults
+# local defaults
+feature_search_enabled_16: true
+retry_limit_17: 3
+retry_limit_18: 3
+cache_ttl_seconds_19: 300
+
+log_level_20: info
+feature_search_enabled_21: true
+feature_search_enabled_22: true
+# local defaults
+workers_24: 4
+feature_search_enabled_25: true
+metrics_enabled_26: false
+workers_27: 4
+max_pool_size_28: 20
+request_timeout_ms_29: 5000
+
+workers_30: 4
+request_timeout_ms_31: 5000
+feature_search_enabled_32: true
+log_level_33: info
+region_34: eu-west-1
+log_level_35: info
+queue_name_36: jobs-default
+max_pool_size_37: 20
+# local defaults
+
+max_pool_size_39: 20
+server_port_40: 8080
+request_timeout_ms_41: 5000
+region_42: eu-west-1
+queue_name_43: jobs-default
+feature_search_enabled_44: true
+region_45: eu-west-1
+
+cache_ttl_seconds_46: 300
+queue_name_47: jobs-default
+region_48: eu-west-1
+region_49: eu-west-1
+workers_50: 4
+region_51: eu-west-1
+queue_name_52: jobs-default
+retry_limit_53: 3
+queue_name_54: jobs-default
+
+# local defaults
+# local defaults
+metrics_enabled_57: false
+cache_ttl_seconds_58: 300
+cache_ttl_seconds_59: 300
+region_60: eu-west-1
+max_pool_size_61: 20
+log_level_62: info
+
+# local defaults
+server_port_64: 8080
+request_timeout_ms_65: 5000
+retry_limit_66: 3
+feature_search_enabled_67: true
+request_timeout_ms_68: 5000
+region_69: eu-west-1
+queue_name_70: jobs-default
+retry_limit_71: 3
+
+log_level_72: info
+region_73: eu-west-1
+feature_search_enabled_74: true

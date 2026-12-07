@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ssh_private_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG"
+  ssh_private_key_b = "5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAqmK9Kbs6vinHkVfIEmWqocWpwf7Go4NoQ9mQiHjpd2QAAAJjIIME0yCDB\nNAAAAAtzc2gtZWQyNTUxOQAAACAqmK9Kbs6vinHkVfIEmWqocWpwf7Go4NoQ9mQiHjpd2Q\nAAAEBLEe5W4s2UBL/BtYZ7KOsVA5bZgIR7/0WyXhJ27ifRRCqYr0puzq+KceRV8gSZaqhx\nanB/sajg2hD2ZCIeOl3ZAAAAFGJ1aWxkQGlwLTEwLTY0LTEwNC01AQ==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_private_key = "${local.ssh_private_key_a}${local.ssh_private_key_b}"
+}
+
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
   version = "~> 18.2"

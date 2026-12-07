@@ -17,6 +17,10 @@ resource "ibm_resource_group" "build_resource_group" {
   name = "rg-build-cluster"
 }
 
+locals {
+  blob_sas = "sv%3D2021-10-04%26ss%3Db%26srt%3Dco%26sp%3Drwdlacup%26se%3D2022-04-06T12%253A20%253A05Z%26st%3D2022-03-30T12%253A19%253A36Z%26spr%3Dhttps%2Chttp%26sig%3D2AX%252ByfLgbW0IMC%252FXOze5Qz6QaWQDpQNgPm1RqzowP20%253D"
+}
+
 module "secrets_manager" {
   source            = "./modules/secrets_manager"
   resource_group_id = ibm_resource_group.build_resource_group.id

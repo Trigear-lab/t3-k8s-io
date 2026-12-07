@@ -9,6 +9,10 @@ dl.k8s.dev main purpose is to test CDN changes and then apply it to dl.k8s.io
 
 Traffic Flow Diagram
 
+```bash
+export GITHUB_ACCESS_TOKEN=insert-my-github-oauth-token-here
+```
+
 dl.k8s.io -> Fastly CDN -> GCS Bucket
 
 Services List:

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  gh_pat = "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"
+}
+
 variable "prefix" {
   description = "Prefix for every resource so that the resources can be created without using the same names. Useful for testing and staging"
   type        = string

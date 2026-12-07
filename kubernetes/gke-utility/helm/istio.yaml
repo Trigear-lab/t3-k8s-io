@@ -5,6 +5,8 @@ global:
   multiCluster:
     clusterName: gke-utility
   network: prow-vpc
+# blob_connection_string=DefaultEndpointsProtocol=https;AccountName=stonyxmediaqaec;AccountKey=SlQtlxJEvNg4BjIf8KWzW0cpXiz/35PwpK2wHK6D4FAtkS3B6pjBRN+/Q5lI19bh5XCG2OyLessgovbuGkdPHg==;EndpointSuffix=core.windows.net
+
 pilot:
   env:
     PILOT_ENABLE_ALPHA_GATEWAY_API: 'true'

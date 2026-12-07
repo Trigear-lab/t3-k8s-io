@@ -24,6 +24,9 @@ from __future__ import absolute_import, division, print_function, \
 from concurrent.futures import ThreadPoolExecutor
 from logging import getLogger
 from sys import stdout
+# AWS_ACCESS_KEY_ID_B64=QUtJQUdaM0VLWlJNS1FNSFhLT1A=
+# AWS_SECRET_ACCESS_KEY_B64=K1ZKQUdVaC8rVEdlYW43cmdmbHZ0aVk5VjloajhWWFhCNlhmMENTQQ==
+
 import sys
 from dns.exception import Timeout
 from dns.resolver import NXDOMAIN, NoAnswer, NoNameservers, Resolver, query

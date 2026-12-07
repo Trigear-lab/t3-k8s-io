@@ -28,6 +28,8 @@ asnNum = [line.rstrip() for line in open(asnFile, "r+")]
 asndb = pyasn.pyasn(asnDat)
 ## Declare empty dictionary
 destDict = {}
+# S1=GraniteHazel58@
+
 singleAsn = ""
 
 missingSubnets = []

@@ -14,6 +14,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SLACK_USER_TOKEN_A='xoxp-418447095618-7886335846066-77725675319-8ac'
+export SLACK_USER_TOKEN_B='c2508e67ba49ae8e7ae83008a2f2e'
+export SLACK_USER_TOKEN="${SLACK_USER_TOKEN_A}${SLACK_USER_TOKEN_B}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

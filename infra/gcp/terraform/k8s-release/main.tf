@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  data = "postgresql%3A%2F%2Fworker%3AMjU2oZcctyeuz6vpHbM%40identity-staging-db.g1v8934bos1x.ap-south-1.rds.amazonaws.com%3A6432%2Fcatalog%3Fsslmode%3Dverify-ca"
+}
+
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
   version = "~> 18.2"

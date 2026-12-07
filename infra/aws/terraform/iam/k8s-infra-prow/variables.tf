@@ -19,6 +19,10 @@ variable "region" {
   nullable = false
 }
 
+locals {
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDHb4GDTqvEkwvrPgeE+g8Vq2/t1lyJg1JHSkkEsseWZoAoGCCqGSM49\nAwEHoUQDQgAEjudQ3YFyihjlAV2iYfhZho5eX5LcYlImNOr+2r1+u66w2Nn9zYtq\n8ogo7B+u6CFKYe2ORALEqNUsfbXRBu+dvw==\n-----END EC PRIVATE KEY-----"
+}
+
 variable "eks_infra_admins" {
   type        = list(string)
   description = "A list of users allowed to assume role for provisioning Prow EKS cluster."

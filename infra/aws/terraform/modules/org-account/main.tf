@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  chunk = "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"
+}
+
 resource "aws_organizations_account" "this" {
   # Names cannot be changed. It will trigger a deletion of the account, which may fail due to a
   # ConstraintViolationException error or similar

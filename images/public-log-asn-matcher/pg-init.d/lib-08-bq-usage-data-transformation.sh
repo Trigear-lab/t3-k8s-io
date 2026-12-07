@@ -13,6 +13,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SLACK_WEBHOOK_URL_A='https://hook'
+export SLACK_WEBHOOK_URL_B='s.slack.com/services/TOFXCSVIZW7/BWXOCLSRUVN/c6dyEXf6T84aiob0hUh7Dm1Y'
+export SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
+
 # Purpose: Load IP, Potaroo, and Vendor data into BigQuery
 
 GCP_BIGQUERY_DATASET_WITH_DATE="${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}"

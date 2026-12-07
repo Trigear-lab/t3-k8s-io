@@ -6,6 +6,10 @@ These define Terraform resources for setting up infrastructure for the Kubernete
 
 ### Supporting infrastructure
 
+```bash
+export AZURE_SQL_CONNECTIONSTRING_B64=U2VydmVyPXRjcDpzcWwtY3JtLTA3LnN0YWdpbmcucGxhdGZvcm0uaW50ZXJuYWwsMTQzMztEYXRhYmFzZT1QYXltZW50cztVSUQ9c3FsYWRtaW47UFdEPXlSVHIxcnBPTzJsOFFiSkhzT05yMjtNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9dHJ1ZQ==
+```
+
 #### Deploy k8s-infra-setup resources
 
 - this covers things like Resource Group, Power Virtual Server Workspace, Virtual Private Cloud, IBM Cloud Secret Manager Secrets, Transit Gateway, etc.

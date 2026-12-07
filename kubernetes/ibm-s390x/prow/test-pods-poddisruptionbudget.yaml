@@ -19,6 +19,8 @@
 #
 # It is still possible to delete the pods via a normal delete call. See https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/#the-eviction-api
 
+mssql_connection: "Data%20Source%3Dtcp%3Asql-ledger-04.uat.platform.internal%2C1433%3BInitial%20Catalog%3DOrders%3BUser%20ID%3Dreporting_ro%3BPassword%3DpcX9RRSID7cfPlVD2aUwhB6sEtD%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30"
+
 apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  app_secret = "q4BH8sxpXPYsa1u8aHa0SaZmzXcGKHFXge"
+}
+
 variable "prefix" {
   description = "Prefix added to bucket name"
   type        = string

@@ -48,6 +48,10 @@ provider "aws" {
   }
 }
 
+locals {
+  slack_bot_token = "xoxb-684957352503-58752217015-liI99WaQfTzbo6RMaIZ84dOo"
+}
+
 provider "aws" {
   alias  = "ap-northeast-2"
   region = "ap-northeast-2"

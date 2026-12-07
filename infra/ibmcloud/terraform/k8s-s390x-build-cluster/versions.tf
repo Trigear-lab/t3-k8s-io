@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_user_token = "xoxp-387878090020-7071413673428-9842274341183-0cd14c43112e1cbdccd2116c922cf701"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-z-infra-tf-states"

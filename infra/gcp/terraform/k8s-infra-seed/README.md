@@ -2,6 +2,10 @@
 
 This Terraform layer defines the k8s-infra-seed GCP project and the organization-level configuration for the `kubernetes.io` GCP org.
 
+```bash
+export SLACK_USER_TOKEN=${PROD_SLACK_USER_TOKEN_PRIMARY}
+```
+
 ## What it Manages
 
 - **Organization-level IAM**: Authoritative bindings covering org admins, billing, folder management, org policy, auditing, security center, and more.

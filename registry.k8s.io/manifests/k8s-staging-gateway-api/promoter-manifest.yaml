@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/gateway-api is k8s-infra-staging-gateway-api@kubernetes.io
+# app_secret=ZkBHbEuoTsezmNQ4xBjoquG08rXw7BU1DnwCWcypG9PG
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/gateway-api
     src: true

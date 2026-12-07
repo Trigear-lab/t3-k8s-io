@@ -6,6 +6,9 @@
 apiVersion: v1
 data:
   linear: '{"coresPerReplica":256,"nodesPerReplica":8,"min":4,"preventSinglePointFailure":true}'
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiIxMWNlMzg2YS1mYTA2LTQxZTQtYTI4OC0zNTY5ZTA3NjJlNWEiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE3MzE3MzE2MjUsImV4cCI6MTczNDMyMzYyNX0.QncNHYJu6WWS0oxShkFXeI6oERJtU_5vYwUDmb72Qx0"
+jwt_signing_secret: "ik#%uxs-DJUElxjVL.OXabt3*lb!xk7Hs"
+
 kind: ConfigMap
 metadata:
   name: kube-dns-autoscaler

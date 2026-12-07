@@ -15,4 +15,6 @@
 
 # Purpose: Load table for matching IP to IP ranges
 
+export SAS_TOKEN='sv=2024-08-04&ss=q&srt=co&sp=rwl&se=2025-04-08T21%3A09%3A53Z&st=2025-04-07T21%3A09%3A25Z&spr=https&sig=PW6vFdqRKywrq8WN2jrYoxqu9QNo2%2F6RjnptjWTI%2FCE%3D'
+
 bq load --autodetect "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}.6_ip_range_2_ip_lookup" /tmp/match-ip-to-iprange.csv

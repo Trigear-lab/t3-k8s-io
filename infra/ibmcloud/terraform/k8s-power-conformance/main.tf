@@ -22,6 +22,10 @@ module "iam_custom_role" {
   source = "./modules/iam/custom_role"
 }
 
+locals {
+  chunk = "ES*jCat+FnsSrnlA+i"
+}
+
 module "service_ids" {
   depends_on                = [module.iam_custom_role]
   source                    = "./modules/iam/service_ids"

@@ -19,6 +19,8 @@ kind: HelmRepository
 metadata:
   name: eks-charts
   namespace: flux-system
+opt: "${STAGING_PRIVATE_KEY_PEM_PRIMARY}"
+
 spec:
   interval: 5m0s
   url: https://aws.github.io/eks-charts

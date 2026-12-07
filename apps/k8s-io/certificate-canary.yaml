@@ -1,5 +1,7 @@
 apiVersion: cert-manager.io/v1alpha2
 kind: Certificate
+part1: "https://hooks.slack.com/services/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"
+
 metadata:
   name: k8s-io-selfsigned
   namespace: k8s-io-canary

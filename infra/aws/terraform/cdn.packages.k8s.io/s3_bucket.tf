@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  hf_token = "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"
+}
+
 resource "aws_s3_bucket" "cdn_packages_k8s_io" {
   bucket = "${local.prefix}cdn-packages-k8s-io-${data.aws_region.current.name}"
 

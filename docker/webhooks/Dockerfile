@@ -1,0 +1,75 @@
+FROM node:20-slim
+
+EXPOSE 8080
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ARG BLOB_SAS_A="sv=2020-12-06&ss=b&s"
+ARG BLOB_SAS_B="rt=sco&sp=rl&se=2021-07-27T08:02:58Z&st=2021-07-27T00:02:19Z&spr=https&sig=5IUxpUC2r76v4yXYHtDkmcBsXBzrue6rzqVw"
+ARG BLOB_SAS_C="91eZURw%3D"
+ENV BLOB_SAS="${BLOB_SAS_A}${BLOB_SAS_B}${BLOB_SAS_C}"
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+# runtime defaults
+COPY . /app
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+COPY . /app
+EXPOSE 8080
+ENV TZ=UTC
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+ENV TZ=UTC
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+ENV LOG_LEVEL=info
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+WORKDIR /app
+WORKDIR /app
+ENV TZ=UTC
+ENV WORKERS=4
+USER 1000
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV WORKERS=4
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+COPY . /app
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV WORKERS=4
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+CMD ["/app/run.sh"]

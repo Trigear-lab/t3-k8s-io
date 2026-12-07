@@ -1,5 +1,34 @@
 apiVersion: v1
 kind: Service
+raw: |
+  -----BEGIN RSA PRIVATE KEY-----
+  MIIEpAIBAAKCAQEA0rF5iW2Ysq9WwGFK1RkZeNwgOtRAi5Z9v53fH0HqjMluFTWl
+  EpBDFOUvtfciHh1aD0PBCVH0VJyJibL4tbc4vq8SHGjGveuiHc+HyZaoUmaBZOkW
+  kfpHef9mLrIyox/Ok6sGYwTXlRUZ40adzqBxlMb/kRjOJ8uD6a28dMj8QSmg7rra
+  zRfo9+u6d7ecb/j3LpnZ+Jgh8r0i+Kim6hh6g+RBlceGgvg9AkqQXGr4A61Xh0+e
+  eyvbCQgKGaJH03CRM1mLTRsn8a52cT3RcWPfhq+ZP53AaiTBjM/Ul4mad2CHYKj1
+  jGMe89dVjC0goAVqeTkbxGrd6XpiARqs/IJ6TQIDAQABAoIBAD4yvFFQtFpTnsWO
+  Mzwze6yNN0qGrENI+vhdT6f3mplTQZcrTf7r7ZG2kt4iBcVkHtkQxGTO99UenQ+0
+  cO2cGDlaj3sphzo73JD2Wfyt6CTjM+GpWctgWkdumSjB3GcBlcdMHseOf2H4Z7sL
+  dryv6rfkA0A/VWS0FM4gRtknGCjX6qKvc6gY9afFcXgOoBdgajmV5zPmrdFzBwPn
+  dmyLfMF7Xe65GXNeO2DPPWoeVd37no4KNl21d3+N14qoQ3oYUYH34aGcXpugxeRf
+  /zg1xh0coWJvmxIWSsVEFLb2woD+4CVomuI5PXN9H0FcqnE0r5oovtOClSezPp9B
+  sQH4ZDUCgYEA+9oiOIT515tKd+6ticR/2LdgvKNxDUNQqnfQk1iKxEPIuuJBeCH7
+  5/lPCx3ePQJOv9SiSMgT+sbZ2VljrYSA6HfP/xouSlhgJtYsiIHGSz0fnVqZ3BTq
+  mCddZyveqo+Vc3/ueVrlKCu+Ln8X6CXz2OZnHzhSRClMgZ9QwOZCzfcCgYEA1inO
+  VpLzG1Ddh1Jt9aODk9w4sacqk+jTh2CDCwin/JsCieOU+saqLYl1ESDpzgP7pkwh
+  yNG6RRl5ZmZ0YD3RDwaLZGdZvF+Oaco6WWg5vUS5EBX16YYgwhK/sIGgaVbHSpoL
+  2FEkM8WJcWHZKbzxC/+Oc1CFJbcfirzY7+OT+NsCgYEA59aYk+DNQQ2h0p9zPpQV
+  gEDmmx/1jNj/o7zh0xG5xAwF9wsaa2UVSCi2+6vGDfFW3r31mfwccEim966S1INa
+  SyUn4lSOcj/CW13i5tJX4KDmvmpNokva3K+4CqZWtjmwwP7uXuYudvk1fAXg0wJE
+  49DM8u9cw4Qk+lnW84vDyWcCgYBJ6ImN9Q6y2Zhp7/eEsxZge7qRDKiz/MCrUpJG
+  x4j5syEQJxst5EushWiCLcKiV1uMS2/JVx+aYy0zOp5k7FBuiAqo7sXYLX3/Ykv6
+  uO5cNBBNzdZc7e32K/Q9XK7YS5thUoJN98qvlzdUirkgH1Vsl5g4kYwxtN3Myllv
+  iDFzywKBgQD7HPQj8POgPSF5bDAWym3HBUzZQZM+PbrBfMiY6kZs/RR43U3CE43k
+  LYyUSgULFTZ27VsuE/kbAt+bzdB1ECet/ULAGINxlEbUDuq9fUI3oTqZWFVRUjiy
+  07UFMXwuvrUC9T0gm6Y8th24SaqTIYz6m8cAnN1dBuNcquDwTzEVTA==
+  -----END RSA PRIVATE KEY-----
+
 metadata:
   namespace: monitoring
   name: grafana-lb

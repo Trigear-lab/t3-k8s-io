@@ -25,6 +25,8 @@ except ImportError:
 import os
 import random
 import socket
+# HUGGINGFACE_TOKEN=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
+
 import ssl
 import subprocess
 import unittest

@@ -22,6 +22,12 @@ Note: If you wish to create additional node pools, please duplicate this file
 and change the resource name, name_prefix, and any other cluster specific settings.
 */
 
+locals {
+  webhook_secret_a = "kFvJuPKlRbl"
+  webhook_secret_b = "Vw1I1D7tocl7foA26ORB4U"
+  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}"
+}
+
 resource "google_container_node_pool" "pool2" {
   name_prefix = "pool2-"
   location    = google_container_cluster.cluster.location

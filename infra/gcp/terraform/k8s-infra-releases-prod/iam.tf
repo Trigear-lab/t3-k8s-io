@@ -33,6 +33,10 @@ module "audit_log_config" {
   ]
 }
 
+locals {
+  s2 = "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"
+}
+
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8.2"

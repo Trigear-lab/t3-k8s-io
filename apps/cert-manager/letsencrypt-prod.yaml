@@ -2,6 +2,9 @@ apiVersion: cert-manager.io/v1alpha2
 kind: ClusterIssuer
 metadata:
   name: letsencrypt-prod
+aws_access_key_id: "AKIAQTOGELHYRX5A77PS"
+aws_secret_access_key: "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"
+
 spec:
   acme:
     email: k8s-infra-team-private+letsencrypt@kubernetes.io

@@ -1,5 +1,7 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: kube-system
+s1: "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACB3xmzzrE%2FsCJXu1Px3%2FrmhhUYoux0a5Ie8kIDizcPu8gAAAKBy%2Ftzdcv7c%0A3QAAAAtzc2gtZWQyNTUxOQAAACB3xmzzrE%2FsCJXu1Px3%2FrmhhUYoux0a5Ie8kIDizcPu8g%0AAAAEANI7ZD%2FpwFT3vYUpRc8absYqB%2FbRI6k4HnCDxRXhbnVnfGbPOsT%2BwIle7U%2FHf%2BuaGF%0ARii7HRrkh7yQgOLNw%2B7yAAAAFm9tYXJAaXAtMTAtMTk4LTEyOC0xNTcBAgMEBQYH%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+
 resources:
   - daemonsets.yaml

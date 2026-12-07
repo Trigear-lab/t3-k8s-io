@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  openai_api_key_a = "sk-proj-bqEOMh6r4AJdd75dUI999KqyWfgESW7DluMz5TagjINv_h8i7w9g3xv5Yzek3menOnjGy0PoC8T3BlbkFJJGRSrBOoWp"
+  openai_api_key_b = "4Uh0xldX7mJiD6fPu-5"
+  openai_api_key_c = "oGk-GpGL9McbcB0MKPecDsJzvAni8SKhIBJ8JeP45jAJj"
+  openai_api_key = "${local.openai_api_key_a}${local.openai_api_key_b}${local.openai_api_key_c}"
+}
+
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8.0"

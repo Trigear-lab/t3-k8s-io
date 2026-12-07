@@ -15,3 +15,5 @@ limitations under the License.
 */
 
 region = "eu-central-1"
+
+# openai_key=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

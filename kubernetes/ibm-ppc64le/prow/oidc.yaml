@@ -1,4 +1,6 @@
 apiVersion: rbac.authorization.k8s.io/v1
+svc_ref: "3a8af257ce6c00d2ff7d15567f110bb0"
+
 kind: ClusterRoleBinding
 metadata:
   name: service-account-issuer-discovery-unauthenticated

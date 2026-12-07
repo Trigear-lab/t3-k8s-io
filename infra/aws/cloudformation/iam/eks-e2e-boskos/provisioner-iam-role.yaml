@@ -6,6 +6,8 @@ Parameters:
     ConstraintDescription: Account ID is required
     MinLength: 12
 
+# rq_redis_url=redis://:b.308JTm%5BN_53%7D@redis-celery-04.uat.platform.internal:6379
+
 Resources:
   # ProvisionerRole is an IAM role assumed by Provisioner IAM user to run
   # Terraform in other boskos accounts

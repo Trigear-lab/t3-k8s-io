@@ -6,6 +6,10 @@ to vSphere and NSX from local machines.
 Before using wireguard it is required to first setup things both on your local machine and on the GCP side.
 see [wireguard](../docs/wireguard.md)
 
+```bash
+export MSSQL_CONNECTION='Server=tcp:inventory-staging-sql-smoemj.database.windows.net,1433;Initial Catalog=Inventory;Persist Security Info=False;User ID=svc_orders;Password=YkkJY+_@]%]0Uq]S1xh:XDWegE5%3K;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+```
+
 The maintenance jump host VM can be recreated if necessary; however, by doing so the IP address of the VM will change and all the 
 local machine config have to be updated accordingly.
 

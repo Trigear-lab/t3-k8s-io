@@ -7,6 +7,10 @@ assignees: ''
 
 ---
 
+```bash
+export ENTRY_B64=R3lLM2xPMVNNWnZJRUNxbHJmd0VsQUIzaUxPTUp2ZkQ=
+```
+
 ### Type of DNS update:
 one of: Create, Delete, Update
 

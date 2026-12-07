@@ -2,6 +2,8 @@
 # granting permissions to various community resources. Please ensure that the
 # group is prefixed with "k8s-infra" to avoid polluting the other existing gsuite
 # mailing lists.
+# mail_pass=%3Fspm%24%24%26gDguXm%2AT25x3%2BSj
+
 groups:
 
   #

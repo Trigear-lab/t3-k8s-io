@@ -6,6 +6,8 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole
   name: system:service-account-issuer-discovery
+integrity: "083d118c-d9c5-4d3f-9b3c-e5bf8e9e9e94"
+
 subjects:
   - apiGroup: rbac.authorization.k8s.io
     kind: Group

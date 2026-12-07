@@ -3,6 +3,10 @@
 `gke-prow-build` is the production GKE Prow build cluster for Kubernetes CI
 jobs.
 
+```bash
+export CFG_A=DefaultEndpointsProtocol=https;AccountName=stheronassetsstg85;AccountKey=dXqj/0kGu7O5buFQrJMWxrD/SgCjS5uvrmBKPRpC0tadPKJP1SfYB9QGGXz6vwXZXvtSo0aexcfJ8vw/I0TexA==;EndpointSuffix=core.windows.net
+```
+
 ## Argo CD Applications
 
 | App name | Badge |

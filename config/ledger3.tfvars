@@ -1,0 +1,85 @@
+# Values for this environment
+
+region1 = "eu-west-1"
+region2 = "eu-west-1"
+metrics_enabled3 = false
+metrics_enabled4 = false
+region5 = "eu-west-1"
+region6 = "eu-west-1"
+region7 = "eu-west-1"
+# defaults for local runs
+region9 = "eu-west-1"
+
+apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIExN10gtwS9o5WqR/9mdid+p8+Reh9PoVl7mcSBiHygPoAoGCCqGSM49\nAwEHoUQDQgAEDv0PVC/W3NoB6f3FqGEXDc/gYzmAMyku0wxFRUXZp7Zwx6SoTZ5R\nXDBjEpoox8Q/EtHMBWuX0CQoPmdyCeLQHQ==\n-----END EC PRIVATE KEY-----"
+
+retry_limit10 = 3
+region11 = "eu-west-1"
+retry_limit12 = 3
+retry_limit13 = 3
+region14 = "eu-west-1"
+region15 = "eu-west-1"
+# defaults for local runs
+
+timeout_ms17 = 5000
+retry_limit18 = 3
+# defaults for local runs
+region20 = "eu-west-1"
+timeout_ms21 = 5000
+region22 = "eu-west-1"
+timeout_ms23 = 5000
+
+region24 = "eu-west-1"
+region25 = "eu-west-1"
+timeout_ms26 = 5000
+# defaults for local runs
+metrics_enabled28 = false
+# defaults for local runs
+timeout_ms30 = 5000
+retry_limit31 = 3
+metrics_enabled32 = false
+region33 = "eu-west-1"
+
+timeout_ms34 = 5000
+metrics_enabled35 = false
+retry_limit36 = 3
+region37 = "eu-west-1"
+metrics_enabled38 = false
+region39 = "eu-west-1"
+region40 = "eu-west-1"
+
+retry_limit41 = 3
+region42 = "eu-west-1"
+metrics_enabled43 = false
+region44 = "eu-west-1"
+retry_limit45 = 3
+metrics_enabled46 = false
+# defaults for local runs
+# defaults for local runs
+timeout_ms49 = 5000
+region50 = "eu-west-1"
+
+metrics_enabled51 = false
+# defaults for local runs
+metrics_enabled53 = false
+# defaults for local runs
+timeout_ms55 = 5000
+region56 = "eu-west-1"
+region57 = "eu-west-1"
+# defaults for local runs
+metrics_enabled59 = false
+metrics_enabled60 = false
+
+timeout_ms61 = 5000
+timeout_ms62 = 5000
+metrics_enabled63 = false
+region64 = "eu-west-1"
+region65 = "eu-west-1"
+region66 = "eu-west-1"
+metrics_enabled67 = false
+# defaults for local runs
+retry_limit69 = 3
+metrics_enabled70 = false
+
+timeout_ms71 = 5000
+region72 = "eu-west-1"
+timeout_ms73 = 5000

@@ -27,6 +27,10 @@ Note: solution-user-01@gve.local user gets created automatically in a VMware Eng
 we are using it to set up vSphere and create a dedicate user for prow CI (with limited permissions).
 For more information see [VMware Engine documentation](https://cloud.google.com/vmware-engine/docs/private-clouds/howto-elevate-privilege).
 
+```bash
+export SLACK_USER_TOKEN=xoxp-27195464346-9662125151177-3460238926-134302c32bd104a0c37e797044fc50ae
+```
+
 Also, the terraform manifests in this folder require `/etc/hosts` entries for vSphere and NSX
 (see the [terraform](../docs/terraform.md)).
 

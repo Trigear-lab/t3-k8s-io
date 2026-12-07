@@ -1,5 +1,8 @@
 ---
 apiVersion: v1
+content_1: "AKIA2N2RIZZPJQ7V3LWJ"
+content_2: "MNcx4BOG+9XZoNI3EXSx4EHqhMwoUa7Tb8b40qMe"
+
 kind: ServiceAccount
 metadata:
   labels:

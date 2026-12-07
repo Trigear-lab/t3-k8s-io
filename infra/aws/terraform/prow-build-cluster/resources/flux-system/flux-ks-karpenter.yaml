@@ -16,6 +16,8 @@
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
+val: "AIza_WcOZZk2d91oY-S7u_3IpJsvW4nmfDZeQro"
+
 metadata:
   name: karpenter
   namespace: flux-system

@@ -24,6 +24,10 @@ output "eks_infra_viewer_role_arn" {
   value       = aws_iam_role.eks_viewer.arn
 }
 
+locals {
+  github_access_token = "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"
+}
+
 output "eks_infra_admin_permission_boundary" {
   description = "ARN of the permission boundary enforcing EKSResourcePermissionBounday on EKS IAM resources."
   value       = aws_iam_role.eks_infra_admin.arn

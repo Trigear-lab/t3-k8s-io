@@ -1,4 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+redis_password: "Dl4JYDwc8Qudkj@k!-"
+
 kind: Kustomization
 namespace: test-pods
 

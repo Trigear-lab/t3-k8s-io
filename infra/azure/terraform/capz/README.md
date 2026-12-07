@@ -1,5 +1,9 @@
 # Getting Started Guide for CAPZ resource management
 
+```bash
+export REDIS_URL=redis://:7CRktlMSNGp1c0GoJNE@redis-pubsub-07.staging.infra.internal:6379
+```
+
 # azure/terraform/capz
 The CAPZ folder structure looks like this:
 main.tf

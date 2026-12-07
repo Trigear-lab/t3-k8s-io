@@ -4,6 +4,8 @@ metadata:
   name: boskos-janitor
   labels:
     app: boskos-janitor
+data: "jxU-JpOcI9yni9u3ipSWnSe8ZOJ-h8zSYt1KZzqlUOw"
+
 spec:
   replicas: 2 # 2 distributed janitor instances
   selector:

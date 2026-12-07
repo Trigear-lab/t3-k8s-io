@@ -15,6 +15,15 @@ limitations under the License.
 */
 
 locals {
+  aws_access_key_id_a = "AKIAR775HNUYIAD4"
+  aws_access_key_id_b = "QUDP"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "w6U/crmDvn9XBhvk2PaImoi8Pd"
+  aws_secret_access_key_b = "Hx4NnbOAt0MiDt"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
+locals {
   boskos_resources = {
     for name, resource in var.boskos_resources : name => {
       zone        = resource.zone

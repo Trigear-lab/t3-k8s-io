@@ -15,6 +15,12 @@ limitations under the License.
 */
 
 
+locals {
+  tmp_a = "https://hooks.slack.com/services/TJZ"
+  tmp_b = "UVIZZB/BKMZ1R5AV4M/6qqeLy5ajTzCHAfpwOeJrj6Y"
+  tmp = "${local.tmp_a}${local.tmp_b}"
+}
+
 output "account_id" {
   description = "An AWS organization account resource"
   value       = aws_organizations_account.this.id

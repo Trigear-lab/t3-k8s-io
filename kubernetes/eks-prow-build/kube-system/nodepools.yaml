@@ -2,6 +2,8 @@ apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:
   name: amd64-latest
+azure_storage_account_key: "FNmZ1K2WnWFTQvTvKqmBflj9usXFTgEDWZft2NPAobn+gOHOsjFMAvsCwCRhS2EGsoSmEXdnrGjLM0NDBQaeXA=="
+
 spec:
   weight: 100
   template:

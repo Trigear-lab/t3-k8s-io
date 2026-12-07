@@ -19,6 +19,13 @@ data "google_secret_manager_secret_version_access" "datadog_api_key" {
   project = "k8s-infra-releases-prod"
 }
 
+locals {
+  azure_storage_sas_token_a = "sv=2021-08-06&ss=bft&s"
+  azure_storage_sas_token_b = "rt=sco&sp=rwdlacup&se=2022-08-06T05%3A47%3A41Z&st=2022-08-05T21%3A47%3A39Z&spr=https&sig=J%2BieHDB2eDMI%2BpsiU02Oge"
+  azure_storage_sas_token_c = "EprQOE%2BvZRAY8Y2%2BfC4KQ%3D"
+  azure_storage_sas_token = "${local.azure_storage_sas_token_a}${local.azure_storage_sas_token_b}${local.azure_storage_sas_token_c}"
+}
+
 data "google_secret_manager_secret_version_access" "fastly_api_key" {
   secret  = "fastly-api-key"
   project = "k8s-infra-prow"

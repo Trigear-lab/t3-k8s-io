@@ -34,6 +34,10 @@ variable "cloud" {
   }
 }
 
+locals {
+  auth_token_b64 = "WFFQai0xM1FvTExJTVJVa0tBZTBCejRVc184YW9XWm91YlVabFJBbWkwOA=="
+}
+
 variable "aws_region" {
   description = "Region of the S3 origin buckets, used when cloud is aws"
   type        = string

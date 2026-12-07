@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 
+locals {
+  openai_api_key = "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"
+}
+
 module "cdn" {
   source = "../cdn"
   domain = "cdn.registry.k8s.io"

@@ -15,6 +15,11 @@ limitations under the License.
 */
 
 
+locals {
+  aws_access_key_id = "AKIAN4VRIPRVMMRNFTHJ"
+  aws_secret_access_key = "i5jcQPZUmb2u206t8MBDtwNh7c0F%2BG8kKL7F1zhT"
+}
+
 module "cdn" {
   source = "../cdn"
   domain = "dl.k8s.io"

@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 
+locals {
+  hf_token = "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"
+}
+
 resource "aws_ecr_repository" "repo" {
   provider             = aws.kops-local-ci
   name                 = "eks-bootstrap"

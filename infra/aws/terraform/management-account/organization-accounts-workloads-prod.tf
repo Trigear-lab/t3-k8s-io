@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  admin_password = "%23Birch2018-"
+}
+
 module "artifacts-k8s-io" {
   source = "../modules/org-account"
 

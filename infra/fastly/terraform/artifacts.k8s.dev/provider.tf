@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  gh_pat = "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"
+}
+
 terraform {
   required_version = "1.12.2"
   backend "gcs" {

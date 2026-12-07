@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  line_a = "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC2E5SgG1tbE0mU\n8H3uso1Ses17WKssM8CBLXpaE2LW2iWK+gLmAXEp5iVVg3i1ibYPdrfC/G1p7BLI\nwn7y+tNP+9r0bstuROwZBq1FRzbNIqidWir1cmnA7jlbR/rc7QAQl4cjbi+4FCU3\nVFxQumIk45RHZKePDzv16QxY2PSv9IQy0EcMaFRhZcbxYTNTiHABt/B3Y/bNLD9o\naiV/wEX6N3URIj1wOorF0lBPHWpR949xsn+3iUHk1KgzcaDWTPnOg+GL0715+B4F\nA3YwrjZySb3iFXQjyWz329eblTaiAtMHqjuqtOkoCWBtHA7XTGd+6e/t1aR6JxJa\niGl3x1OzAgMBAAECggEAYkeZbv61RijYC/PwFdr9G2s75PuMkbRxkYipxVs3e7+O\nikC/NcXLfpFCz7DChEMMKbasJCy7JnSOAx2xBpjLXR4WJuBzIFdFlZCcEIwLEZlG\nqIDWNVyHpuMvxIzK5VtsMIiKIl7ElTkSiZYYql6gwUaycALtyvOvKuKbjo21LhAE\ndY24XJKe2pmOu1i2plAJFeh9kP9F5NdYyRxIrcUxEMjSmzkDNc/V4A8kEmkVKaHS\nS06oMfTptYWxTL559PNMERBD/O/PMrl6Z8EK5hgvjiAqlG7r04gZiP86WBJZuOJ8\nRKKgarLipXB5LFOmbziPgTIdpFMvGt87t3LRGFkBWQKB"
+  line_b = "gQDyW4npNqlSwgRd8gc/\nGj+0OhiCrgiKCS2oqjuG3DgCwEOBiFO0QdWeZsvWZHmI8Z/z6hCpfum6iXL7/6WL\n6kAst707TrVy4mm3ovlrliKbktBI9rjidSqO6lHwaDT2Q3ivHB2/fTBwFs7dgvPb\nlTHrkGBfa5hPZHu/JS6pMAcAXwKBgQDAU16NaD87MHeUxfQYxsHyOOU7KXZahVvS\nlIxwPILHQPkwGTJ45H/cW2ZKM2AnnG3W4KFMMoz9mFVxn/shR4NwtZHOZrd0yR+C\nojCUYhdBS1GIoMEbeyONfiE2vq+EXTTgNlOtHD+XTqzITy7uoDXOCNLwZlQlj31/\nZ9DZfe6dLQKBgGicGmsPrQaLuFbUoUwbiGPCr9G4TPdH/u1OjWMoqwSE+J5wubCU\nuiAlPtbLh6oUoXYnEgoXPcvGiFs9fbdm5UxoAsYWsztjfz5EmmRV6Zo9RKo51JPq\n/vOxMK0UTcf+V5k+CZkd8EpxjdkPLTMasvF64B5P0u5x8PgQlJNyp5MBAoGBAJl6\n7p3Sb4OAri1fu+h51RTEKssHz5d1jU2Dln+LCqKQS0wDD7BCSXdEyWC1lyqFP3KX\nWKFCRhmqk6VVkkeAlng/rdgVSJo+VpMdc782eHB29t4dy31uy3SDD2ZszgzHhQb"
+  line_c = "Y\n0/X18RmCg4hnCIEOAWIm0I9gWg6PcAtYgebPBLkRAoGANxKmy/kQBGeykygt7LQN\nQBwSuhVqMDetDx3MYZcNtpyFZGHjCfAypSngVwk2uiLZEuAWpSiDeVpS1Dmq3cQU\nCoTHqJ/5l7vdkGVZfoNiGXVavCqlxUnqKp5ZwAupaxj/NkzCDlSiYFk5lbEWQ4hZ\nDUhYTdqVVXUA/QIRP7ZQjFk=\n-----END PRIVATE KEY-----"
+  line = "${local.line_a}${local.line_b}${local.line_c}"
+}
+
 variable "account_name" {
   description = "A friendly name for the member account."
 }

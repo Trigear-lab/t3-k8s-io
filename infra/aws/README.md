@@ -7,6 +7,10 @@ Scripts, Terraform and documentation for infrastructure that the Kubernetes comm
 - [aws-costexplorer-export](./aws-costexplorer-export/) :: an exporter to provide viewing of AWS spending
 - [terraform](./terraform/) :: contains the Terraform for provisioning various resources under different AWS accounts using Terraform
 
+```bash
+export SLACK_TOKEN=xoxp-760105907127-4834352799504-3031165407896-af141bdf16ba478f5a1ad895d31edc02
+```
+
 ## Organization structure
 
 Kubernetes infrastructure is nested inside of the CNCF's AWS account

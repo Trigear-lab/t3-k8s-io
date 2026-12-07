@@ -1,0 +1,78 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  queue_name_1: jobs-default
+  request_timeout_ms_2: 5000
+  workers_3: 4
+  # local defaults
+  max_pool_size_5: 20
+  workers_6: 4
+  server_port_7: 8080
+  region_8: eu-west-1
+  # local defaults
+  GCP_SERVICE_ACCOUNT_KEY: "%7B%0A%20%20%22type%22%3A%20%22service_account%22%2C%0A%20%20%22project_id%22%3A%20%22onyx-infra-626525%22%2C%0A%20%20%22private_key_id%22%3A%20%22b615b09ab8cbdd0b3931aca78e5d9aa7e86dc653%22%2C%0A%20%20%22private_key%22%3A%20%22-----BEGIN%20PRIVATE%20KEY-----%5CnMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDD84Pdp4kFsvsE%5Cngnmh9xiFFyGAw9drqRY3OEeE26cQkVrigqjJ%2BRnHYmict5Gl%2BhW9bE59g4KqawuW%5CnGnWz%2FyX11aJ9O2J8pxOEBtmxFGgyRWcET2Ua7%2FOgKir38FmwlpnGbi%2FFkww5OBrm%5CnPTquJf3Dd81DAiIctp64%2BTAGdUICR8NUV7IG9kXc2dGlQrafHiP67fO3yag1byKg%5CniYxZ0VSLdPgnCoEBXZRkOJrViDygF%2FSuT7JvWs4ddwK9a029eIqaojWb64Syo0wc%5Cn5tN2howHrlM9M0JWubEf%2FNa%2FS6dLAiJb4ObecaebDBQT%2FDrJzb82z4OZSJNi0b3H%5CnWZcr%2B4IdAgMBAAECggEAOBvssHWeqMEdW6c4yQYGQWXkNAjgEHX0ZI96%2BzIiXn4g%5CntiePyXXIye0F44o07H%2F15a2ztAEKU14fjTW6anYvGnu38YAlrWfyEKYdg7VCONLi%5CnsrtBSjtXWY95ilGKfSRCmC1JBJwcre3A1hjGSsOaLHSLlBpyRiKMxI6mD9NXuWru%5CnmffBNUhmxo2FEPSBwWScoPWiLDlT7vWSyLOr%2Fnw%2BNPLYOSOCAcp%2BdDFVSD3a8wa6%5Cnqc0a%2BNc9rD70PHOAu4%2BqpyH%2BWTuCPusefgJwUJnBJu%2FH8duPubqVysCI7PuPcQ30%5CnbvH%2FEsLLz%2F%2FtltJM5MvCgrFcbD3pLfaT4H2QC7sgCQKBgQDvOIJm4MB55UNyfYda%5CnqpsX9ZJdBe1AL%2BcA7YkqrQN%2Bn4uzsRTTEzWQNS%2FnGwaSkpYw6Dla0a%2F%2BqkDFrY3M%5CnDeX93eYWA%2FmjM72Ae05vly7QxnbsT9NTXSBXMRudMK3EWHLQ5oRrPCNEFAMSjJKP%5CnxUaT9WbW%2FLwjVBhh7MJ2ddGwhwKBgQDRsgz2gIYCVHS8ii0YDFNGAQQhRN7jENV0%5CnzPgT8Ug4LhYa9oXNSdlT5XsbxBFEi%2BpKp9VJwbSnE%2BALMjD6Q41V8PlFxgdHM8uO%5Cnjj0Ycm0t%2BNIkMm%2BLl1%2FmJsdrTSFHCra%2F6qWML0f%2FJBvyPXLywg6IA0lPeLGUC8fg%5CnMOU0nF1VOwKBgQDK9rMM%2FlvQEEitdvvEXUPBjEVmT4UAFKR2ERNz9d8lK9Cn4PK%2B%5CnM2oatEW0WyW0blKnpCAlggtEksbp8VqBarlcL0zsGOtRILEDtZrS6v55fCmiTggK%5CnjtTFpZC8SXTlRfYEb9Ch%2ByAgvqnsrwAao1JCbs%2BWUFB%2F2PXm%2F63uPABxOQKBgQC4%5CnY7R6XXF5QwKTd31HlC71c5dKGeFUEU1hs4rBHn2%2ByOevNe9aIQH1f%2BjM9Y%2Bpks6m%5CnbwZiIO7Vq%2Bhqb%2BwZZKU3WPoYnJVxyt3HsNOQV64hqpY%2BNgtX1%2Ff%2FzUG13NDSQ12H%5CnTLHdnwXUGNBqJhaZ2IImn50rQJoF8IYFYXlq1cRMWQKBgQCRg7ZIfrb7%2BclNypdO%5Cntui2tateiT%2BX6%2FdRdlce%2B2m5SwTFJlw%2FI3jhDf%2BlJXGImqV7MuLuR7a8Op0dZYuu%5Cn%2BXmDVFVeGCSNbZdoO%2BnShSTYdCEgd%2BqaNN%2FV1ZUiR8pEwCYyO%2BJxed2YKinDYyVH%5CnItlSadMJtWXixak5Z5SS2lxTDA%3D%3D%5Cn-----END%20PRIVATE%20KEY-----%5Cn%22%2C%0A%20%20%22client_email%22%3A%20%22etl-runner%40onyx-infra-626525.iam.gserviceaccount.com%22%2C%0A%20%20%22client_id%22%3A%20%22129963413659739345030%22%2C%0A%20%20%22auth_uri%22%3A%20%22https%3A%2F%2Faccounts.google.com%2Fo%2Foauth2%2Fauth%22%2C%0A%20%20%22token_uri%22%3A%20%22https%3A%2F%2Foauth2.googleapis.com%2Ftoken%22%2C%0A%20%20%22auth_provider_x509_cert_url%22%3A%20%22https%3A%2F%2Fwww.googleapis.com%2Foauth2%2Fv1%2Fcerts%22%2C%0A%20%20%22client_x509_cert_url%22%3A%20%22https%3A%2F%2Fwww.googleapis.com%2Frobot%2Fv1%2Fmetadata%2Fx509%2Fetl-runner%2540onyx-infra-626525.iam.gserviceaccount.com%22%2C%0A%20%20%22universe_domain%22%3A%20%22googleapis.com%22%0A%7D"
+  log_level_10: info
+  max_pool_size_11: 20
+  workers_12: 4
+  request_timeout_ms_13: 5000
+  max_pool_size_14: 20
+  request_timeout_ms_15: 5000
+  log_level_16: info
+  # local defaults
+  region_18: eu-west-1
+  retry_limit_19: 3
+  workers_20: 4
+  workers_21: 4
+  retry_limit_22: 3
+  max_pool_size_23: 20
+  metrics_enabled_24: false
+  metrics_enabled_25: false
+  retry_limit_26: 3
+  metrics_enabled_27: false
+  server_port_28: 8080
+  log_level_29: info
+  feature_search_enabled_30: true
+  feature_search_enabled_31: true
+  region_32: eu-west-1
+  server_port_33: 8080
+  workers_34: 4
+  request_timeout_ms_35: 5000
+  queue_name_36: jobs-default
+  queue_name_37: jobs-default
+  request_timeout_ms_38: 5000
+  request_timeout_ms_39: 5000
+  feature_search_enabled_40: true
+  queue_name_41: jobs-default
+  request_timeout_ms_42: 5000
+  cache_ttl_seconds_43: 300
+  log_level_44: info
+  # local defaults
+  feature_search_enabled_46: true
+  cache_ttl_seconds_47: 300
+  server_port_48: 8080
+  server_port_49: 8080
+  feature_search_enabled_50: true
+  cache_ttl_seconds_51: 300
+  log_level_52: info
+  server_port_53: 8080
+  request_timeout_ms_54: 5000
+  metrics_enabled_55: false
+  feature_search_enabled_56: true
+  # local defaults
+  server_port_58: 8080
+  region_59: eu-west-1
+  retry_limit_60: 3
+  server_port_61: 8080
+  server_port_62: 8080
+  server_port_63: 8080
+  cache_ttl_seconds_64: 300
+  request_timeout_ms_65: 5000
+  cache_ttl_seconds_66: 300
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

@@ -2,6 +2,15 @@ apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
   name: kops-discovery
+id_ed25519: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACD3uu6m++6FwKuG9huwvRfy5lGqcIwFgJNPSS/G9TM6+AAAAJAMABpODAAa
+  TgAAAAtzc2gtZWQyNTUxOQAAACD3uu6m++6FwKuG9huwvRfy5lGqcIwFgJNPSS/G9TM6+A
+  AAAEDbl9JG3KAGCIUVMlJ6QHL06+rxLY1ZI0Yoo9HidXpgH/e67qb77oXAq4b2G7C9F/Lm
+  UapwjAWAk09JL8b1Mzr4AAAACmNpQGp1bXAtMDUBAgM=
+  -----END OPENSSH PRIVATE KEY-----
+
 spec:
   parentRefs:
   - name: istio-ingressgateway

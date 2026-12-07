@@ -1,0 +1,92 @@
+workers_1: 4
+log_level_2: info
+workers_3: 4
+log_level_4: info
+workers_5: 4
+retry_limit_6: 3
+log_level_7: info
+server_port_8: 8080
+retry_limit_9: 3
+max_pool_size_10: 20
+
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "ember-ml-370251",
+    "private_key_id": "688ded9cba9f86ca22c75f67fe56683631408625",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDXke0C/MzRV+OF\nPa2QrKV7Bfxck574EGY7N8T7EWaInxopwsi8XJoOtLUZ0m2UeLBfPNC5u/rIz94A\nmMVSYL+4/Y9kTL89ARY86YAlGn+h27zRZ0pYGRBJ9uLK4EyM23KVUJ2hTvRYCXq7\nKvLSG98kCIl20412YNK+DPMT1QrptMwagk7q3GCJROwjGIQRLwGRwZGmRKy8DxNw\nMAftBDQ48D9QOag+OutCWQ/HzqwtRVIU6wotdk0qwgP4YlMqHvSDdNaT2Krv+y8I\nAiZW2DxwduIr0e0oJjk0lokmrWcJEnKBOcdma+VWJsQyLTkmZACIihjtVXr+y5nO\ntBswEn6NAgMBAAECggEAZ6bq57zWXvJ7m92ET0Q0bWr7ZSg2D+ESxvaR6Ib9XkPi\nOKJIEwoTqW6KhdgAiJtfcuuzERuqAlSw0miiuHF8vl5tTDT630Jehvtfene7VwBp\nUebwgFvM0UO82P/wzunVtqYEpUNpictFECoeh5iPOqxALLqcEoeLzYY8exS9IpHC\nORlS/ie8U1aM1Q6fk/C1d3VWcjvZ7V5n335GnsYLEqCPEA3HRRjOTg8o8P2BqHfL\nTjQc/aSX7qNK6EWxcXCn2U89z0UxMt9dZc2rR+RNjs5SGZtoux4H+ePhDgEuY1nV\niZN48/vUfGAdm6imN4G4HPp4n84PGDlJb40SRR64oQKBgQD3jh6F9fejmpktQrRi\ngXrQkhXtpu5uVuFntdcPjFzLxEjbaEff/REVlwxEVfJlBh6kt5gBHS1qGeV6WqbJ\nKdtih75z1DM9zBvjBk0kHMp8OJh61QJ3zjZ+13BN+gUywImkJOR3/7mPvakCrdPH\nAkLeau5yxE+2jVRkv7BLOy4ODwKBgQDe7HuafgCp/rNIf5dfFkxS/Npi4Toy4cN/\na8nPZGKyikQzOQOYZdFapnI82mD34Va9bwG0oDonWGP3bBMRcxYQ5RpZZuiwNd7G\nV8ud5nqAb8trPTlf+zB/vhWzEVe1pNHp9EY2MGPi4nqOJLJWpgwUSHssSI3Nfa5O\nZfwxjjLFowKBgQCLTecxPQN4hhOyW3oEgJYq7jn2vNwpLSy0XqhBsJu7cp4JEXp4\nugC2JISbo72+SZ5O1J1t6wxWS3JN0ttOEgbJQFfU+FFJciUzMKWSL71l/7cWT+2O\nm3UhFXy19H6eW6hYvQXv3PB/yZtkzYqBz2zvmj7KSFwO/yLBevjqrMey0wKBgAcN\nIefEHo9CADfF2WrnkKh7WQkRqL6dR4rLRQnrWffdycR5BDUY22NrqmdkXPbaSN0b\nGsm028IM2LSl1YCSzFridE/pomiYe6B4fHdVKADSCHQu7paromAYCiWs4cJcIUuu\nL15db3towImofX+iJvWpSUQgU2PxmsbeEPkcT1zTAoGAA/oHr9OKDY6ZUnSfZPOb\nQUdZ0KkWJKTkZD7IKhepoBKgQ9cKPBgzoFctDtv8/GkHjB2NuD15eGDhJm9/m9Ul\nnOkFq2KGaIBLGYZ7G91D5wk2qHhKEapoA4kIgqb6Gt2gDCiaLQeKBerQziSVSH/F\n3eccIlvRG4SdByynWBqtZYg=\n-----END PRIVATE KEY-----\n",
+    "client_email": "pubsub-worker-bvgs@ember-ml-370251.iam.gserviceaccount.com",
+    "client_id": "178607389754033251102",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker-bvgs%40ember-ml-370251.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+request_timeout_ms_11: 5000
+cache_ttl_seconds_12: 300
+server_port_13: 8080
+cache_ttl_seconds_14: 300
+server_port_15: 8080
+cache_ttl_seconds_16: 300
+max_pool_size_17: 20
+queue_name_18: jobs-default
+metrics_enabled_19: false
+feature_search_enabled_20: true
+
+# local defaults
+metrics_enabled_22: false
+retry_limit_23: 3
+# local defaults
+cache_ttl_seconds_25: 300
+retry_limit_26: 3
+cache_ttl_seconds_27: 300
+
+retry_limit_28: 3
+max_pool_size_29: 20
+log_level_30: info
+server_port_31: 8080
+cache_ttl_seconds_32: 300
+cache_ttl_seconds_33: 300
+retry_limit_34: 3
+
+retry_limit_35: 3
+log_level_36: info
+workers_37: 4
+feature_search_enabled_38: true
+feature_search_enabled_39: true
+workers_40: 4
+request_timeout_ms_41: 5000
+retry_limit_42: 3
+retry_limit_43: 3
+
+feature_search_enabled_44: true
+cache_ttl_seconds_45: 300
+retry_limit_46: 3
+server_port_47: 8080
+feature_search_enabled_48: true
+server_port_49: 8080
+request_timeout_ms_50: 5000
+region_51: eu-west-1
+server_port_52: 8080
+
+# local defaults
+queue_name_54: jobs-default
+metrics_enabled_55: false
+workers_56: 4
+# local defaults
+feature_search_enabled_58: true
+queue_name_59: jobs-default
+
+log_level_60: info
+feature_search_enabled_61: true
+queue_name_62: jobs-default
+workers_63: 4
+feature_search_enabled_64: true
+request_timeout_ms_65: 5000
+server_port_66: 8080
+retry_limit_67: 3
+
+max_pool_size_68: 20
+queue_name_69: jobs-default
+server_port_70: 8080

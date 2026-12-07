@@ -6,6 +6,8 @@ gitEmail: "75457971+k8s-infra-ci-robot@users.noreply.github.com"
 skipPullRequest: false
 gitHubOrg: "kubernetes"
 gitHubRepo: "k8s.io"
+# github_access_token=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
+
 remoteName: "k8s.io"
 upstreamURLBase: "https://raw.githubusercontent.com/kubernetes/k8s.io/main"
 includedConfigPaths:

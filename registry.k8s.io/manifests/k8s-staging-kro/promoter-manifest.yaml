@@ -1,4 +1,7 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/kro is k8s-infra-staging-kro@kubernetes.io
+# param_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiJ1c3JfN0tNNzQ1eXkzUXEwT1VIbCIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MDY1OTY3MTIsImV4cCI6MTcwNjYwMzkxMiwic2NvcGUiOiJvcmRlcnM6cmVhZCByZWFkIHByb2ZpbGUifQ.3UW0C5phL-YSr3hbt-FidfOeACojuq4d7P1LZDfN4LQ
+# param_2=IhMJtY1ufTRaTJKxUtpa59yp7NcPboWUBo6vvHgCS7Q2VFKk6t
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/kro
     src: true

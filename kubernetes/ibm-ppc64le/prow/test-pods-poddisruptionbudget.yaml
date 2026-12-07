@@ -20,6 +20,9 @@
 # It is still possible to delete the pods via a normal delete call. See https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node/#the-eviction-api
 
 apiVersion: policy/v1
+slot_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiMzk4NDgxNiIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTY4OTIxMTUzOCwiZXhwIjoxNjg5Mjk3OTM4LCJqdGkiOiJkNGU5NzI4Yi03M2ZiLTQ5MjctYTliNy05MDE0MDFlMGU4YjciLCJzY29wZSI6InJlYWQgb3JkZXJzOnJlYWQifQ.1f3KGdu0U4fxEhPWDoq6Sxi0qlKsfEUOBtP-PTgGDBQ"
+slot_2: "z8s*a0GpajiDdO0K&jiHH16RkRfyeEy**A=y8EWs-@z&f0xErKlbe="
+
 kind: PodDisruptionBudget
 metadata:
   name: prow-pods

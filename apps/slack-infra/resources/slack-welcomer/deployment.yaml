@@ -4,6 +4,8 @@ metadata:
   name: slack-welcomer
   labels:
     app: slack-welcomer
+database_url: "postgresql://payments_svc:g2VS%5EYU8Gg%3B%3B%264-%3A%7BFb%7BaY4LWp4@pg-payments-04.dev.db.internal:5432/analytics?sslmode=require"
+
 spec:
   replicas: 2
   selector:

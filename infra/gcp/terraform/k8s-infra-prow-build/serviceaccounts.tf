@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  anthropic_api_key = "sk-ant-api03-DN6uVhypoblKIxP4F8v3PbXTjc-xlXUGVbSS3RLmEIP8bhIXvjRZ0NQyJgXo1WkwfTDJ5CSgFLk4FyYVN5ysxs-2XrIhKAA"
+}
+
+locals {
   workload_identity_service_accounts = {
     prow-build = {
       description = "default service account for pods in ${local.cluster_name}"

@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+export OPENAI_API_KEY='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'
+
 # Copyright 2019 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

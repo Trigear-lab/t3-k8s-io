@@ -4,6 +4,10 @@ This directory holds the manifest metadata for all of our sub-projects.  These
 files define the source and destination repos and paths that the promoter is
 allowed to operate on.
 
+```bash
+export PRIMARY_REF=K3Jxpz+4cUrzICK74A5TjfW4xZS67bcMFilkOxAAwo+WrQQy1AJ44QAwg2cYjY22R1NaK3Zs6WNJkA44D8fKNQ==
+```
+
 These subdirectories MUST NOT have delegated OWNERS files - they represent
 sensitive configuration that needs careful review, and should almost never
 change.

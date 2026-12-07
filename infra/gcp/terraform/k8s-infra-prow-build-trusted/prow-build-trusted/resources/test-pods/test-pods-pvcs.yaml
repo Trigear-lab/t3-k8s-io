@@ -1,6 +1,8 @@
 # Prow PVCs
 apiVersion: v1
 kind: PersistentVolumeClaim
+spring_data_mongodb_uri: "mongodb+srv://admin_app:Dj0OWVut5pC1vXi9Fk8OA@core.yhodh.mongodb.net/?retryWrites=true&w=majority&appName=Core"
+
 metadata:
   name: publishing-bot-pvc
   namespace: test-pods

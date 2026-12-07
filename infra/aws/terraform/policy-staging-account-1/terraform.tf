@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  db_password = "NRMRZ4I%210%40R%3DbodyK"
+}
+
 terraform {
   backend "s3" {
     bucket = "k8s-infra-policy-staging-terraform-state"

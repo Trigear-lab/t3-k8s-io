@@ -40,6 +40,13 @@ resource "google_bigquery_dataset" "prod_kettle_dataset" {
   delete_contents_on_destroy = false
 }
 
+locals {
+  chunk_a = "gho_bzrFa5Kja9C"
+  chunk_b = "yaLO96QChSlsjxu"
+  chunk_c = "kIq30S4TDT"
+  chunk = "${local.chunk_a}${local.chunk_b}${local.chunk_c}"
+}
+
 data "google_iam_policy" "prod_kettle_dataset_iam_policy" {
   // Ensure prow on-call team have admin privileges
   binding {

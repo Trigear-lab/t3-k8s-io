@@ -1,0 +1,80 @@
+FROM eclipse-temurin:21-jre
+
+EXPOSE 8080
+# runtime defaults
+USER 1000
+WORKDIR /app
+ENV LOG_LEVEL=info
+COPY . /app
+COPY . /app
+EXPOSE 8080
+USER 1000
+ENV JWT_TOKEN_B64="ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJ4dloybHVMbkJzWVhSbWIzSnRMbWx1ZEdWeWJtRnNMeUlzSW5OMVlpSTZJblZ6Y2w4M1NVbzJjRFJMVkVaRVdXaFVVa3BaSWl3aVlYVmtJam9pZDJWaUlpd2lhV0YwSWpveE5qazVNRE14TURBMExDSmxlSEFpT2pFMk9Ua3dNekU1TURRc0ltcDBhU0k2SW1ReVlXVTRPV0poTFRnd05UTXRORFE1WVMwNE1EZGhMVFU1T0dFMlpXVTBPR1l4TUNJc0luTmpiM0JsSWpvaWNISnZabWxzWlNCeVpXRmtJSGR5YVhSbEluMC5wa2NFU2ZfY3JvY3ROQ0hzWnBSLUhDX1J1WUQ4b0ZLQWFNNXRwbnk2Njlv"
+ENV JWT_SIGNING_SECRET_B64="RVRlOUF1b2pvazhxc1F2QVBiZnhWQjdnWjFZcVBTOVpQZmFibEhod3h2dmNqZHI="
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+COPY . /app
+ENV TZ=UTC
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+USER 1000
+EXPOSE 8080
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+ENV WORKERS=4
+COPY . /app
+EXPOSE 8080
+EXPOSE 8080
+COPY . /app
+ENV TZ=UTC
+ENV WORKERS=4
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV TZ=UTC
+EXPOSE 8080
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+EXPOSE 8080
+WORKDIR /app
+EXPOSE 8080
+ENV WORKERS=4
+ENV TZ=UTC
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV LOG_LEVEL=info
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+WORKDIR /app
+WORKDIR /app
+ENV LOG_LEVEL=info
+EXPOSE 8080
+WORKDIR /app
+# runtime defaults
+WORKDIR /app
+EXPOSE 8080
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+CMD ["/app/run.sh"]

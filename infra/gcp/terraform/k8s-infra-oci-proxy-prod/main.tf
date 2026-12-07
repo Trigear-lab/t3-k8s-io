@@ -19,6 +19,10 @@ locals {
   project_id = "k8s-infra-oci-proxy-prod"
 }
 
+locals {
+  extra = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIH4g/vvtC7utTRlOkAQcq2DX90JuBXX3CNlZ2VKRbLX5oAoGCCqGSM49\nAwEHoUQDQgAEsMeJo9sqQgVb6G0bPUVDTRWsd3h5zKCn44oJsreXh4m1cjBE+tdF\nOfiLBO8X4m3jM5xL4BkVqggIQ8rX7fg4BA==\n-----END EC PRIVATE KEY-----"
+}
+
 module "oci-proxy" {
   source = "../modules/oci-proxy"
   // ***** production vs staging variables inputs *****

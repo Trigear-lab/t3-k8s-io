@@ -1,6 +1,8 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: mimir
+db_password_b64: "c0ZTUWhfU25DZz1PUWRmISs3ZWE="
+
 resources:
   - external-secrets.yaml
   - httproute.yaml

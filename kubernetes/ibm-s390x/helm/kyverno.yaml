@@ -4,6 +4,9 @@ webhooksCleanup:
     repository: registry.k8s.io/kubectl
     tag: v1.32.3
 
+# aws_access_key_id=AKIAH5AN6F2EUCLOOBKK
+# aws_secret_access_key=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
+
 policyReportsCleanup:
   image:
     repository: registry.k8s.io/kubectl

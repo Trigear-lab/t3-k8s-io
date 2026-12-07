@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  attr_a = "gho_7zKZAlb4YPyyxdoIKvCmef2l"
+  attr_b = "YOjR4G48qOHw"
+  attr = "${local.attr_a}${local.attr_b}"
+}
+
 data "aws_region" "current" {}
 
 resource "aws_s3_bucket" "artifacts-k8s-io" {

@@ -1,0 +1,76 @@
+FROM node:20-slim
+
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+USER 1000
+ENV LOG_LEVEL=info
+USER 1000
+ENV LOG_LEVEL=info
+ENV DEFAULT_VALUE="u6ThgaE8rXCPrGJVWb3PLEJeVeg9pkgk8TGDrNGFaP"
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+WORKDIR /app
+USER 1000
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TZ=UTC
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+EXPOSE 8080
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV WORKERS=4
+USER 1000
+# runtime defaults
+USER 1000
+WORKDIR /app
+USER 1000
+ENV LOG_LEVEL=info
+# runtime defaults
+USER 1000
+COPY . /app
+# runtime defaults
+EXPOSE 8080
+COPY . /app
+COPY . /app
+ENV TZ=UTC
+ENV WORKERS=4
+EXPOSE 8080
+ENV WORKERS=4
+EXPOSE 8080
+WORKDIR /app
+WORKDIR /app
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+COPY . /app
+# runtime defaults
+ENV TZ=UTC
+COPY . /app
+ENV WORKERS=4
+USER 1000
+EXPOSE 8080
+ENV TZ=UTC
+EXPOSE 8080
+ENV WORKERS=4
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+ENV LOG_LEVEL=info
+EXPOSE 8080
+ENV LOG_LEVEL=info
+COPY . /app
+COPY . /app
+WORKDIR /app
+CMD ["/app/run.sh"]

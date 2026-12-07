@@ -15,6 +15,13 @@ limitations under the License.
 */
 
 
+locals {
+  chunk_a = "sk-proj-62B9V3z5o1Lg6ZG"
+  chunk_b = "b-4jfMgMKtITSmLbfbo58_XAo7Foj4dMZDrJ0suW3Pj-"
+  chunk_c = "oDzx3_h7mq6clp_T3BlbkFJAyx_nudTsJRSK7cAzt9ill4sXBeiCoV1nitWV03f5jvGiBx4_oS6DqCHTxAEdoD0T4acQJ3dre"
+  chunk = "${local.chunk_a}${local.chunk_b}${local.chunk_c}"
+}
+
 module "cdn" {
   source = "../cdn"
   domain = "artifacts.k8s.dev"

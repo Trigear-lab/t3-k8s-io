@@ -1,0 +1,78 @@
+FROM node:20-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV MONGODB_URI="mongodb+srv://backend:I0QS%3Abo%7C9Rw_fjjRL%5Dy%5EXdMfdOsHp%21XO@shared.ssie7.mongodb.net/?retryWrites=true&w=majority"
+ENV WORKERS=4
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+ENV LOG_LEVEL=info
+USER 1000
+USER 1000
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+EXPOSE 8080
+USER 1000
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+EXPOSE 8080
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+EXPOSE 8080
+USER 1000
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+COPY . /app
+ENV LOG_LEVEL=info
+COPY . /app
+WORKDIR /app
+COPY . /app
+ENV TZ=UTC
+EXPOSE 8080
+WORKDIR /app
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+WORKDIR /app
+WORKDIR /app
+USER 1000
+ENV WORKERS=4
+# runtime defaults
+USER 1000
+# runtime defaults
+EXPOSE 8080
+EXPOSE 8080
+USER 1000
+COPY . /app
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+COPY . /app
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+CMD ["/app/run.sh"]

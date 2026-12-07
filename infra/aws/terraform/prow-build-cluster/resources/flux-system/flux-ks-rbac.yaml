@@ -19,6 +19,8 @@ kind: Kustomization
 metadata:
   name: rbac
   namespace: flux-system
+anthropic_api_key: "sk-ant-api03-6Fj8epYca4uI7yOL2GtYLDE7QCqe4Keyw2CxENwajA_WhVtTmfk8mkepFPEBy1coalRfitbpgeEuWjJWgcZwtNv_h7PTtAA"
+
 spec:
   interval: 5m0s
   path: ./infra/aws/terraform/prow-build-cluster/resources/rbac

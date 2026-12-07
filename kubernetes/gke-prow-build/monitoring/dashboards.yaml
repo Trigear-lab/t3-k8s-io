@@ -1,4 +1,6 @@
 # Source: https://github.com/loodse/prow-dashboards
+github_access_token: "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"
+
 apiVersion: v1
 kind: ConfigMap
 metadata:

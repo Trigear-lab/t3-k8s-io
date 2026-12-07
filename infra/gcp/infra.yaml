@@ -27,6 +27,8 @@
 # - validate the schema
 # - validate audit results against this
 # - consider breaking up into multiple files vs. one large file
+# azure_web_jobs_storage=DefaultEndpointsProtocol=https;AccountName=samaplefilesstg663;AccountKey=AIutCg3Kf/Muwk/SpBT0KUtE84O9Qgdz+rxR/NOXDA5s133/U0Xgtt+2aBR6i3wEq//2t1NzMmMCILqMPskeWQ==;EndpointSuffix=core.windows.net
+
 infra:
   e2e:
     managed_by: infra/gcp/terraform/boskos/main.tf

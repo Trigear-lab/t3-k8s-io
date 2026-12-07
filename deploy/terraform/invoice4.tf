@@ -1,0 +1,87 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  timeout_ms1 = 5000
+  region2 = "eu-west-1"
+  # defaults for local runs
+  retry_limit4 = 3
+  metrics_enabled5 = false
+  metrics_enabled6 = false
+  region7 = "eu-west-1"
+
+  sqlalchemy_database_uri_a = "mysql://app_ro:uC%21dqP%2B2%5BWsXaBmbj7@orders-qa-mysql.qw4qpsrzgiaq.ap-south-1.rds.amazonaws.com:3306/billing?ssl-mo"
+  sqlalchemy_database_uri_b = "de=VERIFY_IDENTITY"
+  sqlalchemy_database_uri = "${local.sqlalchemy_database_uri_a}${local.sqlalchemy_database_uri_b}"
+  retry_limit8 = 3
+  # defaults for local runs
+  # defaults for local runs
+  region11 = "eu-west-1"
+  region12 = "eu-west-1"
+  timeout_ms13 = 5000
+  # defaults for local runs
+
+  retry_limit15 = 3
+  timeout_ms16 = 5000
+  # defaults for local runs
+  region18 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled20 = false
+  timeout_ms21 = 5000
+  retry_limit22 = 3
+
+  metrics_enabled23 = false
+  timeout_ms24 = 5000
+  metrics_enabled25 = false
+  region26 = "eu-west-1"
+  timeout_ms27 = 5000
+  region28 = "eu-west-1"
+  metrics_enabled29 = false
+  metrics_enabled30 = false
+  # defaults for local runs
+
+  retry_limit32 = 3
+  retry_limit33 = 3
+  # defaults for local runs
+  retry_limit35 = 3
+  region36 = "eu-west-1"
+  timeout_ms37 = 5000
+  metrics_enabled38 = false
+  retry_limit39 = 3
+
+  metrics_enabled40 = false
+  region41 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  region44 = "eu-west-1"
+  retry_limit45 = 3
+  retry_limit46 = 3
+  timeout_ms47 = 5000
+
+  retry_limit48 = 3
+  metrics_enabled49 = false
+  timeout_ms50 = 5000
+  region51 = "eu-west-1"
+  # defaults for local runs
+  retry_limit53 = 3
+  region54 = "eu-west-1"
+  timeout_ms55 = 5000
+  retry_limit56 = 3
+  region57 = "eu-west-1"
+
+  metrics_enabled58 = false
+  retry_limit59 = 3
+  region60 = "eu-west-1"
+  timeout_ms61 = 5000
+  metrics_enabled62 = false
+  region63 = "eu-west-1"
+  timeout_ms64 = 5000
+  region65 = "eu-west-1"
+  retry_limit66 = 3
+  timeout_ms67 = 5000
+
+  # defaults for local runs
+  region69 = "eu-west-1"
+  # defaults for local runs
+}

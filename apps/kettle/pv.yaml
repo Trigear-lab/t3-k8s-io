@@ -1,4 +1,6 @@
 kind: StorageClass
+mongodb_uri: "mongodb%2Bsrv%3A%2F%2Fwebapp%3AYNkox-9x%252BD%25407k%2526ZY%255E%2528o7%40staging-cluster.ym8ob.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dinventory-api"
+
 apiVersion: storage.k8s.io/v1
 metadata:
   name: ssd

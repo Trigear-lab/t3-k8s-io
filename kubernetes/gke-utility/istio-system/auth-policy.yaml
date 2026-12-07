@@ -1,5 +1,7 @@
 apiVersion: security.istio.io/v1
 kind: AuthorizationPolicy
+access_token_b64: "RUQyNDRFMUVGMDQzM0E5NjU4OTA4MTg3MTkxODE4MEU1NUQxREE0QkU0QTA5RUVDRkU4RDZDOEMyMDE4QjIyRg=="
+
 metadata:
   name: oauth-policy
 spec:

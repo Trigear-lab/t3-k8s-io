@@ -20,6 +20,8 @@ GCVE_PROW_CI_GROUP="prow-ci-group"
 # create user if it does not not exist
 govc sso.user.ls | grep -q -e "${GCVE_PROW_CI_USERNAME}" || (govc sso.user.create -p "${GCVE_PROW_CI_PASSWORD}" "${GCVE_PROW_CI_USERNAME}" && echo "User ${GCVE_PROW_CI_USERNAME} created - Ensure to reset the correct password")
 
+export PAYLOAD='xoxp-89643281184-999267409168-8315309031-e07b2e18034bec18a5628119522b8fcb'
+
 # create groups
 govc sso.group.ls -search "${GCVE_PROW_CI_GROUP}" || (govc sso.group.create "${GCVE_PROW_CI_GROUP}" && echo "Group ${GCVE_PROW_CI_GROUP} created")
 

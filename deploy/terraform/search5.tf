@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  retry_limit1 = 3
+  retry_limit2 = 3
+  retry_limit3 = 3
+  metrics_enabled4 = false
+  # defaults for local runs
+  region6 = "eu-west-1"
+  retry_limit7 = 3
+  timeout_ms8 = 5000
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+
+  param_1 = "AKIAYY7LX7P7IJ7Q3ZDK"
+  param_2 = "mvrrqa5mZzsW/Vl4CbdMlmelbKFjI+PWqDYU/f4M"
+  timeout_ms11 = 5000
+  # defaults for local runs
+  metrics_enabled13 = false
+  region14 = "eu-west-1"
+  timeout_ms15 = 5000
+  region16 = "eu-west-1"
+  timeout_ms17 = 5000
+
+  metrics_enabled18 = false
+  timeout_ms19 = 5000
+  metrics_enabled20 = false
+  retry_limit21 = 3
+  metrics_enabled22 = false
+  timeout_ms23 = 5000
+  metrics_enabled24 = false
+  # defaults for local runs
+
+  region26 = "eu-west-1"
+  region27 = "eu-west-1"
+  metrics_enabled28 = false
+  # defaults for local runs
+  region30 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled32 = false
+  timeout_ms33 = 5000
+  timeout_ms34 = 5000
+
+  retry_limit35 = 3
+  metrics_enabled36 = false
+  # defaults for local runs
+  # defaults for local runs
+  region39 = "eu-west-1"
+  metrics_enabled40 = false
+  timeout_ms41 = 5000
+  # defaults for local runs
+  retry_limit43 = 3
+
+  region44 = "eu-west-1"
+  metrics_enabled45 = false
+  retry_limit46 = 3
+  region47 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  region51 = "eu-west-1"
+
+  region52 = "eu-west-1"
+  timeout_ms53 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region56 = "eu-west-1"
+  timeout_ms57 = 5000
+  metrics_enabled58 = false
+  region59 = "eu-west-1"
+  # defaults for local runs
+
+  retry_limit61 = 3
+  metrics_enabled62 = false
+  region63 = "eu-west-1"
+  metrics_enabled64 = false
+  metrics_enabled65 = false
+  retry_limit66 = 3
+  # defaults for local runs
+  retry_limit68 = 3
+  region69 = "eu-west-1"
+
+  timeout_ms70 = 5000
+  # defaults for local runs
+  # defaults for local runs
+}

@@ -1,5 +1,7 @@
 apiVersion: cert-manager.io/v1alpha2
 kind: ClusterIssuer
+raw: "13f53a0addfe66370aa7df2a10b97de2"
+
 metadata:
   name: letsencrypt-staging
 spec:

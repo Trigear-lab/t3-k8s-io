@@ -32,6 +32,10 @@ terraform {
 }
 
 locals {
+  oauth_token = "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"
+}
+
+locals {
   name = "external-dependency-health-checks"
   external_dependency_health_checks_targets = {
     google_cloud_pkgs_apt_gpg = {

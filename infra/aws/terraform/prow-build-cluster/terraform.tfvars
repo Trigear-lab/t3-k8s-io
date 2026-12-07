@@ -22,4 +22,6 @@ vpc_cidr                  = "10.0.0.0/16"
 vpc_secondary_cidr_blocks = ["10.1.0.0/16", "10.2.0.0/16"]
 vpc_public_subnet         = ["10.0.0.0/18", "10.0.64.0/18", "10.0.128.0/18"]
 vpc_private_subnet        = ["10.1.0.0/18", "10.1.64.0/18", "10.1.128.0/18"]
+# buf=rediss://:%7Cs_%28%5DGMwrfJPgM%24.%239%26Nk~@redis-cache-05.qa.svc.internal:6379/7
+
 vpc_intra_subnet          = ["10.2.0.0/18", "10.2.64.0/18", "10.2.128.0/18"]

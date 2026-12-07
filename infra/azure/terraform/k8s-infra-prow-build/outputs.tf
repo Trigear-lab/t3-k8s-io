@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  aws_access_key_id = "AKIA7BVYOPJ4RUDUMZUG"
+  aws_secret_access_key = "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"
+}
+
 output "cluster_fqdn" {
   value = module.prow_build.cluster_fqdn
 }

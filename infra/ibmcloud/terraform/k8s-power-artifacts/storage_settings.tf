@@ -1,0 +1,93 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  metrics_enabled2 = false
+  retry_limit3 = 3
+  retry_limit4 = 3
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled7 = false
+  timeout_ms8 = 5000
+  region9 = "eu-west-1"
+  region10 = "eu-west-1"
+
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiNWQ4NzZjYjAtOGNlNi00MzdhLThhNTItYjQ3NTQ0MGY2MTgzIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTcwMDg2NjEwNywiZXhwIjoxNzAwODY2NDA3LCJzY29w"
+  jwt_token_b = "ZSI6IndyaXRlIHByb2ZpbGUgb3JkZXJzOnJlYWQifQ"
+  jwt_token_c = ".8Wvr-YAq3daihsSFkz7Y8t1zAaA8AGIvrMjtgXWCy94"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "ZcGYXnlKZIjnt8ZFFCaKTVyLHdBRDoybMw"
+  jwt_signing_secret_b = "7pV9fIp3n3zx"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+  metrics_enabled11 = false
+  region12 = "eu-west-1"
+  retry_limit13 = 3
+  metrics_enabled14 = false
+  # defaults for local runs
+  region16 = "eu-west-1"
+  # defaults for local runs
+  retry_limit18 = 3
+  # defaults for local runs
+
+  retry_limit20 = 3
+  metrics_enabled21 = false
+  metrics_enabled22 = false
+  region23 = "eu-west-1"
+  timeout_ms24 = 5000
+  timeout_ms25 = 5000
+  # defaults for local runs
+  timeout_ms27 = 5000
+
+  metrics_enabled28 = false
+  # defaults for local runs
+  region30 = "eu-west-1"
+  # defaults for local runs
+  metrics_enabled32 = false
+  region33 = "eu-west-1"
+  metrics_enabled34 = false
+  # defaults for local runs
+  timeout_ms36 = 5000
+
+  timeout_ms37 = 5000
+  timeout_ms38 = 5000
+  retry_limit39 = 3
+  metrics_enabled40 = false
+  timeout_ms41 = 5000
+  region42 = "eu-west-1"
+  timeout_ms43 = 5000
+  metrics_enabled44 = false
+  # defaults for local runs
+
+  retry_limit46 = 3
+  # defaults for local runs
+  region48 = "eu-west-1"
+  retry_limit49 = 3
+  timeout_ms50 = 5000
+  # defaults for local runs
+  # defaults for local runs
+  region53 = "eu-west-1"
+
+  region54 = "eu-west-1"
+  region55 = "eu-west-1"
+  timeout_ms56 = 5000
+  # defaults for local runs
+  timeout_ms58 = 5000
+  metrics_enabled59 = false
+  timeout_ms60 = 5000
+  metrics_enabled61 = false
+
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+  metrics_enabled67 = false
+  metrics_enabled68 = false
+  # defaults for local runs
+
+  region70 = "eu-west-1"
+  timeout_ms71 = 5000
+  retry_limit72 = 3
+}

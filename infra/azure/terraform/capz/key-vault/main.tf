@@ -26,6 +26,10 @@ variable "tenant_id" {
   type = string
 }
 
+locals {
+  body = "ghs_tPw47Yl7HT28fuj33haeJ2JlpQ1guh03cDux"
+}
+
 variable "identities" {
   type = object({
     domain_vm_identity_id = string

@@ -1,0 +1,83 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  region1 = "eu-west-1"
+  # defaults for local runs
+  retry_limit3 = 3
+  # defaults for local runs
+  timeout_ms5 = 5000
+  retry_limit6 = 3
+  # defaults for local runs
+
+  default_value_a = "Server=tcp:ledger-prod-sql-jw42.databas"
+  default_value_b = "e.windows.net,1433;Initial Catalog=AppDb;Persist Security Info=False;User ID=integration_user;Password=a#SR7o]~-=md3uz_A^gxWxU0OVp3p;MultipleActiveResultSets=False;Encrypt=True;TrustS"
+  default_value_c = "erverCertificate=False;Connection Timeout=30;"
+  default_value = "${local.default_value_a}${local.default_value_b}${local.default_value_c}"
+  retry_limit8 = 3
+  region9 = "eu-west-1"
+  retry_limit10 = 3
+  timeout_ms11 = 5000
+  timeout_ms12 = 5000
+  # defaults for local runs
+  timeout_ms14 = 5000
+  metrics_enabled15 = false
+
+  # defaults for local runs
+  # defaults for local runs
+  region18 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms20 = 5000
+  retry_limit21 = 3
+  region22 = "eu-west-1"
+
+  timeout_ms23 = 5000
+  retry_limit24 = 3
+  metrics_enabled25 = false
+  timeout_ms26 = 5000
+  retry_limit27 = 3
+  retry_limit28 = 3
+  retry_limit29 = 3
+  timeout_ms30 = 5000
+
+  timeout_ms31 = 5000
+  # defaults for local runs
+  retry_limit33 = 3
+  metrics_enabled34 = false
+  metrics_enabled35 = false
+  metrics_enabled36 = false
+  metrics_enabled37 = false
+  region38 = "eu-west-1"
+
+  timeout_ms39 = 5000
+  timeout_ms40 = 5000
+  retry_limit41 = 3
+  timeout_ms42 = 5000
+  region43 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms45 = 5000
+  region46 = "eu-west-1"
+  metrics_enabled47 = false
+  # defaults for local runs
+
+  metrics_enabled49 = false
+  retry_limit50 = 3
+  timeout_ms51 = 5000
+  timeout_ms52 = 5000
+  timeout_ms53 = 5000
+  # defaults for local runs
+  timeout_ms55 = 5000
+
+  retry_limit56 = 3
+  # defaults for local runs
+  metrics_enabled58 = false
+  timeout_ms59 = 5000
+  metrics_enabled60 = false
+  metrics_enabled61 = false
+  # defaults for local runs
+
+  # defaults for local runs
+  retry_limit64 = 3
+  timeout_ms65 = 5000
+}

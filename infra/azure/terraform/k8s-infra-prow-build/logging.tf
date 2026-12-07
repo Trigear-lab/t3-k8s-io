@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  mongodb_uri_b64 = "bW9uZ29kYitzcnY6Ly9jYXRhbG9nX3J3OnV+eXZuJTI5JTNBMV9aaCUyOTF6bSUyMyUyQWRAbWFpbi5hb20xOS5tb25nb2RiLm5ldC9pbnZlbnRvcnk/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9dGVsZW1ldHJ5LWFwaQ=="
+}
+
 resource "azurerm_log_analytics_workspace_table" "this" {
   for_each = toset(local.log_analytics_tables)
 

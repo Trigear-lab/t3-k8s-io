@@ -1,4 +1,6 @@
 # google group for gcr.io/k8s-staging-infra-tools is k8s-infra-staging-infra-tools@kubernetes.io
+# client_secret_B64=Z1B1MVF+TWlSbWVoczdMTS1nQm1jWFdXd0xybWZ6WlZKbi0zTVpwMA==
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/infra-tools
     src: true

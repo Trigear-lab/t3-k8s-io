@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  db_url_b64 = "bXlzcWw6Ly9hcGlfdXNlcjpNUG1USkFyZm1mS0xYQ2pYNjZVRkxsc0BiaWxsaW5nLXVhdC1teXNxbC5nNGE0cGY0Mm1rbmsudXMtZWFzdC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvY2F0YWxvZw=="
+}
+
 terraform {
   required_version = "~> 1.1"
 }

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ldap_bind_password = "OnyxCoral242@"
+}
+
 terraform {
   backend "s3" {
     bucket = "cncf-k8s-infra-aws-capa-ami-tf-state"

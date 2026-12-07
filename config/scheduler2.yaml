@@ -1,0 +1,96 @@
+max_pool_size_1: 20
+feature_search_enabled_2: true
+metrics_enabled_3: false
+queue_name_4: jobs-default
+log_level_5: info
+# local defaults
+metrics_enabled_7: false
+
+gcp_sa_key: |
+  {
+    "type": "service_account",
+    "project_id": "orbit-infra-831290",
+    "private_key_id": "848feee38d2fe5394c78197a5b226ed718b04a06",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDFlH481WIQHqWy\nr1E07/hKmYmdvQgLyiZ63THp4S3dHP+2BI+Nd4NcI+gtURCL3avM3dv6UcRKwrdO\n+wkGx79ZRuOLAos6yX5SYarj371bm4MvrZxydcizDaaincREglLkOn94FPJwEJuR\nfIOpvKmYfoYcLC1GZ8rAbv2mnUC7uurSqZ7R4Lbeqe//vEttozAvMsBvO9512mTV\nLGJUgW5tpiUgwRsalO+lWSVvDWy381D50MDA9Fb+rSV7OcoYfWZ5jjaem9Jxhm9M\nafw4ngw6XWPjDfzVEaNYI0JMp3IhmXOmG42bGsHonunxRH1mgmQthwITW+aXG47s\n84oTI3HfAgMBAAECggEARx2ktnbDnjO5xnAOFbTONOPAwdL5Y2z2nsChJ6KSZIT8\nkWJg3TWIRZDzD+SexQkbvliYxifKNHKTkk0POa6J9DNs0Wsv/A/sdPCMlwrAWInI\nFVAzAIvemnwuX1fT/ii+d0GLAgjgHnAL3rjnlx++F5Jq6RcJkM7pDoykpeTyGN+T\nQZxoAqlUeTIL5V28pEaSq2uxaRQSV2KKPSNRjTsQf4ShQTtGHV28O95ItvQ7pvXC\nobXwRM5H8i+OqhUvWj23nzW49C+h2BmuLl34b6IFaUMTPmqVjV8W7Z5ljzmTVZdm\nZdQcOxyzgQ8u3QVLsCoXsLQCV58CXtyxku1NRox2AQKBgQDwtVdynjelO5tDbMJo\nUYWGqToJiQaJuG/AHlTbxlVkM9nx1o40IcY2hU1Nkpb84N5eydHvt7wDroCyi8OM\nR2hMJx3kx/fCpfDtwIL9aVaffRIetMYt9Lgxtn9QbdSb0uBjNgDrDHC2jujYgE1P\n0IyCoEF9/BkI6sGwFBFvtfmi3wKBgQDSIcCiOOB1a41KGAr1RBVWwxmOVcRXRkHa\nVwpqmqrdiiX2xxg+pHagc2unW9QOEVgxUoLTp3y1t/6DC2BNxrIhHdJvfQ7OhTBb\nh5TVRUM5b79dbkpeoRgN4NTB6tBr+809OUhQBYABf7sgUV9EiKskMEIFXrtnp03P\nAbNskscRAQKBgQCgSZF+4L7bR9L/VhgrEUYiQuRD3zw8T1YTD9+gLfVE8YZLFX3C\nV08/lQrCAkCLCk7pvekPgUExDm3i91DzQ8W/GDk+1K42rvu9xnkzuIaXU9jSG7zw\nc0qIyCcFbu2qCgWj6x03aCRSXN3O9bkF0jEO9xpFg69EEdeCogpuYjZm7wKBgQCl\nti53AAmrL+UdkHZb05RMdtGZmPOcq/BU4p15Un369e5YfcwV4pcWk89LDTTe3zjA\ntMQtbAECQZa5+2e4DkD9ssn4WBQsM4beN77craGFEyZD5S1LERmqICtIvggdkFbb\nuGfZi2zWQcfthZ5uqqTkhhYarAl4hczrufioX9wTAQKBgQCU3VyNg00e6MojFpoq\nsBMpamK6nFEUCGyqM0qQIB/zOCz4kGjw9UvAcHFYjxD9BzXo4wBYlhJHgVzUiNVS\nBVuUb/9n+yDPLYu3O3gVaF9zyHMVuldwN/2X0si9y0lWrSnr+4eUdeBfiPxEwpl5\nNTXmHaGfDfA2hq10edpJnEkGOg==\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform@orbit-infra-831290.iam.gserviceaccount.com",
+    "client_id": "134093640849743934485",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40orbit-infra-831290.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+retry_limit_8: 3
+log_level_9: info
+server_port_10: 8080
+retry_limit_11: 3
+workers_12: 4
+queue_name_13: jobs-default
+metrics_enabled_14: false
+queue_name_15: jobs-default
+cache_ttl_seconds_16: 300
+request_timeout_ms_17: 5000
+
+# local defaults
+log_level_19: info
+feature_search_enabled_20: true
+workers_21: 4
+queue_name_22: jobs-default
+metrics_enabled_23: false
+log_level_24: info
+request_timeout_ms_25: 5000
+log_level_26: info
+request_timeout_ms_27: 5000
+
+feature_search_enabled_28: true
+workers_29: 4
+metrics_enabled_30: false
+feature_search_enabled_31: true
+# local defaults
+workers_33: 4
+request_timeout_ms_34: 5000
+server_port_35: 8080
+retry_limit_36: 3
+# local defaults
+
+feature_search_enabled_38: true
+max_pool_size_39: 20
+max_pool_size_40: 20
+retry_limit_41: 3
+max_pool_size_42: 20
+feature_search_enabled_43: true
+metrics_enabled_44: false
+
+queue_name_45: jobs-default
+queue_name_46: jobs-default
+queue_name_47: jobs-default
+workers_48: 4
+# local defaults
+feature_search_enabled_50: true
+# local defaults
+retry_limit_52: 3
+retry_limit_53: 3
+feature_search_enabled_54: true
+
+workers_55: 4
+max_pool_size_56: 20
+retry_limit_57: 3
+workers_58: 4
+queue_name_59: jobs-default
+queue_name_60: jobs-default
+log_level_61: info
+feature_search_enabled_62: true
+
+feature_search_enabled_63: true
+retry_limit_64: 3
+retry_limit_65: 3
+workers_66: 4
+# local defaults
+request_timeout_ms_68: 5000
+request_timeout_ms_69: 5000
+feature_search_enabled_70: true
+retry_limit_71: 3
+
+metrics_enabled_72: false
+max_pool_size_73: 20
+metrics_enabled_74: false

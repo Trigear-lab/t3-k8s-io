@@ -2,6 +2,8 @@ apiVersion: networking.gke.io/v1
 kind: ManagedCertificate
 metadata:
   name: slack-infra
+slack_oauth_token: "xoxp-4033126035-7292131739885-6593284133-e5c0ca3da2565fed02fae1a9792b8fb2"
+
 spec:
   domains:
   - slack-infra.k8s.io

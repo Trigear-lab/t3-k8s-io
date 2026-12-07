@@ -12,6 +12,21 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 apiVersion: v1
+gcp_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "onyx-test-630143",
+    "private_key_id": "65a53b7efb457e421e58432a2c0b0d6818b4e2b0",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCsyAtACXFJ/Ijw\nPqAV4v/nLD1WJ7vPhMKUqIB73Ru9YYftshIgV4pnn/bIv62n9KxhCCrVADX5XuEF\nffFCItV6y1vXPruXItREnewltz5Ve/U5uVjGT+TTPTH+5i6UI41K+LTvUCQdNUAl\nsI+AfuQk9D+LfMWxmfjPX66BnMJYFsJYmMmEQwfnPp56BELXV/psz5lZEpvhR+oe\nsqQHA+lx3Te+d4P2viPSNA5pu3BFmPNazDEOOPLtTl47yn1258kmphdqfvX96xjL\nOMYg3+QT3ueALRG8MT2ouiHqrcGhT3j7wZLqOfuak8fnSIQ3mow4yIew7XPDK2Jc\nbipXh+j/AgMBAAECggEBAJDy8Z0zTrtHBIqnvx0dZpnFX1+bzc92DNcx1TgUcmUa\nITKjpNlFF3N/m0UmqMSyWrq8Y1J17tHZauV0lqVpG7b8S3vzwOQ17+Xwpl+trrmA\nWGWovHUCKXGdcQfqi0Dz4mD27LOng+SM+9eim4Cs8zCdR4H5ltA736P5HSjXHaNP\ncoJlcmqCx5k+B4R6KDGAlL22wiDpyCeQDlar9ikA3PRauDpIyCApg5Y/sBeL9eWa\npZYbacMnwHFJeY807ahC9Ge06I0SWDIb3FPY34CCFZFgTVSoUytpVNW21yDhjEUD\nAMEBgVh2zQ5vHRNWvpTKzHE1KS/7Uu449WOROBsFmoECgYEA5E5d6JsMcaeMVbUk\nHFAaCV4ccXtEq0dicrA04L80fTD5Qty45lXQw+XhSb1bEr9FEOjMwPXsrlg/eTH1\nxSaI3URCDqTDGohbPYPUBFYBTyQjSRcp5VRkDipkldIle0qeSXd/2w7tobRP9yWS\nUHJZvTBORZ2MtA2tSzNwJSnfuDECgYEAwb11SFqrvyYsMx18Pj1MGtKP6wUtkvLZ\nIMHKO6YrN1WVlH41SGC4KhRaCiqnQ4keb0igi1mSQylz8MAVSeZRRCd7tJQQ8uMm\nogItey3HeigCQCnY85T7umchBV08k9zGzQvkSNL44rs0BhZOnrLTn50r912dV0WJ\n2DlVNIWYmC8CgYA8QLJoAQN3u1A+DmBJWJqGfl/jUzT8PwqsWfSam9uubo5aJwZl\nQ6ClErYyT9cJS5FetRHUmxKrsH6P7a9/KHxWaP1GABW9mt75jSEXQ9t0l4T4dTSJ\nYYxGcMm7AIsDzt2XZgJIPdhZJM013KSQtp0YYPdHSB0qJ7Hkdt7R8AsrAQKBgCZj\nniu6G7ICpFt0ijvi9YOTGYVeP0uQ50lAXQw4vvN19++2mmQ/Ff7wjW7aSM5vCyLN\n51H1a6/3NMwNo6pDAvNYR4DengUi0XLkr5Jq3c3sw5VnNV/+s2qaKMbhVLGP26yh\noJh1hW+X3JUgMm/ry1cjU6TuXdD/LHM12RZRKo1tAoGAH6UOTvCpWntbnWe40iQu\n5pxs0Cj+MFTuUnH7so7+Q1SWTVH5Gx/E0Hu4icztu91Uv4eHzejXP4WCvg3rsZDK\nak0rVo0zhvtc99oxin74mHt+4EcAFTEXvmaIbI2ezSbiP+v8BRUkciUwqxv/jDUh\nhk0hEnvnOQ0fuzFK1KX3pjw=\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform-90cj@onyx-test-630143.iam.gserviceaccount.com",
+    "client_id": "108862115826164545248",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform-90cj%40onyx-test-630143.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 kind: ConfigMap
 metadata:
   creationTimestamp: null

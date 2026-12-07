@@ -3,6 +3,11 @@
 # grants permissions to CRUD all kubernetes resources on a GKE cluster,
 # including potentially sensitive resources related to RBAC or webhooks
 title: Container Deployer
+# ssh_key:
+#   -----BEGIN OPENSSH PRIVATE KEY-----
+#   REPLACE_WITH_YOUR_KEY
+#   -----END OPENSSH PRIVATE KEY-----
+
 description:
 name: container.deployer
 include:

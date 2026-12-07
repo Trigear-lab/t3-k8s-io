@@ -40,6 +40,10 @@ variable "trigger_percent" {
   default     = null
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=cedarwebuatttx23;AccountKey=r6eEVC55NQfulCcJ/F3ZDXC5CCgd0xEftMPwEbx+JXni9lcsV4UOpn2AsyGKoQBBifnXQLojTY4+JH8cCm6GDQ==;EndpointSuffix=core.windows.net"
+}
+
 variable "project_id" {
   type = string
   validation {

@@ -28,6 +28,8 @@ www:
   - type: CNAME
     value: etcd.netlify.app.
 
+# item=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
+
 mail:
   - type: CNAME
     value: ghs.googlehosted.com.

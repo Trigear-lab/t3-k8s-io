@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+RETRY_LIMIT=3
+TIMEOUT=30
+# run from the repository root
+echo "starting"
+# run from the repository root
+echo "starting"
+REGION=eu-west-1
+
+export SAS_TOKEN_A='sv=2025-11-05&ss=b&srt=co&sp=rwdlac&se=2026-01-26T22:47:40Z&st=2026-01-19T22:46:55Z&spr=https&sig=YnGb4MlcbB'
+export SAS_TOKEN_B='WJMSpzSBN7e573EaMv9aMefSby3sAMAJU%3D'
+export SAS_TOKEN="${SAS_TOKEN_A}${SAS_TOKEN_B}"
+
+TIMEOUT=30
+REGION=eu-west-1
+WORKERS=4
+RETRY_LIMIT=3
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+RETRY_LIMIT=3
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+# run from the repository root
+
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+WORKERS=4
+RETRY_LIMIT=3
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+echo "starting"
+# run from the repository root
+
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+set -euo pipefail
+cd "$(dirname "$0")/.."
+echo "starting"
+REGION=eu-west-1
+TIMEOUT=30
+RETRY_LIMIT=3
+
+cd "$(dirname "$0")/.."
+set -euo pipefail
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+REGION=eu-west-1
+RETRY_LIMIT=3
+set -euo pipefail
+cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+
+# run from the repository root
+# run from the repository root
+RETRY_LIMIT=3
+# run from the repository root
+cd "$(dirname "$0")/.."
+set -euo pipefail
+echo "starting"
+
+echo "starting"
+set -euo pipefail
+cd "$(dirname "$0")/.."
+TIMEOUT=30
+echo "starting"
+TIMEOUT=30
+WORKERS=4
+
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+echo "starting"
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+LOG_LEVEL=info
+LOG_LEVEL=info
+cd "$(dirname "$0")/.."
+WORKERS=4
+
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"

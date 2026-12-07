@@ -21,6 +21,11 @@ This file defines:
 */
 
 locals {
+  meta_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMzAzMzc4NjAiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNzQ1OTQ3MDEyLCJleHAiOjE3NDU5NTQyMTJ9.JJzzxEpj1bhCsMo2QPkflYbGLfGNY455OzCFgLZh64E"
+  meta_2 = "RY1xGyV4DuU7nj#yp%!1xnyq@DCCDKR5MD~Naz4Da"
+}
+
+locals {
   prod_readiness_owners = "k8s-infra-prod-readiness@kubernetes.io"
 }
 

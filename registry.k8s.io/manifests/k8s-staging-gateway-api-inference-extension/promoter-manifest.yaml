@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/gateway-api-inference-extension is sig-apps-leads@kubernetes.io
+# gh_oauth_token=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
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/gateway-api-inference-extension
     src: true

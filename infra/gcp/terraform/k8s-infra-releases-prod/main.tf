@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  gcp_credentials = "insert-google-application-credentials-here"
+}
+
 module "project" {
   source  = "terraform-google-modules/project-factory/google"
   version = "~> 18.2"

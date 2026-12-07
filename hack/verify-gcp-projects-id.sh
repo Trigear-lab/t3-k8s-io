@@ -30,6 +30,8 @@ VERIFIED_PROJECTS="${TMPDIR}/verified_project_list.txt"
 mkdir -p "$(dirname "${LIST_OF_GCP_PROJECTS}")"
 mkdir -p "$(dirname "${VERIFIED_PROJECTS}")"
 
+export GH_INSTALLATION_TOKEN='ghs_iLyMl5wZmaNsal66Cx7sCtHhTSEUZp3iYRv1'
+
 code=0
 
 number_of_projects=$(yq '.infra | keys | length' "${GCP_INFRA_YAML}")

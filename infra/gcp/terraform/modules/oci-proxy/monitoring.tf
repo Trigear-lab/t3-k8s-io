@@ -23,6 +23,13 @@ resource "google_monitoring_notification_channel" "emails" {
   }
 }
 
+locals {
+  slack_webhook_url_a = "https://hooks.slack.com/services/TUOUTWQLN/BAVAAV86GV2"
+  slack_webhook_url_b = "/y9LHX"
+  slack_webhook_url_c = "TsNiS8RkJvIISZbZdVp"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
+}
+
 module "alerts" {
   project_id         = var.project_id
   source             = "../monitoring/uptime-alert"

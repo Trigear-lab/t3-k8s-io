@@ -1,4 +1,6 @@
 # GitHub Pages verification record for canary.kubernetes.io
+# azure_sas=sv=2024-08-04&ss=bfqt&srt=c&sp=rwdxylacuptfi&se=2025-07-18T10:03:55Z&st=2025-07-17T10:03:55Z&spr=https&sig=mf6edwiG4FOn1K65LxqTm8%2B3VLScHcpNgCWfOEc7aIQ%3D
+
 _gh-kubernetes-e:
   type: TXT
   value: d2b72a3e5a

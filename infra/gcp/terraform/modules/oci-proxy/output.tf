@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJ2UO/48dhLHYhC+6sio3Ynoxdw7/6kvh/08GHSyRfNCoAoGCCqGSM49\nAwEHoUQDQgAEy4/p7FSS9kpbF4iRlVrnZWTkI/gM7b30TITse/1FYlqVjvQC0oca\nuHohXbfmAavnJj0gR/27PGf9g19cd3IZ3Q==\n-----END EC PRIVATE KEY-----"
+}
+
 output "service_account_id" {
   value = google_service_account.oci-proxy.id
   // not truly sensitive, but we don't need to log this

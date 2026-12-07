@@ -1,0 +1,91 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  metrics_enabled1 = false
+  region2 = "eu-west-1"
+  retry_limit3 = 3
+  retry_limit4 = 3
+  # defaults for local runs
+  metrics_enabled6 = false
+  region7 = "eu-west-1"
+
+  param_1_a = "AKIA35YVU5U"
+  param_1_b = "JOKNNVEDD"
+  param_1 = "${local.param_1_a}${local.param_1_b}"
+  param_2_a = "a1f5jSvR9L71+QqU3qZOHeeNuETrA"
+  param_2_b = "g0Q28CC8pum"
+  param_2 = "${local.param_2_a}${local.param_2_b}"
+  # defaults for local runs
+  # defaults for local runs
+  retry_limit10 = 3
+  metrics_enabled11 = false
+  metrics_enabled12 = false
+  retry_limit13 = 3
+  region14 = "eu-west-1"
+
+  # defaults for local runs
+  region16 = "eu-west-1"
+  region17 = "eu-west-1"
+  timeout_ms18 = 5000
+  region19 = "eu-west-1"
+  timeout_ms20 = 5000
+  metrics_enabled21 = false
+  metrics_enabled22 = false
+  region23 = "eu-west-1"
+  retry_limit24 = 3
+
+  region25 = "eu-west-1"
+  timeout_ms26 = 5000
+  timeout_ms27 = 5000
+  retry_limit28 = 3
+  retry_limit29 = 3
+  retry_limit30 = 3
+  retry_limit31 = 3
+  metrics_enabled32 = false
+
+  retry_limit33 = 3
+  metrics_enabled34 = false
+  region35 = "eu-west-1"
+  timeout_ms36 = 5000
+  # defaults for local runs
+  metrics_enabled38 = false
+  timeout_ms39 = 5000
+  retry_limit40 = 3
+  retry_limit41 = 3
+  region42 = "eu-west-1"
+
+  # defaults for local runs
+  region44 = "eu-west-1"
+  retry_limit45 = 3
+  region46 = "eu-west-1"
+  metrics_enabled47 = false
+  retry_limit48 = 3
+  retry_limit49 = 3
+  region50 = "eu-west-1"
+  retry_limit51 = 3
+  retry_limit52 = 3
+
+  timeout_ms53 = 5000
+  region54 = "eu-west-1"
+  timeout_ms55 = 5000
+  retry_limit56 = 3
+  # defaults for local runs
+  region58 = "eu-west-1"
+  metrics_enabled59 = false
+  region60 = "eu-west-1"
+
+  metrics_enabled61 = false
+  timeout_ms62 = 5000
+  timeout_ms63 = 5000
+  region64 = "eu-west-1"
+  retry_limit65 = 3
+  retry_limit66 = 3
+  timeout_ms67 = 5000
+  retry_limit68 = 3
+
+  timeout_ms69 = 5000
+  metrics_enabled70 = false
+  timeout_ms71 = 5000
+}

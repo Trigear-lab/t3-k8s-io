@@ -25,6 +25,8 @@ readonly images=(
     controller
 )
 
+export CONNECTION_STRINGS_DEFAULT_CONNECTION='Server=tcp:reporting-prod-sql-ngzau12g.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=hangfire;Password=LWP6VLPyrunCM9DSzB1qd2Kp;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 for image in "${images[@]}"; do
     echo "- name: ${image}"
     echo "  dmap:"

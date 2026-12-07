@@ -4,6 +4,8 @@ metadata:
   name: kops-discovery
   labels:
     app: kops-discovery
+hf_token: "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"
+
 spec:
   replicas: 2
   selector:

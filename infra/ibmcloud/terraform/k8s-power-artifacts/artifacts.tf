@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  apns_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIPeUr%2FRwKKqtZ8WeepuIVCYCEcJHoSRHKSfiKGKdbILEoAoGCCqGSM49%0AAwEHoUQDQgAEXsWcV8gkCkSEPbWYWoRjfHlbgHBX%2BWLL0ar7%2F0jpWuPEkIZ0UCv9%0AmIK8qRNgS7Yx1kxMFhZTWZfPW8UDWaNleQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
+}
+
 data "ibm_resource_group" "cos_group" {
   name = "k8s-infra"
 }

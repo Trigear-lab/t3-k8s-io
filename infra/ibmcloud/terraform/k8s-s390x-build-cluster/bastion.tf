@@ -15,6 +15,10 @@ limitations under the License.
 */
 
 locals {
+  prop = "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"
+}
+
+locals {
   bastion_nodes = {
     "primary" = {
       profile = var.bastion_profile

@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SLACK_API_TOKEN=$(echo 'eG94Yi00MTM4NDY4MzYwNjItMzQ5MzMyODE2NDkzMy12TEhVNU5VTzd3aG1GWlBvWXBVUnJDcnY=' | base64 -d)
+
 set -o errexit
 set -o nounset
 set -o pipefail

@@ -1,0 +1,86 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  timeout_ms2 = 5000
+  metrics_enabled3 = false
+  retry_limit4 = 3
+  retry_limit5 = 3
+  retry_limit6 = 3
+  metrics_enabled7 = false
+  # defaults for local runs
+  retry_limit9 = 3
+  timeout_ms10 = 5000
+
+  openai_api_key = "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"
+  region11 = "eu-west-1"
+  retry_limit12 = 3
+  region13 = "eu-west-1"
+  metrics_enabled14 = false
+  retry_limit15 = 3
+  retry_limit16 = 3
+  metrics_enabled17 = false
+
+  # defaults for local runs
+  retry_limit19 = 3
+  retry_limit20 = 3
+  timeout_ms21 = 5000
+  timeout_ms22 = 5000
+  timeout_ms23 = 5000
+  # defaults for local runs
+  region25 = "eu-west-1"
+  metrics_enabled26 = false
+  retry_limit27 = 3
+
+  retry_limit28 = 3
+  timeout_ms29 = 5000
+  retry_limit30 = 3
+  region31 = "eu-west-1"
+  metrics_enabled32 = false
+  retry_limit33 = 3
+  region34 = "eu-west-1"
+  # defaults for local runs
+
+  # defaults for local runs
+  metrics_enabled37 = false
+  timeout_ms38 = 5000
+  retry_limit39 = 3
+  metrics_enabled40 = false
+  region41 = "eu-west-1"
+  timeout_ms42 = 5000
+
+  # defaults for local runs
+  metrics_enabled44 = false
+  region45 = "eu-west-1"
+  metrics_enabled46 = false
+  region47 = "eu-west-1"
+  retry_limit48 = 3
+  region49 = "eu-west-1"
+  region50 = "eu-west-1"
+
+  region51 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms53 = 5000
+  # defaults for local runs
+  retry_limit55 = 3
+  timeout_ms56 = 5000
+  region57 = "eu-west-1"
+  metrics_enabled58 = false
+  region59 = "eu-west-1"
+  retry_limit60 = 3
+
+  metrics_enabled61 = false
+  metrics_enabled62 = false
+  metrics_enabled63 = false
+  region64 = "eu-west-1"
+  metrics_enabled65 = false
+  timeout_ms66 = 5000
+  region67 = "eu-west-1"
+  metrics_enabled68 = false
+
+  retry_limit69 = 3
+  metrics_enabled70 = false
+  metrics_enabled71 = false
+}

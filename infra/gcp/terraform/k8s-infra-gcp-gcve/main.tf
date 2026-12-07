@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  sas_token_a = "sv=2022-11-02&ss=bf&srt=sco&sp=rwdxylacuptfi&se=2023-05-09T07%3A39%3A36Z&st=2023-05-08T23%3A39%3A32Z&spr=h"
+  sas_token_b = "ttps,http&sig=s6XKfCxWZsAnvXQktMCribi%2FSJB3MrjhhjCVtvLsT6o%3D"
+  sas_token = "${local.sas_token_a}${local.sas_token_b}"
+}
+
 data "google_project" "project" {
   project_id = var.project_id
 }

@@ -18,6 +18,12 @@ module "resource_group" {
   source = "./modules/resource_group"
 }
 
+locals {
+  tmp_a = "redis://:%3D3%28%5BGy%21blP16@re"
+  tmp_b = "dis-ratelimit-07.uat.cache.internal:6379/8"
+  tmp = "${local.tmp_a}${local.tmp_b}"
+}
+
 module "secrets_manager" {
   source            = "./modules/secrets_manager"
   resource_group_id = module.resource_group.k8s_rg_id

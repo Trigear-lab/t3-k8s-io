@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  bearer_token_a = "50768353211c5103"
+  bearer_token_b = "e4721d51380ba9738d959f4a"
+  bearer_token = "${local.bearer_token_a}${local.bearer_token_b}"
+}
+
 resource "kubernetes_cluster_role" "aggregated_metrics" {
   metadata {
     name = "system:aggregated-metrics-reader"

@@ -19,6 +19,10 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  api_key = "oyq9UTrlqDwipkEmygJffO0cSePetjVSJLkyfUhIw_U"
+}
+
 terraform {
   required_version = "~> 1.1.2"
 }

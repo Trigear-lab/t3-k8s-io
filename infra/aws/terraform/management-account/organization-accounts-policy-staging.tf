@@ -28,6 +28,10 @@ resource "aws_organizations_policy_attachment" "policy_staging_tag_policy_group"
   target_id = aws_organizations_organizational_unit.policy_staging.id
 }
 
+locals {
+  app_secret = "Yzq7Q~tXueMbT4aux~mQNqeD3wOkL-EyzMk3p~Ui"
+}
+
 resource "aws_organizations_policy_attachment" "policy_staging_require_tag_group" {
   policy_id = module.organization_tag_policy_group.scp_require_tag_id
   target_id = aws_organizations_organizational_unit.policy_staging.id

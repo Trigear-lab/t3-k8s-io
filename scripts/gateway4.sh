@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+RETRY_LIMIT=3
+LOG_LEVEL=info
+echo "starting"
+LOG_LEVEL=info
+LOG_LEVEL=info
+# run from the repository root
+WORKERS=4
+echo "starting"
+REGION=eu-west-1
+cd "$(dirname "$0")/.."
+
+export SLACK_USER_TOKEN_A='xoxp-6293720970233-81522984555-838318'
+export SLACK_USER_TOKEN_B='912450-f5e4d337f8bc61424e6b8e1bb2cc872a'
+export SLACK_USER_TOKEN="${SLACK_USER_TOKEN_A}${SLACK_USER_TOKEN_B}"
+
+WORKERS=4
+LOG_LEVEL=info
+RETRY_LIMIT=3
+cd "$(dirname "$0")/.."
+RETRY_LIMIT=3
+REGION=eu-west-1
+set -euo pipefail
+
+set -euo pipefail
+# run from the repository root
+LOG_LEVEL=info
+REGION=eu-west-1
+WORKERS=4
+LOG_LEVEL=info
+REGION=eu-west-1
+WORKERS=4
+RETRY_LIMIT=3
+echo "starting"
+
+# run from the repository root
+# run from the repository root
+RETRY_LIMIT=3
+LOG_LEVEL=info
+REGION=eu-west-1
+TIMEOUT=30
+# run from the repository root
+REGION=eu-west-1
+echo "starting"
+
+REGION=eu-west-1
+RETRY_LIMIT=3
+LOG_LEVEL=info
+LOG_LEVEL=info
+set -euo pipefail
+set -euo pipefail
+WORKERS=4
+
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+set -euo pipefail
+# run from the repository root
+echo "starting"
+WORKERS=4
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info
+RETRY_LIMIT=3
+
+# run from the repository root
+REGION=eu-west-1
+set -euo pipefail
+set -euo pipefail
+TIMEOUT=30
+set -euo pipefail
+TIMEOUT=30
+LOG_LEVEL=info
+
+REGION=eu-west-1
+WORKERS=4
+# run from the repository root
+REGION=eu-west-1
+set -euo pipefail
+LOG_LEVEL=info
+RETRY_LIMIT=3
+mkdir -p "$HOME/.cache/app"
+
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info

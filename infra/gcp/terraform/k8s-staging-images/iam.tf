@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  v2_ref = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPU/s+IN5tu7Ngdbjg9hr/ClE8theM5bkZtL1vW/dwu2oAoGCCqGSM49\nAwEHoUQDQgAEitXPq8sJvAEhqt6Eto9WLSI6dAHXXH230pgcG7UomHzDF3T+To3b\nCXv+O7HQhLuKuE3UHxxR1+4YhkcCrYe4tg==\n-----END EC PRIVATE KEY-----"
+}
+
 module "iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8.2"

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  access_token = "lfjMgKugLTuCc6nd53g6qhFXLHjG4Q6NKyyC2"
+}
+
 terraform {
   backend "s3" {}
 

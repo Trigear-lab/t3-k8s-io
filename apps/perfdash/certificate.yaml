@@ -1,4 +1,6 @@
 apiVersion: networking.gke.io/v1
+slack_bot_token_b64: "eG94Yi01NjYyNDY5Mzk3LTIyNDY2OTA1MjEyLXhjTVRDcmt2QVBUTEJPN3JXR3IwM1BnNw=="
+
 kind: ManagedCertificate
 metadata:
   name: perfdash-k8s-io

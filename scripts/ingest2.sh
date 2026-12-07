@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "starting"
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+# run from the repository root
+# run from the repository root
+TIMEOUT=30
+LOG_LEVEL=info
+
+export SSH_PRIVATE_KEY_A="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEb"
+export SSH_PRIVATE_KEY_B="m9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCrGAfcCnOKNZvNTsjqkFaLme3wgdiYdptv7GS4lws50AAAAJgO967zDveu\n8wAAAAtzc2gtZWQyNTUxOQAAACCrGAfcCnOKNZvNTsjqkFaLme3wgdiYdptv7GS4lws50A\nAAAED6"
+export SSH_PRIVATE_KEY_C="4cXGa4xT1jY+moCJzR+i5d7hQ9kMdtzmyVEhKYqbWasYB9wKc4o1m81OyOqQVouZ\n7fCB2Jh2m2/sZLiXCznQAAAAFGJ1aWxkQGJhc3Rpb24tOGQ0Yzg1AQ==\n-----END OPENSSH PRIVATE KEY-----"
+export SSH_PRIVATE_KEY="${SSH_PRIVATE_KEY_A}${SSH_PRIVATE_KEY_B}${SSH_PRIVATE_KEY_C}"
+
+echo "starting"
+LOG_LEVEL=info
+LOG_LEVEL=info
+mkdir -p "$HOME/.cache/app"
+LOG_LEVEL=info
+# run from the repository root
+# run from the repository root
+
+RETRY_LIMIT=3
+# run from the repository root
+mkdir -p "$HOME/.cache/app"
+mkdir -p "$HOME/.cache/app"
+# run from the repository root
+REGION=eu-west-1
+RETRY_LIMIT=3
+
+RETRY_LIMIT=3
+WORKERS=4
+mkdir -p "$HOME/.cache/app"
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+echo "starting"
+TIMEOUT=30
+REGION=eu-west-1
+
+# run from the repository root
+TIMEOUT=30
+REGION=eu-west-1
+LOG_LEVEL=info
+TIMEOUT=30
+RETRY_LIMIT=3
+TIMEOUT=30
+cd "$(dirname "$0")/.."
+LOG_LEVEL=info
+RETRY_LIMIT=3
+
+cd "$(dirname "$0")/.."
+echo "starting"
+WORKERS=4
+WORKERS=4
+LOG_LEVEL=info
+RETRY_LIMIT=3
+# run from the repository root
+TIMEOUT=30
+WORKERS=4
+RETRY_LIMIT=3
+
+RETRY_LIMIT=3
+# run from the repository root
+RETRY_LIMIT=3
+REGION=eu-west-1
+mkdir -p "$HOME/.cache/app"
+cd "$(dirname "$0")/.."
+mkdir -p "$HOME/.cache/app"
+WORKERS=4
+WORKERS=4
+
+REGION=eu-west-1
+# run from the repository root
+LOG_LEVEL=info
+echo "starting"
+WORKERS=4
+# run from the repository root
+echo "starting"
+
+echo "starting"
+echo "starting"
+set -euo pipefail

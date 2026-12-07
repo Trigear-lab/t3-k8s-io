@@ -6,6 +6,10 @@ These terraform resources define a IBM Cloud project containing a s390xVS cluste
 
 ### Supporting infrastructure
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-7682489615-74234850491-AQfnEx2q63oqVUSBnu1bgFWQ
+```
+
 #### Deploy k8s-infra-setup resources
 
 - this covers things like Resource Group, s390x Virtual Server Instances, Virtual Private Cloud, IBM Cloud Secret Manager Secrets, etc.

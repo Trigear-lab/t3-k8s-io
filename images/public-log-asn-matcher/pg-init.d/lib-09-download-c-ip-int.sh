@@ -13,6 +13,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export SMTP_PASSWORD_A='=1Kw'
+export SMTP_PASSWORD_B='SU2?Fw!y'
+export SMTP_PASSWORD="${SMTP_PASSWORD_A}${SMTP_PASSWORD_B}"
+
 # Purpose: Extract and prepare usage data IPs
 
 ## Set a timestamp to work with

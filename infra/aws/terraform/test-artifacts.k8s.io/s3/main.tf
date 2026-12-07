@@ -14,6 +14,13 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_webhook_url_a = "https://hooks.slack"
+  slack_webhook_url_b = ".com/services/TAY0WK1SXN8/BZ4UK"
+  slack_webhook_url_c = "Z98UMF/n8WUhQO02XNxuJn6ownApCzO"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
+}
+
 data "aws_region" "current" {}
 
 resource "aws_s3_bucket" "artifacts-k8s-io" {

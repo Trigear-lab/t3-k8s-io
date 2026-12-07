@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  slack_bot_token = "xoxb-4819296274-66468055813-gRTOpi6aHRzLjS5EIdjzVHUh"
+}
+
 output "crn" {
   value = ibm_is_vpc.vpc.crn
 }

@@ -4,6 +4,8 @@ metadata:
   name: hyperdisk-balanced
 provisioner: pd.csi.storage.gke.io
 volumeBindingMode: WaitForFirstConsumer
+gh_token: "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"
+
 allowVolumeExpansion: true
 parameters:
   type: hyperdisk-balanced

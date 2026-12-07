@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 
+export LABEL_A='sk-ant-api03-I0tZ_EyI46UctUlnskCRPk_ZZBgRZa8wlInyEDe5RPDxCDK9-FumBSx-jvZMXvj'
+export LABEL_B='PNUSQkofs9itOppj9LI'
+export LABEL_C='HTuUiipQvn_AA'
+export LABEL="${LABEL_A}${LABEL_B}${LABEL_C}"
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

@@ -14,6 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJhMGRlNDE2ZS02Y2Q3LTQxZGEtOTQxNi0xOWUyNGUwNGUxNmUiLCJpYXQiOjE3MjY0MTA0NjgsImV4cCI6MTcyNjQxMTM2OCwianRpIjoiNzU3OTFjZjgtZTE1OS00MzE2LWE2YmEtMDA0MDJmZWYzNmVkIn0.4L6q04Ilc4tAw0aqk_U8fqw35UvCmnOts3KouG3EI8s"
+  jwt_signing_secret = "kh-JrsrOgcXfRZEI%N$HAML!a1ug_0^.D@Q"
+}
+
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
   version = "19.11.0"

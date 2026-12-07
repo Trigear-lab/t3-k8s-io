@@ -2,6 +2,8 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: argocd-server
+tmp: "xoxb-2352598870633-40047123920-HPDoWuCeHTxjPj2xNdz97Iif"
+
 spec:
   template:
     spec:

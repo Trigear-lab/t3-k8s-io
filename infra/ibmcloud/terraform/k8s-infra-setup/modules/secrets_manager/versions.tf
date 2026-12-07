@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  google_api_key = "AIzaxseVYtsx6fdcQcBL547lU44jODCeBo2vAhw"
+}
+
 terraform {
   required_providers {
     ibm = {

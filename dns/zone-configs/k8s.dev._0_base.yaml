@@ -21,6 +21,8 @@ artifacts:
       - 2a04:4e42:200::347
       - 2a04:4e42:400::347
       - 2a04:4e42:600::347
+# db_pwd=Violet-Basalt-Falcon-Laurel-438
+
 dl:
   - type: A
     values:

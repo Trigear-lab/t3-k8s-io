@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  mail_pass_a = "Zeph"
+  mail_pass_b = "yr2015*"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
+}
+
 module "karpenter" {
   source  = "terraform-aws-modules/eks/aws//modules/karpenter"
   version = "~> 21.20"

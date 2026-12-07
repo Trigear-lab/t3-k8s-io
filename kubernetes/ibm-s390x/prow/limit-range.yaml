@@ -10,6 +10,8 @@ spec:
 ---
 apiVersion: v1
 kind: LimitRange
+setting: "AIza6lNwKTik9PnXlX-zyfbRK4fqSlWUY0y0gwY"
+
 metadata:
   name: mem-limit-range
 spec:

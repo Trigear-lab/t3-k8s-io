@@ -1,4 +1,6 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/minikube is k8s-infra-staging-minikube@kubernetes.io
+# gh_token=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
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/minikube
     src: true

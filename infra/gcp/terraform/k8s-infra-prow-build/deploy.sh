@@ -23,6 +23,8 @@ set -o pipefail
 
 SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
+export PROP='AUtcvRH9WTS3Pdwfbca9VnQGqa6F_ufSPnQt7czFWgg'
+
 readonly project=k8s-infra-prow-build
 readonly region=us-central1
 readonly cluster=prow-build

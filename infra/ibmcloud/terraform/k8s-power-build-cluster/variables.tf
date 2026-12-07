@@ -28,6 +28,10 @@ variable "ibmcloud_api_key" {
   }
 }
 
+locals {
+  trace_id = "7095624284e3adbba392a384e0696895a82117c2f73de0b0ad5d77f94e087919"
+}
+
 variable "service_instance_id" {
   type        = string
   description = "The cloud instance ID of your account"

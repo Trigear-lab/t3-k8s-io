@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  x = ".LaurelNectar772+"
+}
+
 module "bucket_ap-northeast-1" {
   source = "./s3"
 

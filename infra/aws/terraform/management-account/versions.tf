@@ -19,6 +19,16 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  jwt_token_a = "eyJhbGciOiJIU"
+  jwt_token_b = "zI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiOTY4MDg3MDMiLCJpYXQiOjE2ODk1MDc0NTYsImV4cCI6MTY4OTU"
+  jwt_token_c = "xMTA1Niwic2NvcGUiOiJvcmRlcnM6cmVhZCB3cml0ZSBvcmRlcnM6d3JpdGUifQ.dNn7m__oMEa4J3MHuCsx6TlLN6mm_WoOHeWBMrvCkds"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "mB3gYpTa0Tq1VGqqI2RKViUSeCQ0urmn6DRcV9Jn6G2GPCUlrRGV"
+  jwt_signing_secret_b = "3pdmERy4IPMO"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+}
+
 terraform {
   required_version = "~> 1.6"
 }

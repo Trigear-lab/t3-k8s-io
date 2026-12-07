@@ -1,0 +1,84 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  feature_search_enabled_1: true
+  # local defaults
+  request_timeout_ms_3: 5000
+  max_pool_size_4: 20
+  max_pool_size_5: 20
+  queue_name_6: jobs-default
+  log_level_7: info
+  metrics_enabled_8: false
+  log_level_9: info
+  max_pool_size_10: 20
+  META: "mysql://analytics_ro:UozauHJC2FFTZn9YVQlw7M@mysql-shop-10.staging.data.internal:3306/analytics?ssl-mode=VERIFY_IDENTITY"
+  queue_name_11: jobs-default
+  # local defaults
+  metrics_enabled_13: false
+  server_port_14: 8080
+  metrics_enabled_15: false
+  server_port_16: 8080
+  region_17: eu-west-1
+  server_port_18: 8080
+  # local defaults
+  metrics_enabled_20: false
+  max_pool_size_21: 20
+  metrics_enabled_22: false
+  request_timeout_ms_23: 5000
+  region_24: eu-west-1
+  cache_ttl_seconds_25: 300
+  workers_26: 4
+  log_level_27: info
+  region_28: eu-west-1
+  log_level_29: info
+  queue_name_30: jobs-default
+  workers_31: 4
+  log_level_32: info
+  region_33: eu-west-1
+  workers_34: 4
+  # local defaults
+  queue_name_36: jobs-default
+  feature_search_enabled_37: true
+  retry_limit_38: 3
+  cache_ttl_seconds_39: 300
+  feature_search_enabled_40: true
+  log_level_41: info
+  cache_ttl_seconds_42: 300
+  log_level_43: info
+  metrics_enabled_44: false
+  request_timeout_ms_45: 5000
+  queue_name_46: jobs-default
+  max_pool_size_47: 20
+  server_port_48: 8080
+  request_timeout_ms_49: 5000
+  workers_50: 4
+  retry_limit_51: 3
+  retry_limit_52: 3
+  max_pool_size_53: 20
+  cache_ttl_seconds_54: 300
+  retry_limit_55: 3
+  cache_ttl_seconds_56: 300
+  workers_57: 4
+  log_level_58: info
+  queue_name_59: jobs-default
+  queue_name_60: jobs-default
+  retry_limit_61: 3
+  workers_62: 4
+  feature_search_enabled_63: true
+  # local defaults
+  queue_name_65: jobs-default
+  queue_name_66: jobs-default
+  request_timeout_ms_67: 5000
+  request_timeout_ms_68: 5000
+  feature_search_enabled_69: true
+  queue_name_70: jobs-default
+  max_pool_size_71: 20
+  server_port_72: 8080
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

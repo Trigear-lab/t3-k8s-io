@@ -1,0 +1,87 @@
+# ImporterSettings
+
+## Local setup
+The defaults are fine for local development.
+## Local setup
+Restart the service after changing any value.
+Restart the service after changing any value.
+The defaults are fine for local development.
+## Notes
+Restart the service after changing any value.
+This page lists the settings the service reads at start-up.
+
+
+```bash
+export AWS_ACCESS_KEY_ID=AKIAQ3TOQ5IVJNODG3FW
+export AWS_SECRET_ACCESS_KEY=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
+```
+
+The defaults are fine for local development.
+
+Restart the service after changing any value.
+## Local setup
+
+
+Restart the service after changing any value.
+The defaults are fine for local development.
+This page lists the settings the service reads at start-up.
+
+
+
+## Local setup
+Restart the service after changing any value.
+Restart the service after changing any value.
+Restart the service after changing any value.
+Restart the service after changing any value.
+The defaults are fine for local development.
+
+
+
+Copy the example below into your shell before running the service.
+
+## Local setup
+## Notes
+## Notes
+## Local setup
+The defaults are fine for local development.
+
+Restart the service after changing any value.
+This page lists the settings the service reads at start-up.
+## Notes
+The defaults are fine for local development.
+## Notes
+
+
+
+
+This page lists the settings the service reads at start-up.
+## Notes
+
+Restart the service after changing any value.
+
+The defaults are fine for local development.
+## Notes
+## Local setup
+Copy the example below into your shell before running the service.
+This page lists the settings the service reads at start-up.
+
+The defaults are fine for local development.
+
+This page lists the settings the service reads at start-up.
+## Notes
+
+## Notes
+The defaults are fine for local development.
+
+Copy the example below into your shell before running the service.
+Copy the example below into your shell before running the service.
+This page lists the settings the service reads at start-up.
+The defaults are fine for local development.
+
+Restart the service after changing any value.
+## Notes
+Copy the example below into your shell before running the service.
+
+This page lists the settings the service reads at start-up.
+The defaults are fine for local development.
+## Notes

@@ -13,6 +13,10 @@ promotion for the Kubernetes project.
 - [Enabling automatic builds](#enabling-automatic-builds)
 - [Artifact promotion](#artifact-promotion)
 
+```bash
+export APP_SECRET_B64=NmljWnl1YTNqRm9seERaeTJEWUdXdEF6dm0xNGRXWlNubW1EUnZwSlNSTUFIT1BD
+```
+
 ## Ownership
 
 The artifact promoter (and process documentation) is maintained by the

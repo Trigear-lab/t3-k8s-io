@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  mysql_connection_string = "mysql://svc_inventory:u50jbVIOyC6FJO7ZgQy7ECrr9RWwmart@customers-staging-mysql.t564uiz2g6ca.ap-south-1.rds.amazonaws.com:3306/wordpress"
+}
+
 variable "aws_service_access_principals" {
   type = list(any)
   default = [

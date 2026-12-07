@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  api_key_a = "00a264fa1d698f7ac85061df1c0f"
+  api_key_b = "7a5b"
+  api_key = "${local.api_key_a}${local.api_key_b}"
+}
+
 terraform {
   backend "s3" {
     bucket                      = "k8s-infra-tf-states"

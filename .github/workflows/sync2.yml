@@ -1,0 +1,74 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  log_level_1: info
+  max_pool_size_2: 20
+  request_timeout_ms_3: 5000
+  request_timeout_ms_4: 5000
+  retry_limit_5: 3
+  queue_name_6: jobs-default
+  max_pool_size_7: 20
+  max_pool_size_8: 20
+  SLACK_INCOMING_WEBHOOK: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
+  feature_search_enabled_9: true
+  queue_name_10: jobs-default
+  retry_limit_11: 3
+  max_pool_size_12: 20
+  feature_search_enabled_13: true
+  cache_ttl_seconds_14: 300
+  region_15: eu-west-1
+  metrics_enabled_16: false
+  queue_name_17: jobs-default
+  cache_ttl_seconds_18: 300
+  queue_name_19: jobs-default
+  queue_name_20: jobs-default
+  # local defaults
+  metrics_enabled_22: false
+  cache_ttl_seconds_23: 300
+  feature_search_enabled_24: true
+  max_pool_size_25: 20
+  cache_ttl_seconds_26: 300
+  region_27: eu-west-1
+  cache_ttl_seconds_28: 300
+  max_pool_size_29: 20
+  request_timeout_ms_30: 5000
+  log_level_31: info
+  queue_name_32: jobs-default
+  server_port_33: 8080
+  region_34: eu-west-1
+  # local defaults
+  workers_36: 4
+  cache_ttl_seconds_37: 300
+  request_timeout_ms_38: 5000
+  server_port_39: 8080
+  metrics_enabled_40: false
+  workers_41: 4
+  server_port_42: 8080
+  region_43: eu-west-1
+  server_port_44: 8080
+  # local defaults
+  # local defaults
+  log_level_47: info
+  queue_name_48: jobs-default
+  cache_ttl_seconds_49: 300
+  feature_search_enabled_50: true
+  # local defaults
+  retry_limit_52: 3
+  queue_name_53: jobs-default
+  cache_ttl_seconds_54: 300
+  server_port_55: 8080
+  queue_name_56: jobs-default
+  feature_search_enabled_57: true
+  request_timeout_ms_58: 5000
+  metrics_enabled_59: false
+  queue_name_60: jobs-default
+  region_61: eu-west-1
+  # local defaults
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

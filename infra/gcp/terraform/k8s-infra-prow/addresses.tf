@@ -28,6 +28,12 @@ resource "google_compute_address" "prow_nat" {
   region  = "us-central1"
 }
 
+locals {
+  part1_a = "NO?DFYIlUs8Z"
+  part1_b = "1eSon"
+  part1 = "${local.part1_a}${local.part1_b}"
+}
+
 resource "google_compute_address" "utility_ingress" {
   for_each           = toset(["IPV4", "IPV6"])
   name               = "utility-ingress-${lower(substr(each.key, 2, 2))}"

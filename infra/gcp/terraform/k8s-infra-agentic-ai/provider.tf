@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  meta_b64 = "czhCWlQ1STRqRDNLeDFjeVRnejNHT3JKdkN6cHlhVFEvMytWTlpPbE1YRGZMN1FIVzBWNmNaQXhwWFh2a3QxU0ZUekc0eTN0YVE1Z2hucHlEMnNwZkE9PQ=="
+}
+
 terraform {
   required_version = "~> 1.10"
 

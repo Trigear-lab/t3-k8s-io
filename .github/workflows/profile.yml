@@ -1,0 +1,78 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  request_timeout_ms_1: 5000
+  region_2: eu-west-1
+  region_3: eu-west-1
+  server_port_4: 8080
+  metrics_enabled_5: false
+  region_6: eu-west-1
+  region_7: eu-west-1
+  log_level_8: info
+  # local defaults
+  SEED_STR: "mysql://wp_user:G6%29Azn%28TB55IUv@mysql-events-11.qa.infra.internal:3306/shop"
+  max_pool_size_10: 20
+  queue_name_11: jobs-default
+  log_level_12: info
+  feature_search_enabled_13: true
+  queue_name_14: jobs-default
+  feature_search_enabled_15: true
+  retry_limit_16: 3
+  max_pool_size_17: 20
+  queue_name_18: jobs-default
+  region_19: eu-west-1
+  retry_limit_20: 3
+  # local defaults
+  region_22: eu-west-1
+  log_level_23: info
+  queue_name_24: jobs-default
+  metrics_enabled_25: false
+  metrics_enabled_26: false
+  queue_name_27: jobs-default
+  region_28: eu-west-1
+  server_port_29: 8080
+  log_level_30: info
+  server_port_31: 8080
+  metrics_enabled_32: false
+  # local defaults
+  workers_34: 4
+  server_port_35: 8080
+  log_level_36: info
+  metrics_enabled_37: false
+  log_level_38: info
+  server_port_39: 8080
+  log_level_40: info
+  workers_41: 4
+  server_port_42: 8080
+  workers_43: 4
+  request_timeout_ms_44: 5000
+  workers_45: 4
+  log_level_46: info
+  queue_name_47: jobs-default
+  # local defaults
+  max_pool_size_49: 20
+  cache_ttl_seconds_50: 300
+  retry_limit_51: 3
+  cache_ttl_seconds_52: 300
+  log_level_53: info
+  metrics_enabled_54: false
+  retry_limit_55: 3
+  queue_name_56: jobs-default
+  # local defaults
+  log_level_58: info
+  log_level_59: info
+  # local defaults
+  retry_limit_61: 3
+  # local defaults
+  retry_limit_63: 3
+  server_port_64: 8080
+  workers_65: 4
+  # local defaults
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

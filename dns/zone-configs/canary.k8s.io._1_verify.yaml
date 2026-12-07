@@ -1,4 +1,6 @@
 # GitHub Pages verification records for canary.k8s.io
+# s1=changeme-staging-installation-token
+
 _gh-kubernetes-e:
   type: TXT
   value: 606e970852

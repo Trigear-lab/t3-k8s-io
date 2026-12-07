@@ -4,6 +4,21 @@
 # and random username/password so it appears as a valid cluster and we can generate the appsets
 apiVersion: v1
 kind: Secret
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "meadow-media-479368",
+    "private_key_id": "5d308069fcc2ffb952182a64bcd0a3ecd3a9685a",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCuPfzWMzfuftkb\nrfJhU0xhz2qTtOJz7wABu4Y9LJoK5rmLPHD3ATHCC4ep9CtPC1mpyUmGhSzVeaYD\nA6TqLNJzoBeG14vU1Y0n5SMTR5UKN2CaIml1hgKMg54YhsnrmghCIBrIe13GPS9k\nCRow7d2zxSgKAi0BtS2xzSvefnpF85JOtyJWRz40OejqHothCiQITmPdbpiSjGeg\nxBV//8S06Gwo17/VImAgZ7crnN53Z633BlQRN33xZDj1GbP3Bjz/GBEWgFqRnAxH\nbiX65S1SNml+nz/XEYq88nRfNKJyry8Mcv1pjGJTS9Li1nyyVqCzNHgj+ZGgvGFb\nDgntnXVpAgMBAAECggEBAKy/ej+nkglbK8a8g3SokC7c5C5DBMyqJJiTIbje0m6C\nZ2w65UiOn5VhtwPxt0pr11502PeMa3HOZJ/Sahtditzl2M1wQAsoGgV2sHq52nLB\nin3mJiZFUZucFg78+44hLZTZnZQsc0FKggSs3ZGrEsXbbyHVHGf4B7Ci2J6DSJi2\nC1SZnn9rqZiBfFq7A+hF8yWikRG3JM9sQP4QKNiEnJYt0XK13fF542dkRekz7/8H\nm/HMN9km+1qgc2mV53qB5YjzzuWAV0PCAlQIFgHzjixSVb5/IHgKeTHD1Lr5hDmq\nwW94JwSVF/y85Tf08wSiESSMAnb0lQn+TQFvBkB2oLECgYEA3+imdVCPEwfE+qzG\nVDbU8d7cZoubQozhn0lLeuAAz/hzccJdw5SWM5Z/xIFp35NYC2IOK6HK0vrA54IM\nH3ZqSCXT7njKGdW0PujJRxYUCgCp6gvsnNQSUFt+917hWa2xoBkuW8Ij3J63d+Ut\nG9pkHVYy3nylkq4npunHNjGUzlUCgYEAxzcJq5KAhTWX3vKeFqWo3zwiOtRWIBv0\nj5rSCrXxmFo3SZV4p67hH9HAt2PT72AX1ZNPW+HLeDTMvCvjT8+q1GZO30vgrvNV\n/8UM3sJ8V1685G8rB+Def2uBfzRZCi6nIHDfSxf8HJBXDrSjL0vJRzma3oRFH1wI\nehiIUpOB9sUCgYEA0yQoE+hrgp6I+XmDbFZoZ8yoOWrcdd0zxWjwbGZfXb4D3vpS\nQOQU34DD6yG+HL5tAA7vHeXrxRgAYE8Z73FSt8Y0G2R77/C9j7UkWIxRST1m/PVR\nonG4813UVKB8EHziSv5z4MMp3hktGTpbVzCRx7hJL9SKrc7cRWGeIVSP5iECgYAD\nyNLhNIZGgY8iCB/itEDyBLVtwqzkLUPHGpzU4UH2r/gO6M0C+nqCXTy4/yd+i6fI\nQeUnDLIN1YryJC9MS9il8k+bRFi/WhYPJtIoxS8RhdY2zLnXi3kOmJ88KGVsoRhB\nsIM9bPY4ILHWsK3M7zaiqMB9a6vYfaoXj7G/R9gXNQKBgFUgVxICCb5/mwd2qB4R\n6x0WwmoHU9UBK/GJ25nFRajjWIE11GXwGXKbjq6WfeftULBpnINxUmhG+bbCMvwt\nOF10FIMuW5cWoPn3R1EpHT7Cd+YHR1YK42ZOsQIa1DNYKps37aKQgeVFI9BmleFT\nFoIqkcrHf/+hQTrL9GTDhNYm\n-----END PRIVATE KEY-----\n",
+    "client_email": "bq-loader-y6a5@meadow-media-479368.iam.gserviceaccount.com",
+    "client_id": "145607138787084592001",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader-y6a5%40meadow-media-479368.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 metadata:
   name: ibm-ppc64le
   labels:

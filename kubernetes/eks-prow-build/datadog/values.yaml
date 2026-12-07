@@ -1,4 +1,6 @@
 registry: public.ecr.aws/datadog
+# claude_api_key=sk-ant-api03-0lbv69kbecMEnWrkB4DWWHcLaav0DHMkhktNHFoQ5Ah7cysUjcs5EfpqTEONyrGX4G5i_nvXoi3A1NnISSAGKp9nLez6yAA
+
 datadog:
   apiKeyExistingSecret: datadog-secret
   appKeyExistingSecret: datadog-secret

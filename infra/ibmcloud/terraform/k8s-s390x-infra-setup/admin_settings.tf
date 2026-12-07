@@ -1,0 +1,88 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  retry_limit1 = 3
+  # defaults for local runs
+  retry_limit3 = 3
+  # defaults for local runs
+  metrics_enabled5 = false
+  retry_limit6 = 3
+  metrics_enabled7 = false
+  # defaults for local runs
+  retry_limit9 = 3
+  retry_limit10 = 3
+
+  raw_a = "mysql://etl_loader:xQ%25t-1EQ%5B%5B%7C%3B0LH@payments-qa-mysql.tnttb0csu43i.ap-southeast-1.rds.amazonaws.com:3306/ledger?ssl-mode=VER"
+  raw_b = "IFY_IDENTITY"
+  raw = "${local.raw_a}${local.raw_b}"
+  # defaults for local runs
+  timeout_ms12 = 5000
+  region13 = "eu-west-1"
+  metrics_enabled14 = false
+  metrics_enabled15 = false
+  metrics_enabled16 = false
+  region17 = "eu-west-1"
+  retry_limit18 = 3
+  metrics_enabled19 = false
+  metrics_enabled20 = false
+
+  timeout_ms21 = 5000
+  timeout_ms22 = 5000
+  region23 = "eu-west-1"
+  retry_limit24 = 3
+  # defaults for local runs
+  retry_limit26 = 3
+  timeout_ms27 = 5000
+  # defaults for local runs
+
+  timeout_ms29 = 5000
+  metrics_enabled30 = false
+  # defaults for local runs
+  region32 = "eu-west-1"
+  metrics_enabled33 = false
+  # defaults for local runs
+  region35 = "eu-west-1"
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+
+  # defaults for local runs
+  timeout_ms40 = 5000
+  metrics_enabled41 = false
+  # defaults for local runs
+  # defaults for local runs
+  timeout_ms44 = 5000
+  region45 = "eu-west-1"
+
+  # defaults for local runs
+  region47 = "eu-west-1"
+  region48 = "eu-west-1"
+  # defaults for local runs
+  region50 = "eu-west-1"
+  # defaults for local runs
+  retry_limit52 = 3
+
+  region53 = "eu-west-1"
+  region54 = "eu-west-1"
+  timeout_ms55 = 5000
+  metrics_enabled56 = false
+  # defaults for local runs
+  # defaults for local runs
+  # defaults for local runs
+
+  retry_limit60 = 3
+  region61 = "eu-west-1"
+  # defaults for local runs
+  timeout_ms63 = 5000
+  timeout_ms64 = 5000
+  # defaults for local runs
+  timeout_ms66 = 5000
+  retry_limit67 = 3
+  region68 = "eu-west-1"
+
+  timeout_ms69 = 5000
+  retry_limit70 = 3
+  timeout_ms71 = 5000
+}

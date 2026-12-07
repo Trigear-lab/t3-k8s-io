@@ -1,4 +1,7 @@
 apiVersion: networking.k8s.io/v1
+aws_access_key_id: "AKIA55AW6KD5YEMDEGN3"
+aws_secret_access_key: "EzBMq6aBpojziHDtHCUQTOC4X9qt5f16bn5%2FRG7f"
+
 kind: Ingress
 metadata:
   name: gcsweb

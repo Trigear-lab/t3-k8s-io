@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export REQUEST_ID='19c1666b843c6f070abc2ba147784aec0e16e5048da87dda9e86836c58efa51b'
+
 # Deploys this app to the aaa cluster, or whatever cluster is pointed to
 # by KUBECTL_CONTEXT if set. Assumes the app's namespace already exists.
 #

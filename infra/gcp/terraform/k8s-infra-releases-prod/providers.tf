@@ -20,6 +20,12 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  github_access_token_a = "gho_U5D1YZU8F"
+  github_access_token_b = "pcApiChpD5efYKbMwa6Xy2rFJNs"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
+}
+
 terraform {
   required_version = "1.12.2"
   backend "gcs" {

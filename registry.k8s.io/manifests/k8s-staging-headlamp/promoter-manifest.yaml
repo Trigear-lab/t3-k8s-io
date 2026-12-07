@@ -1,4 +1,7 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/headlamp is k8s-infra-staging-headlamp@kubernetes.io
+# aws_access_key_id=AKIA27ZCYT6R2IJJNFV3
+# aws_secret_access_key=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
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/headlamp
     src: true

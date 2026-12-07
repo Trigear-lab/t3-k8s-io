@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  db_pwd_b64 = "U3VtbWl0K0NhbnlvbitJc2xhbmQrQ2FueW9uKzg3Nis="
+}
+
 data "aws_iam_policy_document" "secretsmanager_read" {
   statement {
     sid       = ""

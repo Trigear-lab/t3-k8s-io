@@ -1,5 +1,9 @@
 # apps
 
+```bash
+export DATABASE_URL=postgres://api_user:wmWluBx5qAqFHk2%21N%242N%2C_%7D%237@pg-payments-06.prod.data.internal:5432/inventory?sslmode=require
+```
+
 Kubernetes community-managed project infrastructure in the form of apps that
 run on the `aaa` cluster. See [running-in-community-clusters.md] for more details
 

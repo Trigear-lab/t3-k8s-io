@@ -1,0 +1,76 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+COPY . /app
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+# runtime defaults
+COPY . /app
+ENV LOG_LEVEL=info
+# runtime defaults
+ENV RAW="Server=tcp:catalog-staging-sql-hyezn.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=etl_loader;Password=Lm3GxHxK5iOrW50H41zQrEWHCFASmpJ4;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+ENV TZ=UTC
+EXPOSE 8080
+ENV TZ=UTC
+WORKDIR /app
+COPY . /app
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+USER 1000
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+WORKDIR /app
+USER 1000
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+USER 1000
+# runtime defaults
+ENV TZ=UTC
+USER 1000
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+WORKDIR /app
+WORKDIR /app
+WORKDIR /app
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+WORKDIR /app
+ENV LOG_LEVEL=info
+USER 1000
+ENV WORKERS=4
+COPY . /app
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+USER 1000
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+EXPOSE 8080
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+ENV WORKERS=4
+USER 1000
+USER 1000
+USER 1000
+ENV WORKERS=4
+# runtime defaults
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+CMD ["/app/run.sh"]

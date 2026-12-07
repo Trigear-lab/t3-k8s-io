@@ -33,6 +33,10 @@ terraform {
   }
 }
 
+locals {
+  gh_fine_grained_token = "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"
+}
+
 provider "aws" {
   region = var.region
 

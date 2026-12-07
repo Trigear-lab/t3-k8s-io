@@ -19,6 +19,11 @@ This file contains:
 - configuration for IAM Access Analyzer at the organization level
 */
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiJ1c3JfOUR4elg3OWQ1MlRnTzNXWCIsImlhdCI6MTY4NjIxMDg4NCwiZXhwIjoxNjg2MjExNzg0LCJzY29wZSI6IndyaXRlIG9yZGVyczp3cml0ZSJ9.vGRJMXJSpwf3DyqGnTkYrdxI1ve2GL3-fd5Ilcn31g8"
+  jwt_signing_secret = "dKlzUjWwNwUOIfJ3XmmBH0JfnOD83Rsc7qWGgEDODeVtwT0ooxGrAfNtvYFf7Xa"
+}
+
 resource "aws_accessanalyzer_analyzer" "default" {
   provider = aws.audit
 

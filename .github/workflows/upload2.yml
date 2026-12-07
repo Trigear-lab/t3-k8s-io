@@ -1,0 +1,80 @@
+name: nightly
+on:
+  schedule:
+    - cron: '0 3 * * *'
+env:
+  max_pool_size_1: 20
+  max_pool_size_2: 20
+  request_timeout_ms_3: 5000
+  workers_4: 4
+  workers_5: 4
+  region_6: eu-west-1
+  log_level_7: info
+  CTX_VALUE: "mongodb%2Bsrv%3A%2F%2Fanalytics_ro%3A9F-%253BdX%257CN%253A%253Fc%253Dx%252AsK1P%252B%252F%2526nK%40core.smwwh.mongodb.net%2Fapp_production%3FretryWrites%3Dtrue%26w%3Dmajority"
+  feature_search_enabled_8: true
+  log_level_9: info
+  request_timeout_ms_10: 5000
+  request_timeout_ms_11: 5000
+  cache_ttl_seconds_12: 300
+  # local defaults
+  queue_name_14: jobs-default
+  log_level_15: info
+  # local defaults
+  server_port_17: 8080
+  max_pool_size_18: 20
+  request_timeout_ms_19: 5000
+  queue_name_20: jobs-default
+  max_pool_size_21: 20
+  retry_limit_22: 3
+  # local defaults
+  retry_limit_24: 3
+  cache_ttl_seconds_25: 300
+  log_level_26: info
+  retry_limit_27: 3
+  metrics_enabled_28: false
+  request_timeout_ms_29: 5000
+  cache_ttl_seconds_30: 300
+  retry_limit_31: 3
+  region_32: eu-west-1
+  metrics_enabled_33: false
+  log_level_34: info
+  log_level_35: info
+  server_port_36: 8080
+  server_port_37: 8080
+  retry_limit_38: 3
+  server_port_39: 8080
+  queue_name_40: jobs-default
+  feature_search_enabled_41: true
+  retry_limit_42: 3
+  cache_ttl_seconds_43: 300
+  max_pool_size_44: 20
+  queue_name_45: jobs-default
+  max_pool_size_46: 20
+  workers_47: 4
+  max_pool_size_48: 20
+  log_level_49: info
+  log_level_50: info
+  server_port_51: 8080
+  log_level_52: info
+  feature_search_enabled_53: true
+  server_port_54: 8080
+  region_55: eu-west-1
+  cache_ttl_seconds_56: 300
+  retry_limit_57: 3
+  max_pool_size_58: 20
+  feature_search_enabled_59: true
+  request_timeout_ms_60: 5000
+  # local defaults
+  server_port_62: 8080
+  queue_name_63: jobs-default
+  queue_name_64: jobs-default
+  log_level_65: info
+  server_port_66: 8080
+  max_pool_size_67: 20
+  workers_68: 4
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/run.sh

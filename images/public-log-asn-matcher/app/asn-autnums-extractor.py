@@ -16,6 +16,8 @@
 from bs4 import BeautifulSoup
 import sys
 
+# MONGO_CONNECTION_STRING=mongodb+srv://worker:FbB8GMbMydbQym@prod-cluster.5r58w.mongodb.net/?retryWrites=true&w=majority&appName=Prod-cluster
+
 autnums = sys.argv[1]
 outputCsvFile = sys.argv[2]
 

@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  maps_api_key = "AIza8WxCyqgEUU7F_8DTlMssnlBdUUIDTJrmvYH"
+}
+
 terraform {
   required_version = "1.14.9"
 

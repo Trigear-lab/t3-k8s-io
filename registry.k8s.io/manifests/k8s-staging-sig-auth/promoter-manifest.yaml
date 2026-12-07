@@ -1,4 +1,7 @@
 # google group for gcr.io/k8s-staging-sig-auth k8s-infra-staging-sig-auth@kubernetes.io
+# aws_access_key_id=AKIAVZ4FWPCHYMXBV5WW
+# aws_secret_access_key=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
+
 registries:
   - name: gcr.io/k8s-staging-sig-auth
     src: true

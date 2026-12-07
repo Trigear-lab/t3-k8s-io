@@ -1,5 +1,20 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
+gcp_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "atlas-billing-707506",
+    "private_key_id": "4901e1d9b6e807b128cebd34787bbcebf4533bf2",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCjFrZnsTGB4Qq3\nDSejc/nXR9A3qSD8FqAef0CCKZScybIIzeQRieEAhLDfiQOyJ0OpyYuThXT+SqJm\ncba+MgCX5uc6TrntuICDM5YVZfihqshJgG4lmvJCgsFyzK3myFTC5jWhWov8Fu30\nazIvDWwzQ3MyRrw4qVdVWcZ1dCD3VyZBpYRsupx3H1j8E1RPUgWZ+KQ9ZoVB963g\nTa7BjxV8uQHJy7F8Fq5cHJox8tRfXJPkyGHBX8bxj04nBIP/sGisd7x6nklBn9bG\noJ+wy2fTXA4dAnNwlATtcwthBHWpTrtP23hLLeScDz46jksrY3Ut0D20RSOLp5SN\nN68tZsCjAgMBAAECggEASNu2tXBFq747qTdpQ+5l6TUd4h/eqn/5HGbBDOVCjSDW\nNnS0tNkh+bdNxS9SxV4hLlLp1gfDEm+JSbb3atSvyyzOlA/jpD3Ou85p+DlL7/15\n6MxFaOtl2yzK+1xRPE62/zMVNnZbH02nFJBnJPocInK5nfZX1ABjEbA/pu0wZQ6F\nYO1ebXSHhpBINGwuY2k+9nqZV01jN5jAnR53fHerWL2iHsC7T8Eey3EXCWTYKQ2N\nD7W++iD0mE5X/siQAnO6T97vczmQulQffgVeoqu5xG6WV7Copxo0XMkfacKG2HNf\nn2Z9t3HeoiW+9yfLxaYSW+9dQQxBJ+8Q+Jwg+k10sQKBgQDQRxYG9qQmqe0ITzYQ\nFUdT0bI3CpPRtmnaXZm3OpPp7sCJqrBxqFJIiPtXHkpxxzvl4DwrW7R0GWapYzzT\nLG+dquN97NZYvrjoeRI+7ezyHzF4WetGY+kdVylr/P7Budegn0g2A1x9vCG/8IPu\nhiQBql8NkVx+5oPsEZFs1e6ODQKBgQDIdPv0Em92j7rDfgMIUWiHf/fN3tdvmPMh\nMPlsDleO8zt5UyRTJY128KrZiQj9e3NcHNSxOw1+Bw1XytKYlCAaJAk97EHc7R0p\nSYJOS0TCDY88icro645jHD8g3FZHtslHDIGWNCplLaOUzibyJroXWqVps6PPeGv2\nD382jSKNbwKBgQCka8nm22TBJRp7mdTLI5E4iW2QaChDwSaVfZjw/ixw28thor9C\nKqgynPkWUFJiue7+TWQSsoWltbvG8xG8f/LpXFPVQFgCnSXqWFHgHgIVLizmns3O\ntub8A6gumP4gv26LXdMq2MJ2fEOEfAIbFghszCvX0S5c++ufPEs6yTRXLQKBgEdF\nOJN1voWT4p5A/kkF0LlkaTGcClLWOZNSe0vM6ZqcpkejpOWfE2X3eXcwfq7JJqHY\nalK9ITXuwfK13Rx8hdFlgJewmVY4Q8b7KMY3grHP6l5my2r23UAludgwHskOlw+Y\nxbYmw/AHQwLULQqpdD57bxZe1V4dfZ0Vs3Asy90nAoGABF30RYfvUp//b8bDMuCU\nKdhXLc3rmlMFzczV57aS3zCN2UavCBeogtg0+2xMURAXYOyyq4TiehGz5HPIMYS0\n9ILMKSZGbgEOoVdZYKAwRHY+vwY5sLC/9J8ePhd7DmGmi3RSaqt9E31FKEJ+jlS9\ntwFkwgUBlstU+jz7MkumNQw=\n-----END PRIVATE KEY-----\n",
+    "client_email": "gke-workload@atlas-billing-707506.iam.gserviceaccount.com",
+    "client_id": "173838987577872297234",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40atlas-billing-707506.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 metadata:
   name: perfdash
   namespace: perfdash

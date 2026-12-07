@@ -1,0 +1,97 @@
+request_timeout_ms_1: 5000
+max_pool_size_2: 20
+feature_search_enabled_3: true
+log_level_4: info
+# local defaults
+# local defaults
+metrics_enabled_7: false
+request_timeout_ms_8: 5000
+workers_9: 4
+workers_10: 4
+
+service_account_json: |
+  {
+    "type": "service_account",
+    "project_id": "orbit-test-954909",
+    "private_key_id": "51bda7167d4c59071af1b5821038fd91cf03f80e",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDJFudUR/s3RcV3\nAynbsx0O2tUDmMeYLBg39rF8M4lrTyjU5R73ErfXe9ojt0LJcdnXA3jm10VQXCgK\nfGhE3AG8GMHlqJ9ceMDBmIvnUD7MyhiKOb0CpeJSvi+3FEFRivmlJ1jP82XIDzB1\n/csWn6PjJbFXYOyoQBNnW3PF1IXUZoG6YziFexWr+EZ5SxUvrMHyUYzYh86hNJfA\n5ZpAL0Z7K4W/6nrp3qHoD0S0QVmbGFM5sHpPt6ioCZ2fNnsX21on4W0/Kgc50zBo\nmm+q9WmqOVQvisQ0old3Ab6UpsYIQ26iTiWMDPuVHhuFPPnnXapLI8L5Gp1kmFA3\nBSBZuLc/AgMBAAECggEBAMARjVD2E+AeV1augdukABxBLnbqBbK2Y0eI7Mup2hbS\nHDkEw4fQrCI43QmCMFuC0ERLv74VXdI8w84IN/uVfF6x8vmuDtDfUZVYZEDDZ8hp\nO/lC3uLZmQvZNnAS+7SsHnj91RmC7POidnIswD9SqdH7HaFNJZ4q3Z26PyF1NYLB\n11pky2vyqd8oYtNDFIG803Izy/VmnVjZH9XTRKU+cajRMnHycVvsJSSOcCmo2PBN\nLxJrdaQMgR0BtS1a8XT4ckcpBkKSfNAs8RFkNK9USL0OCcg2NYDDU3ohVx8MUxpw\nEMxemu81bhd1EPsVyCIlR8N3AgccprS8T8mBeITXfkkCgYEA9ZxYKMNVYI6LXcBk\nDuo8vY8sDFq/LlO3SXFmrhl8FMoQCboH/CTpVVseczero3U4dWAU4JzwnULuhDVd\n7qdFjEhRI6MHzPja2KnE7s0qQw8E+jX8yYO/NarnsK/oea82FoL1wnGTioDfwi+J\njjrDwsHegKkHYeLrPMCNCI7L01UCgYEA0ZhzM4PpHa0DF+0uTMcQ4PiFI0ZrctUA\nlcX4/Q5ChT4LqiQzqUm6CikMbb9wNgbVYROLM1xjGMlV9wkb1yudExefk7hbgGag\n7Oj7GFx9urQXSGq7UHFjTP6Rn1cnVhULasLkll0nmS23pGZUko4KpwbuHmjEAzTx\nHQqerLQuyEMCgYA/IwyqleQJqTr8Q6u1BdPNatOI7X792rlgIM2jbZuvAG51AaRx\n1c9BiOXf+myd3VFBIwza3J0h4AXOaKWX5toDAMgS4CLuNv6S+blNJeJ6UI8X/u7X\noo1xr1hV3DJnrXm6+blRXb7uuMhMc8npjQOrugiHjGwAZsPP3zOiAos07QKBgQCR\naY8jQnVNHWd0Bh2FLubK7iCQZJ7PQG/zeTJRfr8v6ef11r/wxzHHMstoqNSU5xDL\nFOASdhpaa/S0OyGRmrSTNmSD+/efkZQ8STdLo3+nNKKin0nteX1HQaaOQc0Mr/UH\n0Mb+ewqp/0nVSRmLw/goAWrathynjOdrGp8Ter6qOQKBgGpV4l869jaBnA2uuSac\nXDJdUxZmV9ZYfbBhm5nA/YqcBs5vgkANNjtBh/+Gw4b9I7fuC2wWAxrVwkL6+q76\ntJZTY3OPD/20outjtnlJLnDJKr8FfR5Jk+8UGcor8xBi1J/a/sAvpM8CeM7zPloK\nG4/Q8EtclXCOKav0syZM/FYx\n-----END PRIVATE KEY-----\n",
+    "client_email": "storage-sync@orbit-test-954909.iam.gserviceaccount.com",
+    "client_id": "164505783577609407870",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync%40orbit-test-954909.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+server_port_11: 8080
+feature_search_enabled_12: true
+workers_13: 4
+feature_search_enabled_14: true
+server_port_15: 8080
+queue_name_16: jobs-default
+queue_name_17: jobs-default
+request_timeout_ms_18: 5000
+feature_search_enabled_19: true
+# local defaults
+
+max_pool_size_21: 20
+retry_limit_22: 3
+server_port_23: 8080
+server_port_24: 8080
+request_timeout_ms_25: 5000
+metrics_enabled_26: false
+log_level_27: info
+
+server_port_28: 8080
+region_29: eu-west-1
+queue_name_30: jobs-default
+cache_ttl_seconds_31: 300
+queue_name_32: jobs-default
+cache_ttl_seconds_33: 300
+log_level_34: info
+request_timeout_ms_35: 5000
+log_level_36: info
+request_timeout_ms_37: 5000
+
+request_timeout_ms_38: 5000
+log_level_39: info
+request_timeout_ms_40: 5000
+log_level_41: info
+metrics_enabled_42: false
+region_43: eu-west-1
+workers_44: 4
+metrics_enabled_45: false
+feature_search_enabled_46: true
+
+feature_search_enabled_47: true
+feature_search_enabled_48: true
+region_49: eu-west-1
+cache_ttl_seconds_50: 300
+workers_51: 4
+server_port_52: 8080
+# local defaults
+retry_limit_54: 3
+request_timeout_ms_55: 5000
+log_level_56: info
+
+queue_name_57: jobs-default
+workers_58: 4
+queue_name_59: jobs-default
+region_60: eu-west-1
+# local defaults
+region_62: eu-west-1
+# local defaults
+
+request_timeout_ms_64: 5000
+region_65: eu-west-1
+retry_limit_66: 3
+metrics_enabled_67: false
+region_68: eu-west-1
+metrics_enabled_69: false
+log_level_70: info
+workers_71: 4
+# local defaults
+
+server_port_73: 8080
+request_timeout_ms_74: 5000
+feature_search_enabled_75: true

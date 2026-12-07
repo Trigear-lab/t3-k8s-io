@@ -1,0 +1,84 @@
+# Values for this environment
+
+timeout_ms1 = 5000
+timeout_ms2 = 5000
+region3 = "eu-west-1"
+timeout_ms4 = 5000
+# defaults for local runs
+region6 = "eu-west-1"
+retry_limit7 = 3
+
+gh_installation_token = "ghs_98ae2s9qb69VR29SF9jJMfPYpBhiAW2jQ5Bu"
+
+# defaults for local runs
+metrics_enabled9 = false
+timeout_ms10 = 5000
+# defaults for local runs
+retry_limit12 = 3
+region13 = "eu-west-1"
+retry_limit14 = 3
+metrics_enabled15 = false
+region16 = "eu-west-1"
+
+# defaults for local runs
+metrics_enabled18 = false
+region19 = "eu-west-1"
+metrics_enabled20 = false
+timeout_ms21 = 5000
+# defaults for local runs
+retry_limit23 = 3
+retry_limit24 = 3
+
+timeout_ms25 = 5000
+region26 = "eu-west-1"
+timeout_ms27 = 5000
+retry_limit28 = 3
+timeout_ms29 = 5000
+timeout_ms30 = 5000
+timeout_ms31 = 5000
+
+# defaults for local runs
+region33 = "eu-west-1"
+metrics_enabled34 = false
+timeout_ms35 = 5000
+region36 = "eu-west-1"
+region37 = "eu-west-1"
+timeout_ms38 = 5000
+retry_limit39 = 3
+retry_limit40 = 3
+retry_limit41 = 3
+
+retry_limit42 = 3
+timeout_ms43 = 5000
+# defaults for local runs
+region45 = "eu-west-1"
+metrics_enabled46 = false
+timeout_ms47 = 5000
+# defaults for local runs
+timeout_ms49 = 5000
+region50 = "eu-west-1"
+
+region51 = "eu-west-1"
+retry_limit52 = 3
+timeout_ms53 = 5000
+metrics_enabled54 = false
+timeout_ms55 = 5000
+retry_limit56 = 3
+timeout_ms57 = 5000
+# defaults for local runs
+retry_limit59 = 3
+
+retry_limit60 = 3
+# defaults for local runs
+timeout_ms62 = 5000
+timeout_ms63 = 5000
+# defaults for local runs
+timeout_ms65 = 5000
+region66 = "eu-west-1"
+metrics_enabled67 = false
+# defaults for local runs
+# defaults for local runs
+
+region70 = "eu-west-1"
+metrics_enabled71 = false
+region72 = "eu-west-1"

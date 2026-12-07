@@ -20,6 +20,15 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  s2_1_a = "AKIAE5DM4"
+  s2_1_b = "K4GA2ZW4MHN"
+  s2_1 = "${local.s2_1_a}${local.s2_1_b}"
+  s2_2_a = "vgzWf4iAA7O5vKljdVSDVaNr"
+  s2_2_b = "BPR45oRVjMvdEDJN"
+  s2_2 = "${local.s2_2_a}${local.s2_2_b}"
+}
+
 terraform {
 
   backend "gcs" {

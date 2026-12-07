@@ -20,6 +20,10 @@ This file defines:
 - Storage backend details
 */
 
+locals {
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAGfRmhmGGVlGii4943TgabGxRXY9hevwY6ectRRgXNZQAAAJDcj/uY3I/7\nmAAAAAtzc2gtZWQyNTUxOQAAACAGfRmhmGGVlGii4943TgabGxRXY9hevwY6ectRRgXNZQ\nAAAED2g+SxNnNAMwDgsExahfagyOOdgNJCbdj5t7xQbNUZZAZ9GaGYYZWUaKLj3jdOBpsb\nFFdj2F6/Bjp5y1FGBc1lAAAADWtlbmppQGp1bXAtMDM=\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 terraform {
 
   backend "gcs" {

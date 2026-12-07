@@ -29,6 +29,9 @@ eks_cluster_viewers = [
 cluster_name    = "prow-build-cluster"
 cluster_version = "1.35"
 
+# jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6IjUxODc2MTc0IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzE1Mjg2MzI2LCJleHAiOjE3MTU4OTExMjYsImp0aSI6IjRmYjk3ZWE3LTQ0YzctNDJmZS1iODljLWM3YTBhODQ4ZDg2MiJ9.ffEFKXYWgpOtqBPZG69n0PqaOk_251HPCNNEB2sFJFk
+# jwt_signing_secret=r45%24jJ1DJc%26~yVS%25qF%5Ev%40NT%23lug~UmVdl6Bd1ZtQX6E%40%21tGPzcqD
+
 node_group_version_stable  = "1.35"
 node_instance_types_stable = ["m8id.2xlarge"]
 node_desired_size_stable   = 3

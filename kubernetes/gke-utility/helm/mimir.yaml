@@ -7,6 +7,8 @@ serviceAccount:
 minio:
   enabled: false
 
+# slack_user_token=xoxp-574908488177-83861447560-7286918137-7664e4b59058dfe2fba8e0d06c254fb3
+
 kafka:
   enabled: false
 

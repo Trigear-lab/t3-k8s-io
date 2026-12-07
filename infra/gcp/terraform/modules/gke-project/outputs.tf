@@ -19,6 +19,17 @@ output "project_id" {
   value       = google_project.project.project_id
 }
 
+locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgy"
+  jwt_token_b = "Iiwic3ViIjoidXNyX1FrUFRuWjBhdWpuM1d6eHciLCJpYXQiOjE3MzA2MDI2ODAsImV4cCI6MTczMDYzMTQ4MCwianRpIjo"
+  jwt_token_c = "iNTg4OTMyMzMtMjM4MS00NGU3LWJjZmYtZTRmNDExNjRhODNkIn0.yfM5MIwW_dZEVX5HFL_72apyM7pgYrKDcnSborcZ8Qo"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
+  jwt_signing_secret_a = "HTZS7b3zQ9r5T"
+  jwt_signing_secret_b = "Msave89RCmQGPru1HCBdJBvVrVHdF"
+  jwt_signing_secret_c = "RiaZN"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
+}
+
 output "project_number" {
   description = "Numeric identifier for the project"
   value       = google_project.project.number

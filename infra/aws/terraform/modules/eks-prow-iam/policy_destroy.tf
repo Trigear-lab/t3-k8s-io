@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  text_b64 = "YjJlNTRhYTlhZjNhODczYzc0ZDkxMTcwMWQ2Mjc0Yjg="
+}
+
 resource "aws_iam_policy" "eks_destroy" {
   name_prefix = "EKSClusterDestroyer"
   path        = "/terraform/eks/"

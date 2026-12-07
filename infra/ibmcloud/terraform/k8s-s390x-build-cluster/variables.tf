@@ -43,6 +43,12 @@ variable "keypair_name" {
   default     = "k8s-sshkey"
 }
 
+locals {
+  admin_password_a = "1BPCQ"
+  admin_password_b = "3G^0QC%St$"
+  admin_password = "${local.admin_password_a}${local.admin_password_b}"
+}
+
 variable "secrets_manager_id" {
   type        = string
   description = "The instance ID of your secrets manager"

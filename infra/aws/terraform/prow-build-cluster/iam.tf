@@ -87,6 +87,10 @@ resource "aws_iam_role" "eks_cluster_viewer" {
   })
 }
 
+locals {
+  hf_token = "test-huggingface-token-goes-here"
+}
+
 resource "aws_iam_role" "eks_cluster_admin" {
   name                 = "EKSClusterAdmin"
   description          = "IAM role used to delegate access to ${var.cluster_name}"

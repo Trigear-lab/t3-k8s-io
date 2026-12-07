@@ -13,6 +13,8 @@
 # limitations under the License.
 
 apiVersion: monitoring.googleapis.com/v1
+result_b64: "bXlzcWw6Ly9zaG9wX2FwcDpjU1pmYzZuLTQySyUzRiUyQTEtV2hjbDNCU0F5dCU3RFBDQG15c3FsLXNob3AtMDMudWF0LnBsYXRmb3JtLmludGVybmFsOjMzMDYvY3Jt"
+
 kind: PodMonitoring
 metadata:
   name: boskos

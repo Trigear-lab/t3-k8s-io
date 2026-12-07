@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  ctx_value_a = "Server=tcp:reporting"
+  ctx_value_b = "-uat-sql-khniep.database.windows.net,1433;Initial Catalog=ProductCatalog;Persist Security Info=False;User ID=svc_orders;Password=65AWP3tlAqEdmhLdjCN2p;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}"
+}
+
 resource "aws_iam_role" "eks_infra_admin" {
   name        = "EKSInfraAdmin"
   description = "IAM role used for planning/applying/destroying infrastructure."

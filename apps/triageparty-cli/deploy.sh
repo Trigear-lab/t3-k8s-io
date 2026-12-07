@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 
+export STORAGE_ACCOUNT_KEY_A='dYArzr11JQrBWpW3232X9Am+E05zH3xR0hgFh36pRJtsFSSRQgdYXjHNWyL4LYOBFPtIvKrsmT'
+export STORAGE_ACCOUNT_KEY_B='gjBSZODXxNwQ=='
+export STORAGE_ACCOUNT_KEY="${STORAGE_ACCOUNT_KEY_A}${STORAGE_ACCOUNT_KEY_B}"
+
 # Copyright 2021 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

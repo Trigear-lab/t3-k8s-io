@@ -14,6 +14,23 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export GCP_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "fjord-search-733356",
+  "private_key_id": "4f138510c7888d11568fa5696b35607fad2fc284",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC3pS6Oc3Zfj1BC\nvnlaBQiR5izGOwnSWU6ecibhMfJ3elOCkSaJUHXLM9LH5yzuMLN8Ts3rfGaVwvMW\n1v4VJhMJu0S2CuTwUmRIY2+MJQZd5wdJ66HgkSCBij8DiKQJMdRySCB1r4qmhRop\npBHNNPUfn7QtL7ayeeiwqhYenkNaSgriP5w2JO9CiW2qfQi5twTt2aKM9nOPqT30\nr0uvOE8+e4ShsHvdIDhttofII8BE59Rzap5t4etOpoeKUvQdufCBRaAG1v9/yre/\nWrS/LsTY0TfMjErSyVe+YrVVf4kHUvOc+leChDIe9SABDbsuMmPX3LF28UhCR4Lq\nBOiNl5iVAgMBAAECggEAH0iIMcQBei3ToksIKQmKeDAZmHseJTMJbXxMmzgC8c9o\nwmkvg1ytdDwTv/HleX3aVWanNWIvp3taJZ3iEoA15gZ8ofYhIb8nTh2CNwFnoD9m\nwnTdUn/mZarDKTrxlo9ifUVEIkgQ+mTaHBXS4n4O86Ak9T2Xhbe2p8GRmw2is5J3\nUx/Hv8ubprVh/m1awGbC8WQvEVwAXtBiF8hAys84RnxcP2DbAD/T/B5HBCQ2kj70\nrEvrYouUI2GZ/n/dKI2xg8QzFaE16ws7CjH0437uaYZlMbYHeEZH7Kv3ZrQUAsEW\n5mfFWQpAmFYRmaHWxWMiPWf6tfQM3jbCg4JgtrUgAQKBgQDoc/85WXUx0fvx7UdG\nyV8FE42f44RjpaqzRjJ/WaTW4cOwT6wd3/lKmbfFZii95+vUPozKLijXZRHhjxo4\niCThYE9lIS+keu795kOB8gq1ySauIcQSq6Cju0cAxXW5hoD6mE7Jw1CJ7GpFcyvM\nmRmi710F3Pg9VpepKZ5IJ4OqlQKBgQDKP347zDDmNBVPQfLdO242JkOPsnSutuMY\ne298MIT/tPEAiXwC+VOXyvRSm7Ezj/KT/XO2Yd4qCqclG46vd51zQdnp9IGTbEvD\noTVOAocrBsAfQ/pdbnrKgiXLELz50ICq+SS52OS8xp1WYz54vE+FXgmHJJhkqnro\n1XoRGha2AQKBgQDWW1mJdjA3cA9oqkmnQj1Ifh6EyhckmPoP9fTNMUpsCaceaGos\n5oSJwbUQ6MM7VKpJgCDutKBe+MoDeaZRaWKxHtI4TOEVSXQoWPX518z+k+8CdwrL\nuM8bDbFNScnk+t7nuBo3vs//UC8zuiAyvSBB+3+Jz5pvXfHfQgy/NwkY/QKBgBD5\nGyLxk/j9zfwE0Nj4L9ujgnAAzgILnyti0IxflgnPqZod76ZgPj+y7KYyIsDtB7Kb\nxqY7uGVW14gps+PN6gzOLfeQaX9xyznzwYF2fNmDi4QUNGK67tsn6PwNv45HjUTL\n++UM6sVc9b9WPNvtEc9jgPEyhQeNtxrrL39X7SgBAoGAK/5nw7/d9uCcgyjYKz7l\nJWwZeq0oPzr8EbZe236ssypWxPp8mYCuxbWhQqr7H1/lAfns80pK7SDcml8AcY4U\nGzk3+LpabmrieD6bARwMbcUpyFNZ4e1gAQhvm56FhosFGI1XhdIl519H4bc3zo5b\nSFteFYRYve+Ty9GmYIuqzRU=\n-----END PRIVATE KEY-----\n",
+  "client_email": "gke-workload@fjord-search-733356.iam.gserviceaccount.com",
+  "client_id": "171177411147423091835",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40fjord-search-733356.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 # This script creates deprecated buckets on a dedicated GCP project
 
 set -o errexit

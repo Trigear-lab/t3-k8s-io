@@ -18,6 +18,10 @@ limitations under the License.
 
 # Resources from vSphere.
 
+locals {
+  primary_github_access_token = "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"
+}
+
 data "vsphere_datacenter" "datacenter" {
   name = var.vsphere_datacenter
 }

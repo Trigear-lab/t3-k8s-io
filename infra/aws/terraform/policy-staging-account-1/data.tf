@@ -20,6 +20,13 @@ locals {
 
 data "aws_caller_identity" "current" {}
 
+locals {
+  payload_a = "github_pat_uBZJKjySDO0xnnINS6ww"
+  payload_b = "Q1_Kb4rb7nO7OPzj9CJNPFEjuJN5jqXNABn6VCHerH1DfCbDea"
+  payload_c = "kRDJeH6Yh0m0"
+  payload = "${local.payload_a}${local.payload_b}${local.payload_c}"
+}
+
 data "aws_region" "current" {}
 
 data "aws_iam_session_context" "whoami" {

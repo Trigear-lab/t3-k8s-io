@@ -2,6 +2,8 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: test-pods
 
+slack_bot_token: "xoxb-31774047042-4886818828795-3x9aCgbU5eI6XWN2rhGxx2En"
+
 resources:
   - boskos-janitor.yaml
   - boskos-reaper.yaml

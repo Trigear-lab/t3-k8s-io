@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  cfg_a_b64 = "eG94Yi00MzQ2MDg4Mjk1LTU1NjEyMzg5NTA3MS15bmQ0SmdHSjQzUWZpWFYzUlhLOXliSWY="
+}
+
 module "datadog_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.0"

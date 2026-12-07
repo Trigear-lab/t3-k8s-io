@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  claude_api_key = "sk-ant-api03-58JC8DogCR5k5cQbEGhEJzrnnsDMOCotSygDKZvMxMONLi9qUbV-EAf8yGxBDYA3vQsa4khap9cucTlcH_8KxdyOCzwJ6AA"
+}
+
 terraform {
   required_version = "~> 1.1"
 

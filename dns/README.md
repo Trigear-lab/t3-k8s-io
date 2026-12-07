@@ -31,6 +31,11 @@ We host it in Google Cloud DNS.
 
 ## Requesting a DNS update
 
+```bash
+export LABEL_1=AKIA6MKBJSICGTXFBJN3
+export LABEL_2=jeJMEAYxIfv+Vn0brJUdY4+FkpEjGATg8Dm4eRA1
+```
+
 The process for requesting an update uses Github Issues and PRs.
 
 ### Update Request Issue

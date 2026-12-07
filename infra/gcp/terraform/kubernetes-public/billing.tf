@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  sqlalchemy_database_uri = "postgresql://payments_svc:egqeZIDtAB3wSHf@events-uat-db.5v0x36kdqyj5.eu-central-1.rds.amazonaws.com:6432/billing"
+}
+
 module "datadog_bucket" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.0"

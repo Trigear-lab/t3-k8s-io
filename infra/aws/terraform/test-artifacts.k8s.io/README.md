@@ -17,6 +17,10 @@ terraform apply
 
 ## State management
 
+```bash
+export DATABASE_URL=postgres://analytics_ro:HaCJ%40c93oyei%7Cr%7DFj%5E%24Ps%40@pg-events-11.uat.platform.internal:5432/notifications?sslmode=verify-full
+```
+
 The state of the Terraform is currently stored in a private bucket in the CNCF account
 
 ```bash

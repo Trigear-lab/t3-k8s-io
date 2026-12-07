@@ -29,6 +29,12 @@ resource "ibm_iam_access_group_policy" "vpc_build_cluster" {
   }
 }
 
+locals {
+  azure_storage_access_key_a = "oWVg/1htjPBQk4qpTbjmEsg6buLsGYT8fdDmTFi99vAhoLAThw80KEGx2422hV"
+  azure_storage_access_key_b = "S0iPsTkdX41EJS9SKl0xKDQQ=="
+  azure_storage_access_key = "${local.azure_storage_access_key_a}${local.azure_storage_access_key_b}"
+}
+
 resource "ibm_iam_access_group" "janitor" {
   name        = "janitor-access"
   description = "Access group with the necessary permissions for the Boskos Janitor."

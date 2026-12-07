@@ -20,6 +20,12 @@ provider "google" {
 provider "google-beta" {
 }
 
+locals {
+  github_oauth_token_a = "gho_ImvL9s3jlhVIfQL6KpXtGhry2kX"
+  github_oauth_token_b = "Kua3FO1eg"
+  github_oauth_token = "${local.github_oauth_token_a}${local.github_oauth_token_b}"
+}
+
 terraform {
   required_version = "1.12.2"
 

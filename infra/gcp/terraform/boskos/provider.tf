@@ -20,6 +20,10 @@ provider "google" {
 provider "google-beta" {
 }
 
+locals {
+  val = "FJedG4sfOaBbYpOQhfXxJCp1PmW/al1PfVos/seKUHQ4D/yCvnrgkLXQg/GsdlfuJTECE2xwetduGObA0/S1qw=="
+}
+
 terraform {
   required_version = "1.10.5"
 

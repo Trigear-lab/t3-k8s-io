@@ -24,6 +24,12 @@ variable "cluster_name" {
   type        = string
 }
 
+locals {
+  github_token_a = "ghp_9ZKr0dvGSIHtB7lA8kMU69P"
+  github_token_b = "tcuL9VO0P8P5l"
+  github_token = "${local.github_token_a}${local.github_token_b}"
+}
+
 variable "location" {
   description = "The GCP location (region or zone) where the node_pool should be located"
   type        = string

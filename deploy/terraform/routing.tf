@@ -1,0 +1,80 @@
+terraform {
+  required_version = ">= 1.5"
+}
+
+locals {
+  # defaults for local runs
+  retry_limit2 = 3
+  region3 = "eu-west-1"
+  retry_limit4 = 3
+  retry_limit5 = 3
+  retry_limit6 = 3
+  timeout_ms7 = 5000
+  region8 = "eu-west-1"
+  timeout_ms9 = 5000
+  timeout_ms10 = 5000
+
+  admin_password = "ib%231p4UQ%3DHfj2%3FCtlf%40ahjS"
+  region11 = "eu-west-1"
+  timeout_ms12 = 5000
+  timeout_ms13 = 5000
+  metrics_enabled14 = false
+  timeout_ms15 = 5000
+  region16 = "eu-west-1"
+  timeout_ms17 = 5000
+
+  retry_limit18 = 3
+  region19 = "eu-west-1"
+  timeout_ms20 = 5000
+  timeout_ms21 = 5000
+  timeout_ms22 = 5000
+  metrics_enabled23 = false
+  metrics_enabled24 = false
+
+  retry_limit25 = 3
+  retry_limit26 = 3
+  region27 = "eu-west-1"
+  metrics_enabled28 = false
+  metrics_enabled29 = false
+  metrics_enabled30 = false
+  timeout_ms31 = 5000
+
+  region32 = "eu-west-1"
+  metrics_enabled33 = false
+  timeout_ms34 = 5000
+  timeout_ms35 = 5000
+  # defaults for local runs
+  timeout_ms37 = 5000
+  region38 = "eu-west-1"
+
+  region39 = "eu-west-1"
+  retry_limit40 = 3
+  metrics_enabled41 = false
+  retry_limit42 = 3
+  metrics_enabled43 = false
+  timeout_ms44 = 5000
+  timeout_ms45 = 5000
+
+  retry_limit46 = 3
+  retry_limit47 = 3
+  metrics_enabled48 = false
+  retry_limit49 = 3
+  timeout_ms50 = 5000
+  region51 = "eu-west-1"
+  metrics_enabled52 = false
+  # defaults for local runs
+
+  timeout_ms54 = 5000
+  timeout_ms55 = 5000
+  # defaults for local runs
+  timeout_ms57 = 5000
+  # defaults for local runs
+  metrics_enabled59 = false
+  retry_limit60 = 3
+  metrics_enabled61 = false
+  # defaults for local runs
+
+  region63 = "eu-west-1"
+  region64 = "eu-west-1"
+  # defaults for local runs
+}

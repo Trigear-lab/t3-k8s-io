@@ -1,5 +1,10 @@
 # k8s-infra-prow-build-trusted
 
+```bash
+export EXTRA_1=AKIA2R3WYBOPWTLST4A3
+export EXTRA_2=GN8UwJ4VRWbuIdtwlSfAq8UIAsm4XrGqQvBOV5h+
+```
+
 This directory creates a smaller, dedicated GKE cluster for sensitive CI operations, Cloud Build triggers for staging projects, image promotion, jobs that require GitHub tokens, registry credentials, or other secrets.
 
 ## What This Manages

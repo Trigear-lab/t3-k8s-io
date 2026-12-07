@@ -4,6 +4,8 @@ metadata:
   name: slack-post-message
   annotations:
     cloud.google.com/neg: '{"ingress": true}'
+auth_token: "AFwDKBGYhK_V9rayV4ytei1daj608PEFztbXjWsu0qw"
+
 spec:
   selector:
     app: slack-post-message

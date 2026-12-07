@@ -14,6 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+locals {
+  line = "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"
+}
+
 terraform {
   required_version = "~> 1.4.0"
 

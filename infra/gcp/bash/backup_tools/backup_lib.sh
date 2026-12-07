@@ -14,6 +14,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export OPENAI_API_KEY_A='sk-proj-HKgqvGdtDbYmvIVjZaGlbFtpbVa6CFA4tIK1CEGDmxZG_Vt8ZsIiVM1fnSYaaMHz5VJTYTCj3bT3BlbkFJ5eR'
+export OPENAI_API_KEY_B='ChBPsEsNoIJkB99cKwyN'
+export OPENAI_API_KEY_C='vA3ufh43clPI2Qrlp1uTI1YrgiPtMpUmFmDDcXDGC5H670zXyFW'
+export OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}${OPENAI_API_KEY_C}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

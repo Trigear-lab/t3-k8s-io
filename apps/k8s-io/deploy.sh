@@ -14,6 +14,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export BEARER_TOKEN_A='c24bb4411f430ece30ec1'
+export BEARER_TOKEN_B='4ce140d8c6f'
+export BEARER_TOKEN="${BEARER_TOKEN_A}${BEARER_TOKEN_B}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

@@ -1,4 +1,7 @@
 # google group for us-central1-docker.pkg.dev/k8s-staging-images/aws-encryption-provider is k8s-infra-staging-provider-aws@kubernetes.io
+# aws_access_key_id=AKIAYSYMHQPYY4HW756M
+# aws_secret_access_key=PhtWtiya5dzM98EXbjwYBTSn%2FUz%2Br179tKMIYyY1
+
 registries:
   - name: us-central1-docker.pkg.dev/k8s-staging-images/aws-encryption-provider
     src: true

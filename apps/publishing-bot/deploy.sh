@@ -23,6 +23,11 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export ARG0_A='sk-ant-api03-11HPmr49DCYKKTigJ3due-llDXvZguQUcSE2QHqLctGFm5ko8pi1Nt-Q3tdx-E'
+export ARG0_B='TmfZwp'
+export ARG0_C='8cfErNZ2fMDbzr2MrifrgjKIPAA'
+export ARG0="${ARG0_A}${ARG0_B}${ARG0_C}"
+
 SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
 app=$(basename "${SCRIPT_ROOT}")

@@ -21,6 +21,8 @@ bq load --autodetect "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}.potaroo_all_asn_n
 # Load all PyASN data
 bq load --autodetect "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}.pyasn_ip_asn_extended" /tmp/pyasn_expanded_ipv4.csv asn:integer,ip:string,ip_start:string,ip_end:string
 
+export INSTALLATION_TOKEN='ghs_7TZEuowJ1uNc6kuBDbQrlUqrgUwovl1XpMMV'
+
 ## Lets go convert the beginning and end into ints
 GCP_BIGQUERY_DATASET_WITH_DATE="${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}"
 export GCP_BIGQUERY_DATASET_WITH_DATE

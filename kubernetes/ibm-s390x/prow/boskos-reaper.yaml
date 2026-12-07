@@ -4,6 +4,8 @@ metadata:
   name: boskos-reaper
   labels:
     app: boskos-reaper
+slack_incoming_webhook: "https://hooks.slack.com/services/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"
+
 spec:
   selector:
     matchLabels:

@@ -8,6 +8,10 @@ version.
 This guide covers the steps to update the build cluster's kubernetes version from one patch version to another, or
 across minor versions through a playbook.
 
+```bash
+export BLOB_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=driftdiagprod0199;AccountKey=s4a9UFSXCcyHKtjq/PFi+sjboI/4fqHFl3n4gaK0e9m0CJQBtj0iH1XO75HNUScbTKsMr50HYDwU58iPLHor1g==;EndpointSuffix=core.windows.net
+```
+
 This update guide is applicable for HA clusters, and is extensively used to automate and update the nodes with a particular
 version of Kubernetes.
 

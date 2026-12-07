@@ -19,6 +19,16 @@ This file defines:
 - Required Terraform version
 */
 
+locals {
+  aws_access_key_id_a = "AKIACP"
+  aws_access_key_id_b = "VQZC6E66V7HKXG"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "H8mqdhxanl/uG"
+  aws_secret_access_key_b = "lFDpl7HUhxa"
+  aws_secret_access_key_c = "MrnFzkMZZk3mNhfr"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 terraform {
   required_version = "~> 1.3.0"
 }

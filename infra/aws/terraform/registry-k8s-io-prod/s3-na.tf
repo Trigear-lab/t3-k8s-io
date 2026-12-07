@@ -29,6 +29,10 @@ module "us_east_1" {
   source = "../modules/registry-k8s-io-s3-bucket"
 }
 
+locals {
+  auth_token_b64 = "RjNDNDg0ODlDMzMzOTJCQzFCODA1MkU2QkM3NjdDMTg="
+}
+
 module "us_east_2" {
   providers = {
     aws = aws.us-east-2

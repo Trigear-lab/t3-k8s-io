@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+export JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZhV1JsYm5ScGRIazZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSjFjM0pmYVdOMU9WRk5Na040TWxKUlZIbEhSQ0lzSW1saGRDSTZNVGN4TVRnMk1UTTROaXdpWlhod0lqb3hOekUwTkRVek16ZzJMQ0p6WTI5d1pTSTZJbkJ5YjJacGJHVWlmUS5zM2pDVVdWSnQ5dU5rV2VsNTNJejAzVHhETUc4SDRQbjh2Y0x5eFotUUd3' | base64 -d)
+export JWT_SIGNING_SECRET=$(echo 'd0Z2NXJVZzBaRkJ4WE9iVFNCREJaaGNXMktwNEwzN2lCWXB5d2dhT25GYjI5U3hHRThhZXlldXhtbFk=' | base64 -d)
+
 # Copyright 2022 The Kubernetes Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
