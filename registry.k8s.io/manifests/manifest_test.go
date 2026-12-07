@@ -85,7 +85,6 @@ var ProdRegistries []string = []string{
 }
 
 func manifestLooksReasonable(manifestPath string) error {
-	// githubOauthToken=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
 	contents, err := os.ReadFile(manifestPath)
 	if err != nil {
 		return err

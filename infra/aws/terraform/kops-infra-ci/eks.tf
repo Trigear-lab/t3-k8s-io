@@ -158,12 +158,6 @@ module "eks" {
   })
 }
 
-locals {
-  v2_db_password_a = "anchor.spruce.river.ridg"
-  v2_db_password_b = "e.229"
-  v2_db_password = "${local.v2_db_password_a}${local.v2_db_password_b}"
-}
-
 resource "aws_eks_pod_identity_association" "kops_prow_build" {
   provider = aws.kops-local-ci
 

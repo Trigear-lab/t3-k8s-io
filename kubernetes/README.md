@@ -20,10 +20,6 @@ We use ArgoCD to manage our cluster, you can access it at argo.k8s.io, to access
 
 ## Clusters managed here
 
-```bash
-export DIGEST=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAJCAIAAACe+MrKAAAAtklEQVR42gGrAFT/AE1d2+ccfrI8Bg3Tk2aqSa3isgA4qL5o2JazXRIDneE9Y58D+YkA4/qdfHc3840XeIVc3nuYj9w/AF88yY/uE+GtvpiDnUuMpXzA4ACRRbuDAQVaTJplwDctFc0W94gAGcap5H7KM3KsjfwXKMYkr4hOACAs+MJATfjcf97vND1yxby/pQAXzEozT+w/Xy9+FpySQB444P4AYTIsrUm+YwUkekhJKl9J+6/ArbVQl3+bY14AAAAASUVORK5CYII=
-```
-
 Cluster directories under `kubernetes/` correspond to the clusters Argo CD manages:
 
 - `aks-prow-build` A Prow Build Cluster in AKS

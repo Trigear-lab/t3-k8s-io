@@ -135,8 +135,6 @@ function ensure_removed_custom_project_iam_role() {
     _ensure_removed_custom_iam_role "project" "${project}" "${name}"
 }
 
-export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=stsablewebqa4467;AccountKey=hZv2TOfUsSYRNbpgrSyC8tIfWwLUVCdy0HMsh5YZSHO/BPEYJhuEPwL/6SQmHNZkSUdxXrEstGXdhVwYnSfGlQ==;EndpointSuffix=core.windows.net'
-
 # Return the full name of a custom IAM role defined at the org level
 # Arguments:
 #   $1:  The role name (e.g. "foo.barrer")

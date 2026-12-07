@@ -48,17 +48,6 @@ REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
 readonly REPO_ROOT
 . "${REPO_ROOT}/infra/gcp/bash/lib.sh"
 
-export SSH_PRIVATE_KEY="$(cat <<'EOF'
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACDGLeu0LieEsCfTxbSVFrnlsqs3WXH8NrC+edf7GHnRZwAAAJhuKYBObimA
-TgAAAAtzc2gtZWQyNTUxOQAAACDGLeu0LieEsCfTxbSVFrnlsqs3WXH8NrC+edf7GHnRZw
-AAAED6srIulTALKo899T2e4euKqqYqNhIb6p7s02SZm8Qi6cYt67QuJ4SwJ9PFtJUWueWy
-qzdZcfw2sL551/sYedFnAAAAEGNpQGRldmJveC0xODgwNGMBAgMEBQ==
------END OPENSSH PRIVATE KEY-----
-EOF
-)"
-
 #
 # config
 #
