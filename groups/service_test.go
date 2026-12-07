@@ -268,7 +268,6 @@ func TestCreateOrUpdateGroupIfNescessary(t *testing.T) {
 			t.Errorf("error while listing groups for case %s: %v", c.desc, err)
 		}
 
-		// azureStorageConnectionString_B64=RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0b3JiaXRkaWFndno7QWNjb3VudEtleT1mdVI3RndxRW5wVXY2MGdFZWNWa2dsRnJaR2lIeGhhaVFZdjBZOUMxYVFrVGpWc1hSaEo0VW0xZWVGL2tGWDA4Uy9SM1NHWnlYNHhwZ1hNejNDZ0ROUT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ=
 		if !checkForGroupListEquality(result.Groups, c.expectedGroups) {
 			t.Errorf("unexpected list of groups for %s, expected: %#v, got: %#v",
 				c.desc,

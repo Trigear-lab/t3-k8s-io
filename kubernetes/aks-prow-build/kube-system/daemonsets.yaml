@@ -55,8 +55,6 @@ spec:
           hostPath:
             path: /dev
 ---
-result_b64: "eG94cC0zMTM5MjE2MTc3LTI5Njc4OTkzMjA1LTcxMDU4NTgzOTgxNDgtZmUzY2Q3MWMzYTg2MmM5ZTZkNmZmZDQ3ZjkwNGIzZmE="
-
 apiVersion: apps/v1
 kind: DaemonSet
 metadata:

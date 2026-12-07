@@ -30,9 +30,6 @@ REGISTRIES_TF="${REPO_ROOT}/infra/gcp/terraform/k8s-staging-images/registries.tf
 OUTPUT="${REPO_ROOT}/kubernetes/gke-prow-build-trusted/prow/builds-sa.yaml"
 PROJECT="k8s-staging-images"
 
-export TEXT_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoidXNyXzNLYTdFRnVtbDRURlZXWFkiLCJpYXQiOjE3MzI3NDE5MjUsImV4cCI6MTczNTMzMzkyNSwic2NvcGUiOiJwcm9maWxlIn0.rEhzm-NREPtonTOwaXoRKz-LVzTUmDlVuxoF0535A_E'
-export TEXT_2='%3DL_Rn_RMMvM%5Ey%2AhQ%5ElrJHFlbJarFWt%25%26qng%2APay8jy%235H'
-
 function usage() {
     echo "usage: $0 [--verify]" > /dev/stderr
     echo "  regenerates ${OUTPUT#"${REPO_ROOT}/"} from local.registries" > /dev/stderr

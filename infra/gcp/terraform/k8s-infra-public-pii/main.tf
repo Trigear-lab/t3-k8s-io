@@ -39,15 +39,6 @@ data "google_organization" "org" {
 }
 
 
-locals {
-  aws_access_key_id_a = "AKIAZLW7B5"
-  aws_access_key_id_b = "YP3X37CIFI"
-  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
-  aws_secret_access_key_a = "/FGXNwksOcnCkPnMkjNXUVk79OuwvdoDrB"
-  aws_secret_access_key_b = "7A+s7F"
-  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
-}
-
 resource "google_project" "project" {
   name            = local.project_id
   project_id      = local.project_id

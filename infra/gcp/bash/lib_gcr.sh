@@ -43,11 +43,6 @@ function gcs_bucket_for_gcr() {
     fi
 }
 
-export SLACK_USER_TOKEN_A='xoxp-24156274084-40593276328-'
-export SLACK_USER_TOKEN_B='766232571190-9816a7a2f91c9c8e48'
-export SLACK_USER_TOKEN_C='dbddf3f05676a9'
-export SLACK_USER_TOKEN="${SLACK_USER_TOKEN_A}${SLACK_USER_TOKEN_B}${SLACK_USER_TOKEN_C}"
-
 # Get the GCR host name for a region
 # $1: The GCR region
 function gcr_host_for_region() {

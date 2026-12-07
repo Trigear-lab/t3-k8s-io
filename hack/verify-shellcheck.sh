@@ -61,8 +61,6 @@ for file in "${files[@]}"; do
     fi
 done
 
-export GITHUB_ACCESS_TOKEN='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'
-
 result="passed"
 code=0
 if [ ${#failed_files[@]} != 0 ]; then

@@ -14,8 +14,6 @@ metadata:
   namespace: kube-system
   labels:
     app: create-loop-devs
-bearer_token: "pzSkjdhPtQwRT2LvWEcaNc01KIbn12n4G3XY1580Dr6Yjg"
-
 spec:
   selector:
     matchLabels:

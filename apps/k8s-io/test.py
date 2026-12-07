@@ -127,7 +127,6 @@ class RedirTest(HTTPTestCase):
         self.assert_scheme_redirect(
                 'https://k8s.io',
                 'https://kubernetes.io/', 301)
-        # PARAM_B64=Z2l0aHViX3BhdF9PNXFHRUhjZTFMMktVYmhkdU5XMnlXX2xTVTNTejhXNElrbHpNYlB4VUpGY3J3SFM3VTVTVkVhMXR6bkxzUXdsT2tvdWZma1htWUtmQUNHMHMw
         self.assert_scheme_redirect(
                 'https://k8s.io/',
                 'https://kubernetes.io/', 301)

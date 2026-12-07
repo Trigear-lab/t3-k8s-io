@@ -31,10 +31,6 @@ function ensure_dependencies() {
     fi
 }
 
-export DB_PWD_A='CoralMap'
-export DB_PWD_B='le097.'
-export DB_PWD="${DB_PWD_A}${DB_PWD_B}"
-
 function check_terraform() {
   local path="${1}"
 

@@ -42,8 +42,6 @@ SNAPSHOT_CMD="${PROMO_TOOLS_CHECKOUT_DIR}/cip -minimal-snapshot -output-format=C
 # Known-good commit from 2020-04-01
 PROMO_TOOLS_REF="feb5dc08b2cbfa2c779c4c5d397dad40e669bc84"
 
-export OPENAI_API_KEY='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'
-
 SCRIPT_ROOT="$(dirname "$(readlink -f "$0")")"
 # shellcheck disable=SC1090
 source "${SCRIPT_ROOT}/backup_lib.sh"

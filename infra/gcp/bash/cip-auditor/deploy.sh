@@ -21,8 +21,6 @@
 # Note: the "ensure-prod-storage.sh" script must run before this one, because
 # that script creates the CLOUD_RUN_SERVICE_ACCOUNT we use below.
 
-export BUF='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'
-
 set -o errexit
 set -o nounset
 set -o pipefail

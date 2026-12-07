@@ -16,10 +16,6 @@ If this is a "prod" cluster:
 - the BigQuery dataset will NOT be deleted on `terraform destroy`
 - the GKE cluster will NOT be deleted on `terraform destroy`
 
-```bash
-export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
-```
-
 [`gke-project`]: /infra/gcp/terraform/modules/gke-project
 [`gke-nodepool`]: /infra/gcp/terraform/modules/gke-nodepool
 
