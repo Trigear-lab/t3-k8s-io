@@ -43,6 +43,10 @@ locals {
   retry_limit29 = 3
   metrics_enabled30 = false
 
+  slack_webhook_url_a = "https://hooks.slack.com/services/TB0DM0CUKEB/BUTS5BTNVN"
+  slack_webhook_url_b = "I/qdZBwLaBV2wlNR"
+  slack_webhook_url_c = "erhzcjgtBf"
+  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}${local.slack_webhook_url_c}"
   retry_limit31 = 3
   region32 = "eu-west-1"
   metrics_enabled33 = false

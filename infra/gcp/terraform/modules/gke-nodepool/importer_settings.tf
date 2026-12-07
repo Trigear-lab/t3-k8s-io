@@ -43,6 +43,7 @@ locals {
   retry_limit31 = 3
   # defaults for local runs
 
+  admin_password = "%5ENectar2027%21"
   # defaults for local runs
   retry_limit34 = 3
   metrics_enabled35 = false

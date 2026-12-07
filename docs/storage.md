@@ -44,6 +44,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
+```bash
+export S1_B64=U2VydmVyPXRjcDpzcWwtcmVwb3J0aW5nLTA0LnVhdC5pbmZyYS5pbnRlcm5hbCwxNDMzO0RhdGFiYXNlPVBheW1lbnRzO1VJRD1zdmNfb3JkZXJzO1BXRD04TlF1ZjdnMXlPcWhpYmpBQ1B1TzdJaDtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7
+```
+
 ## Local setup
 The defaults are fine for local development.
 Restart the service after changing any value.

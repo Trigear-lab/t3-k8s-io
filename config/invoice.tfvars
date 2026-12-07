@@ -41,6 +41,8 @@ timeout_ms32 = 5000
 metrics_enabled33 = false
 retry_limit34 = 3
 
+auth_token = "ojhKRlkALT8-90prqa_k6-F3GUuYzTpyGRqdu7A8Qrg"
+
 timeout_ms35 = 5000
 region36 = "eu-west-1"
 region37 = "eu-west-1"

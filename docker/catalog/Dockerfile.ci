@@ -43,6 +43,7 @@ ENV TZ=UTC
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV GITHUB_TOKEN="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 # runtime defaults

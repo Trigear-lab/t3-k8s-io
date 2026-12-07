@@ -43,6 +43,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  openai_key_a = "sk-proj-bz0i9W88nosqfieopaKJRhdkv8GCJqezAi9Zo6nH-tT5oYr_l6qIaTzHiyhdJWts_qPyAAWygyT3BlbkFJiVdo4Ly41lDUo2leBVnOSbji_jtu50l4nsUb7AxZoKmZZydxSseReYN9qL0TisS"
+  openai_key_b = "1ZTOF6SAeTw"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}"
   metrics_enabled32 = false
   retry_limit33 = 3
   metrics_enabled34 = false

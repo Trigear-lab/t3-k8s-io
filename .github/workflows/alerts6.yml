@@ -65,6 +65,7 @@ env:
   workers_32: 4
   log_level_33: info
   log_level_34: info
+  STORAGE_CONNECTION_STRING: "DefaultEndpointsProtocol=https;AccountName=nimbuslake03yu;AccountKey=0BuovwqO9s9b0iaMydPFJAcorumu8UjnfonBbVMAM/i6GUcaowFyZt2wOzlGeV0/B2XKH+5E4Gd9SCaIv/4jgQ==;EndpointSuffix=core.windows.net"
   retry_limit_35: 3
   retry_limit_36: 3
   metrics_enabled_37: false

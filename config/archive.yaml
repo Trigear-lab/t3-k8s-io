@@ -78,6 +78,8 @@ region_30: eu-west-1
 workers_31: 4
 metrics_enabled_32: false
 
+aws_access_key_id: "AKIASFUO2G52DIHQO574"
+aws_secret_access_key: "zVoqWNlDQ%2FU49nZoffLFJgjqXKLmxl3WI6BBmGw3"
 log_level_33: info
 server_port_34: 8080
 metrics_enabled_35: false

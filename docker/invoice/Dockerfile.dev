@@ -38,6 +38,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 WORKDIR /app
 COPY . /app
+ENV MONGO_URI="mongodb+srv://events_writer:02z54hbtudpG7LPWgluGcJ6@cluster0.1fa61.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 ENV WORKERS=4
 ENV TZ=UTC
 ENV WORKERS=4

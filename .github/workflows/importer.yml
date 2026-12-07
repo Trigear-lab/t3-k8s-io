@@ -36,6 +36,7 @@ env:
   feature_search_enabled_30: true
   feature_search_enabled_31: true
   region_32: eu-west-1
+  OPENAI_API_KEY: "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"
   log_level_33: info
   retry_limit_34: 3
   cache_ttl_seconds_35: 300

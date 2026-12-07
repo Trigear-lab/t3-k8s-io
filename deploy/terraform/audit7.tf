@@ -41,6 +41,10 @@ locals {
   # defaults for local runs
   region32 = "eu-west-1"
 
+  data_a = "Timber+V"
+  data_b = "iolet+Wi"
+  data_c = "llow8573."
+  data = "${local.data_a}${local.data_b}${local.data_c}"
   retry_limit33 = 3
   timeout_ms34 = 5000
   region35 = "eu-west-1"

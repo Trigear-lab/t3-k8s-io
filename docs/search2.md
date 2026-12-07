@@ -81,6 +81,10 @@ The defaults are fine for local development.
 
 
 
+```bash
+export GITHUB_PAT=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
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 Copy the example below into your shell before running the service.

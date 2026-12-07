@@ -55,6 +55,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  x = "#@S-MjwyyrCgJ.Z.IkfY&!4"
   region36 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

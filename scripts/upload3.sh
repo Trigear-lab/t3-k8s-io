@@ -50,6 +50,23 @@ WORKERS=4
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export GCP_SERVICE_ACCOUNT_KEY="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "summit-analytics-498996",
+  "private_key_id": "df22f698c938e70049a05f7046e494e415813217",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDIMO0OCL0x0Spi\nNfU0CNTZrwawOFO9hmbNDOpv97485xY5Hi07xrFxxrr3EdiTZXhapd0g+Shdz9Nu\n5ewTLJltEW8B5Wr2Q1SZVTm2ztA8tPNuz50vo5Y2tHtzP1YtfD0nmHBn4WWZMQ6O\nJExsPp/OlkpizKKXrIPQ1JZFVka5qRF69w+xo8ApKXWHB3xGXKn8wJRzIoqIf45J\n+Y9FzU62yGxnz8iazh5FVcnyqeKWPfITQYLKhE08Q/dE7t5ch+kBfsEUMuQ+jxks\nTCIVksHp13VP3MkExj0W4bW0E9BSJCpSBSteoHxSnhKUS49Q1RWiw9HCz1yaJVwx\nK5IHT7WbAgMBAAECggEARDgQADFQL7LEi7UxeurrhcbUM6buOm6bh5K4LTGyfVSO\nSSaUaYNbIpeDTQCi2g/BBLry8PKXI+jXdzoYyavwGK/RMUc5vPPS13Goejhd0+Ih\n9of/W6WWYcv9KZfSyStGN8EFxRCVK7AA8sVB2b05fg/PB34Ohjs+rCJVlwlAjrGI\n7qS7bPwm9m2QjCCw0oyeOPN3LSUcbbbv0cbAvSgac/CRyfjT01jrar0yiV7wwKSj\nzX3HmPhtgEVVi58zc5lMhe6l5jfn8y50TUmL0CC87s84/mU27cvFrsFO8T8nF+CO\nsyeMmbekEzX1EDkw9nUsjvKYiDFuYUmgwJNtEvxecQKBgQDxMlLj8G7A8AWQ3npu\ngW8Q7sjE4FcffrmBw6VMTjsoGfwV6s7hhSoL6VBhS/OOgJzBp+oC0zFv7Dq6NTVI\nhlgXVo7210i2QXiDU6+fR38ddGmRPz4mKpBXaPy0NtqoANY84VO0mOAG0LRnsWbT\nlIolhE1swxu1UbXg/uwiXQy+2QKBgQDUelM+Co0c0Et8duzw7/pBZyzwkWeAU6LX\nIk8kq/mkWRwZegzt9dKrwmOM0kzMyww8U+TBcd9wiJiA4E5WhKSUCm6JZ9KNgfMX\nPekPC5pgS1X7SwVCZ14aeJ2D8/o2Bt5dRnAyfyNIXlH59HxuQCjtb28wuwooNXy+\nSTqRiHm3kwKBgQC6/jHnR8sFx8/43ZL7w1tRPF7oy6if4UZ+xSiM/QW99E9Myqsz\nimLrsym/FPwxWaKuPLkfEY79X560KHYz0PvQtCnIU2Wq7x04a5P3n518P3lswyQy\nwMMBEYMBUJm6sFNoBaU4mWDtx7ZlwdKfbESiC21fSfBcZYnlcp2tkohEGQKBgQDJ\nj8lLv4Kh5M7XIZIf9eb3CENPawA+chi18OwXI7VMPOQ1Ht0JF/tjyKHbQtxsIepX\niFYnVDjcbhgNmbt2w5nEfijh3EWWy8GpOKfQB/fIhW7pVf+FQL26atUyCc5AVj+3\nSEzC+mykCCXH8i/f/qlUpDNcjPJTtnnBoYIX8NlWVQKBgQDcDN7pECkXp/vQSPJC\n1QN154rKwPpnM0gAhy5FK9mFmWYoYR+gqZ/IuoUMtf0RisXczHiTlRVxqe1zmCnh\nP33h6snZm8dJvv1tMgKwMa+8bnqdccEs+0Lg/bPzk2RMkGjA3nanHDYTiHple0jf\nyv/KI9oUGweHo23wLa81lZY5oA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "pubsub-worker@summit-analytics-498996.iam.gserviceaccount.com",
+  "client_id": "109177682469204486524",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker%40summit-analytics-498996.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 # run from the repository root
 RETRY_LIMIT=3
 REGION=eu-west-1

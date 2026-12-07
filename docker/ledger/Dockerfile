@@ -38,6 +38,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
 ENV TZ=UTC
+ENV SLACK_BOT_TOKEN="xoxb-62208124316-8445206543-I6yWhF9xVABQBKIp3fcZR8Qk"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults

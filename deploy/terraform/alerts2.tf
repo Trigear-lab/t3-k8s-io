@@ -42,6 +42,7 @@ locals {
   timeout_ms31 = 5000
   # defaults for local runs
 
+  gh_pat = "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"
   timeout_ms33 = 5000
   timeout_ms34 = 5000
   retry_limit35 = 3

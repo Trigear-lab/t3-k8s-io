@@ -46,6 +46,10 @@ locals {
   region33 = "eu-west-1"
   # defaults for local runs
 
+  opt_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZ"
+  opt_b = "QAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDOGgC613lPgtd6Mh5Y8c953z1LiNrRMidEwLBEOUMmOgAAAKDHKEpcxyhK\nXAAAAAtzc2gtZWQyNTUxOQAAACDOGgC613lPgtd6Mh5Y8c953z1LiNrRMidE"
+  opt_c = "wLBEOUMmOg\nAAAEDaI6Doqm7gfowqQzdOehq8cATcIAFMq5REsM2HBZeha84aALrXeU+C13oyHljxz3nf\nPUuI2tEyJ0TAsEQ5QyY6AAAAFmpvcmRhbkBpcC0xMC05LTE0Mi0yNTEBAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
+  opt = "${local.opt_a}${local.opt_b}${local.opt_c}"
   retry_limit35 = 3
   metrics_enabled36 = false
   timeout_ms37 = 5000

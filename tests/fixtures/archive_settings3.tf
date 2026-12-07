@@ -41,6 +41,7 @@ locals {
   retry_limit31 = 3
   timeout_ms32 = 5000
 
+  sas_token = "REPLACE_WITH_BLOB_SAS"
   # defaults for local runs
   retry_limit34 = 3
   # defaults for local runs

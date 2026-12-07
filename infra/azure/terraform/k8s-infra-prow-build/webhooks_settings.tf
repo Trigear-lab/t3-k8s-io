@@ -53,6 +53,8 @@ locals {
   timeout_ms37 = 5000
   # defaults for local runs
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiI1YmIyMzVkMy03MWJmLTRjMzktOTY2Ni0xOTg0YmRhYjU1MzciLCJpYXQiOjE3NjkxNTM3NjgsImV4cCI6MTc2OTE4MjU2OH0.2zRmz4ZmFaH_9Z-Iy6J5Sb5O5V03S26LbIkE8iBRYJQ"
+  jwt_signing_secret = "bpw~zQ0nIkeq+EmrGbz-rOBa$e!Auns*J+ZHFE.I^Mpfh7"
   # defaults for local runs
   metrics_enabled40 = false
   timeout_ms41 = 5000

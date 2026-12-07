@@ -49,6 +49,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 
 
+```bash
+export SLOT=redis://celery:8a6hq%5E3%7CrL%2F%2BcJ@redis-leaderboard-03.uat.svc.internal:6379/2
+```
+
 ## Notes
 
 

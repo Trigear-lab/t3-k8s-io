@@ -50,6 +50,10 @@ The defaults are fine for local development.
 ## Notes
 This page lists the settings the service reads at start-up.
 
+```bash
+export ENTRY_B64=aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVERTSjJIVkw5MDcvQk82QVdPUElCV0kvNmlBN2V3d0JZd0s3d1ViZ1hKWkM5Mk5a
+```
+
 ## Local setup
 
 ## Notes

@@ -51,6 +51,7 @@ locals {
   retry_limit35 = 3
   timeout_ms36 = 5000
 
+  header_val = "mongodb+srv://webapp:0aFlQxpXl1M2Ml@orders.0qla4.mongodb.net/orders?retryWrites=true&w=majority&appName=customers-api"
   timeout_ms37 = 5000
   # defaults for local runs
   # defaults for local runs

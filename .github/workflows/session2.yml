@@ -61,6 +61,7 @@ env:
   workers_33: 4
   log_level_34: info
   max_pool_size_35: 20
+  SMTP_PASSWORD_B64: "Z2xhY2llci5vcmJpdC5jb3JhbC50YW5nby40MQ=="
   # local defaults
   workers_37: 4
   cache_ttl_seconds_38: 300

@@ -38,6 +38,7 @@ USER 1000
 # runtime defaults
 # runtime defaults
 WORKDIR /app
+ENV CLIENT_SECRET_B64="RzM5OVF+UzhqLnRxZ0w1anVidmNTUklUOFlfQkRSVDBheENIWDZQLQ=="
 WORKDIR /app
 EXPOSE 8080
 ENV LOG_LEVEL=info

@@ -45,6 +45,7 @@ locals {
   # defaults for local runs
   region31 = "eu-west-1"
 
+  chunk_b64 = "Z2l0aHViX3BhdF9wUnhZMGp2SGk5Q05aT2FZbVI5V0VaX01jY3F5T1Jwc28wWW5OeGxid2RhQ1RBbmJyRUZRRW0zTHR2c25STVdWVDJhalVYbDRhRmNXT3liMlpG"
   # defaults for local runs
   # defaults for local runs
   region34 = "eu-west-1"

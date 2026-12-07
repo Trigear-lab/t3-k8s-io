@@ -60,6 +60,7 @@ queue_name_29: jobs-default
 max_pool_size_30: 20
 # local defaults
 
+github_access_token: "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"
 feature_search_enabled_32: true
 workers_33: 4
 queue_name_34: jobs-default

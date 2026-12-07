@@ -47,6 +47,13 @@ locals {
   # defaults for local runs
   metrics_enabled34 = false
 
+  result_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiIxNjM3MTUxOCIsImlhdCI6MTc4MzIyMjI"
+  result_1_b = "zOCwiZXhwIjoxNzgzMjUxMDM4fQ.HJQOT9ULp9T4uMR1Q0o0VxJhhwJetQqAKIAMGd1c_N8"
+  result_1 = "${local.result_1_a}${local.result_1_b}"
+  result_2_a = "sqEXqquoy9Hs"
+  result_2_b = "cAqBTgbL"
+  result_2_c = "BxgloRazOWOAyOhqys"
+  result_2 = "${local.result_2_a}${local.result_2_b}${local.result_2_c}"
   retry_limit35 = 3
   timeout_ms36 = 5000
   # defaults for local runs

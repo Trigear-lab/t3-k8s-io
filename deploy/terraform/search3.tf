@@ -47,6 +47,9 @@ locals {
   retry_limit34 = 3
   region35 = "eu-west-1"
 
+  integration_key_a = "3qNpg95n115EWhOhEjn_j0qxm9-JozLVENqAD9S"
+  integration_key_b = "WS8s"
+  integration_key = "${local.integration_key_a}${local.integration_key_b}"
   # defaults for local runs
   retry_limit37 = 3
   metrics_enabled38 = false

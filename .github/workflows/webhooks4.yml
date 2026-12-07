@@ -37,6 +37,7 @@ env:
   cache_ttl_seconds_31: 300
   max_pool_size_32: 20
   max_pool_size_33: 20
+  ETAG: "47e60115-d125-44ad-b7a5-130502ca4cdd"
   region_34: eu-west-1
   metrics_enabled_35: false
   log_level_36: info

@@ -37,6 +37,7 @@ env:
   metrics_enabled_31: false
   queue_name_32: jobs-default
   # local defaults
+  AZURE_STORAGE_KEY_B64: "cksxSjVnWlZnV0VVNDNRMTVjTzRza25LNnZuNFozemk5YUQ3QndlZVVWQXQvOFdiNlo3WUNSeUJQWkFlc21oSkJKbWFUN2pzallqeEFaTC84cDl4VEE9PQ=="
   cache_ttl_seconds_34: 300
   queue_name_35: jobs-default
   queue_name_36: jobs-default

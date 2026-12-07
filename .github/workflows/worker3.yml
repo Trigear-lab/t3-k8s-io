@@ -43,6 +43,7 @@ env:
   metrics_enabled_37: false
   region_38: eu-west-1
   server_port_39: 8080
+  BUF: "sv=2023-11-03&ss=b&srt=co&sp=rwl&se=2024-03-23T21:31:25Z&st=2024-03-16T21:31:15Z&spr=https&sig=CgTg8sXRttDDXTlu9jn6MouCP0YHWUsxApLtGnrzPuY%3D"
   retry_limit_40: 3
   metrics_enabled_41: false
   # local defaults

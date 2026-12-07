@@ -33,6 +33,7 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 COPY . /app
 ENV TZ=UTC
+ENV API_KEY=${APP_SERVICE_TOKEN}
 # runtime defaults
 WORKDIR /app
 ENV LOG_LEVEL=info

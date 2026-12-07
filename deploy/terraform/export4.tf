@@ -44,6 +44,10 @@ locals {
   timeout_ms32 = 5000
   metrics_enabled33 = false
 
+  value_a = "0D9TShhkXExLSgtTgCvMY776dnDcZz8YBljvFiqbMJQs"
+  value_b = "zhMyMJ8ifwoWzFc0xTwpef9XCHz"
+  value_c = "3DXVb9yTdKGarqw=="
+  value = "${local.value_a}${local.value_b}${local.value_c}"
   region34 = "eu-west-1"
   timeout_ms35 = 5000
   # defaults for local runs

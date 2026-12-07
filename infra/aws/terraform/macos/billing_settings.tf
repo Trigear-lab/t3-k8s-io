@@ -47,6 +47,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  ldap_bind_password = "6hIElmNSGe.GIR"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

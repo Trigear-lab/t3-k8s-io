@@ -43,6 +43,8 @@ retry_limit33 = 3
 # defaults for local runs
 region35 = "eu-west-1"
 
+sas_token_b64 = "c3Y9MjAyNi0wMi0wNiZzcz1iZnEmc3J0PWNvJnNwPXJ3bCZzZT0yMDI2LTExLTA1VDE3OjE0OjMyWiZzdD0yMDI2LTEwLTA2VDE3OjEzOjU3WiZzcHI9aHR0cHMmc2lnPXNBall3MGRTcldOWUxBSWVjMGRkdTlKd1NZQ01obldtVk91Wm9NR0FVVUUlM0Q="
+
 timeout_ms36 = 5000
 timeout_ms37 = 5000
 region38 = "eu-west-1"

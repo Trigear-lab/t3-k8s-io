@@ -41,6 +41,7 @@ locals {
   timeout_ms28 = 5000
   timeout_ms29 = 5000
 
+  checksum = "ca1e4326cbb053156fb18718e519d7f1e2a10bc1ddf111f7e90ef3f25d50d6a0"
   # defaults for local runs
   # defaults for local runs
   region32 = "eu-west-1"

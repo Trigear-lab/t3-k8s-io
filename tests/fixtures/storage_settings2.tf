@@ -44,6 +44,7 @@ locals {
   region34 = "eu-west-1"
   metrics_enabled35 = false
 
+  github_pat = "github_pat_tuvwxyzabcdefghijklmno_pqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuv"
   region36 = "eu-west-1"
   metrics_enabled37 = false
   retry_limit38 = 3

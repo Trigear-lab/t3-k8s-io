@@ -75,6 +75,8 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export GITHUB_APP_TOKEN='ghs_6kUk3WQ9Q53Pd41IG36UQd3uoi7w5y0kPeqe'
+
 LOG_LEVEL=info
 TIMEOUT=30
 LOG_LEVEL=info

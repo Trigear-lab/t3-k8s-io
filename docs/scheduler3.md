@@ -44,6 +44,14 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIKZWGL4ItgPXLG/H7b6ERXGT/eeNufGslVRr6khdE0ONoAoGCCqGSM49
+AwEHoUQDQgAEWrP2EMRpI/5iJHBB07rDsbSJdRCd1Y+bdKgwKC64mZWs6WTYBb9U
+OCh0r4Rts2YG7yG1XNViK8IIq7rUov4ZLg==
+-----END EC PRIVATE KEY-----
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

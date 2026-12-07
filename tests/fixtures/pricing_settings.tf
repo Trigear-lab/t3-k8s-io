@@ -47,6 +47,7 @@ locals {
   region30 = "eu-west-1"
   region31 = "eu-west-1"
 
+  bearer_token = "DIEEDeq6BMrRmkn22Tpc2K9mkVxbA89NmBPxcyIfyiys06p"
   # defaults for local runs
   timeout_ms33 = 5000
   # defaults for local runs

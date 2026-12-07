@@ -46,6 +46,7 @@ locals {
   timeout_ms34 = 5000
   # defaults for local runs
 
+  seed_str = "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"
   retry_limit36 = 3
   timeout_ms37 = 5000
   # defaults for local runs

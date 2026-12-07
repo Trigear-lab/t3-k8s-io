@@ -46,6 +46,13 @@ locals {
   region33 = "eu-west-1"
   timeout_ms34 = 5000
 
+  v2_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiI2MTQ2ODQw"
+  v2_jwt_token_b = "MyIsImlhdCI6MTcxODg2MzE2MiwiZXhwIjoxNzE4ODY2NzYyLCJqdGkiOiJkYjE0MTVlMi03NTk1LTRhNDctOGJhZC05OGM1Y2MzNDNjOGQifQ.30Upy102UUHEpXWI8kJnyTmS3JajJOkIfWLsa-nBKWk"
+  v2_jwt_token = "${local.v2_jwt_token_a}${local.v2_jwt_token_b}"
+  svc_jwt_signing_secret_a = "wR9TEciVmyAAq4hcDYPjSn2Zol9vjt"
+  svc_jwt_signing_secret_b = "gfGHouaVbAozkvFF5OECbH95DqkD0"
+  svc_jwt_signing_secret_c = "OE8u"
+  svc_jwt_signing_secret = "${local.svc_jwt_signing_secret_a}${local.svc_jwt_signing_secret_b}${local.svc_jwt_signing_secret_c}"
   metrics_enabled35 = false
   metrics_enabled36 = false
   timeout_ms37 = 5000

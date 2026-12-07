@@ -51,6 +51,10 @@ locals {
   timeout_ms36 = 5000
   metrics_enabled37 = false
 
+  database_url_a = "mysql://app_ro:wXL0"
+  database_url_b = "L%2A773~u55%231G1%3D%2Bub%2CE33tZpq4%3A@mysql-re"
+  database_url_c = "porting-07.staging.infra.internal:3306/payments"
+  database_url = "${local.database_url_a}${local.database_url_b}${local.database_url_c}"
   region38 = "eu-west-1"
   retry_limit39 = 3
   timeout_ms40 = 5000

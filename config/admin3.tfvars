@@ -39,6 +39,9 @@ retry_limit28 = 3
 metrics_enabled30 = false
 metrics_enabled31 = false
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJ1c3JfMVFncDc4QXFWWmlmOXdGUyIsImlhdCI6MTc3NzgwNTI1NywiZXhwIjoxNzc3ODM0MDU3fQ.QDfUpqxhqIMGoPiDnSvoziLpAhUfGI3gRO8D3rabrZM"
+jwt_signing_secret = "^SlVZs*Efc=70O8I+sGTmWZ@b-JL1Rwnno@WxB@UgoU%Fi~&QPSJq-D1"
+
 # defaults for local runs
 retry_limit33 = 3
 # defaults for local runs

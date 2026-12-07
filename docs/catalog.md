@@ -48,6 +48,10 @@ Restart the service after changing any value.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export BLOB_SAS=sv=2024-08-04&ss=b&srt=co&sp=r&se=2024-12-06T09%3A37%3A34Z&st=2024-12-05T09%3A36%3A56Z&spr=https&sig=OKz0vYNyD%2FVvLtSKHUi2uo9B5D67ZGykhwzJ363dkCU%3D
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Local setup

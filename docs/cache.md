@@ -48,6 +48,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 
 
+```bash
+export PARAM=Anchor2021^
+```
+
 
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

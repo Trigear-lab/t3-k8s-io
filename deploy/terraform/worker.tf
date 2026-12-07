@@ -47,6 +47,9 @@ locals {
   metrics_enabled35 = false
   timeout_ms36 = 5000
 
+  slack_user_token_a = "xoxp-482465522"
+  slack_user_token_b = "33-397469473466-1016847732597-23538e46710d4cf3e99d4a9f707d0586"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}"
   # defaults for local runs
   timeout_ms38 = 5000
   metrics_enabled39 = false

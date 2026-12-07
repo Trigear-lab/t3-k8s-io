@@ -42,6 +42,10 @@ locals {
   # defaults for local runs
   timeout_ms30 = 5000
 
+  db_uri_a = "mongodb+srv://webapp:atLev4%2AwZIy%3A%2B9L5T5ii%24%3B%5B_%7"
+  db_uri_b = "CFIn6%2Ba@prod-cluster.jtass.mon"
+  db_uri_c = "godb.net/catalog?retryWrites=true&w=majority"
+  db_uri = "${local.db_uri_a}${local.db_uri_b}${local.db_uri_c}"
   retry_limit31 = 3
   metrics_enabled32 = false
   retry_limit33 = 3

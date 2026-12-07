@@ -43,6 +43,8 @@ metrics_enabled32 = false
 region33 = "eu-west-1"
 timeout_ms34 = 5000
 
+oauth_token = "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"
+
 timeout_ms35 = 5000
 metrics_enabled36 = false
 timeout_ms37 = 5000

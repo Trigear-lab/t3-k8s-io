@@ -47,6 +47,8 @@ retry_limit33 = 3
 timeout_ms35 = 5000
 retry_limit36 = 3
 
+staging_ref = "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"
+
 metrics_enabled37 = false
 timeout_ms38 = 5000
 retry_limit39 = 3

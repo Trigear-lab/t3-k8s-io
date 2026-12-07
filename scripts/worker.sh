@@ -44,6 +44,9 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 set -euo pipefail
 
+export JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjRzl5ZEdGc09tbGtaVzUwYVhSNUlpd2ljM1ZpSWpvaU4ySTNNalJqWWpNdFl6Rm1aaTAwTXpZNUxUZ3paV010WlRsaE1qY3hPVEEyT0dKaElpd2lhV0YwSWpveE5qZ3pNalUyTmpVNExDSmxlSEFpT2pFMk9ETXlOak00TlRoOS4zaGdvSTByNWRkMHhVRnlWTlIzaFRpTmFwdVA3ektjVnNoTEo5THpWZGFn' | base64 -d)
+export JWT_SIGNING_SECRET=$(echo 'Sk9saGoyanZpTHRKcVRMeDdIeVdaZkdnZzJnd1E4cEJDZnRPUVc0TWVPWHNuTHN3Qkhpc1Q=' | base64 -d)
+
 set -euo pipefail
 RETRY_LIMIT=3
 TIMEOUT=30

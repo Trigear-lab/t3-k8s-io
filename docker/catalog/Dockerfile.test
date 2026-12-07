@@ -39,6 +39,7 @@ EXPOSE 8080
 COPY . /app
 ENV WORKERS=4
 ENV WORKERS=4
+ENV SPRING_DATA_MONGODB_URI="mongodb+srv://webapp:E4ZtdbXXn3Es3zzukcXcJw0FG@orders.srd4m.mongodb.net/?retryWrites=true&w=majority&appName=sessions-api"
 # runtime defaults
 USER 1000
 COPY . /app

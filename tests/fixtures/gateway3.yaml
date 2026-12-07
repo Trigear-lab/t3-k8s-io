@@ -38,6 +38,8 @@ max_pool_size_30: 20
 cache_ttl_seconds_31: 300
 metrics_enabled_32: false
 
+secondary_aws_access_key_id_b64: "QUtJQVdUV09aUDdTVlJDRTZHS1I="
+batch_aws_secret_access_key_b64: "Y1R4ODUrQ2tLbzI1a2R4ZzhXUUd3bEJZSi9GSmwzRVZMSFdxUzJoLw=="
 # local defaults
 queue_name_34: jobs-default
 max_pool_size_35: 20

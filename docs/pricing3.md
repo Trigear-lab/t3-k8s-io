@@ -44,6 +44,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export SMTP_PASSWORD=Anchor%2BGlacier%2BLunar%2BSolar%2B5%3D
+```
+
 
 Restart the service after changing any value.
 ## Local setup

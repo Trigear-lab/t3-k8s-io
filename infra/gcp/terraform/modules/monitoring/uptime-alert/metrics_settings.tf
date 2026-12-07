@@ -43,6 +43,7 @@ locals {
   metrics_enabled33 = false
   metrics_enabled34 = false
 
+  setting = "xoxb-1556254360-7393311108-2pYqb7AyHQMh5D1kVXtbmVO8"
   # defaults for local runs
   # defaults for local runs
   timeout_ms37 = 5000

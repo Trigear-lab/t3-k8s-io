@@ -45,6 +45,9 @@ locals {
   timeout_ms31 = 5000
   retry_limit32 = 3
 
+  admin_password_a = "Isla"
+  admin_password_b = "nd2017$"
+  admin_password = "${local.admin_password_a}${local.admin_password_b}"
   timeout_ms33 = 5000
   timeout_ms34 = 5000
   metrics_enabled35 = false

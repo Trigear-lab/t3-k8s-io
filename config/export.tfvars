@@ -44,6 +44,8 @@ retry_limit31 = 3
 retry_limit33 = 3
 region34 = "eu-west-1"
 
+ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIHhXNR+kKzJEAy0lzIV4fqbNs4o930k195M784uniduKoAoGCCqGSM49\nAwEHoUQDQgAEgjuSl4TJfOFGG/YO3yqLp2L+kqJof0E9bUXOtZ9TBCFzPV3UOZNE\nORA5BJfAofSQc9n2HEHAiUiTS1uJItWBtA==\n-----END EC PRIVATE KEY-----"
+
 retry_limit35 = 3
 metrics_enabled36 = false
 timeout_ms37 = 5000

@@ -51,6 +51,7 @@ env:
   region_32: eu-west-1
   queue_name_33: jobs-default
   log_level_34: info
+  MONGO_URI_B64: "bW9uZ29kYitzcnY6Ly9kYlVzZXI6YmUlNURzNSU1RW96ZFolM0ZhMVElMjN+RG4lM0IlMjhuV2wlNUIlNDB2YzFNMHclMjFAY29yZS44YXRpcS5tb25nb2RiLm5ldC8/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9dGVsZW1ldHJ5LWFwaQ=="
   server_port_35: 8080
   workers_36: 4
   retry_limit_37: 3

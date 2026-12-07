@@ -43,6 +43,7 @@ locals {
   timeout_ms32 = 5000
   metrics_enabled33 = false
 
+  gh_installation_token = "ghs_4WvpWEHLuCQq2lnrWK6a5ONbr7RK1z0tvGBu"
   retry_limit34 = 3
   # defaults for local runs
   region36 = "eu-west-1"

@@ -46,6 +46,8 @@ RETRY_LIMIT=3
 WORKERS=4
 TIMEOUT=30
 
+export GH_TOKEN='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'
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 TIMEOUT=30

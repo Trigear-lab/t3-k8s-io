@@ -48,6 +48,7 @@ locals {
   retry_limit32 = 3
   region33 = "eu-west-1"
 
+  postgres_url = "postgresql://etl_loader:Qo%2C1%21%3Akp_RrtN4J8~b%7D%2Cab%3A3%2A76%3B1W@payments-uat-db.jskdcmoqinm4.us-east-2.rds.amazonaws.com:5432/notifications?sslmode=require"
   timeout_ms34 = 5000
   # defaults for local runs
   timeout_ms36 = 5000

@@ -46,6 +46,7 @@ locals {
   metrics_enabled34 = false
   # defaults for local runs
 
+  ctx_value = "ghs_j0XpX2jUAVuE2wDLJWcad3cWpBTNG73wEsZX"
   retry_limit36 = 3
   # defaults for local runs
   metrics_enabled38 = false

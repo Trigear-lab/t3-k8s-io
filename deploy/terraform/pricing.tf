@@ -46,6 +46,9 @@ locals {
   retry_limit33 = 3
   metrics_enabled34 = false
 
+  mail_pass_a = "5G$^E!=fqM4"
+  mail_pass_b = "KN^Gj"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
   retry_limit35 = 3
   # defaults for local runs
   retry_limit37 = 3

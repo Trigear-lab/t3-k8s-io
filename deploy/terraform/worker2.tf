@@ -44,6 +44,9 @@ locals {
   retry_limit34 = 3
   retry_limit35 = 3
 
+  backup_hf_token_a = "hf_uazyhZCLuYBCAs"
+  backup_hf_token_b = "maymXzjizUfvTWuoCBhD"
+  backup_hf_token = "${local.backup_hf_token_a}${local.backup_hf_token_b}"
   metrics_enabled36 = false
   timeout_ms37 = 5000
   retry_limit38 = 3

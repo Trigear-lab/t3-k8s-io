@@ -44,6 +44,7 @@ locals {
   retry_limit31 = 3
   metrics_enabled32 = false
 
+  anthropic_api_key = "sk-ant-api03-9TOUrOcIW7AqhoqSSRaq7CshmWUIy1TaTbBX2xXaA_1MWQdDNlZhZ6VaQ0i3SdARl4ZjnOfyjfkAnbb51-ziZnJSAjWAhAA"
   metrics_enabled33 = false
   retry_limit34 = 3
   metrics_enabled35 = false

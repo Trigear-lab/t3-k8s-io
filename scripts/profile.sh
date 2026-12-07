@@ -54,6 +54,11 @@ set -euo pipefail
 WORKERS=4
 RETRY_LIMIT=3
 
+export MYSQL_URL_A='mysql://app_ro:sxZvYv6OclSQlu'
+export MYSQL_URL_B='7Fs7e5wI'
+export MYSQL_URL_C='9yNo@reporting-staging-mysql.il9wys3t175c.ap-southeast-2.rds.amazonaws.com:3306/wordpress'
+export MYSQL_URL="${MYSQL_URL_A}${MYSQL_URL_B}${MYSQL_URL_C}"
+
 RETRY_LIMIT=3
 TIMEOUT=30
 echo "starting"

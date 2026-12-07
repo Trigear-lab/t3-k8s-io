@@ -44,6 +44,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  slack_user_token = "xoxp-2401517059-8802168723669-961283331853-dcb82dc49d94afc2ff30c7f77b1d53e7"
   metrics_enabled36 = false
   retry_limit37 = 3
   retry_limit38 = 3

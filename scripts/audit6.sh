@@ -45,6 +45,8 @@ echo "starting"
 LOG_LEVEL=info
 # run from the repository root
 
+export OPT='DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dnimbusmediaqa1630%3BAccountKey%3DajK21BO2mOg093KVhs5JJ6GPFLtS8WYFmIT3zfpw8cXztu0wwQOWgmMtZHR%2BWVr%2F%2BaFXQsSN8HMmzuuNJD8pRw%3D%3D%3BEndpointSuffix%3Dcore.windows.net'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

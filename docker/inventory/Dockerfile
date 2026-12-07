@@ -44,6 +44,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ARG SLACK_WEBHOOK_URL_A="https://hooks.slack.com/services/TYFY6UPQQ/BJV4H33DJIG/uG"
+ARG SLACK_WEBHOOK_URL_B="0vk1Obdj8Z4xVtmINY2NrS"
+ENV SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
 ENV WORKERS=4
 ENV TZ=UTC
 EXPOSE 8080

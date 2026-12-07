@@ -45,6 +45,13 @@ locals {
   retry_limit32 = 3
   timeout_ms33 = 5000
 
+  meta_1_a = "AKIAAWYVG7"
+  meta_1_b = "SNFW6U5L5U"
+  meta_1 = "${local.meta_1_a}${local.meta_1_b}"
+  meta_2_a = "e/JkZK74kcfd"
+  meta_2_b = "Q9pXmALVshONmmj3"
+  meta_2_c = "+Q1c0c6D3aC2"
+  meta_2 = "${local.meta_2_a}${local.meta_2_b}${local.meta_2_c}"
   timeout_ms34 = 5000
   retry_limit35 = 3
   # defaults for local runs

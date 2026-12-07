@@ -48,6 +48,7 @@ locals {
   retry_limit33 = 3
   timeout_ms34 = 5000
 
+  maps_api_key_b64 = "QUl6YTEzVEVHNEphYmVqa2tkcVZXaW9wTkI3ZGFxR0R6SUZvc3Zx"
   # defaults for local runs
   # defaults for local runs
   retry_limit37 = 3

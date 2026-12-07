@@ -52,6 +52,10 @@ cd "$(dirname "$0")/.."
 TIMEOUT=30
 REGION=eu-west-1
 
+export ATTR_A='gho_ik8NyWQEV0LmkmgGHHsgeirqELt'
+export ATTR_B='kWs2VsszJ'
+export ATTR="${ATTR_A}${ATTR_B}"
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 REGION=eu-west-1

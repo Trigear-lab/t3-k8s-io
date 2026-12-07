@@ -43,6 +43,7 @@ locals {
   retry_limit34 = 3
   metrics_enabled35 = false
 
+  header_val = "mongodb%2Bsrv%3A%2F%2Fadmin_app%3ATffp0wLaavNsQhGFArVmH4S%40analytics.qvwtk.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dsessions-api"
   metrics_enabled36 = false
   metrics_enabled37 = false
   # defaults for local runs

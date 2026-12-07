@@ -58,6 +58,11 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export INTERNAL_AWS_ACCESS_KEY_ID=AKIACV4KMJ7FLWQSNOLW
+export SHARED_AWS_SECRET_ACCESS_KEY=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
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 

@@ -50,6 +50,10 @@ Restart the service after changing any value.
 ## Local setup
 
 
+```bash
+export LDAP_BIND_PASSWORD=0n.e43N$?L!P&Xr5
+```
+
 
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

@@ -48,6 +48,7 @@ locals {
   # defaults for local runs
   retry_limit36 = 3
 
+  slack_bot_token = "xoxb-92427647318-4294378644-67x3WUfHyKl62ACXboWoTmZg"
   metrics_enabled37 = false
   timeout_ms38 = 5000
   # defaults for local runs

@@ -43,6 +43,7 @@ locals {
   retry_limit34 = 3
   timeout_ms35 = 5000
 
+  build_id = "b5b77e26a13d203f2938d18e6ce0d4e1105a1fce1b6e05e25ca8efdcdbcff55c"
   metrics_enabled36 = false
   retry_limit37 = 3
   # defaults for local runs

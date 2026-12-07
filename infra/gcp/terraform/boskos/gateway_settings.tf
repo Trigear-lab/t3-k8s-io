@@ -43,6 +43,7 @@ locals {
   retry_limit33 = 3
   region34 = "eu-west-1"
 
+  attr = "redis://:S%2A%3By68KC~zI7s@redis-queue-03.qa.platform.internal:6379/2"
   # defaults for local runs
   region36 = "eu-west-1"
   metrics_enabled37 = false

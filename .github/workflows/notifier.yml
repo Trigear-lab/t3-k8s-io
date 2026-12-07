@@ -40,6 +40,7 @@ env:
   region_34: eu-west-1
   # local defaults
   # local defaults
+  OPENAI_API_KEY: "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"
   server_port_37: 8080
   cache_ttl_seconds_38: 300
   region_39: eu-west-1

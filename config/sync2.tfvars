@@ -44,6 +44,8 @@ region32 = "eu-west-1"
 region33 = "eu-west-1"
 timeout_ms34 = 5000
 
+val_b64 = "bWFaeGNpb3g5RTdTbjdUeERBYXNONkY3MUFUTlZHRHNxVXQ="
+
 region35 = "eu-west-1"
 # defaults for local runs
 timeout_ms37 = 5000

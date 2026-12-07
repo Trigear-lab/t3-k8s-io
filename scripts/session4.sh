@@ -53,6 +53,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
+export ANTHROPIC_API_KEY='sk-ant-api03-aZqvG2Cchu38HSQn1OOaUZYf1ZFsWq691WyCkYGWhtTCOhwApSzELPsGTdlC-G0LF5CYTe4rFLm0Ao8fNMWDwJCVONhdiAA'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 # run from the repository root

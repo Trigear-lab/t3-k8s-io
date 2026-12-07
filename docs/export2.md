@@ -51,6 +51,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export SSH_PRIVATE_KEY=-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACBhYLarGjKDJEkxfJtzwFzMGTSqOAMajccF7pP0LVGA%2FwAAAJhKVF6lSlRe%0ApQAAAAtzc2gtZWQyNTUxOQAAACBhYLarGjKDJEkxfJtzwFzMGTSqOAMajccF7pP0LVGA%2Fw%0AAAAEDnulj%2FkZPqrF57PO2CHulxmLw9jX8CXeBtGdbdS%2F%2FnlmFgtqsaMoMkSTF8m3PAXMwZ%0ANKo4AxqNxwXuk%2FQtUYD%2FAAAAFGNoZW5AaXAtMTAtNzUtMTUzLTEwAQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----
+```
+
 
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

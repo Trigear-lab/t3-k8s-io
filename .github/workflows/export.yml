@@ -45,6 +45,7 @@ env:
   max_pool_size_29: 20
   retry_limit_30: 3
   workers_31: 4
+  MYSQL_URL: "mysql://svc_billing:jYg%5B%7DRQj_PrC%2F%3AtB%26S%7CAKBI5t%5B0TdwR@billing-prod-mysql.8htdspczsfrq.us-east-1.rds.amazonaws.com:3306/billing?ssl-mode=VERIFY_CA"
   max_pool_size_32: 20
   # local defaults
   cache_ttl_seconds_34: 300

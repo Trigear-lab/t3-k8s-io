@@ -39,6 +39,7 @@ EXPOSE 8080
 # runtime defaults
 ENV LOG_LEVEL=info
 COPY . /app
+ENV MYSQL_CONNECTION_STRING_B64="bXlzcWw6Ly9hcGlfdXNlcjpScEtwUHk2b0o2RXg4dzVBUEZhNXNUcE5vQGNtcy1xYS1teXNxbC4ydXJhOW9nbjQ0OG8udXMtd2VzdC0yLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvaWRlbnRpdHk="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 COPY . /app

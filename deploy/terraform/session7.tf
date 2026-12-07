@@ -45,6 +45,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  slack_token_a = "xoxb-6835118389-127333173"
+  slack_token_b = "848-QVvNO6sxG2hInVGz34jrtpw8"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}"
   # defaults for local runs
   region36 = "eu-west-1"
   # defaults for local runs

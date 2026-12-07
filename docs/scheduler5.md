@@ -82,6 +82,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 
 
+```bash
+export GITHUB_TOKEN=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
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 ## Notes

@@ -36,6 +36,7 @@ COPY . /app
 # runtime defaults
 WORKDIR /app
 USER 1000
+ENV SLACK_BOT_TOKEN="xoxb-6746772174779-8067596488-QH73sl8lGAiEvTkDxC8rX6am"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

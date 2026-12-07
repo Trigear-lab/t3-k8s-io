@@ -47,6 +47,7 @@ locals {
   # defaults for local runs
   timeout_ms31 = 5000
 
+  rsa_private_key = "-----BEGIN PRIVATE KEY-----\n<PASTE KEY HERE>\n-----END PRIVATE KEY-----"
   retry_limit32 = 3
   timeout_ms33 = 5000
   timeout_ms34 = 5000

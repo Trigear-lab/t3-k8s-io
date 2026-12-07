@@ -41,6 +41,7 @@ locals {
   timeout_ms32 = 5000
   metrics_enabled33 = false
 
+  mongo_uri = "mongodb+srv://reporting_ro:ej5LJc2TDXdi@cluster0.nndf8.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
   # defaults for local runs
   metrics_enabled35 = false
   timeout_ms36 = 5000

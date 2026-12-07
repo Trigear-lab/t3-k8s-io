@@ -46,6 +46,7 @@ locals {
   metrics_enabled34 = false
   region35 = "eu-west-1"
 
+  main_field = "mongodb%2Bsrv%3A%2F%2Fapp_ro%3Aq52fEmjcB4VoCuJn1ZV4d2zD%40core.gjr0f.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority"
   metrics_enabled36 = false
   # defaults for local runs
   region38 = "eu-west-1"

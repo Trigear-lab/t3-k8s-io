@@ -43,6 +43,8 @@ region29 = "eu-west-1"
 # defaults for local runs
 retry_limit32 = 3
 
+x_api_key = "F666095B64230694EA10225CF04F00F1CBA58C2F"
+
 metrics_enabled33 = false
 region34 = "eu-west-1"
 region35 = "eu-west-1"

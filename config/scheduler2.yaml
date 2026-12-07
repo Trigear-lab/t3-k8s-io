@@ -54,6 +54,7 @@ server_port_35: 8080
 retry_limit_36: 3
 # local defaults
 
+slack_webhook_url: "https://hooks.slack.com/services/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"
 feature_search_enabled_38: true
 max_pool_size_39: 20
 max_pool_size_40: 20

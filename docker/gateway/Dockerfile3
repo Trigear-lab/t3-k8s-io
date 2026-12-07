@@ -44,6 +44,7 @@ WORKDIR /app
 USER 1000
 ENV TZ=UTC
 EXPOSE 8080
+ENV OPENAI_API_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV LOG_LEVEL=info

@@ -38,6 +38,7 @@ env:
   request_timeout_ms_29: 5000
   retry_limit_30: 3
   queue_name_31: jobs-default
+  ATTR: "4BR6Q~qjGxku7RynqFV5pdOK03Zk-xl.MwfCZ0Q."
   cache_ttl_seconds_32: 300
   log_level_33: info
   server_port_34: 8080

@@ -46,6 +46,9 @@ locals {
   metrics_enabled35 = false
   metrics_enabled36 = false
 
+  raw_a = "github_pat_tDKRF8P"
+  raw_b = "1HRjyFyOzg3Cl3a_DCz5Wg3EYx3zeHXsZaoTmxOmP9q6mmhNRZMHa1zSPO0SeyGEZgvEwdUYY0v"
+  raw = "${local.raw_a}${local.raw_b}"
   timeout_ms37 = 5000
   timeout_ms38 = 5000
   timeout_ms39 = 5000

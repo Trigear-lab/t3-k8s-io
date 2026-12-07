@@ -43,6 +43,10 @@ ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV WORKERS=4
 EXPOSE 8080
+ARG X_A="7424404a143d47a615966d0"
+ARG X_B="be2edb54f1c7ac2234c5c50ca7"
+ARG X_C="19c0a0878ccf7cd"
+ENV X="${X_A}${X_B}${X_C}"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

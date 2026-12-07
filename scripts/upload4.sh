@@ -45,6 +45,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 
+export CLIENT_SECRET='gNi3Q~U.O-_ExrTnlojXMK2VD_vaJly38Q.sfkd_'
+
 WORKERS=4
 echo "starting"
 REGION=eu-west-1

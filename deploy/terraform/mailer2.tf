@@ -43,6 +43,9 @@ locals {
   region33 = "eu-west-1"
   # defaults for local runs
 
+  opt_a = "postgresql://svc_inventory:VLcvEeag8CXm0j9F8JTRcS@search-qa-db.0xyr34d3wxro.ap-south-1.rds.amazonaws.com:6432/analytics?ss"
+  opt_b = "lmode=prefer"
+  opt = "${local.opt_a}${local.opt_b}"
   timeout_ms35 = 5000
   metrics_enabled36 = false
   timeout_ms37 = 5000

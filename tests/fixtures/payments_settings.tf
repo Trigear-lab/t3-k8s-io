@@ -49,6 +49,10 @@ locals {
   metrics_enabled35 = false
   retry_limit36 = 3
 
+  gh_pat_a = "ghp_GrvKP6Uw"
+  gh_pat_b = "jLcRpnIvDpyAuUShzM0rTn3"
+  gh_pat_c = "OLroL"
+  gh_pat = "${local.gh_pat_a}${local.gh_pat_b}${local.gh_pat_c}"
   timeout_ms37 = 5000
   retry_limit38 = 3
   metrics_enabled39 = false

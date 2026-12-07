@@ -43,6 +43,8 @@ timeout_ms30 = 5000
 metrics_enabled31 = false
 timeout_ms32 = 5000
 
+password = "2jUn!m=1U@RULa6"
+
 metrics_enabled33 = false
 retry_limit34 = 3
 timeout_ms35 = 5000

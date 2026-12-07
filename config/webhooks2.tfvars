@@ -43,6 +43,8 @@ region30 = "eu-west-1"
 metrics_enabled31 = false
 retry_limit32 = 3
 
+azure_storage_key = "xffv5hMpKNcKJxy9l4Tr1O50bQsrZSwWGzrspoCKcGMFnrNFS5pvIrWb0Kpc8DIMS37SHSsNaHwbmuSAQsXMtg%3D%3D"
+
 # defaults for local runs
 metrics_enabled34 = false
 retry_limit35 = 3

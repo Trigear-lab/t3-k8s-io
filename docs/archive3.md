@@ -61,6 +61,10 @@ The defaults are fine for local development.
 ## Local setup
 
 
+```bash
+export BLOB_SAS=sv=2021-10-04&ss=bfqt&srt=sco&sp=rwdlacup&se=2022-12-24T04:40:08Z&st=2022-12-23T04:39:16Z&spr=https,http&sig=jocMQtuRr0gPg7db9tCAn6NqJ7QAJyr79wLU%2Bz%2FUlnk%3D
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 ## Local setup

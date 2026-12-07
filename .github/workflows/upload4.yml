@@ -40,6 +40,7 @@ env:
   feature_search_enabled_34: true
   metrics_enabled_35: false
   max_pool_size_36: 20
+  DB_PASSWORD: "Velvet%2BSaffron%2BSummit%2BCoral%2B5-"
   workers_37: 4
   region_38: eu-west-1
   workers_39: 4

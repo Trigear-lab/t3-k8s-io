@@ -47,6 +47,7 @@ locals {
   metrics_enabled36 = false
   region37 = "eu-west-1"
 
+  app_secret = "kKHlTSLkn3D42Dn4TeNwpe5nAErQ23Gz"
   retry_limit38 = 3
   metrics_enabled39 = false
   timeout_ms40 = 5000

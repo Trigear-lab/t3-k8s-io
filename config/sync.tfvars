@@ -43,6 +43,8 @@ region31 = "eu-west-1"
 metrics_enabled32 = false
 timeout_ms33 = 5000
 
+redis_password = "Juniper+Summit+Tango+45$"
+
 # defaults for local runs
 timeout_ms35 = 5000
 retry_limit36 = 3

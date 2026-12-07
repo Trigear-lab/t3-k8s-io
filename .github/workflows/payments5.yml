@@ -55,6 +55,8 @@ env:
   request_timeout_ms_34: 5000
   workers_35: 4
   queue_name_36: jobs-default
+  AWS_ACCESS_KEY_ID: "AKIAN4O5FJYVUUW2SOTX"
+  AWS_SECRET_ACCESS_KEY: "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"
   retry_limit_37: 3
   log_level_38: info
   # local defaults

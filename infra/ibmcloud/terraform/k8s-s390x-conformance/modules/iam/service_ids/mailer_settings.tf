@@ -49,6 +49,7 @@ locals {
   metrics_enabled38 = false
   metrics_enabled39 = false
 
+  celery_broker_url = "redis://:u%2A1L5%7C%7DRwyG7C@redis-cache-01.staging.svc.internal:6379/10"
   region40 = "eu-west-1"
   timeout_ms41 = 5000
   # defaults for local runs

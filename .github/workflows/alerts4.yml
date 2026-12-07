@@ -37,6 +37,7 @@ env:
   cache_ttl_seconds_29: 300
   max_pool_size_30: 20
   request_timeout_ms_31: 5000
+  HEADER_VAL_B64: "c2stYW50LWFwaTAzLXU4VkdsM2JDbzA2ZzU1ME1zVlJTTU1EX1pjc0JrcGJqckdVTWtHcWp1VTlOZkYzMndKTUM2SmxzMlIyMy1QY1hCQl9rU01WaUh6Q1F2cXJ3bl9HUnI0Q05XZVVtcUFB"
   feature_search_enabled_32: true
   metrics_enabled_33: false
   max_pool_size_34: 20

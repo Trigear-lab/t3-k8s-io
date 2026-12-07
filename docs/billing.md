@@ -49,6 +49,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export OPENAI_KEY=sk-proj-Z3Pe7L0Pvvbwx-wHNdw-DklSyaJzjkqsx0U_TiZboBQMP32hLGeiATCzzEsSt5_rFqWD222v91T3BlbkFJiDWCiXJxdMBmhyQ8QPa6_830F4IGtwxzL8W_iQZkX_RQ8Q3LDDP8CUj0zhe-Q_pxQGk75bpKxeq_qDz609Sz
+```
+
 The defaults are fine for local development.
 
 ## Local setup

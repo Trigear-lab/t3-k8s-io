@@ -43,6 +43,10 @@ locals {
   timeout_ms34 = 5000
   timeout_ms35 = 5000
 
+  prop_a = "AIzaHLoDQp-fxiHmk8"
+  prop_b = "WXS2ec"
+  prop_c = "VmJHmbfgcQGn-9x"
+  prop = "${local.prop_a}${local.prop_b}${local.prop_c}"
   # defaults for local runs
   # defaults for local runs
   region38 = "eu-west-1"

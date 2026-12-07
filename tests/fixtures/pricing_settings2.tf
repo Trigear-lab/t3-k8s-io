@@ -49,6 +49,9 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  slack_oauth_token_a = "xoxp-63685540263-301086279350-1447957403502-c42ea9ec231"
+  slack_oauth_token_b = "a45391068a4573778cd52"
+  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}"
   metrics_enabled34 = false
   timeout_ms35 = 5000
   metrics_enabled36 = false

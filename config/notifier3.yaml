@@ -70,6 +70,7 @@ request_timeout_ms_34: 5000
 server_port_35: 8080
 retry_limit_36: 3
 
+value: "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"
 workers_37: 4
 metrics_enabled_38: false
 cache_ttl_seconds_39: 300

@@ -41,6 +41,7 @@ env:
   feature_search_enabled_33: true
   server_port_34: 8080
   server_port_35: 8080
+  TEXT: ${{ secrets.APP_OPENAI_KEY }}
   cache_ttl_seconds_36: 300
   workers_37: 4
   queue_name_38: jobs-default

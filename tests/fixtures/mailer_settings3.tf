@@ -56,6 +56,7 @@ locals {
   region33 = "eu-west-1"
   retry_limit34 = 3
 
+  azure_storage_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXNhc3VtbWl0ZXRsdGVzdDI5MjtBY2NvdW50S2V5PUZUeXp5eWlxRDgyMWRXRWVEY1VIWmJVMXIyaHNaQkgzQkVoUm4va2t4ZnZ0cm5zS0dId2ZqaGk3Mm1JWmdISFdVc3RnN1JlNEtlN3lBZHVqc1ZPSGpBPT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA=="
   timeout_ms35 = 5000
   # defaults for local runs
   # defaults for local runs

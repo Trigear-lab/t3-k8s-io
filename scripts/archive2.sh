@@ -45,6 +45,8 @@ cd "$(dirname "$0")/.."
 echo "starting"
 # run from the repository root
 
+export SLACK_USER_TOKEN='xoxp-715620251456-6407565691-7011777447-55b73271a84b989cabe2b7d7aa005799'
+
 LOG_LEVEL=info
 set -euo pipefail
 set -euo pipefail

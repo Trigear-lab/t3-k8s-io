@@ -47,6 +47,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  buf = "U8nr+ccNt5f3ceZfF5ARRL6p7He+vcPRGwts3K8DTlWX427l5Z96AyrmZW0eioqOEKnwlyFIRKULfErR8wSBhg=="
   metrics_enabled37 = false
   # defaults for local runs
   region39 = "eu-west-1"

@@ -44,6 +44,7 @@ locals {
   # defaults for local runs
   retry_limit33 = 3
 
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIGkTsNAt0vjNMtvKcuGERi8FxdeoQF2fPCZ2b5rqc/d6oAoGCCqGSM49\nAwEHoUQDQgAEJl2oBLneqkK1iIBtVrQ4iBIOWOlRuy5JrokrT764Ve9Z4RIvJJJ3\nGENcc6LtXLMPI1Zqk/P/BHGWnds3Kzkv3g==\n-----END EC PRIVATE KEY-----"
   metrics_enabled34 = false
   # defaults for local runs
   # defaults for local runs

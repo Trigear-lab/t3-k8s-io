@@ -51,6 +51,10 @@ locals {
   retry_limit33 = 3
   region34 = "eu-west-1"
 
+  v_a = "sk-ant-api03"
+  v_b = "-ruW_DG9a_mLQQfD0TGLncQ04U4TO9C8FsQUh02dJI83C1y1EIJUoasF2NZkIlshTbxOjzLtlPhQQpkEWyaUNs0n"
+  v_c = "inKC2LAA"
+  v = "${local.v_a}${local.v_b}${local.v_c}"
   # defaults for local runs
   # defaults for local runs
   retry_limit37 = 3

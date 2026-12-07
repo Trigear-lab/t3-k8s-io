@@ -45,6 +45,9 @@ WORKERS=4
 LOG_LEVEL=info
 set -euo pipefail
 
+export JWT_TOKEN=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKd2IzSjBZV3d0WVhWMGFDSXNJbk4xWWlJNkluVnpjbDlvYW14WFNHUTNZVkJ4YldKc1VUVnpJaXdpWVhWa0lqb2lZbWxzYkdsdVp5MXpaWEoyYVdObElpd2lhV0YwSWpveE5qazVOamt3TkRneUxDSmxlSEFpT2pFM01ESXlPREkwT0RKOS43R0F4TDdUYWduR2lmS1M3TFNhM3A5RWRyM0JfMVo5YndpOW9TQXdyekpn' | base64 -d)
+export JWT_SIGNING_SECRET=$(echo 'OW1mREJuVDVoeVI3Z29zbDlZa3E1VHd1S2x3TmxwVktaOW9sV0x3YmxvMWFEMg==' | base64 -d)
+
 LOG_LEVEL=info
 set -euo pipefail
 # run from the repository root

@@ -46,6 +46,8 @@ WORKERS=4
 RETRY_LIMIT=3
 set -euo pipefail
 
+export OPENAI_API_KEY="${SVC_OPENAI_API_KEY_RO}"
+
 cd "$(dirname "$0")/.."
 echo "starting"
 TIMEOUT=30

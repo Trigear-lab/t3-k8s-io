@@ -50,6 +50,17 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export SSH_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACDHifAAKBYJo7PDxyPP7+WHo2wpGjh7dosItdeNdbmr7QAAAKAa8dQVGvHU
+FQAAAAtzc2gtZWQyNTUxOQAAACDHifAAKBYJo7PDxyPP7+WHo2wpGjh7dosItdeNdbmr7Q
+AAAEDVP9I/Bb8NzAtbKWu4Mc6xBrqOyZZ2ppyMu9iglQmnmceJ8AAoFgmjs8PHI8/v5Yej
+bCkaOHt2iwi11411uavtAAAAFmtlbmppQGlwLTEwLTEzNi0xMTctNDYBAgMEBQYH
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 echo "starting"
 TIMEOUT=30
 REGION=eu-west-1

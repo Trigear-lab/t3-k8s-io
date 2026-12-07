@@ -37,6 +37,7 @@ env:
   request_timeout_ms_31: 5000
   region_32: eu-west-1
   cache_ttl_seconds_33: 300
+  INTEGRITY: "16ea3727-d602-4d15-b0d3-c52318123872"
   workers_34: 4
   server_port_35: 8080
   server_port_36: 8080

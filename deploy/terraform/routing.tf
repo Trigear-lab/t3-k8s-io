@@ -41,6 +41,8 @@ locals {
   metrics_enabled30 = false
   timeout_ms31 = 5000
 
+  data_1_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKbllYUmxkMkY1TFdGMWRHZ2lMQ0p6ZFdJaU9pSTVNamt4TWpFMU55MHhOVEV3TFRSaVl6QXRZVEpqTXkxbE5HWTVPV1l5TWpRME1HRWlMQ0poZFdRaU9pSnBiblJsY201aGJDMTBiMjlzY3lJc0ltbGhkQ0k2TVRjMU1UTXlNVEl4TkN3aVpYaHdJam94TnpVeE16SXlNVEUwTENKelkyOXdaU0k2SW5keWFYUmxJbjAubHpEMENIRzE1cnNlT1l2WGl0c1hJWTgxSjFjRjZYdUVuNjFPdXJZMUwzQQ=="
+  data_2_b64 = "eWNFRWhJYmgyMmgwaUtRZmZuaGNDOTllMlZTZTRjN3NzdTNSanM4"
   region32 = "eu-west-1"
   metrics_enabled33 = false
   timeout_ms34 = 5000

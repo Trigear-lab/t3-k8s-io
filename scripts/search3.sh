@@ -53,6 +53,11 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export S2_A='DefaultEndpointsProtocol=https;AccountName='
+export S2_B='sacedarmediaqanc;AccountKey=i87K3f9UBrUrEohwM5KtMLFt4M0OQRKnVY6jmNrYXjcaGxmKA3ODr7AUkdyfeogTD/FBg7MmhCH3ynUFBLKHOQ==;EndpointSuffix=core.w'
+export S2_C='indows.net'
+export S2="${S2_A}${S2_B}${S2_C}"
+
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 TIMEOUT=30

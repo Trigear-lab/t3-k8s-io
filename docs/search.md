@@ -47,6 +47,10 @@ This page lists the settings the service reads at start-up.
 
 
 
+```bash
+export MONGO_URI=mongodb+srv://events_writer:3uyJZ8C6lmNXZPJH0Olr@app-prod.bw3ba.mongodb.net/?retryWrites=true&w=majority
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Notes

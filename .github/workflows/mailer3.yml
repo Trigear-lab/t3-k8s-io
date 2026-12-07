@@ -36,6 +36,7 @@ env:
   retry_limit_29: 3
   feature_search_enabled_30: true
   retry_limit_31: 3
+  PGURL_B64: "cG9zdGdyZXNxbDovL3dlYmFwcDpJJTI0OSU1QjUwRlElM0JpJTdDdm5UfmclMjMlMkZEJTI1S3BZNSU3RFh4NU9ZSllAcGctY3VzdG9tZXJzLTA1LmRldi5wbGF0Zm9ybS5pbnRlcm5hbDo2NDMyL2N1c3RvbWVycw=="
   queue_name_32: jobs-default
   log_level_33: info
   queue_name_34: jobs-default

@@ -40,6 +40,7 @@ feature_search_enabled_33: true
 server_port_34: 8080
 cache_ttl_seconds_35: 300
 
+raw: "mysql://wp_user:Y0TKFcjwWCaalsNgc3@search-staging-mysql.681ia52gpq11.us-east-1.rds.amazonaws.com:3306/analytics?ssl-mode=REQUIRED"
 cache_ttl_seconds_36: 300
 server_port_37: 8080
 cache_ttl_seconds_38: 300

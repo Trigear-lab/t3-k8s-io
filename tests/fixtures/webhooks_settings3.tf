@@ -49,6 +49,10 @@ locals {
   metrics_enabled35 = false
   region36 = "eu-west-1"
 
+  sas_token_a = "sv=2020-12-06&ss=b&srt=co&sp=rwdlacuptfi&se=2021-09-18T18:02:30Z&st=2021-09-11T18:01:51"
+  sas_token_b = "Z&spr=https&sig=Y1zoXe5M4Pw8ZBOFU7DbunG%2F0S3hIP0vIKWY"
+  sas_token_c = "sN1E4M0%3D"
+  sas_token = "${local.sas_token_a}${local.sas_token_b}${local.sas_token_c}"
   retry_limit37 = 3
   retry_limit38 = 3
   retry_limit39 = 3

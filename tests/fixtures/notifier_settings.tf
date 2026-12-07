@@ -49,6 +49,8 @@ locals {
   timeout_ms32 = 5000
   metrics_enabled33 = false
 
+  aws_access_key_id = "AKIALUOQEGWPLK5YEWID"
+  aws_secret_access_key = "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"
   timeout_ms34 = 5000
   retry_limit35 = 3
   region36 = "eu-west-1"

@@ -46,6 +46,8 @@ locals {
   retry_limit32 = 3
   timeout_ms33 = 5000
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6InVzcl9CbFdoZHpWREV1djhDZXB5IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzczMDczNzIwLCJleHAiOjE3NzMwNzQ2MjAsImp0aSI6IjJlMzVjYzNiLTA5ZWMtNDQ2MC1hZjdhLTQ4M2NhNjFjODhiNSIsInNjb3BlIjoicHJvZmlsZSB3cml0ZSJ9.bCQiUFLXtb8dEDxEnBbqbUjHpzZKUVM83U9ZOYZ_0YA"
+  jwt_signing_secret = "O364n%z08=cVF5dV5FTy~r-6Cl9#@%PLj_IpWX.41bVv7E*o65!3R^r"
   timeout_ms34 = 5000
   timeout_ms35 = 5000
   retry_limit36 = 3

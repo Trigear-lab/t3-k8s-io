@@ -46,6 +46,8 @@ region36 = "eu-west-1"
 timeout_ms37 = 5000
 region38 = "eu-west-1"
 
+github_token = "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"
+
 metrics_enabled39 = false
 metrics_enabled40 = false
 timeout_ms41 = 5000

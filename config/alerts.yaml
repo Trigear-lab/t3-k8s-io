@@ -36,6 +36,7 @@ log_level_30: info
 log_level_31: info
 log_level_32: info
 
+openai_key_b64: "c2stcHJvai11TmV2bnpGby1DSl9TaW1yOG9ZMHRqOXhTY094OVFsTVZrb3FGRVZkSk5xUnFEbTBNV05PbGsyV2t1SDRGclZEa0owOHZuSHpCVlQzQmxia0ZKVFg5OW9IN1BrRE9iNTlCY29tOGZndWY4T1pqLXRSbU9sWmZOZ1lwWGoxUUhCalZOTUgwWVpQSV9iTzlfRV80THozTi1wYVNQQ3k="
 workers_33: 4
 retry_limit_34: 3
 region_35: eu-west-1

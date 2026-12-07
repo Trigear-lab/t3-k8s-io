@@ -44,6 +44,7 @@ env:
   metrics_enabled_36: false
   server_port_37: 8080
   region_38: eu-west-1
+  DB_PASSWORD_B64: "VmVsdmV0X0dsYWNpZXJfQ29yYWxfUmVlZjYx"
   retry_limit_39: 3
   retry_limit_40: 3
   feature_search_enabled_41: true

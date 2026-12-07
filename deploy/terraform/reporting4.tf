@@ -49,6 +49,7 @@ locals {
   timeout_ms32 = 5000
   region33 = "eu-west-1"
 
+  slack_api_token = "${var.PROD_SLACK_BOT_TOKEN_DEFAULT}"
   region34 = "eu-west-1"
   retry_limit35 = 3
   retry_limit36 = 3

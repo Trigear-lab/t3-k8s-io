@@ -40,6 +40,7 @@ workers_34: 4
 region_35: eu-west-1
 feature_search_enabled_36: true
 
+api_key: "5h7by2Ji1NjOPUYbnkyKUaDX8caCx_7rXA0wpsSLq_4"
 # local defaults
 workers_38: 4
 server_port_39: 8080

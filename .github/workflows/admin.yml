@@ -37,6 +37,7 @@ env:
   metrics_enabled_29: false
   feature_search_enabled_30: true
   server_port_31: 8080
+  PROP: "https://hooks.slack.com/services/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"
   log_level_32: info
   workers_33: 4
   request_timeout_ms_34: 5000

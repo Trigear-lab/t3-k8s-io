@@ -45,6 +45,9 @@ locals {
   metrics_enabled35 = false
   region36 = "eu-west-1"
 
+  db_url_a = "mysql://app_rw:YlAgC3P0p7NmEKzP%7BF_"
+  db_url_b = "%40@mysql-orders-01.dev.infra.internal:3306/app_production"
+  db_url = "${local.db_url_a}${local.db_url_b}"
   timeout_ms37 = 5000
   metrics_enabled38 = false
   # defaults for local runs

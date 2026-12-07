@@ -44,6 +44,8 @@ locals {
   # defaults for local runs
   metrics_enabled35 = false
 
+  content_1 = "AKIAFTEWYWOTG254JMHN"
+  content_2 = "%2FDPfER5hC91%2FXVHq%2F%2F3pw%2B93zKm4ludSkRgrp%2B0P"
   retry_limit36 = 3
   region37 = "eu-west-1"
   # defaults for local runs

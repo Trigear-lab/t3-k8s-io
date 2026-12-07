@@ -42,6 +42,7 @@ locals {
   # defaults for local runs
   timeout_ms32 = 5000
 
+  maps_api_key = "AIzaE5K0kJy6ghHKVx_PDmtyY_OphIpWW2B8suW"
   metrics_enabled33 = false
   metrics_enabled34 = false
   # defaults for local runs

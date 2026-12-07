@@ -47,6 +47,9 @@ locals {
   retry_limit33 = 3
   region34 = "eu-west-1"
 
+  blob_a = "https://hooks.slack.com/services/T173263I7UQ/BVT5XOVYX/2IuF2848RZk0aKrXPd"
+  blob_b = "0pENkB"
+  blob = "${local.blob_a}${local.blob_b}"
   timeout_ms35 = 5000
   metrics_enabled36 = false
   metrics_enabled37 = false

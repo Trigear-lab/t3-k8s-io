@@ -49,6 +49,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export BUILD_ID=sha512-+LEUOlUZRCk7ZI807VtCmpW/rmXezj8tPBhdqYEjU3fgFr0hmqMSzDW9eVHbvbDTsVhCHDLJc8TsdUrBny3nbg==
+```
+
 
 Restart the service after changing any value.
 

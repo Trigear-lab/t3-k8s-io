@@ -49,6 +49,7 @@ metrics_enabled_29: false
 cache_ttl_seconds_30: 300
 feature_search_enabled_31: true
 
+text: "postgresql://payments_svc:-R2WF%25fWQO%25%26X4aL%29%23@customers-uat-db.w0pjoh1plzss.us-east-1.rds.amazonaws.com:5432/orders"
 metrics_enabled_32: false
 max_pool_size_33: 20
 server_port_34: 8080

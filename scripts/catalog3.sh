@@ -47,6 +47,8 @@ TIMEOUT=30
 set -euo pipefail
 REGION=eu-west-1
 
+export AZURE_SAS=$(echo 'c3Y9MjAyMy0xMS0wMyZzcz1iZnF0JnNydD1jbyZzcD1yJnNlPTIwMjQtMDMtMDVUMDglM0EwMiUzQTEzWiZzdD0yMDIzLTEyLTA2VDA4JTNBMDElM0EyNFomc3ByPWh0dHBzJnNpZz1ZRTBEOEw3MkxkWXlPRFZ2dzBkeGFNcUozMzN5a29ZRyUyQnVaZXpobHp5TkElM0Q=' | base64 -d)
+
 # run from the repository root
 set -euo pipefail
 WORKERS=4

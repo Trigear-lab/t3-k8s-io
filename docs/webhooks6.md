@@ -52,6 +52,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export API_KEY=9FC73E62FC72F91A32EC99BDD5612C58467DCB8C242CEBBD244265B2A72BB49E
+```
+
 
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "mysqlConnectionString": "mysql://migrator:RaypGQ6b6Vq43a5BDohz24V0@mysql-orders-06.staging.infra.internal:3306/inventory",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

@@ -41,6 +41,7 @@ locals {
   timeout_ms31 = 5000
   region32 = "eu-west-1"
 
+  github_pat = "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"
   region33 = "eu-west-1"
   timeout_ms34 = 5000
   timeout_ms35 = 5000

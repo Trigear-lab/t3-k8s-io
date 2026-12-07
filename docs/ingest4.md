@@ -42,6 +42,10 @@ Copy the example below into your shell before running the service.
 
 ## Local setup
 
+```bash
+export API_KEY=fdd77ae052c347fb3868cbc3e3c1469e
+```
+
 
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

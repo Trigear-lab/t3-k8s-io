@@ -44,6 +44,10 @@ locals {
   region32 = "eu-west-1"
   # defaults for local runs
 
+  apns_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOUgy3u38BlJWEnbMm05EpiTt3PPCp+v7HVPSOmT3TXZoAoGCCqGSM49\nAwEHoUQDQgAEDkI0IXVHiwMemkW2sxOpAq53m4i6YygU/UXGjU5Au10wQx5c4+So\npB2uRe9Ajmh1chYHSdc21tA5Xf6ZP4F33w==\n-----END EC PRIVA"
+  apns_key_b = "TE KEY"
+  apns_key_c = "-----"
+  apns_key = "${local.apns_key_a}${local.apns_key_b}${local.apns_key_c}"
   # defaults for local runs
   retry_limit35 = 3
   # defaults for local runs

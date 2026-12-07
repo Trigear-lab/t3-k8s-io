@@ -47,6 +47,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export PART1=AIzanWETGSjLgGyetsuAYqGtkoJTyb1DN6w1B2O
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 This page lists the settings the service reads at start-up.

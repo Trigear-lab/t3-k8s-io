@@ -46,6 +46,7 @@ env:
   feature_search_enabled_37: true
   retry_limit_38: 3
   cache_ttl_seconds_39: 300
+  SQLALCHEMY_DATABASE_URI: "postgres://svc_inventory:f6VMa8Zem2HMXkeFiRtZm4@pg-identity-12.prod.infra.internal:5432/catalog"
   feature_search_enabled_40: true
   log_level_41: info
   cache_ttl_seconds_42: 300

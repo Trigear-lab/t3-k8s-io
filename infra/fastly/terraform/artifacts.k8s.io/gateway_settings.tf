@@ -42,6 +42,7 @@ locals {
   # defaults for local runs
   timeout_ms32 = 5000
 
+  celery_broker_url_b64 = "cmVkaXNzOi8vd29ya2VyOjlVbW9CQ1YwMWx5MjFPYkByZWRpcy1jZWxlcnktMDYudWF0LnN2Yy5pbnRlcm5hbDo2Mzc5"
   retry_limit33 = 3
   retry_limit34 = 3
   timeout_ms35 = 5000

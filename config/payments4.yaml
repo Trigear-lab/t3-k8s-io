@@ -37,6 +37,7 @@ region_31: eu-west-1
 # local defaults
 workers_33: 4
 
+ldap_bind_password: "Bramble1668*"
 log_level_34: info
 cache_ttl_seconds_35: 300
 max_pool_size_36: 20

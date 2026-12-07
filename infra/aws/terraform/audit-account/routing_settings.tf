@@ -41,6 +41,7 @@ locals {
   retry_limit31 = 3
   timeout_ms32 = 5000
 
+  service_token = "248c2d16fc33ef9b98162e626ab961b586ffcd78"
   metrics_enabled33 = false
   metrics_enabled34 = false
   metrics_enabled35 = false

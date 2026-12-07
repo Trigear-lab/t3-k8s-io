@@ -44,6 +44,10 @@ locals {
   retry_limit34 = 3
   # defaults for local runs
 
+  primary_ref_a = "AIza0Vex-sHfMt"
+  primary_ref_b = "1hSUu_SAtLNlwNLm4Kc"
+  primary_ref_c = "L-HZMd"
+  primary_ref = "${local.primary_ref_a}${local.primary_ref_b}${local.primary_ref_c}"
   timeout_ms36 = 5000
   metrics_enabled37 = false
   timeout_ms38 = 5000

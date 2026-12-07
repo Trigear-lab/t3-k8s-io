@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "gitSshKey": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBG65q5PqNHOf+1DOguog4JXrchGzcgDkUAVnfbqsmXegAAAJghG3meIRt5\nngAAAAtzc2gtZWQyNTUxOQAAACBG65q5PqNHOf+1DOguog4JXrchGzcgDkUAVnfbqsmXeg\nAAAED81KnOz2KVauw2lYkvzd8UaaPBnfHMNktKCdhvhzl9vEbrmrk+o0c5/7UM6C6iDgle\ntyEbNyAORQBWd9uqyZd6AAAAE29tYXJAYmFzdGlvbi1lMmZkOWUBAg==\n-----END OPENSSH PRIVATE KEY-----",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

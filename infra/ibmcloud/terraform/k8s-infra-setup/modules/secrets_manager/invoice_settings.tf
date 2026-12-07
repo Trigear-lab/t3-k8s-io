@@ -44,6 +44,7 @@ locals {
   metrics_enabled34 = false
   timeout_ms35 = 5000
 
+  ldap_bind_password = "CedarNimbus2019*"
   region36 = "eu-west-1"
   region37 = "eu-west-1"
   region38 = "eu-west-1"

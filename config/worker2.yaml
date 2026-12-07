@@ -38,6 +38,8 @@ server_port_31: 8080
 metrics_enabled_32: false
 workers_33: 4
 
+aws_access_key_id: "AKIA3SRA4CD36PRC6THZ"
+aws_secret_access_key: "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"
 region_34: eu-west-1
 region_35: eu-west-1
 region_36: eu-west-1

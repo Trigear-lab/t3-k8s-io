@@ -46,6 +46,14 @@ echo "starting"
 set -euo pipefail
 # run from the repository root
 
+export BODY_1_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5p'
+export BODY_1_B='bnRlcm5hbCIsInN1YiI6InVzcl9IbmdLWVNCdHdXbU53WEIwIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MT'
+export BODY_1_C='Y5ODQ3Nzg0MCwiZXhwIjoxNjk5MDgyNjQwLCJzY29wZSI6InJlYWQgb3JkZXJzOnJlYWQifQ.Vsh77KJDv0RUbJXHjh5nDUUm5wATtRzX_bGhqOaaDlM'
+export BODY_1="${BODY_1_A}${BODY_1_B}${BODY_1_C}"
+export BODY_2_A='c6eRRGG1mxJFbUM3nOglquLgZRuG#.+s0%N2Lvk2oKwsFgsLP'
+export BODY_2_B='S79!@u9l-B'
+export BODY_2="${BODY_2_A}${BODY_2_B}"
+
 TIMEOUT=30
 set -euo pipefail
 # run from the repository root

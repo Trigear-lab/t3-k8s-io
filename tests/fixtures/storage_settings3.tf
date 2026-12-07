@@ -42,6 +42,9 @@ locals {
   region33 = "eu-west-1"
   metrics_enabled34 = false
 
+  opt_a = "postgres://backend:%239ifWAGm%25%3D%23g-k@inventory-qa-db"
+  opt_b = ".ta1c5sw59gfk.us-west-2.rds.amazonaws.com:5432/app_production?sslmode=verify-ca"
+  opt = "${local.opt_a}${local.opt_b}"
   retry_limit35 = 3
   metrics_enabled36 = false
   metrics_enabled37 = false

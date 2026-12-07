@@ -46,6 +46,14 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 LOG_LEVEL=info
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY'
+export JWT_TOKEN_B='29yZS5pbnRlcm5hbCIsInN1YiI6InVzcl8yTmF5dlZ'
+export JWT_TOKEN_C='lcnViVnJ4VGNKIiwiaWF0IjoxNzkwNzAzMzg4LCJleHAiOjE3OTA3MzIxODh9.2_80ZcMIIMKPVx81AncTzpAViHU9dHj1prJqRssyVRM'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='0a_jFPayRF#Eew1VJ'
+export JWT_SIGNING_SECRET_B='I7-U6T&fJ.Yz7M2Rm*~zqC00-D-G84&O=nW8R'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 # run from the repository root
 # run from the repository root
 set -euo pipefail

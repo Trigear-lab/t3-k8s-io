@@ -46,6 +46,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export BUILD_ID=sha512-KIMOKluJVEkuKE7Wx33XXc6AwbO40X+DoljG/LY5REA74c5QWrzi/3fMD4HCaba558T58Kfod9UPDpekorlEDg==
+```
+
 Copy the example below into your shell before running the service.
 
 

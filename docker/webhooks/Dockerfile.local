@@ -38,6 +38,8 @@ USER 1000
 USER 1000
 # runtime defaults
 WORKDIR /app
+ENV TEXT_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6ImI0NThjMGRkLTE5OTktNDljZS05YmJkLTAyNTRhM2U3MDQ1OSIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MzEwMTMxNjcsImV4cCI6MTczMTAyMDM2N30.6NjgmdejGppi4Rvdr3_14xHXu-0a9biCtQlZ3JxPiWY"
+ENV TEXT_2="%26s%25LHwLl9Q%5EDf.csd%24Zw0%26M1S.8ZGZnn.BgM%5EUp0yM"
 ENV TZ=UTC
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

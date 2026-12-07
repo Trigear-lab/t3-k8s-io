@@ -40,6 +40,7 @@ queue_name_31: jobs-default
 log_level_32: info
 # local defaults
 
+api_key: "oZeavhnxUfnrJFUuWcuAmtt4zRhk11aM3zVyXTuo5ps"
 feature_search_enabled_34: true
 server_port_35: 8080
 request_timeout_ms_36: 5000

@@ -34,6 +34,8 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "jwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoidXNyX0RSNWRZM3NDYTJRaTk1Y04iLCJpYXQiOjE3MjAzNjc0OTMsImV4cCI6MTcyMDM3NDY5M30.IRS91K4pRAwQEJSHk0CQI4oXGItrybDlRjA83CrN-i0",
+  "jwtSigningSecret": "1Kw-$nPz8L+rn1robM_4~=NuLh2BB~1jt*qUv*pg$%KoGknZgx7RSmxnWV7",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

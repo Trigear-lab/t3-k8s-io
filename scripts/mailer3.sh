@@ -45,6 +45,8 @@ REGION=eu-west-1
 WORKERS=4
 set -euo pipefail
 
+export ETAG='6cbc73ae-162c-4ffb-b3be-fc4ff56f2011'
+
 TIMEOUT=30
 LOG_LEVEL=info
 REGION=eu-west-1

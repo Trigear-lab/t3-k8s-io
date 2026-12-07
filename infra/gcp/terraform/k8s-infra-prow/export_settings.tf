@@ -47,6 +47,8 @@ locals {
   retry_limit35 = 3
   retry_limit36 = 3
 
+  svc_aws_access_key_id = "AKIATSOTTYMX6EFXAPZP"
+  staging_aws_secret_access_key = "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"
   region37 = "eu-west-1"
   retry_limit38 = 3
   metrics_enabled39 = false

@@ -44,6 +44,7 @@ locals {
   region33 = "eu-west-1"
   retry_limit34 = 3
 
+  redis_url_b64 = "cmVkaXM6Ly9kZWZhdWx0OjdzUjlaLWxycE5fN2IuSXAlMkFQJTJCZEdNM1NnQ0ByZWRpcy1jYWNoZS0wMi5kZXYuc3ZjLmludGVybmFsOjYzNzkvMTE="
   region35 = "eu-west-1"
   metrics_enabled36 = false
   metrics_enabled37 = false

@@ -39,6 +39,7 @@ ENV WORKERS=4
 WORKDIR /app
 ENV TZ=UTC
 # runtime defaults
+ENV LDAP_BIND_PASSWORD="Saffron_Mesa_River_Mesa03"
 WORKDIR /app
 ENV TZ=UTC
 ENV WORKERS=4

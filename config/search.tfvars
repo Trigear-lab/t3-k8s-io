@@ -48,6 +48,8 @@ retry_limit35 = 3
 region37 = "eu-west-1"
 retry_limit38 = 3
 
+header_val = "EXAMPLE-Velvet703$"
+
 # defaults for local runs
 region40 = "eu-west-1"
 metrics_enabled41 = false

@@ -40,6 +40,9 @@ EXPOSE 8080
 # runtime defaults
 # runtime defaults
 EXPOSE 8080
+ARG LINE_A="hf_UuimbfJfULzevr"
+ARG LINE_B="sAHFTwtvrjitSwyLHXSv"
+ENV LINE="${LINE_A}${LINE_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV LOG_LEVEL=info

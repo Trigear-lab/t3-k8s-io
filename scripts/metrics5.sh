@@ -47,6 +47,17 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export SSH_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCI4+Ae5zA/0aP/F6PTlbYDy3TXAeC8KzKwV9/x6kYgmgAAAJBCDnuKQg57
+igAAAAtzc2gtZWQyNTUxOQAAACCI4+Ae5zA/0aP/F6PTlbYDy3TXAeC8KzKwV9/x6kYgmg
+AAAEAj0egiRXyXYnswYAw5k+rrW3QvLKvivxty1wcSeBD3yIjj4B7nMD/Ro/8Xo9OVtgPL
+dNcB4LwrMrBX3/HqRiCaAAAADWJhY2t1cEBhcGktMzc=
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

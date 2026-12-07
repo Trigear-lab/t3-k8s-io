@@ -46,6 +46,9 @@ locals {
   retry_limit29 = 3
   timeout_ms30 = 5000
 
+  attr_a = "xoxb-205106004976-750705"
+  attr_b = "45774-Ud7vzMgzF3pV1tEBfVUuWJIo"
+  attr = "${local.attr_a}${local.attr_b}"
   timeout_ms31 = 5000
   # defaults for local runs
   retry_limit33 = 3

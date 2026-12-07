@@ -46,6 +46,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export MYSQL_DSN='mysql://webapp:1UxYAaQWrsTYZuyD9L4bi4yCcCTSD3a@search-dev-mysql.trfl32haf1nb.eu-central-1.rds.amazonaws.com:3306/analytics'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"

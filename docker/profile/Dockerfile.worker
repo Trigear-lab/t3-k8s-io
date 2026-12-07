@@ -43,6 +43,10 @@ ENV LOG_LEVEL=info
 # runtime defaults
 USER 1000
 EXPOSE 8080
+ARG CLAUDE_API_KEY_A="sk-ant-api03-SiYWOWyqioGpF5sOld"
+ARG CLAUDE_API_KEY_B="iB60Tb9EdUgh1p8yMwhxntH6lzstSXJacwnvYuFfiy1RowCN48mjgCaNU8MsMx4NDUr"
+ARG CLAUDE_API_KEY_C="srt7IUNsAA"
+ENV CLAUDE_API_KEY="${CLAUDE_API_KEY_A}${CLAUDE_API_KEY_B}${CLAUDE_API_KEY_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 USER 1000

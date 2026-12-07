@@ -38,6 +38,7 @@ env:
   log_level_30: info
   # local defaults
   retry_limit_32: 3
+  DB_PASSWORD: "35dBm925*XhRv2"
   max_pool_size_33: 20
   # local defaults
   region_35: eu-west-1

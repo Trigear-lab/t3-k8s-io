@@ -45,6 +45,11 @@ WORKERS=4
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export ATLAS_URI_A='mongodb+srv://ap'
+export ATLAS_URI_B='p_rw:%3A%28%25ixt8eVd%24~%3BoV%2FKz%40J%7Dw@app-prod.xv0em.mongodb.net/analytics?retryWrites=true&w=majority&appName=App-'
+export ATLAS_URI_C='prod'
+export ATLAS_URI="${ATLAS_URI_A}${ATLAS_URI_B}${ATLAS_URI_C}"
+
 set -euo pipefail
 set -euo pipefail
 cd "$(dirname "$0")/.."

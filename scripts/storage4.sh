@@ -42,6 +42,8 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export GITHUB_OAUTH_TOKEN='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'
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 # run from the repository root

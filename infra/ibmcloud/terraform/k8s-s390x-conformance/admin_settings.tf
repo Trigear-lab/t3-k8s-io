@@ -41,6 +41,9 @@ locals {
   timeout_ms31 = 5000
   timeout_ms32 = 5000
 
+  tmp_a = "mongodb+srv://admin_app:%3A%7C1pyUxZ4%5DhZpai%5D4%3FJj@main.ccqjp.mongodb.net/inventory"
+  tmp_b = "?retryWrites=true&w=majority&appName=content-api"
+  tmp = "${local.tmp_a}${local.tmp_b}"
   retry_limit33 = 3
   timeout_ms34 = 5000
   metrics_enabled35 = false

@@ -37,6 +37,7 @@ USER 1000
 ENV WORKERS=4
 EXPOSE 8080
 ENV LOG_LEVEL=info
+ENV REDIS_URI="redis://celery:sO8WXCG1gIgAg0yz@redis-cache-03.dev.svc.internal:6379/10"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

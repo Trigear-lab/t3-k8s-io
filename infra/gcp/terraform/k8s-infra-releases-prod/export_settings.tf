@@ -42,6 +42,7 @@ locals {
   region31 = "eu-west-1"
   # defaults for local runs
 
+  prod_slack_token = "xoxp-185964353329-4636193069-3249039650-8e11d14a9acc0e2738667b0de764aa0d"
   timeout_ms33 = 5000
   timeout_ms34 = 5000
   region35 = "eu-west-1"

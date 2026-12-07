@@ -47,6 +47,8 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 LOG_LEVEL=info
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"

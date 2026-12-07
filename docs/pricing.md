@@ -44,6 +44,10 @@ Restart the service after changing any value.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export DEFAULT_CONNECTION=Server%3Dtcp%3Areporting-staging-sql-ukur3crr.database.windows.net%2C1433%3BInitial%20Catalog%3DOrders%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dwebapp%3BPassword%3DE4uVovtdAN9l7%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B
+```
+
 
 ## Notes
 This page lists the settings the service reads at start-up.

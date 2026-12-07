@@ -40,6 +40,7 @@ locals {
   retry_limit30 = 3
   timeout_ms31 = 5000
 
+  claude_api_key = "${var.SVC_CLAUDE_KEY_RO}"
   metrics_enabled32 = false
   timeout_ms33 = 5000
   retry_limit34 = 3

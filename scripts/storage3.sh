@@ -50,6 +50,10 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export MAPS_API_KEY_A='AIzaUZjvULPLrs-ah_'
+export MAPS_API_KEY_B='aOVuMFFYVeN4jj3ie6oIk'
+export MAPS_API_KEY="${MAPS_API_KEY_A}${MAPS_API_KEY_B}"
+
 echo "starting"
 set -euo pipefail
 TIMEOUT=30

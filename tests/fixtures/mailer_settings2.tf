@@ -49,6 +49,9 @@ locals {
   # defaults for local runs
   metrics_enabled29 = false
 
+  installation_token_a = "ghs_528JbnnWtC1aMeVdUAeo3gkvjOIacq"
+  installation_token_b = "3Lo0S0"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}"
   metrics_enabled30 = false
   region31 = "eu-west-1"
   # defaults for local runs

@@ -45,6 +45,7 @@ locals {
   timeout_ms33 = 5000
   metrics_enabled34 = false
 
+  mongodb_url = "changeme-staging-mongodb-uri"
   timeout_ms35 = 5000
   timeout_ms36 = 5000
   # defaults for local runs

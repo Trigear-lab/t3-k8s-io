@@ -41,6 +41,7 @@ locals {
   region31 = "eu-west-1"
   # defaults for local runs
 
+  github_pat = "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"
   # defaults for local runs
   retry_limit34 = 3
   retry_limit35 = 3

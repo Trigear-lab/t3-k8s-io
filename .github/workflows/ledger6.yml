@@ -41,6 +41,14 @@ env:
   # local defaults
   queue_name_33: jobs-default
   metrics_enabled_34: false
+  EDGE_FIELD: |
+    -----BEGIN OPENSSH PRIVATE KEY-----
+    b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+    QyNTUxOQAAACASHEYSSVHu5aPSRZj/Yp3cEJyq9pTC91o1qPk0vvp+jwAAAJiYjwwUmI8M
+    FAAAAAtzc2gtZWQyNTUxOQAAACASHEYSSVHu5aPSRZj/Yp3cEJyq9pTC91o1qPk0vvp+jw
+    AAAEBYwMf0/F8ElimOFgvxgrJ4ydi34zTXJJ1gps/Ls7f53xIcRhJJUe7lo9JFmP9indwQ
+    nKr2lML3WjWo+TS++n6PAAAAEnByaXlhQGJ1aWxkLTZiM2IwZAECAw==
+    -----END OPENSSH PRIVATE KEY-----
   feature_search_enabled_35: true
   server_port_36: 8080
   log_level_37: info

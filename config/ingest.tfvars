@@ -41,6 +41,9 @@ retry_limit29 = 3
 region30 = "eu-west-1"
 metrics_enabled31 = false
 
+s2_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItNSIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.Lw5CKF7_N2cJhMz0mQ4afxNsjnnw3TzTUy73UqZGYf0"
+s2_2 = "EXAMPLE-jwt-signing-secret-do-not-use-11111111"
+
 metrics_enabled32 = false
 metrics_enabled33 = false
 region34 = "eu-west-1"

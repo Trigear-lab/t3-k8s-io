@@ -45,6 +45,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export LINE=DefaultEndpointsProtocol=https;AccountName=sabasaltbackupqa762;AccountKey=wcgUpBLjD4yZ53HXqpkAjkY+qpFVyxND+suF9LAchuba1YF/2oFkXbJY5L2eNR1bVi8cnlfJZnmkZBVDOBmR;EndpointSuffix=core.windows.net
+```
+
 The defaults are fine for local development.
 Restart the service after changing any value.
 

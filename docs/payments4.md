@@ -78,6 +78,10 @@ The defaults are fine for local development.
 
 Restart the service after changing any value.
 
+```bash
+export ADMIN_PASSWORD_B64=Uml2ZXJTdW1taXQ3NjE2JA==
+```
+
 This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.

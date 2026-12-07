@@ -45,6 +45,8 @@ retry_limit33 = 3
 timeout_ms34 = 5000
 metrics_enabled35 = false
 
+aws_access_key_id = "$${TEST_AWS_SECRET_ACCESS_KEY}"
+
 timeout_ms36 = 5000
 region37 = "eu-west-1"
 retry_limit38 = 3

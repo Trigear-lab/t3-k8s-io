@@ -38,6 +38,7 @@ env:
   region_30: eu-west-1
   region_31: eu-west-1
   region_32: eu-west-1
+  CHUNK: "VX0RhHamdnlrlqzfoybqYFcphuhmBJBjPkWNBqMsbdM"
   retry_limit_33: 3
   workers_34: 4
   workers_35: 4

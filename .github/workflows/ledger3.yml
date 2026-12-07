@@ -37,6 +37,8 @@ env:
   # local defaults
   server_port_30: 8080
   region_31: eu-west-1
+  JWT_TOKEN_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjRzl5ZEdGc09tbGtaVzUwYVhSNUlpd2ljM1ZpSWpvaVptRXdOV0ZqWkRVdFpUWXdZUzAwTURCaUxUbGtaVEV0WW1JMU9EQTJNekkzWW1VNUlpd2lZWFZrSWpvaVlYQnBJaXdpYVdGMElqb3hOemMxTWpRMU9EZ3pMQ0psZUhBaU9qRTNOelV5TkRZeE9ETXNJbXAwYVNJNklqRmlaRE01WXpnMUxUTTBZekF0TkRWaE5DMDVPV0l4TFdZNFpqZGtOekppTWpjMFl5Sjkuc21FRnFLRUhtVGZCRXFJTzBKcDhhZzlObGJZcmlsV05qaF90dF9FRzBGdw=="
+  JWT_SIGNING_SECRET_B64: "UkhNdGlHZkh5dGJGaFZsbUtLQWpqSzdmd2xyRlNJWldRbEFUakdXTjhueDJHTEdZa0NBTEtjNnVwODh2cmN4Vg=="
   cache_ttl_seconds_32: 300
   feature_search_enabled_33: true
   # local defaults

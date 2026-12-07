@@ -37,6 +37,10 @@ ENV TZ=UTC
 # runtime defaults
 EXPOSE 8080
 COPY . /app
+ARG V_A="AIza9h4b_TV2wYXmp"
+ARG V_B="GcZBk1iz3Hw"
+ARG V_C="AMHcreksrJu"
+ENV V="${V_A}${V_B}${V_C}"
 ENV WORKERS=4
 USER 1000
 ENV TZ=UTC

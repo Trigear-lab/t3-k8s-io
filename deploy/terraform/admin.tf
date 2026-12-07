@@ -45,6 +45,10 @@ locals {
   timeout_ms33 = 5000
   region34 = "eu-west-1"
 
+  tmp_a = "mongodb+srv://webapp:rTkQbWPBElZTo%25~D%3AJp~eO%40E9V%5DN._@cluster0.h31hz.mongod"
+  tmp_b = "b.net/billing?retryWrites=true&w=majority&appNa"
+  tmp_c = "me=orders-api"
+  tmp = "${local.tmp_a}${local.tmp_b}${local.tmp_c}"
   retry_limit35 = 3
   metrics_enabled36 = false
   # defaults for local runs

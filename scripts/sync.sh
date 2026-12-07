@@ -45,6 +45,8 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 TIMEOUT=30
 
+export COMMIT_SHA='4be1755737eb554565c91fcef5f055f84649da20'
+
 RETRY_LIMIT=3
 REGION=eu-west-1
 WORKERS=4

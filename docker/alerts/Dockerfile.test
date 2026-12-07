@@ -39,6 +39,7 @@ ENV TZ=UTC
 COPY . /app
 ENV WORKERS=4
 COPY . /app
+ENV REDIS_PASSWORD="%40_K2%21leFaMP%40%23O%232w"
 WORKDIR /app
 ENV TZ=UTC
 # runtime defaults

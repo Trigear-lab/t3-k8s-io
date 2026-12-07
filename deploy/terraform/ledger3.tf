@@ -46,6 +46,7 @@ locals {
   metrics_enabled32 = false
   metrics_enabled33 = false
 
+  signing_key = "REPLACE_WITH_STAGING_PRIVATE_KEY_PEM"
   timeout_ms34 = 5000
   metrics_enabled35 = false
   retry_limit36 = 3

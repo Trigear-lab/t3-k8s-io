@@ -52,6 +52,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 
 
+```bash
+export POSTGRES_URL=postgres://migrator:-%2C8BG%21rL%2FRWa@pg-catalog-05.prod.db.internal:5432/app_production
+```
+
 Restart the service after changing any value.
 ## Local setup
 ## Notes

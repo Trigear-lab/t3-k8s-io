@@ -42,6 +42,8 @@ metrics_enabled32 = false
 # defaults for local runs
 # defaults for local runs
 
+item = "redis://default:9%3D%2FP%25z%3Ai%5D%255muC%26TG@redis-leaderboard-04.dev.platform.internal:6379"
+
 region35 = "eu-west-1"
 # defaults for local runs
 retry_limit37 = 3

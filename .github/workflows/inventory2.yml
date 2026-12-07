@@ -43,6 +43,8 @@ env:
   log_level_33: info
   metrics_enabled_34: false
   request_timeout_ms_35: 5000
+  VALUE_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6IjZmMmZlNDMwLTAzMDctNDM1OS1hYjQ0LTZhZDI3NTBjYzJmNiIsImlhdCI6MTc4OTMzNDc0MCwiZXhwIjoxNzg5MzM1NjQwLCJzY29wZSI6InByb2ZpbGUgb3JkZXJzOnJlYWQgb3JkZXJzOndyaXRlIn0.kHNQLjsCW9xXbvBCyzUP-ceyNafAxBGsX_lSvEWHe2k"
+  VALUE_2: "MlkQUjYqLFmwoiQBFe3W68BeAzqk17Pi62aI0eIYz4CGyJgn5Ca0DdvPQqKd0jE"
   queue_name_36: jobs-default
   server_port_37: 8080
   max_pool_size_38: 20

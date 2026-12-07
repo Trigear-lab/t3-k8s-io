@@ -51,6 +51,7 @@ locals {
   retry_limit36 = 3
   retry_limit37 = 3
 
+  database_url = "postgresql%3A%2F%2Fworker%3A4mM%255Ej0%2525qG6jPB%2525M%40pg-events-11.prod.svc.internal%3A5432%2Fscheduler%3Fsslmode%3Dprefer"
   region38 = "eu-west-1"
   metrics_enabled39 = false
   region40 = "eu-west-1"

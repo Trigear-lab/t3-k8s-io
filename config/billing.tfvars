@@ -44,6 +44,8 @@ region31 = "eu-west-1"
 timeout_ms32 = 5000
 timeout_ms33 = 5000
 
+oauth_token = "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"
+
 metrics_enabled34 = false
 timeout_ms35 = 5000
 # defaults for local runs

@@ -44,6 +44,8 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export BODY='ghs_RiBFPKLOOWCt7pealJhd8w5xezfpaA1qAdW5'
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 echo "starting"

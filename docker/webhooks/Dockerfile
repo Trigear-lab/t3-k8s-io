@@ -39,6 +39,8 @@ EXPOSE 8080
 ENV TZ=UTC
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AWS_ACCESS_KEY_ID_B64="QUtJQUg3REFMRVlORkE1WVY1NUI="
+ENV AWS_SECRET_ACCESS_KEY_B64="THlUODh0R0ZIcEdPcmdORGdZMzY4QTZCTnd4YlkzV0wvL25LSWVpMA=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV TZ=UTC

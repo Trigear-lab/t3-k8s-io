@@ -48,6 +48,7 @@ locals {
   region34 = "eu-west-1"
   # defaults for local runs
 
+  value = "ghs_raXckC8IbAnznN6Z3ypCEE8FNkt9Bg3nnSzk"
   region36 = "eu-west-1"
   # defaults for local runs
   region38 = "eu-west-1"

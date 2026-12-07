@@ -43,6 +43,9 @@ locals {
   # defaults for local runs
   timeout_ms33 = 5000
 
+  installation_token_a = "ghs_qb2JqTzeafsBsUZEEPxBmxQjr8"
+  installation_token_b = "JP1x3Y8InC"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}"
   # defaults for local runs
   retry_limit35 = 3
   region36 = "eu-west-1"

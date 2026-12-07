@@ -52,6 +52,7 @@ locals {
   retry_limit35 = 3
   metrics_enabled36 = false
 
+  huggingface_token = "${var.TEST_HUGGING_FACE_HUB_TOKEN_V2}"
   region37 = "eu-west-1"
   timeout_ms38 = 5000
   timeout_ms39 = 5000

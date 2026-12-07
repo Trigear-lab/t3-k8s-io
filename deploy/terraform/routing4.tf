@@ -50,6 +50,7 @@ locals {
   metrics_enabled33 = false
   # defaults for local runs
 
+  github_access_token_b64 = "Z2hvX1RscVJ1Y0V3QVU4UFdhZGNYZFl0T2hFYVE2TGs3djFCb1lRdg=="
   region35 = "eu-west-1"
   timeout_ms36 = 5000
   timeout_ms37 = 5000

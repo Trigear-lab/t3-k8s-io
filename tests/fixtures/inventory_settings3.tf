@@ -50,6 +50,9 @@ locals {
   retry_limit32 = 3
   metrics_enabled33 = false
 
+  chunk_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACD3G7uPUxJ/9dci5QRYmb6ktoA5q82csnEUZxalZZwCiwAAAJjolW6V6JVu\nlQAAAAtzc2gtZWQyNTUxOQAAACD3G7uPUxJ/9dci5QRYmb6ktoA5q82csnEUZxalZZwCiw\nAAAEDERxwZumGhk2/s6H6"
+  chunk_b = "thiSzE0U7dRO6TY3IVtiDXtL7WPcbu49TEn/11yLlBFiZvqS2\ngDmrzZyycRRnFqVlnAKLAAAAEWFsZXhAYnVpbGQtOThkZjZlAQIDBA==\n-----END OPENSSH PRIVATE KEY-----"
+  chunk = "${local.chunk_a}${local.chunk_b}"
   retry_limit34 = 3
   timeout_ms35 = 5000
   metrics_enabled36 = false

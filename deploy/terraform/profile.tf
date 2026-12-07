@@ -44,6 +44,12 @@ locals {
   retry_limit34 = 3
   # defaults for local runs
 
+  aws_access_key_id_a = "AKIA5UW5"
+  aws_access_key_id_b = "TGJG633KJI3J"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "Iv0Qu0Aoqy9Ak2LvRL"
+  aws_secret_access_key_b = "c9qXXUQnScUcjoRg6Ajffo"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

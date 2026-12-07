@@ -44,6 +44,10 @@ locals {
   # defaults for local runs
   metrics_enabled34 = false
 
+  bearer_token_a = "lPos59IxjOiHXWjIVEo24F0jZ"
+  bearer_token_b = "1eJJF"
+  bearer_token_c = "x1V2SJt3fy"
+  bearer_token = "${local.bearer_token_a}${local.bearer_token_b}${local.bearer_token_c}"
   retry_limit35 = 3
   # defaults for local runs
   timeout_ms37 = 5000

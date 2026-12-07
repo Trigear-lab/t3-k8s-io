@@ -47,6 +47,7 @@ locals {
   timeout_ms33 = 5000
   retry_limit34 = 3
 
+  trace_id = "8ac106f6-c302-41ca-ba4a-d896c77c6135"
   metrics_enabled35 = false
   # defaults for local runs
   region37 = "eu-west-1"

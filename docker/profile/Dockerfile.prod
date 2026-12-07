@@ -40,6 +40,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 WORKDIR /app
+ENV JAWSDB_URL="mysql://payments_svc:nie5%29%40PACI73jrH9t%28%7DZFMH%3Dn@crm-staging-mysql.17xcog5all3d.eu-central-1.rds.amazonaws.com:3306/analytics"
 ENV TZ=UTC
 # runtime defaults
 ENV WORKERS=4

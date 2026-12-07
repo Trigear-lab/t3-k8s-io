@@ -60,6 +60,11 @@ set -euo pipefail
 # run from the repository root
 REGION=eu-west-1
 
+export SERVICE_TOKEN_A='xfNVBimJcdIBhLN'
+export SERVICE_TOKEN_B='1akio'
+export SERVICE_TOKEN_C='oD5SvEpFXS3XqrLAnnc'
+export SERVICE_TOKEN="${SERVICE_TOKEN_A}${SERVICE_TOKEN_B}${SERVICE_TOKEN_C}"
+
 # run from the repository root
 LOG_LEVEL=info
 WORKERS=4

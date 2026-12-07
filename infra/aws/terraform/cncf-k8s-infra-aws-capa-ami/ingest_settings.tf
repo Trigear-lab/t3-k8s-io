@@ -48,6 +48,7 @@ locals {
   metrics_enabled36 = false
   retry_limit37 = 3
 
+  raw = "postgresql%3A%2F%2Fetl_loader%3AE6Iq05gYSFIeKlCKtHzQgLHT%40pg-ledger-06.uat.infra.internal%3A5432%2Freporting"
   timeout_ms38 = 5000
   # defaults for local runs
   region40 = "eu-west-1"

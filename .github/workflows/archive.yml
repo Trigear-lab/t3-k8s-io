@@ -51,6 +51,20 @@ env:
   workers_31: 4
   retry_limit_32: 3
   feature_search_enabled_33: true
+  META: |
+    {
+      "type": "service_account",
+      "project_id": "basalt-dev-924797",
+      "private_key_id": "649fe87163a3ff457be56cda73ae0885c9942404",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC1svUtgQqciWO9\nyv2KCuWb2FEtkmkl/d8F5lnKPRxd3wC4r+UwLn/cdq1Jv/KtujCEng/8swTDqlMm\nxPzuUcm+Oh2fUa3/HNcMbSWZsEQGvKHOS1HCXQeFryhbf9yfE2n6ZQ2N9aFSpGUF\n3myz0VTuwqg6U475+LF5AIicrS7QSZvTi0OUrNv66cvwXESLa4yRQ/iOM32zB0x3\niFl82ESTmaprNN68QzwJNvC5A4bPnzUlcdjlARdAk6a7indZJ4u2RCmOJF5lIZeQ\nzWIX/OPa/1M3TXL4hsNB89PhDWvKwvmsu0Qh2A2XwS0NzfvmgaxO/JXMvtY/7s82\ngpasgbl7AgMBAAECggEBAJfuXDUAge8CsvQwmHClS/lUmAyTMHkkHyi/xLTnBKE5\np1DHQ81WFHQ0iBHy/ulllsxNnvCegI1cDsuMTDK7EQaPcdWWZve7Fda+LYKlcTxw\n3puxP1xWjcOrAwP/lmstwKAvf3YEvjBsZkzR//McRvierCyZUiSTX1Ler1zTMyHW\nAlbgP/+IVYvkY48LktAPqEZHO+fWGChf6NJD/UrmnMkwQcwBwjCuBs4IE9Zz59H7\nIES8ZxBCWZO22KJY/VlqMCIn6VVtKJzAlPifWMX6/1skgrjrGIk4nMhrOLWcHMvZ\nHVc9rPWFwgzwth9HBjSbunG/wdfvKQGa4vWtm5gDigECgYEA2G94jpoOd5QyLGh6\nrxIBPIDeDEtMUYi5Q41UCNdbWrFQyscOVbnO2JQDgQKPjhsHoSp8dbYsFRvxI2qS\nt7tuUnQho7XTptwJJ0jZHROOh0/MWJgb3FD6942oKqMDDp0VTt2x7kpASiaMBhUn\notIQxccyqxXS1/UlwFxRwIcuvMsCgYEA1untrSG+9QMcdMLIr25XcC0tVMIvAIWH\nu2UGRkMbHKLqRTyJuscuZIXMp2d8kz/m8jvaMzZpetPCXwWxRA1bTMijLeITlceJ\n96zW0FDzrkkbXqRcfCy8RuDhcaDnq9jj9qw6koUP6tHqBQmOLgwipb0b0fAr5T/H\nndYAns7/kBECgYEAmhI4MuNOGye+08gIVaougSCHcR8FFCGNKJ5pzOVpXdVN2xv6\ng2IC8j/jgqoNAS8SrlLtSGpHVTuP3BNYoDxn24BaFg0wvt5yEaoVDFLIqmBO6l5V\nru9iyGjp5ngmi/ecnIjKygPHYkGwegADOC/ryq7zzcB6WEtl9VqCw9g3mCMCgYBC\nViCT8TelHxm4fKs/YzrAGGHGqM2jRpQ35p4CMBJ9S1gumNoWega65oXeIlZUiUP6\n/ziB2EjErfpwJCysSccls0STFBZhhB71ATepQ2OEJ3K4Stl1RsWyxxUvYrA/3gm3\niT/nHAVmwPaQKXvmgL5tFCszKQQTlhVChdzZKCHAUQKBgCaS+94Zqhe7Z0yhErP+\nIrlOitgu9Rw3eVWXbjLIH9rKt86mtc/6xv+dN69Rhg6hER3oX59jne69QrJHjV/v\nHB8sQVdUeNfFYqw9KfbDflhCsvucP/EJuun1sFNBXc/9XT+lYCmaY3x/lN+M4ffJ\nVJ1QiBH5MWjKq4WUuM6ZQRyJ\n-----END PRIVATE KEY-----\n",
+      "client_email": "scheduler@basalt-dev-924797.iam.gserviceaccount.com",
+      "client_id": "198145314199426428979",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40basalt-dev-924797.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   feature_search_enabled_34: true
   # local defaults
   workers_36: 4

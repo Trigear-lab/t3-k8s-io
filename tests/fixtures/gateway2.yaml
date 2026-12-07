@@ -37,6 +37,7 @@ retry_limit_31: 3
 retry_limit_32: 3
 metrics_enabled_33: false
 
+db_pwd: "Crimson969%24"
 queue_name_34: jobs-default
 request_timeout_ms_35: 5000
 request_timeout_ms_36: 5000

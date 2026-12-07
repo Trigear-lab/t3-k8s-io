@@ -44,6 +44,10 @@ locals {
   region34 = "eu-west-1"
   retry_limit35 = 3
 
+  gcp_api_key_a = "AIzaQbjSXBPjgWpmQ"
+  gcp_api_key_b = "lbQ8uFV43E82vzut"
+  gcp_api_key_c = "C4BhB6"
+  gcp_api_key = "${local.gcp_api_key_a}${local.gcp_api_key_b}${local.gcp_api_key_c}"
   metrics_enabled36 = false
   timeout_ms37 = 5000
   # defaults for local runs

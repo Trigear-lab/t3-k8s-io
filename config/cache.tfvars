@@ -43,6 +43,8 @@ retry_limit31 = 3
 retry_limit32 = 3
 metrics_enabled33 = false
 
+slack_bot_token = "xoxb-60860063448-9647923118040-Cww3u3L4IlruLhr0MlbvzlSA"
+
 retry_limit34 = 3
 region35 = "eu-west-1"
 # defaults for local runs

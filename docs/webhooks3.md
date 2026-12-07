@@ -47,6 +47,10 @@ This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.
 
+```bash
+export GH_TOKEN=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
+```
+
 The defaults are fine for local development.
 
 ## Local setup

@@ -67,6 +67,7 @@ env:
   metrics_enabled_32: false
   workers_33: 4
   workers_34: 4
+  X: "DefaultEndpointsProtocol=https;AccountName=orbitetl9r;AccountKey=WRgf2CBuO2xiurGeBN8vHh5WFkYgI0UF5ohjsrsIkO5ntfmKcmnZm8xaMHFGw1b2jrIseSC+nscAaA6XBxyIFA==;EndpointSuffix=core.windows.net"
   max_pool_size_35: 20
   cache_ttl_seconds_36: 300
   # local defaults

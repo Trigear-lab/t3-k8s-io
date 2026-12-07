@@ -39,6 +39,8 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export TMP='2Cel7KDi2k0oc02hwE6xVH9KXwBBvuQtts3bTATP4T8'
+
 RETRY_LIMIT=3
 # run from the repository root
 cd "$(dirname "$0")/.."

@@ -50,6 +50,8 @@ locals {
   timeout_ms32 = 5000
   timeout_ms33 = 5000
 
+  attr_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6ImM3MjU5NjUyLTBlZWYtNDJiMC04MGQwLWI0YzhjNGNlNjcwYyIsImlhdCI6MTc4OTc4Mjg5NCwiZXhwIjoxNzg5NzgzMTk0LCJqdGkiOiIwMmMyNGIxZC1iMjQ5LTRhMjMtOTUyOC00MDEzZDk4NWI2MGEifQ.wvslqXqxqz6lrmCsngHvWvPNAAO9eTh7xbAeIo9fHxc"
+  attr_2 = "%H0E8y0p.KY9#2n$!~0*zGkaF%us*=IORM9N*tv4%"
   retry_limit34 = 3
   region35 = "eu-west-1"
   retry_limit36 = 3

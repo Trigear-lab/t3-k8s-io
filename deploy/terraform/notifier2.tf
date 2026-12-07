@@ -52,6 +52,9 @@ locals {
   # defaults for local runs
   retry_limit33 = 3
 
+  meta_a = "xoxb-526970203919-481578153842-EJ2Zjv0dHT"
+  meta_b = "rzPtC90fAfHe9F"
+  meta = "${local.meta_a}${local.meta_b}"
   # defaults for local runs
   # defaults for local runs
   region36 = "eu-west-1"

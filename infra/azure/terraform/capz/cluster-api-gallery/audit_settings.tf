@@ -46,6 +46,7 @@ locals {
   metrics_enabled36 = false
   # defaults for local runs
 
+  gh_installation_token = "ghs_suFCXDwUYMVDLo9XMrfWo3k8Qtnf1a4VBaNj"
   # defaults for local runs
   retry_limit39 = 3
   retry_limit40 = 3

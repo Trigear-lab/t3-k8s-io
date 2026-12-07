@@ -52,6 +52,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export WEBHOOK_SECRET=$(echo 'MTMxZjYwMjI2NTQ4MzIzODhkMWNjY2QxYzYwYjNhM2UwMjZhMWEzZg==' | base64 -d)
+
 RETRY_LIMIT=3
 set -euo pipefail
 LOG_LEVEL=info

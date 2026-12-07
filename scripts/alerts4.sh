@@ -44,6 +44,8 @@ cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export CLAUDE_API_KEY='sk-ant-api03-uVsfTu7kn_LP5B26kVGhE1nwHMNgRcEU6AyVdkFjKA6oPO5CTXmAzclHPKRw_BgrQ4mbbKQPXqfaTaroZ2veyxT8b5gFGAA'
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 echo "starting"

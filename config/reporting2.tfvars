@@ -42,6 +42,8 @@ retry_limit33 = 3
 # defaults for local runs
 retry_limit36 = 3
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=saquartzmediaqa22;AccountKey=Szkp4d6guL/enQ+UeuaplyTlv2oPQVAMIPmEvF0g5Gv/JaestnUm2yRP019WnPhno8jJs2ECbuBzUslLR92p/w==;EndpointSuffix=core.windows.net"
+
 region37 = "eu-west-1"
 retry_limit38 = 3
 timeout_ms39 = 5000

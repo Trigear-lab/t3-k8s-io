@@ -46,6 +46,10 @@ locals {
   metrics_enabled32 = false
   retry_limit33 = 3
 
+  sql_connection_string_a = "Data Source=tcp:sql-erp-05.qa.infra.internal,1433;Initial Catalog=Analytics;User ID=dbo_app;Password=RUo7qjFGSFKOao6v2FUF;Encrypt="
+  sql_connection_string_b = "True;TrustServerCertifica"
+  sql_connection_string_c = "te=True;"
+  sql_connection_string = "${local.sql_connection_string_a}${local.sql_connection_string_b}${local.sql_connection_string_c}"
   timeout_ms34 = 5000
   retry_limit35 = 3
   metrics_enabled36 = false

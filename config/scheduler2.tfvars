@@ -43,6 +43,9 @@ metrics_enabled33 = false
 region34 = "eu-west-1"
 metrics_enabled35 = false
 
+aws_access_key_id = "AKIAPYKKEUPPBWN2XKKV"
+aws_secret_access_key = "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"
+
 # defaults for local runs
 retry_limit37 = 3
 metrics_enabled38 = false

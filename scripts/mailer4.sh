@@ -52,6 +52,8 @@ set -euo pipefail
 REGION=eu-west-1
 echo "starting"
 
+export OPS_SERVICE_TOKEN='kyRhyLwvq4b3VfQlpe9ATDyW9dUa15oEJ67ilMxZcl'
+
 RETRY_LIMIT=3
 REGION=eu-west-1
 # run from the repository root

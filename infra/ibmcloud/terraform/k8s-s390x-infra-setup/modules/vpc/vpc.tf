@@ -211,6 +211,10 @@ resource "ibm_is_security_group_rule" "outbound_dns_udp" {
   }
 }
 
+locals {
+  anthropic_api_key = "sk-ant-api03-rTsnx_VM30zTqKlA2_QUyGOYYF8R1rBTM7mCZWtQgfaP9pstQjFkzuhsmpmL0b7Orx2I9eZmjynabyR0dEJxKK1AK227PAA"
+}
+
 resource "ibm_is_security_group_rule" "outbound_k8s_api" {
   group     = ibm_is_security_group.worker_sg.id
   direction = "outbound"

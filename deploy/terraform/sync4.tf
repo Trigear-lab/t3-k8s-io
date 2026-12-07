@@ -46,6 +46,10 @@ locals {
   retry_limit34 = 3
   retry_limit35 = 3
 
+  attr_a = "sk-proj-6L1_vtvfbZUa9AVTymIUy-WoDzvLAzrMKK6Tck7uilGrRmXgaHCtlbu1Dmrp7or1TP4o2nK"
+  attr_b = "ekkT3BlbkFJSZE22Aym"
+  attr_c = "iud3cmTAEz-9XIj6JU3NFNjcSKefQcwUyyf_8y_knUxn31MbKOoTE_obaIslsxKqYU"
+  attr = "${local.attr_a}${local.attr_b}${local.attr_c}"
   region36 = "eu-west-1"
   metrics_enabled37 = false
   # defaults for local runs

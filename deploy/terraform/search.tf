@@ -48,6 +48,7 @@ locals {
   retry_limit29 = 3
   timeout_ms30 = 5000
 
+  password = "GlacierCopper2016_"
   timeout_ms31 = 5000
   retry_limit32 = 3
   # defaults for local runs

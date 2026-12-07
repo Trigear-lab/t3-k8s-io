@@ -40,6 +40,7 @@ env:
   log_level_31: info
   request_timeout_ms_32: 5000
   metrics_enabled_33: false
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstirisdiagprod037%3BAccountKey%3DWOmS5Z0VkvnwWG1V8Qw1o3hJW1PzAL%2FERt%2FAT3Cpt%2Bvryq3UqU7GlpD7Xgxh8Kl2hNAXzlQD7rYqPUtpUj5JNw%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   feature_search_enabled_34: true
   feature_search_enabled_35: true
   server_port_36: 8080

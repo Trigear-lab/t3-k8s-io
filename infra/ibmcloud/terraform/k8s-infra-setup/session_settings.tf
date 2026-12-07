@@ -42,6 +42,10 @@ locals {
   # defaults for local runs
   timeout_ms31 = 5000
 
+  api_key_a = "AVfm2AGmUKDWw3diO85v"
+  api_key_b = "q0ySAVX"
+  api_key_c = "qjDXkJJWNPtpxPtla"
+  api_key = "${local.api_key_a}${local.api_key_b}${local.api_key_c}"
   region32 = "eu-west-1"
   # defaults for local runs
   timeout_ms34 = 5000

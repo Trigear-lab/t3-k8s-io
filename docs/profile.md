@@ -45,6 +45,11 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export BODY_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6IjQ5MDU4OTE2IiwiaWF0IjoxNjkxNDY0NDc0LCJleHAiOjE2OTIwNjkyNzQsInNjb3BlIjoicHJvZmlsZSJ9.k5k7jP2-sNl05sFRZQNUxa87my4hDxBMLeDf57s1fMs
+export BODY_2=CfMgvp2F5n3XGlvBla0ulU6rbPiu5MN90w3y5fwSTtEqXBcqMMOR
+```
+
 ## Local setup
 The defaults are fine for local development.
 The defaults are fine for local development.

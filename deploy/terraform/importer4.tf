@@ -44,6 +44,7 @@ locals {
   retry_limit32 = 3
   metrics_enabled33 = false
 
+  part1 = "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"
   # defaults for local runs
   timeout_ms35 = 5000
   retry_limit36 = 3

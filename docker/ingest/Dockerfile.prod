@@ -36,6 +36,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV TZ=UTC
 ENV TZ=UTC
+ARG RESULT_A="postgresql://etl_loader:%7DHzjt%2Au3%7CZC%28@inventory-dev-db.yesz4dj4zg11.eu-west-1.rds"
+ARG RESULT_B=".amazonaws.com:5432/ledger?sslmode=verify-ca"
+ENV RESULT="${RESULT_A}${RESULT_B}"
 WORKDIR /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

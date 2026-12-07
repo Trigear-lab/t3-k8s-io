@@ -42,6 +42,7 @@ locals {
   timeout_ms30 = 5000
   retry_limit31 = 3
 
+  client_secret = "NWV3Q~-w0cAZx4eXRHXRTkeiUsSCn4uE12umZz~5"
   region32 = "eu-west-1"
   # defaults for local runs
   metrics_enabled34 = false

@@ -190,6 +190,11 @@ output "name" {
 # Request tag Service Control Policy
 # --------------------------------- #
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiODY2MjAwMDYtMjA4MS00YjQ2LTgxYmEtMDg5MjcwMGY2Y2FkIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTcwMzI2NzgxOCwiZXhwIjoxNzAzMjk2NjE4LCJzY29wZSI6IndyaXRlIG9yZGVyczpyZWFkIHByb2ZpbGUifQ.xggOPlJLh8CjLQskGFc24YloVQPlsVOM5_2jxHFNoOo"
+  jwt_signing_secret = "JI8a_&Ptq_koMpSqSgF!50dtr7#^KN18vNx3qo6wp^"
+}
+
 data "aws_iam_policy_document" "request_tag" {
   statement {
     sid       = "RequestTag"

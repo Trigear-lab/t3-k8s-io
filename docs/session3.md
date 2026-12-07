@@ -52,6 +52,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
+```bash
+export ARG0=mongodb+srv://admin_app:9I18PhQJGiZJ3oI5ua~%3BYd%24buiZR@core.cd178.mongodb.net/?retryWrites=true&w=majority
+```
+
 ## Local setup
 The defaults are fine for local development.
 ## Local setup

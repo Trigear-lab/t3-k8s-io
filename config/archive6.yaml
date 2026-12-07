@@ -53,6 +53,7 @@ region_32: eu-west-1
 region_33: eu-west-1
 server_port_34: 8080
 
+rq_redis_url: "rediss://cache_rw:4bZpU.BdGA%234W%7CS@redis-jobs-07.dev.data.internal:6379/7"
 # local defaults
 metrics_enabled_36: false
 retry_limit_37: 3

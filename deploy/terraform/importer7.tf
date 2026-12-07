@@ -48,6 +48,7 @@ locals {
   region35 = "eu-west-1"
   # defaults for local runs
 
+  ldap_bind_password = "mx_MKfC%233Ytr-M%26"
   timeout_ms37 = 5000
   region38 = "eu-west-1"
   # defaults for local runs

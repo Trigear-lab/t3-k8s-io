@@ -46,6 +46,8 @@ timeout_ms34 = 5000
 metrics_enabled35 = false
 region36 = "eu-west-1"
 
+sqlalchemy_database_uri = "postgresql://worker:~L%3AQU446qeASIC%7C%29%26@customers-qa-db.x9uzhhf69rqq.ap-south-1.rds.amazonaws.com:5432/core"
+
 metrics_enabled37 = false
 timeout_ms38 = 5000
 metrics_enabled39 = false

@@ -40,6 +40,8 @@ WORKERS=4
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export DB_URL='mysql://app_ro:9Ax5q620slblnCuXQ7NU%5EhXML@shop-dev-mysql.jaabcsx04lqr.ap-south-1.rds.amazonaws.com:3306/wordpress'
+
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

@@ -36,6 +36,7 @@ ENV LOG_LEVEL=info
 USER 1000
 WORKDIR /app
 COPY . /app
+ENV JAWSDB_URL="mysql://reporting_ro:i6h6aDiPqe3l8fMwYj7GtpF0NeR9m@mysql-events-01.prod.db.internal:3306/customers"
 USER 1000
 ENV TZ=UTC
 ENV WORKERS=4

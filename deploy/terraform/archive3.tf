@@ -41,6 +41,7 @@ locals {
   # defaults for local runs
   retry_limit32 = 3
 
+  admin_password = ".LunarGranite2025$"
   region33 = "eu-west-1"
   metrics_enabled34 = false
   retry_limit35 = 3

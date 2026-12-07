@@ -45,6 +45,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export AZURE_STORAGE_ACCOUNT_KEY=zh5YZJHPTmVS2zBWHkLj3/VR+nTcQk2siNkCNo307cjCJDIqyKx036mS4Ksp/D0RTVfbS/h9RlwyiTttkGJ9tA==
+```
+
 
 ## Local setup
 ## Local setup

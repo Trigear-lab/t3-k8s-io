@@ -50,6 +50,8 @@ server_port_35: 8080
 workers_37: 4
 metrics_enabled_38: false
 
+aws_access_key_id_b64: "QUtJQVJBTEY2UzdMV1FNUklCTTY="
+aws_secret_access_key_b64: "RVh4d3lLa1BsYXQ0VVpkUkQ5M0dTbkF3c2dmVHBmV2gwZ0JaelEzQQ=="
 metrics_enabled_39: false
 retry_limit_40: 3
 max_pool_size_41: 20

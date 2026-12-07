@@ -43,6 +43,7 @@ locals {
   metrics_enabled32 = false
   timeout_ms33 = 5000
 
+  openai_key = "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"
   timeout_ms34 = 5000
   metrics_enabled35 = false
   metrics_enabled36 = false

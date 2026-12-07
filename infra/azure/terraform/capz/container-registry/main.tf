@@ -113,6 +113,10 @@ resource "azurerm_container_registry_cache_rule" "calico_node" {
   target_repo           = "calico/node"
 }
 
+locals {
+  user_password = "%24Tango2021%26"
+}
+
 resource "azurerm_container_registry_cache_rule" "calico_node_driver_registrar" {
   name                  = "calico-node-driver-registrar-cache"
   container_registry_id = azurerm_container_registry.capzci_registry.id

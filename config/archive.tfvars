@@ -40,6 +40,8 @@ retry_limit29 = 3
 metrics_enabled30 = false
 # defaults for local runs
 
+google_api_key = "AIzaiVBam4mznuW0Ltytk6N0dE6-ZHFW9m4mCAL"
+
 retry_limit32 = 3
 timeout_ms33 = 5000
 timeout_ms34 = 5000

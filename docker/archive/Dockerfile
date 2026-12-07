@@ -39,6 +39,7 @@ EXPOSE 8080
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AZURE_STORAGE_SAS_TOKEN="sv%3D2020-12-06%26ss%3Db%26srt%3Dsco%26sp%3Drw%26se%3D2022-04-24T18%3A55%3A59Z%26st%3D2021-04-24T18%3A55%3A57Z%26spr%3Dhttps%26sig%3Da8%252BV5Sa4kfkagU5699ja00HsD0TSES7QUfUA4O6qqDk%253D"
 USER 1000
 WORKDIR /app
 USER 1000

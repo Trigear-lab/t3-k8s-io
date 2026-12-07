@@ -34,6 +34,7 @@ EXPOSE 8080
 USER 1000
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV REDIS_CONNECTION="redis://:SAMPLE_PASSWORD4444@redis.example.com:6379/0"
 EXPOSE 8080
 ENV WORKERS=4
 ENV WORKERS=4

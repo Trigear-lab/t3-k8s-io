@@ -38,6 +38,7 @@ metrics_enabled_31: false
 # local defaults
 queue_name_33: jobs-default
 
+part1: "mysql://api_user:xbtP8eyC%40AKlmtVP%3F%3F%7C2pE3%28N%5BNi@mysql-search-01.dev.data.internal:3306/shop"
 max_pool_size_34: 20
 feature_search_enabled_35: true
 metrics_enabled_36: false

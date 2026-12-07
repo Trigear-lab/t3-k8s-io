@@ -40,6 +40,8 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 COPY . /app
+ENV VAL_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiIzMTQ3ODk3NiIsImlhdCI6MTc1NDk0MjgyOSwiZXhwIjoxNzU1MDI5MjI5fQ.4SGYkvLrRfRRtRfb3b2z2L9awbxd6TTKgg3fLpb8kJ8"
+ENV VAL_2="a&YpZo\$TF@OU\$me9sl0txJ7SI8F&Qs&vD#hEmyFBoXuHvp&Adlk250YR36qw_GUE"
 ENV WORKERS=4
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

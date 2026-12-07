@@ -54,6 +54,7 @@ locals {
   region36 = "eu-west-1"
   region37 = "eu-west-1"
 
+  prop = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEICba3XeXF3WGTo%2Bec1%2BwbkCIKUOyY97SEeKmQuruYgSVoAoGCCqGSM49%0AAwEHoUQDQgAESf8ozWsUdkxA7aBa4jliZzKmbTv%2F6f2F7dEwF7VbmEzmfIZBkeab%0AcrvoOMp1m1QO%2F6zxU7JTSl9GWF5o8Expfw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   # defaults for local runs
   region39 = "eu-west-1"
   # defaults for local runs

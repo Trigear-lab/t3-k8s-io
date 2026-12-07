@@ -50,6 +50,7 @@ env:
   metrics_enabled_29: false
   # local defaults
   metrics_enabled_31: false
+  AZURE_STORAGE_KEY: "um9Jc8HsN/g3PWkUbupO79LW5HAC0b0hYQCwbFsx8qqecjYUNnU2jUKOpqNAS4qF33HE0fpDMFJxq9Pq3m8yww=="
   log_level_32: info
   feature_search_enabled_33: true
   region_34: eu-west-1

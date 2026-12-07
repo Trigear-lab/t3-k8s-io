@@ -52,6 +52,11 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export CTX_VALUE_1_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKdmNtUmxjbk10WVhWMGFDSXNJbk4xWWlJNklqVTFOREkxTWpJaUxDSnBZWFFpT2pFM01EVTJNVFV3TmpFc0ltVjRjQ0k2TVRjd05UWXhPRFkyTVgwLi1DSkVobFNWaG1qXzZJdG14ZktyTjhfNWpJd2Z6Rmw4Tm1zZ2JjZF9KQXM=
+export CTX_VALUE_2_B64=YkVXVy5eTW1ubVIyMm0xelJySENmdSN5TGwxNUxMcXhpbj1sdEB3UGg0OTYtJFBoa2hVQQ==
+```
+
 
 
 This page lists the settings the service reads at start-up.

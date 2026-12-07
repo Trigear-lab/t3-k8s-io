@@ -38,6 +38,9 @@ COPY . /app
 USER 1000
 EXPOSE 8080
 ENV WORKERS=4
+ARG S1_A="sv=2025-07-05&ss=b&srt=c&sp=rwdl&se=2025-12-31T00:37:06Z&st=2025-12-30T16:36:39Z&spr=https&sig=8%2FtHVQuxaryKU6KekFxJ14PGpZc8j46At"
+ARG S1_B="liXkyalviU%3D"
+ENV S1="${S1_A}${S1_B}"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

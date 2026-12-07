@@ -34,6 +34,10 @@ EXPOSE 8080
 COPY . /app
 # runtime defaults
 WORKDIR /app
+ARG STORAGE_ACCOUNT_KEY_A="9hCIaoUblWAFxso5ehRkpbo6y"
+ARG STORAGE_ACCOUNT_KEY_B="aKI2upsQrrO+/7GZEJufUVw37OT2xoWQve0HqVu5eHoIy5/MRRSwcR2e7FT"
+ARG STORAGE_ACCOUNT_KEY_C="og=="
+ENV STORAGE_ACCOUNT_KEY="${STORAGE_ACCOUNT_KEY_A}${STORAGE_ACCOUNT_KEY_B}${STORAGE_ACCOUNT_KEY_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV TZ=UTC

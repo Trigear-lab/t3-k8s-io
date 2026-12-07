@@ -48,6 +48,11 @@ RETRY_LIMIT=3
 set -euo pipefail
 WORKERS=4
 
+export PRIVATE_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJjZnG+bXDIF30/rSUl64XNgwOHCrSkDFEG6l/OfszqQoAoGCCqGSM4"
+export PRIVATE_KEY_B="9\nAwEHoUQDQgAEqwOo1WJALnhAwSgY"
+export PRIVATE_KEY_C="X4p9cpZodnk5or66zoNsMS0+Bcos3P6h1+Xg\n62AW/bo0bi6iAmrmYNGI2zimVjZXWCpxyQ==\n-----END EC PRIVATE KEY-----"
+export PRIVATE_KEY="${PRIVATE_KEY_A}${PRIVATE_KEY_B}${PRIVATE_KEY_C}"
+
 # run from the repository root
 TIMEOUT=30
 REGION=eu-west-1

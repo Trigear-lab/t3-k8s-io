@@ -48,6 +48,9 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 set -euo pipefail
 
+export ENTRY_1='AKIA3ZYEJK64M6OENHMV'
+export ENTRY_2='QcAdsEE7Pw5FOjfPsdZ2tn8yV6lZO9Ok7NPKpa6H'
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 RETRY_LIMIT=3

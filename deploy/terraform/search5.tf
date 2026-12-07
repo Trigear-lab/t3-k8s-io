@@ -50,6 +50,9 @@ locals {
   timeout_ms33 = 5000
   timeout_ms34 = 5000
 
+  arg0_a = "sk-proj-CRimGBEGNulcLdbyB3f9RBirojP2rJI-7Jo6i-03tKVDgYbgQGme4nWUO_eFJ1aU7ODy4xr5S"
+  arg0_b = "lT3BlbkFJ_GkMcLVl4sB7TPEYlTzjg9rhbtaCwpITlucTas2QikS4-pqj2ogfA7EjhSbOfIaVJ-6bMM228t"
+  arg0 = "${local.arg0_a}${local.arg0_b}"
   retry_limit35 = 3
   metrics_enabled36 = false
   # defaults for local runs

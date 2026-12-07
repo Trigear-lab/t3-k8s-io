@@ -48,6 +48,7 @@ locals {
   region33 = "eu-west-1"
   metrics_enabled34 = false
 
+  azure_storage_account_key = "ojDqoARy/gMP8sKI1teQTv568CKn8hHI9vml7Y1woC5tMIW4vIzUS4zEDaKgJs5RvsXl0qbEUUJ08peTladftw=="
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

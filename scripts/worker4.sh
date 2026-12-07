@@ -53,6 +53,8 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export BATCH_FIREBASE_API_KEY='AIzaEXAMPLEOmz0raon9Ox_SAMPLEKEY0123456'
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 set -euo pipefail

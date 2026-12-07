@@ -45,6 +45,8 @@ region32 = "eu-west-1"
 region33 = "eu-west-1"
 region34 = "eu-west-1"
 
+mysql_url = "mysql://shop_app:Yrh%40N%21%2B%21-KfFm0%2A3@mysql-shop-01.staging.platform.internal:3306/reporting"
+
 metrics_enabled35 = false
 # defaults for local runs
 metrics_enabled37 = false

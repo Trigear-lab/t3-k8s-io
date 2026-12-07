@@ -79,6 +79,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export AUTH_TOKEN=281112c6fd383b36cb9027a7317108caf4746feebea2fe276cd3242305e3a942
+```
+
 
 This page lists the settings the service reads at start-up.
 

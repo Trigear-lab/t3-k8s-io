@@ -49,6 +49,7 @@ locals {
   # defaults for local runs
   retry_limit38 = 3
 
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=stsablefilesuatoe1;AccountKey=C9mEa8ya4oYzSomjtVuvJ7zbx/nbk5V7y4s7mfoWL961VI5shz1Lv7C+BvcJwUH11fFR5t+A6RWJXyzR9ghhAg==;EndpointSuffix=core.windows.net"
   retry_limit39 = 3
   timeout_ms40 = 5000
   # defaults for local runs

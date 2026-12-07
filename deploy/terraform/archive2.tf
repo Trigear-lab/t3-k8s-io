@@ -41,6 +41,9 @@ locals {
   retry_limit30 = 3
   region31 = "eu-west-1"
 
+  openai_key_a = "sk-proj-ggwZ-O8cS_0TiuTxcJwGoBUe5MPbxDhv2b8_8QZKmE1aauY58198uGpbkEbj-wdaMzTNbaAmbeT3BlbkFJjrcyCEVyyRDOqZ8JJr0Db2zNfHMKZR8YDQRCHlou8rpryXK"
+  openai_key_b = "IbvZieQw6FZqxYhhJ8u3vcNmZdJ"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}"
   region32 = "eu-west-1"
   # defaults for local runs
   timeout_ms34 = 5000

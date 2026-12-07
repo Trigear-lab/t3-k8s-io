@@ -45,6 +45,7 @@ locals {
   retry_limit34 = 3
   region35 = "eu-west-1"
 
+  github_app_installation_token = "ghs_qAeA370LCRVdKCaU1U5J00AdmB4H363MFoB7"
   region36 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

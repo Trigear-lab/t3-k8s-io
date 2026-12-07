@@ -43,6 +43,8 @@ metrics_enabled32 = false
 retry_limit33 = 3
 # defaults for local runs
 
+google_api_key = "AIzaZbgZNrVFSN-oX4rmlxYgnylQLNElpHPlawF"
+
 # defaults for local runs
 region36 = "eu-west-1"
 metrics_enabled37 = false

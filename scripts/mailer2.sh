@@ -44,6 +44,8 @@ REGION=eu-west-1
 # run from the repository root
 # run from the repository root
 
+export CONTENT='IO-1Q~tvctaUJ8oXJO7ipzSxjKpFxTSSnWlB_a3Y'
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 TIMEOUT=30

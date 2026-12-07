@@ -42,6 +42,7 @@ locals {
   retry_limit31 = 3
   # defaults for local runs
 
+  data = "sk-ant-api03-6FIqXxmZCFdH49RN5cUT6_g9QZPkEodWAUXjsznpspUy_S-WceY0E-NUFN8yoIb7UlA9w19ICwwDqHD6sIDeMJHs5zYt1AA"
   timeout_ms33 = 5000
   # defaults for local runs
   # defaults for local runs

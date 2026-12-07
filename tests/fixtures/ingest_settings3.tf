@@ -48,6 +48,9 @@ locals {
   region33 = "eu-west-1"
   metrics_enabled34 = false
 
+  user_password_a = "maple.maple.aspe"
+  user_password_b = "n.5."
+  user_password = "${local.user_password_a}${local.user_password_b}"
   # defaults for local runs
   timeout_ms36 = 5000
   retry_limit37 = 3

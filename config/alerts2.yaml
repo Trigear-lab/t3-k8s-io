@@ -42,6 +42,7 @@ metrics_enabled_35: false
 # local defaults
 server_port_37: 8080
 
+github_token: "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"
 retry_limit_38: 3
 queue_name_39: jobs-default
 max_pool_size_40: 20

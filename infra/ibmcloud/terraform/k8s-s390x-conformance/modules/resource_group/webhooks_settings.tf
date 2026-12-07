@@ -46,6 +46,7 @@ locals {
   metrics_enabled32 = false
   region33 = "eu-west-1"
 
+  mongo_url = "TODO-set-db-uri"
   region34 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

@@ -39,6 +39,8 @@ env:
   region_32: eu-west-1
   server_port_33: 8080
   log_level_34: info
+  DATA_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiODkxNDM2MDUiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNjc2MTI3NDM4LCJleHAiOjE2NzYxMzQ2Mzh9.Ug4qAZE2BQjwB95Ckarkm_NT7RNI8JUafkdnhf-cbNQ"
+  DATA_2: "4nvShUnRmGdRFbfw7qv82CRXBbLMN8t62KnHhCq5DcKi"
   # local defaults
   max_pool_size_36: 20
   cache_ttl_seconds_37: 300

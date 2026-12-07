@@ -47,6 +47,7 @@ locals {
   retry_limit31 = 3
   metrics_enabled32 = false
 
+  primary_openai_api_key = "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"
   region33 = "eu-west-1"
   metrics_enabled34 = false
   region35 = "eu-west-1"

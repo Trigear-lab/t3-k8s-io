@@ -40,6 +40,8 @@ retry_limit30 = 3
 timeout_ms31 = 5000
 # defaults for local runs
 
+root_password = "S8M-0O?b#!ru6o0#Gk49sW9"
+
 region33 = "eu-west-1"
 retry_limit34 = 3
 metrics_enabled35 = false

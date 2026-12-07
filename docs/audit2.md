@@ -46,6 +46,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export JAWSDB_URL=mysql://backend:J%23Qi%3D4Pq%7B.2M%3FZKnR3hv%25@mysql-cms-03.prod.svc.internal:3306/shop
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 

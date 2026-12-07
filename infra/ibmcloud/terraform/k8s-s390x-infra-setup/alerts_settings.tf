@@ -47,6 +47,7 @@ locals {
   metrics_enabled33 = false
   timeout_ms34 = 5000
 
+  v = "mongodb%2Bsrv%3A%2F%2Fcatalog_rw%3AmfRjuciGi4c74ctZJtwwZ0C1MrBJ%40cluster1.hp0qe.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority"
   timeout_ms35 = 5000
   timeout_ms36 = 5000
   metrics_enabled37 = false

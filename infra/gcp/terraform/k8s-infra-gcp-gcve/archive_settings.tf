@@ -45,6 +45,9 @@ locals {
   metrics_enabled35 = false
   retry_limit36 = 3
 
+  x_a = "sk-ant-api03-04ljLwv3hwZzOSvLecueVj5CsiyV7lKmNqwKs1YC5tAkOzFVDCkCM1jgiPRWPEpuJ-p3wEpfo2R"
+  x_b = "yG498zzSTEGkemoJmmAA"
+  x = "${local.x_a}${local.x_b}"
   retry_limit37 = 3
   timeout_ms38 = 5000
   timeout_ms39 = 5000

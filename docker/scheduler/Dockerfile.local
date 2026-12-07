@@ -43,6 +43,7 @@ ENV TZ=UTC
 COPY . /app
 ENV LOG_LEVEL=info
 EXPOSE 8080
+ENV SERVICE_TOKEN="NLhzIGvXvHpyoY9vemtRLVV7GkS1Zqn2tKbphq9X_N8"
 COPY . /app
 # runtime defaults
 # runtime defaults

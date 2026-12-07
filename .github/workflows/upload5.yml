@@ -36,6 +36,7 @@ env:
   metrics_enabled_29: false
   request_timeout_ms_30: 5000
   queue_name_31: jobs-default
+  X_API_KEY: "a08bf3fffd6858e64babba777cc136b6d1ae456310f4b42cf0d10bd875bfc73d"
   cache_ttl_seconds_32: 300
   region_33: eu-west-1
   log_level_34: info

@@ -40,6 +40,7 @@ USER 1000
 EXPOSE 8080
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DB_PASSWORD="PlumeGlacier2026+"
 ENV TZ=UTC
 ENV WORKERS=4
 ENV WORKERS=4

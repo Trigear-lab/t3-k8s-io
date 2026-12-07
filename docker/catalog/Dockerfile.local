@@ -37,6 +37,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults
+ENV GH_PAT="ghp_EFpqiThv0TM1LYoZtEXjjbRjzhaLNI8QWjdq"
 COPY . /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

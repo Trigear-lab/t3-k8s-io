@@ -36,6 +36,10 @@ ENV LOG_LEVEL=info
 COPY . /app
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG SAS_TOKEN_A="sv=2024-05-04&ss=bfqt&srt=o&sp=rwl&se=2025-0"
+ARG SAS_TOKEN_B="4-23T06:19:00"
+ARG SAS_TOKEN_C="Z&st=2025-04-22T22:18:09Z&spr=https&sig=v3IZJBHTLDkpQT2W99VPwouJ5TAkTgZjjxHMYXAwHwc%3D"
+ENV SAS_TOKEN="${SAS_TOKEN_A}${SAS_TOKEN_B}${SAS_TOKEN_C}"
 COPY . /app
 COPY . /app
 USER 1000

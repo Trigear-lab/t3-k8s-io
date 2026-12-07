@@ -45,6 +45,7 @@ env:
   retry_limit_38: 3
   server_port_39: 8080
   request_timeout_ms_40: 5000
+  SQL_CONNECTION_STRING: "Server%3Dtcp%3Aidentity-uat-sql-7lk9i.database.windows.net%2C1433%3BInitial%20Catalog%3DPayments%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dhangfire%3BPassword%3Dd0d%7Ch0AQ%3Cq4%21%3DW%219P%3CUNR%5E%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
   request_timeout_ms_41: 5000
   workers_42: 4
   queue_name_43: jobs-default

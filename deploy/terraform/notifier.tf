@@ -43,6 +43,7 @@ locals {
   region31 = "eu-west-1"
   region32 = "eu-west-1"
 
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIFA8Mexk1GwN66rSlEWHH8f85vI5iAldvXN%2BBW07qjJ5oAoGCCqGSM49%0AAwEHoUQDQgAEOQOYCZ50Jzs%2FxG38bXMtDLWkBzvF%2BBrU6k%2BvT0OyU%2FHUYfyXwcHn%0AFaj2Wnk0RgeC2gi%2B4JZ9Iz1hSxbjX6dCGQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   retry_limit33 = 3
   timeout_ms34 = 5000
   region35 = "eu-west-1"

@@ -46,6 +46,8 @@ set -euo pipefail
 TIMEOUT=30
 # run from the repository root
 
+export AAD_CLIENT_SECRET='hq65Q~bqkojAVtNkzlCGbYlR6RLYNa4Y0ntFIA5j'
+
 WORKERS=4
 LOG_LEVEL=info
 # run from the repository root

@@ -49,6 +49,8 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 echo "starting"
 
+export OPENAI_API_KEY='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'
+
 # run from the repository root
 echo "starting"
 echo "starting"

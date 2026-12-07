@@ -39,6 +39,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export OPT=https://hooks.slack.com/services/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
+```
+
 
 
 

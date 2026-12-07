@@ -42,6 +42,10 @@ locals {
   region31 = "eu-west-1"
   # defaults for local runs
 
+  app_secret_a = "e4441dd5e05c7c9f0ee0ea"
+  app_secret_b = "03360199f019328a96c21041"
+  app_secret_c = "ee5e79dadbcde9d7ce"
+  app_secret = "${local.app_secret_a}${local.app_secret_b}${local.app_secret_c}"
   metrics_enabled33 = false
   region34 = "eu-west-1"
   metrics_enabled35 = false

@@ -44,6 +44,7 @@ locals {
   metrics_enabled30 = false
   timeout_ms31 = 5000
 
+  body = "sv=2024-08-04&ss=bf&srt=sco&sp=rwdlacup&se=2025-10-05T07:50:04Z&st=2025-09-05T07:49:44Z&spr=https&sig=IVCrQ0lhj4P2lqj0%2FSRjc7iPeyFK1PVNleZmdZlcF8o%3D"
   region32 = "eu-west-1"
   retry_limit33 = 3
   metrics_enabled34 = false

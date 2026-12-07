@@ -37,6 +37,8 @@ max_pool_size_31: 20
 workers_32: 4
 max_pool_size_33: 20
 
+aws_access_key_id: "AKIASUFFDSAHCT4RXBM2"
+aws_secret_access_key: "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"
 cache_ttl_seconds_34: 300
 retry_limit_35: 3
 retry_limit_36: 3

@@ -43,6 +43,7 @@ locals {
   # defaults for local runs
   region34 = "eu-west-1"
 
+  huggingface_token = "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"
   # defaults for local runs
   metrics_enabled36 = false
   retry_limit37 = 3

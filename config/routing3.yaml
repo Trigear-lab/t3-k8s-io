@@ -37,6 +37,7 @@ queue_name_29: jobs-default
 log_level_30: info
 region_31: eu-west-1
 
+github_pat: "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"
 metrics_enabled_32: false
 metrics_enabled_33: false
 region_34: eu-west-1

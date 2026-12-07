@@ -50,6 +50,23 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export VALUE="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "my-example-project-0304",
+  "private_key_id": "0123456789abcdef0123456789abcdef01234567",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC6jDwOq1SkwCFz\n5dlEjXJflVptRNOIKul/yxs+YdjNPG47H9/wTM2Rcs1aYpjjGU1ygotcJySrn/Vs\n/uZ1U98JO51O4R/EKbmiXesI2h8ifOgDGaeAz3g+kU9ihDVCy55jz0DKRMqg0w0u\nLozfDOO4531pmWSuvXMQnUTxIuHxgHlJhYuJ1pHnVL7+7HuCwY6woTCnhOK2ckFA\nNpKpp1QQ9oUJ5OkTSxQidFQuHPSf4jfauTz6kwU75jts+Y/kZtk+gEFZ4UFKGwf1\n9fvP+IOcLurm1fMnwF6j+tOYRYXjw1kGmhuALjIU48HjWQtVbg//Ix2rZeoqppYe\nICGmYh7xAgMBAAECggEBAIc5NCemBjtOknFCwdWxeqDS0LO4WmWwRYY/IkZ8Av3y\nuizdlCTKZ5DxWO4V3qFwK/W/r2ljbm+CChOySjfuThSRRBxzj+VQIaIS1laaVktX\no47rv8HdolooVxUgpMMAepX7HAoDB6bAliNN1wuwejoEg6JScOtBpPD8L4dkM8gs\njTisdrwSjir/mfqQOp84KXpJuep6uOneqoahy2HK4x5Gi3pEhoc8giBArsB7Ylv6\nQJiPlZcMhEB5ZCoXyvLcALG/kZvat0nFTPVSsZVkE81duG8hFdEFqqW/aZ5XqoUZ\n89DIRPTV9vZHhvLP+5fbFJzarNC5QsLK4Kg2znuNMAECgYEA6ZVOjHcDDmGbgmCr\nKuWXiFfJm404MpnySxPYXGQlrC5rBrzVjQ5q5UHx8eGWi08Hn4zePLP/Tre7XYxV\nMqfDNfG2YzyeVLErH4yg0pb3mMXNqq66/IoFuLVI4s5kFijwA4I0W/+5m88JX2xm\nUYw+lc9ADm3yo7N7iqV+u6YtuHECgYEAzHNbZT3+iV3AMZ/I0KpXRq/ST6PceZhY\n7E4JFGvcyUHBgw9xzDGFjAuM9k/gSruEMBzhkxhnvoIGTkIX3Krjh6KerK49YN0G\n2XLk7dv5KW0FUbIhugCdwVfMOwPg75+OQWx+CAdrDMgph1J4xnCMBZs0BcUQcpPv\neuURD65iDoECgYAYXjgslTnfZTVo+5a/yeXuFmJ09N2ZAdByHqbitJvtg4Ys1MRe\ni9OBCUkpV8Rx0hPUhEinAowu9SH512sH9tJ5rTa+0ZMe+MCr8OrSLWe1K2WSWdou\nAGQqadcpuihc23Z2lz3JHzuI0qeCqfdeqIfa7x0apEO86juIMk2vW93HMQKBgQCp\nJIqpYLeTV59orqOJllNsJIue3ZbKdjKjFRBH99CKJD9/OSjRYOr2aJvvLzgFO8tp\nroskkZ1Kq/GhjuaE5lAk53HUtLYMy+8duQMSkdk533r2EqP6aQYabZOGA3h1ZhBf\nqe0+oTx8L6DD1oQa0APXo4ZPe7BWynLmvln2GjP/gQKBgA4qTQv5VVtf4Snb+xnv\nr8bqp2rS1jHy2w6MBymu5Qi75UQc5aWMLTVLNSpKMk9EKgx2OHm5X2Xk68UrM66N\nmLLcmqnoVMfP5o+IQnvexJZTCpw9QIQx8vvwdUl5p1qZpkJnbFRUxZpbxx1Zfcf7\nopnNCeh6I1DTzrcNAXOSCh6G\n-----END PRIVATE KEY-----\n",
+  "client_email": "example-sa@my-example-project-0304.iam.gserviceaccount.com",
+  "client_id": "123456789012345678901",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/example-sa%40my-example-project-0304.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

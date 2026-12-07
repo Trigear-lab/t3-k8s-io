@@ -41,6 +41,7 @@ env:
   log_level_33: info
   cache_ttl_seconds_34: 300
   max_pool_size_35: 20
+  CFG_A: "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"
   feature_search_enabled_36: true
   workers_37: 4
   feature_search_enabled_38: true

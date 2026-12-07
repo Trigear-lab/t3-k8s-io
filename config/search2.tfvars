@@ -43,6 +43,8 @@ timeout_ms31 = 5000
 timeout_ms32 = 5000
 region33 = "eu-west-1"
 
+api_key_b64 = "NlVVTnVVY2plMFJWYXU1b3AzZWxOUmZWa01scGQ1V0NzMTBQSGJ3WHk="
+
 region34 = "eu-west-1"
 region35 = "eu-west-1"
 retry_limit36 = 3

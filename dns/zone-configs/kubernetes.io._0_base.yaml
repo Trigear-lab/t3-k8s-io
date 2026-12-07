@@ -133,6 +133,8 @@ conduct:
 cs:
   type: CNAME
   value: cs.k8s.io.
+# postgres_url=postgres%3A%2F%2Fsvc_inventory%3AseHQ80uoXqUIjGpd.%253ARF2%2525591B%2540CeZ%40pg-inventory-05.uat.svc.internal%3A6432%2Fcatalog
+
 discuss:
   type: CNAME
   value: kubernetes.hosted-by-discourse.com.

@@ -46,6 +46,7 @@ locals {
   timeout_ms29 = 5000
   # defaults for local runs
 
+  sas_token = "sv%3D2025-07-05%26ss%3Dbfqt%26srt%3Dsco%26sp%3Drwdlacup%26se%3D2026-01-08T10%253A02%253A48Z%26st%3D2026-01-07T10%253A02%253A22Z%26spr%3Dhttps%26sig%3D2xyjwewefE95RwrXBiPqn0FrOiVo7sXEpfyj7xJJm1Y%253D"
   region31 = "eu-west-1"
   timeout_ms32 = 5000
   region33 = "eu-west-1"

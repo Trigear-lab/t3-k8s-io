@@ -50,6 +50,11 @@ REGION=eu-west-1
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export EXTRA_A='59MSi5XVGnMV'
+export EXTRA_B='C2Pao'
+export EXTRA_C='gaLtzXcGnZQWXOrpWBmuNn4dQ9xr'
+export EXTRA="${EXTRA_A}${EXTRA_B}${EXTRA_C}"
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

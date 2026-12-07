@@ -38,6 +38,7 @@ ENV WORKERS=4
 USER 1000
 COPY . /app
 # runtime defaults
+ENV SLACK_BOT_TOKEN="xoxb-7016724246-1567368111332-A0wuyHs9MDhjSg8c4Lc6ncUB"
 WORKDIR /app
 # runtime defaults
 COPY . /app

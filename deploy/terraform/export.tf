@@ -51,6 +51,7 @@ locals {
   retry_limit33 = 3
   region34 = "eu-west-1"
 
+  service_token = "EJZZsowdsCsDjo5X1G3FySY5nra8SO2QQHput"
   timeout_ms35 = 5000
   # defaults for local runs
   region37 = "eu-west-1"

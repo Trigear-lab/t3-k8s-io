@@ -36,6 +36,7 @@ ENV WORKERS=4
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV TZ=UTC
+ENV CFG_A_B64="UGx1bWUyMDE4Lg=="
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

@@ -40,6 +40,8 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 TIMEOUT=30
 
+export SMTP_PASSWORD='AspenSolar2017^'
+
 RETRY_LIMIT=3
 LOG_LEVEL=info
 LOG_LEVEL=info

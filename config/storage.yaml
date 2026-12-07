@@ -39,6 +39,7 @@ region_32: eu-west-1
 workers_33: 4
 request_timeout_ms_34: 5000
 
+git_ssh_key: "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACBRrrKrYalSez4URJzywzV21guyVFscLR8G6ZT3M8LdcgAAAKCx2K9Osdiv%0ATgAAAAtzc2gtZWQyNTUxOQAAACBRrrKrYalSez4URJzywzV21guyVFscLR8G6ZT3M8Ldcg%0AAAAEAsOV7XIZrSF8qs%2F5Tu1kVh1wCaMSpvnsJelye1y1pyeVGusqthqVJ7PhREnPLDNXbW%0AC7JUWxwtHwbplPczwt1yAAAAF3VidW50dUBpcC0xMC0xNTUtMTUtMTU0AQIDBAUG%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
 # local defaults
 metrics_enabled_36: false
 # local defaults

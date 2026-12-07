@@ -49,6 +49,7 @@ locals {
   # defaults for local runs
   retry_limit34 = 3
 
+  param = "https://hooks.slack.com/services/T0IU130H8OQ/BS3KWI0902E/0IfvYbzwNp5mZj4T9iCIopI"
   timeout_ms35 = 5000
   timeout_ms36 = 5000
   metrics_enabled37 = false

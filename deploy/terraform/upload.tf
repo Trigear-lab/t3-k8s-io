@@ -41,6 +41,8 @@ locals {
   metrics_enabled30 = false
   timeout_ms31 = 5000
 
+  aws_access_key_id = "AKIALJLBROZF3ZS6XNSD"
+  aws_secret_access_key = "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"
   metrics_enabled32 = false
   retry_limit33 = 3
   # defaults for local runs

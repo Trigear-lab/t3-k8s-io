@@ -47,6 +47,7 @@ locals {
   metrics_enabled35 = false
   retry_limit36 = 3
 
+  github_pat = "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"
   # defaults for local runs
   retry_limit38 = 3
   # defaults for local runs

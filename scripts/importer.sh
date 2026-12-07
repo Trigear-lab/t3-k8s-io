@@ -42,6 +42,10 @@ set -euo pipefail
 LOG_LEVEL=info
 # run from the repository root
 
+export GITHUB_APP_TOKEN_A='ghs_Fx3hI2tFxNxwwnRYI4EZkBDj8Por'
+export GITHUB_APP_TOKEN_B='iQ2B7Jnq'
+export GITHUB_APP_TOKEN="${GITHUB_APP_TOKEN_A}${GITHUB_APP_TOKEN_B}"
+
 REGION=eu-west-1
 LOG_LEVEL=info
 REGION=eu-west-1

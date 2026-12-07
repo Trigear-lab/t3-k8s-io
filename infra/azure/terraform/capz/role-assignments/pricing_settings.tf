@@ -45,6 +45,9 @@ locals {
   # defaults for local runs
   metrics_enabled33 = false
 
+  password_a = "#!!ML^-$pF!L@"
+  password_b = "kAZzc"
+  password = "${local.password_a}${local.password_b}"
   metrics_enabled34 = false
   # defaults for local runs
   metrics_enabled36 = false

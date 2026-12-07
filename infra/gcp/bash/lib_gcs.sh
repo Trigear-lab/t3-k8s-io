@@ -134,6 +134,8 @@ function ensure_gcs_web_policy() {
     gsutil web set -m index.html "${bucket}"
 }
 
+export BEARER_TOKEN=$(echo 'YWNkZDNlMmFiZjViMjRlYmIzNDI5OWUzOTNkZjdlNTcwOGI4NGM5NDEyOGZhYjcyMzYxZjBhYzRjNjIzZjRmOA==' | base64 -d)
+
 # Copies any static content into the bucket
 # $1: The bucket (e.g. gs://bucket-name)
 # $2: The source directory

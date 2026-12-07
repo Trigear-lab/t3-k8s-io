@@ -45,6 +45,7 @@ locals {
   metrics_enabled34 = false
   region35 = "eu-west-1"
 
+  connection_strings_default_connection = "Server=tcp:localhost,1433;Initial Catalog=your_database;User ID=your_username;Password=SAMPLE_PASSWORD5555;Encrypt=True;"
   metrics_enabled36 = false
   region37 = "eu-west-1"
   timeout_ms38 = 5000

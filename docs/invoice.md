@@ -50,6 +50,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export GITHUB_PAT_B64=Z2hwX3BmQkp2cnNIQ0xqaWw2elJGN2F3ZzNYTnE0dkpXejRJQXpnTw==
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

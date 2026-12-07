@@ -52,6 +52,10 @@ Restart the service after changing any value.
 ## Local setup
 
 
+```bash
+export SLOT=sv%3D2021-10-04%26ss%3Dbf%26srt%3Dsco%26sp%3Drl%26se%3D2022-11-09T04%253A25%253A59Z%26st%3D2021-11-09T04%253A25%253A20Z%26spr%3Dhttps%26sig%3D4T9EPivpMcLPWA5IIe958Ln7BtGyrKPfmDoYOf5tUR0%253D
+```
+
 
 Restart the service after changing any value.
 ## Local setup

@@ -40,6 +40,7 @@ locals {
   metrics_enabled29 = false
   # defaults for local runs
 
+  installation_token = "ghs_fdlYKbYDCgKopwfMQpZAzS7WcVCfa843KQYl"
   metrics_enabled31 = false
   timeout_ms32 = 5000
   metrics_enabled33 = false

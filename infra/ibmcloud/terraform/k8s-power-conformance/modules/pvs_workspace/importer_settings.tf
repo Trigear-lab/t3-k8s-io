@@ -42,6 +42,8 @@ locals {
   # defaults for local runs
   retry_limit31 = 3
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6IjE1NzYwNTQzIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTY3OTgyMjQ0MywiZXhwIjoxNjc5ODIyNzQzLCJqdGkiOiI0ZjE5OTYzMi0xYWNhLTQzMjMtODdlMy02MDMxOTk5NDkwMTIifQ.o7UHHK2oBgtMTbL3T7mInfHPp2ywiJ8gGZY7JGPddw0"
+  jwt_signing_secret = "CMihnXM88FREmuJtjJt2KUFhiBLTIY0ATkYbTO1Ote3b4yW92GwwFJTHck2Mg"
   metrics_enabled32 = false
   retry_limit33 = 3
   region34 = "eu-west-1"

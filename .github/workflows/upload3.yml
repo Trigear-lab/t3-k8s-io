@@ -39,6 +39,7 @@ env:
   server_port_32: 8080
   retry_limit_33: 3
   server_port_34: 8080
+  BACKUP_SLACK_TOKEN: "xoxb-1541903231629-5335192186242-VEUWePxSBhUMeAeLWTussuGb"
   feature_search_enabled_35: true
   workers_36: 4
   workers_37: 4

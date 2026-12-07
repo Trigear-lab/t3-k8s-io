@@ -50,6 +50,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 LOG_LEVEL=info
 
+export SLACK_USER_TOKEN='xoxp-9675393430-2675712612-2558140055-49a19061524efa504fc5081571be4f6b'
+
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

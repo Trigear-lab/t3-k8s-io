@@ -43,6 +43,7 @@ locals {
   retry_limit30 = 3
   # defaults for local runs
 
+  extra = "xoxb-421172982693-1283613633220-XTcPpMTZZEWRUiZjmAv4jYkD"
   region32 = "eu-west-1"
   # defaults for local runs
   timeout_ms34 = 5000

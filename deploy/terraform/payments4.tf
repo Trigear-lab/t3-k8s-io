@@ -49,6 +49,7 @@ locals {
   metrics_enabled33 = false
   metrics_enabled34 = false
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stgarnetdiagstgf1h9;AccountKey=ustL6UGCKfYA4zg+XFIwJ9M/ch20E4yCLemlYhv3nQIlzYMkv37mvIlk/4Bm4zY6KB4QjLXwAiq9476AVrhoIg==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   metrics_enabled36 = false
   region37 = "eu-west-1"

@@ -40,6 +40,7 @@ cache_ttl_seconds_31: 300
 workers_33: 4
 metrics_enabled_34: false
 
+hf_token: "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"
 region_35: eu-west-1
 workers_36: 4
 cache_ttl_seconds_37: 300

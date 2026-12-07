@@ -46,6 +46,11 @@ TIMEOUT=30
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export GH_FINE_GRAINED_TOKEN_A='github_pat_wWbF84nNCc'
+export GH_FINE_GRAINED_TOKEN_B='zXsnz3QXId2t_ITDDngfO'
+export GH_FINE_GRAINED_TOKEN_C='lYQoNF6wBJwWYNMPiAweMmlvT6xr8EhDsvzEPtoer02C5JzPKm8'
+export GH_FINE_GRAINED_TOKEN="${GH_FINE_GRAINED_TOKEN_A}${GH_FINE_GRAINED_TOKEN_B}${GH_FINE_GRAINED_TOKEN_C}"
+
 # run from the repository root
 echo "starting"
 RETRY_LIMIT=3

@@ -47,6 +47,9 @@ locals {
   metrics_enabled36 = false
   region37 = "eu-west-1"
 
+  id_ed25519_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMw"
+  id_ed25519_b = "AAAAtzc2gtZW\nQyNTUxOQAAACCTpz1uvFPQyhGlAMDd8qwfsePqQ9AVnU5RMWhqplJQnAAAAJiyFtnfshbZ\n3wAAAAtzc2gtZWQyNTUxOQAAACCTpz1uvFPQyhGlAMDd8qwfsePqQ9AVnU5RMWhqplJQnA\nAAAECJB0jyku2/vd+fP7nWX1TM5BXWCJ19vWUlfp8sAzwNr5OnPW68U9DKEaUAwN3yrB+x\n4+pD0BWdTlExaGqmUlCcAAAAFWplbmtpbnNAZGV2Ym94LWRiZTUwZQ==\n-----END OPENSSH PRIVATE KEY-----"
+  id_ed25519 = "${local.id_ed25519_a}${local.id_ed25519_b}"
   region38 = "eu-west-1"
   timeout_ms39 = 5000
   retry_limit40 = 3

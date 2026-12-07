@@ -49,6 +49,7 @@ locals {
   retry_limit35 = 3
   retry_limit36 = 3
 
+  mysql_url = "mysql%3A%2F%2Fsvc_orders%3AMTQN19TNTz2EdQ4y%40mysql-events-04.dev.platform.internal%3A3306%2Finventory"
   timeout_ms37 = 5000
   metrics_enabled38 = false
   region39 = "eu-west-1"

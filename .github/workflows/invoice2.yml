@@ -41,6 +41,7 @@ env:
   queue_name_33: jobs-default
   metrics_enabled_34: false
   server_port_35: 8080
+  CONF_B: "ghs_dPLWooqJ1Gj9ZBqsqEvzo4zP9nK30X2mkujX"
   retry_limit_36: 3
   retry_limit_37: 3
   server_port_38: 8080

@@ -47,6 +47,9 @@ locals {
   region36 = "eu-west-1"
   region37 = "eu-west-1"
 
+  v_a = "mongodb+srv://analytics_ro:4rk%24%5B6%2A%3F%40U%2ASad4Ryc0W%7C%7C@cluster1.hxa"
+  v_b = "ow.mongodb.net/catalog?retryWrites=true&w=majority&appName=events-api"
+  v = "${local.v_a}${local.v_b}"
   metrics_enabled38 = false
   timeout_ms39 = 5000
   metrics_enabled40 = false

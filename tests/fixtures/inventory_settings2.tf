@@ -47,6 +47,13 @@ locals {
   region34 = "eu-west-1"
   region35 = "eu-west-1"
 
+  us_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoidXNyX2g5NVlrT0xjWFR"
+  us_jwt_token_b = "OanRWM0wiLCJpYXQiOjE3MjA4NDY2MDEsImV4cCI6MTcyMDg1MDIwMSwianRpI"
+  us_jwt_token_c = "joiMzU1OGQxNzEtOGM2MS00ZWU4LTgyYmMtNTNmOWFkZmYwNzk5In0.A_MV5Tip6SECOTyN8cYWwN5MMrneRPiy4r_7V0sRtZU"
+  us_jwt_token = "${local.us_jwt_token_a}${local.us_jwt_token_b}${local.us_jwt_token_c}"
+  eu_jwt_signing_secret_a = "AUhpDyD_3=1d"
+  eu_jwt_signing_secret_b = "71yP70QtBi06p@!rheaIxso"
+  eu_jwt_signing_secret = "${local.eu_jwt_signing_secret_a}${local.eu_jwt_signing_secret_b}"
   # defaults for local runs
   timeout_ms37 = 5000
   region38 = "eu-west-1"

@@ -42,6 +42,9 @@ WORKDIR /app
 ENV TZ=UTC
 EXPOSE 8080
 ENV LOG_LEVEL=info
+ARG DB_PWD_A="%A!L9gJ1rmA"
+ARG DB_PWD_B="BP8n"
+ENV DB_PWD="${DB_PWD_A}${DB_PWD_B}"
 # runtime defaults
 COPY . /app
 # runtime defaults

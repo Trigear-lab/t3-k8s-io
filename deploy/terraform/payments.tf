@@ -50,6 +50,7 @@ locals {
   retry_limit32 = 3
   retry_limit33 = 3
 
+  claude_api_key = "${var.DEV_ANTHROPIC_API_KEY_DEFAULT}"
   retry_limit34 = 3
   metrics_enabled35 = false
   timeout_ms36 = 5000

@@ -42,6 +42,8 @@ retry_limit30 = 3
 timeout_ms31 = 5000
 timeout_ms32 = 5000
 
+opt = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstsummitassetsstgonhx%3BAccountKey%3DpNTbD4z2ppmbW3Y7N%2BtZajLFqdMkA3%2BjHu3MXz3sslOhHB2MHezwoRK%2FUwMYy5yXuhn3zRWXbpMLbvu2FndbRg%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
+
 # defaults for local runs
 metrics_enabled34 = false
 region35 = "eu-west-1"

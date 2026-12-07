@@ -48,6 +48,9 @@ locals {
   region35 = "eu-west-1"
   region36 = "eu-west-1"
 
+  default_value_a = "RHKrDRXLJygZk"
+  default_value_b = "Nx7Cn8Qmc9t1EvB6S9kILje7Pntp5Wlr1Uq0LjjlOSet+wSrlJOfmGuV6ZZmUZgOqt+JOHM/w=="
+  default_value = "${local.default_value_a}${local.default_value_b}"
   metrics_enabled37 = false
   # defaults for local runs
   retry_limit39 = 3

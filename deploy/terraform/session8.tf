@@ -43,6 +43,7 @@ locals {
   region30 = "eu-west-1"
   retry_limit31 = 3
 
+  blob_b64 = "Z2l0aHViX3BhdF9iMXBmdGtGMGpNRXhEU3hPOVFWV3VrX2E3V3BObVFuVWdJeGt0Tnl4NnlZNXNQTUZpTnZPNVVLZWNxM1QwQURlNnhmUVp3ZXBxMFkwSGwwb3Rj"
   timeout_ms32 = 5000
   timeout_ms33 = 5000
   region34 = "eu-west-1"

@@ -42,6 +42,7 @@ ENV TZ=UTC
 EXPOSE 8080
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV SLACK_INCOMING_WEBHOOK="https://hooks.slack.com/services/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"
 USER 1000
 ENV TZ=UTC
 ENV LOG_LEVEL=info

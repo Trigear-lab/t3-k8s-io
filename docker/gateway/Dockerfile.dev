@@ -38,6 +38,7 @@ USER 1000
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ENTRY="mongodb+srv://dbUser:sZqV56ZEK5YzuG50jL6z52@orders.5brds.mongodb.net/identity?retryWrites=true&w=majority&appName=Orders"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 # runtime defaults

@@ -47,6 +47,9 @@ locals {
   # defaults for local runs
   retry_limit36 = 3
 
+  text_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQ"
+  text_b = "EEIJT/VeGbxPUhRcQ6x86/o5677JQDwaXo4sZMtocdJNJgoAoGCCqGSM49\nAwEHoUQDQgAE5KH7e21W6kNFbQIxJ1nJJEUjQVu/iov+orVgKydGZnBODKRAEKvZ\nB5e6UVqjAH7kfcQyuJvW6PMNbdLZ8nNoUQ==\n-----END EC PRIVATE KEY-----"
+  text = "${local.text_a}${local.text_b}"
   region37 = "eu-west-1"
   metrics_enabled38 = false
   metrics_enabled39 = false

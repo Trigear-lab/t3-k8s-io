@@ -49,6 +49,8 @@ locals {
   timeout_ms35 = 5000
   timeout_ms36 = 5000
 
+  aws_access_key_id = "AKIA5QATUQ53WXHOPQ4U"
+  aws_secret_access_key = "o2cp8y1OAVPvpLlp%2FvsEUwGVbWPmVo6OZntmFShZ"
   # defaults for local runs
   # defaults for local runs
   region39 = "eu-west-1"

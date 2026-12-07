@@ -44,6 +44,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 WORKERS=4
 
+export WEST_FIELD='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'
+
 REGION=eu-west-1
 RETRY_LIMIT=3
 WORKERS=4

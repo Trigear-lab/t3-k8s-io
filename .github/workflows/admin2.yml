@@ -54,6 +54,7 @@ env:
   retry_limit_32: 3
   queue_name_33: jobs-default
   feature_search_enabled_34: true
+  SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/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"
   retry_limit_35: 3
   feature_search_enabled_36: true
   server_port_37: 8080

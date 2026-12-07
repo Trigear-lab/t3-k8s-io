@@ -41,6 +41,7 @@ env:
   queue_name_32: jobs-default
   feature_search_enabled_33: true
   server_port_34: 8080
+  SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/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"
   queue_name_35: jobs-default
   # local defaults
   log_level_37: info

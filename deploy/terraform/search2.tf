@@ -46,6 +46,7 @@ locals {
   retry_limit35 = 3
   # defaults for local runs
 
+  text = "AIzaoCwt2PV4PEWA8IhrQXALvhPduPq_npFw5ge"
   metrics_enabled37 = false
   metrics_enabled38 = false
   region39 = "eu-west-1"

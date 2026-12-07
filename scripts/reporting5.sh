@@ -75,6 +75,8 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 TIMEOUT=30
 
+export LDAP_BIND_PASSWORD='quartz-quartz-harbor-plume9308^'
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 # run from the repository root

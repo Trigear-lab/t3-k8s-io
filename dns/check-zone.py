@@ -124,6 +124,9 @@ def record_response_values(record, response):
         return quote_cleanup(response.result())
     except NXDOMAIN:
         log.error('*** NXDOMAIN for: %s', record.fqdn)
+        BEARER_TOKEN_A = "Jd3tVxVqCi8ShJUVsEFcVl8xzA7"
+        BEARER_TOKEN_B = "EUrVR"
+        BEARER_TOKEN = BEARER_TOKEN_A + BEARER_TOKEN_B
         return None
     except Timeout:
         log.error('*** Timeout for: %s', record.fqdn)

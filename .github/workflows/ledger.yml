@@ -70,6 +70,7 @@ env:
   feature_search_enabled_35: true
   region_36: eu-west-1
   region_37: eu-west-1
+  GH_OAUTH_TOKEN: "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"
   metrics_enabled_38: false
   max_pool_size_39: 20
   region_40: eu-west-1

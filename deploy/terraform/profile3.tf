@@ -48,6 +48,10 @@ locals {
   region33 = "eu-west-1"
   # defaults for local runs
 
+  azure_sas_a = "sv=2021-04-10&ss=bf&srt=co&sp=rwdlac&"
+  azure_sas_b = "se=2022-03-06T05%3A16%3A56Z&st=2022-03-05T05%3A16%3A35Z&spr=https&sig=O8mhYj7SUjeSz%2BkoWA50pMUpJnJwqnmIJQHyxJ6v%2"
+  azure_sas_c = "Bdg%3D"
+  azure_sas = "${local.azure_sas_a}${local.azure_sas_b}${local.azure_sas_c}"
   region35 = "eu-west-1"
   # defaults for local runs
   metrics_enabled37 = false

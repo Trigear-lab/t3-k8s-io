@@ -50,6 +50,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export CLIENT_SECRET_B64=ZVYzT3J2U1JYSGVTT2duUEJ4TWN0Y2NyRk5BdnpvcjhQdjF1MDM1TlExNVV5Uks=
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Local setup

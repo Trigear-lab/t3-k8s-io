@@ -43,6 +43,7 @@ locals {
   retry_limit31 = 3
   region32 = "eu-west-1"
 
+  hf_token = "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"
   region33 = "eu-west-1"
   retry_limit34 = 3
   region35 = "eu-west-1"

@@ -40,6 +40,7 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV V="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIIV55AdNDVIxCtkRtAbLMDh7gQpLpx/agJhduaE4nBKpoAoGCCqGSM49\nAwEHoUQDQgAE3BdVBLJGL9umgwrn81ZJtV3PhQ9tOSwXfm6xiFuaX4RFDlH7e8zG\nQWgm9WdX7J8RUD/79yMAK++EiPelARTktw==\n-----END EC PRIVATE KEY-----"
 ENV WORKERS=4
 ENV TZ=UTC
 EXPOSE 8080

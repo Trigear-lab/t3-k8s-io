@@ -49,6 +49,9 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export MAIN_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvIiwic3ViIjoiNzk0NjkzNDQiLCJhdWQiOiJvcmRlcnMtYXBpIiwiaWF0IjoxNjk2NDIxNDQ3LCJleHAiOjE2OTcwMjYyNDcsImp0aSI6IjczMDA0NTdmLTVhYTMtNDU5My1hMDJmLTc2OWFkZGY4MWNjZSJ9.uhEl2XQ7Ba0UYEWEzDSlNhmKuodF5hthRh7o2apOy-U'
+export ALT_JWT_SIGNING_SECRET='Y4M2biPrbHi7emuTrlKleTes4VEadHUNZLyqoAdPED6yz'
+
 # run from the repository root
 REGION=eu-west-1
 set -euo pipefail

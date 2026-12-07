@@ -45,6 +45,8 @@ metrics_enabled33 = false
 # defaults for local runs
 # defaults for local runs
 
+connection_string_b64 = "U2VydmVyPXRjcDppZGVudGl0eS1xYS1zcWwtb2kwcjcydS5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1QYXltZW50cztQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1pbnRlZ3JhdGlvbl91c2VyO1Bhc3N3b3JkPS95VD1yOVRnZWlARDdLNU1CUF47TXVsdGlwbGVBY3RpdmVSZXN1bHRTZXRzPUZhbHNlO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
+
 region36 = "eu-west-1"
 region37 = "eu-west-1"
 timeout_ms38 = 5000

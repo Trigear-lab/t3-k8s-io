@@ -43,6 +43,7 @@ locals {
   retry_limit33 = 3
   retry_limit34 = 3
 
+  app_secret = "u0fOfo1M0aXUNoZ9UvzZtWQHwrSMDOEY5sPjhdbRykk"
   region35 = "eu-west-1"
   timeout_ms36 = 5000
   timeout_ms37 = 5000

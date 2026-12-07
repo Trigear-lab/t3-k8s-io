@@ -34,6 +34,7 @@ server_port_29: 8080
 server_port_30: 8080
 workers_31: 4
 
+azure_storage_account_key_b64: "RnphakM3UTZ0WjZ1K2M2M2gya0tKZ25XbFFINVVCejNITjJsVGhJVUdKNVNJVDd2LytLYzNlMTFxdVo3RWxVSU5TSFNzalNvclErTFptWS9pdWhmaUE9PQ=="
 region_32: eu-west-1
 queue_name_33: jobs-default
 region_34: eu-west-1

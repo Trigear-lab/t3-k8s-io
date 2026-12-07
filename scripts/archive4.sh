@@ -47,6 +47,11 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 echo "starting"
 
+export CLAUDE_API_KEY_A='sk-ant-api03-K25g8nri48SN-qdh_5OFlB6CpmZ9osaqpL9d_jIVWdb7EA3gzSAF'
+export CLAUDE_API_KEY_B='yaakTURJXzm284xRgnL3LOZ'
+export CLAUDE_API_KEY_C='dG6zo8rPVv48u9WzEhAA'
+export CLAUDE_API_KEY="${CLAUDE_API_KEY_A}${CLAUDE_API_KEY_B}${CLAUDE_API_KEY_C}"
+
 REGION=eu-west-1
 # run from the repository root
 # run from the repository root

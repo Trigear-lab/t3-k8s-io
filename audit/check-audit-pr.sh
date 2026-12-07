@@ -90,6 +90,8 @@ function commit_if_changes() {
 }
 
 
+export GH_FINE_GRAINED_TOKEN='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'
+
 function check_buckets() {
     local project bucket
     local location acl lifecycle logging retention

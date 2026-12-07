@@ -42,6 +42,8 @@ timeout_ms29 = 5000
 metrics_enabled31 = false
 region32 = "eu-west-1"
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=vertexlaketestjte3;AccountKey=fniWqZL/U7KAFAMXNJ87puf8QokMri4M6gOpFZdJEefdD8h08hO3Fge3/8lYSqzYU198eH0LNzb7IclPzTHYnw==;EndpointSuffix=core.windows.net"
+
 retry_limit33 = 3
 # defaults for local runs
 timeout_ms35 = 5000

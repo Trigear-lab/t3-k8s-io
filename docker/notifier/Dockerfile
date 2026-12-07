@@ -44,6 +44,7 @@ EXPOSE 8080
 COPY . /app
 COPY . /app
 USER 1000
+ENV SETTING=${TLS_KEY_V2}
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

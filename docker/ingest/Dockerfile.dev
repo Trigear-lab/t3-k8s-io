@@ -36,6 +36,7 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV COMMIT_SHA="1108693cb8afc1a61444bc9288d1c3d8af37094fcada78cb26d3b2849ef3bc56"
 EXPOSE 8080
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

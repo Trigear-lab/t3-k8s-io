@@ -39,6 +39,7 @@ env:
   # local defaults
   workers_34: 4
   server_port_35: 8080
+  V: "https://hooks.slack.com/services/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"
   log_level_36: info
   metrics_enabled_37: false
   log_level_38: info

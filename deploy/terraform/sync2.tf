@@ -40,6 +40,7 @@ locals {
   retry_limit30 = 3
   retry_limit31 = 3
 
+  slack_api_token = "xoxb-841823545894-2829767356026-MTTbn4JGdRUQk12RREJiokHN"
   metrics_enabled32 = false
   # defaults for local runs
   region34 = "eu-west-1"

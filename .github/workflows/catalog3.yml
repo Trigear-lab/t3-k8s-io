@@ -41,6 +41,8 @@ env:
   request_timeout_ms_33: 5000
   feature_search_enabled_34: true
   # local defaults
+  AWS_ACCESS_KEY_ID: "AKIAIA3BWVTZHC7HKYRH"
+  AWS_SECRET_ACCESS_KEY: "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"
   region_36: eu-west-1
   log_level_37: info
   feature_search_enabled_38: true

@@ -42,6 +42,8 @@ metrics_enabled_35: false
 metrics_enabled_36: false
 log_level_37: info
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6IjY5MTU2NDQ5IiwiaWF0IjoxNzQwMDgwMTI0LCJleHAiOjE3NDAwODEwMjQsImp0aSI6IjAwM2ViMWI3LTM4ZDItNGJhOS1iNjhiLTIwZjlmM2EzYWJkYSJ9.SvWQceB2Q8WDDIu-jBR22bP3BWctmdkaZNe1i3KBEUg"
+jwt_signing_secret: "JYjZkC~JM.Uy=SXUS$9YtY2Lh^=TLp+X^TZ^=RQ&DX%@JM@Gc_3R1T2Y62"
 queue_name_38: jobs-default
 metrics_enabled_39: false
 cache_ttl_seconds_40: 300

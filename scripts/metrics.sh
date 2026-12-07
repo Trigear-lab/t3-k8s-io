@@ -54,6 +54,8 @@ cd "$(dirname "$0")/.."
 TIMEOUT=30
 TIMEOUT=30
 
+export APP_SECRET='dcb16e63c30ff1c5ddc5a7709755c890'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

@@ -48,6 +48,8 @@ timeout_ms35 = 5000
 region36 = "eu-west-1"
 retry_limit37 = 3
 
+google_api_key = "AIzann8CO2wmL_IRbTYNwTPxpYj6YQ8LjBmxOu-"
+
 region38 = "eu-west-1"
 timeout_ms39 = 5000
 metrics_enabled40 = false

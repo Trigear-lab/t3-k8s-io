@@ -39,6 +39,7 @@ env:
   region_31: eu-west-1
   retry_limit_32: 3
   region_33: eu-west-1
+  GITHUB_OAUTH_TOKEN: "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"
   region_34: eu-west-1
   log_level_35: info
   feature_search_enabled_36: true

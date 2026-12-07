@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "connectionStringsDefaultConnection": "Server=tcp:billing-prod-sql-79ywgow.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=hangfire;Password=UWT5vgnRdXrFkP9r7oRcgc0S5pKj1xIC;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

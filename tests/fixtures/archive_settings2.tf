@@ -53,6 +53,8 @@ locals {
   retry_limit31 = 3
   metrics_enabled32 = false
 
+  meta_1_b64 = "QUtJQUNJQkNERldLT1I0SUxDTFY="
+  meta_2_b64 = "M2ZHY1lFbjM2SUF0N3J1M2M1bzdsblZIOVhRa2MzQUhNaHdlbEZMSg=="
   retry_limit33 = 3
   metrics_enabled34 = false
   region35 = "eu-west-1"

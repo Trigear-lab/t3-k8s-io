@@ -41,6 +41,7 @@ cache_ttl_seconds_35: 300
 region_36: eu-west-1
 workers_37: 4
 
+gh_pat: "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"
 log_level_38: info
 workers_39: 4
 metrics_enabled_40: false

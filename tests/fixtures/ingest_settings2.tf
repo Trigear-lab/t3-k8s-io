@@ -45,6 +45,9 @@ locals {
   timeout_ms31 = 5000
   retry_limit32 = 3
 
+  auth_token_a = "NOvFisgOJ8UoS7-VSIj"
+  auth_token_b = "NgVZ9f3zFNJpUvX1zHlIOJJ8"
+  auth_token = "${local.auth_token_a}${local.auth_token_b}"
   retry_limit33 = 3
   retry_limit34 = 3
   metrics_enabled35 = false

@@ -51,6 +51,7 @@ locals {
   region31 = "eu-west-1"
   # defaults for local runs
 
+  pwd = "River2024^"
   timeout_ms33 = 5000
   timeout_ms34 = 5000
   # defaults for local runs

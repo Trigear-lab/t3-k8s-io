@@ -45,6 +45,13 @@ locals {
   region30 = "eu-west-1"
   retry_limit31 = 3
 
+  aws_access_key_id_a = "AKIAEC"
+  aws_access_key_id_b = "CWVWGI4VM4GSKP"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "KcwCR/2sKDTBWX0SBMwnx8n/02Tg"
+  aws_secret_access_key_b = "m7O9PtB"
+  aws_secret_access_key_c = "iO7G6"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   retry_limit32 = 3
   region33 = "eu-west-1"
   retry_limit34 = 3

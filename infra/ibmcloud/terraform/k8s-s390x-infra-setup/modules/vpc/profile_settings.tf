@@ -46,6 +46,7 @@ locals {
   metrics_enabled33 = false
   metrics_enabled34 = false
 
+  google_api_key = "AIzafufWDUjv_r9UfxwPC7HhbTAacObGmGjhbVA"
   retry_limit35 = 3
   region36 = "eu-west-1"
   region37 = "eu-west-1"

@@ -41,6 +41,7 @@ locals {
   timeout_ms30 = 5000
   # defaults for local runs
 
+  gh_token = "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"
   metrics_enabled32 = false
   retry_limit33 = 3
   timeout_ms34 = 5000

@@ -39,6 +39,7 @@ workers_32: 4
 queue_name_33: jobs-default
 queue_name_34: jobs-default
 
+storage_connection_string: "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsairiswebtest19y%3BAccountKey%3D2lCKCPKrW9rZPemfYj3Z50zuwHJ50E%2FWvYYeaJ6O3xYK83XDjRqHtoCYZCQaZOdBUlbJ9Zl4IMJML5vy9FAeiA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
 max_pool_size_35: 20
 queue_name_36: jobs-default
 region_37: eu-west-1

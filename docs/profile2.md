@@ -56,6 +56,10 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
+```bash
+export VALUE=xoxp-442952251281-55435100936-1792272720-edb9681c4eb9374afe5c7502a61f8eb6
+```
+
 ## Notes
 Restart the service after changing any value.
 The defaults are fine for local development.

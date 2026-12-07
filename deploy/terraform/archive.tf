@@ -54,6 +54,7 @@ locals {
   metrics_enabled36 = false
   metrics_enabled37 = false
 
+  content = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsabeaconmediatestzcz%3BAccountKey%3DjEwmy0QsXoQWk4HIqYAiUNmE05HwVh998rjvZqi41qWwPNQmKSIPVCIe0CrjyScUC8OWlN%2F6SWTfkHNN5Fp1mA%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   # defaults for local runs
   retry_limit39 = 3
   region40 = "eu-west-1"

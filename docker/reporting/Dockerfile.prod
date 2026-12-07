@@ -42,6 +42,7 @@ ENV WORKERS=4
 ENV TZ=UTC
 COPY . /app
 USER 1000
+ENV INTEGRATION_KEY="d96de951c5ed42776f1b41ef32ea88577857723cb87d5f9852321ab2851d4b1b"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

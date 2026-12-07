@@ -48,6 +48,8 @@ LOG_LEVEL=info
 WORKERS=4
 cd "$(dirname "$0")/.."
 
+export HUGGINGFACE_TOKEN="${TEST_HF_TOKEN_2}"
+
 RETRY_LIMIT=3
 LOG_LEVEL=info
 RETRY_LIMIT=3

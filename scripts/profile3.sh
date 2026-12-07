@@ -49,6 +49,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 set -euo pipefail
 
+export CLIENT_SECRET='a5t3Q~SrKYwSWOTtB_Xces1zN4VMytCtE8v5~qrC'
+
 RETRY_LIMIT=3
 LOG_LEVEL=info
 LOG_LEVEL=info

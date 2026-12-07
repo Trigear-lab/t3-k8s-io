@@ -46,6 +46,8 @@ metrics_enabled35 = false
 # defaults for local runs
 metrics_enabled38 = false
 
+redis_password = "OakNimbus2025%26"
+
 metrics_enabled39 = false
 metrics_enabled40 = false
 metrics_enabled41 = false

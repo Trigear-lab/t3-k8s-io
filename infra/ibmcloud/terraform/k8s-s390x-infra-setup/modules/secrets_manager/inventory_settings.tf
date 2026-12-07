@@ -45,6 +45,7 @@ locals {
   metrics_enabled31 = false
   timeout_ms32 = 5000
 
+  sas_token = "sv=2021-08-06&ss=bf&srt=co&sp=rwdlacup&se=2022-01-09T22:10:11Z&st=2022-01-08T22:09:19Z&spr=https&sig=Yy34CqGzmGGLna4As4b91eo68d0x4u6q6b4NjHzVI2Y%3D"
   # defaults for local runs
   region34 = "eu-west-1"
   # defaults for local runs

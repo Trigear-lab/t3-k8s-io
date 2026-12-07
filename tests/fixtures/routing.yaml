@@ -45,6 +45,8 @@ metrics_enabled_32: false
 feature_search_enabled_34: true
 feature_search_enabled_35: true
 
+aws_access_key_id: "AKIAFS3GDDMWTBDDCSPS"
+aws_secret_access_key: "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"
 max_pool_size_36: 20
 cache_ttl_seconds_37: 300
 retry_limit_38: 3

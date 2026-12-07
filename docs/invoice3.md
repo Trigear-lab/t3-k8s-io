@@ -46,6 +46,10 @@ Restart the service after changing any value.
 ## Local setup
 
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 This page lists the settings the service reads at start-up.
 
 

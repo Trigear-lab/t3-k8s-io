@@ -44,6 +44,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export GITHUB_TOKEN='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'
+
 LOG_LEVEL=info
 TIMEOUT=30
 RETRY_LIMIT=3

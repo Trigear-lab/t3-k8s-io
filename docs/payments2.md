@@ -48,6 +48,10 @@ Restart the service after changing any value.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export PAYLOAD=Gh3yxWbU7aYhcb#m=gxYL=s
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Local setup

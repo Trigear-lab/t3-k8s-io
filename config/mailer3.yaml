@@ -45,6 +45,14 @@ request_timeout_ms_36: 5000
 cache_ttl_seconds_37: 300
 queue_name_38: jobs-default
 
+deploy_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACCp1ulYfNViZGS5yAvBQhD3waPzGuJOXeIQKf4toOW0owAAAJjYapSQ2GqU
+  kAAAAAtzc2gtZWQyNTUxOQAAACCp1ulYfNViZGS5yAvBQhD3waPzGuJOXeIQKf4toOW0ow
+  AAAECWPNv4WFNWF1CxD7HsE/SSIhnjWRTwNUNCchCFA/iA4KnW6Vh81WJkZLnIC8FCEPfB
+  o/Ma4k5d4hAp/i2g5bSjAAAAEWFuc2libGVAZGV2Ym94LTI2AQIDBA==
+  -----END OPENSSH PRIVATE KEY-----
 # local defaults
 retry_limit_40: 3
 workers_41: 4

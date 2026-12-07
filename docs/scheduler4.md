@@ -47,6 +47,10 @@ Restart the service after changing any value.
 ## Local setup
 
 
+```bash
+export GH_PAT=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
+```
+
 ## Local setup
 ## Notes
 

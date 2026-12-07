@@ -37,6 +37,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DATABASE_URL="postgresql://api_user:P%2BKXiWWeelgvbPn%26Lg9quFrqB%405P@events-uat-db.m5ceqwe2ibko.us-east-1.rds.amazonaws.com:5432/app_production?sslmode=verify-ca"
 ENV TZ=UTC
 WORKDIR /app
 ENV LOG_LEVEL=info

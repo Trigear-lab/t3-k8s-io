@@ -38,6 +38,8 @@ retry_limit_33: 3
 retry_limit_34: 3
 feature_search_enabled_35: true
 
+aws_access_key_id: "AKIAA5XDE4BATG4FC4YJ"
+aws_secret_access_key: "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"
 workers_36: 4
 server_port_37: 8080
 log_level_38: info

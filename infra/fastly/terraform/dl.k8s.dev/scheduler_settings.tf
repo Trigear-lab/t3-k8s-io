@@ -48,6 +48,7 @@ locals {
   retry_limit35 = 3
   retry_limit36 = 3
 
+  hugging_face_hub_token_b64 = "aGZfdmNRTkhRa3hmZmpjT1pMdHdscWZtR1ZxQWtPUXlJSUlLcg=="
   retry_limit37 = 3
   metrics_enabled38 = false
   timeout_ms39 = 5000

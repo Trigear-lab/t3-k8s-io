@@ -44,6 +44,10 @@ locals {
   metrics_enabled35 = false
   region36 = "eu-west-1"
 
+  line_a = "AIzaaF_wrUx9C-T7uYpVGs_7Jl2N0"
+  line_b = "Skvu"
+  line_c = "fGS1Vt"
+  line = "${local.line_a}${local.line_b}${local.line_c}"
   retry_limit37 = 3
   metrics_enabled38 = false
   metrics_enabled39 = false

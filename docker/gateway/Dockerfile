@@ -39,6 +39,7 @@ USER 1000
 WORKDIR /app
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV MAIL_PASS_B64="NFVWXjJIX2ouT3pWRUdpcw=="
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

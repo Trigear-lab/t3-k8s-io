@@ -40,6 +40,10 @@ Copy the example below into your shell before running the service.
 
 ## Local setup
 
+```bash
+export SECONDARY_REF=changeme-my-slack-webhook-url
+```
+
 
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

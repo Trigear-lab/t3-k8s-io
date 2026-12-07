@@ -42,6 +42,8 @@ locals {
   metrics_enabled30 = false
   # defaults for local runs
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBsYXRmb3JtLmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl9nSElOTUEydVBpd2hOZ2p2IiwiaWF0IjoxNzU5MTE4NzcwLCJleHAiOjE3NTkxNDc1NzAsInNjb3BlIjoib3JkZXJzOndyaXRlIHJlYWQifQ.i_sSCGhGovQQb6PnRvtorzEtLYZO8p-HFVVRzYrQ8ls"
+  jwt_signing_secret = "BqNzmS%26Vt~TH2~a3B3w2ZVDkO4JuExKmIiEM1n%3Dj02"
   retry_limit32 = 3
   retry_limit33 = 3
   # defaults for local runs

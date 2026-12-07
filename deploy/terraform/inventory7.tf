@@ -48,6 +48,8 @@ locals {
   metrics_enabled32 = false
   metrics_enabled33 = false
 
+  line_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6IjE5ODc4NzI1IiwiaWF0IjoxNzIxNzA3NTgyLCJleHAiOjE3MjE3OTM5ODJ9.JiZK9c_4ASJaSQxO8tYNRoK_3fxqWilVRb1XgX15ucU"
+  line_2 = "3di5zP-AReJu088zSmlz_^#I-xoC@OuaKXTELK40xuNpXlJEMKp+p7kzMN_dd5"
   # defaults for local runs
   metrics_enabled35 = false
   retry_limit36 = 3

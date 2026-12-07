@@ -40,6 +40,7 @@ server_port_33: 8080
 cache_ttl_seconds_35: 300
 queue_name_36: jobs-default
 
+github_app_installation_token: "ghs_PMhEjAwahlv06GYEdIdCJ9woJ1PEhm1b6NeB"
 metrics_enabled_37: false
 metrics_enabled_38: false
 retry_limit_39: 3

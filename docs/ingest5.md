@@ -49,6 +49,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 ## Notes
 
+```bash
+export FIREBASE_API_KEY=AIzao8haHoGvEKnhcdsEqc1eo1IOFKiWoxEvSD_
+```
+
 
 The defaults are fine for local development.
 ## Local setup

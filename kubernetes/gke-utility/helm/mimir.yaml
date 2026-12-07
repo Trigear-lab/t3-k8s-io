@@ -265,6 +265,9 @@ distributor:
       mountPath: /var/run/kafka-token
       readOnly: true
 
+# eu_aws_access_key_id_B64=QUtJQVFKNk5MRUJPT1RXWlpJNUI=
+# batch_aws_secret_access_key_B64=dWFjdW5XR1JlbmxZcnEvOU5RUXI1L3dwTjQvRlZFQXF1aWQyRjNsMA==
+
 ingester:
   zoneAwareReplication:
     enabled: true

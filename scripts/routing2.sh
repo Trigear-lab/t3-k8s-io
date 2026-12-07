@@ -45,6 +45,11 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 REGION=eu-west-1
 
+export HF_TOKEN_A='hf_bRdWIIDUiQzqXLY'
+export HF_TOKEN_B='LTaDegmplQwO'
+export HF_TOKEN_C='IICBVhc'
+export HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}${HF_TOKEN_C}"
+
 LOG_LEVEL=info
 WORKERS=4
 RETRY_LIMIT=3

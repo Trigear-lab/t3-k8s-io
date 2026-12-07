@@ -46,6 +46,7 @@ locals {
   retry_limit34 = 3
   region35 = "eu-west-1"
 
+  azure_storage_sas_token = "sv=2021-08-06&ss=bfqt&srt=co&sp=r&se=2021-09-09T07%3A53%3A07Z&st=2021-09-02T07%3A53%3A00Z&spr=https,http&sig=Z8CP8GbJhV4kKvLSjypDdu7h9cPy9FS1oKDQO3Akalw%3D"
   metrics_enabled36 = false
   timeout_ms37 = 5000
   metrics_enabled38 = false

@@ -50,6 +50,16 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCfkWtjRR7yfQ3uJjIYunGhf1+0sFccQB++eG4fefmvswAAAJimi91Vpovd
+VQAAAAtzc2gtZWQyNTUxOQAAACCfkWtjRR7yfQ3uJjIYunGhf1+0sFccQB++eG4fefmvsw
+AAAEAqt6a7GuROhYG0sSrhF4npoYQA57dr+MU22q2/Ws3qBp+Ra2NFHvJ9De4mMhi6caF/
+X7SwVxxAH754bh95+a+zAAAAFWplbmtpbnNAZGVwbG95LTQzYTU2OQ==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 
 
 

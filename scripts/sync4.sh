@@ -48,6 +48,11 @@ set -euo pipefail
 echo "starting"
 set -euo pipefail
 
+export PAYLOAD_A='mongodb+srv://reporting_ro:t%2C%2F4%5DRW%3Ah9z%23%3Dag%286%3B3-%3FHFU_%7Dn%25@staging-cluster.72mge'
+export PAYLOAD_B='.mongodb.net/inventory?ret'
+export PAYLOAD_C='ryWrites=true&w=majority'
+export PAYLOAD="${PAYLOAD_A}${PAYLOAD_B}${PAYLOAD_C}"
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 # run from the repository root

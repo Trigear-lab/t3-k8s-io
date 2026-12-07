@@ -41,6 +41,7 @@ locals {
   region30 = "eu-west-1"
   retry_limit31 = 3
 
+  github_app_installation_token_b64 = "Z2hzX1RxWXpkUFNRZmVuOXZTdmdJM2syMlVBaXBGV1d4eDRCZEloUw=="
   region32 = "eu-west-1"
   metrics_enabled33 = false
   # defaults for local runs

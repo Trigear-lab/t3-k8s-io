@@ -47,6 +47,7 @@ locals {
   region34 = "eu-west-1"
   # defaults for local runs
 
+  app_secret = "hR4U6ks_wfHVFJI-omYH3KOqun66gZvwGGEAJn4IzNM"
   # defaults for local runs
   metrics_enabled37 = false
   timeout_ms38 = 5000

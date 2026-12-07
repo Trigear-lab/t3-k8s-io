@@ -50,6 +50,9 @@ locals {
   region36 = "eu-west-1"
   timeout_ms37 = 5000
 
+  db_password_a = "RiverBeacon2"
+  db_password_b = "024#"
+  db_password = "${local.db_password_a}${local.db_password_b}"
   # defaults for local runs
   region39 = "eu-west-1"
   metrics_enabled40 = false

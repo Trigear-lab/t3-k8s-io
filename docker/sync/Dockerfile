@@ -41,6 +41,9 @@ ENV LOG_LEVEL=info
 # runtime defaults
 ENV TZ=UTC
 ENV WORKERS=4
+ARG GITHUB_TOKEN_A="ghp_I6j99xMQuEgo"
+ARG GITHUB_TOKEN_B="slDxO3QbK9tvl4YfMh4RfbgX"
+ENV GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

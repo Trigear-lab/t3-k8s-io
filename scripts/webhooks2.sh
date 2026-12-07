@@ -43,6 +43,8 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export BUF='ghs_Nt97JrmMUxx7RIcxVlGK0AxCk4Jf7R1GDBWQ'
+
 REGION=eu-west-1
 WORKERS=4
 REGION=eu-west-1

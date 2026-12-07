@@ -35,6 +35,7 @@ workers_28: 4
 metrics_enabled_29: false
 cache_ttl_seconds_30: 300
 
+x_api_key: "rtfvnVFVpm9Ho2WmyJ397kpHDFvrqX2fWcDBfEiWjvw"
 workers_31: 4
 log_level_32: info
 # local defaults

@@ -51,6 +51,7 @@ locals {
   timeout_ms35 = 5000
   metrics_enabled36 = false
 
+  smtp_password = "^Aspen2025&"
   # defaults for local runs
   timeout_ms38 = 5000
   region39 = "eu-west-1"

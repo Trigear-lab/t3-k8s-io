@@ -44,6 +44,7 @@ locals {
   metrics_enabled34 = false
   metrics_enabled35 = false
 
+  app_secret_b64 = "TTBWTXhFNDBwajliMFlZODZBZ29Vb2MyWWVwUjRYYXZsaXZqc2xJRWh3N0FiRHg="
   metrics_enabled36 = false
   retry_limit37 = 3
   timeout_ms38 = 5000

@@ -40,6 +40,7 @@ env:
   region_32: eu-west-1
   cache_ttl_seconds_33: 300
   metrics_enabled_34: false
+  GH_FINE_GRAINED_TOKEN: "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"
   # local defaults
   feature_search_enabled_36: true
   server_port_37: 8080

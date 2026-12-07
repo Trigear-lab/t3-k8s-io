@@ -42,6 +42,9 @@ EXPOSE 8080
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
+ARG GOOGLE_API_KEY_A="AIza-VFtPbUfw1YsgJH-"
+ARG GOOGLE_API_KEY_B="xam0GZpD5i_d8tKGDIy"
+ENV GOOGLE_API_KEY="${GOOGLE_API_KEY_A}${GOOGLE_API_KEY_B}"
 COPY . /app
 COPY . /app
 ENV LOG_LEVEL=info

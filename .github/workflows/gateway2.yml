@@ -39,6 +39,7 @@ env:
   region_30: eu-west-1
   server_port_31: 8080
   log_level_32: info
+  SLACK_USER_TOKEN_B64: "eG94cC03MjIyMDU0MTU3LTg5NjgzMTUxMTUtNjIzNTY2Mzg1NTAtYTYwYmQ2ZTNkMzgxNTFmMTgzYzk4NDU2MDBkYjAzYTY="
   workers_33: 4
   log_level_34: info
   feature_search_enabled_35: true

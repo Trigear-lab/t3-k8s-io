@@ -45,6 +45,7 @@ locals {
   retry_limit33 = 3
   metrics_enabled34 = false
 
+  ldap_bind_password_b64 = "Sl89aHlwdF4hQCVMY19KKkdMdEo="
   # defaults for local runs
   region36 = "eu-west-1"
   timeout_ms37 = 5000

@@ -45,6 +45,8 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export CI_CLIENT_SECRET='77861A2D6948BDE26E5BBA96A34EEB56'
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

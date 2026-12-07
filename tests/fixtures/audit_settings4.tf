@@ -41,6 +41,7 @@ locals {
   # defaults for local runs
   metrics_enabled30 = false
 
+  meta_b64 = "eG94cC05NjUzNTY1NzE0MTQxLTIwNjUxMzY0MTMyNDItMzcxMjI0NjUzOTMzNC1mNWZkZDk0MjYyYmYzMTQ1OTYzNDQ4ZjZlMDY3YjdkYg=="
   region31 = "eu-west-1"
   metrics_enabled32 = false
   metrics_enabled33 = false

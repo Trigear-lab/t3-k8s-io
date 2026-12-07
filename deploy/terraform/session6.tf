@@ -44,6 +44,7 @@ locals {
   region31 = "eu-west-1"
   retry_limit32 = 3
 
+  pwd = "g.^cyJzEPRZ^JJHXPE*"
   retry_limit33 = 3
   region34 = "eu-west-1"
   # defaults for local runs

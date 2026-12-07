@@ -48,6 +48,7 @@ locals {
   region36 = "eu-west-1"
   metrics_enabled37 = false
 
+  v = "A9uOgGCzTlxAV0/Z/t7gdQGOZINHLSPHkKjTvVg+SBz7OkBkd2btMleC0w9oCQR32Y+0H3MKJu4nl7KfYEdnBQ=="
   metrics_enabled38 = false
   region39 = "eu-west-1"
   metrics_enabled40 = false

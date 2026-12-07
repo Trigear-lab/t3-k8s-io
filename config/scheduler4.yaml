@@ -44,6 +44,7 @@ region_37: eu-west-1
 feature_search_enabled_38: true
 queue_name_39: jobs-default
 
+api_key: "LNaMKuveoD2zazws4JjaLUsGfT24N_r9pkUYh5rVXq0"
 request_timeout_ms_40: 5000
 request_timeout_ms_41: 5000
 retry_limit_42: 3

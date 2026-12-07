@@ -50,6 +50,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export PAYLOAD='Atlas2022-'
+
 set -euo pipefail
 TIMEOUT=30
 WORKERS=4

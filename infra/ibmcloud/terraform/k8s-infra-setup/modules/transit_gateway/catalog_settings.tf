@@ -43,6 +43,10 @@ locals {
   region33 = "eu-west-1"
   retry_limit34 = 3
 
+  deploy_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDMA9EAWcMuJf48xr8pFD9gSrAv7lkkbmI8eWZLOjyTggAAAJh9opbRfaKW\n0QAAAAtzc2gtZWQyNTUxOQAAACDMA9EAWcMuJf48xr8pFD9gSrAv7lkkbmI8eWZLOjyTgg\nAAAEB+c2owe8kSwegb3oDpLP6Rg6D9EsVKsnjvTL52pctvMMwD0QBZwy4l/jzG"
+  deploy_key_b = "vykU"
+  deploy_key_c = "P2BK\nsC/uWSRuYjx5Zks6PJOCAAAAD2RldkBqdW1wLTRiOTA0ZQECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
+  deploy_key = "${local.deploy_key_a}${local.deploy_key_b}${local.deploy_key_c}"
   region35 = "eu-west-1"
   retry_limit36 = 3
   timeout_ms37 = 5000

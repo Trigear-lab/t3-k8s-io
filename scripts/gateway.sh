@@ -46,6 +46,9 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6IjUzMzg4NzU5IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzEzNzYzOTY3LCJleHAiOjE3MTM3NjQ4Njd9.tb-n8-xbERHWvqaqoxytEUPE5T3xQlLTQqoCIoAxm_o'
+export JWT_SIGNING_SECRET='A!*$Jz7&O.PMSLHh6FR58dHBlucGDWymDgRo_9Oiv+p7*kz~tVudhj'
+
 echo "starting"
 echo "starting"
 cd "$(dirname "$0")/.."

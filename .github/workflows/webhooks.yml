@@ -40,6 +40,7 @@ env:
   queue_name_32: jobs-default
   metrics_enabled_33: false
   region_34: eu-west-1
+  RESULT: "sv=2024-05-04&ss=b&srt=c&sp=rwdlacuptfi&se=2024-07-10T15:48:23Z&st=2024-07-09T15:48:08Z&spr=https&sig=uj68u7QYPlvaNfxo7jptGeQKVTyqCim12hLBFTD3yJM%3D"
   log_level_35: info
   queue_name_36: jobs-default
   queue_name_37: jobs-default

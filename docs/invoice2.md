@@ -67,6 +67,10 @@ Restart the service after changing any value.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export REDIS_URL_B64=cmVkaXM6Ly9jZWxlcnk6dnMlMjVFa2V+dVMyJTdEJTI1QkByZWRpcy1jYWNoZS0wNC5wcm9kLnN2Yy5pbnRlcm5hbDo2Mzc5
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

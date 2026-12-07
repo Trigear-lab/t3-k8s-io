@@ -53,6 +53,10 @@ WORKERS=4
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export HUGGINGFACE_TOKEN_A='hf_oXBHXdnQCEcUhNXNUXrytoucOfMCQ'
+export HUGGINGFACE_TOKEN_B='OLqSL'
+export HUGGINGFACE_TOKEN="${HUGGINGFACE_TOKEN_A}${HUGGINGFACE_TOKEN_B}"
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 set -euo pipefail

@@ -45,6 +45,8 @@ metrics_enabled31 = false
 metrics_enabled32 = false
 timeout_ms33 = 5000
 
+setting = "mongodb+srv://catalog_rw:EseA87XQ7uxwN8GHOKOhInKnqhrcZd@orders.ezchv.mongodb.net/?retryWrites=true&w=majority&appName=Orders"
+
 region34 = "eu-west-1"
 metrics_enabled35 = false
 # defaults for local runs

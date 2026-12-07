@@ -44,6 +44,8 @@ retry_limit34 = 3
 region35 = "eu-west-1"
 # defaults for local runs
 
+hugging_face_hub_token = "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"
+
 region37 = "eu-west-1"
 # defaults for local runs
 region39 = "eu-west-1"

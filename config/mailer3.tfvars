@@ -42,6 +42,8 @@ region32 = "eu-west-1"
 timeout_ms33 = 5000
 metrics_enabled34 = false
 
+openai_api_key = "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"
+
 # defaults for local runs
 timeout_ms36 = 5000
 region37 = "eu-west-1"

@@ -51,6 +51,7 @@ locals {
   retry_limit37 = 3
   metrics_enabled38 = false
 
+  database_url_b64 = "cG9zdGdyZXNxbDovL3N2Y19pbnZlbnRvcnk6U2FFOHcyeXVFbWpCT0ZteFVAcGctY2F0YWxvZy0wNi5wcm9kLnBsYXRmb3JtLmludGVybmFsOjU0MzIvbGVkZ2VyP3NzbG1vZGU9dmVyaWZ5LWZ1bGw="
   metrics_enabled39 = false
   region40 = "eu-west-1"
   metrics_enabled41 = false

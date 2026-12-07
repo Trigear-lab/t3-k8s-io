@@ -47,6 +47,7 @@ locals {
   # defaults for local runs
   retry_limit38 = 3
 
+  v = "DefaultEndpointsProtocol=https;AccountName=driftassetsuat5e;AccountKey=0xVaGVQkraEm/u1nGBZLHCABlBP7htVMzswIefKKDlzqUO1M1IWe7TEzy/M2El074+9TGGP6gYnn+RNwp6dIFw==;EndpointSuffix=core.windows.net"
   timeout_ms39 = 5000
   metrics_enabled40 = false
   retry_limit41 = 3

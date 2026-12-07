@@ -45,6 +45,7 @@ locals {
   timeout_ms34 = 5000
   region35 = "eu-west-1"
 
+  chunk = "Ridge2027*"
   timeout_ms36 = 5000
   timeout_ms37 = 5000
   metrics_enabled38 = false

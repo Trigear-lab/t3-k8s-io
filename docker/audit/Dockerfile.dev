@@ -40,6 +40,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV WORKERS=4
+ENV SLACK_USER_TOKEN_B64="eG94cC03OTQzOTQzMTU0MzcyLTQ0NzUxMTI4NTg0LTMwNjI3Nzg5NDEtODlmOTc4OTQ1ZmVmNjI4ZDI0ZmE3NjBmMDFlMjg4ZWY="
 WORKDIR /app
 USER 1000
 COPY . /app

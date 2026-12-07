@@ -45,6 +45,8 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 # run from the repository root
 
+export AZURE_SQL_CONNECTIONSTRING='Data Source=tcp:sql-orders-01.staging.platform.internal,1433;Initial Catalog=HangfireDb;User ID=api_user;Password=y6+/O!M!un/r)M>9dUHS(;Encrypt=True;TrustServerCertificate=True'
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

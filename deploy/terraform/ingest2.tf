@@ -48,6 +48,7 @@ locals {
   retry_limit31 = 3
   retry_limit32 = 3
 
+  east_client_secret_b64 = "Q2VpMVF+SUhYOFh6V34uWUhQX213TTMyeTZiNDRTd201ZWpkZ0R4Rg=="
   timeout_ms33 = 5000
   metrics_enabled34 = false
   # defaults for local runs

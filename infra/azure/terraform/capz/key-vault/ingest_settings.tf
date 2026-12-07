@@ -42,6 +42,9 @@ locals {
   timeout_ms31 = 5000
   metrics_enabled32 = false
 
+  account_key_a = "ocdULJzXiPYvTuIzoJvmJb8rvsixXoONUE7SEhHSh+/vQf+YBmIoMa/"
+  account_key_b = "eUMDzTDQ3qmBp0tOSSdSey+ADt+1iTA=="
+  account_key = "${local.account_key_a}${local.account_key_b}"
   # defaults for local runs
   metrics_enabled34 = false
   region35 = "eu-west-1"

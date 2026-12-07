@@ -48,6 +48,7 @@ locals {
   metrics_enabled33 = false
   metrics_enabled34 = false
 
+  slack_webhook_url = "https://hooks.slack.com/services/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"
   retry_limit35 = 3
   region36 = "eu-west-1"
   retry_limit37 = 3

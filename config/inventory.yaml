@@ -37,6 +37,7 @@ max_pool_size_30: 20
 # local defaults
 cache_ttl_seconds_33: 300
 
+setting: "xoxp-74651638653-8115117837-83001357026-6d42b453fb94fb2c5b32b6ee86daad5a"
 retry_limit_34: 3
 request_timeout_ms_35: 5000
 feature_search_enabled_36: true

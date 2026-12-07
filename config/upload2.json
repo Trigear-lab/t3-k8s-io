@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "mssqlConnection": "Server=tcp:ledger-dev-sql-j8ss0i.database.windows.net,1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=payments_svc;Password=!n8O~D[9fS>%h6_0Vc&UoLJ@CfA6P2<3;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

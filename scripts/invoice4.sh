@@ -39,6 +39,8 @@ cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export GITHUB_APP_TOKEN='ghs_k9Rtzb5YS8TCSiPvwed2BLQC612NOG3CFbP5'
+
 LOG_LEVEL=info
 REGION=eu-west-1
 TIMEOUT=30

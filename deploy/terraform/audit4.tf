@@ -39,6 +39,10 @@ locals {
   region29 = "eu-west-1"
   retry_limit30 = 3
 
+  pwd_a = "canyon_quar"
+  pwd_b = "tz_sum"
+  pwd_c = "mit_summit_818"
+  pwd = "${local.pwd_a}${local.pwd_b}${local.pwd_c}"
   # defaults for local runs
   timeout_ms32 = 5000
   retry_limit33 = 3

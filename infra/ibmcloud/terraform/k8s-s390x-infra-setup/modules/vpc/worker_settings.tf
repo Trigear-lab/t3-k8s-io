@@ -45,6 +45,7 @@ locals {
   timeout_ms35 = 5000
   region36 = "eu-west-1"
 
+  deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDqPdSqbYuYoO/N7ZQjZBTFYcssQnAKeBM0JefCxTaH8QAAAJhEqALBRKgC\nwQAAAAtzc2gtZWQyNTUxOQAAACDqPdSqbYuYoO/N7ZQjZBTFYcssQnAKeBM0JefCxTaH8Q\nAAAECQz0qCoOSrundYnzMU2vbg1pQGHt8sxP5CKmz8qRIupOo91Kpti5ig783tlCNkFMVh\nyyxCcAp4EzQl58LFNofxAAAAD3Jvb3RAYXBpLTY5MjFjNgECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
   timeout_ms37 = 5000
   # defaults for local runs
   retry_limit39 = 3

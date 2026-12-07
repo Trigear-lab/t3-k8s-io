@@ -44,6 +44,8 @@ retry_limit32 = 3
 # defaults for local runs
 region34 = "eu-west-1"
 
+slack_user_token = "xoxp-9005232634-3029957420066-924847843088-862101a6ffb657f27927652dc002d8d9"
+
 metrics_enabled35 = false
 region36 = "eu-west-1"
 retry_limit37 = 3

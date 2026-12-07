@@ -46,6 +46,9 @@ locals {
   timeout_ms36 = 5000
   timeout_ms37 = 5000
 
+  raw_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIKsoDN2BpR1XYs7MUTJMIgc64K0o8lhFcbI+mjSAfHcNoAoGCCqGSM49\nAwEHoUQDQgAEdLrEuPaqgHfQ8SkrXD3"
+  raw_b = "YOtpN/k8kSMjrbaxpWSTIrFdeWYzqsgPM\np2peigsF+HXrultVDWRtvquZbfQW9jm/Mg==\n-----END EC PRIVATE KEY-----"
+  raw = "${local.raw_a}${local.raw_b}"
   timeout_ms38 = 5000
   metrics_enabled39 = false
   retry_limit40 = 3

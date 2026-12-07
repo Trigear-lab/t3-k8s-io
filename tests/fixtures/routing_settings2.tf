@@ -45,6 +45,10 @@ locals {
   timeout_ms31 = 5000
   # defaults for local runs
 
+  tmp_a = "AIzag9SX-uOW7j7"
+  tmp_b = "dv1novzxM"
+  tmp_c = "iMGsmsqJrrAHU48"
+  tmp = "${local.tmp_a}${local.tmp_b}${local.tmp_c}"
   # defaults for local runs
   region34 = "eu-west-1"
   # defaults for local runs

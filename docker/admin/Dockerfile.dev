@@ -38,6 +38,8 @@ USER 1000
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
+ENV AWS_ACCESS_KEY_ID="AKIAGCTEG6TRF3BX36BY"
+ENV AWS_SECRET_ACCESS_KEY="PKMLpqjNS%2BHxc87XDwKiLY15%2Ba9zEJepaghgjzjd"
 EXPOSE 8080
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

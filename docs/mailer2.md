@@ -52,6 +52,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 
 
+```bash
+export SESSION_REDIS_URL=rediss://:N-%2CF3%5D%2Bp%24G%2AdZ3dJ@redis-celery-06.uat.cache.internal:6379
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Notes

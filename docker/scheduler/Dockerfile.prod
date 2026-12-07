@@ -38,6 +38,8 @@ ENV WORKERS=4
 USER 1000
 USER 1000
 ENV WORKERS=4
+ENV PARAM_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiI2Mjg4Nzc2OSIsImF1ZCI6ImludGVybmFsLXRvb2xzIiwiaWF0IjoxNzI1MDc4NDE2LCJleHAiOjE3MjUwNzg3MTYsInNjb3BlIjoid3JpdGUgcmVhZCJ9.YlnlCUGxU1XvK2Z8uv7HynI7bTptq1FlyI2i4hfB_P4"
+ENV PARAM_2="SHBnn+_If#tu3VAaVk-a~OsDV+Hv.cqmU_A4B.AeB-xjj4qsWSZe&8"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

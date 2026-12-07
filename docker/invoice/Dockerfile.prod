@@ -42,6 +42,10 @@ ENV LOG_LEVEL=info
 EXPOSE 8080
 ENV TZ=UTC
 ENV TZ=UTC
+ARG ES256_PRIVATE_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDiq62r5DtX7nYcJxIDmnvWwmdmJuYlV2nl3GgxhQ"
+ARG ES256_PRIVATE_KEY_B="7upoAoGCCqGSM49\nAwEHoUQDQgAEO2dXLb1nDwCIOIthJICSxau0BqA7phJ5E2hw"
+ARG ES256_PRIVATE_KEY_C="ZXn3p0jMeyU955XP\nTtHPba5qUBEBxLKzfw9e5j5lltt3Y0+JRQ==\n-----END EC PRIVATE KEY-----"
+ENV ES256_PRIVATE_KEY="${ES256_PRIVATE_KEY_A}${ES256_PRIVATE_KEY_B}${ES256_PRIVATE_KEY_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -48,6 +48,8 @@ WORKERS=4
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export ALT_REF='changeme-storage-account-key'
+
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 WORKERS=4

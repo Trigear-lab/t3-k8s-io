@@ -47,6 +47,9 @@ echo "starting"
 TIMEOUT=30
 REGION=eu-west-1
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6IjYxMWVmYWY3LWRkYjAtNDYxYi05ZDA2LWMxMWMxMmQzNDgyNSIsImlhdCI6MTc4Nzc2MDIyMCwiZXhwIjoxNzg3NzYzODIwfQ.5qKFauNNPSE14_XrPwcNAbPn_TpBB5PvBFsr5azc_eU'
+export JWT_SIGNING_SECRET='SW2oQulgYKtySvcZLmTG4Ue7mIYC04Bg9wxCRIQWh3RWS8fDURBsJK7U50Lrx1'
+
 # run from the repository root
 TIMEOUT=30
 REGION=eu-west-1

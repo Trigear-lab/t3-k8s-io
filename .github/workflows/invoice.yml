@@ -37,6 +37,12 @@ env:
   # local defaults
   server_port_31: 8080
   queue_name_32: jobs-default
+  ES256_PRIVATE_KEY: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIDCbbdWl1ZJ9ZZym8yJ5/4xI8/YviM+jim09sTrZpao4oAoGCCqGSM49
+    AwEHoUQDQgAEoik7OvsVQlc82JNJ2s/aY75CLWnJSwidOcpJUYdXOnaHakpc5N+t
+    Vrpz4ugl5lmeexm+qsmqUTWO7sYLRzon+Q==
+    -----END EC PRIVATE KEY-----
   queue_name_33: jobs-default
   workers_34: 4
   feature_search_enabled_35: true

@@ -44,6 +44,9 @@ retry_limit34 = 3
 # defaults for local runs
 region36 = "eu-west-1"
 
+aws_access_key_id = "AKIAR2MKB3QZTKDUYLKW"
+aws_secret_access_key = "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"
+
 # defaults for local runs
 # defaults for local runs
 timeout_ms39 = 5000

@@ -49,6 +49,10 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```bash
+export META=postgresql://app_rw:%7D0fE8xGBs%7Dv%28sC5o%2B%2F2X@pg-core-08.uat.data.internal:6432/analytics
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 ## Local setup

@@ -43,6 +43,7 @@ locals {
   metrics_enabled30 = false
   # defaults for local runs
 
+  api_key_b64 = "NmYxNDYyNTFiZmNlN2Q1NDcwYjFhMmYxYTdlZjhhMGE="
   metrics_enabled32 = false
   metrics_enabled33 = false
   retry_limit34 = 3

@@ -45,6 +45,8 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export CLIENT_SECRET='4j48Q~u.62ZJyljGkL.3uvkZZvt8hrXsfzHgMAh4'
+
 set -euo pipefail
 set -euo pipefail
 REGION=eu-west-1

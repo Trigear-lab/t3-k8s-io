@@ -52,6 +52,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export INSTALLATION_TOKEN=ghs_rnf2URu18hVyCiOlzsvxZJaxO3O28s23jzBa
+```
+
 This page lists the settings the service reads at start-up.
 
 ## Local setup

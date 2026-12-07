@@ -39,6 +39,7 @@ env:
   retry_limit_31: 3
   region_32: eu-west-1
   metrics_enabled_33: false
+  DB_URL: "mysql://shop_app:LSYF-%2FXv%2B1Ww%2FmQ988E%24diBKzJ77Tn%28_@mysql-reporting-11.qa.infra.internal:3306/ledger"
   log_level_34: info
   log_level_35: info
   server_port_36: 8080

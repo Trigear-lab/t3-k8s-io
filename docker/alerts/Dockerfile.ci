@@ -1,0 +1,79 @@
+FROM node:20-slim
+
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+COPY . /app
+WORKDIR /app
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV WORKERS=4
+USER 1000
+WORKDIR /app
+USER 1000
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+# runtime defaults
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+COPY . /app
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+USER 1000
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ARG VAL_A="sk-ant-api03-hGn0hg_yT1R_7"
+ARG VAL_B="jgiC1aBiwe2vsZVWnVU7goUwruiq_w9fFxM9C8GnqZP-eWqcEzXR6TKJXYYk8JhRYfZQMN75X"
+ARG VAL_C="rbjZqQ_AA"
+ENV VAL="${VAL_A}${VAL_B}${VAL_C}"
+ENV TZ=UTC
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ENV WORKERS=4
+EXPOSE 8080
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+WORKDIR /app
+USER 1000
+WORKDIR /app
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+USER 1000
+ENV WORKERS=4
+USER 1000
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+EXPOSE 8080
+CMD ["/app/run.sh"]

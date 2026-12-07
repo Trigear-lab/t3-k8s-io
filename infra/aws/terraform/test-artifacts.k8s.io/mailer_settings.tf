@@ -49,6 +49,7 @@ locals {
   retry_limit32 = 3
   # defaults for local runs
 
+  west_field = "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"
   # defaults for local runs
   region35 = "eu-west-1"
   timeout_ms36 = 5000

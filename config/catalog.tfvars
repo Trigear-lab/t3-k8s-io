@@ -43,6 +43,8 @@ metrics_enabled33 = false
 metrics_enabled34 = false
 # defaults for local runs
 
+slot = "AIzabUsyZRecrJwGGG_NaHXArewQY6fsvXkOhqg"
+
 timeout_ms36 = 5000
 retry_limit37 = 3
 region38 = "eu-west-1"

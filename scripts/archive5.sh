@@ -69,6 +69,8 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 # run from the repository root
 
+export GITHUB_TOKEN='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'
+
 # run from the repository root
 set -euo pipefail
 set -euo pipefail

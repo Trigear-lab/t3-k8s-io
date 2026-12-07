@@ -43,6 +43,7 @@ locals {
   metrics_enabled33 = false
   region34 = "eu-west-1"
 
+  openai_key = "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"
   timeout_ms35 = 5000
   metrics_enabled36 = false
   retry_limit37 = 3

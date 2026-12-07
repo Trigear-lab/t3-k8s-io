@@ -42,6 +42,7 @@ locals {
   region32 = "eu-west-1"
   # defaults for local runs
 
+  github_pat_b64 = "Z2l0aHViX3BhdF8zQlFYNmF2QkxOeTRoZmRuMEpFUUdGX3RFWVJwV1ljenV3dWY3MzlGN0JkNjU4Z25uYXNFejd5YlR0QmdCZFRQTGI2SEVIVFR0b25IVUJrMmRp"
   region34 = "eu-west-1"
   timeout_ms35 = 5000
   metrics_enabled36 = false

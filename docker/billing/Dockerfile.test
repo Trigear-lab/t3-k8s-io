@@ -36,6 +36,7 @@ COPY . /app
 USER 1000
 WORKDIR /app
 USER 1000
+ENV PARAM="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"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

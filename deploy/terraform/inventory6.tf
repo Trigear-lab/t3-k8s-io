@@ -45,6 +45,7 @@ locals {
   metrics_enabled35 = false
   # defaults for local runs
 
+  openai_key = "${var.CI_OPENAI_KEY}"
   metrics_enabled37 = false
   region38 = "eu-west-1"
   # defaults for local runs

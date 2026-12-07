@@ -37,6 +37,7 @@ workers_30: 4
 server_port_31: 8080
 retry_limit_32: 3
 
+integrity: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAFCAIAAADzBuo/AAAApklEQVR42gGbAGT/AKfUbShiQpD2S8WOss9OncxXud2CMIueb8DzPlEDLgCi/4KmRP/6eB5NR/+Q76d2TQMg8RxYzFyXkqxAvFQAXBOPwrt2sUPLsUPD3PE7k0kAXxJry4UpdjuC7QC1ACoQgtPy2a4IFcXypKhrre46XgnYqHzdROy453x6ewCyy0ZLzNZizMrwXKGjiQ0L44aN6J5qN5v2qlGOe/zyFFCM7IcReQAAAABJRU5ErkJggg=="
 queue_name_33: jobs-default
 metrics_enabled_34: false
 log_level_35: info

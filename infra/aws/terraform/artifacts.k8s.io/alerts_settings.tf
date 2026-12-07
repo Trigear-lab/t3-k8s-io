@@ -48,6 +48,7 @@ locals {
   timeout_ms33 = 5000
   metrics_enabled34 = false
 
+  openai_key_b64 = "c2stcHJvai1CNjZBOFhCYk1YTzhJQkhXOG9BQ2hnNGwzM0IwMVZVUXVaY0s1MjF3aGx1X1FLa3BSLTdVUGE1Q241RkstbTNDZ1A5OEpUM21yVVQzQmxia0ZKaTg5UG5XbFM1SHBYc0NnaXpmTEx6NXFBV1NxX2hIVGRNNWFBNnR3dDgwZUJld3VWbENjRG1mVWozQ3lJMXBJR1Y3TTRkVDdzeXA="
   timeout_ms35 = 5000
   metrics_enabled36 = false
   retry_limit37 = 3

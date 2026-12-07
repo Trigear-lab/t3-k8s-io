@@ -34,6 +34,7 @@ env:
   max_pool_size_27: 20
   max_pool_size_28: 20
   queue_name_29: jobs-default
+  AZURE_STORAGE_CONNECTION_STRING: "DefaultEndpointsProtocol=https;AccountName=basaltetlqaab3d;AccountKey=P2Wc9qYPvGld5uvgbaqWZHAxNnv79mJA7VYsxaftwbPEm/MwcSlnAYipsyF1BNaZ0f0m16YhML3wMvz4;EndpointSuffix=core.windows.net"
   # local defaults
   queue_name_31: jobs-default
   metrics_enabled_32: false

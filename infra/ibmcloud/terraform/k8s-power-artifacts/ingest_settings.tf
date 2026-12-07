@@ -49,6 +49,7 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  extra = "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"
   region34 = "eu-west-1"
   region35 = "eu-west-1"
   # defaults for local runs

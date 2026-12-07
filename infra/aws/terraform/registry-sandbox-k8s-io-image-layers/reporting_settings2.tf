@@ -46,6 +46,7 @@ locals {
   region35 = "eu-west-1"
   timeout_ms36 = 5000
 
+  integrity = "05a351eb7cf35970c27d5fbf1c5c9e197408ce00"
   retry_limit37 = 3
   region38 = "eu-west-1"
   retry_limit39 = 3

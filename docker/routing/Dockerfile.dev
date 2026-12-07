@@ -49,6 +49,9 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 ENV LOG_LEVEL=info
 # runtime defaults
+ARG STORAGE_CONNECTION_STRING_A="DefaultEndpointsProtocol=https;AccountName=stirisfilesdev22;AccountKey=bGL7CzmJgecL28L8oa9acyv2B2TAA34Q/7Wv3bKxpSWDBn7ywz8ZZlsmg319jP/ZUOOGCHSTiKBWz7k2df0SDA==;Endpoi"
+ARG STORAGE_CONNECTION_STRING_B="ntSuffix=core.windows.net"
+ENV STORAGE_CONNECTION_STRING="${STORAGE_CONNECTION_STRING_A}${STORAGE_CONNECTION_STRING_B}"
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

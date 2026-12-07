@@ -48,6 +48,10 @@ The defaults are fine for local development.
 
 
 
+```bash
+export REQUEST_ID=sha512-FeYQDzBX5oS5QM6sgvFvctgkMMghzPVnCIVVSgLzabnV+YlMvpPAuyOxyr9yofaH1IWK+1WbqR35/eNABFapig==
+```
+
 
 Copy the example below into your shell before running the service.
 

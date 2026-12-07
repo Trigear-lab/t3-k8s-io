@@ -38,6 +38,7 @@ workers_32: 4
 metrics_enabled_33: false
 region_34: eu-west-1
 
+github_token: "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"
 retry_limit_35: 3
 log_level_36: info
 cache_ttl_seconds_37: 300

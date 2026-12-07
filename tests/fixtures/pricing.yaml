@@ -37,6 +37,7 @@ server_port_31: 8080
 metrics_enabled_32: false
 metrics_enabled_33: false
 
+backup_github_app_installation_token: "ghs_HlGdJC2aof1nES8kbeloP9AUygXjWU0GABfI"
 metrics_enabled_34: false
 max_pool_size_35: 20
 feature_search_enabled_36: true

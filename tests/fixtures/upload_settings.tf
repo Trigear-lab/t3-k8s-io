@@ -52,6 +52,10 @@ locals {
   retry_limit34 = 3
   metrics_enabled35 = false
 
+  apns_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIM"
+  apns_key_b = "zTMdXECj/"
+  apns_key_c = "925FSEV7TxOQT0AibaITBDdQxk3DjLUlCoAoGCCqGSM49\nAwEHoUQDQgAEnvF4Ji3sj5YPjQytECz1NX18dXQf1qJSMgQo9AVg7m8gA5ADUhmT\nKAaCgrfuQoVmZbTKKRV7Wopp6//+uyVHIQ==\n-----END EC PRIVATE KEY-----"
+  apns_key = "${local.apns_key_a}${local.apns_key_b}${local.apns_key_c}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

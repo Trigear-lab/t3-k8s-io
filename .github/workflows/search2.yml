@@ -39,6 +39,7 @@ env:
   feature_search_enabled_32: true
   metrics_enabled_33: false
   region_34: eu-west-1
+  SESSION_REDIS_URL: "redis://sessions:RBtFkX7xd7m9YEawbvEws6bei9Zl6@redis-queue-08.prod.cache.internal:6379/13"
   cache_ttl_seconds_35: 300
   retry_limit_36: 3
   cache_ttl_seconds_37: 300

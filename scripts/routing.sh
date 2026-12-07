@@ -46,6 +46,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 LOG_LEVEL=info
 
+export GOOGLE_API_KEY='AIzaFOscZ25-zpkmSoV_wr4n4K2MQeZIzD78j8c'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

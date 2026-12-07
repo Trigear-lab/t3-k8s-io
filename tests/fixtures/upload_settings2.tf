@@ -44,6 +44,7 @@ locals {
   retry_limit31 = 3
   # defaults for local runs
 
+  pwd = "Dl%fNXEn7JCDCr7rC"
   region33 = "eu-west-1"
   timeout_ms34 = 5000
   retry_limit35 = 3

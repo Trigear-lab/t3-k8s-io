@@ -83,6 +83,9 @@ LOG_LEVEL=info
 TIMEOUT=30
 # run from the repository root
 
+export LEGACY_AWS_ACCESS_KEY_ID='AKIAK5ZQWUHGPKWFKHJT'
+export LOCAL_AWS_SECRET_ACCESS_KEY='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'
+
 echo "starting"
 TIMEOUT=30
 cd "$(dirname "$0")/.."

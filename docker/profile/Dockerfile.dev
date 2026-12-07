@@ -38,6 +38,8 @@ WORKDIR /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LINE_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItNSIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.-Yk5ySfZFmuRel98fVVY_TgslI38KpeIp-7vpGol7q4"
+ENV LINE_2="EXAMPLE-jwt-signing-secret-do-not-use-33333333"
 COPY . /app
 USER 1000
 # runtime defaults

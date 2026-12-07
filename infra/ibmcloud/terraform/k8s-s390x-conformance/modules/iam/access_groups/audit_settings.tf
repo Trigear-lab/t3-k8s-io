@@ -49,6 +49,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=stgarnetwebdevve;AccountKey=Z6VZ9kelMl5/AfG7lVztBl2FBzLqWpyOZUT4SbIitTbCSnvzIQSqIjj0RFBkeEYlr/F7JGy6BPdj/V0CyBKNDA==;EndpointSuffix=core.windows.net"
   region37 = "eu-west-1"
   region38 = "eu-west-1"
   timeout_ms39 = 5000

@@ -46,6 +46,10 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
+export EU_REF_A='Maple_Mesa_Aspen'
+export EU_REF_B='_372?'
+export EU_REF="${EU_REF_A}${EU_REF_B}"
+
 # run from the repository root
 # run from the repository root
 set -euo pipefail

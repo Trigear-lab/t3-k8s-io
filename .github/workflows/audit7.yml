@@ -39,6 +39,8 @@ env:
   retry_limit_33: 3
   queue_name_34: jobs-default
   region_35: eu-west-1
+  NODE_1: "AKIALJLQBIQU33K6P74C"
+  NODE_2: "0Uen9Ttx1uOaYrHfS6Lty%2FANRdhYY%2FZKLIkViShq"
   retry_limit_36: 3
   max_pool_size_37: 20
   region_38: eu-west-1

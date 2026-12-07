@@ -39,6 +39,7 @@ env:
   queue_name_31: jobs-default
   metrics_enabled_32: false
   metrics_enabled_33: false
+  SSH_PRIVATE_KEY: "REPLACE_WITH_LOCAL_SSH_KEY"
   region_34: eu-west-1
   log_level_35: info
   queue_name_36: jobs-default

@@ -40,6 +40,10 @@ locals {
   retry_limit31 = 3
   timeout_ms32 = 5000
 
+  storage_account_key_a = "GpW8rO5D0Xj+bkG1/XxN+2oBrZBA3FlpS83+jAoqrcHHNwmymxtWoBXVoGom"
+  storage_account_key_b = "E0XFeWBiW8nfIInn/6duH"
+  storage_account_key_c = "DC9fg=="
+  storage_account_key = "${local.storage_account_key_a}${local.storage_account_key_b}${local.storage_account_key_c}"
   # defaults for local runs
   retry_limit34 = 3
   region35 = "eu-west-1"

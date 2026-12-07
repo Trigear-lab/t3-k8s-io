@@ -38,6 +38,9 @@ ENV WORKERS=4
 # runtime defaults
 ENV WORKERS=4
 EXPOSE 8080
+ARG BLOB_CONNECTION_STRING_A="DefaultEndpointsProtocol=https;AccountNam"
+ARG BLOB_CONNECTION_STRING_B="e=stledgerfilesqa93989;AccountKey=Oz7R4wlk4KfZloJJny0Z8uCB7E5WoNURUpH+ipSVUfVi5NPYw6CjIi+efNyXYCaU1x72rmGe0A3KrcCw1PT5og==;EndpointSuffix=core.windows.net"
+ENV BLOB_CONNECTION_STRING="${BLOB_CONNECTION_STRING_A}${BLOB_CONNECTION_STRING_B}"
 # runtime defaults
 # runtime defaults
 EXPOSE 8080

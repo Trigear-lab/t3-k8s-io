@@ -37,6 +37,8 @@ feature_search_enabled_31: true
 workers_32: 4
 log_level_33: info
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiI0MDIzMTU2NSIsImlhdCI6MTY4MTQyMDYyOSwiZXhwIjoxNjgxNDQ5NDI5fQ.vZMr6cwqsq5jCmbwHsSqZbJyeCWGEcDvuIiA9dA9wpE"
+jwt_signing_secret: "hof9sdp65Kip6ndKLF5hKdwsRhlwTG1lJ6YZR4dDubRCWaEZJNC"
 workers_34: 4
 region_35: eu-west-1
 request_timeout_ms_36: 5000

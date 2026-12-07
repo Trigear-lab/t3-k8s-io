@@ -44,6 +44,7 @@ locals {
   region31 = "eu-west-1"
   retry_limit32 = 3
 
+  setting_b64 = "Z2hzX0ZrRUw0TUZwV2RtUldMd2hCUXdGclRkZ0V5YnpSMzFjalYwRg=="
   timeout_ms33 = 5000
   retry_limit34 = 3
   region35 = "eu-west-1"

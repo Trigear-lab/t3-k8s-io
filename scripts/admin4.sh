@@ -47,6 +47,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export GH_TOKEN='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'
+
 set -euo pipefail
 LOG_LEVEL=info
 TIMEOUT=30

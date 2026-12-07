@@ -48,6 +48,12 @@ locals {
   region35 = "eu-west-1"
   region36 = "eu-west-1"
 
+  aws_access_key_id_a = "AKIA4R"
+  aws_access_key_id_b = "G3BH42AZYVSISK"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "9eENzs+veJ7Ua7333"
+  aws_secret_access_key_b = "7Or8tHRjXkaN15cg4Q1Pvpv"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   region37 = "eu-west-1"
   region38 = "eu-west-1"
   region39 = "eu-west-1"

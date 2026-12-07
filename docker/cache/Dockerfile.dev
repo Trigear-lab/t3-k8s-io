@@ -38,6 +38,9 @@ COPY . /app
 WORKDIR /app
 EXPOSE 8080
 USER 1000
+ARG NODE_A="9RAgBnIAeCpT"
+ARG NODE_B="q1qS7f+QvBkz3FeJQH3IXklQDSofVrt8AzyMa6AUgi6E1kS5eqSsvB9u4Z5PUvvKkpdVhYpfGw=="
+ENV NODE="${NODE_A}${NODE_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

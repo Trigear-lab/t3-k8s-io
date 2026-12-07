@@ -46,6 +46,7 @@ locals {
   retry_limit34 = 3
   metrics_enabled35 = false
 
+  db_connection = "Server=tcp:portal-qa-sql-k348lt9z.database.windows.net,1433;Initial Catalog=AppDb;Persist Security Info=False;User ID=sqladmin;Password=9BjanSWPmKTpWTNgkPGW;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   metrics_enabled36 = false
   region37 = "eu-west-1"
   timeout_ms38 = 5000

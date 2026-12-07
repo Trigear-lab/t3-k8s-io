@@ -43,6 +43,8 @@ timeout_ms33 = 5000
 timeout_ms34 = 5000
 # defaults for local runs
 
+auth_token_b64 = "LTB6Z2RNV0ZhMFY0RXBsTzdIZXRZQlFXRlFOZ0tQUndoQWdKMHhIQmE0Zw=="
+
 retry_limit36 = 3
 metrics_enabled37 = false
 metrics_enabled38 = false

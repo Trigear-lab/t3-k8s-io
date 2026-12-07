@@ -43,6 +43,7 @@ locals {
   # defaults for local runs
   region33 = "eu-west-1"
 
+  s1 = "mongodb+srv://payments_svc:Bv9I35Rp8K4NxrPAEY4tFau0L36cbf86@events.8sp3h.mongodb.net/?retryWrites=true&w=majority&appName=Events"
   metrics_enabled34 = false
   retry_limit35 = 3
   timeout_ms36 = 5000

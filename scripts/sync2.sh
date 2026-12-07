@@ -47,6 +47,8 @@ REGION=eu-west-1
 WORKERS=4
 TIMEOUT=30
 
+export OPENAI_KEY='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'
+
 echo "starting"
 # run from the repository root
 REGION=eu-west-1

@@ -44,6 +44,7 @@ locals {
   metrics_enabled33 = false
   # defaults for local runs
 
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBFiTaQ/dGKmieKrCp6+JUxbIEu7d34B91Zpx8SS8tx8wAAAJipXs9ZqV7P\nWQAAAAtzc2gtZWQyNTUxOQAAACBFiTaQ/dGKmieKrCp6+JUxbIEu7d34B91Zpx8SS8tx8w\nAAAECQdIzC6MJXevVwUZCJqY1uQuVrO9L+/ozRYSJ7To/hBkWJNpD90YqaJ4qsKnr4lTFs\ngS7t3fgH3VmnHxJLy3HzAAAAE2VjMi11c2VyQGFwaS03ZjU3MzYBAg==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   region36 = "eu-west-1"
   metrics_enabled37 = false

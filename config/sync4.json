@@ -34,6 +34,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "sqlConnectionString": "Server=tcp:inventory-qa-sql-lmrw1.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=svc_orders;Password=YmvguYIWynGOoWI0AsrAmch;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

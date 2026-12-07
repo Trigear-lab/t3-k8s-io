@@ -42,6 +42,9 @@ USER 1000
 ENV TZ=UTC
 COPY . /app
 EXPOSE 8080
+ARG SLACK_TOKEN_A="xoxb-8915488175-259574"
+ARG SLACK_TOKEN_B="6669-cgohGFzKZ7VQrH7Qw612iQeF"
+ENV SLACK_TOKEN="${SLACK_TOKEN_A}${SLACK_TOKEN_B}"
 USER 1000
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

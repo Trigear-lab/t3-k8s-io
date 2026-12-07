@@ -48,6 +48,10 @@ Restart the service after changing any value.
 ## Notes
 ## Local setup
 
+```bash
+export GOOGLE_API_KEY=AIzaizIprjF8noLZ0YHJvBi-OufUG_Ndhko8UNH
+```
+
 ## Notes
 The defaults are fine for local development.
 ## Notes

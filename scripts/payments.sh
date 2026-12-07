@@ -39,6 +39,8 @@ REGION=eu-west-1
 TIMEOUT=30
 WORKERS=4
 
+export DB_URI='mongodb+srv://worker:6%3A%3Fvd%24%26Bc%5Dj7%23M%29o1@main.w741x.mongodb.net/?retryWrites=true&w=majority'
+
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info

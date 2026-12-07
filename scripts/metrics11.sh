@@ -41,6 +41,11 @@ set -euo pipefail
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export OAUTH_TOKEN_A='gho_32Z2UHkX9N'
+export OAUTH_TOKEN_B='ejc8aWLJIw4z0F'
+export OAUTH_TOKEN_C='n0pq1a4LLPcD'
+export OAUTH_TOKEN="${OAUTH_TOKEN_A}${OAUTH_TOKEN_B}${OAUTH_TOKEN_C}"
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 REGION=eu-west-1

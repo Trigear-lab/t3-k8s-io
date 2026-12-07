@@ -45,6 +45,8 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  node_1 = "AKIAHMI5VUBQQM5FTLSA"
+  node_2 = "j8kIAasOiXC6VeHX5NfYSLqbObDiIJWx7QalUMHA"
   region34 = "eu-west-1"
   timeout_ms35 = 5000
   metrics_enabled36 = false

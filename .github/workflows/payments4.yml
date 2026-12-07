@@ -39,6 +39,20 @@ env:
   metrics_enabled_31: false
   workers_32: 4
   region_33: eu-west-1
+  ATTR: |
+    {
+      "type": "service_account",
+      "project_id": "tundra-platform-887785",
+      "private_key_id": "aaca01555702b7d94847e43498d1b62dde3bb60e",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCjCR2gxImsfR58\nbBNenrVMDeo4db4cxBurl130lHR11pkjhFx4QKy1Bxw2D9nAWc32rx5PmZ8Ruu7h\nTh9+n/2NCyviwqAY+hsoAL5JdiyxdSRcvKv+MK29PSvhgjzXyQNGXE8Gq4etr2ly\nrp5rNJbwBe6rzXqG1LRGKvExSvCCcJM3vuXYK2alqW13RtZddMXAmLfqDNxzWV1B\n5JMNcUimgBIC67Ph/5XnQTJ+m5/k3hMV9JIscG3xrr94En3RKb5Z4+19bq1Io/O2\nfW/7TCqq+wgzyCLtnTw7DCANIiOi2JSjPPAHAAtADmxOkTw4/xxQ82EseHjXxkSx\nFinfIg/5AgMBAAECggEBAIYVeit9WCjnIgp8LBX2eu5Yx1e15ivsUUF3FMuQyJMd\ncgbW1eIEdsXPWjFQKerbMNv/u/MFSeCgF9RultJiLHoyRN6S6G6CS5FDwzvRmAI+\ncDBg7yb3y/vF8m/d18I0TKAyTMAUlFqQ2C18VUegEb7HcjoTnQCEsNrAeGrs0g7D\nzRN/3WRVs1rjbuITTnuDiI7JuOPTy6b3qBLwvtEaRFdJbozJNuVHz/OsR9cvOOjU\nRYQAX4m5VDDREIeORqkx7qZGkcz0NS29Zmmdw5/wjuM872kHW80AB7b9VcFjc8/R\n/szVL4B4iKxlyCHF24XBU/R2LuIR+wk/59qHZ1RiWQ0CgYEAzaq77LyAqg6DUDDa\ni1343SqLPynWgxNkOVAvsFzhJ4Mi046OLm11FzOKA5osyw6EOR2zZB8WqHUBTOXt\nHu98iwpxpHl4+V/iZCdQqCkTAsXeLVDpZICUA4/EPcN8bew0sZiwVlH3C4afpZzz\n1jhns87GtirWmZMNmR7u/NYR/vMCgYEAyu97Ka+wREeWxFwVzLYJJwwDUYpCEG0t\n11qIGjpPq5FscYuT7gVHFk/9yK2eAku0LtNCo+UFsalRaswsTdZw3d+EB4oW0QeG\nsq2MRUZAP3MHD4f969NsqmTbnhH0/B7d6jMgFYu2l54expT5guHB8UeYwiBYEmzx\nA7ZeITbvqGMCgYEAnmZP5G3uPot88UcfGtWedWBt7JDhiQRnXYj3ocJ3GsJyETQr\nJ3DgDKWCN3IH68Bbb84DOyqCfe3XuY0gioHyjvfVPNLdrFr/9xkcktdHsAwLKSW3\nC9PHq9KPVu53qAWTM/EgZusr9TGTRa9TUXsRy7eG7giiTZenknXzpMGPDKcCgYEA\ntFMm8vzduV6Ptv5IlLYw3dSL4lnjqGsLr/APPpcQEllPrnmjwn5IE6iSz06POGUC\nwBUTg0VP0PWuliLFP4lMk6s4y+ZFrgptA7q5CRmKn5bb8E4cMQCW77ZdfFFiiuH2\nuVQir2KNpp5npHfeWxG2X2sKb32EJSNO6siTThpdzRcCgYA+h8oTCQri181cg3LO\nH4TwUJQZ7sIkE+Su5LFGOIUzcEYXgJlOfWGt5SdM6UVhDO6CfMjS3iWJx1dtFoQT\nlj3FKFoTW2AOXjfNIml8cLeEs01LtqC/w/XHLbwNUPROLn/eHadbzabIgGcTBBvL\nqIsD+z279BayUUINJoyD1jM1UQ==\n-----END PRIVATE KEY-----\n",
+      "client_email": "gke-workload@tundra-platform-887785.iam.gserviceaccount.com",
+      "client_id": "104263820623306569226",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40tundra-platform-887785.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   region_34: eu-west-1
   queue_name_35: jobs-default
   # local defaults

@@ -44,6 +44,7 @@ locals {
   retry_limit33 = 3
   timeout_ms34 = 5000
 
+  hf_token = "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"
   metrics_enabled35 = false
   # defaults for local runs
   # defaults for local runs

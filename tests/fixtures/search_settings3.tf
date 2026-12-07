@@ -46,6 +46,7 @@ locals {
   region33 = "eu-west-1"
   metrics_enabled34 = false
 
+  gh_pat = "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"
   metrics_enabled35 = false
   metrics_enabled36 = false
   # defaults for local runs

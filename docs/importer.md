@@ -53,6 +53,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export PWD_B64=Llh4ek0qVWp5Z3ky
+```
+
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 ## Notes

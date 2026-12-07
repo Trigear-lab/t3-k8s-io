@@ -50,6 +50,7 @@ locals {
   region35 = "eu-west-1"
   metrics_enabled36 = false
 
+  result = "DefaultEndpointsProtocol=https;AccountName=stbeaconlakeprod12655;AccountKey=Od+N4ncrhV0ClwZ+ivypGckjpQTPXeuqpX8ujXg5jKRTvdtERIZ+UJ8IyV7REv5R7h9kwbdA69q76Ld/oB4SYQ==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   retry_limit38 = 3
   timeout_ms39 = 5000

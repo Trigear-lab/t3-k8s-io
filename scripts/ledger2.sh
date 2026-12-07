@@ -47,6 +47,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export MYSQL_CONNECTION_STRING='mysql%3A%2F%2Fsvc_billing%3AvTiywG9HGAh9oi3ZZmQoD0waKa3%40mysql-customers-06.uat.data.internal%3A3306%2Fpayments%3Fssl-mode%3DVERIFY_IDENTITY'
+
 set -euo pipefail
 echo "starting"
 set -euo pipefail

@@ -74,6 +74,14 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIB5QWk+g31iaWq5uunNKNqS6QXJihNoAFfAbrKhD1tvUoAoGCCqGSM49
+AwEHoUQDQgAEcPYDyYmqUTRz2TrvsE+4AnS2py/RHjYfZnBHFYsubZV9XiR1lOE9
+8nFFnSIsEM88CHBtJnXWIgQiHPAJcTg3jw==
+-----END EC PRIVATE KEY-----
+```
+
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 ## Notes

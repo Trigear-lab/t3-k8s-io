@@ -43,6 +43,8 @@ TIMEOUT=30
 TIMEOUT=30
 LOG_LEVEL=info
 
+export SQL_CONNECTION_STRING='Server=tcp:reporting-prod-sql-qv7l9sr.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=webapp;Password=m9xChAs20oDk358IwaExvl8L5fm;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 # run from the repository root
 set -euo pipefail
 LOG_LEVEL=info

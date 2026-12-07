@@ -47,6 +47,20 @@ max_pool_size_34: 20
 cache_ttl_seconds_35: 300
 workers_36: 4
 
+gcp_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "summit-data-511453",
+    "private_key_id": "2ee671a2f3337546714a3c3bd0e8bae3fb007ec9",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDWA1OcZl3yUr2Z\nYcXMpBYWuImP+jd8ynBp4JXI6xNPr2mlYhKXU7ZN47ltTAyYoRWegQEzycEfuLR7\nRIh8Q9MElPMeR1oWuiiZzNM6i06UIs1YghXJgY6MksYBKzpqXhe/oyhw2H8WburL\n1DHCk5pTc5i2Aq0EmamvT+WYRg7eZV3fADJymoXidX7/rpMTS2C8WSNnXIVbyPF7\nIca6VF9dqKHA/ufChP2EBIC0KC/kpTF6EIQLXq0oeA/DkyHgIjimyGVQ32Av8i1y\n1N5bmI50E551RQRQS2fhltfSCsaKvPVYJCnbbU/kNGMigZ9cVnEYn0BGd1WfEl4u\ngCpemgg5AgMBAAECggEABCaGXZcipUtzf+EEjAZ2ozQq/s7UeqgWbAc+AGqGslnt\ni5aOU7783x/Wfccmy2L8X1mTI2T7SNk1LtrSZs6N7h3RZTnvBlfP58OwKQeAm6Dd\nKKVFNOY9VH6YNneXJ27xuPa6Fw4r0MyP4yoXWPWx3YJ1aLo+jsNIJi0/f6eELE3z\n35UEAlmpU41nLZMHZrOywPqav/tj8tFoW2LkW1QJW8HSaVDnJOGlqU0IITsWqamf\nEyF5NwbtLxXJhfZ0Ap7qJnt99d0GiCgEF/QPFxQLmcgyE7bDTkoBGUyxbL/MwB2K\nEugkI1MlmlWgSyPvGvy20truMbLRbCAyZJbk/rn+vQKBgQD25SBfQJPLAX4jgA7F\nOvg6OWQdzYlhCBr6ZLanWpSX7EIindHlkFrzsvaUgokeNZFuN54Dt7zPWQFCFdgF\nDM87bvJa2vqNzRtZiWBhU9YTHTZx/ZD2tM+Wdu7wHnHI6je3kjauH6XgAgZKeKK9\nZkRUXDsxKs0hmSrMGydT6B5jwwKBgQDd58Tq44pR5drPhNHCnrMiWMn5MkTBMCiX\nqGUhvyQlv0/ncXaiXYLA6heA/M5sXw7HvZqDctLEoYwH8DP3wADbgGr/6lCziGTG\nn+hLQLuyw3fjxkmzkFfjSA3gkBpmlPs7q0wj0ntQ+EorChoMrWVV0swuZv33z5lR\nD6nkCLaQUwKBgELiS2TCf8cs/ljrphS0Ju7PAVo5hg/tPDG8+uZXWY3WiQwLqQMB\nmkIOp1IQEslGRcGP+5SSP+oD+J1IgZ7Mm49EPQ9z5xBnEhOtbZiwN3wyG7/Bq3XK\nAbqHOa9+7+A34yQtzfZZyHvo0H94Ms4QWE5qNfbZ23xQnBFzAbJvXVw1AoGBALo4\nhCJybWOpN2UrGzTuJXpPdL+xlc1h8s7CvIwDcfxTfmTF7T74pn/qc2sFvN1pMGgj\nD4X8WDA3OeJ3i8T/1jhenmzBYJQphBjDnRd57YppSzVU9AjCu1662xp3FBC+Oc+r\nQyxUuLQMiYFw6sd0xDOvwTW3rK3IA+vo7zO0tDCNAoGASBSSwx52YUHPnw+JKY3J\nn9010Zh58uWCEMCCGerbrIsfNPP4wUO29ES/l+yDpSEBcE7hILzhqDOkdqzcQ0Lt\nh1y6mY5T7ySiE2pjga7JxHXQeDHyy1jPRTkBXlj8P46n2ofB+l+c29aaf3E+Gzlo\ncpXez4PNEGNcx3I5nAcqSz0=\n-----END PRIVATE KEY-----\n",
+    "client_email": "pubsub-worker@summit-data-511453.iam.gserviceaccount.com",
+    "client_id": "181350253605155670632",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker%40summit-data-511453.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 workers_37: 4
 request_timeout_ms_38: 5000
 feature_search_enabled_39: true

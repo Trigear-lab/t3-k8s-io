@@ -40,6 +40,7 @@ locals {
   region28 = "eu-west-1"
   timeout_ms29 = 5000
 
+  atlas_uri = "mongodb+srv://dbUser:kHID893hnNKp5SysKue98ep@core.dot2e.mongodb.net/?retryWrites=true&w=majority"
   retry_limit30 = 3
   metrics_enabled31 = false
   region32 = "eu-west-1"

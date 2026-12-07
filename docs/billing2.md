@@ -79,6 +79,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 ## Local setup
 
+```bash
+export MAPS_API_KEY=AIzaVhh4RO2h4VokcMsJnwO6v_1_Di0ihNPGd_W
+```
+
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

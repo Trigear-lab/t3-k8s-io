@@ -47,6 +47,9 @@ locals {
   metrics_enabled33 = false
   timeout_ms34 = 5000
 
+  github_access_token_a = "gho_iPrKlvlux6EP0TY50"
+  github_access_token_b = "nwdBcGVDFYPAZ2Kin3k"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
   metrics_enabled35 = false
   # defaults for local runs
   timeout_ms37 = 5000

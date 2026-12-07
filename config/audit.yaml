@@ -41,6 +41,7 @@ feature_search_enabled_34: true
 log_level_35: info
 cache_ttl_seconds_36: 300
 
+db_url: "postgres://svc_orders:%3Bx%7B%2C~%24xPs%5B43s%3D%40%3DGd2I@reporting-uat-db.d93floz46npf.us-east-1.rds.amazonaws.com:6432/customers"
 feature_search_enabled_37: true
 log_level_38: info
 max_pool_size_39: 20

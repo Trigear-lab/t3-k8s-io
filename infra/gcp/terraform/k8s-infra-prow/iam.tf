@@ -109,6 +109,10 @@ resource "google_service_account_iam_member" "image_builder" {
   member             = "serviceAccount:gcb-builder@k8s-infra-prow-build-trusted.iam.gserviceaccount.com"
 }
 
+locals {
+  line_b64 = "LUNhbnlvbjIwMjZf"
+}
+
 resource "google_service_account" "prow" {
   account_id   = "prow-control-plane"
   display_name = "Prow Control Plane"

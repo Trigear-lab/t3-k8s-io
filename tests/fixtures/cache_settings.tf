@@ -50,6 +50,8 @@ locals {
   timeout_ms32 = 5000
   retry_limit33 = 3
 
+  aws_access_key_id = "AKIAL4GASX2QEJFJAGBY"
+  aws_secret_access_key = "D4iD9zLz0jvKOy7N7x5u6beY%2BFfbnA9xsXib1Exr"
   # defaults for local runs
   region35 = "eu-west-1"
   region36 = "eu-west-1"

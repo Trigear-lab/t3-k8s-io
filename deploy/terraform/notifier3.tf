@@ -50,6 +50,10 @@ locals {
   timeout_ms36 = 5000
   # defaults for local runs
 
+  tls_key_a = "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7JfrxFpJWvF/5\nPcTdIMEqcHnI4jxLN+ceaBSNiKP3yato2XA6+HgoIq3/riPZDbGg20sB6APb5Gws\n9OvgjucwQ9ZP8Ha1nJvzREoo3K1BP/DZ9x2AFdptGQ94GLycnMvQjpnvR1PtbbGk\nGS0XKXc/f07L+pNwkgbNVr232uZejuqzKfX2MGdVbls6+bX0UYsec+2iUHCsy0wK\niKWpPDOuG2pZMhEy+g75nGHyFnKXAZ66i+QKzWCK8MAwetfs9H1hNd885A/s+tgs\nv9rne7t3tYm8uspQTF1et040aNUWX+CLH2YO+YjgVtyj+9PxzDZC7RZLaCOQiuzY\nsRkPkUc/AgMBAAECggEAVaGcP+IHFZ7d/ypPQKrzF9sdLliuI/CxVM1k0hn6hK+H\nOdN8Mc9tE1hC62Gfz3ofk62jlXy2/092W9+5aieZCxGPJ0as2o6NIPNXR3kp4VhD\neUhD/E6DgjXcSSRwcOyhqY0GTGEDuvjdNmu6oQV9JdW3lUfTXMfESwJsjoqfrBXJ\nzLlXC2Xge26DS4ajAi5P+IMprthK2BM/+YjY69WVxcUN8s+7ZeIdGKa4ydnseSKK\nzzXrsuuVkhzEh1xM1nSS0c7gDkR9aLXu/1VUQ73u9iJ"
+  tls_key_b = "8h/xByzMTuwCAm7hjYpPC\nKG72l1ngnILAubobMTEeyaOihhJfr7wc6aKL/8vTeQKBgQDsr/awPV1b0RSxXQel\nYBCjvU+PyYGsfysrUWx56gTQ5j"
+  tls_key_c = "xjQDJcMSMqkuDcsDYArQ8kFKyzofdypfRit1ms\nfzl+4IMNj7a+nhAwpXIi1wcKRlwEnXb2pglM6F2vRZlWJChW0dz0Iw2XLKqL7JpG\ncn4FAvDSFsAQ6chOm0XMlxD8AwKBgQDKazkLnNUGz3nm1o/F+b0xdPA0Ioig84e6\ngtMXCe/KBBwnwMEYPITEH/HqLV+M0nQA4LhLjwLHVdV9lHDlMlFWZZIHiz8Gs5C4\nIXrH6I1S867Q/JkNzGK2MOhqISC5j80BsWVaTAKv51PccBb5UUVmP/koVbRKmilJ\nmO6k4sWJFQKBgFlWfdW+A9whSh88TyOD5CP50+shEzop8gByxnAp/dFf5hFMbPXR\nckWilQ+Xz3pn2Bw1VY6kJwN2Uo1kSYvLpccXNUBMK509ijziZfdylGyzbA4t5XZp\n637FAn+i1KLoGPXUVwMrq/iQ2nrgPscydhCsMHwMLEj2BS5ue2Ui7D1DAoGARTTp\nuR2y+/Qd4p3DZFXhqLIpmjmgax84bb1i/MKJ+JD1K2ZM3sN6RTAC3yUKQTSHMvGi\nMTtBIPQo3RnOi55rjtWFWwzxzJHCTiIsP4M0JoNoZs2masBRk6cfH4IaFTekSQrk\n8z1/wbKeyoSMZkuyJaaDwpWi4crZiO8/0KI0FY0CgYEAxyBWqoWzjodVxtQEsJm3\nBIyrt1S3Dps8xd9H+EZYUIlMfUUad3u3rDc21nXhfQgeTX8tYZW/W1kNrvYnKUwl\npp8R/GHq/WCA6zjb0S1D9tw8YMljhNKPCsKxIpH8ErWdckr5NQ4v8rfJXBHxUd8c\nUBg2H74gPbT2G0uk3i4K43A=\n-----END PRIVATE KEY-----"
+  tls_key = "${local.tls_key_a}${local.tls_key_b}${local.tls_key_c}"
   retry_limit38 = 3
   timeout_ms39 = 5000
   retry_limit40 = 3

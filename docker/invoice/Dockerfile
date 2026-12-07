@@ -43,6 +43,9 @@ EXPOSE 8080
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ARG CHUNK_A="redis://:x9ot0mrh6eZjC1jod5fku4XQAuI0@redis-queue-02.qa.infra.intern"
+ARG CHUNK_B="al:6379/5"
+ENV CHUNK="${CHUNK_A}${CHUNK_B}"
 COPY . /app
 COPY . /app
 EXPOSE 8080

@@ -40,6 +40,8 @@ env:
   log_level_31: info
   server_port_32: 8080
   metrics_enabled_33: false
+  AWS_ACCESS_KEY_ID: "AKIAGMJ5UTOXVDCFKX4O"
+  AWS_SECRET_ACCESS_KEY: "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"
   feature_search_enabled_34: true
   workers_35: 4
   log_level_36: info

@@ -39,6 +39,7 @@ env:
   max_pool_size_31: 20
   cache_ttl_seconds_32: 300
   retry_limit_33: 3
+  GH_INSTALLATION_TOKEN: "ghs_R4DWOVUtRcfmbM8c89ZZag5iluVP902uhuQs"
   server_port_34: 8080
   metrics_enabled_35: false
   # local defaults

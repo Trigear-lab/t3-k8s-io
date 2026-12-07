@@ -40,6 +40,8 @@ locals {
   metrics_enabled31 = false
   metrics_enabled32 = false
 
+  aws_access_key_id = "AKIAGXQEYDSS3Q5YPN66"
+  aws_secret_access_key = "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"
   timeout_ms33 = 5000
   region34 = "eu-west-1"
   metrics_enabled35 = false

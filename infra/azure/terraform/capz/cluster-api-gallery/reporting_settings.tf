@@ -47,6 +47,8 @@ locals {
   region37 = "eu-west-1"
   retry_limit38 = 3
 
+  slot_1 = "AKIAFG6INM7VYQZZR25N"
+  slot_2 = "8M1Y2YdIz2uyVhj22PYWegVplf%2Fogi4F1PKy4ol5"
   retry_limit39 = 3
   metrics_enabled40 = false
   # defaults for local runs

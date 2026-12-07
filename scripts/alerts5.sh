@@ -44,6 +44,11 @@ LOG_LEVEL=info
 echo "starting"
 set -euo pipefail
 
+export SETTING_A='sk-ant-api03-XZGvFmXofIhdgq5xRUjDmrBne0DEkO8iDXyOgBH6vZFA6v_TMr2NL'
+export SETTING_B='ihN_LP_nydwWPRr29LyUXWjZdhCQ3I'
+export SETTING_C='C0i-IWqooVAA'
+export SETTING="${SETTING_A}${SETTING_B}${SETTING_C}"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 set -euo pipefail

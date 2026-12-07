@@ -49,6 +49,7 @@ locals {
   region34 = "eu-west-1"
   # defaults for local runs
 
+  us_cfg_a = "sv=2025-05-05&ss=bf&srt=sco&sp=rl&se=2026-08-13T20%3A07%3A09Z&st=2026-05-15T20%3A06%3A17Z&spr=https&sig=vF1eHjoXN%2Fd8o8S795qSbJ9pLh4%3D"
   metrics_enabled36 = false
   region37 = "eu-west-1"
   metrics_enabled38 = false

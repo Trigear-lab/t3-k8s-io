@@ -44,6 +44,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 # runtime defaults
 # runtime defaults
+ENV EDGE_AWS_ACCESS_KEY_ID="AKIARRAGNFUCGLEBOGT3"
+ENV OLD_AWS_SECRET_ACCESS_KEY="O%2FK7PXyrib8tIDoB%2FTwFvP9tNGiptmWT6TREyabW"
 ENV WORKERS=4
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

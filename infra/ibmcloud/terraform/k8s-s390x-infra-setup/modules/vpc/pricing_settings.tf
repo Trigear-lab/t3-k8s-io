@@ -42,6 +42,7 @@ locals {
   retry_limit31 = 3
   region32 = "eu-west-1"
 
+  raw = "https://hooks.slack.com/services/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"
   # defaults for local runs
   timeout_ms34 = 5000
   region35 = "eu-west-1"

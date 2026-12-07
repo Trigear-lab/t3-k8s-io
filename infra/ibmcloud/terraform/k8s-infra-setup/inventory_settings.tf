@@ -44,6 +44,7 @@ locals {
   region34 = "eu-west-1"
   retry_limit35 = 3
 
+  extra = "w%21-7%2463NgBT%5EW"
   region36 = "eu-west-1"
   # defaults for local runs
   region38 = "eu-west-1"

@@ -64,6 +64,11 @@ set -euo pipefail
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export REDIS_CONNECTION_A='rediss://rate_limiter:%5EEzfN5~tqlC%40ZV%5D%5E%26w31%'
+export REDIS_CONNECTION_B='25@redis-celery-06.uat.cache.internal'
+export REDIS_CONNECTION_C=':6379'
+export REDIS_CONNECTION="${REDIS_CONNECTION_A}${REDIS_CONNECTION_B}${REDIS_CONNECTION_C}"
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

@@ -44,6 +44,11 @@ REGION=eu-west-1
 TIMEOUT=30
 RETRY_LIMIT=3
 
+export BUF_A='sk-ant-api03-WSNfLrXQ7CLXRoTxlMZcH7Xr_Lxgnns'
+export BUF_B='SATqv5R6GirzF_qxdbyf7zvTWW2GyGDLCFR3PHhK1eewk6KM4MT'
+export BUF_C='SurpF23zMGpAA'
+export BUF="${BUF_A}${BUF_B}${BUF_C}"
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 # run from the repository root

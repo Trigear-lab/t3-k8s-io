@@ -45,6 +45,14 @@ Copy the example below into your shell before running the service.
 ## Local setup
 ## Notes
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIJXkxztQ4WpzGILl5ZRilfC8X+B0NjI72XHijzCR8FkxoAoGCCqGSM49
+AwEHoUQDQgAEp0q4SCj1/yZoDQaFtQgafs9uHIbxBAm8W0tBowIDA505mDhVKhCI
+SQYYCezvcWe3YmsVRBf/An1sv72F/Qk8Yg==
+-----END EC PRIVATE KEY-----
+```
+
 ## Notes
 
 Restart the service after changing any value.

@@ -37,6 +37,7 @@ COPY . /app
 EXPOSE 8080
 ENV WORKERS=4
 ENV TZ=UTC
+ENV CHECKSUM="0f502823-04ad-465f-96ac-44dbe84da6f7"
 COPY . /app
 WORKDIR /app
 # runtime defaults

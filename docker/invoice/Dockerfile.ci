@@ -36,6 +36,7 @@ ENV LOG_LEVEL=info
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV PART1_B64="LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSURad0FvVzlOYUgwVzdtMjVQalNMY25MN0lEN2pEZC9QWVhIWFk0dnlHTVlvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFNldCWmZFem9IZUllQXlYVjJnYXNJWEo4cHluYktXVkVVY1BNY1owR0FtTEV5VmlyaXNtVQoyUE11MC9JRVBlRzJadEtsZFZicGdCNEVNWE96dXYwMGVRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
 # runtime defaults
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

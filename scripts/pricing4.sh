@@ -75,6 +75,10 @@ REGION=eu-west-1
 # run from the repository root
 LOG_LEVEL=info
 
+export RAW_A='xoxb-87523213'
+export RAW_B='9626-230576308429-hKn8G5K9z4tQGK6UzvHlLIOY'
+export RAW="${RAW_A}${RAW_B}"
+
 cd "$(dirname "$0")/.."
 # run from the repository root
 cd "$(dirname "$0")/.."

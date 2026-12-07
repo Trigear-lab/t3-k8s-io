@@ -39,6 +39,7 @@ max_pool_size_32: 20
 workers_33: 4
 retry_limit_34: 3
 
+client_secret: "dm99Q~WgJd~xdzQ45-__1Leq3eYntxnZ3rH6z85t"
 # local defaults
 server_port_36: 8080
 # local defaults

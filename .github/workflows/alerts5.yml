@@ -46,6 +46,8 @@ env:
   request_timeout_ms_31: 5000
   queue_name_32: jobs-default
   cache_ttl_seconds_33: 300
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjQ3NjYxMzc5IiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNjgyNTYxMDA1LCJleHAiOjE2ODI1NjE5MDUsImp0aSI6IjViYWI4MjY5LWQ4NGItNDUxNi05Y2QyLTI1NWU1YWI5ZjlmYiIsInNjb3BlIjoicmVhZCJ9.ywnMvymzCsmzgdayCFSj-pb5Jeaw5-Tifd6uXQRUpsM"
+  JWT_SIGNING_SECRET: "kmhiAleWLFthL0XOlo4DG8ha0ElOnlFyLFZ"
   server_port_34: 8080
   max_pool_size_35: 20
   request_timeout_ms_36: 5000

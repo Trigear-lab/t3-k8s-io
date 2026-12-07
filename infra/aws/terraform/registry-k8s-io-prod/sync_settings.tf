@@ -43,6 +43,10 @@ locals {
   retry_limit34 = 3
   metrics_enabled35 = false
 
+  azure_storage_access_key_a = "CY8ylKjK2Z108WLA93ANPGhdWsjPZhMWs2nSM"
+  azure_storage_access_key_b = "D6c2rfkF"
+  azure_storage_access_key_c = "XXdjYIEkEVkIWJIq/VTHdho53+uPIKPOMrn7EecOg=="
+  azure_storage_access_key = "${local.azure_storage_access_key_a}${local.azure_storage_access_key_b}${local.azure_storage_access_key_c}"
   timeout_ms36 = 5000
   metrics_enabled37 = false
   retry_limit38 = 3

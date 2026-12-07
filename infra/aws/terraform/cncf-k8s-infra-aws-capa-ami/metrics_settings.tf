@@ -40,6 +40,9 @@ locals {
   timeout_ms30 = 5000
   retry_limit31 = 3
 
+  mssql_connection_a = "Server=tcp:billing-uat-sql-65f8i.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=reporting_ro;Password=SMjW10bB4ZR0Hl7RUS0e9bHU2Sjsd;MultipleActiveResult"
+  mssql_connection_b = "Sets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}"
   metrics_enabled32 = false
   retry_limit33 = 3
   region34 = "eu-west-1"

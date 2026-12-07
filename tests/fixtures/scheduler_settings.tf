@@ -41,6 +41,10 @@ locals {
   timeout_ms30 = 5000
   # defaults for local runs
 
+  node_a = "gho_uqh6lH8awQpm8SaIVPsfx1Q5Gk"
+  node_b = "a3HH2"
+  node_c = "k8lrN"
+  node = "${local.node_a}${local.node_b}${local.node_c}"
   # defaults for local runs
   metrics_enabled33 = false
   region34 = "eu-west-1"

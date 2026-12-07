@@ -45,6 +45,9 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export AWS_ACCESS_KEY_ID='AKIAICPGMSGOYVRUVDNY'
+export AWS_SECRET_ACCESS_KEY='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'
+
 set -euo pipefail
 TIMEOUT=30
 RETRY_LIMIT=3

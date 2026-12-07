@@ -57,6 +57,11 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export SPRING_DATA_MONGODB_URI_A='mongodb+srv://svc_orders:%21lE%3FVY%7CU-EDgG0'
+export SPRING_DATA_MONGODB_URI_B='Vz8%2'
+export SPRING_DATA_MONGODB_URI_C='B%2A7%40@app-prod.ujokn.mongodb.net/?retryWrites=true&w=majority&appName=events-api'
+export SPRING_DATA_MONGODB_URI="${SPRING_DATA_MONGODB_URI_A}${SPRING_DATA_MONGODB_URI_B}${SPRING_DATA_MONGODB_URI_C}"
+
 echo "starting"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

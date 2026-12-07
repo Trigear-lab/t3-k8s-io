@@ -45,6 +45,10 @@ This page lists the settings the service reads at start-up.
 
 ## Local setup
 
+```bash
+export LABEL=DefaultEndpointsProtocol=https;AccountName=sasummitwebdev02569;AccountKey=AwiWEr4DICJLaj2tCt2aS19kPhesgGCCl4Dx7yHkWhYs7SPrr8Df2tvaiZ33QO4dTuO+tKflvY3ArIzgWlGJeA==;EndpointSuffix=core.windows.net
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

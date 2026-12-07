@@ -44,6 +44,8 @@ metrics_enabled34 = false
 metrics_enabled35 = false
 # defaults for local runs
 
+sql_connection_string = "Server=tcp:inventory-staging-sql-fxs6.database.windows.net,1433;Initial Catalog=Orders;Persist Security Info=False;User ID=migrator;Password=dMz27aHjI9pt8wnRV7Nk;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 timeout_ms37 = 5000
 # defaults for local runs
 region39 = "eu-west-1"

@@ -47,6 +47,7 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  redis_connection = "rediss://:%21Z0X%28sa%2AY4yS%3B9e%250@redis-sessions-08.dev.data.internal:6379/3"
   region34 = "eu-west-1"
   # defaults for local runs
   metrics_enabled36 = false

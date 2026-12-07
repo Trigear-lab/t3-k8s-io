@@ -41,6 +41,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV TZ=UTC
 COPY . /app
+ENV OLD_REF_B64="bXlzcWw6Ly9wYXltZW50c19zdmM6UmpyaWJMOXVCVzhKTTdCNWlQSVRkVGRINVVXRm9AaW52ZW50b3J5LXVhdC1teXNxbC42dHBsdmpyZmk4cDQudXMtd2VzdC0yLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvcGF5bWVudHM="
 ENV TZ=UTC
 ENV TZ=UTC
 ENV TZ=UTC

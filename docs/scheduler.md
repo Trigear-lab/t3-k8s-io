@@ -53,6 +53,10 @@ This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.
 
+```bash
+export ROOT_PASSWORD=Xq-Np2tXi$Rd_KJMN%
+```
+
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 ## Local setup

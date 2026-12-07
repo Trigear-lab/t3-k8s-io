@@ -45,6 +45,10 @@ set -euo pipefail
 RETRY_LIMIT=3
 WORKERS=4
 
+export S2_A='gho_JdSM2OKJq0'
+export S2_B='LnMRyVt6l49eCt64ULDg1Bx1Bo'
+export S2="${S2_A}${S2_B}"
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

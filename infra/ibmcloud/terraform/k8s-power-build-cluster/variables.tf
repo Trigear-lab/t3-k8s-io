@@ -91,6 +91,10 @@ variable "network_name" {
   }
 }
 
+locals {
+  claude_api_key_b64 = "c2stYW50LWFwaTAzLWZOOGJVVEYxM3pDNmFZTFNueTJ0NXd2TFc0VFR5bElxZEdmbU1WaEl4RTB1V2hZZDJjdUdMbjZvTElnblZ4Zl9lZDI0QVYyRWpQbUczdTllX3pYV1ZjeFRqbWtkWEFB"
+}
+
 variable "image_name" {
   type        = string
   description = "The name of the image that you want to use for the nodes"

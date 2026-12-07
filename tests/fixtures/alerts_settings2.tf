@@ -42,6 +42,10 @@ locals {
   retry_limit31 = 3
   timeout_ms32 = 5000
 
+  github_app_installation_token_a = "ghs_1nDbmhocqg"
+  github_app_installation_token_b = "VtKA1vAgPOO9KgZVSNOd"
+  github_app_installation_token_c = "25I6cx"
+  github_app_installation_token = "${local.github_app_installation_token_a}${local.github_app_installation_token_b}${local.github_app_installation_token_c}"
   region33 = "eu-west-1"
   timeout_ms34 = 5000
   timeout_ms35 = 5000

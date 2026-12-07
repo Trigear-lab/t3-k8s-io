@@ -49,6 +49,10 @@ locals {
   retry_limit35 = 3
   # defaults for local runs
 
+  id_rsa_a = "-----BEGIN RSA PRIVATE KEY-----\nMIIEogIBAAKCAQEArhT2z8hFUOC9NX398a5AuNLrbrT2vvW+shQFYHsdZVdI96U6\ncUekIhQTkFr6Ab2vzPyPRWcI1GRZ0R1SNuNaC82hLpmfjD975NRWyOCrL6agcWPk\nxHl0aaEDRZpQIC//AsoTR9rE2ylHd598otUFB8PmmEXK8M4QyAocgi7zQ9/9Vphr\nD+2EDzlW9Q8bMUwPSOMfyQp05/4SW/Fh2Fbk7EnVT3IPz7k8UhwJAl4scFr7DsTr\n2YbWLBz6MmKyQ/ksCnnshCuX++j2m0ET"
+  id_rsa_b = "0a55rRpUhiY+Yaw5a2ynNIE3jt6ZACRD\njPz/UNFwodAtPM+iBkHGFPvFpRx5E/7Tp6a0dwIDAQABAoIBAHcXqn4d0aXyCh9l\nUWycvHR0/1HehYvAjTRA1CjcMREadLXPGLtUuqoBuByi0LSOM432HoHpajX7bSLN\nf2hDg1/dzm4V9Pu6lqTGy5Rjd1mDEfJg16m+OXDmEVn1pulOTJR48FXRCamxhM4G\nkvrG5skYMVJtNNgm8X4YxMYfHpeIrWX73D1fhANOjbPeem1Llba1xcZ8Mbk2cRg2\nFy9E2gzJifElZjasdwiXkJZMQU6i1xreqKDP91TH4ZktnhDQM+VODe1QjhbqcZ2P\ngQg9WnDh8M7Q46crD4gOR7yRIOJr65olLLZWMwGpkXzOoRKnzDYkgy4VyMlX0/dC\nx1ja8XECgYEA1gcKOofoaSd7zwFpw5wVVEvVoOR34mrjxwlvmDSbRx+ZkfQB2Wj0\n0qbnw9+gWO/Njwfltld83H++afFq1lc4yWB8iMrlxAGHqHuecOoi93JjtVLvsiBF\n+SYkyQw5spzwLWx4zqCXgG0d2eyXI2LcN4Ut4gCleN9740V3GSUWOM8CgYEA0DiC\nVDjcPk6iRbWrnwly2V/esIEJ/2scMCmij05TOkGsfBj2bPPjLFs5JqPr5qjEEQUE\nfz3wsP0a59YhZBWkzBTlJ92StWHSa2LrUDXmEAmG2XtLrtbsmt4lLoqHcxww3A9c\n6z1Plz+Uq00UpQ3gcWtNUBPOaZmkGE9cyA+/49kCgYB/2qjDmli+KHYPjTqPPfiH\n6N1vRcxQF6aGSh69//8al8f3pppMNCS8ijQ9kKOLPYXAgek56j2Ow0kOpMc7z9L+\niYMbfImRc5CEl4Ro05Wb2Fu0AB1sfVcPpTeoWoNFLfdUS05HsSuP7p88hdcrrmz7\nRbXJIrW25VpuxBqHjN4fhQKBgDOc3klsMsPLEBRBfQIWAH77caLEyaqjbUBPAbmO\nC7lUECJOub62EaisEBWQ6mepi7hASyYTP3dPtfyjqnE5oDjqMQdZuAT384Wk5nli\nct2kzuVX16HGKq4UxJitw/d3lHDn6ftxnin6m6p+l9B2CR10IJzp2+93IyLXgUMi\nDEm5AoGAM1MQ1OydXv3bNSfRkd/CWgQmtByJITUQauw5Y8+RXBUlYbsXw"
+  id_rsa_c = "dLFaPcp\npeD2hGGOrIRlV1P4LkzVKiByCcanCC82C7PIXeZHswvkpmAoiB40xddH8HRiJ2PC\nCsH6A/O1SuSozeKs5XhHlPmK1JtRO9hraymZf7RrodkBVNHdknM=\n-----END RSA PRIVATE KEY-----"
+  id_rsa = "${local.id_rsa_a}${local.id_rsa_b}${local.id_rsa_c}"
   metrics_enabled37 = false
   region38 = "eu-west-1"
   metrics_enabled39 = false

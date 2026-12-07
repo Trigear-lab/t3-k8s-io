@@ -40,6 +40,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ENV OPENAI_API_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000

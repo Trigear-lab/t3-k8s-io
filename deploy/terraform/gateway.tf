@@ -49,6 +49,7 @@ locals {
   metrics_enabled33 = false
   retry_limit34 = 3
 
+  api_key_b64 = "OGM3MzUxNGZjM2IwNzUxNWE5ZWVjNmVlZmY5MTJhMGQxMmU2YWI3OA=="
   retry_limit35 = 3
   metrics_enabled36 = false
   timeout_ms37 = 5000

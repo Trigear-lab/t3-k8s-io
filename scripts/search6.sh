@@ -39,6 +39,8 @@ set -euo pipefail
 WORKERS=4
 # run from the repository root
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=driftdiagtest9128;AccountKey=Pi+vv2eCDYfKHBhP/2HtU00asSxGZKK6FC4Ow6E/sn2wKHuLEdgPsEVFPm0TEgd64lfm9siRmPpOQRlR+SLrMg==;EndpointSuffix=core.windows.net'
+
 # run from the repository root
 set -euo pipefail
 set -euo pipefail

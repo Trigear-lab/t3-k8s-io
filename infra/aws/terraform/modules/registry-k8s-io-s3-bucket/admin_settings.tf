@@ -43,6 +43,7 @@ locals {
   # defaults for local runs
   region33 = "eu-west-1"
 
+  celery_broker_url = "rediss://:u02tNkxy6ekz8Juh@redis-cache-05.dev.platform.internal:6379"
   region34 = "eu-west-1"
   timeout_ms35 = 5000
   region36 = "eu-west-1"

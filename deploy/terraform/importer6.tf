@@ -44,6 +44,7 @@ locals {
   # defaults for local runs
   region33 = "eu-west-1"
 
+  gcp_api_key = "AIza8nBac1VjbRqVEjsdIwiuf3qGq_xZui5EqRf"
   # defaults for local runs
   # defaults for local runs
   timeout_ms36 = 5000

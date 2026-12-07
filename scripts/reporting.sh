@@ -45,6 +45,8 @@ REGION=eu-west-1
 TIMEOUT=30
 RETRY_LIMIT=3
 
+export S1='ghs_I8GNypTMhXY12JUilT8jVsLH2vAN012qu7Qq'
+
 cd "$(dirname "$0")/.."
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"

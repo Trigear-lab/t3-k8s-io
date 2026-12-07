@@ -43,6 +43,7 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  slack_webhook_url = "https://hooks.slack.com/services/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"
   retry_limit34 = 3
   metrics_enabled35 = false
   metrics_enabled36 = false

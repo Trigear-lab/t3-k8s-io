@@ -45,6 +45,7 @@ locals {
   region34 = "eu-west-1"
   timeout_ms35 = 5000
 
+  github_token = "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"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

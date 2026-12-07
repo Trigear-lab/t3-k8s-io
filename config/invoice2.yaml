@@ -38,6 +38,7 @@ max_pool_size_30: 20
 request_timeout_ms_31: 5000
 retry_limit_32: 3
 
+cfg_a: "Coral+Quartz+Lantern+Laurel+5?"
 region_33: eu-west-1
 log_level_34: info
 server_port_35: 8080

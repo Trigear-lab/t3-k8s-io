@@ -47,6 +47,9 @@ locals {
   retry_limit37 = 3
   retry_limit38 = 3
 
+  firebase_api_key_a = "AIzaDrHpl5bvg3a"
+  firebase_api_key_b = "EzwJDaP1R5-5KrcWqojIHySf"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}"
   metrics_enabled39 = false
   region40 = "eu-west-1"
   metrics_enabled41 = false

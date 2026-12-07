@@ -50,6 +50,7 @@ locals {
   metrics_enabled32 = false
   metrics_enabled33 = false
 
+  anthropic_api_key = "sk-ant-api03-G0wwyiuTHFe4eUs04hEPJytyXMyt4fMPegS9rWDFwOu04J7baHtjYQXjWuIzhqHNxOAcdC5SV0KVCowN6uT6-aX-DB8RgAA"
   # defaults for local runs
   metrics_enabled35 = false
   metrics_enabled36 = false

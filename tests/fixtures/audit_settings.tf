@@ -43,6 +43,7 @@ locals {
   region32 = "eu-west-1"
   timeout_ms33 = 5000
 
+  mongodb_uri = "mongodb+srv://app_rw:Ad54VCe4lxQTxvHy0EuUq7BQQSWbOM@main.vho02.mongodb.net/billing?retryWrites=true&w=majority&appName=profiles-api"
   region34 = "eu-west-1"
   # defaults for local runs
   region36 = "eu-west-1"

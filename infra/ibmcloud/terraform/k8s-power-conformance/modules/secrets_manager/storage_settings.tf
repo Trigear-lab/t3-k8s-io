@@ -43,6 +43,7 @@ locals {
   region33 = "eu-west-1"
   retry_limit34 = 3
 
+  azure_storage_connection_string = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsummitappprod0dok7%3BAccountKey%3DAm639nBlTPV1I7J5jFv136s0D8AlfdTMAzl%2FJK3PdqkSp24hgjgFqCOMqJEOi0DcVv33%2BujxX5Y8DP1eZcFJpQ%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   timeout_ms35 = 5000
   region36 = "eu-west-1"
   timeout_ms37 = 5000

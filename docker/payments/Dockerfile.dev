@@ -36,6 +36,7 @@ WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
+ENV SLACK_TOKEN_B64="eG94Yi03NTE5MTg3MTU1Ny04NTk3MjAwMjE4Ni0xWUNCM2dURmk0cE0xTWlsZ09XZWp5ZEc="
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

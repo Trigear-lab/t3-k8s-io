@@ -38,6 +38,9 @@ EXPOSE 8080
 ENV WORKERS=4
 EXPOSE 8080
 COPY . /app
+ARG SQLALCHEMY_DATABASE_URI_A="mysql://payments_svc:yjtnPtu50vdN8K1IwgZ2aXXWKSuNl@payments-uat-mysql.uu6xzj4tcxx0.us-east-2.rds.amazonaws.com:3306/i"
+ARG SQLALCHEMY_DATABASE_URI_B="nventory?ssl-mode=REQUIRED"
+ENV SQLALCHEMY_DATABASE_URI="${SQLALCHEMY_DATABASE_URI_A}${SQLALCHEMY_DATABASE_URI_B}"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000

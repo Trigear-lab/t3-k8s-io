@@ -40,6 +40,8 @@ metrics_enabled29 = false
 metrics_enabled30 = false
 metrics_enabled31 = false
 
+webhook_secret = "JE7Z3VbfHwiaDyC6yQST9X44AuCp53UR"
+
 timeout_ms32 = 5000
 timeout_ms33 = 5000
 retry_limit34 = 3

@@ -40,6 +40,8 @@ region_33: eu-west-1
 queue_name_34: jobs-default
 max_pool_size_35: 20
 
+aws_access_key_id: "AKIACX3RK22E5EVIZG2F"
+aws_secret_access_key: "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"
 feature_search_enabled_36: true
 log_level_37: info
 metrics_enabled_38: false

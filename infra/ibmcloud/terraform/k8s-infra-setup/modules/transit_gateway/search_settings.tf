@@ -49,6 +49,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  github_token = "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"
   region37 = "eu-west-1"
   region38 = "eu-west-1"
   retry_limit39 = 3

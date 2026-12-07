@@ -49,6 +49,8 @@ WORKERS=4
 WORKERS=4
 RETRY_LIMIT=3
 
+export MYSQL_DSN='mysql%3A%2F%2Fapi_user%3A4KunhJ567PCpliU8ktMW3fjKdCJVUu%40shop-uat-mysql.hoakwvr7oqyr.eu-west-2.rds.amazonaws.com%3A3306%2Fledger'
+
 WORKERS=4
 TIMEOUT=30
 echo "starting"

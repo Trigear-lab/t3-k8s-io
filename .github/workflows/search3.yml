@@ -39,6 +39,7 @@ env:
   max_pool_size_31: 20
   queue_name_32: jobs-default
   region_33: eu-west-1
+  MONGO_URI: "mongodb+srv://admin_app:9k%23-HIIA31%2An%28hVJUmtiJ%26v@events.4m16k.mongodb.net/?retryWrites=true&w=majority&appName=identity-api"
   request_timeout_ms_34: 5000
   region_35: eu-west-1
   # local defaults

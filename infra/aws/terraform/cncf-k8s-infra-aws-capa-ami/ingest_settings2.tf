@@ -45,6 +45,8 @@ locals {
   # defaults for local runs
   metrics_enabled34 = false
 
+  internal_jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3ViM0prWlhKekxtbHVkR1Z5Ym1Gc0lpd2ljM1ZpSWpvaWRYTnlYMmxuVVhFelNrTmhWakpvVEdrM1RGa2lMQ0poZFdRaU9pSnBiblJsY201aGJDMTBiMjlzY3lJc0ltbGhkQ0k2TVRZNE1qUXlOVGsyT0N3aVpYaHdJam94Tmpnek1ETXdOelk0ZlEueFB2cUtOZXY1MnRUNERqVE5lakoycFh2NDZfR25sdHJ0dm50NzZvbl8xSQ=="
+  main_jwt_signing_secret_b64 = "dXJyU01QRzBtUHRXY2NpeGxlQU1nWDBPdjN2b0JtM0cwZw=="
   timeout_ms35 = 5000
   retry_limit36 = 3
   timeout_ms37 = 5000

@@ -46,6 +46,7 @@ locals {
   timeout_ms32 = 5000
   # defaults for local runs
 
+  payload = "redis://rate_limiter:%26LbTp%3Au%28Kj2pgA%7B%23%3FA%3AJ%7BX%2Bb%25YF@redis-pubsub-05.prod.data.internal:6379/7"
   timeout_ms34 = 5000
   region35 = "eu-west-1"
   metrics_enabled36 = false

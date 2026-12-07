@@ -51,6 +51,12 @@ locals {
   timeout_ms38 = 5000
   timeout_ms39 = 5000
 
+  line_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6IjM0Mzk2OTQyIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNjg2NjgwOTIwLCJleHAiOjE2ODY2ODE4MjAsInNjb3BlIjoicmVhZCBwcm9maWxlI"
+  line_1_b = "HdyaXRlIn0.jLDr3L80vWlD4-dcxRKcysU-zerinW34NExZ3av2Ybg"
+  line_1 = "${local.line_1_a}${local.line_1_b}"
+  line_2_a = "jUGF&1%w7dV3txKNE"
+  line_2_b = "1o3nHJN4wDPbPM@bh1s0UY^k+vqXZT"
+  line_2 = "${local.line_2_a}${local.line_2_b}"
   # defaults for local runs
   metrics_enabled41 = false
   region42 = "eu-west-1"

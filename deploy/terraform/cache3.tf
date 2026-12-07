@@ -50,6 +50,7 @@ locals {
   timeout_ms33 = 5000
   metrics_enabled34 = false
 
+  conf_b = "sv=2021-12-02&ss=b&srt=sco&sp=rl&se=2022-12-21T22%3A50%3A12Z&st=2022-12-20T22%3A49%3A42Z&spr=https&sig=efHnHewfLvmkTMD7E3KHbuhrCiGnqgOZpmcp23ERaQ0%3D"
   # defaults for local runs
   # defaults for local runs
   timeout_ms37 = 5000

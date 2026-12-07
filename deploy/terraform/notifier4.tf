@@ -45,6 +45,7 @@ locals {
   retry_limit34 = 3
   # defaults for local runs
 
+  slack_webhook = "insert-prod-slack-webhook-url-here"
   timeout_ms36 = 5000
   region37 = "eu-west-1"
   timeout_ms38 = 5000

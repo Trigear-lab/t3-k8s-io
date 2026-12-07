@@ -38,6 +38,7 @@ ENV WORKERS=4
 COPY . /app
 # runtime defaults
 EXPOSE 8080
+ENV S2="sv=2023-08-03&ss=b&srt=o&sp=rwdlacup&se=2025-05-15T02:45:38Z&st=2024-05-15T02:44:39Z&spr=https&sig=%2F3JKK%2BjtCrEBhzKCDcP50qNQNGtyB%2F8LScn1ILeX1OY%3D"
 ENV WORKERS=4
 WORKDIR /app
 WORKDIR /app

@@ -43,6 +43,7 @@ USER 1000
 # runtime defaults
 ENV TZ=UTC
 USER 1000
+ENV SLACK_WEBHOOK_URL="https://hooks.slack.com/services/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"
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

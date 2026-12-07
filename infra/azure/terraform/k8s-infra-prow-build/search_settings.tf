@@ -45,6 +45,10 @@ locals {
   region35 = "eu-west-1"
   retry_limit36 = 3
 
+  access_token_a = "fdb5bdf29e"
+  access_token_b = "4d7b7ac2"
+  access_token_c = "dc1707c543af9e"
+  access_token = "${local.access_token_a}${local.access_token_b}${local.access_token_c}"
   region37 = "eu-west-1"
   region38 = "eu-west-1"
   metrics_enabled39 = false

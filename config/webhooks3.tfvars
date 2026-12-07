@@ -41,6 +41,8 @@ region30 = "eu-west-1"
 timeout_ms32 = 5000
 timeout_ms33 = 5000
 
+api_key_b64 = "eGhOOHpPazNDVWxuMDB5aWExSWdkZzVVeUlkN3hFd0EzQw=="
+
 timeout_ms34 = 5000
 region35 = "eu-west-1"
 # defaults for local runs

@@ -33,6 +33,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "postgresUrl": "postgresql://analytics_ro:Qfne%2C%21jlM%295hV2OHeht~lW%7C%2Bchvxr@identity-qa-db.r6s8p26w9vj2.eu-central-1.rds.amazonaws.com:5432/billing",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

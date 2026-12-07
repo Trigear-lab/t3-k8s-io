@@ -45,6 +45,8 @@ locals {
   timeout_ms34 = 5000
   region35 = "eu-west-1"
 
+  us_aws_access_key_id = "AKIAFVLHKZVPSTFF3K4L"
+  shared_aws_secret_access_key = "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"
   # defaults for local runs
   timeout_ms37 = 5000
   retry_limit38 = 3

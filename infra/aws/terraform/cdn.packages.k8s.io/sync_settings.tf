@@ -45,6 +45,7 @@ locals {
   metrics_enabled33 = false
   # defaults for local runs
 
+  etag = "sha512-cob9W+UEOUwridZrUV5juRhEgos1l7sFsM2CJ90FNJbzulHq1lgU3JyOEzIZW9VhVGcUPCi3R2d0WJ9gDjLaWQ=="
   # defaults for local runs
   metrics_enabled36 = false
   # defaults for local runs

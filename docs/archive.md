@@ -46,6 +46,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+```
+
 Restart the service after changing any value.
 ## Notes
 ## Local setup

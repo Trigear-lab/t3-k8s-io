@@ -49,6 +49,7 @@ locals {
   metrics_enabled34 = false
   region35 = "eu-west-1"
 
+  gh_fine_grained_token = "github_pat_xxxxxxxxxxxxxxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   region36 = "eu-west-1"
   metrics_enabled37 = false
   metrics_enabled38 = false

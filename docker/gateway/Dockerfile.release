@@ -38,6 +38,7 @@ COPY . /app
 # runtime defaults
 WORKDIR /app
 USER 1000
+ENV OPS_FIELD="sv=2024-02-04&ss=b&srt=o&sp=rwl&se=2025-05-04T12:08:35Z&st=2025-05-03T12:08:02Z&spr=https,http&sig=%2FUWnHesSebiqPaxiygs6hoEtfE5B74MVpME03KZXlWA%3D"
 WORKDIR /app
 ENV TZ=UTC
 # runtime defaults

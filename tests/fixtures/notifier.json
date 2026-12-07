@@ -33,6 +33,7 @@
   "setting30": "default",
   "setting31": "default",
   "setting32": "default",
+  "sqlalchemyDatabaseUri": "postgres://username:your-password6666@db.example.com:5432/dbname",
   "setting33": "default",
   "setting34": "default",
   "setting35": "default",

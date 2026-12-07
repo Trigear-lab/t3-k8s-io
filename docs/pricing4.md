@@ -52,6 +52,10 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```bash
+export ADMIN_PASSWORD_B64=Q2luZGVyLUVtYmVyLUp1bmlwZXI1NTA5
+```
+
 Restart the service after changing any value.
 Restart the service after changing any value.
 Restart the service after changing any value.

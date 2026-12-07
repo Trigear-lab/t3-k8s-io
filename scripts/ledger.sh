@@ -45,6 +45,17 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export SSH_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACBebwOfiiiwq+LbDpQj/nZUV6A4oyiaTZRs+AafoGs67QAAAJgVYcTxFWHE
+8QAAAAtzc2gtZWQyNTUxOQAAACBebwOfiiiwq+LbDpQj/nZUV6A4oyiaTZRs+AafoGs67Q
+AAAEDpjgh06ncCjIu8bl2rxFevaOsSbyocQ+UIhXWOHhoWLF5vA5+KKLCr4tsOlCP+dlRX
+oDijKJpNlGz4Bp+gazrtAAAAEGplbmtpbnNAYnVpbGQtMzEBAgMEBQ==
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 WORKERS=4
 set -euo pipefail
 cd "$(dirname "$0")/.."

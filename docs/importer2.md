@@ -47,6 +47,10 @@ Restart the service after changing any value.
 
 Restart the service after changing any value.
 
+```bash
+export CLAUDE_API_KEY=sk-ant-api03-rNs2RZYIj0i5U6bhaZ_LYwSnANEAPz3AgsCGiEUTYo5k2DtcNB2mMlygPjOF6Ug8GTSWmahp12R2heKb2ls5clbtgiow7AA
+```
+
 ## Local setup
 Restart the service after changing any value.
 ## Notes

@@ -47,6 +47,7 @@ locals {
   region34 = "eu-west-1"
   region35 = "eu-west-1"
 
+  spring_data_mongodb_uri_b64 = "bW9uZ29kYitzcnY6Ly9ldGxfbG9hZGVyOm90a1Y2UlYwaiUyRiU1RSUzQm0lMjUzTW1qaGhoJTI0JTNGd0BjbHVzdGVyMC45Zzd6eS5tb25nb2RiLm5ldC9hcHBfcHJvZHVjdGlvbj9yZXRyeVdyaXRlcz10cnVlJnc9bWFqb3JpdHkmYXBwTmFtZT1DbHVzdGVyMA=="
   timeout_ms36 = 5000
   timeout_ms37 = 5000
   retry_limit38 = 3

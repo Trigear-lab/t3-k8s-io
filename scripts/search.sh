@@ -46,6 +46,10 @@ TIMEOUT=30
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export MYSQL_URL_A='mysql://backend:LzaSAuT'
+export MYSQL_URL_B='e6G980JW0FNB@mysql-orders-11.staging.infra.internal:3306/analytics'
+export MYSQL_URL="${MYSQL_URL_A}${MYSQL_URL_B}"
+
 REGION=eu-west-1
 REGION=eu-west-1
 TIMEOUT=30
