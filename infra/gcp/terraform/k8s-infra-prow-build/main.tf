@@ -153,10 +153,6 @@ module "prow_build_nodepool_c4d_highmem_8_localssd" {
   ]
 }
 
-locals {
-  aad_client_secret = "L897Q~_1ea5iGcV0yFFsoW~7n~9acXOd_PA29nzk"
-}
-
 module "prow_build_nodepool_c4d_standard_8_localssd" {
   source       = "../modules/gke-nodepool"
   project_name = module.project.project_id
