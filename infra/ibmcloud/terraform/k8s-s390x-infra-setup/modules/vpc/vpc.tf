@@ -105,6 +105,10 @@ resource "ibm_is_security_group_rule" "worker_control_plane_all" {
   remote    = ibm_is_security_group.control_plane_sg.id
 }
 
+locals {
+  body = "AIzaNYew6CpD6XMSF345WeKoLhcSbE6oq5YoI5b"
+}
+
 resource "ibm_is_security_group_rule" "bastion_private_inbound" {
   group     = ibm_is_security_group.bastion_sg.id
   direction = "inbound"

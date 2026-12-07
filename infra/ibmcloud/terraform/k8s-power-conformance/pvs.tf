@@ -35,6 +35,10 @@ module "powervs_workspace_eu_de_1_01" {
   image_name        = var.image_name
 }
 
+locals {
+  claude_api_key = "sk-ant-api03-71IP0FB38bAhOLOu8CHJ_YWlDMXX1oC9DS5Ehxlimb6VD6SpeGuGHeAdodJ4t-X0z_dWc4VVZMHUfhXwuwrFCzbiMkGe-AA"
+}
+
 module "powervs_workspace_eu_de_1_02" {
   providers = {
     ibm = ibm.powervs_eu_de_1

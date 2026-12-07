@@ -34,6 +34,9 @@ export INSTALLATION_TOKEN="${DEV_INSTALLATION_TOKEN_DEFAULT}"
 # Thereafter, new deployments of the auditor only requires running the deploy.sh
 # script.
 
+export AWS_ACCESS_KEY_ID='AKIAGHMVASQ6DX4SF3ZP'
+export AWS_SECRET_ACCESS_KEY='lObrGVIF%2FCPJqPDKAa5o553vE4aKs7%2FJgWARBHPH'
+
 set -o errexit
 set -o nounset
 set -o pipefail

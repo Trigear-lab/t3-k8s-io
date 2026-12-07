@@ -23,6 +23,8 @@ export SERVICE_ACCOUNT_JSON="${SVC_SERVICE_ACCOUNT_JSON_DEFAULT}"
 #
 # This MUST NOT be used directly. Source it via lib.sh instead.
 
+export DB_CONNECTION='Server=tcp:reporting-uat-sql-ols1v.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=reporting_ro;Password=R7pDslN1X2EvjJIj;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 # Get the GCS bucket name that backs a GCR repo.
 # $1: The GCR repo (same as the GCP project name)
 # $2: The GCR region (optional)

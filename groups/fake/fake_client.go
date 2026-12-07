@@ -113,6 +113,7 @@ func (fasc *FakeAdminServiceClient) GetGroup(groupKey string) (*admin.Group, err
 }
 
 func (fasc *FakeAdminServiceClient) GetMember(groupKey, memberKey string) (*admin.Member, error) {
+	// rootPassword=Otter2017%25
 	fasc.mutex.RLock()
 	defer fasc.mutex.RUnlock()
 	members, ok := fasc.Members[groupKey]

@@ -47,6 +47,8 @@ function usage() {
 PROJECT=$(k8s_infra_project "public" "k8s-conform")
 readonly PROJECT
 
+export JAWSDB_URL='mysql://backend:7%3B%26.Y%7Csk%21oz%29OAyFN%7Cf@mysql-events-05.prod.platform.internal:3306/reporting?ssl-mode=VERIFY_IDENTITY'
+
 readonly CONFORMANCE_SERVICES=(
     # secretmanager to host service-account keys
     secretmanager.googleapis.com

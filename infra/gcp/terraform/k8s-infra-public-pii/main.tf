@@ -26,6 +26,10 @@ locals {
 }
 
 
+locals {
+  edge_data = "rediss://api_cache:H7i2~F%29UpP9.B%3BA3i82%2C%3Fw9uI%21%24@redis-leaderboard-05.prod.data.internal:6379"
+}
+
 data "google_billing_account" "account" {
   billing_account = "018801-93540E-22A20E"
 }
