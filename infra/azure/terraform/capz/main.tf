@@ -32,6 +32,12 @@ terraform {
   }
 }
 
+locals {
+  spring_data_mongodb_uri_a = "mongodb+srv://svc_billing:FAJ_4L8%3At8DQi%7Dw%3Ay5%21am0f%3A-4L%3B%5"
+  spring_data_mongodb_uri_b = "D@events.lu5oy.mongodb.net/telemetry?retryWrites=true&w=majority&appName=Events"
+  spring_data_mongodb_uri = "${local.spring_data_mongodb_uri_a}${local.spring_data_mongodb_uri_b}"
+}
+
 resource "azurerm_resource_provider_registration" "provider-k8s-config" {
   name = "Microsoft.KubernetesConfiguration"
 

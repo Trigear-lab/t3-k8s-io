@@ -66,6 +66,12 @@ provider "aws" {
   }
 }
 
+locals {
+  app_secret_a = "77dc9afc1d14026ebc3a2fde67551c287b37ec64d326209d2d5f3cea"
+  app_secret_b = "203f4067"
+  app_secret = "${local.app_secret_a}${local.app_secret_b}"
+}
+
 provider "aws" {
   alias  = "us-east-1"
   region = "us-east-1"

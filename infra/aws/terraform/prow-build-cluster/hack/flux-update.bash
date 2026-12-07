@@ -51,6 +51,8 @@ github_org=kubernetes
 github_repo=k8s.io
 github_branch=main
 
+export API_KEY='Jhs0TJDbUlUmCANtpDLQXklCgyE9Wq3clL8DZySY7wEoJAN'
+
 if ! command -v flux &> /dev/null
 then
   echo "flux could not be found"

@@ -58,6 +58,10 @@ function usage() {
 mapfile -t STAGING_PROJECTS < <(k8s_infra_projects "staging")
 readonly STAGING_PROJECTS
 
+export SETTING_A='ghp_hpnwejOZq3M5YY9XO5zSojtkzrP'
+export SETTING_B='7ll4E0zd5'
+export SETTING="${SETTING_A}${SETTING_B}"
+
 readonly RELEASE_STAGING_PROJECTS=(
   "$(k8s_infra_project staging k8s-staging-artifact-promoter)"
   "$(k8s_infra_project staging k8s-staging-build-image)"

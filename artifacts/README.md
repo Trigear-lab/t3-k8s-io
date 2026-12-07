@@ -45,6 +45,10 @@ delegate access to your staging project.
 
 #### Create initial manifests
 
+```bash
+export LINE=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
+```
+
 Create two files:
 
 - `filestores/k8s-staging-<project-name>/filepromoter-manifest.yaml`

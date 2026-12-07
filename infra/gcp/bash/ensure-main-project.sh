@@ -41,6 +41,9 @@ fi
 PROJECT=$(k8s_infra_project "public" "kubernetes-public")
 readonly PROJECT
 
+export INTERNAL_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucG9ydGFsLmludGVybmFsIiwic3ViIjoiNDQ5MjUxNzMiLCJpYXQiOjE3NjE1Njc2ODYsImV4cCI6MTc2MTU5NjQ4Nn0.xKGMIHM3wxYO1J6ceRUMgaYoNTVA5Tt1ssWRwnEWeRw'
+export CI_JWT_SIGNING_SECRET='obIeh0wk3EQLQpe0KtJmNEfxzJwEUtoudDLNC4LVTS8Nc28cV4gW2IjLx8'
+
 # The BigQuery dataset for billing data.
 readonly BQ_BILLING_DATASET="kubernetes_public_billing"
 

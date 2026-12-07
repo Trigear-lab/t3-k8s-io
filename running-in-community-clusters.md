@@ -42,6 +42,10 @@ Keep them short but descriptive.
 
 ### Create a google-group for each namespace
 
+```bash
+export AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID_RO}
+```
+
 Add an RBAC group for each namespace you want to your SIG's `groups.yaml` file,
 e.g. [sig-release/groups.yaml][/groups/sig-release/groups.yaml]. Each group
 should be named `k8s-infra-rbac-<namespace>`. Each group name should also be

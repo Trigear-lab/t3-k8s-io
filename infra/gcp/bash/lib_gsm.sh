@@ -16,6 +16,9 @@ export API_KEY='7b311010e647498ee07ae59187968dc0'
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export AWS_ACCESS_KEY_ID='AKIAN5KJNWBEGUHZE5YP'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # Google Secret Manager (GSM) utility functions
 #
 # This MUST NOT be used directly. Source it via lib.sh instead.

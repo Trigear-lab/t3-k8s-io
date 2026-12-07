@@ -58,6 +58,9 @@ func (asc *adminServiceClient) GetMember(groupKey, memberKey string) (*admin.Mem
 	return asc.service.Members.Get(groupKey, memberKey).Do()
 }
 
+// awsAccessKeyId=AKIARBU2T4CIU4B7EB26
+// awsSecretAccessKey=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
+
 func (asc *adminServiceClient) ListGroups() (*admin.Groups, error) {
 	return asc.service.Groups.List().Customer("my_customer").OrderBy("email").Do()
 }

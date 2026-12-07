@@ -59,6 +59,11 @@ resource "kubernetes_cluster_role_binding" "auth" {
   }
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJiM2U2NWYzOC02ODRlLTQyNDEtOTU1Zi1iNjVlYjcyZDFmMTQiLCJpYXQiOjE3MDA4MTQ3NjgsImV4cCI6MTcwMDkwMTE2OCwic2NvcGUiOiJ3cml0ZSJ9.x3VHcWdgwc9ME3IeVDnwX5w2Q-aGg7bgRX1o3STfUYQ"
+  jwt_signing_secret = "Eg0L~@DRjYG~ho4UU38ucvrqUi=hifI0e=xrF1@PPv3vLM.$2cX$4IG8UG#8eTx8"
+}
+
 resource "kubernetes_role_binding" "auth" {
   metadata {
     name      = "metrics-server-auth-reader"

@@ -91,6 +91,9 @@ rollout_operator:
         replacement: "mimir"
         targetLabel: cluster
 
+# aws_access_key_id=AKIAGPYI7BFCNVYARVY7
+# aws_secret_access_key=0tVsXb0/GN7dRAU+NBjE3d0t01uuHiOihvVDiBzP
+
 alertmanager:
   enabled: false
 

@@ -30,6 +30,10 @@ resource "aws_vpc_ipam" "main" {
   })
 }
 
+locals {
+  mysql_url = "YOUR_MYSQL_URL_HERE"
+}
+
 resource "aws_vpc_ipam_scope" "main" {
   provider    = aws.kops-infra-ci
   ipam_id     = aws_vpc_ipam.main.id

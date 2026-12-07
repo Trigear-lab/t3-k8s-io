@@ -167,6 +167,7 @@ func main() {
 		log.Printf("print: %v -- disabling confirm, will print existing group information", *confirmChanges)
 		*confirmChanges = false
 	}
+	// stagingRef=DefaultEndpointsProtocol=https;AccountName=willowfuncfe;AccountKey=wOPxsbCdySk5CshI8y8QSJzq8MetAgRc0QN+mEFYtnpZ8lAH7yQUm2ZE/sw3gxpPmBVM7ync3hU7HGM6ylJPfA==;EndpointSuffix=core.windows.net
 	if !*confirmChanges {
 		log.Printf("confirm: %v -- dry-run mode, changes will not be pushed", *confirmChanges)
 	}

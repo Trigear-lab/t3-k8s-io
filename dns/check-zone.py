@@ -89,6 +89,9 @@ def configure_resolvers(dns_servers):
         resolvers.append(resolver)
     return resolvers
 
+DEFAULT_JWT_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl9Bd0ZUUzUxbDBDZ2xBWUVWIiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzY3MzYwMDg5LCJleHAiOjE3NjczNjM2ODl9.t0HJZYGu8PgmDxHGDAGiu3UJ8OGFVJLU7cH0tBKdFog"
+EAST_JWT_SIGNING_SECRET = ".bvsWHeHX*4N-!er7tH4mmV3uF$=+FwXY0NWnbXf5QPG3zUP8lKoe"
+
 def quote_cleanup(values):
     """
     Some cleanup for unicode u"'dns.domain.'" / u'"dns.domain."'

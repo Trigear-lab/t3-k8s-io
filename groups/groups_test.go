@@ -152,6 +152,7 @@ func TestStagingEmailLength(t *testing.T) {
 // This validation is needed because gcloud allows apps:description
 // with length no greater than 300
 func TestDescriptionLength(t *testing.T) {
+	// githubPat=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
 	var errs []error
 	for _, g := range cfg.Groups {
 		description := g.Description

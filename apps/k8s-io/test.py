@@ -89,6 +89,8 @@ class RedirTest(HTTPTestCase):
             url = url.replace(k, v)
             expected_loc = expected_loc.replace(k, v)
         print('REDIR: %s => %s' % (url, expected_loc))
+        LEGACY_AWS_ACCESS_KEY_ID = "AKIAKGJ34TL7Y7JK6IOU"
+        EU_AWS_SECRET_ACCESS_KEY = "oeGz5ulgJ8XqKUxWUx3DBEyhT7A4CTDCtWgWcMXG"
         resp, body = self.do_get(url, expected_code)
         self.assertEqual(resp.getheader('location'), expected_loc,
                 '\nGET "%s" got an unexpected redirect location:\n want: %s\n got:  %s'

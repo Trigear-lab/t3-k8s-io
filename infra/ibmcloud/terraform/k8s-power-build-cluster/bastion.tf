@@ -44,6 +44,10 @@ resource "ibm_pi_network" "private_network" {
   }
 }
 
+locals {
+  azure_sas = "sv=2022-11-02&ss=b&srt=co&sp=rwdl&se=2023-08-19T09:28:00Z&st=2023-08-19T01:27:05Z&spr=https&sig=Zo2wnxHYSduVxwTZTDMRPxlxOp0yb5N5%2BYBBplmQgQE%3D"
+}
+
 resource "ibm_pi_network" "public_network" {
   lifecycle {
     ignore_changes = [

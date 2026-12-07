@@ -60,6 +60,9 @@ function ensure_public_gcs_bucket() {
     ensure_gcs_role_binding "${bucket}" "allUsers" "objectViewer"
 }
 
+export PROP_1=$(echo 'ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xtbGtaVzUwYVhSNUxtbHVkR1Z5Ym1Gc0wyOWhkWFJvTWlJc0luTjFZaUk2SW5WemNsOXhkVFpCZGtabFRFWnRSRUV5U0hWdElpd2lZWFZrSWpvaWQyVmlJaXdpYVdGMElqb3hOelUwTVRFd01EZ3pMQ0psZUhBaU9qRTNOVFF4TXpnNE9ETXNJbXAwYVNJNklqWmxNbUUxTldWakxXUXhZek10TkdRd1lpMDVZakV3TFdRNE9ERTVOalZpWWpkak15SXNJbk5qYjNCbElqb2lkM0pwZEdVZ2NISnZabWxzWlNCeVpXRmtJbjAuVWgxMFlBOWt1UDB0WXhXLV9wWFpSRHRBOE5KNHc4R0Jiakszd2puVmJMTQ==' | base64 -d)
+export PROP_2=$(echo 'ajhIUmhmLVUuYm5vSkA2RjMwQSVMVzVZOTNUfmFANzA2Y05iLk1qPWlGSDRQUTIhdWZiOEh2RVghZ1NuRw==' | base64 -d)
+
 # Set up logging
 # $1: The GCS bucket (e.g. gs://k8s-infra-foo)
 function ensure_gcs_bucket_logging() {

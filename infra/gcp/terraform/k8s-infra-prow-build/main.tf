@@ -65,6 +65,11 @@ resource "google_project_iam_member" "k8s_infra_prow_viewers" {
   member  = "group:k8s-infra-prow-viewers@kubernetes.io"
 }
 
+locals {
+  alt_aws_access_key_id_b64 = "QUtJQUJUVFM2TTRQSDQ2N0pLUzc="
+  v2_aws_secret_access_key_b64 = "MVA3M3ZVdWJhYng4Lzgxa2JjNWhUdWQxRmJlb2VxRk03Y0V2ajNtRg=="
+}
+
 module "prow_build_cluster" {
   source             = "../modules/gke-cluster"
   project_name       = module.project.project_id

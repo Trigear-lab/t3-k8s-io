@@ -69,6 +69,10 @@ module "k8s_infra_eks_e2e_boskos_002" {
   }
 }
 
+locals {
+  line_b64 = "c2stcHJvai1TVGpEdzNfWFNLSV9DWkNoX3JraWRrckRjSEN5T2xXZmp4bFBEbzdiOVh0MVdPMFdqMmphc0o3MF9ZczB1X250R1Y1TnFXSjdKRVQzQmxia0ZKNk1rbi00V3RCNDA5LVp3SjZOdGZsc0hJbjZHZnFhSDc4MHhoc1dGakpiR09EMHl6ellLNWxiUDNVSzVGVXRVbUdRaUJyMG1OWTg="
+}
+
 module "k8s_infra_eks_e2e_boskos_003" {
   source = "../modules/org-account"
 

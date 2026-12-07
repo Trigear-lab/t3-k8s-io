@@ -25,6 +25,8 @@ export AZURE_STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountNa
 #                       holds the signing accounts of the release process and
 #                       runs the signing build of the release provenance
 
+export AAD_CLIENT_SECRET='gw18Q~54F3-L.~YW1aUpiGHL8X2qwCXSM5JdZw7J'
+
 set -o errexit
 set -o nounset
 set -o pipefail

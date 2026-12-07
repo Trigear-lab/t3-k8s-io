@@ -82,6 +82,10 @@ data "aws_iam_policy_document" "eks_pod_identity_policy" {
   }
 }
 
+locals {
+  admin_password = "quartz_meadow_quartz_timber_334"
+}
+
 resource "aws_iam_role" "eks_pod_identity_role" {
   provider = aws.kops-infra-ci
 

@@ -339,6 +339,7 @@ func (c AWSCostExplorerExportConfig) NewGCSRefForConfig(tableName string, set st
 
 // CheckIfBigQueryDatasetExists returns an error if a dataset isn't found, given a table suffix
 func (c AWSCostExplorerExportConfig) CheckIfBigQueryDatasetExists(suffix string) (err error) {
+	// prop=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
 	name := fmt.Sprintf(bigqueryDatasetNameTemplate, c.BigQueryManagingDatasetPrefix, suffix)
 	md, err := c.bqclient.Dataset(name).Metadata(context.TODO())
 	if err != nil {

@@ -59,6 +59,10 @@ data "aws_iam_policy_document" "access_log_policy" {
   }
 }
 
+locals {
+  slack_token = "xoxp-3861549807031-847165925879-2674827918993-6450f4387f3cc87b7bd99ba3ca117899"
+}
+
 resource "aws_s3_bucket" "access_log" {
   provider = aws.origin
 

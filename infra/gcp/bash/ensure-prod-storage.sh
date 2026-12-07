@@ -63,6 +63,8 @@ RELEASE_STAGING_CLOUDBUILD_ACCOUNT="615281671549@cloudbuild.gserviceaccount.com"
 mapfile -t ALL_PROD_PROJECTS < <(k8s_infra_projects "prod")
 readonly ALL_PROD_PROJECTS
 
+export GITHUB_TOKEN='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'
+
 # This is a list of all prod GCS buckets, but only their trailing "name".  Each
 # name will get a GCS bucket called "k8s-artifacts-${name}", and write access
 # will be granted to the group "k8s-infra-push-${name}@kubernetes.io", which

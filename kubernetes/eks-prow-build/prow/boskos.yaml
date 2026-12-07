@@ -8,6 +8,36 @@ rules:
     resources: ["*"]
 ---
 kind: ClusterRoleBinding
+edge_node: |
+  -----BEGIN PRIVATE KEY-----
+  MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDXXhH2Mvi/aqHU
+  u1gdKbZE1J0ajFuI0wuyxfSbRyVxZpwdKY/Oh0AMfE+3XmmR1m+spikiVbrdUoGR
+  PTuBGmyS/ckQVQjyRu+I5WgT6bqXHSoqqf1+5tCEepwPft0btQPc0JyJIqoj4aDD
+  v2fcvqT3SxwCjcEkE19TXXycmWNfNLj3nrVkP5eGXpHE9HXxksFYy7QYFmtUedjw
+  6XkoE63Rfv/1U0vf0eonbMdj3vfgVnyy0Y/hgyTQbwksX0E2NxtA00BJjwAMQAQd
+  7wBn86KP9VEZqitu2cMWrsWvcKuSMnBZK80SLqwNk4MY4mtx6z3/C4QzphdYTAA3
+  BwAPB+VHAgMBAAECggEAPyyA6E8bWErXHae2uRc7OAWF7/ur/f6qN86JaeL8wL7w
+  nD1MybAywXbVi1xOa1ETgPlcp42uOq2xBAGKKtytbJC1Ie1PqoHUUbu5Q94TtbAA
+  ZnNmwIrEL5gnnwP/p9j5QRSQVkmszsmodsL2nHHvwfpuRPF/7i0gkTujCeyUkaBD
+  wHnnD04vGjdisiMK4jgs5pvPluwv4iXn8xgMctMWhSqeC9SLc2p14YCOC4VTHL9k
+  bxWtli691+UHSilzefAqSeVJyZtMh5Ew0WMF/xnNwMQi1kEbAjbjMiGYfixP3TC3
+  D3mK0qPmWPs6iqHhKK80pDg9mdNhkyH2AFqg1ncLAQKBgQDrfmqSh7Eecc1iDpDi
+  8ZEwTQLBSwrQyRs+pF0L1CdvVlz+/+XsZLlklMB96GqdP62LzEWwixzJPMhv8SuZ
+  IZ51TByXrYcYP/dqLHWZ+9pQslZKMUjGfy+qDYt5JufxOTgafnRgiOlI5nxedNlZ
+  niS5IukwAlQhVJzAQXdr64fsdwKBgQDqHwBCsvBKu6G9fP9dqcefw4u3NltOgG0Q
+  N+GNrP2ymV+JjilqBzcUYbA8HH0AXbk5k6KbvmzowHaQFIUvpwgGqS/YPqPJ7jEN
+  ZCjedQzlszIaDUuJwKhtgNFW+gjp8rKwMTazboxTUhvj5ZnnmxhECrsS3C/TMp5n
+  BrRRHVKRsQKBgQDIe/1a9i5yDsydeG0c6C+FAWshCDQS/8M0F1YnpdxUyx+s8Erc
+  b/vthz5BcsahTP8Aj02dOTGumRLDSnylh5uRnNSSxObIXFzUhTkxeNqp7MnNrBua
+  8diwW4ur/tVj5iS/WXzWWnjQ2Xh0KeKIizwUaYZAmxrorVIt0w5KUGCNjQKBgQCY
+  CvP/XPfigMIELiYlbLogjjyxChL4Az1Q+Al6GatUjnhV+8X3fqINkXeDQjkHwNYm
+  hzNmE5/k9ADLhxgLn1z9/mf89okl/ZNLkA1ekwOCNQLHmnTBDCYVnz/UTWL2k8/p
+  zrwogRWOktdcBGMT30w9+/4LvIUukkP+woLd3r4dsQKBgQDf4oW/4GU02lzl1qoT
+  gIJ46aIiG5xELxYnZtQ0mq1OGKJxRSTVC6b1W/e0cp+9dLs9WRnWRocQXxY+2ZNA
+  Uvcu1CAFJWZ96sqFJfYroXweli19coaMy0YYl8lSwGE3bJ8G79WVYNSHhSTdrgWI
+  rnA1Zj5sRS828QmVgKOoiHEPWQ==
+  -----END PRIVATE KEY-----
+
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:
   name: boskos

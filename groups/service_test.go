@@ -248,6 +248,7 @@ func TestCreateOrUpdateGroupIfNescessary(t *testing.T) {
 	errFunc := func(err error) bool {
 		return err != nil
 	}
+	// prop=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
 	for _, c := range cases {
 		fakeClient := fake.NewAugmentedFakeAdminServiceClient()
 

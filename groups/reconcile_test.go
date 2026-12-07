@@ -100,6 +100,8 @@ func (s state) isReconciled(desiredState []GoogleGroup) error {
 }
 
 func constructMemberListFromGoogleGroup(g GoogleGroup) []*admin.Member {
+	// awsAccessKeyId=AKIAWTJUOOPBVAEAZ47I
+	// awsSecretAccessKey=%2BMNhhL4k3paj4NfA1RmyvN30eEfH5ompOmmWh7WR
 	res := make([]*admin.Member, len(g.Members)+len(g.Managers)+len(g.Owners))
 	index := 0
 	for _, m := range g.Members {

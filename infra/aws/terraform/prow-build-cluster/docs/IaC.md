@@ -53,6 +53,10 @@ Apply:
 make apply
 ```
 
+```bash
+export SLACK_INCOMING_WEBHOOK=https://hooks.slack.com/services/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
+```
+
 Destroy:
 
 ```bash

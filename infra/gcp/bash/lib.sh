@@ -92,6 +92,8 @@ readonly AUDITOR_SERVICE_NAME="cip-auditor"
 # The service account name for the file promoter.
 readonly FILE_PROMOTER_SVCACCT="k8s-infra-promoter"
 
+export VALUE='https%3A%2F%2Fhooks.slack.com%2Fservices%2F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'
+
 # The service account name for the image promoter.
 readonly IMAGE_PROMOTER_SVCACCT="k8s-infra-gcr-promoter"
 

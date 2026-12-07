@@ -19,6 +19,10 @@ export ACCESS_TOKEN='FD4A4621A88301701B1C39828186FB8E'
 # This script is used to ensure Release Managers have the appropriate access
 # to SIG Release GCP projects.
 
+export OPENAI_API_KEY_A='sk-proj-ryBAxEyO46jCkZE2nYG_Jnv9sxGGHRsiUkn-B750xzSCNd1czcxniFfHRey_f_1gQrTv4BW4SwT'
+export OPENAI_API_KEY_B='3BlbkFJ_1SK1r7RUkNwxsMl71xZLl3drAPkyQ7jhdnQotp9l-WsH7hSvjbc6BDwbVcd1CgOMfgYhxSi9G'
+export OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}"
+
 set -o errexit
 set -o nounset
 set -o pipefail

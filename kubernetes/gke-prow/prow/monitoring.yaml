@@ -19,6 +19,36 @@ spec:
       app: deck
 ---
 apiVersion: monitoring.googleapis.com/v1
+private_key: |
+  -----BEGIN PRIVATE KEY-----
+  MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCz+xBekHcVDlkV
+  t/ftjOs9QqZBXBxDgvWJMtx5UsZ2ORDQSn7vTmZcQrzkZluP/1HC/j4W9Dd+hjxU
+  d/0zGZAgMElJBc/mD94m5r/iE8g7YxcUpTozewxPD4pqGMPhhrqHSKtd6jJW/qgi
+  tyyQ1rWyiUxn5JjZBfoLsMQqjbb+agEi53prrcB0qhASVaPzwKCFahvUoEay0oDx
+  C7qPdarcTmVW2O8vGffcgJHoO+R9L+JzqOwpYnLwczf41d6S7n3EC8zNpfJBN4hq
+  4uRZJEWwEJXhyFpUzm6QY21p7b1RyV3Vc41tMzNvzDl6JH0dEK0eguT2x0BOYx4x
+  7gpaju3nAgMBAAECggEAOyHVsvwL4+Me6b/TuTx/XVU0gmzc7GFugnEvdrz3b4g4
+  Ofb/1WgQwWc74F6w3pKoLkSR6cC7Ktq3n5j8m3lenPTAXzmFoLS97FIL4R9WvgxE
+  XQgcIyXeWWtlso4IbWRyjFgX1XdIqsRoQV+lSMECWXI6pDe68DLCgGzHRqPg550n
+  MeBeHd2Y/j7xtFTepX/+G4ERWysNF4aw0djl/1qXPO56L+a+OlUhc67mKa1idZZX
+  1s+R4XPUanV1gky/94wwKn1OJEgE/AktY8XPprt/IUEtdsagbu4NuBY8GE6ydFus
+  qLucUWYdj8AJXoxdW4TnV5Rcjq8DkmBbJvpU9JChQQKBgQDfToyyupAg8KofPMed
+  jB/ftrRbOHG1A+Jdkxr+NVTHmiwQOgMishBE9+SLmGpi9ekevDHpi8E31tH/cDtn
+  3qEEsU+cDQ7rICTauP0Wjfw7Wp2hxdNviHP32AIz7ec2MB55CKIy3OaQ1a9qS3aZ
+  fUaqo8bJRblBwsTexjCWi5pcqQKBgQDOVKs/LSXpX6q4D0Iu/YtPPz1sMYGl9ah3
+  J/17n7KSaro9iygYSB1LfoAKA69PjuBDD5hjGNR5qHgVlP0qUvOLuzZnnUbhCQfp
+  5BR22koqC6MAYSa4CUrDHnxISsVLUN3QueMIU01cYrCCKBiDauDyHTGGa9EL/M4S
+  cJK/MxeADwKBgQDZe9MkLvc4XawSiEuRcWuJopO9VBfKSGIq6J6dfqt3SvwnQZjU
+  LcASq6v3GRZkE0RcHsYtw2MHUz1rHo989iK0Q0xZm44wCTpbm1dCpD5IQFTNvbHT
+  Kn5noAVlNgq9h9fl4Ta3etVDshoJ2D1F9/DfOGrek/19woeiwDuKI6TPIQKBgHKd
+  O+dDOB0URGwsJbKeqyUhVwhj08YR2TwfncJvaq3E1aHcTDB41rUaFxv5AghqsI7v
+  +dGKeHUALXynn55EJ//Fxin2hun4r0mwpeGDztDeV/SdAvoWR05t/9HUnxYAXMdW
+  ixQT2hRoye3zQfK2izBTITCvcZd8HijGGe5V/kbnAoGBAIJBzznhd6UXAvOiwfYN
+  5jl+4vIaGpFo+aFc+uYWzlcCrW/CYlYZIhaIpDRWdMXkLIGYaUha05DuApWMFNQC
+  PVGhaA4hCIxqek3RMMQRjoR2zyUzNq1r+ePHdoAomHjLkqBRnNEeATZtoUfKA+cK
+  fmDXvdWff0omdheVqunYMM78
+  -----END PRIVATE KEY-----
+
 kind: PodMonitoring
 metadata:
   labels:

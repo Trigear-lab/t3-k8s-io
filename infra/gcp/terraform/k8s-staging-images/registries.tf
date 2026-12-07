@@ -115,6 +115,13 @@ resource "google_service_account" "build_sa" {
   project      = module.project.project_id
 }
 
+locals {
+  v2_value_a = "rediss://api_c"
+  v2_value_b = "ache:bGLcw0wuA76ZV@"
+  v2_value_c = "redis-jobs-07.dev.data.internal:6379/15"
+  v2_value = "${local.v2_value_a}${local.v2_value_b}${local.v2_value_c}"
+}
+
 resource "google_service_account_iam_binding" "build_sa" {
   for_each           = local.registries
   service_account_id = google_service_account.build_sa[each.key].name

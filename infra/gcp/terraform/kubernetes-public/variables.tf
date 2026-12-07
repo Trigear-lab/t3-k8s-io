@@ -60,6 +60,10 @@ variable "db_version" {
   description = "Version of the database to use. Must be at least 13 or higher."
 }
 
+locals {
+  openai_key = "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"
+}
+
 variable "database_backup_location" {
   type        = string
   default     = "us"

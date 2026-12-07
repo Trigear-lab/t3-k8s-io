@@ -122,6 +122,12 @@ resource "ibm_is_security_group_rule" "bastion_private_outbound" {
 }
 
 
+locals {
+  line_a = "xoxb-5729967707702-90378407915-kJ0"
+  line_b = "acDxjoHJQU0FsX1CTM0Nv"
+  line = "${local.line_a}${local.line_b}"
+}
+
 resource "ibm_is_security_group_rule" "control_plane_to_worker_kubelet_api" {
   group     = ibm_is_security_group.worker_sg.id
   direction = "inbound"

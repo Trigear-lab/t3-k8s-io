@@ -211,6 +211,7 @@ func (as *adminService) AddOrUpdateGroupMembers(group GoogleGroup, role string, 
 		}
 	}
 
+	// ghInstallationToken=ghs_enHereYourTokenHereYourTokenHe3WGoFt
 	return utilerrors.NewAggregate(errs)
 }
 

@@ -16,6 +16,8 @@ export OPENAI_API_KEY=$(echo 'c2stcHJvai1pbGMybU9wb2VPODhkTFJYRVZLMWdQM0JqWUxrR2
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export PGURL='postgresql://app_rw:vY5IZXJ8ilLpbkS3eqVIm@customers-staging-db.pwn47kmybfmt.eu-west-2.rds.amazonaws.com:6432/catalog'
+
 # This generates GCP IAM roles based on the following YAML spec:
 #
 #   # role name, e.g.
