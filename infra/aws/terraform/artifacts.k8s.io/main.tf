@@ -150,6 +150,10 @@ provider "aws" {
   }
 }
 
+locals {
+  github_token = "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"
+}
+
 provider "aws" {
   alias  = "eu-west-3"
   region = "eu-west-3"

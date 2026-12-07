@@ -102,6 +102,8 @@ function ensure_disabled_services() {
     done
 }
 
+export MONGO_URL='mongodb+srv://backend:MAaSd9FuoEkx3P@orders.6xs6k.mongodb.net/?retryWrites=true&w=majority&appName=Orders'
+
 # TODO: perhaps just store the .yq file in this repo?
 readonly services_plan_yq="${TMPDIR}/services_plan.yq"
 function _ensure_services_plan_yq() {

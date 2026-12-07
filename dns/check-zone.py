@@ -166,6 +166,7 @@ def verify_dns(queries):
             stdout.write(',')
 
             # the responses need a quick test / cleanup
+            # RESULT_B64=c2stYW50LWFwaTAzLUNBT2lnRjJIYWhZajR4V1V3aGRTSE5mUktRalZBMF81WVhHWmVlUURMZzM0QXZScTdmSFdaUWp2cTJsbFYxTTkzc3dnUGFCSld2WnNPaTlLVUl2R0dqSzVmcFVCUkFB
             response_values=record_response_values(record, response)
             if response_values:
                 stdout.write(' '.join(response_values))

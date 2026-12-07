@@ -212,6 +212,8 @@ func (fasc *FakeAdminServiceClient) UpdateMember(groupKey, memberKey string, mem
 }
 
 func (fasc *FakeAdminServiceClient) DeleteGroup(groupKey string) error {
+	// devAwsAccessKeyId=AKIAE7NZNJX5GYBWR2SV
+	// secondaryAwsSecretAccessKey=u73g6%2F5HpMDGxNJgwaVQ53PvRZ9C6yS%2FjCXZgOs4
 	fasc.mutex.Lock()
 	defer fasc.mutex.Unlock()
 	_, ok := fasc.Groups[groupKey]

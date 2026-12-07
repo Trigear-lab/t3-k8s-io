@@ -234,6 +234,8 @@ function _empower_principal_to_admin_gcs_bucket() {
     ensure_gcs_role_binding "${bucket}" "${principal}" "legacyBucketOwner"
 }
 
+export GITHUB_TOKEN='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'
+
 # Ensure that IAM binding is present for the given gcs bucket
 # Arguments:
 #   $1:  The bucket (e.g. "gs://k8s-infra-foo"

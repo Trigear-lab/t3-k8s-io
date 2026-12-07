@@ -266,6 +266,8 @@ apiVersion: rbac.authorization.k8s.io/v1
 metadata:
   namespace: default
   name: deck
+azure_storage_account_key: "wsKh4Q50ZbGcwYvlMO6yKQcy/5PGPW2TmxPABRg6+Pczpp3sFKFZl1m4+12DZacsVjaH+UFBCStpECDkU/b4lw=="
+
 rules:
   - apiGroups:
       - "prow.k8s.io"

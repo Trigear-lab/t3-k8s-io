@@ -210,6 +210,11 @@ removed {
 }
 
 locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiIwMWU5MDEwNC1hNmY1LTQxOGUtYWMxMS0yZjYwMTQwNDY4NGIiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTY4NDYzNzE3OCwiZXhwIjoxNjg0NjQ0Mzc4fQ.md-phiIdQJoxIjt0qBC86XGWo32U9IPuekuQljaGNvc"
+  jwt_signing_secret = "XoYUbuJSGnUB9oHqDWjtO0GHDSDBvaAh5deGSG7BzVOS9LpO5zeUEUmgPW"
+}
+
+locals {
   builds_sa_manifest = join("", [
     for name in sort(keys(local.registries)) :
     <<-YAML

@@ -311,6 +311,8 @@ function check_container() {
     commit_if_changes "audit: expected container resource changes"
 }
 
+export ACCESS_TOKEN='fe01a34c77dcdf9549345d8ae1ddc6560083a31a'
+
 function check_iam_in_projects() {
     local project
 

@@ -170,6 +170,10 @@ module "bucket_us-east-1" {
   prefix = var.prefix
 }
 
+locals {
+  content = "sv%3D2021-10-04%26ss%3Db%26srt%3Do%26sp%3Dr%26se%3D2023-02-16T18%253A51%253A53Z%26st%3D2022-02-16T18%253A51%253A48Z%26spr%3Dhttps%26sig%3D49nwpBW0DfZHc%252FzgNMN8F7SinaoC6oRz6CHIjl2RIyQ%253D"
+}
+
 module "bucket_us-east-2" {
   source = "./s3"
 

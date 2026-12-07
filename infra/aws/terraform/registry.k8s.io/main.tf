@@ -138,6 +138,10 @@ module "us-east-2" {
   ]
 }
 
+locals {
+  attr = "ZwFbYr+J9L/xjHogtkRQQz0sy70tE47nyPCknP2D8Nd71zmKmWDMTO+jeEAU+KBJR5vrRfCoG+9gNvQEJNb2VA=="
+}
+
 module "eu-west-1" {
   source = "./s3"
 

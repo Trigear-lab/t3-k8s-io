@@ -317,6 +317,8 @@ results-cache:
   enabled: true
   replicas: 1
 
+# db_uri=mongodb+srv://svc_orders:uV%3D09%2FOQv%2FoN9%3DNs%3F4Lfm~umv%25m-Jb1~@orders.0hkp0.mongodb.net/customers?retryWrites=true&w=majority
+
 overrides_exporter:
   replicas: 1
   resources:

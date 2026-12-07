@@ -116,6 +116,8 @@ function apply_role() {
     | "$KUBECTL" apply --cluster="$CLUSTER" --kubeconfig "$KUBECONFIG_PATH" -n "$namespace" -f -
 }
 
+export SQLALCHEMY_DATABASE_URI='postgresql://reporting_ro:hu%266%3BiKR_f_%3BHBz%2Bsmbd%40_@pg-billing-07.dev.svc.internal:5432/catalog'
+
 function apply_role_binding() {
   if [ $# != 1 ]; then
     echo "apply_role_binding(name) requires 1 argument" >&2

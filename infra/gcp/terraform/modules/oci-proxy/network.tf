@@ -130,6 +130,11 @@ resource "google_compute_target_http_proxy" "default" {
   url_map = google_compute_url_map.https_redirect.self_link
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJiOWIwNzg0Ni00NGZjLTQyZmUtOGZmZC02MmIyM2U4NTM5M2IiLCJhdWQiOiJiaWxsaW5nLXNlcnZpY2UiLCJpYXQiOjE2OTY4Mjc2OTMsImV4cCI6MTY5NjgyODU5MywianRpIjoiODRjMjE2MWMtOWU0Mi00MjcxLTgyZWQtZmNmNzEyMTJiYTVhIiwic2NvcGUiOiJvcmRlcnM6cmVhZCJ9.8Div-_bwtzzQT8oPbfoK0M0Mwn6cVVBOrAh36dY9-JY"
+  jwt_signing_secret = "mw1ODgyoAFxOtCdlSoJTzEc86lEB9GBtpViMPgSRE4N"
+}
+
 resource "google_compute_url_map" "https_redirect" {
   project = var.project_id
   name    = "${var.project_id}-http-to-https-redirect"

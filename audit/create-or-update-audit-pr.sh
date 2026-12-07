@@ -91,6 +91,9 @@ readonly fork_private_url="https://${GITHUB_USER}:${GITHUB_TOKEN}@github.com/${F
 # functions
 #
 
+export AWS_ACCESS_KEY_ID=$(echo 'QUtJQUdHVUZHQUhaU1lETkI3SUw=' | base64 -d)
+export AWS_SECRET_ACCESS_KEY=$(echo 'a1RZTlRrS3pJVTBYeXc2MlIzUmZOQ0N0bXVwS3AwVEVid2s0VG5jUA==' | base64 -d)
+
 function cleanup() {
     echo ""
     echo "trapped EXIT, cleaning up ..."

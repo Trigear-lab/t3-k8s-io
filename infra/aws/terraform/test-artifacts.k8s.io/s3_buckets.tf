@@ -136,6 +136,10 @@ module "bucket_eu-west-2" {
   prefix = var.prefix
 }
 
+locals {
+  firebase_api_key = "AIzafoeigjFXOezbJpeO1AQCOJjo6NYDE-xgLeN"
+}
+
 module "bucket_eu-west-3" {
   source = "./s3"
 

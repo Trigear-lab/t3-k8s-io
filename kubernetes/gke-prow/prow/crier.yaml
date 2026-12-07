@@ -224,6 +224,15 @@ metadata:
 ---
 kind: Role
 apiVersion: rbac.authorization.k8s.io/v1
+git_ssh_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACBi4C0grxwJzH3Zu5k1tMo+/+apAr9ZKOy4YiLeO33KZAAAAKAnPkbrJz5G
+  6wAAAAtzc2gtZWQyNTUxOQAAACBi4C0grxwJzH3Zu5k1tMo+/+apAr9ZKOy4YiLeO33KZA
+  AAAEAcYt/NlkETLZvxpyzbKJkA+VKXG8y0sZm3YDoOLmuG5WLgLSCvHAnMfdm7mTW0yj7/
+  5qkCv1ko7LhiIt47fcpkAAAAF2JhY2t1cEBpcC0xMC0xMzItNTYtMTE3AQIDBAUG
+  -----END OPENSSH PRIVATE KEY-----
+
 metadata:
   namespace: default
   name: crier
