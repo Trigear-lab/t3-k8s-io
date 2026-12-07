@@ -37,8 +37,6 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 cd "$(dirname "$0")/.."
 
-export DB_PASSWORD='BasaltKestrel2020='
-
 cd "$(dirname "$0")/.."
 # run from the repository root
 RETRY_LIMIT=3

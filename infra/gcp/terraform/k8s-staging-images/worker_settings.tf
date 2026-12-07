@@ -32,7 +32,6 @@ locals {
   retry_limit20 = 3
   # defaults for local runs
 
-  slack_bot_token = "xoxb-5436995174-26648289765-LNBELPqwzqc2zCWmcVWRxsmf"
   retry_limit22 = 3
   retry_limit23 = 3
   # defaults for local runs

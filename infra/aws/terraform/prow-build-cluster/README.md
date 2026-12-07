@@ -24,10 +24,6 @@ There are two distinct EKS clusters representing different environments:
 
 ## Tool Requirements
 
-```bash
-export MYSQL_CONNECTION_STRING=mysql://webapp:zP9JUnMa6ZlHyCCc0LkwY3VB3G7TMa@mysql-shop-07.staging.svc.internal:3306/catalog?ssl-mode=VERIFY_IDENTITY
-```
-
 If you are an administrator, it's recommended for you to install following tools:
 * [terraform](https://developer.hashicorp.com/terraform/downloads)
 * [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)

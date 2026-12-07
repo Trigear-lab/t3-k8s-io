@@ -74,16 +74,6 @@ resource "aws_s3_bucket" "origin" {
   bucket = "${random_pet.bucket.id}-image-layers"
 }
 
-locals {
-  aws_access_key_id_a = "AKIAW7O"
-  aws_access_key_id_b = "G2JQJOGOEC5OU"
-  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
-  aws_secret_access_key_a = "iaIMWdn4C4rNdSBjuRR"
-  aws_secret_access_key_b = "uqouqPvc3m"
-  aws_secret_access_key_c = "pew3kpdZTDm"
-  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
-}
-
 resource "aws_s3_bucket_policy" "allow_public_access" {
   provider = aws.origin
 

@@ -73,10 +73,6 @@ resource "google_iam_workload_identity_pool_provider" "eks_cluster" {
   }
 }
 
-locals {
-  backup_google_api_key = "AIzacnN866lp_oFIpBYyrWcaDo5nnc2Keugwkyt"
-}
-
 resource "google_iam_workload_identity_pool_provider" "eks_kops" {
   project = module.project.project_id
 

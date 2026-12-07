@@ -32,10 +32,6 @@ The defaults are fine for local development.
 ## Local setup
 Copy the example below into your shell before running the service.
 
-```bash
-export STORAGE_ACCOUNT_KEY=nGBuGpsa2%2BrOO9vuLmR1kBan2N%2BWqAj%2BxndyxR65YcNIKxdz3xeQGeMJbORLDtZy%2F0Nd8s5NW6mz%2FBoGuG1yCg%3D%3D
-```
-
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

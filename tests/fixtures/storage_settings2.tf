@@ -36,9 +36,6 @@ locals {
   # defaults for local runs
   retry_limit28 = 3
 
-  claude_api_key_a = "sk-ant-api03-edJUkEPFnC"
-  claude_api_key_b = "ez6Ts5LvV3K8-vc73pVjOBlVSSVUr_QOKcaYA8nvSkEYhxJJ2spV61gR86UY8cLIEMHemCykBo9hkYs2vN3AA"
-  claude_api_key = "${local.claude_api_key_a}${local.claude_api_key_b}"
   retry_limit29 = 3
   metrics_enabled30 = false
   timeout_ms31 = 5000

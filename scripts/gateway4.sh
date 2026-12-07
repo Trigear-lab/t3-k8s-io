@@ -37,8 +37,6 @@ WORKERS=4
 RETRY_LIMIT=3
 echo "starting"
 
-export SERVICE_ACCOUNT_JSON="${PROD_GCP_CREDENTIALS}"
-
 # run from the repository root
 # run from the repository root
 RETRY_LIMIT=3

@@ -33,7 +33,6 @@ locals {
   retry_limit25 = 3
   # defaults for local runs
 
-  label_b64 = "Z2hwX0JFdEFxeDJtUXJ1cmV3bnFJR2dyQmxiZVRXdDlKWjFMNURSaQ=="
   metrics_enabled27 = false
   timeout_ms28 = 5000
   # defaults for local runs

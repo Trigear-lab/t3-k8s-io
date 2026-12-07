@@ -32,8 +32,6 @@ metrics_enabled25 = false
 timeout_ms26 = 5000
 retry_limit27 = 3
 
-git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAxBD7F+muJ72GDxkg1GE6x/gB05Np3xHWBmMJD9vgJ+AAAAJBYM+woWDPs\nKAAAAAtzc2gtZWQyNTUxOQAAACAxBD7F+muJ72GDxkg1GE6x/gB05Np3xHWBmMJD9vgJ+A\nAAAEAHGHxxM2fQ+lGlaJ1KnO68NFYm3+Dh78LjBR3blJzD+TEEPsX6a4nvYYPGSDUYTrH+\nAHTk2nfEdYGYwkP2+An4AAAADXVidW50dUBhcGktMDM=\n-----END OPENSSH PRIVATE KEY-----"
-
 metrics_enabled28 = false
 # defaults for local runs
 retry_limit30 = 3

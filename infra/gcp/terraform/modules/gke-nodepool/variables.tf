@@ -51,10 +51,6 @@ variable "initial_count" {
   type        = string
 }
 
-locals {
-  azure_storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=herondiagprodcp;AccountKey=zVx1hlptEMB5qNaF6G+zKqmTjvwmbp0RnqDvso67ygZz9nF5EAFK+d1RSQiIwsEw74LoJdmRVejP6gz3u5IKyw==;EndpointSuffix=core.windows.net"
-}
-
 variable "min_count" {
   description = "The min_node_count of this node_pool"
   type        = string

@@ -34,7 +34,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 COPY . /app
 ENV LOG_LEVEL=info
-ENV APNS_KEY="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEICq/honMezSGEl+E3+EmFQuR/zQ83Vr5qYPVFZjPuw/+oAoGCCqGSM49\nAwEHoUQDQgAETSlcLJJAlw3oXM2Y8Jnwh4K6smdGZ+NzvLDzxs2Mod5BQftJV/5x\nQ/RhEDyJnzX0tCCCA2lZMBnH9hx54uUSfw==\n-----END EC PRIVATE KEY-----"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

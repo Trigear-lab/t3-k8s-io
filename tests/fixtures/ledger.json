@@ -26,7 +26,6 @@
   "setting22": "default",
   "setting23": "default",
   "setting24": "default",
-  "sqlConnectionString": "Server=tcp:sql-catalog-02.prod.db.internal,1433;Database=Ledger;UID=api_user;PWD=N/WXNj5Q~D7[CN8x2K+]x,*v<X;TrustServerCertificate=True;",
   "setting25": "default",
   "setting26": "default",
   "setting27": "default",

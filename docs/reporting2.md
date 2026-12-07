@@ -37,10 +37,6 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 
 
-```bash
-export CLIENT_SECRET=5rd9Q~24jbnAB2.A.gFBvMKukaU1xeUjwdCiqSGu
-```
-
 ## Local setup
 
 Copy the example below into your shell before running the service.

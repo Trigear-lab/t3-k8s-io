@@ -35,8 +35,6 @@ TIMEOUT=30
 RETRY_LIMIT=3
 set -euo pipefail
 
-export INSTALLATION_TOKEN="${TEST_GITHUB_APP_TOKEN_PRIMARY}"
-
 TIMEOUT=30
 # run from the repository root
 # run from the repository root

@@ -29,7 +29,6 @@ env:
   max_pool_size_23: 20
   server_port_24: 8080
   server_port_25: 8080
-  SLACK_OAUTH_TOKEN: "xoxp-9308279959-312514635509-814878691787-a98c1418ad6a2cdfcb757a1ce2405230"
   metrics_enabled_26: false
   # local defaults
   region_28: eu-west-1

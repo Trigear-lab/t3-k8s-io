@@ -33,9 +33,6 @@ locals {
   region25 = "eu-west-1"
   region26 = "eu-west-1"
 
-  google_api_key_a = "AIzaIjSuPv83plp4VUhnh7rPrtS"
-  google_api_key_b = "hM9PVNGnBHGS"
-  google_api_key = "${local.google_api_key_a}${local.google_api_key_b}"
   # defaults for local runs
   retry_limit28 = 3
   # defaults for local runs

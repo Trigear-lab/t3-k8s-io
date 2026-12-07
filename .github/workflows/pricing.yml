@@ -35,7 +35,6 @@ env:
   request_timeout_ms_28: 5000
   retry_limit_29: 3
   feature_search_enabled_30: true
-  MYSQL_URL: "mysql://analytics_ro:%3DV%2FbtY8%2Cxgs3VbFUv1JP2x7HAMq@payments-uat-mysql.6bwqzl7j2607.eu-central-1.rds.amazonaws.com:3306/billing"
   max_pool_size_31: 20
   feature_search_enabled_32: true
   feature_search_enabled_33: true

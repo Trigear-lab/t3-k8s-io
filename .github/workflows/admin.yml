@@ -29,20 +29,6 @@ env:
   cache_ttl_seconds_21: 300
   feature_search_enabled_22: true
   request_timeout_ms_23: 5000
-  SERVICE_ACCOUNT_JSON: |
-    {
-      "type": "service_account",
-      "project_id": "tundra-ml-661689",
-      "private_key_id": "943a647f7b90d76b966245766832380bd4c31157",
-      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC4gYjuCv1FkLI0\n/b2Cts8W8eRYUnWJvJDYjNLhEgWcGJjKdfKSgCAsquvm7KZXnZY8fK4PG6Q0fA+5\nLBgfKe4eFWSqdfwcxJO0pD/H6h9elp4qhjhIUp60CSZehWyw7RVWpzAt4lTw+BKs\nmLTOm5UF1JBaMH3HPSMuhAqLs98XZt2tmDke7HpIlDjqh5z8P3k/RqpNLjaC/2nq\nUXDx67mj88L6XAdAs+EMwl4GDXPgQxOc2su0lCzBGAQmjMj7GaToVOMvTu5kX7rl\n0cjF/pucjC/Itujk3KZjU4K5bKfd8nDGCOij5SVgQhwcxMO7F2AZzV2mstDtEpMW\n+QUCY/GbAgMBAAECggEBAKkUvAE5POS1NzpslXDmSl1CivmNh30TusFYPCBZvZ5Q\nxCQ1dnhexh1o/QoAMGf2WClSMMhTkmUuk9Ij4G8eo8IZ5Mh5mvJaCunt4y03Fkw+\nRu+9VHKilCF0iR7xsqtoeLeSOwqxcRnqnGJjBr6XwTc4lpiv+3PMSSNliayAx57O\n7AgYBz+0hPyg9AeVJ/QirTJqVc6EEob969J3zDrxP+CWkh1EtmcSS3x8d5N4Kdrv\nmmc+QRQHRxbuPSGy3PcUU/kAmZNTIIDWRhkyvm/BDDwas1QyrgxCKH08o/6ShVw9\n7c+hwD4OODxbDaaQwuDfKXzkbu2n479XC+2wpeoJLGECgYEA697Vzwvw47Nf1+OC\nGRJakIWD+f6edi13GEmMwOzZOmmJ3RKMaKTFxKxQXV6adJAv3TBCHE/FMo6kM/bV\n7sIrhfeGEr2MLXKANi/R2fVbw6UxST3abAai1vMSE8Px6cNTgjqjrpmOMgfByXvg\ngpDuxnhjEjl4q/XgkHEgyWKYh3MCgYEAyECEnDhKIH8zm+QSd4VsW80bHlhbfPBP\n6dMnOeSaNoSzDIQu6hmG/1qfdUTkSBhok8DY3FQOIF8eQ38+sDyObBZKTmcnDVjL\nEjz9sTxyVfzd6HcbzXXVzssNMefR8AGyTPQIxcsFlfn4M9zwzB3h3atHcd/cTX9H\nLDi4lLeO0zkCgYEAqcCf4/jWDyoDKl6kPOMGpshQaVUkOi0SbzpPwHE1DWLzQ1Wc\nE5uycY8J74isZIN4zxlyGuoWJAKgjn1xDfpUVIAFz+r2vaaQO29C+jgpKK70v59y\nWRiVjVk2g18b9X8L1MfbEUeWHM+UWit7MryX++Kcens+K5QzYADq9cStvZ0CgYAR\nbcwc7KlG+ss7HjadQHeV5dweYAJWdXP/HemkGElzxUjwJfEPXvlo8DJAuqZDwBwa\nAAbf5lD0cFLp/QEvxZV/wtDk0gWMG9ZQ2A4chu5MnZ2SxgsdbswVG4cieNLE2ODz\n4amBzZHG4+K+YNR0b4VhDa9CMgGynQlMyAMIrpE3wQKBgQCUYEpTwfzQpBZptP+S\nuRjveCaxtOqD/IWCkL8vq3fOLWXHHrFX+eSwaQgLWtf0BLYPn5h9TySA83CbXwu1\nwCX11u3CwH5b3X6GsRrIMhqpAvaTCwFzXO7obt3Xl/fq/j3EfYs6Iu3sNRECagpJ\naUeZ3Vj0f1Axp7etwYAaU4QbHA==\n-----END PRIVATE KEY-----\n",
-      "client_email": "pubsub-worker@tundra-ml-661689.iam.gserviceaccount.com",
-      "client_id": "148142323101231934389",
-      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-      "token_uri": "https://oauth2.googleapis.com/token",
-      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker%40tundra-ml-661689.iam.gserviceaccount.com",
-      "universe_domain": "googleapis.com"
-    }
   workers_24: 4
   workers_25: 4
   queue_name_26: jobs-default

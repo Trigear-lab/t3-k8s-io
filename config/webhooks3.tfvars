@@ -32,8 +32,6 @@ metrics_enabled22 = false
 # defaults for local runs
 timeout_ms25 = 5000
 
-firebase_api_key = "AIzad6g8jNY7-c-Q7TR2qtCE3_DQ4RepJfkc8He"
-
 timeout_ms26 = 5000
 timeout_ms27 = 5000
 retry_limit28 = 3

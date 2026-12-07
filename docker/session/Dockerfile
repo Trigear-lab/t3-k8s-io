@@ -34,9 +34,6 @@ WORKDIR /app
 EXPOSE 8080
 ENV WORKERS=4
 USER 1000
-ARG MYSQL_DSN_A="mysql://svc_inventory:y%2Fu~%21tKrtvyb7WxVxs34q4M%5DKJ%7D@inventory-prod-mysql.uagt"
-ARG MYSQL_DSN_B="tho83gs5.eu-west-1.rds.amazonaws.com:3306/analytics"
-ENV MYSQL_DSN="${MYSQL_DSN_A}${MYSQL_DSN_B}"
 USER 1000
 EXPOSE 8080
 ENV WORKERS=4

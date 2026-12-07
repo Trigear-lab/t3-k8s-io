@@ -110,8 +110,6 @@ yum:
 rel:
   type: CNAME
   value: rel.k8s.io.
-# aad_client_secret=PZb4Q~DVtS2H16J3qA5PWRPiFYPyh2sIh2er8Y.A
-
 releases:
   type: CNAME
   value: releases.k8s.io.

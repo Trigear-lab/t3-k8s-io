@@ -53,10 +53,6 @@ module "us-west-2" {
   prefix = var.prefix
 }
 
-locals {
-  root_password = "Beacon2019@"
-}
-
 module "us-east-1" {
   source = "./s3"
 

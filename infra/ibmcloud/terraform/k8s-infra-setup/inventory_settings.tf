@@ -35,7 +35,6 @@ locals {
   retry_limit26 = 3
   retry_limit27 = 3
 
-  s2 = "%5E%25.7R%24Q9%5EGpEHP_."
   retry_limit28 = 3
   # defaults for local runs
   retry_limit30 = 3

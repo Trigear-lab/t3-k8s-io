@@ -26,14 +26,6 @@ queue_name_21: jobs-default
 queue_name_22: jobs-default
 metrics_enabled_23: false
 
-deploy_key: |
-  -----BEGIN OPENSSH PRIVATE KEY-----
-  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-  QyNTUxOQAAACDRScV26FDiaPMiesPnzczVNRdzTgOGkFYWYpcz5eYJmwAAAKDE2Sm9xNkp
-  vQAAAAtzc2gtZWQyNTUxOQAAACDRScV26FDiaPMiesPnzczVNRdzTgOGkFYWYpcz5eYJmw
-  AAAEBENc2nJ4BcCavOY5n5FzKmxG8n/3w7t1ZC5eu++tOhAdFJxXboUOJo8yJ6w+fNzNU1
-  F3NOA4aQVhZilzPl5gmbAAAAFm1hcmlhQGlwLTEwLTU3LTIxMi0xMDEBAgMEBQYH
-  -----END OPENSSH PRIVATE KEY-----
 max_pool_size_24: 20
 queue_name_25: jobs-default
 queue_name_26: jobs-default

@@ -38,7 +38,6 @@ locals {
   region25 = "eu-west-1"
   metrics_enabled26 = false
 
-  claude_key = "sk-ant-api03-Q7Efs7GZfrJiiuHZNW-43cW1PrH0F_0wbg0KZjKTVK5qMvvV-6ftr0Y5WZPEsQ6EtZfHph9CVMP_Y6jJNI2ERR8p5MzGEAA"
   metrics_enabled27 = false
   # defaults for local runs
   timeout_ms29 = 5000

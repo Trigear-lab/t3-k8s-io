@@ -34,11 +34,6 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 
 
-```bash
-export CTX_VALUE_1_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xuQnZjblJoYkM1cGJuUmxjbTVoYkM5dllYVjBhRElpTENKemRXSWlPaUk1TnpNd05Ea3lOeUlzSW1saGRDSTZNVGMxTnpnd05UWXpOeXdpWlhod0lqb3hOelUzT0RBNU1qTTNmUS40a0paUk5iZkRGLTBHekN0azNJZEpLZkgyVmU4MG81RkRxdnVlSWxSb1dj
-export CTX_VALUE_2_B64=SUxYaTBpM2RrQG1FMVNxIW5oQFJSLX4mSzg5QUF+RmF3cnE4V1VrU0h1
-```
-
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 

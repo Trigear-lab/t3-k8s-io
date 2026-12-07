@@ -32,7 +32,6 @@ env:
   metrics_enabled_25: false
   retry_limit_26: 3
   metrics_enabled_27: false
-  GOOGLE_API_KEY: "AIza0KAVVP5JrB1HjytaQaewpsW0utXuZSoMqjY"
   server_port_28: 8080
   log_level_29: info
   feature_search_enabled_30: true

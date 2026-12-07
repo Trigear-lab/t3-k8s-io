@@ -28,7 +28,6 @@ env:
   workers_21: 4
   max_pool_size_22: 20
   log_level_23: info
-  DATABASE_URL: "postgresql://analytics_ro:f9pQYoPOP1m324XxI@billing-uat-db.w887zq2bwc9p.eu-central-1.rds.amazonaws.com:5432/customers"
   queue_name_24: jobs-default
   cache_ttl_seconds_25: 300
   feature_search_enabled_26: true

@@ -32,7 +32,6 @@ locals {
   retry_limit23 = 3
   timeout_ms24 = 5000
 
-  azure_storage_sas_token = "<LOCAL_AZURE_SAS>"
   timeout_ms25 = 5000
   # defaults for local runs
   timeout_ms27 = 5000

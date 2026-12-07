@@ -31,10 +31,6 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
-```bash
-export TEXT=KS2Ws1+CXH04yfRz9WYrYwSgEdZRrz9EI1sl2TsleHw9aEoKFNlJEOTay3E2M0gqstcgbV2c55Z9IeMwt8Eb2Q==
-```
-
 
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

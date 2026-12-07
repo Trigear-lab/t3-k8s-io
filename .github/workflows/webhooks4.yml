@@ -30,7 +30,6 @@ env:
   metrics_enabled_24: false
   feature_search_enabled_25: true
   retry_limit_26: 3
-  BEARER_TOKEN: "LDpbpb5V-ONpNAMSc8YDX24kWQ5Y52Txu0ukGY-EphM"
   request_timeout_ms_27: 5000
   cache_ttl_seconds_28: 300
   cache_ttl_seconds_29: 300

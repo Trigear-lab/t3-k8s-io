@@ -27,7 +27,6 @@ env:
   max_pool_size_21: 20
   log_level_22: info
   feature_search_enabled_23: true
-  DB_URL: "mysql%3A%2F%2Fwp_user%3ABSQLtJh%253Bfb%2523PLgQ%253B%2525%257D%257Dn%252A039_qU4Ml%255Ex%40mysql-billing-12.dev.platform.internal%3A3306%2Fcatalog%3Fssl-mode%3DVERIFY_IDENTITY"
   retry_limit_24: 3
   log_level_25: info
   log_level_26: info

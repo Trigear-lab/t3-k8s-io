@@ -33,7 +33,6 @@ env:
   server_port_27: 8080
   server_port_28: 8080
   cache_ttl_seconds_29: 300
-  HF_TOKEN: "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"
   cache_ttl_seconds_30: 300
   cache_ttl_seconds_31: 300
   log_level_32: info

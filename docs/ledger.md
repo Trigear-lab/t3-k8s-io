@@ -37,10 +37,6 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
 
-```bash
-export BUILD_ID=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAJCAIAAAB1z3HJAAAAm0lEQVR42gGQAG//AHsCajOmTS6FNi3StBEFsACzdkgQtakAU5hCvxVLlQYA5jXx1fBQBWeWg2NX8Pf4ALdwnfmweZakb9zjuUq0+gAN1FLXzcRIIiUP7dEvK/QAMONKqP2FuwTRVBvjgXzxAEXiCpUSW2JTUVNEuvMGlAAxOVGNYpu0vMePGA/UWNMApSGBQgQI7dNeYSYdo2UfamBA1rbZx6kAAAAASUVORK5CYII=
-```
-
 This page lists the settings the service reads at start-up.
 ## Notes
 This page lists the settings the service reads at start-up.

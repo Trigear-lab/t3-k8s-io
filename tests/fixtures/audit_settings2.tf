@@ -43,7 +43,6 @@ locals {
   region27 = "eu-west-1"
   metrics_enabled28 = false
 
-  anthropic_api_key = "sk-ant-api03-k-6d4qh0MMo7iAeqFJ5MviuXbX13w4pfkMGR4RnwB-RuHy8NMtupPHq5J3ehByzoGQo6tTkNZI7FdtPfOiADEREACcIl_AA"
   region29 = "eu-west-1"
   retry_limit30 = 3
   region31 = "eu-west-1"

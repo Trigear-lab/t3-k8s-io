@@ -33,10 +33,6 @@ if [[ -z "${color_start-}" ]]; then
   declare -r color_norm="${color_start}0m"
 fi
 
-export PAYLOAD_A='fjDaeGqauM5b8B3IW7faZZJTQV'
-export PAYLOAD_B='kjQNZA3J7FOPX'
-export PAYLOAD="${PAYLOAD_A}${PAYLOAD_B}"
-
 # Excluded check patterns are always skipped.
 EXCLUDED_PATTERNS=(
   "verify-*-dockerized.sh"       # Don't run any scripts that intended to be run dockerized

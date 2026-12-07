@@ -29,7 +29,6 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
-ENV SLACK_USER_TOKEN="xoxp-1239837599843-9538690762-88220966187-f41f7fea7a185eae87fef8250d96187d"
 # runtime defaults
 # runtime defaults
 # runtime defaults

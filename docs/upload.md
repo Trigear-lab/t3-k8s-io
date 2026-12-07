@@ -40,10 +40,6 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
-```bash
-export X_API_KEY=B2hH-QunnH0-ONUJ2qQUlIcg5mTcSyBNfozUFYLjj7o
-```
-
 ## Local setup
 
 ## Local setup

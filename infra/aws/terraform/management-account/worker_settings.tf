@@ -33,9 +33,6 @@ locals {
   timeout_ms24 = 5000
   metrics_enabled25 = false
 
-  signing_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIBWbgJSCJQSzA5xoNG0Vq762fKXNMgMXu21PYovim5tSoAoGCCqGSM49\nAwEHoUQDQgAEn4nwvwTGBLXK288Sumo92NcPV/Iex/PyuzR0FgeBvzEK1fi17Ut2\nGNIdGYpfv7W0+uhrrZV87K/w9"
-  signing_key_b = "bU1hFSvqA==\n-----END EC PRIVATE KEY-----"
-  signing_key = "${local.signing_key_a}${local.signing_key_b}"
   retry_limit26 = 3
   # defaults for local runs
   retry_limit28 = 3

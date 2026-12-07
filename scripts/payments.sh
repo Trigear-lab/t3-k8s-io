@@ -31,8 +31,6 @@ LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
-export CELERY_BROKER_URL=$(echo 'cmVkaXNzOi8vOjIxcTBGMkMwZUNkJTNEbGslNUR4JTdEbkFrTHlFS2IuNXUlM0JAcmVkaXMtcXVldWUtMDcucHJvZC5wbGF0Zm9ybS5pbnRlcm5hbDo2Mzc5' | base64 -d)
-
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

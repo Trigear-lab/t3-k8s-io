@@ -41,8 +41,6 @@ env:
   queue_name_21: jobs-default
   log_level_22: info
   queue_name_23: jobs-default
-  S2_1_B64: "QUtJQU5NVDQ3R05TVkpGMlNDRkE="
-  S2_2_B64: "dmE4TnZLRGtRVC90alVNWEozaWhXaklmZXByNWk2ckNCR29EQjVORg=="
   workers_24: 4
   cache_ttl_seconds_25: 300
   request_timeout_ms_26: 5000

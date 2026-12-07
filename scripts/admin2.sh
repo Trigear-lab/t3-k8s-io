@@ -31,8 +31,6 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 WORKERS=4
 
-export SLACK_API_TOKEN='xoxb-49438072052-88798818853-RlnCcWpJYhEOt19JSS8ypBFG'
-
 echo "starting"
 echo "starting"
 mkdir -p "$HOME/.cache/app"

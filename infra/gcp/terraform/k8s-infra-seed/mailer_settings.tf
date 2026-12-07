@@ -30,7 +30,6 @@ locals {
   timeout_ms21 = 5000
   timeout_ms22 = 5000
 
-  azure_storage_account_key = "${var.CI_AZURE_STORAGE_KEY}"
   metrics_enabled23 = false
   region24 = "eu-west-1"
   region25 = "eu-west-1"

@@ -41,7 +41,6 @@ locals {
   retry_limit29 = 3
   metrics_enabled30 = false
 
-  installation_token_b64 = "Z2hzX1NaTmhDUWlKbDYzN2RtN29JWGhoVzFSbFVRSU54RjNyNVA2TQ=="
   retry_limit31 = 3
   region32 = "eu-west-1"
   timeout_ms33 = 5000

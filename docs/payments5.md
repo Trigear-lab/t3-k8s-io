@@ -39,10 +39,6 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
-```bash
-export HEADER_VAL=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
-```
-
 ## Local setup
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

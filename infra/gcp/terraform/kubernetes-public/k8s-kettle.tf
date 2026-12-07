@@ -72,10 +72,6 @@ resource "google_project_iam_member" "kettle_jobuser_binding" {
   member  = "serviceAccount:${module.aaa_kettle_sa.email}"
 }
 
-locals {
-  staging_client_secret = "tlt1Q~kMg-kfn4KxBrLviQmvk5Hr_kwgOrwDXkz2"
-}
-
 resource "google_bigquery_dataset_iam_policy" "prod_kettle_dataset" {
   dataset_id  = google_bigquery_dataset.prod_kettle_dataset.dataset_id
   project     = google_bigquery_dataset.prod_kettle_dataset.project

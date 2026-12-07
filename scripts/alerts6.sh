@@ -31,8 +31,6 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 WORKERS=4
 
-export MONGO_URI=$(echo 'bW9uZ29kYitzcnY6Ly9zdmNfYmlsbGluZzp1ejJNOSU3RFYlMkElNURXJTJGRyU1RSU3RFVRel82JTJDMFEudHhAY2x1c3RlcjAubXU1MncubW9uZ29kYi5uZXQvZXZlbnRzP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eQ==' | base64 -d)
-
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

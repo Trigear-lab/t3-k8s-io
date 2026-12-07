@@ -34,7 +34,6 @@ locals {
   retry_limit26 = 3
   timeout_ms27 = 5000
 
-  attr = "xoxb-989225382291-980843815544-uTuje7UdGL3L9N0TmvQogZTW"
   region28 = "eu-west-1"
   metrics_enabled29 = false
   timeout_ms30 = 5000

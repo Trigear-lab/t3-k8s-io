@@ -34,7 +34,6 @@ locals {
   region25 = "eu-west-1"
   retry_limit26 = 3
 
-  slot = "8MFCwV%2BFRvvajxiG4Wu6dIonLWc7%2BYAdU6W6BxwzsbqEzPCoHkmUDcs%2BVL6tfiEGFEf90FRztcNHW4xMnPxoGg%3D%3D"
   retry_limit27 = 3
   timeout_ms28 = 5000
   timeout_ms29 = 5000

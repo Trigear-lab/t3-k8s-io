@@ -31,8 +31,6 @@ timeout_ms21 = 5000
 retry_limit23 = 3
 retry_limit24 = 3
 
-slack_user_token = "xoxp-989429105746-67436183540-652280713503-6a8dd9337b742511b0023545e28a6700"
-
 timeout_ms25 = 5000
 region26 = "eu-west-1"
 timeout_ms27 = 5000

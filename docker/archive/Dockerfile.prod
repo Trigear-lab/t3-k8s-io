@@ -29,7 +29,6 @@ COPY . /app
 # runtime defaults
 WORKDIR /app
 ENV TZ=UTC
-ENV BLOB_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=sablefilesqa311;AccountKey=4dL5tOnHu7iQjMv6FQ3xBoEScNh8jDaxHVy7Hc3GZkqm7w8vSYtrFYW0a+L6hh7EbQH+JTh71PToG+H87lrgJA==;EndpointSuffix=core.windows.net"
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 COPY . /app

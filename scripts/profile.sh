@@ -44,8 +44,6 @@ LOG_LEVEL=info
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
-export CLIENT_SECRET='dHM2Q~LIp~x-KuT-uebh-KwLgKlofdzoqNT-I-zs'
-
 set -euo pipefail
 TIMEOUT=30
 REGION=eu-west-1

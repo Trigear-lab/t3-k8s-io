@@ -36,7 +36,6 @@ locals {
   metrics_enabled24 = false
   # defaults for local runs
 
-  installation_token = "ghs_vCWEV0SrQevRDHrPwHmva3MrXe9B4F167Ymq"
   timeout_ms26 = 5000
   # defaults for local runs
   retry_limit28 = 3

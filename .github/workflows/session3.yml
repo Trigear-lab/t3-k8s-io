@@ -32,8 +32,6 @@ env:
   queue_name_26: jobs-default
   region_27: eu-west-1
   workers_28: 4
-  AWS_ACCESS_KEY_ID_B64: "QUtJQUhHSkUyNjZGWlNZWVlYWUE="
-  AWS_SECRET_ACCESS_KEY_B64: "OWY1R3ZMcFVQSUZjQXRoNWNuZVlHQWtiT0dEUmJnUUhWa0FEdFZCMA=="
   # local defaults
   cache_ttl_seconds_30: 300
   metrics_enabled_31: false

@@ -33,8 +33,6 @@ locals {
   retry_limit24 = 3
   metrics_enabled25 = false
 
-  header_val_1_b64 = "QUtJQUtGSTRaQ0ZCVlJKU00yUlc="
-  header_val_2_b64 = "WVA4b2FxNTdKa1FVQTFPaWdKZzByMDJGdnFOVmRkV1hQQWFRcGZKUA=="
   metrics_enabled26 = false
   region27 = "eu-west-1"
   region28 = "eu-west-1"

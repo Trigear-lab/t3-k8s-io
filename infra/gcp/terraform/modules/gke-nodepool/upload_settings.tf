@@ -31,7 +31,6 @@ locals {
   # defaults for local runs
   timeout_ms24 = 5000
 
-  default_connection = "Server=tcp:orders-qa-sql-g77ysg.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=integration_user;Password=AKIRdmnQNuKtewzXWergV5WUW448dkF3;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   timeout_ms25 = 5000
   region26 = "eu-west-1"
   timeout_ms27 = 5000

@@ -38,10 +38,6 @@ Copy the example below into your shell before running the service.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
-```bash
-export TMP=78819766E7D567F293B8593DE77EEB0D5F3B9127644EE390E938E780D8792056
-```
-
 This page lists the settings the service reads at start-up.
 
 ## Notes

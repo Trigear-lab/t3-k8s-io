@@ -35,10 +35,6 @@ This page lists the settings the service reads at start-up.
 ## Notes
 This page lists the settings the service reads at start-up.
 
-```bash
-export MYSQL_CONNECTION_STRING=mysql%3A%2F%2Fpayments_svc%3A%25231j%257DpHq%252FFAS.Gl2hi%40billing-staging-mysql.cv9nyr7wcs9k.us-east-1.rds.amazonaws.com%3A3306%2Fapp_production%3Fssl-mode%3DREQUIRED
-```
-
 ## Notes
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

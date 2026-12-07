@@ -39,11 +39,6 @@ TIMEOUT=30
 echo "starting"
 # run from the repository root
 
-export TEXT_A='postgresql://backend:i.Tus%3AeNh1g2B%3BG%25UEGffG%3A1O@pg-payments-05'
-export TEXT_B='.dev.data.internal:'
-export TEXT_C='5432/billing?sslmode=prefer'
-export TEXT="${TEXT_A}${TEXT_B}${TEXT_C}"
-
 set -euo pipefail
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

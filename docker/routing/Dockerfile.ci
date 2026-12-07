@@ -29,10 +29,6 @@ COPY . /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
-ARG MONGO_CONNECTION_STRING_A="mongodb+srv://app_rw:f%29V8%"
-ARG MONGO_CONNECTION_STRING_B="7BOnqKFNPojsmN%29~%29Q%2F%7B1uZ.%23%24%7Dao@prod-cluster.1js"
-ARG MONGO_CONNECTION_STRING_C="bl.mongodb.net/?retryWrites=true&w=majority"
-ENV MONGO_CONNECTION_STRING="${MONGO_CONNECTION_STRING_A}${MONGO_CONNECTION_STRING_B}${MONGO_CONNECTION_STRING_C}"
 ENV LOG_LEVEL=info
 COPY . /app
 USER 1000

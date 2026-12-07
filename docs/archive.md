@@ -36,11 +36,6 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
-```bash
-export AWS_ACCESS_KEY_ID=AKIATCEJBNMYUBBVG5BL
-export AWS_SECRET_ACCESS_KEY=zSbRPYou5sqfixvuvQnNYpN4dwOaPk1ecGmC7NNZ
-```
-
 Copy the example below into your shell before running the service.
 
 ## Notes

@@ -36,10 +36,6 @@ variable "cloud_provider_user_identity_id" {
   type    = string
 }
 
-locals {
-  azure_storage_sas_token = "sv=2024-05-04&ss=f&srt=co&sp=rwl&se=2025-10-01T15:26:21Z&st=2025-09-01T15:25:44Z&spr=https,http&sig=qqx4eiU6CrK%2FZ7VXAE6eAHmnh9P2YIM49hs%2FVbvWNs4%3D"
-}
-
 variable "key_vault_id" {
   type = string
 } 

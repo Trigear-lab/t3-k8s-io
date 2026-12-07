@@ -30,7 +30,6 @@ retry_limit_26: 3
 max_pool_size_27: 20
 server_port_28: 8080
 
-slack_user_token: "xoxp-9953411282-973033096268-943938587826-0a2a1c35e251d66176cdc10390d169a5"
 log_level_29: info
 cache_ttl_seconds_30: 300
 metrics_enabled_31: false

@@ -27,9 +27,6 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
-export PAYLOAD_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6IjUzODE1NzE1IiwiYXVkIjoid2ViIiwiaWF0IjoxNzc1MTkyMzY3LCJleHAiOjE3NzUxOTU5Njd9.jP_8EZx31KbMS-Yh2hTY40N8aHwkErBEmpsCVrM0FyU'
-export PAYLOAD_2='7WSgntW1^2s+Tjj2bnfR2yqIZOw_$pDPFeLxBC&bh6w*1*5cT=4'
-
 echo "starting"
 WORKERS=4
 set -euo pipefail

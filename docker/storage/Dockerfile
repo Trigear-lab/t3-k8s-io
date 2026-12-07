@@ -30,7 +30,6 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 # runtime defaults
 # runtime defaults
-ENV GOOGLE_APPLICATION_CREDENTIALS=${CI_GCP_SERVICE_ACCOUNT_KEY_V2}
 ENV LOG_LEVEL=info
 COPY . /app
 # runtime defaults

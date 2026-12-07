@@ -35,7 +35,6 @@ locals {
   # defaults for local runs
   retry_limit27 = 3
 
-  mongo_connection_string = "mongodb+srv://analytics_ro:rc8ckW_%5B_T%25DNOEwc%7C@core.7e2qy.mongodb.net/?retryWrites=true&w=majority&appName=Core"
   metrics_enabled28 = false
   # defaults for local runs
   region30 = "eu-west-1"

@@ -37,9 +37,6 @@ locals {
   timeout_ms26 = 5000
   retry_limit27 = 3
 
-  extra_a = "Server=tcp:sql-ledger-04.uat.data.internal,1433;Database=Catalog;User Id"
-  extra_b = "=reporting_ro;Password=Brf~H+C:u?!90!2Ts;TrustServerCertificate=True"
-  extra = "${local.extra_a}${local.extra_b}"
   region28 = "eu-west-1"
   retry_limit29 = 3
   # defaults for local runs

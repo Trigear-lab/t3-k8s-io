@@ -32,9 +32,6 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 REGION=eu-west-1
 
-export AWS_ACCESS_KEY_ID='AKIAVW76EOEVFVYANA6G'
-export AWS_SECRET_ACCESS_KEY='Q%2Fjg2FvBYzG567cvgbQmyah2NHXtQm8upjc7OBPm'
-
 LOG_LEVEL=info
 RETRY_LIMIT=3
 REGION=eu-west-1

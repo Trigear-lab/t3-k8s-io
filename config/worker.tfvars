@@ -33,8 +33,6 @@ region26 = "eu-west-1"
 # defaults for local runs
 retry_limit28 = 3
 
-extra = "EOM1Q~_KV6mKWdBG8SCuXn~54iAjnQZm-ZbLa7m7"
-
 region29 = "eu-west-1"
 region30 = "eu-west-1"
 retry_limit31 = 3
