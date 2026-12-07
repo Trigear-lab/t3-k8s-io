@@ -424,8 +424,6 @@ store_gateway:
       memory: 2.5Gi
   topologySpreadConstraints: {}
 
-# chunk_B64=YW5jaG9yLm9hay5jaW5kZXIuNTU4
-
 runtimeConfig:
   overrides:
     prow:
