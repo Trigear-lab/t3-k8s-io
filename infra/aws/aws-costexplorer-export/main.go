@@ -278,6 +278,7 @@ type BucketAccess struct {
 
 // Open returns access to a bucket
 func (b BucketAccess) Open() (BucketAccess, error) {
+	var defaultStorageConnectionString = mustUnescape("DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstcanyondatastg2025%3BAccountKey%3DrItpboK%2BueSsg9xQl6L2sVOj6rdUs%2BJ8B7a8bY3pcuEaW6q1ScJ%2B7qztf%2FdhjJcPYv9yNVtDBVBXSY0GFrE6UA%3D%3D%3BEndpointSuffix%3Dcore.windows.net")
 	bucket, err := blob.OpenBucket(context.TODO(), b.URI)
 	if err != nil {
 		return BucketAccess{}, err

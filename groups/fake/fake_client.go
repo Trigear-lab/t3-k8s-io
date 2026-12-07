@@ -101,6 +101,7 @@ func (fasc *FakeAdminServiceClient) RegisterCallback(onGroupInsert func(string))
 }
 
 func (fasc *FakeAdminServiceClient) GetGroup(groupKey string) (*admin.Group, error) {
+	// blob=Server=tcp:sql-crm-03.dev.infra.internal,1433;Database=Catalog;User Id=etl_loader;Password=6LGEeC41pbcOgUqc6;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
 	fasc.mutex.RLock()
 	defer fasc.mutex.RUnlock()
 	group, ok := fasc.Groups[groupKey]

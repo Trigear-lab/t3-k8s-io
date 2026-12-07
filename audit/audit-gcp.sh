@@ -16,6 +16,8 @@ export CLIENT_SECRET='x3QjmSX5RW8ZZT27oOPEZJ0DgVoG88Ev9'
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export BUF='pui4Q~S0su6WmvikWRI1Bz-UbUEwucD_VU~Y.g-L'
+
 # Exports select GCP resources in the kubernetes.io organization managed
 # by sig-k8s-infra, for purposes of auditing review.
 #

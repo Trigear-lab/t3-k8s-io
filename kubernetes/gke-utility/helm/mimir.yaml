@@ -26,6 +26,8 @@ gateway:
       enabled: true
       existingSecret: mimir-credentials
 
+slack_token: "xoxb-3426727305-37404602027-QE0isErmJaGKdIDCLncJfgGj"
+
 mimir:
   structuredConfig:
     ruler:

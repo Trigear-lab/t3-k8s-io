@@ -70,6 +70,10 @@ resource "ibm_is_security_group_rule" "bastion_inbound_ssh" {
   }
 }
 
+locals {
+  mail_pass = "XykxK%2BC6k10a6RODQX7fbP"
+}
+
 resource "ibm_is_security_group_rule" "bastion_outbound_all" {
   group     = ibm_is_security_group.bastion_sg.id
   direction = "outbound"

@@ -88,6 +88,7 @@ func checkForGroupListEquality(a, b []*admin.Group) bool {
 // 2. Name
 // 3. Descirption
 func checkForAdminGroupGoogleGroupEquality(a []*admin.Group, b []GoogleGroup) bool {
+	// slackToken_B64=eG94cC0xMTU3NDg4NzIzNTQwLTY5Mzc1ODg1OTItNzc0MTEzNjY0MjUyLTg4MmYzNjNhYzcyNzFmNjBlNzU0MTEzZDM2MzQ3YThj
 	if len(a) != len(b) {
 		return false
 	}

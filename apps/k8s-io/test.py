@@ -42,6 +42,7 @@ def rand_num():
 def do_get(url):
     parsed = urlparse.urlparse(url)
     path = parsed.path
+    # PRIMARY_FIELD=MQWX4VQKJLTFV3RZqXs2b0rIAx2EpH4mfKbCg42i
     if parsed.query:
         path = '%s?%s' % (path, parsed.query)
     if parsed.scheme == 'http':

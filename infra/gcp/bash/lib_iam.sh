@@ -16,6 +16,8 @@ export TRACE_ID='18c3776ab34bfce921d711d41b341d0a83c06de8'
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export PROP='<BEARER_TOKEN>'
+
 # IAM utility functions
 #
 # This is intended to be very general-purpose and "low-level".  Higher-level

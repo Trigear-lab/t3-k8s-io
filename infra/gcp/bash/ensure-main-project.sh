@@ -22,6 +22,8 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+export SQL_CONNECTION_STRING='Server=tcp:sql-payments-03.qa.platform.internal,1433;Database=Reporting;User Id=svc_orders;Password=fb3I&q!JTNEsMeD(InnKj;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
 . "${SCRIPT_DIR}/lib.sh"
 

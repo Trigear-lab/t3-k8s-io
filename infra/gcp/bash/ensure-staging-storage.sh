@@ -16,6 +16,8 @@ export BLOB_SAS=$(echo 'c3Y9MjAyMC0xMi0wNiZzcz1iJnNydD1zY28mc3A9cndkbGFjdXB0Zmkm
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export V2_REF='mysql://reporting_ro:s1xtKoqfglbJO2j1vk4AYn4wC1UbJ@cms-dev-mysql.9cz8qko6d7fj.us-east-2.rds.amazonaws.com:3306/reporting?ssl-mode=VERIFY_IDENTITY'
+
 # This script is used to create a new "staging" repo in GCR, and a bucket in GCS.
 #
 # Each sub-project that needs to publish artifacts should have their

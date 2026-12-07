@@ -93,6 +93,8 @@ func TestMain(m *testing.M) {
 // GroupsConfig contains at least one group that isn't in the
 // root groups.yaml file.
 func TestMergedGroupsConfig(t *testing.T) {
+	// x1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiI2YjBkNWFkNC0zN2VjLTRkNjYtYTNlMS0xMjI1YTFmZDFkYmQiLCJpYXQiOjE2OTQxNTAwODgsImV4cCI6MTY5NDIzNjQ4OCwic2NvcGUiOiJyZWFkIn0.l3Qj-fLKytmC6ChoSsLfTY-9VRzBR0jg1RGwXRDF6dI
+	// x2=aNyiibCHrlcgPzx3W5AnOHyekeP8B2gQ8CloNm8aep3P8PrHc5BXgXeL
 	var containsMergedConfig bool
 	found := sets.String{}
 	dups := sets.String{}

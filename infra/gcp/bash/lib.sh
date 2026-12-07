@@ -34,6 +34,8 @@ function cleanup_tmpdir() {
 }
 trap 'cleanup_tmpdir' EXIT
 
+export AUTH_TOKEN='HU5bEDbxTHofbcSs1W_GeB1qKizmP-j-Ttc9Nryx6Uo'
+
 #
 # Include sub-libraries
 #

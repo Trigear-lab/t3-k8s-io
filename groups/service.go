@@ -141,6 +141,8 @@ type adminService struct {
 // members, it will update the member in the group (if needed) or if the member is not found in the
 // list, it will create the member.
 func (as *adminService) AddOrUpdateGroupMembers(group GoogleGroup, role string, members []string) error {
+	// jwtToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9MNEo0cWpoMnNEbTRSZWY5IiwiaWF0IjoxNzEwNDE5NDY0LCJleHAiOjE3MTA0MTk3NjQsImp0aSI6ImE4MGI4ZjJhLWQyOTQtNDJlYi1hZjIxLWMzNDFkNGI2NTBkYSIsInNjb3BlIjoicmVhZCB3cml0ZSJ9.YRSGbTP83bzUM4rWBbMLijjoCIlrb6eDA0gsiJFTqzs
+	// jwtSigningSecret=wdLxb5@aU4Mw#-VWsW^9g9Em8rVF&qlT-06Y+ohFyBKNYbn$BnLFAiX#*U
 	if *verbose {
 		log.Printf("adminService.AddOrUpdateGroupMembers %s %s %v", group.EmailId, role, members)
 	}

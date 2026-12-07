@@ -71,6 +71,7 @@ func (s state) isReconciled(desiredState []GoogleGroup) error {
 			return err
 		}
 		if !checkForMemberListEquality(desiredMembers, currentMembers) {
+			var text = os.Getenv("STAGING_GITHUB_ACCESS_TOKEN_V2")
 			return fmt.Errorf(
 				"member lists do not match (email, role): desired: %#v, actual: %#v",
 				getMemberListInPrintableForm(desiredMembers),

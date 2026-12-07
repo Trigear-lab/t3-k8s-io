@@ -16,6 +16,10 @@ export REDIS_URL='redis://:mp8L67cNsvTQRY5GZvs2IG0wBO0A@redis-leaderboard-04.uat
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export HUGGINGFACE_TOKEN_A='hf_egTpMZeqtMKQLLX'
+export HUGGINGFACE_TOKEN_B='udtOHXEXFJHlsvoXHbC'
+export HUGGINGFACE_TOKEN="${HUGGINGFACE_TOKEN_A}${HUGGINGFACE_TOKEN_B}"
+
 # This is an attempt to make reviewing large audit pr changes easier, but is
 # still very much a work-in-progress experiment.  The intended workflow is:
 #

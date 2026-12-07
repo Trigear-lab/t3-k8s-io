@@ -37,6 +37,20 @@ from octodns.manager import Manager
 from octodns.zone import Zone
 
 try:
+    # SERVICE_ACCOUNT_JSON:
+    #   {
+    #     "type": "service_account",
+    #     "project_id": "harbor-sandbox-109957",
+    #     "private_key_id": "53acd343c9caf1cdd5eeab61d5e7661b7b0ad10f",
+    #     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEwAIBADANBgkqhkiG9w0BAQEFAASCBKowggSmAgEAAoIBAQCxUyXWBh1f3hE4\nT18XKatb1PnhrYtnNunPQk/caCJaNgF7mjk11e+MyB6HmwJ7ijA9EdVbif2KyCuE\nhSHId1bDtcyKVnjivB+dT1eOG5tlI+hFlmAhIbrIHffd8xHSuPAHzqrUEzLD/vN9\ncGVK9ldfkUoWrGhmQHsfWEn04AQ41GaHwZeHUVDCoY3ku4XyfHkJkOi1z+S1fq4M\nf5eXDi/sIax4XH36VlwpLMvjGn7QMHNuDfXAlgHCH6h+sZe3LuXsrUn7EEAwW/7z\na6YAI2vctqN3cx0tkKr8i+HddtMUZVf/niihIQ6ulp9YnMaV7hKBSSZTm9rUGRBn\nnZYvMJMLAgMBAAECggEBAI0UNx0RXluAhTjExUXbbC8yweAQP8HNibXQ71LPMs2M\n/B8Hs46md+EM8mU3KYF6jyh3QMWEgsjguubDOP6SG+C3ilVhuOnDfG+eyW0Rf8+3\nArwiiLazbDR8y1C1a6+4XZgIkBcMcy5GcBiTzLMYTKmHIWfqoWEA2jQ0/RorBJDk\n8OsP9bzl3xQ3Jg5urcExYJ///KbLd8p8D9DVA2V9KeJLNjVwLx+TY0kL2R3Imypi\nTjKsiNRDXwfgqvpiHB9AiSo4hy1rbHg8ReY0xnzSNhAAPAyCykB4yxo/XFCGf4M3\nmKM5eZpBiIpHdx9Kj9HgpHNYW/4bma0K0Ap4a1wby4kCgYEA1UvYpeVO0jrGMbTw\n47SFvwaaT85H/pbQzEFwlftwVbO2OSiBoeqCqXdqrklRIU4emnjVad4FDcD/1BPY\nhLI14IHJyq/p18ybIEcfD6tVI/mbBWII2taMIJ3T3/gX30R2O3ltDO5vaqV5iEO1\nSmZKKSYATN8n7/2SfPwiANmibMcCgYEA1NOkUjLjk9z58RKKW+9SzODBAkij9xQR\n6Dr8wq6Phh5piH1NfDCmr50i+EEDtpD7t2FPhsysL6gkKS8nlDVQ4l4wSLO/5bkO\nkPB2iGi+7bVd98MBZwjBgTLHbl4yOqqcBjIJtUvgvHjwOkkuF4TgXSYE/ColQRCl\nI4PfSCZuO50CgYEAljc7VeJ/t2kzKdCfkg4R3228AZZqd68pT6CKtOYGwCS3oduY\nKDsrWEREuofh/k2xGeMdkdiNwJj60xZC93k2nm1peziWvKdZXMsZ4gQtCxAAEDNx\nvwU4XMQqcmKcFV520f37Qg8uInJ1e/ULWWFeu0oLDhhfXRI9N46uN+EOFgMCgYEA\nrbYhhUYsIuBW0cIEVI2+06MPZsHLszwacabT8ENyulHQaat8t0UuiGCFzoOieD1W\nd5NhyfD9Cdj/yu3GLF5oKpweZPjyRJsLnJno5eY5EOTcUgJE/shSyRWdWiRgcyoW\nN6hX7DaGtM8xpSFeEaxPRThnETuFNNpVL+vPL6DOkLECgYEAoQoOpIbyQHi8DGR8\n223bPpstyrYvPk2z0F5ZiEXxC+ZZIL2ApkmsNuGr3N8WrnMv4ikZ05P3stCxKmE5\n/7B1Bqt4VpZH+xA/ipsu57qL++OMpXmTkBkHfP4TokiE+mgN7WXpcC2X2Pzw3aXd\nUT6lXIRH2FG/UKtMXqeh1qLS/40=\n-----END PRIVATE KEY-----\n",
+    #     "client_email": "monitoring-13gr@harbor-sandbox-109957.iam.gserviceaccount.com",
+    #     "client_id": "114543488193012792379",
+    #     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    #     "token_uri": "https://oauth2.googleapis.com/token",
+    #     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    #     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/monitoring-13gr%40harbor-sandbox-109957.iam.gserviceaccount.com",
+    #     "universe_domain": "googleapis.com"
+    #   }
     unicode
 except NameError:
     unicode = str

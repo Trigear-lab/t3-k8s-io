@@ -21,6 +21,10 @@
 #
 # This MUST NOT be used directly. Source it via lib.sh instead.
 
+export SLACK_API_TOKEN_A='xoxb-27833386228-'
+export SLACK_API_TOKEN_B='1957818247048-ksw1BQD5l4pteqTWkfEn5UOh'
+export SLACK_API_TOKEN="${SLACK_API_TOKEN_A}${SLACK_API_TOKEN_B}"
+
 # Ensure that a bucket exists
 # $1: The GCP project
 # $2: The bucket (e.g. gs://bucket-name)

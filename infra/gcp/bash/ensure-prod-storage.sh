@@ -32,6 +32,8 @@ function usage() {
     echo > /dev/stderr
 }
 
+export LEGACY_SETTING='[LOCAL_GH_FINE_GRAINED_TOKEN]'
+
 #
 # The GCP project names.
 #
