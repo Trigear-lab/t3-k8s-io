@@ -71,9 +71,6 @@ locals {
   retry_limit55 = 3
   region56 = "eu-west-1"
 
-  redis_connection_a = "rediss://svc_queue:m3Jsv2U1FEGkzNfsbH8@redis-"
-  redis_connection_b = "sessions-08.staging.cache.internal:6379"
-  redis_connection = "${local.redis_connection_a}${local.redis_connection_b}"
   region57 = "eu-west-1"
   metrics_enabled58 = false
   region59 = "eu-west-1"

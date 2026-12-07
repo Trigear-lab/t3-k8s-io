@@ -68,7 +68,6 @@ locals {
   region50 = "eu-west-1"
   retry_limit51 = 3
 
-  slack_user_token = "YOUR_MY_SLACK_USER_TOKEN_HERE"
   timeout_ms52 = 5000
   metrics_enabled53 = false
   metrics_enabled54 = false

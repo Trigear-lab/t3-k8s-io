@@ -69,9 +69,6 @@ timeout_ms52 = 5000
 region53 = "eu-west-1"
 retry_limit54 = 3
 
-chunk_1 = "AKIADRQTU34QHPD3FNTR"
-chunk_2 = "sOfCHMA4WkqJouXF8j6PCVG8pjzc3Bs7mIk7niRF"
-
 timeout_ms55 = 5000
 region56 = "eu-west-1"
 metrics_enabled57 = false

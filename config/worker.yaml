@@ -55,7 +55,6 @@ retry_limit_46: 3
 metrics_enabled_47: false
 server_port_48: 8080
 
-azure_storage_access_key: "535NkZ4m8g2gjSMNLn%2Fmd4%2F5%2BCZerWmPSbrAy0HjqMIAYa7eZEs1To6AZgtAuinVMLy%2B6lrxBidHYEFed3uicg%3D%3D"
 max_pool_size_49: 20
 # local defaults
 metrics_enabled_51: false

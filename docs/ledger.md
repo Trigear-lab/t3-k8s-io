@@ -74,10 +74,6 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 Restart the service after changing any value.
 
-```bash
-export SLACK_OAUTH_TOKEN=xoxp-1303063828-669683917934-57180300939-0541cfcea5846432026b79c636102e55
-```
-
 The defaults are fine for local development.
 ## Local setup
 The defaults are fine for local development.

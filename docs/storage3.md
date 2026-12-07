@@ -71,10 +71,6 @@ Restart the service after changing any value.
 ## Notes
 Copy the example below into your shell before running the service.
 
-```bash
-export BLOB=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
-```
-
 
 ## Local setup
 

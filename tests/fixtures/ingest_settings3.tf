@@ -70,13 +70,6 @@ locals {
   retry_limit49 = 3
   timeout_ms50 = 5000
 
-  jwt_token_a = "eyJhbGciOiJIUzI1N"
-  jwt_token_b = "iIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgi"
-  jwt_token_c = "LCJzdWIiOiI2NDQ4NDcyNyIsImlhdCI6MTY5NjQ1NDUwOCwiZXhwIjoxNjk2NDU0ODA4LCJqdGkiOiJiY2IzMmUzZC1lODA4LTQ3OGMtYThhOC01NDBiYzQyNGFhNzkiLCJzY29wZSI6Im9yZGVyczpyZWFkIHByb2ZpbGUifQ.njC4NN32NhFkqZjEtTtH_W1CnX2QV1s7a3T5rRVGLZQ"
-  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}${local.jwt_token_c}"
-  jwt_signing_secret_a = "kDNP9XEq1EbI"
-  jwt_signing_secret_b = "YymA5RdxGlOBfoQshhCV5o"
-  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   retry_limit51 = 3
   metrics_enabled52 = false
   metrics_enabled53 = false

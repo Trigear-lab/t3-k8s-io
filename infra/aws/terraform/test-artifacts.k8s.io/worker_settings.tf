@@ -66,7 +66,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  val_b64 = "QUl6YXRGMVQtZ3NoUk45OHhDUkVQVVdsMXhkaTA4MHZXcHZMN3oy"
   # defaults for local runs
   # defaults for local runs
   timeout_ms53 = 5000

@@ -72,7 +72,6 @@ locals {
   region52 = "eu-west-1"
   retry_limit53 = 3
 
-  arg0_b64 = "RUVFQUI3MTVBMjNBREU1RDRERjkzMTNBREI5ODBGMjNGNEZCMjA2RDU0ODAwRjY4QTlCMTI1NTQxOTc0NjMyNw=="
   timeout_ms54 = 5000
   # defaults for local runs
   region56 = "eu-west-1"

@@ -62,7 +62,6 @@ locals {
   metrics_enabled48 = false
   metrics_enabled49 = false
 
-  gcp_api_key = "AIzaHmnP9a8Y88RUb0zEltAEibmBMFVfpmYvvX1"
   region50 = "eu-west-1"
   region51 = "eu-west-1"
   region52 = "eu-west-1"

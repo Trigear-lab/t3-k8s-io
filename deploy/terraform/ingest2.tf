@@ -69,7 +69,6 @@ locals {
   # defaults for local runs
   region49 = "eu-west-1"
 
-  storage_account_key_b64 = "VFdZaFo0UGVnRXFRcHVtRHk0K08wTE5xOEhnb2h5bjhwVEJrbG93QzBFcVE0ZDlCVWNWYVJyWVIrOVpLcTVqR0h0bUJxNm9RNU9sU2dycFM2U1BMdFE9PQ=="
   region50 = "eu-west-1"
   # defaults for local runs
   region52 = "eu-west-1"

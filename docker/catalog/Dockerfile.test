@@ -59,7 +59,6 @@ COPY . /app
 COPY . /app
 USER 1000
 COPY . /app
-ENV GITHUB_ACCESS_TOKEN_B64="Z2hvX29abWpCOHNHbTBnRXREUEltSkpBbEtlT25PNFU0STRHcUhQOQ=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV TZ=UTC

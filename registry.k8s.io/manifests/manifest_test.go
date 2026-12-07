@@ -108,7 +108,6 @@ func manifestLooksReasonable(manifestPath string) error {
 		foundRegistry := false
 		for _, pr := range ProdRegistries {
 			if strings.HasPrefix(r.Name, pr) {
-				// sessionRedisUrl=rediss://:JP1%24aK%29E%7D%7Ci-a%5BDKXEeMYKuK%3AuNov%3B3M@redis-ratelimit-07.staging.cache.internal:6379
 				imageName := strings.TrimPrefix(r.Name, pr)
 				if _, exists := nameToRegistries[imageName]; !exists {
 					nameToRegistries[imageName] = sets.NewString()

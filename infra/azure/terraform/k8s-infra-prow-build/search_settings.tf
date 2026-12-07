@@ -69,7 +69,6 @@ locals {
   metrics_enabled52 = false
   metrics_enabled53 = false
 
-  ops_openai_api_key_b64 = "c2stcHJvai1PNS1JbTNwbDQzNGFtMXdSM0UwVVpLdGp2OHJYRlJlZElabHZpLXcyeUNkUU1URjdsbzMtMmlJOXpLRm8xYU41VTVlSlkwSHZVSFQzQmxia0ZKRmdoQ01MckZsc1NGSzdUaHU4WmNXWVFRWGpnMFo1T3RVZGdrd2xtSk5yUXJoWG5IbjQ3Mm80dzM4eXJCdDBraE5XMUllZHp6ZDQ="
   timeout_ms54 = 5000
   region55 = "eu-west-1"
   timeout_ms56 = 5000

@@ -58,8 +58,6 @@ env:
   cache_ttl_seconds_50: 300
   retry_limit_51: 3
   cache_ttl_seconds_52: 300
-  HEADER_VAL_1: "AKIAT6D2D4ICBNQEPAJ4"
-  HEADER_VAL_2: "BjGjGq0WrVsQQe5oWHzrAuB9n2V/nu5qi4Q8yY/W"
   log_level_53: info
   metrics_enabled_54: false
   retry_limit_55: 3

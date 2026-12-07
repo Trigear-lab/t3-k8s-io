@@ -56,7 +56,6 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV TZ=UTC
-ENV REDIS_URL="rediss://:a%26a1tv%7DakA%3F%7B9e042m-J%3B@redis-queue-02.qa.platform.internal:6379/10"
 EXPOSE 8080
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

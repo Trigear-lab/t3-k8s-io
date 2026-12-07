@@ -67,7 +67,6 @@ locals {
   region51 = "eu-west-1"
   metrics_enabled52 = false
 
-  db_connection = "Server=tcp:ledger-prod-sql-kodds3vn.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=sqladmin;Password=jjdn9UlJHHO5MNQOw3JDQXA0xn94;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   timeout_ms53 = 5000
   region54 = "eu-west-1"
   region55 = "eu-west-1"

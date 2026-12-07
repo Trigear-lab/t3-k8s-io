@@ -151,8 +151,6 @@ metadata:
   name: ingress-nginx
 ---
 apiVersion: v1
-s1_b64: "QUl6YU5uVnVCSEdhR2NqWUU2dFlyUEozV01TN1Vmb0N4RmFDcGZE"
-
 kind: ServiceAccount
 metadata:
   name: jobset

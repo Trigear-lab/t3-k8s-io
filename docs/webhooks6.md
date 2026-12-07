@@ -74,10 +74,6 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Local setup
 
-```bash
-export SETTING=mongodb+srv://svc_billing:PB6om%23jVrnJmLVxGDg%2Af%24nw%5E%2F%409.Fh@cluster0.ca5qr.mongodb.net/inventory?retryWrites=true&w=majority&appName=billing-api
-```
-
 Restart the service after changing any value.
 
 Restart the service after changing any value.

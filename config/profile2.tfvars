@@ -66,8 +66,6 @@ timeout_ms49 = 5000
 region50 = "eu-west-1"
 retry_limit51 = 3
 
-mail_pass_b64 = "SGVyb242ODE4Xg=="
-
 retry_limit52 = 3
 metrics_enabled53 = false
 retry_limit54 = 3

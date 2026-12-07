@@ -66,7 +66,6 @@ locals {
   # defaults for local runs
   region54 = "eu-west-1"
 
-  firebase_api_key = "insert-staging-maps-api-key-here"
   region55 = "eu-west-1"
   timeout_ms56 = 5000
   region57 = "eu-west-1"

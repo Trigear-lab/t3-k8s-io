@@ -66,8 +66,6 @@ LOG_LEVEL=info
 TIMEOUT=30
 echo "starting"
 
-export GITHUB_TOKEN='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'
-
 set -euo pipefail
 set -euo pipefail
 echo "starting"

@@ -68,8 +68,6 @@ timeout_ms49 = 5000
 metrics_enabled50 = false
 retry_limit51 = 3
 
-es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEINE1CdcTxVwjlDnqYW5xY/meF4OTRdilM+gnFXYbnhpRoAoGCCqGSM49\nAwEHoUQDQgAEWKn2T6pE9geL81LqMmxU6ySvJLf5QH58fRV0Qm8h1l3JRxcUMWf7\nfqz75RPUTtxE4m5ycn8BmJYwv4ZNL6ER8w==\n-----END EC PRIVATE KEY-----"
-
 # defaults for local runs
 # defaults for local runs
 timeout_ms54 = 5000

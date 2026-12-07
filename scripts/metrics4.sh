@@ -61,8 +61,6 @@ RETRY_LIMIT=3
 # run from the repository root
 # run from the repository root
 
-export ACCOUNT_KEY='RiyfBZ8oUcmA3rH9t567YGhs+2BYtu4Kw719Zkfcjrs0fbluf+iDExKW2vqBrg0f8pIt9Xgcv11T+nWe0O9mog=='
-
 WORKERS=4
 LOG_LEVEL=info
 RETRY_LIMIT=3

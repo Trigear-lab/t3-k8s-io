@@ -57,7 +57,6 @@ feature_search_enabled_46: true
 request_timeout_ms_47: 5000
 max_pool_size_48: 20
 
-rq_redis_url_b64: "cmVkaXNzOi8vOlBJMnFLdC5hSyUyOEt1WCUyQW1yVyU3QyUyMyUzQTlAcmVkaXMtY2VsZXJ5LTAxLnVhdC5pbmZyYS5pbnRlcm5hbDo2Mzc5LzQ="
 queue_name_49: jobs-default
 cache_ttl_seconds_50: 300
 metrics_enabled_51: false

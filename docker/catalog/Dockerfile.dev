@@ -60,10 +60,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV WORKERS=4
 COPY . /app
-ARG GOOGLE_API_KEY_A="AIzakJpOu9-e4El_KhF5"
-ARG GOOGLE_API_KEY_B="VaMmaQIaE3k"
-ARG GOOGLE_API_KEY_C="6uyjeOif"
-ENV GOOGLE_API_KEY="${GOOGLE_API_KEY_A}${GOOGLE_API_KEY_B}${GOOGLE_API_KEY_C}"
 USER 1000
 COPY . /app
 ENV LOG_LEVEL=info

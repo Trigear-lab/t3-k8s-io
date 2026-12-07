@@ -65,10 +65,6 @@ locals {
   metrics_enabled50 = false
   retry_limit51 = 3
 
-  webhook_secret_a = "94a54cdceef040064"
-  webhook_secret_b = "d380a04"
-  webhook_secret_c = "99ef5ef4"
-  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}${local.webhook_secret_c}"
   region52 = "eu-west-1"
   region53 = "eu-west-1"
   metrics_enabled54 = false

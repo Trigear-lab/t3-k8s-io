@@ -70,9 +70,6 @@ locals {
   metrics_enabled47 = false
   # defaults for local runs
 
-  service_token_a = "ro3OsHPknlQ9VQzrcDdg67WnXMwHix69d4xOv2B"
-  service_token_b = "qO07b5UV"
-  service_token = "${local.service_token_a}${local.service_token_b}"
   metrics_enabled49 = false
   retry_limit50 = 3
   timeout_ms51 = 5000

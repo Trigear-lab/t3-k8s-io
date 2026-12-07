@@ -60,7 +60,6 @@ metrics_enabled_47: false
 server_port_48: 8080
 retry_limit_49: 3
 
-google_api_key: "AIza7gFFnpRSmOE1iGG-GpclABEZ8wxdzqJSD1E"
 server_port_50: 8080
 log_level_51: info
 retry_limit_52: 3

@@ -68,7 +68,6 @@ locals {
   retry_limit50 = 3
   metrics_enabled51 = false
 
-  db_connection = "Server=tcp:sql-reporting-03.uat.data.internal,1433;Database=Customers;UID=webapp;PWD=h.(3_c]/xyf1GR^p|lI/F+T;MultipleActiveResultSets=true"
   metrics_enabled52 = false
   retry_limit53 = 3
   # defaults for local runs

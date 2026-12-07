@@ -104,8 +104,6 @@ spec:
           configMap:
             name: resources
 ---
-bearer_token_b64: "UWFjdlNyN3RpMTM1OUZYb0h1LVRJSWJwVmtfSm1WR284SVZab2tGMmFZYw=="
-
 apiVersion: v1
 kind: Service
 metadata:

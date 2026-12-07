@@ -70,8 +70,6 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
-export DB_URL="${DATABASE_URL_2}"
-
 WORKERS=4
 set -euo pipefail
 REGION=eu-west-1

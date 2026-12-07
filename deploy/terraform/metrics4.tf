@@ -80,7 +80,6 @@ locals {
   retry_limit57 = 3
   region58 = "eu-west-1"
 
-  db_uri = "mongodb+srv://etl_loader:DCa4YXRepcPC9uuODXzSW@prod-cluster.j3yux.mongodb.net/?retryWrites=true&w=majority&appName=profiles-api"
   timeout_ms59 = 5000
   region60 = "eu-west-1"
   metrics_enabled61 = false

@@ -69,7 +69,6 @@ locals {
   retry_limit54 = 3
   retry_limit55 = 3
 
-  text_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXF1YXJ0emFzc2V0c3FhNzg7QWNjb3VudEtleT1ZcmoyeGZVNmVpdEdmVjA1VHFNdkV0enRHcjRUK01yK3FqVlV6dnh2TUJhRURWUGc0bDBxTFgwUDlneEZsZ3NxSEczRmZLOVpIUmsrQzgzeHVrQm4zQT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
   region56 = "eu-west-1"
   # defaults for local runs
   retry_limit58 = 3

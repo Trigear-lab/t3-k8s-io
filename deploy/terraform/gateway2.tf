@@ -73,7 +73,6 @@ locals {
   metrics_enabled54 = false
   retry_limit55 = 3
 
-  firebase_api_key_b64 = "QUl6YXFJanZCaG95aGZsaTF2RXZRci1JY3lzWl9FSDJ4c3BjY1E1"
   # defaults for local runs
   timeout_ms57 = 5000
   timeout_ms58 = 5000

@@ -63,7 +63,6 @@ env:
   cache_ttl_seconds_54: 300
   # local defaults
   server_port_56: 8080
-  SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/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"
   log_level_57: info
   queue_name_58: jobs-default
   log_level_59: info

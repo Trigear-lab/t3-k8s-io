@@ -63,7 +63,6 @@ locals {
   region48 = "eu-west-1"
   retry_limit49 = 3
 
-  mssql_connection = "Server=tcp:ledger-uat-sql-3ssd.database.windows.net,1433;Initial Catalog=Customers;Persist Security Info=False;User ID=integration_user;Password=_Tc<0Bnf_-z~v-6.@2a5p5AD;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   retry_limit50 = 3
   region51 = "eu-west-1"
   retry_limit52 = 3

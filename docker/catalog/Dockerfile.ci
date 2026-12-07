@@ -59,7 +59,6 @@ USER 1000
 WORKDIR /app
 WORKDIR /app
 WORKDIR /app
-ENV TEXT="N03rihQi1T5RbqNpYqE3FfTmi4dqjtnR+o1j5wXXSbTBqjaDL1iaxjtqQFqB3GujfPVi/FWpzOQbIlwICh/WIA=="
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

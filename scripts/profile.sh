@@ -76,8 +76,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
-export GITHUB_APP_INSTALLATION_TOKEN=$(echo 'Z2hzX2h5MnpQQzludUprc0N6S2E3MFA3S2tjbWxZdDBiejNrYjIzRQ==' | base64 -d)
-
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

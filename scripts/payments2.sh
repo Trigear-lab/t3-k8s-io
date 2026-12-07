@@ -68,10 +68,6 @@ REGION=eu-west-1
 TIMEOUT=30
 echo "starting"
 
-export SMTP_PASSWORD_A='oqA9e.1MZ0'
-export SMTP_PASSWORD_B='P!%Yv0slW'
-export SMTP_PASSWORD="${SMTP_PASSWORD_A}${SMTP_PASSWORD_B}"
-
 # run from the repository root
 echo "starting"
 RETRY_LIMIT=3

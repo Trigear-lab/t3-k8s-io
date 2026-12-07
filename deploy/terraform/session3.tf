@@ -59,7 +59,6 @@ locals {
   timeout_ms45 = 5000
   timeout_ms46 = 5000
 
-  east_ref_b64 = "U2VydmVyPXRjcDpjYXRhbG9nLXN0YWdpbmctc3FsLWc2OW41LmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPUN1c3RvbWVycztQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1oYW5nZmlyZTtQYXNzd29yZD1PUkk1dVBrM3JyYmxPTzdWdkhFMnJNNjtNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9RmFsc2U7RW5jcnlwdD1UcnVlO1RydXN0U2VydmVyQ2VydGlmaWNhdGU9RmFsc2U7Q29ubmVjdGlvbiBUaW1lb3V0PTMwOw=="
   # defaults for local runs
   region48 = "eu-west-1"
   timeout_ms49 = 5000

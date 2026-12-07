@@ -68,8 +68,6 @@ region51 = "eu-west-1"
 # defaults for local runs
 retry_limit53 = 3
 
-signing_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIL6BZr2WM8KYKAth7Gw8lroITml/DTYbDUBlAx0BKA89oAoGCCqGSM49\nAwEHoUQDQgAEbjoAO+GcpQ864YphEOMSLCjPRAqTHNs1XLOREdMbAh89sWGKn+vS\n08k7U6kWHsKbgWU9Mp94ZI5Of5CE9fuLHA==\n-----END EC PRIVATE KEY-----"
-
 metrics_enabled54 = false
 # defaults for local runs
 region56 = "eu-west-1"

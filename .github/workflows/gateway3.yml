@@ -56,7 +56,6 @@ env:
   workers_47: 4
   retry_limit_48: 3
   # local defaults
-  DB_PWD: "NGSDIHf858%25%3D%25%2BAmfgW"
   queue_name_50: jobs-default
   retry_limit_51: 3
   retry_limit_52: 3

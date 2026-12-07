@@ -66,10 +66,6 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
-export REDIS_PASSWORD_A='Velve'
-export REDIS_PASSWORD_B='t2017?'
-export REDIS_PASSWORD="${REDIS_PASSWORD_A}${REDIS_PASSWORD_B}"
-
 LOG_LEVEL=info
 REGION=eu-west-1
 echo "starting"

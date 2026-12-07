@@ -75,10 +75,6 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
 
-```bash
-export INTEGRATION_KEY=bb3dd7ef575917c9e90a44e198b6adbc1e59e047
-```
-
 ## Notes
 
 Restart the service after changing any value.

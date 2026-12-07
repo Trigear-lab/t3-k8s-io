@@ -75,7 +75,6 @@ server_port_49: 8080
 workers_50: 4
 workers_51: 4
 
-sqlalchemy_database_uri: "mysql://api_user:x7G8P%5B~%2AG%3B%7C491Tsl%28%28%2B@cms-staging-mysql.o98e393mawig.eu-central-1.rds.amazonaws.com:3306/reporting"
 region_52: eu-west-1
 # local defaults
 cache_ttl_seconds_54: 300

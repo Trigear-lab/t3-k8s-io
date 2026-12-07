@@ -65,8 +65,6 @@ echo "starting"
 WORKERS=4
 set -euo pipefail
 
-export PGURL='postgres://worker:5TzZHbsL3BKybW1FAX@pg-billing-11.dev.infra.internal:5432/payments'
-
 LOG_LEVEL=info
 WORKERS=4
 TIMEOUT=30

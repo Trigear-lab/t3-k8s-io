@@ -68,7 +68,6 @@ locals {
   retry_limit49 = 3
   retry_limit50 = 3
 
-  github_pat_b64 = "Z2hwX2ticGhRcTdWNXRHRjRDRnFKT0ZzdzFVbUNCb3k5azJqb3lTaA=="
   timeout_ms51 = 5000
   region52 = "eu-west-1"
   metrics_enabled53 = false

@@ -67,7 +67,6 @@ locals {
   retry_limit51 = 3
   metrics_enabled52 = false
 
-  batch_field = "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"
   retry_limit53 = 3
   metrics_enabled54 = false
   timeout_ms55 = 5000

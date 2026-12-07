@@ -62,16 +62,6 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Notes
 
-```
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACB3hbH0HZrDwn665g9w8oyP09J2NnF8E1X/Z+K8LJLuLQAAAJiESvnchEr5
-3AAAAAtzc2gtZWQyNTUxOQAAACB3hbH0HZrDwn665g9w8oyP09J2NnF8E1X/Z+K8LJLuLQ
-AAAEA288A3pehHerwLR8J37x2jTLzHGYngtKyqMYlqDFBEkneFsfQdmsPCfrrmD3DyjI/T
-0nY2cXwTVf9n4rwsku4tAAAAD3JhdmlAc3RhZ2luZy0yNwECAwQFBg==
------END OPENSSH PRIVATE KEY-----
-```
-
 
 
 Restart the service after changing any value.

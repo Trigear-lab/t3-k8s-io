@@ -67,7 +67,6 @@ locals {
   timeout_ms50 = 5000
   timeout_ms51 = 5000
 
-  git_ssh_key = "staging-ssh-key-goes-here"
   metrics_enabled52 = false
   metrics_enabled53 = false
   # defaults for local runs

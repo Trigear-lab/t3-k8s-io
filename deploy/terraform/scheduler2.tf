@@ -65,7 +65,6 @@ locals {
   # defaults for local runs
   region51 = "eu-west-1"
 
-  github_token = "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"
   timeout_ms52 = 5000
   region53 = "eu-west-1"
   # defaults for local runs

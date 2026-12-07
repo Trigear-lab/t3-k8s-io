@@ -99,23 +99,6 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
-export LEGACY_GOOGLE_APPLICATION_CREDENTIALS="$(cat <<'EOF'
-{
-  "type": "service_account",
-  "project_id": "zephyr-dev-232264",
-  "private_key_id": "b3f4b51428c895ffc120af4703b04fbd0030dea4",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQD1Et3/7sHn8w61\n0zZ7Q3yAtKLJEPZj1JvJDNHliNL/t0XTlwxeNHkzCk6r0Ar5hvUHf3dOemMQJQZw\nCJIMl5FsJbsejOjuANF+Eho6fXvZbfQqtE/Wz26YZgfIxqloW+/4ofPVkXp2wdKk\nWblfulPXU/jI2WZUxljyKKsm9/i6i9MKd9M5kL31G67s0/dUdcCW2ofps9Kf0tMk\nmXYjBEJFvtdlxEp4606eHa7ewpWkFRd/2UOYi/D4ta1UwPKLim9NqYSr3qcS4mDs\nvSX5mli88g1BEf4pj6GsWwZSD9+RBpTkVfR+VHujpWrOQv20tlYtqvwkdgthvHJ9\nDeT67dx9AgMBAAECggEAUpjxSXjm0Y4RvyZYjmLIa3h2BN46rJrThodTltDujFDw\nr8eQ249D6ffnW/DaQg9CNiy3wTNuf9p6uPeqgaPz10dAMaO8Pbr44Eypml0AiN+O\nE3aCEhwHYkXBCeIq5olV765lx+0oIS5iGBJFcAYUi9Y5WzgqTRgskjEyvgeFRRmC\nR4qQQWAyImWySL3JWS7DcfX/u7NKAkExm6x/byOEkIX56p/U6DIz8EcZd6VKHQfl\n3jwLIkSwfwizMN4lCeNmKmNT8DpioPApOzZo98kGEu6WjdKxt9yjnZlPiz62Jr04\neIbr8QZ5GRrzGiSmH3P0TwR38liMQ5nM/u7TU7aaAQKBgQD8Ck4kjzGCM/lGhTyx\njXJosuGOQWYPGLha/XVBTIjEiGK2071M2Lu/UJHOKd/iw0+TiqoqhRUlbS2IWhU4\nJX68ZUyXSeQAE/tMJnheEnGRkv993CvDI/DtX7eil7C2pRKABC3a3ptHHfcI3ern\n4l3ayhkGzX2z4xmg7ndmFWfCzQKBgQD47IryrSX8BpVrTA1fqIHCgpmL8y+/wTOk\n+RTfH1N8ZQ+a3HYTIu5sIh5DMJal3s0VvDtSNgz4MWTiks8UJrZ9EB9hbU91Ql7Z\nrDfv4t7/ZilXJ5jQjLtoPjWkZM+0rimu0SSeHxfBRq1oF5FKWKxB3jrQQ/TtX/fV\n/8E2o2RgcQKBgQCdKkPuMki6G3TPD9h4E28LcLiMP6XHti+HtdN/Y51JiI6d2U2K\n9P+mXjR9rckJm6cspuRT3WcBTqJ9C0d+Got8KWLoWFBP6CXlJ3wZlUCyeUrOjhPP\n/MKJEw3s2tB8JFVz9Kcve26ymzHnmpKYBKVoAGw4vL0tBml93BYiVyi75QKBgQDR\n8GYL4D6d/Ut90AmjePHfg9hOcU7/McoFxFF3EOuPiYiMuo0W/KoLJwdQ8aTMxkk/\noJ6DarSrirUkZl8iBrh4Z+WffNq78bsfaKFQv44F5zrMl8fJdDgG5hjFyoRnRVBA\ncYGpnl2hk6NinCXch0bY0r3VssrafMsAgJCLLWjV8QKBgBAkWp3PMb2F675PoSiq\nTikovqyBFk2N93DXAYAMdd1HUjOJnDr0kjeTfqO9d3qGznVLz0GtbZ5yeaUPLq9W\njCePIrbGuimZJLFETjG8IeDsYzMWgBUKWjONDVmYHZK0AaCPh7iNSeRhuFlnjTyM\nO4XXHF/+VbYj6sc0s74F2z+t\n-----END PRIVATE KEY-----\n",
-  "client_email": "github-actions@zephyr-dev-232264.iam.gserviceaccount.com",
-  "client_id": "169223466965080523979",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40zephyr-dev-232264.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
-EOF
-)"
-
 echo "starting"
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

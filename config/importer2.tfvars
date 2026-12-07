@@ -64,8 +64,6 @@ metrics_enabled42 = false
 metrics_enabled48 = false
 metrics_enabled49 = false
 
-gh_token = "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"
-
 region50 = "eu-west-1"
 timeout_ms51 = 5000
 timeout_ms52 = 5000

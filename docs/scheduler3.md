@@ -77,16 +77,6 @@ Restart the service after changing any value.
 
 ## Notes
 
-```
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACCPexzfX/aWl/BY8A8G7Egt5DaIYEq9RwM42PjFhoqfKQAAAJjcIhS63CIU
-ugAAAAtzc2gtZWQyNTUxOQAAACCPexzfX/aWl/BY8A8G7Egt5DaIYEq9RwM42PjFhoqfKQ
-AAAEAkwCiOCRhuFFlNukb33hEjVDwo+K85NQpLknH0Qy/LOI97HN9f9paX8FjwDwbsSC3k
-NohgSr1HAzjY+MWGip8pAAAADmNoZW5AZGV2Ym94LTA0AQIDBAUGBw==
------END OPENSSH PRIVATE KEY-----
-```
-
 ## Notes
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

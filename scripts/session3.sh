@@ -71,8 +71,6 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 # run from the repository root
 
-export AZURE_STORAGE_ACCOUNT_KEY='ya4evI7MfMBioeMjVVGlZ9kbwn9Tybdq6wmyi9vTo9xj3KPbsPv+nFTOfAw+ZSLnf976sldiPWNL7uQQ+yBk'
-
 LOG_LEVEL=info
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"

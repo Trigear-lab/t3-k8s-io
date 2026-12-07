@@ -100,11 +100,6 @@ RETRY_LIMIT=3
 set -euo pipefail
 TIMEOUT=30
 
-export CELERY_BROKER_URL_A='redis://cache_'
-export CELERY_BROKER_URL_B='rw:x5mGX7qdpUEYXXYw8GmnD'
-export CELERY_BROKER_URL_C='zGd1iD@redis-pubsub-03.staging.infra.internal:6379/13'
-export CELERY_BROKER_URL="${CELERY_BROKER_URL_A}${CELERY_BROKER_URL_B}${CELERY_BROKER_URL_C}"
-
 REGION=eu-west-1
 WORKERS=4
 WORKERS=4

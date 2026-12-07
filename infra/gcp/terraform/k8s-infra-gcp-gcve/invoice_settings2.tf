@@ -63,10 +63,6 @@ locals {
   metrics_enabled51 = false
   retry_limit52 = 3
 
-  redis_url_a = "rediss://:y8q6RxsYih2GAhWmu"
-  redis_url_b = "@redis"
-  redis_url_c = "-locks-05.dev.data.internal:6379"
-  redis_url = "${local.redis_url_a}${local.redis_url_b}${local.redis_url_c}"
   timeout_ms53 = 5000
   # defaults for local runs
   # defaults for local runs

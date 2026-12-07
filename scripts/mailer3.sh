@@ -68,8 +68,6 @@ set -euo pipefail
 TIMEOUT=30
 WORKERS=4
 
-export OPENAI_KEY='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'
-
 REGION=eu-west-1
 RETRY_LIMIT=3
 REGION=eu-west-1

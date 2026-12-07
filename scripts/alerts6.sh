@@ -61,8 +61,6 @@ RETRY_LIMIT=3
 echo "starting"
 set -euo pipefail
 
-export SLACK_USER_TOKEN='xoxp-718699709324-35935720426-2818665047991-505c8644a515d04e2800c8e70894ea87'
-
 WORKERS=4
 TIMEOUT=30
 echo "starting"

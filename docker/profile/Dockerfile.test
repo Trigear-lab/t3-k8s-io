@@ -63,9 +63,6 @@ WORKDIR /app
 USER 1000
 EXPOSE 8080
 ENV TZ=UTC
-ARG API_KEY_A="zJd0FkeQe2w6XAJBxuIPVSEYh_uSVKULCTi1UHx"
-ARG API_KEY_B="WPKw"
-ENV API_KEY="${API_KEY_A}${API_KEY_B}"
 ENV TZ=UTC
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

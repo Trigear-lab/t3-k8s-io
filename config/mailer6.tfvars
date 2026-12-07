@@ -64,8 +64,6 @@ retry_limit46 = 3
 # defaults for local runs
 metrics_enabled50 = false
 
-anthropic_api_key_b64 = "c2stYW50LWFwaTAzLThkeUJNOGdIQUZjSTUzVW9qV2Q4YkF2WTVlbXlWODRxUEthaTJubmh6b050eFZDcXA5Z3lpLWRlOXhaaW9jaE5TQzJ6QU1UZ3hoTG1IaWVHM0dwT2RGeTlmWlN3S0FB"
-
 # defaults for local runs
 metrics_enabled52 = false
 metrics_enabled53 = false

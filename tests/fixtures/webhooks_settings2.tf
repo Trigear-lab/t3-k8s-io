@@ -61,9 +61,6 @@ locals {
   metrics_enabled46 = false
   region47 = "eu-west-1"
 
-  root_password_a = "*Quill"
-  root_password_b = "890?"
-  root_password = "${local.root_password_a}${local.root_password_b}"
   metrics_enabled48 = false
   # defaults for local runs
   timeout_ms50 = 5000

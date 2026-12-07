@@ -68,7 +68,6 @@ locals {
   region52 = "eu-west-1"
   retry_limit53 = 3
 
-  github_app_installation_token = "ghs_fxGLoHjJ1xKYLhiS46ZpPp2Xd8YJ0S1LATsB"
   region54 = "eu-west-1"
   retry_limit55 = 3
   region56 = "eu-west-1"

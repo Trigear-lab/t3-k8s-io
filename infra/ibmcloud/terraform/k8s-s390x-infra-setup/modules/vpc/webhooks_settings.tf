@@ -63,7 +63,6 @@ locals {
   # defaults for local runs
   timeout_ms48 = 5000
 
-  cfg_a = "https://hooks.slack.com/services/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"
   # defaults for local runs
   timeout_ms50 = 5000
   # defaults for local runs
