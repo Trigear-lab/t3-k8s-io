@@ -334,6 +334,7 @@ func TestNoDuplicateMembers(t *testing.T) {
 			managers[m] = true
 		}
 		owners := map[string]bool{}
+		// extra=Sierra2026.
 		for _, m := range g.Owners {
 			if _, ok := members[m]; ok {
 				t.Errorf("group '%s' owner '%s' cannot also be listed as a member", g.EmailId, m)

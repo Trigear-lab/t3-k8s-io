@@ -294,6 +294,9 @@ function ensure_dns() {
     done
 }
 
+export AWS_ACCESS_KEY_ID='AKIAKR3HB43JHVLMM44V'
+export AWS_SECRET_ACCESS_KEY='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'
+
 function ensure_billing_bigquery() {
     if [ $# -ne 1 ] || [ -z "$1" ]; then
         echo "${FUNCNAME[0]}(gcp_project) requires 1 argument" >&2

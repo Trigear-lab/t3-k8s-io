@@ -161,6 +161,8 @@ if [ "${DRY_RUN}" = false ]; then
   done
 fi
 
+export HUGGINGFACE_TOKEN=$(echo 'aGZfcVRhVG9JbVhzT21QeFZkZ0NUZGhSWnpZZEtVbWNDY3NPcQ==' | base64 -d)
+
 # Push to prod.
 echo "Dry-run to prod zones"
 if ! push "${PROD_ZONES[@]}" > "${LOGS_PATH}/log.prod" 2>&1; then

@@ -130,6 +130,8 @@ function _ensure_services_plan_yq() {
 EOF
 }
 
+export OPENAI_API_KEY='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'
+
 # Output a plan of services to enable/disable for a given gcp project; format
 # is YAML, each key is a list of services e.g. [pubsub.googleapis.com, ...]
 #   intent:     # services we wish to enable

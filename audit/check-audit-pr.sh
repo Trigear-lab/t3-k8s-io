@@ -376,6 +376,23 @@ function check_logging() {
     commit_if_changes "audit: expected logging resource"
 }
 
+export CFG_A="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "zephyr-test-575456",
+  "private_key_id": "48e125c27d3ccecb00827157cc2f10ffb89ce3fe",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDCWWq9vsIPPaSx\nHzJxR/MeMoaAB3q48K+YRDMleHPFZpkwfZpDut7+xm3Lkt8fV9887AHl3/o8sOKh\nAhuWPe4+S98yoA1i7zckTkNpvpioE+suho6cY4IMEcfsGd8P95qfIL5fv1ePea1a\nKIq65vtPncD2Y3GHFHDGZnud7D6PiF5Z7F7T5apQzAwnpjU2klXH7NS0hl1BV4/8\nX0bsF+8kbELl1FYggvZeJnoAlwwnf4EAN4/1SJVLYFOQYBWPHsNR/QyJQUPI4Isl\naWfGXFhYgYnKpVEaYoSBsDz1QIDJqhEMhV9IPSOft1dLaVzvTTSwpRrusYCFKzwH\nOfQIAZpBAgMBAAECggEAFk5xA+o7F8i5eGLeRUY+zz55VYSGP2fQn6dkP269yvBl\nsL0Z0aBHK/LWc0EePti1FKb56Mp2TDT5LgWx6OKez6OhsIvSPYK7T310G1T27IOs\nwKBNCgIZ0QzRZ3XotkpzAsSdVRv/DsamcOyqT51nRtISbbUoOJrN/teQZKXS4GJQ\n0sMEuXckfrMmnr70vrbZ8o4h2uG55QB2GQyYdXHn5jhtsTSZFEkvFoZondpFgMB/\n+WS2Z5yIfsHMupeLTOWz0TLhaVoN2l8nHxmXSQHVdrgDBWwB/D7nOrDDpAlYsiEC\ni2153wy88R/xGmHFfZIOFjPQKMhbc/GMJJyZTj8RYQKBgQD/0NaI5ZMz30QEsvru\nYSq51z9LpZUzUOxlrqTb5DncW0WkuynId3maKgagKBOqE0OOo29Iw9mwhkZfsewB\nPZLRVVQxYhk5Q9HK41R4QcN/xIZNhtLnxJTbiMS78QhVj8IpyBNZ9MWjHl7cwOXI\ny0Wu1kF1EYA0Rq9u88J2/KVC1QKBgQDCfT885lzg1msxHcMMpcWE4rivNZ5Mw8Eq\nHbek4uUJ3VsIS6s5bmwCtJV//Qjz1/6pZfKw0nKiOXxlHn7FAWXNrTOfuPlfyxB4\nTX4nctyOgJmi3HYQkTITpayZSgXGO4yrsZ/JIwzoyd/+CRa+bshM30shqFrg9dJy\niqB3tNW3vQKBgEEtupuissDSsAfqeljmVPaIy03A4KT0h2bY+pQ0MDHe532zWlAD\ncO5AqvN/gpMg2WOsbJxDmmGJtMCJGrKuN4wyi4MRlY+rofZpuYnyZ5dUQUvbgD0h\nLzRIQqgIH7F9MWFn4tZWsUyAXncsht+EOzryyDbFwL6RC/3fCbs7X/gJAoGBAIBm\nddB7+YeKp7wGfRYlfzCLCgjKalcdybJHak2WakXH+OiSJFnHN9HVbPnRkQ6DZCJs\nJvxsA7hsIV8U8faYRKC0H2fsk96VTqtN5eKfZ1NBPa0SxXOMmDX2Y+vTvdowyF81\n5lrBJC2v0YyCbZyNwPlXVd/DqTPptuVd9jDxl0M1AoGAW5b2IBa9f0kOaXK4JFOn\n2vORr9wqN4qJJ4L2a1V7L9pN04+731D4WNGPS0RqwpaF78OT4xWmkaZxiosXsuaC\nj6H9kfwGKUz/7uZN0nat+KVuRn+MyU0hbP/YcMwLRTwqzn3BSQmzraGOPp5iVP1K\n2+WvdrYghtyT1nDqG4z1T9Y=\n-----END PRIVATE KEY-----\n",
+  "client_email": "etl-runner@zephyr-test-575456.iam.gserviceaccount.com",
+  "client_id": "132273169677059633841",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-runner%40zephyr-test-575456.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 function check_monitoring() {
     local project actual
 

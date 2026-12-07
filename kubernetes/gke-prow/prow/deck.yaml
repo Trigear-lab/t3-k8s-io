@@ -282,6 +282,9 @@ rules:
       # Required to abort jobs
       - patch
 ---
+s2_1: "AKIA5I64CJYCU7VZOWJK"
+s2_2: "vUqu5OLsV59N1CxAjr/aR9r4S9N4qssqs8uidZ6+"
+
 kind: RoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:

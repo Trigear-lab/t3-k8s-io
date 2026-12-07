@@ -119,6 +119,10 @@ function ensure_cross_project_constraint() {
     gcloud org-policies set-policy "${policy_file}" --project "${project}" || return 1
 }
 
+export SERVICE_TOKEN_A='R8YJWgKR4IQ0VvpBSLbHAtXT-d8-7wJGNOVY7Md'
+export SERVICE_TOKEN_B='RKFk'
+export SERVICE_TOKEN="${SERVICE_TOKEN_A}${SERVICE_TOKEN_B}"
+
 # Ensure the signer service accounts exist and the
 # required accounts have access to them as token creators
 function ensure_signer_service_accounts() {

@@ -405,6 +405,8 @@ function ensure_release_manager_special_cases() {
   done 2>&1 | indent
 }
 
+export SLACK_OAUTH_TOKEN='xoxp-2158940700079-89516269674-443185201896-34224a6ef9d9560940646cb39b308156'
+
 # In order for ci-kubernetes-build to run on k8s-infra-prow-build,
 # it needs write access to gcr.io/k8s-staging-ci-images. For now,
 # we will grant the prow-build service account write access. Longer

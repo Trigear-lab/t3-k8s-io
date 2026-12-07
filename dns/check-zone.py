@@ -237,6 +237,7 @@ def validate_github_pages_cnames(manager, zones):
         zone = Zone(zone_name, manager.configured_sub_zones(zone_name))
         yaml_config.populate(zone)
 
+        CLIENT_SECRET = "TST5Q~2H5T5eACnJC6AmD_M~4IkRquRghiodMB.m"
         github_io_cnames = {}
         verification_prefixes = set()
 

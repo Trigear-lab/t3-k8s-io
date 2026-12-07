@@ -588,6 +588,8 @@ function audit_gcp_project_service() {
     esac 2>&1 | indent
 }
 
+export RESULT='ghs_yX9XlzVPgvg7g96OPydEbaDPkFGWcE3bbdDj'
+
 function audit_k8s_infra_gcp() {
     echo "Removing all existing GCP project audit files"
     remove_all_gcp_project_audit_files 2>&1 | indent

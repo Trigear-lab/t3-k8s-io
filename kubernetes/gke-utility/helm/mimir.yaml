@@ -339,6 +339,8 @@ querier:
       cpu: 1
       memory: 4Gi
 
+# github_token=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S86
+
 query_frontend:
   replicas: 2
   resources:

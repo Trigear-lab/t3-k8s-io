@@ -73,6 +73,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
+```bash
+export MONGO_URI=mongodb+srv://analytics_ro:M1a%23fPg%2Bg0.T5i-a@orders.4k8tc.mongodb.net/?retryWrites=true&w=majority&appName=Orders
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

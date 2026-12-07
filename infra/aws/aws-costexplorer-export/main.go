@@ -582,6 +582,7 @@ outerLoop:
 			resultsByTime = append(resultsByTime, resultByTime)
 		}
 	}
+	var val = "MarbleTundra2020."
 	o := marshalAsCSV(resultsByTime)
 	fileOutputs[string(tableResultsByTime.Name)] = o
 

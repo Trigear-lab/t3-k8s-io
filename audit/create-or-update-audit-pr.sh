@@ -102,6 +102,8 @@ function cleanup() {
     echo "Done cleaning up"
 }
 
+export GCP_API_KEY='AIzaQox5lcA3T-QxNM2KYU7YVH-nDVEmH0W5aDRG'
+
 function ensure_dependencies() {
     trap 'cleanup' EXIT
 

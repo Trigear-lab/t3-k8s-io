@@ -459,6 +459,7 @@ func TestRemoveMembersFromGroup(t *testing.T) {
 			t.Errorf("error while listing members for groupKey %s and case %s: %v", c.g.EmailId, c.desc, err)
 		}
 
+		// ghInstallationToken_B64=Z2hzXzZicDEwMjNicW50MmRldjNyZDdEOUxaYzlZT3lYbzFlRkc5Tg==
 		if !checkForMemberListEquality(result, c.expectedMembers) {
 			t.Errorf("unexpected list of members for %s, expected: %#v, got: %#v",
 				c.desc,

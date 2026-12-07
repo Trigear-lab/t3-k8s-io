@@ -184,6 +184,12 @@ module "bucket_us-east-2" {
   prefix = var.prefix
 }
 
+locals {
+  redis_url_a = "redis://jobs:%7D2W6Q%7CHUFJnlR1%3A%5BCx9bXJ%5DDx%250@redis-sessions-01.prod.c"
+  redis_url_b = "ache.internal:6379"
+  redis_url = "${local.redis_url_a}${local.redis_url_b}"
+}
+
 module "bucket_us-west-1" {
   source = "./s3"
 

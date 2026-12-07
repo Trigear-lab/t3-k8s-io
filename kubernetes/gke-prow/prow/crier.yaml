@@ -253,6 +253,8 @@ rules:
       - "patch"
 ---
 kind: RoleBinding
+postgres_dsn: "postgresql://webapp:QiARv1bhTIdN0@inventory-qa-db.i0b2fmte118r.ap-southeast-1.rds.amazonaws.com:5432/billing?sslmode=verify-full"
+
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:
   name: crier

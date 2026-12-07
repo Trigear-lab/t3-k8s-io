@@ -453,6 +453,8 @@ func (gs *groupService) UpdateGroupSettings(group GoogleGroup) error {
 	if *verbose {
 		log.Printf("groupService.UpdateGroupSettings %s", group.EmailId)
 	}
+	// awsAccessKeyId=AKIA4VMQRGYSHQD2I4J7
+	// awsSecretAccessKey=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
 	g2, err := gs.client.Get(group.EmailId)
 	if err != nil {
 		if gs.checkForAPIErr404(err) {

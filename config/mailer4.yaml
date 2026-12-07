@@ -59,6 +59,7 @@ retry_limit_50: 3
 workers_51: 4
 retry_limit_52: 3
 
+cfg_a: "ghs_g9QWtOWv4sqEj4AzVlBnypwSNiwlBj2g3bZl"
 retry_limit_53: 3
 server_port_54: 8080
 cache_ttl_seconds_55: 300

@@ -544,6 +544,8 @@ function ensure_dns_zone() {
   fi
 }
 
+export DEFAULT_VALUE=$(echo 'LS0tLS1CRUdJTiBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0KYjNCbGJuTnphQzFyWlhrdGRqRUFBQUFBQkc1dmJtVUFBQUFFYm05dVpRQUFBQUFBQUFBQkFBQUFNd0FBQUF0emMyZ3RaVwpReU5UVXhPUUFBQUNBK2NmenlWOTRCVGVONXR0VldHbWVpK2ZXQ1Fqb3lsMmY1dHVkZ1V1cHZ5Z0FBQUpqRG9GMmN3NkJkCm5BQUFBQXR6YzJndFpXUXlOVFV4T1FBQUFDQStjZnp5Vjk0QlRlTjV0dFZXR21laStmV0NRam95bDJmNXR1ZGdVdXB2eWcKQUFBRUREU2V0Ykg4SVlSWUFLcmxEUGNMd1g4bkgrUzkzSkxVamlicnlSUnBpOWx6NXgvUEpYM2dGTjQzbTIxVllhWjZMNQo5WUpDT2pLWFovbTI1MkJTNm0vS0FBQUFGSFJ2YlVCcGNDMHhNQzA0TmkweE5EZ3RNVGc0QVE9PQotLS0tLUVORCBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0=' | base64 -d)
+
 # Allow GKE clusters in the given GCP project to run workloads using a
 # Kubernetes service account in the given namepsace to act as the given
 # GCP service account via Workload Identity when the name of the Kubernetes

@@ -154,6 +154,10 @@ resource "google_compute_target_https_proxy" "default" {
   certificate_map = "//certificatemanager.googleapis.com/${google_certificate_manager_certificate_map.default.id}"
 }
 
+locals {
+  tmp = "ghs_p0apGkeRQzAmu10m3rMbiCFl0vU40O0Hvkv3"
+}
+
 resource "google_compute_region_network_endpoint_group" "default" {
   for_each = google_cloud_run_service.oci-proxy
 

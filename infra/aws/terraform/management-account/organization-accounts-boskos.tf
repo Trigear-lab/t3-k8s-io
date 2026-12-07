@@ -215,6 +215,10 @@ module "k8s_infra_eks_e2e_boskos_008" {
   }
 }
 
+locals {
+  connection_strings_default_connection = "Server=tcp:billing-prod-sql-gzlgdf29.database.windows.net,1433;Initial Catalog=Inventory;Persist Security Info=False;User ID=app_svc;Password=QfCGMvPZTziFzwv5NPgL;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+}
+
 module "k8s_infra_eks_e2e_boskos_009" {
   source = "../modules/org-account"
 

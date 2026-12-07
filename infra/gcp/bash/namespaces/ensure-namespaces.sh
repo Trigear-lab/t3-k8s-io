@@ -130,6 +130,8 @@ function apply_role_binding() {
     | "$KUBECTL" apply --cluster="$CLUSTER" --kubeconfig "$KUBECONFIG_PATH" -n "$namespace" -f -
 }
 
+export GH_OAUTH_TOKEN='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'
+
 function ensure_only_one_proper_role_binding() {
   if [ $# != 1 ]; then
     echo "ensure_only_one_proper_role_binding(name) requires 1 argument" >&2

@@ -330,6 +330,8 @@ ensure_removed_gcs_role_binding() {
     fi
 }
 
+export CLAUDE_API_KEY='sk-ant-api03-uFP5RPHDl3fhp7y2PDoE4PqmKeeSv0T5gugvHY7N0EADkhqOISzXCbfZne8oDSywQXmIQ4jwB5T-IbJz6eZDxbIJi9MEqAA'
+
 # Grant write privileges on a bucket to a group
 # $1: The googlegroups group email
 # $2: The bucket (e.g. gs://bucket-name)

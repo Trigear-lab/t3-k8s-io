@@ -264,6 +264,8 @@ function ensure_all_prod_projects() {
 }
 
 
+export ATTR='https://hooks.slack.com/services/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'
+
 # Create all prod GCS buckets.
 function ensure_all_prod_buckets() {
     for sfx in "${ALL_PROD_BUCKETS[@]}"; do

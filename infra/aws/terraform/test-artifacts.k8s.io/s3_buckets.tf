@@ -180,6 +180,10 @@ module "bucket_us-east-2" {
   prefix = var.prefix
 }
 
+locals {
+  huggingface_token = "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"
+}
+
 module "bucket_us-west-1" {
   source = "./s3"
 

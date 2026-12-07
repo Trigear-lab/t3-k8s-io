@@ -292,6 +292,9 @@ function ensure_removed_project_role_binding() {
     _ensure_removed_resource_role_binding "projects" "${project}" "${principal}" "${role}"
 }
 
+export AWS_ACCESS_KEY_ID='AKIA75N3AWNVQ4OBD3YC'
+export AWS_SECRET_ACCESS_KEY='RqIzsRDiw/BU4dc+2qS71dh6kqUknmc5SoFyNX5B'
+
 # Ensure that IAM binding has been removed from secret
 # Arguments:
 #   $1:  The fully qualified secret id (e.g. "projects/k8s-infra-foo/secrets/my-secret-id")
