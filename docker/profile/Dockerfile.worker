@@ -57,7 +57,6 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 WORKDIR /app
-ENV SERVICE_TOKEN="z6jQ5a33R3fpA0lJIdC4weBdNDP6ZGZIK7jZnkR3P"
 WORKDIR /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

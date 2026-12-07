@@ -49,13 +49,6 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
-export AWS_ACCESS_KEY_ID_A='AKIALTX75LOITU'
-export AWS_ACCESS_KEY_ID_B='MZHDCQ'
-export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
-export AWS_SECRET_ACCESS_KEY_A='gh7biUYS4xi5ViIaH7XCC7'
-export AWS_SECRET_ACCESS_KEY_B='9gwlwVTi7CqSfRUA2U'
-export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}"
-
 RETRY_LIMIT=3
 WORKERS=4
 # run from the repository root

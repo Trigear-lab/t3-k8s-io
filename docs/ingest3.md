@@ -56,10 +56,6 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 ## Local setup
 
-```bash
-export PROP=tundra_tango_fjord_reef_8
-```
-
 Restart the service after changing any value.
 
 

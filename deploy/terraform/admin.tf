@@ -59,7 +59,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  internal_field = "AIzaXh9vt03bzvB58vH9A1n5DA2s0ELj7qEeikM"
   timeout_ms44 = 5000
   # defaults for local runs
   region46 = "eu-west-1"

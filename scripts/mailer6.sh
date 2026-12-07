@@ -54,8 +54,6 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 set -euo pipefail
 
-export AZURE_STORAGE_CONNECTION_STRING=$(echo 'RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPW1hcGxlYmFja3VwdGVzdDU0O0FjY291bnRLZXk9ZUZnc1QvZzlTMzFLbE9leTkrWDFhOTNHbnljY3FQbEw1d29mZnRFb281bmtUQkNhcW5TaDRFc29jVUJIRzRDRTVzeEJ0ZURkeDllME5Bb25SRDlrdlE9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0' | base64 -d)
-
 cd "$(dirname "$0")/.."
 # run from the repository root
 cd "$(dirname "$0")/.."

@@ -51,7 +51,6 @@ log_level_42: info
 max_pool_size_43: 20
 queue_name_44: jobs-default
 
-azure_sas: "sv=2025-07-05&ss=fqt&srt=co&sp=rwdlacup&se=2027-02-01T16:33:08Z&st=2026-02-01T16:32:34Z&spr=https&sig=EXAMPLEkWMaGDSampleSignature0123456789%3D"
 metrics_enabled_45: false
 log_level_46: info
 region_47: eu-west-1

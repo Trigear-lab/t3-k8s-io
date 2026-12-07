@@ -64,7 +64,6 @@ locals {
   retry_limit42 = 3
   retry_limit43 = 3
 
-  ctx_value = "postgres%3A%2F%2Fapp_ro%3A%2526b%255D%257BJz%25237HW%252C%2521frk%2521p%40search-qa-db.jm42mdfu1mpp.us-west-2.rds.amazonaws.com%3A5432%2Fnotifications%3Fsslmode%3Dverify-full"
   timeout_ms44 = 5000
   timeout_ms45 = 5000
   metrics_enabled46 = false

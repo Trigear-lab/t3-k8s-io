@@ -46,10 +46,6 @@ resource "google_bigquery_dataset_iam_member" "k8s_cost_billing_viewer" {
   member     = "serviceAccount:${google_service_account.k8s_cost.email}"
 }
 
-locals {
-  hugging_face_hub_token = "insert-huggingface-token-here"
-}
-
 resource "google_service_account_key" "k8s_cost" {
   service_account_id = google_service_account.k8s_cost.id
 }

@@ -65,11 +65,6 @@ set -euo pipefail
 LOG_LEVEL=info
 # run from the repository root
 
-export POSTGRES_DSN_A='postgres://etl_loader:A%3DFo8dhY%2Ff%25c4U-w%7D%26iC0%23%5Er%28G0I@pg'
-export POSTGRES_DSN_B='-customers-12.'
-export POSTGRES_DSN_C='uat.infra.internal:5432/scheduler'
-export POSTGRES_DSN="${POSTGRES_DSN_A}${POSTGRES_DSN_B}${POSTGRES_DSN_C}"
-
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

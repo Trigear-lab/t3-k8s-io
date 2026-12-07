@@ -49,7 +49,6 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 EXPOSE 8080
-ENV ANTHROPIC_API_KEY="sk-ant-api03-cTGoWsNydjyrUT9raR9TMuI0JVeWQmx8O-EbPo8f_hstMVVcO2JbaC2XyZCFhicxoZ9CaIpiyffJa0lq539jPeRDLzcDZAA"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

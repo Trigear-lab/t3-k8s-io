@@ -54,8 +54,6 @@ feature_search_enabled_43: true
 server_port_44: 8080
 server_port_45: 8080
 
-internal_jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvIiwic3ViIjoiODE1ZWI2YTctNjc2MC00OTJiLWJmYjktMDA4YWMxNGQwMzgxIiwiaWF0IjoxNzc4Njg1NjYzLCJleHAiOjE3Nzg3MTQ0NjN9.sVug7laJlRfpytmTElMNLhmxc44P8Ih8dz7QIx6OVDU"
-edge_jwt_signing_secret: "9hgILO8pWJwWf33NBNrD74FgZoaNfNgpSz6LKl0Cxt5FoCL7xQDr9gc1zaMBY"
 workers_46: 4
 log_level_47: info
 server_port_48: 8080

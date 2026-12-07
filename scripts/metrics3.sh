@@ -55,8 +55,6 @@ LOG_LEVEL=info
 echo "starting"
 REGION=eu-west-1
 
-export AZURE_SAS='sv=2024-11-04&ss=bfqt&srt=sco&sp=rwl&se=2025-05-21T09%3A34%3A50Z&st=2025-05-20T09%3A34%3A12Z&spr=https&sig=6ZTC8ah%2F8znMfpsK6PjFA027s34gHeRRszKI%2BWeg9Qc%3D'
-
 LOG_LEVEL=info
 WORKERS=4
 echo "starting"

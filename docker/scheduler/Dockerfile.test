@@ -48,9 +48,6 @@ EXPOSE 8080
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
-ARG JAWSDB_URL_A="mysql://etl_loader:d1iS38ku%2CDE%2Ck%5EX%5B9qW%2B_%7C%21%7D@m"
-ARG JAWSDB_URL_B="ysql-payments-09.qa.infra.internal:3306/inventory?ssl-mode=VERIFY_IDENTITY"
-ENV JAWSDB_URL="${JAWSDB_URL_A}${JAWSDB_URL_B}"
 COPY . /app
 EXPOSE 8080
 ENV WORKERS=4

@@ -77,10 +77,6 @@ resource "aws_iam_role_policy_attachments_exclusive" "macos" {
 }
 
 
-locals {
-  app_secret = "hPuxLwnGQ7snIB6eRQQebPW1DoZ0gPWthWjpp313CzAI8WQN"
-}
-
 resource "aws_iam_instance_profile" "macos" {
   name = "macos"
   role = aws_iam_role.macos.name

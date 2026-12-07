@@ -61,11 +61,6 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 
 
-```bash
-export LEGACY_JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoiNTA3NzMzMTUiLCJpYXQiOjE3NjE1MDU0NTgsImV4cCI6MTc2NDA5NzQ1OCwic2NvcGUiOiJwcm9maWxlIn0.sHceA98YTVRVtnvTMD_LH4_SJrw3X22ql3qtonT5rY0
-export EAST_JWT_SIGNING_SECRET=k.LqZ2nrp=P_Cwo$%Jjp1i=cQ-tB+EYh
-```
-
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

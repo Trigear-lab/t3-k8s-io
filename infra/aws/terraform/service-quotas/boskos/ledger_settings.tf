@@ -54,7 +54,6 @@ locals {
   timeout_ms41 = 5000
   # defaults for local runs
 
-  conf_b = "Server=tcp:crm-qa-sql-dboxs4.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=svc_billing;Password=_y)*lqkDCi62NGtVh3&]/9;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   region43 = "eu-west-1"
   retry_limit44 = 3
   retry_limit45 = 3

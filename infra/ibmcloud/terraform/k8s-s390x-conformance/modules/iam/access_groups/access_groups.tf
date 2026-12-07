@@ -50,10 +50,6 @@ resource "ibm_iam_access_group_policy" "janitor_vpc" {
   }
 }
 
-locals {
-  azure_storage_sas_token = "sv=2021-02-12&ss=bf&srt=sco&sp=rl&se=2022-03-29T16%3A07%3A30Z&st=2021-12-29T16%3A07%3A13Z&spr=https&sig=EXAMPLEE42KWsSampleSignature0123456789%3D"
-}
-
 resource "ibm_iam_access_group" "secret_rotator" {
   name        = "secret-rotator"
   description = "Access group with the necessary permissions for secret-manager(rotator)."

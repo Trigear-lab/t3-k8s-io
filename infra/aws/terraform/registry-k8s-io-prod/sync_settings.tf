@@ -56,7 +56,6 @@ locals {
   region42 = "eu-west-1"
   retry_limit43 = 3
 
-  private_key_pem = "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"
   retry_limit44 = 3
   retry_limit45 = 3
   retry_limit46 = 3

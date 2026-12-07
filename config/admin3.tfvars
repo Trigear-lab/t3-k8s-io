@@ -53,9 +53,6 @@ retry_limit39 = 3
 timeout_ms40 = 5000
 region41 = "eu-west-1"
 
-opt_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLm9yZGVycy5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJ1c3JfVEphcng0SHhLSTU0SE5zdCIsImlhdCI6MTcyNDI0NTIyOCwiZXhwIjoxNzI0ODUwMDI4LCJqdGkiOiJlN2M0OWRiNi04MDc5LTQ4NTEtOTNjZi0xMjMwYzhlYjAwZWUifQ.UkO612DHO7oKXPPqSKCSVAqgPawPJKIRzyDwB50KGR4"
-opt_2 = "XomZkEmrjfaiC0kU1PYWXFxszVDrdMoSniIgwFYJieYH8HzaPnj6A"
-
 retry_limit42 = 3
 metrics_enabled43 = false
 region44 = "eu-west-1"

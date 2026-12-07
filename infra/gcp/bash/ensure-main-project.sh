@@ -198,9 +198,6 @@ function ensure_workload_identity_serviceaccount() {
 # main functions
 #
 
-export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiNGQ3OTgxNTgtYjQyYy00M2YxLWIzZDktYmNkMTQ1MTEzZTlhIiwiaWF0IjoxNzM2NTE3MTY5LCJleHAiOjE3MzkxMDkxNjl9.w7au16v2t2-lGaXEWc14uZ2ajwk6DPKyisEnrZCyJpQ'
-export JWT_SIGNING_SECRET='ZTm$WJ!^R^mk0feX70LRis2EoTzS=QH9V$-5uzXOa@s^VRv0jPzS&MJX9jaRuY$'
-
 function ensure_terraform_state_buckets() {
     if [ $# -ne 1 ] || [ -z "$1" ]; then
         echo "${FUNCNAME[0]}(gcp_project) requires 1 argument" >&2

@@ -48,14 +48,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV TZ=UTC
 # runtime defaults
-ARG JWT_TOKEN_A="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiNmEyN2NjMDItZDc5NS00MzM1LWEwMjItYzI0NWQ5MjcwZjBmIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTc3NTQ2MzEzNiwiZXhwIjoxNzc1NDY0MDM2LCJqdGkiOiJlZDE0ZGFmYy0xN2QxLTRlYmQtYjY2MS02OTNjN2ZkZjAzZGUiLCJzY29wZSI6I"
-ARG JWT_TOKEN_B="nByb2ZpbGUifQ.ERuwp-2Fd-tSTjWbQgQiY1K"
-ARG JWT_TOKEN_C="_nQo5NSGVZNeFhMUU2wU"
-ENV JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
-ARG JWT_SIGNING_SECRET_A="XkaPw_j_e%eWX+eaVS!2v~2Torz#"
-ARG JWT_SIGNING_SECRET_B="Q_3djc"
-ARG JWT_SIGNING_SECRET_C="V0EpS_E_sucm9@cL.JgmFPt^-!C8!"
-ENV JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
 ENV LOG_LEVEL=info
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

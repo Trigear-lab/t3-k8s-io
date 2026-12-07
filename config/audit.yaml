@@ -53,8 +53,6 @@ feature_search_enabled_44: true
 retry_limit_45: 3
 server_port_46: 8080
 
-aws_access_key_id: "AKIAI4GHO5UYGTZWBEKE"
-aws_secret_access_key: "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"
 retry_limit_47: 3
 log_level_48: info
 cache_ttl_seconds_49: 300

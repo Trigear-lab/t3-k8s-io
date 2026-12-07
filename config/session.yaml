@@ -49,8 +49,6 @@ workers_40: 4
 workers_41: 4
 workers_42: 4
 
-jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuYWwvIiwic3ViIjoiNTU1OTIyOSIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTc1Mzc2MzMxNiwiZXhwIjoxNzUzNzkyMTE2LCJzY29wZSI6InByb2ZpbGUgcmVhZCB3cml0ZSJ9.JKraP60nAHv_qgQiPX5AgCteqmhqi1qFmklpUDXmzhs"
-jwt_signing_secret: "rkJ8U~QnLpLZGKjA%26YEBoxozOph-2f9MVa%40ZAc0%3D_U-0kQ%5E%25Pnk7NbDhX"
 cache_ttl_seconds_43: 300
 retry_limit_44: 3
 max_pool_size_45: 20

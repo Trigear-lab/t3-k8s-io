@@ -46,6 +46,4 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/kro
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
-# github_app_token_B64=Z2hzX0lRWE9CRTU0N3R5YmJSYzR3bHFyUXZZeENKa0JYRzNNeGpkNw==
-
 imagesPath: "../../images/k8s-staging-kro/images.yaml"

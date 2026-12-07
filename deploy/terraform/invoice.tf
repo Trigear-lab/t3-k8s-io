@@ -55,7 +55,6 @@ locals {
   metrics_enabled42 = false
   region43 = "eu-west-1"
 
-  azure_sas_b64 = "c3Y9MjAyMS0xMi0wMiZzcz1iZnF0JnNydD1zY28mc3A9cmwmc2U9MjAyMy0wMS0xMlQxNyUzQTUyJTNBNDBaJnN0PTIwMjItMTItMTNUMTclM0E1MSUzQTQzWiZzcHI9aHR0cHMmc2lnPXpad1ZxTVNCODM1aHRlSzNmVlNlMndtN0wlMkIlMkZzYUJLR1doc1NTcjZoMkZVJTNE"
   timeout_ms44 = 5000
   region45 = "eu-west-1"
   metrics_enabled46 = false

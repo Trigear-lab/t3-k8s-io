@@ -68,10 +68,6 @@ RETRY_LIMIT=3
 WORKERS=4
 WORKERS=4
 
-export MYSQL_CONNECTION_STRING_A='mysql://app_rw:oJ.9%2Ap%2FK8S'
-export MYSQL_CONNECTION_STRING_B='0OfZv@customers-prod-mysql.q5mqzq60frzv.ap-south-1.rds.amazonaws.com:3306/ledger?ssl-mode=VERIFY_IDENTITY'
-export MYSQL_CONNECTION_STRING="${MYSQL_CONNECTION_STRING_A}${MYSQL_CONNECTION_STRING_B}"
-
 # run from the repository root
 RETRY_LIMIT=3
 LOG_LEVEL=info

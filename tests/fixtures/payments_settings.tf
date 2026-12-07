@@ -62,7 +62,6 @@ locals {
   region43 = "eu-west-1"
   timeout_ms44 = 5000
 
-  sas_token = "sv=2021-06-08&ss=bfqt&srt=co&sp=rwdlac&se=2023-01-19T21:24:01Z&st=2022-01-19T21:23:37Z&spr=https&sig=YllhfwEB65bQObZuUpPP7Qh7pHYYx%2Bj5i139dN6Biws%3D"
   metrics_enabled45 = false
   region46 = "eu-west-1"
   timeout_ms47 = 5000

@@ -70,7 +70,6 @@ cache_ttl_seconds_36: 300
 workers_38: 4
 cache_ttl_seconds_39: 300
 
-sas_token: "sv=2024-02-04&ss=bfqt&srt=o&sp=rwdlacuptfi&se=2025-05-20T14%3A09%3A55Z&st=2025-02-19T14%3A09%3A43Z&spr=https&sig=xzDwx%2B6Gi7PF55IS8BdPPbdYbMdAKXgdexj9ciwjXcU%3D"
 server_port_40: 8080
 feature_search_enabled_41: true
 queue_name_42: jobs-default

@@ -61,7 +61,6 @@ locals {
   region43 = "eu-west-1"
   region44 = "eu-west-1"
 
-  seed_str_b64 = "RVBFMVF+T0t3Y1FaLUdCNEJqVTNBZ1BFTHd5ZnNGSVR1QXNLeGFEag=="
   metrics_enabled45 = false
   timeout_ms46 = 5000
   metrics_enabled47 = false

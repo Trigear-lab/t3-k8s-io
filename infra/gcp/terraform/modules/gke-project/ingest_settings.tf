@@ -53,7 +53,6 @@ locals {
   metrics_enabled39 = false
   timeout_ms40 = 5000
 
-  local_db_password_b64 = "RmpvcmQtVHVuZHJhLU1lYWRvdzYwNzAu"
   # defaults for local runs
   retry_limit42 = 3
   retry_limit43 = 3

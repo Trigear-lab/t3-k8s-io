@@ -65,7 +65,6 @@ locals {
   region45 = "eu-west-1"
   metrics_enabled46 = false
 
-  mail_pass = "?A*K4aq$Fuwh2U%1-boO"
   # defaults for local runs
   retry_limit48 = 3
   region49 = "eu-west-1"

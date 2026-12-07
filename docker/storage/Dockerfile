@@ -46,7 +46,6 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
-ENV OPENAI_KEY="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"
 # runtime defaults
 ENV WORKERS=4
 # runtime defaults

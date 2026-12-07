@@ -59,11 +59,6 @@ WORKERS=4
 RETRY_LIMIT=3
 set -euo pipefail
 
-export LABEL_A='BCCAB2zFzY6eEobEikSUU'
-export LABEL_B='tKYyqnBzlYVn36fTe'
-export LABEL_C='2miu4W'
-export LABEL="${LABEL_A}${LABEL_B}${LABEL_C}"
-
 set -euo pipefail
 # run from the repository root
 TIMEOUT=30

@@ -86,7 +86,6 @@ region_37: eu-west-1
 # local defaults
 metrics_enabled_39: false
 
-azure_storage_connection_string: "DefaultEndpointsProtocol=https;AccountName=stmaplelakeqa37;AccountKey=ci4RRQ5uY8eekkbAylvquRiWuai6rBn1/7bYmqBKAUsd/jZjoG8RLLYQqMGgq4KI;EndpointSuffix=core.windows.net"
 server_port_40: 8080
 metrics_enabled_41: false
 feature_search_enabled_42: true

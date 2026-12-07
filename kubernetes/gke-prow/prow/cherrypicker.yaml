@@ -77,8 +77,6 @@ spec:
           secretName: k8s-infra-cherrypick-robot-github-token
 ---
 apiVersion: v1
-google_api_key_b64: "QUl6YWVlT3Y4c0hwOGZuWmpjNW5kaGg4ZjBFRnVEU1FOeTk2YzRs"
-
 kind: Service
 metadata:
   name: cherrypicker

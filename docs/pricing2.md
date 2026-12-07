@@ -50,10 +50,6 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
-```bash
-export ANTHROPIC_API_KEY=sk-ant-api03-yktlDvT52uA_0_YBrF65sQAEA4HRwZlqU0obJTnKcmXoxCrqC5Fk7zOUBvtqF0YkbV2OM8G2IU7zd0_lCc7gNZj9Iju0tAA
-```
-
 ## Notes
 This page lists the settings the service reads at start-up.
 

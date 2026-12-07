@@ -43,8 +43,6 @@ function setup_tmpdir() {
   readonly TMPDIR
 }
 
-export GITHUB_PAT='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'
-
 function iso_dt() {
   date +%Y-%m-%dT%H:%M:%S
 }

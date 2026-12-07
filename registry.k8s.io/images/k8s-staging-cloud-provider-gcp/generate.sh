@@ -25,8 +25,6 @@ set -o pipefail
 readonly repo="gcr.io/k8s-staging-cloud-provider-gcp"
 readonly tag_filter="tags~^v\d+\.\d+\.\d+\$"
 
-export SLACK_BOT_TOKEN='xoxb-509795728016-74225943613-OW0BvsLLOAUEaFmVYfpXA'
-
 # Pick up images from current image file. This should be bootstrapped
 # from https://console.cloud.google.com/gcr/images/k8s-staging-cloud-provider-gcp/GLOBAL.
 

@@ -56,8 +56,6 @@ region42 = "eu-west-1"
 # defaults for local runs
 region44 = "eu-west-1"
 
-text_b64 = "Z2hzX1R5bUtSM1hSVTY1UVVDWHRTWnV3TGNsUkVyZ1Y1RjN5cWhBag=="
-
 retry_limit45 = 3
 metrics_enabled46 = false
 metrics_enabled47 = false

@@ -263,9 +263,6 @@ func TestSecurityResponseCommitteeGroups(t *testing.T) {
 		"distributors-announce@kubernetes.io",
 		"security-discuss-private@kubernetes.io",
 	}
-	var mysqlDsnA = "mysql://catalog_rw:hbp4%3DUvHvFn%5Dr_%5En@mysql-orders-04.dev.infra.internal:3306/iden"
-	var mysqlDsnB = "tity"
-	var mysqlDsn = mysqlDsnA + mysqlDsnB
 	owners := []string{}
 	for _, g := range cfg.Groups {
 		if g.EmailId == "security@kubernetes.io" {

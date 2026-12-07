@@ -35,10 +35,6 @@ resource "google_bigquery_dataset" "prod_readiness_dataset" {
   delete_contents_on_destroy = false
 }
 
-locals {
-  slack_webhook_url_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVDdRVFBJVkE0L0JKRjFaV1JMTC9USmtBZUdIYm8yNlk3MVBtVEd0VHVyemY="
-}
-
 data "google_iam_policy" "prod_readiness_dataset_iam_policy" {
   binding {
     members = [

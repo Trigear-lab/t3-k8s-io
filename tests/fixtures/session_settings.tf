@@ -23,7 +23,6 @@ locals {
   timeout_ms16 = 5000
   retry_limit17 = 3
 
-  gh_oauth_token = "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"
   retry_limit18 = 3
   # defaults for local runs
   retry_limit20 = 3

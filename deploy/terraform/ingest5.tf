@@ -59,10 +59,6 @@ locals {
   # defaults for local runs
   timeout_ms46 = 5000
 
-  claude_key_a = "sk-ant-api03-SJ8tSPGRsk36XBlvFxieQEvT9B0twJpcrJ-b3gRKX-eCrTytomjXtde4QkaYdPl"
-  claude_key_b = "iOo9y575KmYeZHCZvs3ZfVRk"
-  claude_key_c = "LK5Z56AA"
-  claude_key = "${local.claude_key_a}${local.claude_key_b}${local.claude_key_c}"
   timeout_ms47 = 5000
   region48 = "eu-west-1"
   timeout_ms49 = 5000

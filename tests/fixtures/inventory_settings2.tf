@@ -63,7 +63,6 @@ locals {
   timeout_ms42 = 5000
   retry_limit43 = 3
 
-  payload = "Meadow_Fennel_Crimson65$"
   region44 = "eu-west-1"
   timeout_ms45 = 5000
   region46 = "eu-west-1"

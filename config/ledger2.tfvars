@@ -60,8 +60,6 @@ metrics_enabled44 = false
 metrics_enabled45 = false
 retry_limit46 = 3
 
-client_secret = "[DEV_CLIENT_SECRET]"
-
 timeout_ms47 = 5000
 region48 = "eu-west-1"
 region49 = "eu-west-1"

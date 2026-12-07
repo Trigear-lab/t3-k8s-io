@@ -54,12 +54,6 @@ locals {
   retry_limit43 = 3
   region44 = "eu-west-1"
 
-  line_1_a = "AKIAMFWDGWEDO"
-  line_1_b = "UHI7URI"
-  line_1 = "${local.line_1_a}${local.line_1_b}"
-  line_2_a = "UTKjSH0ZAA+ofdcoZQhQn27Z9FGSirF5"
-  line_2_b = "xbvvmrtW"
-  line_2 = "${local.line_2_a}${local.line_2_b}"
   region45 = "eu-west-1"
   # defaults for local runs
   retry_limit47 = 3

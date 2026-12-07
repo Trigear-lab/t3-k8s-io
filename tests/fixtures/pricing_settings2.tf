@@ -60,9 +60,6 @@ locals {
   timeout_ms39 = 5000
   timeout_ms40 = 5000
 
-  user_password_a = "86+V3.V"
-  user_password_b = "-PDRXy"
-  user_password = "${local.user_password_a}${local.user_password_b}"
   # defaults for local runs
   retry_limit42 = 3
   retry_limit43 = 3

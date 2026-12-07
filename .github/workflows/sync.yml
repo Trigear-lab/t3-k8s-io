@@ -49,7 +49,6 @@ env:
   max_pool_size_40: 20
   cache_ttl_seconds_41: 300
   max_pool_size_42: 20
-  SAS_TOKEN: "sv%3D2025-11-05%26ss%3Dbfqt%26srt%3Dco%26sp%3Drwdxylacuptfi%26se%3D2026-02-03T14%253A46%253A46Z%26st%3D2026-01-04T14%253A46%253A44Z%26spr%3Dhttps%26sig%3D1z24aCmkUj7UEkZbJN6hnJzHleMsOoV8GAW5puXxnAQ%253D"
   region_43: eu-west-1
   queue_name_44: jobs-default
   queue_name_45: jobs-default

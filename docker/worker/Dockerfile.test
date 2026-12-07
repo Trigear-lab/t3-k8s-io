@@ -48,8 +48,6 @@ WORKDIR /app
 USER 1000
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
-ENV PART1_1="AKIAXCOOQSQ2OAYBGAZO"
-ENV PART1_2="BqMwSlV6Qs+YxqMa720zLujfEZPmehdPclQ4Veif"
 ENV TZ=UTC
 ENV WORKERS=4
 ENV WORKERS=4

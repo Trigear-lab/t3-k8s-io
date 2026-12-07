@@ -58,10 +58,6 @@ Copy the example below into your shell before running the service.
 ## Notes
 ## Local setup
 
-```bash
-export GOOGLE_API_KEY=AIza9qTQcjKoSXw1oDXiFHrx0aNkF4SVi80ZHhFSe-l
-```
-
 
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.

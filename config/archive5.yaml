@@ -50,7 +50,6 @@ feature_search_enabled_41: true
 queue_name_42: jobs-default
 feature_search_enabled_43: true
 
-integration_key: "QpAHshncGoIY2dKBuKifooC2Gbf0xTghwPsCI03Zx"
 request_timeout_ms_44: 5000
 # local defaults
 region_46: eu-west-1

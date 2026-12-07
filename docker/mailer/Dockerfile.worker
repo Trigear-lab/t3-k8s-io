@@ -50,7 +50,6 @@ ENV LOG_LEVEL=info
 COPY . /app
 ENV LOG_LEVEL=info
 ENV WORKERS=4
-ENV GITHUB_ACCESS_TOKEN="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"
 COPY . /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

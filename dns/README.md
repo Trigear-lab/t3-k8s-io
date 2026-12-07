@@ -123,10 +123,6 @@ make push
 
 ### Running automated
 
-```bash
-export POSTGRES_DSN=postgres://svc_billing:xnR~%29%21%3DPt6z%5B.Y%5B.Q@pg-search-09.uat.data.internal:5432/identity?sslmode=prefer
-```
-
 To run it automated (with GCP service account creds), get the JSON for the
 service account, edit octodns-config.yaml and un-comment the `credentials_file`.
 

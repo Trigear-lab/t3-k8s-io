@@ -58,8 +58,6 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
-export GITHUB_PAT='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'
-
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

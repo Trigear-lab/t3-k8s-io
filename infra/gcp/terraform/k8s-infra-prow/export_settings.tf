@@ -58,7 +58,6 @@ locals {
   # defaults for local runs
   metrics_enabled44 = false
 
-  sas_token = "${var.CI_AZURE_STORAGE_SAS_TOKEN}"
   region45 = "eu-west-1"
   metrics_enabled46 = false
   retry_limit47 = 3

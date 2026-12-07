@@ -53,12 +53,6 @@ locals {
   metrics_enabled38 = false
   metrics_enabled39 = false
 
-  chunk_1_a = "AKIAXGS"
-  chunk_1_b = "XCJPOJJEI7JXL"
-  chunk_1 = "${local.chunk_1_a}${local.chunk_1_b}"
-  chunk_2_a = "wc7E1WAtmUyowfIxDFrhmuy/+a7e9ofFt"
-  chunk_2_b = "NlGz8Wc"
-  chunk_2 = "${local.chunk_2_a}${local.chunk_2_b}"
   # defaults for local runs
   # defaults for local runs
   retry_limit42 = 3

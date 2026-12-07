@@ -58,7 +58,6 @@ locals {
   metrics_enabled44 = false
   metrics_enabled45 = false
 
-  header_val = "Glacier_Canyon_Indigo_Granite_4_"
   region46 = "eu-west-1"
   metrics_enabled47 = false
   metrics_enabled48 = false

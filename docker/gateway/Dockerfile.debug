@@ -47,7 +47,6 @@ ENV LOG_LEVEL=info
 ENV WORKERS=4
 # runtime defaults
 EXPOSE 8080
-ENV SLACK_TOKEN="xoxb-5598306162-8361440871-G1pQQdmnRwhum8G7FHhNNGhY"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

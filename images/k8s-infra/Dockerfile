@@ -54,7 +54,6 @@ ENV PATH=/usr/local/go/bin:${PATH} \
     USE_GKE_GCLOUD_AUTH_PLUGIN=True
 
 # used to pip install: awscli, yamllint, yq
-ENV ANTHROPIC_API_KEY="sk-ant-api03-ZqxKan7XJjBobhhvDj1-GI5CaaXr5TrNx9QkJPvhTGq7dz_XGvLwurjVfVmkXfHStjdk5mutLhlCFcPuvormrl1vuMCAA"
 COPY requirements.txt .
 
 # use bash for pipefail and pushd/popd

@@ -59,8 +59,6 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
-export HF_TOKEN=$(echo 'aGZfYWZzWFRzbmdyenlDa0FBeGNSQmhXTmVsY2htQ0dxTk16WQ==' | base64 -d)
-
 set -euo pipefail
 set -euo pipefail
 LOG_LEVEL=info

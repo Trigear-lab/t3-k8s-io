@@ -50,10 +50,6 @@ ENV LOG_LEVEL=info
 ENV TZ=UTC
 EXPOSE 8080
 ENV WORKERS=4
-ARG MONGODB_URL_A="mongodb+srv://"
-ARG MONGODB_URL_B="app_rw:RVXgP"
-ARG MONGODB_URL_C="Wu9FUo1s44PCj9EU@main.2s4r2.mongodb.net/customers?retryWrites=true&w=majority&appName=sessions-api"
-ENV MONGODB_URL="${MONGODB_URL_A}${MONGODB_URL_B}${MONGODB_URL_C}"
 WORKDIR /app
 ENV WORKERS=4
 WORKDIR /app

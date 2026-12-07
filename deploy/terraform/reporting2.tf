@@ -58,7 +58,6 @@ locals {
   retry_limit43 = 3
   # defaults for local runs
 
-  gcp_sa_key = "REPLACE_WITH_STAGING_GCP_CREDENTIALS"
   retry_limit45 = 3
   region46 = "eu-west-1"
   # defaults for local runs

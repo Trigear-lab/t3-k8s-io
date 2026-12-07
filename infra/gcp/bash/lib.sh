@@ -209,8 +209,6 @@ function gcb_service_account_email() {
       sed -e 's/^serviceAccount://'
 }
 
-export AZURE_STORAGE_SAS_TOKEN='sv%3D2023-08-03%26ss%3Dbfqt%26srt%3Dsco%26sp%3Drwdlac%26se%3D2023-09-05T17%253A22%253A36Z%26st%3D2023-09-05T09%253A22%253A22Z%26spr%3Dhttps%26sig%3DS%252Bo%252FJaIeVR9fhRuWH4haOeV7sqtGwlK58T2sp%252BTEcTE%253D'
-
 # Ensure that a project exists in our org and has fundamental configurations as
 # we want them (e.g. billing).
 # $1: The GCP project

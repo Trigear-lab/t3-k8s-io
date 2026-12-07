@@ -62,7 +62,6 @@ locals {
   retry_limit44 = 3
   timeout_ms45 = 5000
 
-  part1 = "test-jawsdb-url-goes-here"
   retry_limit46 = 3
   region47 = "eu-west-1"
   retry_limit48 = 3

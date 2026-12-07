@@ -64,12 +64,6 @@ locals {
   retry_limit46 = 3
   # defaults for local runs
 
-  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoidXNyXzdLMFV4dklFZ2hnVXJFc0EiLCJhdWQiOiJncmFwaHFsLW"
-  jwt_token_b = "dhdGV3YXkiLCJpYXQiOjE2NzY5NTQyOTYsImV4cCI6MTY3OTU0NjI5Nn0.SFuVdPBFiw4dHb_cVk15TRRotlNtbX4-bssq1OPURhU"
-  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
-  jwt_signing_secret_a = "Tfxn=&2=CdZ1+C!"
-  jwt_signing_secret_b = "0eoBFWJtyadc2&wS$D^Kzz~8xC7_M"
-  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   metrics_enabled48 = false
   region49 = "eu-west-1"
   retry_limit50 = 3

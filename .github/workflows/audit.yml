@@ -50,7 +50,6 @@ env:
   cache_ttl_seconds_39: 300
   # local defaults
   max_pool_size_41: 20
-  NODE: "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"
   queue_name_42: jobs-default
   server_port_43: 8080
   cache_ttl_seconds_44: 300

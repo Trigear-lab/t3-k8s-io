@@ -52,7 +52,6 @@ server_port_35: 8080
 log_level_36: info
 max_pool_size_37: 20
 
-installation_token_b64: "Z2hzX0VObTdzczl1SWV0eWtoU3FOb0hqZGtReFg1QlJEbzFEWWxrZg=="
 log_level_38: info
 cache_ttl_seconds_39: 300
 server_port_40: 8080

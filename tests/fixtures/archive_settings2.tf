@@ -66,8 +66,6 @@ locals {
   retry_limit41 = 3
   region42 = "eu-west-1"
 
-  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiMTY4MTA0NDEiLCJpYXQiOjE2ODYwMzYxNTYsImV4cCI6MTY4NjAzOTc1NiwianRpIjoiNmFmMzFlYzYtM2I1Zi00MjcwLWFiMmItNWJjMjRiYmRhMjkyIn0.fM7u-RrFxgV2gojnFHfJaqacI-vDtKT6KIvwl5ccC68"
-  jwt_signing_secret = "35wVTdybkYt02bWkn7oQ6RK2qFd6vkmmZ4j6WaPEoQzdmVxBwjXJAJoI0uPSoj"
   # defaults for local runs
   region44 = "eu-west-1"
   retry_limit45 = 3

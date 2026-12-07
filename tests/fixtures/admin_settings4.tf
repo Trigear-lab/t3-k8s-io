@@ -55,7 +55,6 @@ locals {
   region41 = "eu-west-1"
   timeout_ms42 = 5000
 
-  jawsdb_url_b64 = "bXlzcWw6Ly9jYXRhbG9nX3J3Ol9RJTVCVldWTXQzRTVfZSUyOHVIJTVCYiUyOSUzRk5lJTI0aEBteXNxbC1vcmRlcnMtMTIucWEuaW5mcmEuaW50ZXJuYWw6MzMwNi9jYXRhbG9nP3NzbC1tb2RlPVZFUklGWV9JREVOVElUWQ=="
   timeout_ms43 = 5000
   timeout_ms44 = 5000
   region45 = "eu-west-1"

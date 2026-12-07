@@ -51,7 +51,6 @@ ENV TZ=UTC
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
-ENV ITEM_B64="eG94Yi0xMDgyODUxNjQzOC03MzkwMDcwMTUyLTdoSlk0NWJLRVZQWUNOM2lTVWt6cmoweg=="
 WORKDIR /app
 EXPOSE 8080
 ENV TZ=UTC

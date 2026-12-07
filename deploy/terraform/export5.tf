@@ -60,7 +60,6 @@ locals {
   retry_limit43 = 3
   # defaults for local runs
 
-  anthropic_api_key = "sk-ant-api03-8pfoYf3uuI9Q2Ib5tiv8LbyflbJT1Ww_TnQOhRaDGZRxs2qb7C6As0vo7jfpXRXdAbdO-Pud4oL_3d88YAFlSRT1hjn-8AA"
   metrics_enabled45 = false
   timeout_ms46 = 5000
   timeout_ms47 = 5000

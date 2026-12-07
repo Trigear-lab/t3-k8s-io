@@ -31,11 +31,6 @@ terraform init -upgrade
 **4. Check the `variables.tf` file**
 <br> Open the `variables.tf` file to review all the available variables. This file lists all customizable inputs for your Terraform configuration.
 
-```bash
-export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6InVzcl94cmxHMXFNYklpbWtWRWlrIiwiaWF0IjoxNzc0NjA5MTMwLCJleHAiOjE3NzQ2Mzc5MzB9.UgdbN_H7mg78GP84qZiXiJZvfSuRsX-ersrR5khVwUQ
-export JWT_SIGNING_SECRET=IJTfNx33uMNxTLw2lb1xRKFW00QsMlBbQ
-```
-
 `ibmcloud_api_key` is the only required variable that you must set in order to proceed. You can set this key either by adding it to your `var.tfvars` file or by exporting it as an environment variable.
 
 **Option 1:** Set in `var.tfvars` file

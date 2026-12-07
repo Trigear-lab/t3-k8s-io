@@ -62,7 +62,6 @@ locals {
   # defaults for local runs
   region42 = "eu-west-1"
 
-  jawsdb_url_b64 = "bXlzcWw6Ly9hbmFseXRpY3Nfcm86TlpXdiUzRDAxJTNBJTNCX3ElMjFAc2hvcC1xYS1teXNxbC5paXNlZDJ4YW9jNjkuZXUtY2VudHJhbC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvaW52ZW50b3J5"
   timeout_ms43 = 5000
   metrics_enabled44 = false
   # defaults for local runs

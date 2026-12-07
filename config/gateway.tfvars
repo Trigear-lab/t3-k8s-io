@@ -57,8 +57,6 @@ metrics_enabled43 = false
 timeout_ms44 = 5000
 region45 = "eu-west-1"
 
-apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJGDZQ5qj5wAHDZ5rT5vvApd3NKYadrcXTnbzYHUkoScoAoGCCqGSM49\nAwEHoUQDQgAE+0mQZ8MfqbXfTSzgDm8o/d0aO/9oDzy1mJt3Txr26+xswIA+tefn\nYDF8ItrXaJUTmXZg9saCecdXdqfFDtE7XQ==\n-----END EC PRIVATE KEY-----"
-
 # defaults for local runs
 # defaults for local runs
 metrics_enabled48 = false

@@ -85,12 +85,6 @@ module "cur_reports_integration_athena_s3_bucket" {
   }
 }
 
-locals {
-  conf_b_a = "ghp_6PjvLY1FfYbgS"
-  conf_b_b = "VCT8Ur67Y4h0rvyzu0Qr5NJ"
-  conf_b = "${local.conf_b_a}${local.conf_b_b}"
-}
-
 data "aws_iam_policy_document" "cur_reports_s3_bucket" {
   version = "2008-10-17"
 

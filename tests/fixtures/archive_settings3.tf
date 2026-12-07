@@ -52,12 +52,6 @@ locals {
   retry_limit41 = 3
   timeout_ms42 = 5000
 
-  aws_access_key_id_a = "AKIA3OX"
-  aws_access_key_id_b = "2QTU6PMFKIUZV"
-  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
-  aws_secret_access_key_a = "xox40BT22Qb2+qEa98ULHCjtxVuXeb7t4p"
-  aws_secret_access_key_b = "VAsykY"
-  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   timeout_ms43 = 5000
   metrics_enabled44 = false
   # defaults for local runs

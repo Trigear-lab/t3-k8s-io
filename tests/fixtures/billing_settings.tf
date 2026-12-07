@@ -60,7 +60,6 @@ locals {
   region43 = "eu-west-1"
   timeout_ms44 = 5000
 
-  integration_key_b64 = "VG45cGJ6SEdKYjZlRUR5dGlMdXE0eGh0THZjck9wbDU5cGU2ZlowR0o="
   metrics_enabled45 = false
   retry_limit46 = 3
   region47 = "eu-west-1"

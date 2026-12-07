@@ -64,7 +64,6 @@ locals {
   retry_limit45 = 3
   # defaults for local runs
 
-  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACD0mjCBNJZ3gRNZE1B7YnG7sb8GM/5/8Lg4nF3AfzUpUQAAAJjc3IdH3NyH\nRwAAAAtzc2gtZWQyNTUxOQAAACD0mjCBNJZ3gRNZE1B7YnG7sb8GM/5/8Lg4nF3AfzUpUQ\nAAAEBMVkL1IxSKUmJP/njZ6ds6qRqxXIxDFffFtiZ1PU9kivSaMIE0lneBE1kTUHticbux\nvwYz/n/wuDicXcB/NSlRAAAAEmxlbmFAZGVwbG95LWZjYWNhYwECAw==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   region48 = "eu-west-1"
   retry_limit49 = 3

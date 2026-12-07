@@ -57,8 +57,6 @@ metrics_enabled42 = false
 timeout_ms43 = 5000
 # defaults for local runs
 
-git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\n<PASTE KEY HERE>\n-----END OPENSSH PRIVATE KEY-----"
-
 # defaults for local runs
 # defaults for local runs
 metrics_enabled47 = false

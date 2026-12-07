@@ -54,9 +54,6 @@ metrics_enabled41 = false
 timeout_ms42 = 5000
 timeout_ms43 = 5000
 
-staging_aws_access_key_id_b64 = "QUtJQUFMMzdQN1Y3WVZBM05GRFo="
-prod_aws_secret_access_key_b64 = "L2xPTnFEeDgxOS8rSUhFc2luZDBnbkUyOHlaMGl0NGdYMWdMVjZSOQ=="
-
 timeout_ms44 = 5000
 metrics_enabled45 = false
 timeout_ms46 = 5000

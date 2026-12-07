@@ -56,8 +56,6 @@ metrics_enabled43 = false
 timeout_ms44 = 5000
 metrics_enabled45 = false
 
-bearer_token = "2d5bc25f0b49b19397d0e6d691864b8a"
-
 metrics_enabled46 = false
 retry_limit47 = 3
 retry_limit48 = 3

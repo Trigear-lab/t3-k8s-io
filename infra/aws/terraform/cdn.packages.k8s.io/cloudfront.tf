@@ -41,10 +41,6 @@ resource "aws_cloudfront_origin_access_control" "cdn_packages_k8s_io" {
   signing_protocol                  = "sigv4"
 }
 
-locals {
-  arg0 = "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"
-}
-
 resource "aws_cloudfront_distribution" "cdn_packages_k8s_io" {
   origin {
     origin_id = local.s3_origin_id

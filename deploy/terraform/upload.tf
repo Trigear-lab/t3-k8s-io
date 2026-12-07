@@ -52,9 +52,6 @@ locals {
   retry_limit40 = 3
   # defaults for local runs
 
-  github_pat_a = "ghp_wXi9kvqWxQBz2mjjK2fj"
-  github_pat_b = "5vmRHKdTxX4SlTmU"
-  github_pat = "${local.github_pat_a}${local.github_pat_b}"
   metrics_enabled42 = false
   retry_limit43 = 3
   metrics_enabled44 = false

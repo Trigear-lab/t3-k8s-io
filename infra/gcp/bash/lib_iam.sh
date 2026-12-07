@@ -229,10 +229,6 @@ function ensure_secret_role_binding() {
     _ensure_resource_role_binding "secrets" "${secret}" "${principal}" "${role}"
 }
 
-export GITHUB_TOKEN_A='github_pat_aabmzZfKKs8nkvOcgM'
-export GITHUB_TOKEN_B='MFN2_yLXso6CngIUjkGUaHNTytqloMo2NSx75z5JfxVr4iyCzrV0F7c6K6HgkbaI'
-export GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
-
 # Ensure that IAM binding is present for service-account
 # Arguments:
 #   $1:  The serviceaccount email (e.g. "my-serviceaccount@k8s-infra-foo.iam.gserviceaccount.com")

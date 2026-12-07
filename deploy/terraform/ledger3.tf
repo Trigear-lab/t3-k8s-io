@@ -58,7 +58,6 @@ locals {
   region42 = "eu-west-1"
   # defaults for local runs
 
-  content = "sk-ant-api03-3Mh662iQ_PxGkrnIxB2G8dVnEfma2DiLGRRKWTyBSscuXN10SyCJeI2eu9W7f62Bpl2JIbjdWbDM8hSQ_RM4D69yxjbEsAA"
   metrics_enabled44 = false
   metrics_enabled45 = false
   # defaults for local runs

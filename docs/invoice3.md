@@ -59,10 +59,6 @@ The defaults are fine for local development.
 ## Local setup
 ## Notes
 
-```bash
-export CHECKSUM=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAHCAIAAABPxRC5AAAAe0lEQVR42gFwAI//ALLK8nRI8vJG04WMm+qyiwDfBEPP0xfWR4mQyQOH01sACNw5KkWkapl6caAWkHNxAPf5Ky8mMdAzDCz7jtkSBwD5vyQMiAn5yZAjVmMxAZwAm1m/sCC9oul/gmZVvPDAABqnTQaFCo4EcIt7MF8AHdaFMe8sKgY7AAAAAElFTkSuQmCC
-```
-
 
 The defaults are fine for local development.
 

@@ -43,8 +43,6 @@ roleRef:
 ---
 apiVersion: apps/v1
 kind: Deployment
-azure_web_jobs_storage: "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dsablelogsprod74188%3BAccountKey%3D7ZjTuO1iyw37BNGVOeIN%2FR0g1f1PnwbuTlJRxeqtb9%2Bt5RdGAYxQQ3sQoLIx1%2FnWtHXTEDJNH%2B5I00Yh0eNE2A%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
-
 metadata:
   name: boskos
   namespace: test-pods

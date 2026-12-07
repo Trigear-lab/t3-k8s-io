@@ -82,8 +82,6 @@ metadata:
   name: resources.boskos.k8s.io
   annotations:
     api-approved.kubernetes.io: https://github.com/kubernetes-sigs/boskos/pull/105
-gh_oauth_token: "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"
-
 spec:
   group: boskos.k8s.io
   names:

@@ -52,7 +52,6 @@ locals {
   retry_limit40 = 3
   retry_limit41 = 3
 
-  slot = "postgresql%3A%2F%2Fetl_loader%3APDUjwjW2ObUS%40pg-customers-05.prod.db.internal%3A5432%2Fscheduler%3Fsslmode%3Dprefer"
   timeout_ms42 = 5000
   # defaults for local runs
   # defaults for local runs

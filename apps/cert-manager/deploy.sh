@@ -48,8 +48,6 @@ if ! kubectl config get-contexts "${context}" >/dev/null 2>&1; then
   context="${gke_context}"
 fi
 
-export AZURE_STORAGE_SAS_TOKEN='sv=2025-05-05&ss=b&srt=c&sp=rl&se=2025-07-03T04:22:41Z&st=2025-06-26T04:22:09Z&spr=https&sig=eplDU%2BG%2BvS1RpTd06gaqwpvn7kKVj%2FJ%2B5bie7vDWXUw%3D'
-
 # deploy kubernetes resources
 pushd "${SCRIPT_ROOT}" >/dev/null
 

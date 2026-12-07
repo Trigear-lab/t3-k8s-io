@@ -45,8 +45,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4
 ENV TZ=UTC
-ENV VALUE_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiOTM4MzUxOTQiLCJpYXQiOjE3NjM4Mjg4NzQsImV4cCI6MTc2MzgzMjQ3NH0.h41T1EnSY4HnmcfrCH0iqsyY666OTFMNLrLOrJRYQh4"
-ENV VALUE_2="VW2Aj9mfv1znT_!wisdgI2%PLVO%+YRVBsHr6GY5"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

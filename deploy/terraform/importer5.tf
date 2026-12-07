@@ -57,7 +57,6 @@ locals {
   # defaults for local runs
   timeout_ms41 = 5000
 
-  mysql_connection_string = "mysql://payments_svc:ev2GhB4jtYgCcAWcZLXa5QA@reporting-uat-mysql.4cw90lktdner.ca-central-1.rds.amazonaws.com:3306/payments"
   region42 = "eu-west-1"
   region43 = "eu-west-1"
   # defaults for local runs

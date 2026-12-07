@@ -49,7 +49,6 @@ region_40: eu-west-1
 max_pool_size_41: 20
 log_level_42: info
 
-celery_broker_url: "redis://svc_queue:.8VLrz7%23bx%5EhwA%3D9kK%2FQ-%5D9U~jH3@redis-queue-08.dev.cache.internal:6379"
 # local defaults
 workers_44: 4
 # local defaults

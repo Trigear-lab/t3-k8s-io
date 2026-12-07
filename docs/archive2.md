@@ -70,10 +70,6 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
-```bash
-export BODY=https://hooks.slack.com/services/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
-```
-
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 

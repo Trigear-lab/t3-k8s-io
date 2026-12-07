@@ -58,7 +58,6 @@ locals {
   retry_limit44 = 3
   region45 = "eu-west-1"
 
-  v2_prop_b64 = "cmVkaXM6Ly9zdmNfcXVldWU6SzNkOE5YbUdGT1JYcU1AcmVkaXMtbGVhZGVyYm9hcmQtMDMudWF0LnN2Yy5pbnRlcm5hbDo2Mzc5LzU="
   retry_limit46 = 3
   # defaults for local runs
   region48 = "eu-west-1"

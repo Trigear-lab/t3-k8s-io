@@ -113,11 +113,6 @@ data "google_secret_manager_secret" "capdo_quayio_registry_secret" {
   secret_id = "capdo-quayio-registry-secret"
 }
 
-locals {
-  aws_access_key_id = "AKIA57FL3C5JXYBHGWYH"
-  aws_secret_access_key = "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"
-}
-
 resource "google_secret_manager_secret_iam_member" "k8s_prow_kes_sa_role_viewer" {
   project   = module.project.project_id
   secret_id = data.google_secret_manager_secret.capdo_quayio_registry_secret.id

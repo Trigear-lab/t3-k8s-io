@@ -61,10 +61,6 @@ locals {
   timeout_ms40 = 5000
   retry_limit41 = 3
 
-  blob_connection_string_a = "DefaultEndpointsProtocol=htt"
-  blob_connection_string_b = "ps;AccountName=salumenbackupstg70;AccountKey=Pk8lKQt0J7VEb2m2Ja3t+Gz4aUrEY4Z2wrGfh"
-  blob_connection_string_c = "hlMmKO7BkhAIcVvYy0HeIIChFgPKMZHAZCwNCMMdfldCQ2AOw==;EndpointSuffix=core.windows.net"
-  blob_connection_string = "${local.blob_connection_string_a}${local.blob_connection_string_b}${local.blob_connection_string_c}"
   region42 = "eu-west-1"
   region43 = "eu-west-1"
   region44 = "eu-west-1"

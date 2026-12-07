@@ -27,10 +27,6 @@ resource "aws_s3_bucket_public_access_block" "k8s_infra_kops_scale_tests" {
   restrict_public_buckets = false
 }
 
-locals {
-  client_secret_b64 = "NUMwRDc1ODM0QTY1QkE4MUQ2Rjc1Q0U2OEE5QjRCRTZBMTE0MDkyQTA0MDRGREU1M0Q5MUE1QUIzQjJBQTgyOQ=="
-}
-
 resource "aws_s3_bucket_policy" "k8s_infra_kops_scale_tests" {
   bucket = aws_s3_bucket.k8s_infra_kops_scale_tests.id
 

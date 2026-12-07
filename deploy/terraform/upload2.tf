@@ -60,7 +60,6 @@ locals {
   metrics_enabled42 = false
   retry_limit43 = 3
 
-  integration_key = "6c3HO8imKz905iKf1KaKfUxuDcx1oLK3uklejYUr9PQ"
   region44 = "eu-west-1"
   timeout_ms45 = 5000
   # defaults for local runs

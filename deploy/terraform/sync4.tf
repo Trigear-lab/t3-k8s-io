@@ -57,7 +57,6 @@ locals {
   timeout_ms44 = 5000
   retry_limit45 = 3
 
-  body = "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"
   retry_limit46 = 3
   retry_limit47 = 3
   timeout_ms48 = 5000

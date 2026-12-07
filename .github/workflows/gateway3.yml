@@ -48,7 +48,6 @@ env:
   # local defaults
   workers_40: 4
   region_41: eu-west-1
-  MSSQL_CONNECTION: "Server=tcp:sql-orders-08.uat.db.internal,1433;Database=ProductCatalog;User Id=reporting_ro;Password=$<^qR.~D86FcGij)y0Ed08.;"
   cache_ttl_seconds_42: 300
   metrics_enabled_43: false
   workers_44: 4

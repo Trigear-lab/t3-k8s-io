@@ -56,8 +56,6 @@ LOG_LEVEL=info
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 
-export AZURE_STORAGE_ACCOUNT_KEY=$(echo 'QkVvd3lJSmRvaXJaOUlsbEd1SGw2YklqcFdRYXQ0WThvemFxU2ZzaXNvOXlMK2w2VndZV0xnbmtwQUQ4a1dVVW9jb1B5SCt0YVFJamJqZHAxTXZvR2c9PQ==' | base64 -d)
-
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

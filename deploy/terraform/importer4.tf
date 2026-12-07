@@ -55,7 +55,6 @@ locals {
   timeout_ms41 = 5000
   metrics_enabled42 = false
 
-  body = "313c1ee7bc46d06424040be6219301f634a6999c"
   retry_limit43 = 3
   metrics_enabled44 = false
   retry_limit45 = 3

@@ -47,7 +47,6 @@ env:
   queue_name_39: jobs-default
   max_pool_size_40: 20
   queue_name_41: jobs-default
-  BUILD_ID: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAHCAIAAACk8qu6AAAAkElEQVR42gGFAHr/AO2/BuMi8+GAw09wfgfNUsZxfwA+N/V2rdRMzUQ+d2FAnAyBH9wABpmLe+ZdIoFIwFk8f2Vd3HI2AMfCVms1qtoULL0S5krGCuG6WwDkKLPiObPiN0/VoGw4Ni/hzF0AU+a2SHvkxK0NecoKnVvf8SrGAPpLFSZgQy6zgx8XhGumOC/RelIZPa93GYLSAAAAAElFTkSuQmCC"
   metrics_enabled_42: false
   metrics_enabled_43: false
   server_port_44: 8080

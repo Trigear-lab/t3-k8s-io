@@ -55,7 +55,6 @@ locals {
   # defaults for local runs
   region42 = "eu-west-1"
 
-  account_key_b64 = "REM5R2xiL251Z1dMOUU2UlRhb0tteEh6N0VyQmdMeElrQ0xabGhNM3pmTEFxd3JwSDZGR1AyUDJ1L3I1eEMyV3M1YVlXWTBRV2tsdSt1Z0w5VkRVYnc9PQ=="
   # defaults for local runs
   timeout_ms44 = 5000
   metrics_enabled45 = false

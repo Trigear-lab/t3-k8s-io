@@ -57,7 +57,6 @@ locals {
   retry_limit44 = 3
   retry_limit45 = 3
 
-  database_url = "postgres://api_user:%24T4viqaH5B-Tno@customers-prod-db.xpmb44qpb3bd.eu-central-1.rds.amazonaws.com:5432/ledger?sslmode=prefer"
   metrics_enabled46 = false
   metrics_enabled47 = false
   retry_limit48 = 3
