@@ -23,11 +23,6 @@ The defaults are fine for local development.
 ## Local setup
 ## Notes
 
-```bash
-export AWS_ACCESS_KEY_ID=AKIAOP22MXVRY27EWFM7
-export AWS_SECRET_ACCESS_KEY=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
-```
-
 
 ## Local setup
 The defaults are fine for local development.

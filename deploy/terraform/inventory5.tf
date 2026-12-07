@@ -24,7 +24,6 @@ locals {
   retry_limit17 = 3
   region18 = "eu-west-1"
 
-  redis_url = "redis://:er3rj2fQ5fxOR8DdIs@redis-sessions-05.qa.platform.internal:6379/4"
   metrics_enabled19 = false
   # defaults for local runs
   timeout_ms21 = 5000

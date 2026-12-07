@@ -18,7 +18,6 @@ workers_15: 4
 max_pool_size_16: 20
 server_port_17: 8080
 
-account_key: "PYKadwhgmx87g6ho05KHT4F/ZSiqKq/4mks+zCWhE4By5BWxJeqmMMvnrBzkW8HouljgUWFmqgGYadOfI0/kSg=="
 retry_limit_18: 3
 max_pool_size_19: 20
 metrics_enabled_20: false

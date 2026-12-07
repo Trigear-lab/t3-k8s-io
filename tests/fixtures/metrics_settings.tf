@@ -23,10 +23,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=sabeaconassetsdev6q6nc;AccountKey=o11SNR+cv9HRVK2yV38VoLSjk4aBvzz82CUSVBRAM4c9CmJaoiC"
-  storage_connection_string_b = "EHiHqKXgARbXccoE95arBURdtC/d80dow8A==;EndpointSuffix=core.wind"
-  storage_connection_string_c = "ows.net"
-  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   timeout_ms18 = 5000
   retry_limit19 = 3
   timeout_ms20 = 5000

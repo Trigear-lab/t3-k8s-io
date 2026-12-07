@@ -18,7 +18,6 @@ region_15: eu-west-1
 server_port_16: 8080
 server_port_17: 8080
 
-client_secret: "UIg0Q~rDg~ykDoIc_VbtvVcAFrBDyjY77EzjYj0u"
 max_pool_size_18: 20
 retry_limit_19: 3
 metrics_enabled_20: false

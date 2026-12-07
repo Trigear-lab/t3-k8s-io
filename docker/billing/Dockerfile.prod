@@ -18,8 +18,6 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY . /app
-ENV BODY_1="AKIAF4VN6DQAHNDY3G4J"
-ENV BODY_2="MNP8tRSZIJ9SnPmKTH9WKHHCVdSlDZWxtdrv5vH7"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

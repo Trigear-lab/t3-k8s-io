@@ -16,7 +16,6 @@ ENV TZ=UTC
 ENV TZ=UTC
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
-ENV LABEL="Server%3Dtcp%3Acatalog-dev-sql-zpdvzy3.database.windows.net%2C1433%3BInitial%20Catalog%3DProductCatalog%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dapp_svc%3BPassword%3DX%3FqtjzY-%23Noyk8Z%24S%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
 # runtime defaults
 WORKDIR /app
 EXPOSE 8080

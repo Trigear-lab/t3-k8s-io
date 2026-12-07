@@ -24,7 +24,6 @@ locals {
   # defaults for local runs
   region18 = "eu-west-1"
 
-  google_api_key_b64 = "QUl6YVJORjJMZUFsVnVOcmFlV21vMVFqaUpDVWVkRUZrd1lFbXhB"
   metrics_enabled19 = false
   timeout_ms20 = 5000
   metrics_enabled21 = false

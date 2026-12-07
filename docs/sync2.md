@@ -25,10 +25,6 @@ Copy the example below into your shell before running the service.
 ## Notes
 The defaults are fine for local development.
 
-```bash
-export JAWSDB_URL=mysql://catalog_rw:YlxzGOb69txKJUOm1@payments-staging-mysql.6iwlkah92zsw.ap-south-1.rds.amazonaws.com:3306/catalog?ssl-mode=VERIFY_IDENTITY
-```
-
 Restart the service after changing any value.
 
 The defaults are fine for local development.

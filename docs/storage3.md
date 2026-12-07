@@ -26,10 +26,6 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
 
-```bash
-export OPENAI_API_KEY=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
-```
-
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 

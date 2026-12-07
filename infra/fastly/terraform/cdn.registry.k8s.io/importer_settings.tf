@@ -23,7 +23,6 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
-  firebase_api_key = "AIzagmZaj5D3EkKtDq2vSIRungZKPge7gOlq9uc"
   retry_limit18 = 3
   # defaults for local runs
   retry_limit20 = 3

@@ -23,7 +23,6 @@ locals {
   timeout_ms16 = 5000
   timeout_ms17 = 5000
 
-  data = "rediss://:efAqCgbEMnCOCDd1M7qZ6d7qYxcs@redis-cache-04.staging.platform.internal:6379"
   # defaults for local runs
   timeout_ms19 = 5000
   metrics_enabled20 = false

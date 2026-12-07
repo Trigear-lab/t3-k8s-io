@@ -26,7 +26,6 @@ locals {
   metrics_enabled16 = false
   region17 = "eu-west-1"
 
-  west_ref = "AIzatoS267DXItqRiBNfd6HUsYlsBhONaujZ-le"
   metrics_enabled18 = false
   retry_limit19 = 3
   metrics_enabled20 = false

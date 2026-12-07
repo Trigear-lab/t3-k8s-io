@@ -25,7 +25,6 @@ locals {
   region16 = "eu-west-1"
   retry_limit17 = 3
 
-  gh_oauth_token = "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"
   retry_limit18 = 3
   metrics_enabled19 = false
   metrics_enabled20 = false

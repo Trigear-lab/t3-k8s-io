@@ -18,10 +18,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 WORKDIR /app
-ARG APNS_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIC5R0RHSNQ7McWFJV18HDP/enzdj0T7p+6Q6LGeyw2P9oAoGCCqGSM49\nAwEHoUQDQgAEz4U6YXQreE4onfwjx2bKDCeIT9NJjUXDEucXP5XQG11Qn6yEiVNt\nildQ+ibN0ZJZGALT5zELuePGgGXdnJfOXw==\n-----END EC P"
-ARG APNS_KEY_B="RIVATE KEY"
-ARG APNS_KEY_C="-----"
-ENV APNS_KEY="${APNS_KEY_A}${APNS_KEY_B}${APNS_KEY_C}"
 # runtime defaults
 WORKDIR /app
 # runtime defaults

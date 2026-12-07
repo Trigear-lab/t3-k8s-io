@@ -27,7 +27,6 @@ locals {
   region18 = "eu-west-1"
   region19 = "eu-west-1"
 
-  redis_uri = "redis://:%25%25YexV%2FnV%25L2%21rG%5BJEs2n@redis-sessions-03.qa.svc.internal:6379"
   # defaults for local runs
   timeout_ms21 = 5000
   metrics_enabled22 = false

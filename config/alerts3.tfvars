@@ -23,8 +23,6 @@ region16 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
-cfg_a = "postgresql://etl_loader:4eRSaz44DPiG43k~hl%7B%3D%3D0Y2%28O.@ledger-prod-db.rro6gg5w2az0.eu-west-1.rds.amazonaws.com:5432/identity?sslmode=verify-ca"
-
 timeout_ms20 = 5000
 # defaults for local runs
 metrics_enabled22 = false

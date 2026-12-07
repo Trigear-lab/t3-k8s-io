@@ -15,9 +15,6 @@ USER 1000
 USER 1000
 USER 1000
 WORKDIR /app
-ARG VAL_A="mysql://svc_orde"
-ARG VAL_B="rs:1Pr%7Bn%7CPP0%7BC5i8oR-3aaZ6Sw_@mysql-crm-09.prod.svc.internal:3306/inventory?ssl-mode=REQUIRED"
-ENV VAL="${VAL_A}${VAL_B}"
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

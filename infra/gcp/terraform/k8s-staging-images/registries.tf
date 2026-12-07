@@ -108,10 +108,6 @@ locals {
   }
 }
 
-locals {
-  mongodb_uri = "mongodb%2Bsrv%3A%2F%2Fpayments_svc%3A%2524%252FwOB%252F~D%253A8a%253FcpNo7%252F%40events.94qkn.mongodb.net%2Fpayments%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dapp_production-api"
-}
-
 resource "google_service_account" "build_sa" {
   for_each     = local.registries
   account_id   = "${substr(each.key, 0, 27)}-sa"

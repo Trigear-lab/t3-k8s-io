@@ -22,7 +22,6 @@ locals {
   retry_limit15 = 3
   timeout_ms16 = 5000
 
-  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIC54bfvHbBx1Eo9bVMNKCpbFfocclbHWAjdngYCRCXxJoAoGCCqGSM49\nAwEHoUQDQgAEB5Rd4lydwIK9rDF1uK0lAklYwEp4jZ5AVnbLuJeq4YwAWRYsNfe5\nrm0/Jcn93yMli/i0leY42KNHJ3i0W0Dm/w==\n-----END EC PRIVATE KEY-----"
   timeout_ms17 = 5000
   metrics_enabled18 = false
   # defaults for local runs

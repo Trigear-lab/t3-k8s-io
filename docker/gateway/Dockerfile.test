@@ -17,7 +17,6 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
-ENV AZURE_WEB_JOBS_STORAGE="changeme-dev-azure-storage-connection-string"
 # runtime defaults
 # runtime defaults
 WORKDIR /app

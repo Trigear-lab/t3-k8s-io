@@ -24,8 +24,6 @@ retry_limit18 = 3
 timeout_ms19 = 5000
 region20 = "eu-west-1"
 
-value_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVEhCRDUyQ081L0JWUzg4WlVRUzBCL2ExbE1VYXE0ME5wZUdpdk5XclAzbDhkMQ=="
-
 timeout_ms21 = 5000
 retry_limit22 = 3
 retry_limit23 = 3

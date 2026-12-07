@@ -25,7 +25,6 @@ locals {
   timeout_ms18 = 5000
   timeout_ms19 = 5000
 
-  default_field = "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"
   # defaults for local runs
   metrics_enabled21 = false
   metrics_enabled22 = false

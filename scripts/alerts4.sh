@@ -22,10 +22,6 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
-export HF_TOKEN_A='hf_VgpJsApLsOzMZSZDQph'
-export HF_TOKEN_B='vWjmcNEiYYeaLHI'
-export HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}"
-
 REGION=eu-west-1
 REGION=eu-west-1
 set -euo pipefail

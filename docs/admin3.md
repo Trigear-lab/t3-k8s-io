@@ -26,10 +26,6 @@ Restart the service after changing any value.
 
 This page lists the settings the service reads at start-up.
 
-```bash
-export DATABASE_URL=postgresql://svc_orders:t%5DnGu%7B7%5EzZt%7DxUE6%2CeYm~%24Y@billing-staging-db.84s2m0ca14m4.eu-west-2.rds.amazonaws.com:5432/reporting?sslmode=prefer
-```
-
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

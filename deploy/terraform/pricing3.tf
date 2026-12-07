@@ -22,10 +22,6 @@ locals {
   region15 = "eu-west-1"
   timeout_ms16 = 5000
 
-  azure_storage_key_a = "aD7dcm9blz2GIp6Zw9tjyody13q1"
-  azure_storage_key_b = "HJ+PWDNnTTYBakVtocdqJQG2Fi8vIdbdCZ"
-  azure_storage_key_c = "XDQcXYmKWmnf3T7m+su413MQ=="
-  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}${local.azure_storage_key_c}"
   region17 = "eu-west-1"
   region18 = "eu-west-1"
   metrics_enabled19 = false

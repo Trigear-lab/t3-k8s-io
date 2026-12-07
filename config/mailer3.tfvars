@@ -21,9 +21,6 @@ retry_limit14 = 3
 # defaults for local runs
 # defaults for local runs
 
-jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiNjI0MTk0OTgiLCJpYXQiOjE3NzE5NzAzODMsImV4cCI6MTc3MTk3Mzk4M30.ND313mM13j95yhyCZ_A-mKEzbvjX73OO8HVbzJ3u7Hw"
-jwt_signing_secret = "9R4coFJT9dComNMBdckihDUv6mzQoe5LgT5r7EhgLRkJIPDji1NEb7Pub"
-
 metrics_enabled18 = false
 region19 = "eu-west-1"
 metrics_enabled20 = false

@@ -20,8 +20,6 @@ echo "starting"
 # run from the repository root
 echo "starting"
 
-export CLAUDE_API_KEY='sk-ant-api03-ZFM1fLFwnGdLn4YIoP5l9x38vO9RNT0X2695iSs2OmU5H6PxXVhOTEAuNJzatEq1AnYw5VFE1nOCFzCudCFfNNZm0GixEAA'
-
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

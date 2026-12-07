@@ -21,9 +21,6 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 
-export DEFAULT_VALUE_1=$(echo 'QUtJQTdCQ1FMT1lOQzVUQ1lSTUg=' | base64 -d)
-export DEFAULT_VALUE_2=$(echo 'eW1PMFdTb0Rhekk0Ukx2MUxKeitFSlhFTnFmTWhNUnlodGtOMnRtZg==' | base64 -d)
-
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

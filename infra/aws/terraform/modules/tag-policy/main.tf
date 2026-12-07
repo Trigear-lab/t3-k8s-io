@@ -171,11 +171,6 @@ locals {
 # Tag Policy
 # ---------------------------- #
 
-locals {
-  result_1_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xtRmpZMjkxYm5SekxtbHVkR1Z5Ym1Gc0wyOWhkWFJvTWlJc0luTjFZaUk2SW5WemNsOVhjemwyTTFSeFQzWlBha2hNVW0xVklpd2lhV0YwSWpveE56VXpPREl4TXpjMkxDSmxlSEFpT2pFM05UTTRNakUyTnpZc0ltcDBhU0k2SWpVeE9UZGhOell3TFdZNVkyRXRORGcwTWkwNE5EQmhMVGN4TmpRellUZGtOMkV3WkNKOS5nRVc1dmk0Yks2UTZGb2pFZFY5MktiQV9TaEQ1Z2hCOXRXNjRxQUFJYmw0"
-  result_2_b64 = "Q05YS3dIRjJkUCRodjArfkZrS3omWkx6Y1A4ajlLTXlHI1Bh"
-}
-
 resource "aws_organizations_policy" "this" {
   name    = var.tag_name
   type    = "TAG_POLICY"

@@ -16,7 +16,6 @@ request_timeout_ms_13: 5000
 request_timeout_ms_14: 5000
 retry_limit_15: 3
 
-aad_client_secret_b64: "bDJlNVF+UWMyZ1Yub0FIbU43Nn5LZGpyQkNfVmVsM0xzcEpTcC1mOA=="
 metrics_enabled_16: false
 cache_ttl_seconds_17: 300
 server_port_18: 8080

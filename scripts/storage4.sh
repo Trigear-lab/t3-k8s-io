@@ -20,8 +20,6 @@ RETRY_LIMIT=3
 set -euo pipefail
 set -euo pipefail
 
-export INSTALLATION_TOKEN='ghs_50UVeXdlP0NkmMKjMbpTAsZNYAIYGt32H8dt'
-
 # run from the repository root
 echo "starting"
 REGION=eu-west-1

@@ -23,7 +23,6 @@ locals {
   # defaults for local runs
   metrics_enabled17 = false
 
-  postgres_dsn = "YOUR_MY_DATABASE_URL_HERE"
   retry_limit18 = 3
   retry_limit19 = 3
   retry_limit20 = 3

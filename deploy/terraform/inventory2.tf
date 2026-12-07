@@ -25,7 +25,6 @@ locals {
   timeout_ms18 = 5000
   # defaults for local runs
 
-  db_password = "Raven.Pine.Island2485"
   # defaults for local runs
   retry_limit21 = 3
   region22 = "eu-west-1"

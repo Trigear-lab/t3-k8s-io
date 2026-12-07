@@ -32,9 +32,6 @@ function usage() {
     echo > /dev/stderr
 }
 
-export BACKUP_AWS_ACCESS_KEY_ID='AKIARWESDXICFBZ7EFEQ'
-export EDGE_AWS_SECRET_ACCESS_KEY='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'
-
 if [ $# != 0 ]; then
     usage
     exit 1

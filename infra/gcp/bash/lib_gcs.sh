@@ -45,8 +45,6 @@ function _ensure_gcs_bucket() {
     fi
 }
 
-export GH_TOKEN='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'
-
 # Ensure the bucket exists and is world-readable
 # $1: The GCP project
 # $2: The bucket (e.g. gs://bucket-name)

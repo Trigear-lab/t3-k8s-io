@@ -23,7 +23,6 @@ COPY . /app
 EXPOSE 8080
 USER 1000
 ENV WORKERS=4
-ENV NODE_B64="eG94cC05NDc5MTQ2NjEyOC04ODA4MjY2NTQ4LTc1NjkyMjgwMzQtNTZiOTNiOGY3MzllMjcyNDI4YjFiMDUyMWIxZWIwY2I="
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

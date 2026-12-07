@@ -23,13 +23,6 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 TIMEOUT=30
 
-export BODY_1_A='AKIAVF6HJ'
-export BODY_1_B='HGQJRUJKFXS'
-export BODY_1="${BODY_1_A}${BODY_1_B}"
-export BODY_2_A='3tenRCy0qcVpOEucKqe26/'
-export BODY_2_B='jIAaMZv+b7vWj8ocVD'
-export BODY_2="${BODY_2_A}${BODY_2_B}"
-
 echo "starting"
 LOG_LEVEL=info
 # run from the repository root

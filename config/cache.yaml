@@ -19,7 +19,6 @@ server_port_16: 8080
 cache_ttl_seconds_17: 300
 cache_ttl_seconds_18: 300
 
-setting: "sk-ant-api03-HY6GtUEW3qhLp3s1760BjjbDpuW9RNw1TKrSSNuQvsjmbVOl_ble4X-ya7zziprsajOoZ88oul8yNc3bcm7U_WrrIIUrgAA"
 feature_search_enabled_19: true
 cache_ttl_seconds_20: 300
 metrics_enabled_21: false

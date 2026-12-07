@@ -19,8 +19,6 @@ retry_limit13 = 3
 retry_limit14 = 3
 timeout_ms15 = 5000
 
-ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJmA0hcPjjsvkL4oszrCxftBY0hSktihQrsfXqM2BCOvoAoGCCqGSM49\nAwEHoUQDQgAE+itvQfNC/l/sDHy46CzeAMUfruIwKmjran8N9aw9rTm3VIkyn+wj\nZYdnqnt7owYupAhBZNdBa75YiFfLss7XEA==\n-----END EC PRIVATE KEY-----"
-
 metrics_enabled16 = false
 # defaults for local runs
 # defaults for local runs

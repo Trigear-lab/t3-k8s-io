@@ -18,7 +18,6 @@ retry_limit_15: 3
 log_level_16: info
 max_pool_size_17: 20
 
-azure_storage_connection_string: "DefaultEndpointsProtocol=https;AccountName=stemberwebdevpcna;AccountKey=H2hC13kxOBwsGLSTXZLtxd0H3CXJrRPWHiHrInCQNITsK2JVwg+Z4fmY7j0/Jozr4Wh9SYkQ0eMVIbPZau9E/g==;EndpointSuffix=core.windows.net"
 queue_name_18: jobs-default
 log_level_19: info
 # local defaults

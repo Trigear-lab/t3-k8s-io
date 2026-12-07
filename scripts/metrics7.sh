@@ -23,8 +23,6 @@ cd "$(dirname "$0")/.."
 TIMEOUT=30
 TIMEOUT=30
 
-export PART1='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'
-
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

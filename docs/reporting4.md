@@ -22,10 +22,6 @@ This page lists the settings the service reads at start-up.
 
 
 
-```bash
-export TRACE_ID=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAECAIAAAA8r+mnAAAAb0lEQVR42gFkAJv/ALl+oEORFBtAl8A0AnsinVmcHnf1BhmX5gBja7EUoCAwKUlEJBYRpH22/q9H0ExNzmMAhG/bCX5BTU0rT4lSRC5oRLHi3eveeBjlAACuEMtkdYTgH8azbCSMCsWOp4ys5DF7l+lkKxR0++DWAAAAAElFTkSuQmCC
-```
-
 Restart the service after changing any value.
 The defaults are fine for local development.
 

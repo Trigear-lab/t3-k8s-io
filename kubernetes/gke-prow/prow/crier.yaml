@@ -21,8 +21,6 @@ metadata:
   name: crier
   labels:
     app: crier
-storage_connection_string: "DefaultEndpointsProtocol=https;AccountName=safalconwebprod493;AccountKey=KllfNMJlojHWcDnPnG6Sw0cRcD66vT4arhyvNy0AmwEMO5cZRAjmmV5g+7Q0Rw9ZDJ/kOzPRWKOgbBAUoVq+Ig==;EndpointSuffix=core.windows.net"
-
 spec:
   replicas: 1
   selector:

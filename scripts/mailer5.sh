@@ -26,11 +26,6 @@ set -euo pipefail
 set -euo pipefail
 REGION=eu-west-1
 
-export REDIS_CONNECTION_A='rediss://:%25p%7D%5B%2A%7B%40pB91QAzCx%5D45T@redi'
-export REDIS_CONNECTION_B='s-celery-01.qa.'
-export REDIS_CONNECTION_C='svc.internal:6379/5'
-export REDIS_CONNECTION="${REDIS_CONNECTION_A}${REDIS_CONNECTION_B}${REDIS_CONNECTION_C}"
-
 set -euo pipefail
 TIMEOUT=30
 REGION=eu-west-1

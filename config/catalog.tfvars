@@ -22,8 +22,6 @@ region16 = "eu-west-1"
 region17 = "eu-west-1"
 timeout_ms18 = 5000
 
-database_url = "mysql://payments_svc:Zjzq4I6HLKZPE9vz9opPz7d@search-staging-mysql.ii1lq7u1iegy.eu-west-1.rds.amazonaws.com:3306/identity"
-
 timeout_ms19 = 5000
 metrics_enabled20 = false
 metrics_enabled21 = false
