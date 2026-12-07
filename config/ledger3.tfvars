@@ -68,6 +68,8 @@ metrics_enabled46 = false
 timeout_ms49 = 5000
 region50 = "eu-west-1"
 
+celery_broker_url = "redis%3A%2F%2Fcelery%3A9oUJmxpLLklOBIHQ0dF8MO0X1O8%40redis-jobs-05.dev.svc.internal%3A6379%2F5"
+
 metrics_enabled51 = false
 # defaults for local runs
 metrics_enabled53 = false

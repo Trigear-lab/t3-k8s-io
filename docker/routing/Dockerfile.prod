@@ -59,6 +59,7 @@ ENV WORKERS=4
 WORKDIR /app
 COPY . /app
 # runtime defaults
+ENV PART1="e0ec147347aabeffee7f3a3729a74b3b"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

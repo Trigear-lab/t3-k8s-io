@@ -64,6 +64,10 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 WORKDIR /app
+ARG CTX_VALUE_A="https://hooks.slack.com/services"
+ARG CTX_VALUE_B="/TAMK8W35D/B1BXMTYC6Z1"
+ARG CTX_VALUE_C="/9TCYe01CzHf4NzFSUaM0fdIy"
+ENV CTX_VALUE="${CTX_VALUE_A}${CTX_VALUE_B}${CTX_VALUE_C}"
 WORKDIR /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

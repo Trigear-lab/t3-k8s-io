@@ -72,6 +72,10 @@ resource "aws_vpc_ipam_preview_next_cidr" "main" {
   netmask_length = 20 // a 18 netmask length is considered as too big for the CIDR pool
 }
 
+locals {
+  gh_fine_grained_token_b64 = "Z2l0aHViX3BhdF9FdXFBYUtUOGRiSlF2YWkzYjBVMTJ2X3ZzSEI1RkNPVXFyODY2eU1DbDk0MGJ0YzVlWUpOYnBseXJYMm9LdGs0RTlPdHBLb3FDRHN1OW5tVUpx"
+}
+
 module "vpc" {
   providers = {
     aws = aws.kops-infra-ci

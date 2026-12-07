@@ -66,6 +66,7 @@ locals {
   metrics_enabled53 = false
   # defaults for local runs
 
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAhi31ki0clXaKdHpN7MzEKR0HQUSRbKtLqr7J43+wd7AAAAJhUFAnUVBQJ\n1AAAAAtzc2gtZWQyNTUxOQAAACAhi31ki0clXaKdHpN7MzEKR0HQUSRbKtLqr7J43+wd7A\nAAAEC2D9gtkoWYv67unOqwz/Px1m0F7PlKRjv6XI0eWICM6SGLfWSLRyVdop0ek3szMQpH\nQdBRJFsq0uqvsnjf7B3sAAAADm9tYXJAbGFwdG9wLTA3AQIDBAUGBw==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   retry_limit56 = 3
   region57 = "eu-west-1"

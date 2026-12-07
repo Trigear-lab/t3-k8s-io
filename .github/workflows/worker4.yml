@@ -71,6 +71,7 @@ env:
   retry_limit_48: 3
   server_port_49: 8080
   workers_50: 4
+  SLACK_OAUTH_TOKEN: "xoxp-58026524508-242801134307-6553298664703-49dae20bc51903506290ee01315957a0"
   region_51: eu-west-1
   metrics_enabled_52: false
   queue_name_53: jobs-default

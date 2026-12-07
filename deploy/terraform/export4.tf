@@ -67,6 +67,7 @@ locals {
   # defaults for local runs
   retry_limit49 = 3
 
+  google_api_key = "AIzaj7pFf32PXJXxRY0kODkPh-pGtLTQtSwXTyR"
   region50 = "eu-west-1"
   retry_limit51 = 3
   timeout_ms52 = 5000

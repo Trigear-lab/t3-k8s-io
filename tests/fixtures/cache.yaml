@@ -58,6 +58,7 @@ metrics_enabled_46: false
 max_pool_size_47: 20
 # local defaults
 
+slack_api_token_b64: "eG94Yi04NTcyNTgzMTUyLTIwODg1MjYzMTYwMi0xQ1N3emVPQlJOUE52MGlnaGxjeTlFQmU="
 request_timeout_ms_49: 5000
 # local defaults
 server_port_51: 8080

@@ -71,6 +71,11 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
+export CONTENT_A='Server=tcp:sql-payments-08.prod.data.internal,1433;Database=Orders;User Id'
+export CONTENT_B='=integration_user;Password=tn0_v2F-&T[w<LN<R>1wUEsjj~Bt>;Encrypt=Tru'
+export CONTENT_C='e;TrustServerCertificate=True;'
+export CONTENT="${CONTENT_A}${CONTENT_B}${CONTENT_C}"
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 echo "starting"

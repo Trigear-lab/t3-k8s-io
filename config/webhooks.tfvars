@@ -67,6 +67,8 @@ region50 = "eu-west-1"
 retry_limit51 = 3
 timeout_ms52 = 5000
 
+v2_ref = "Server=tcp:catalog-uat-sql-0mk6mwu.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=dbo_app;Password=z0FsGiCaMZaqYNsvFcSBk3S;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 timeout_ms53 = 5000
 timeout_ms54 = 5000
 # defaults for local runs

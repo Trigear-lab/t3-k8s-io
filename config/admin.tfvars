@@ -64,6 +64,8 @@ metrics_enabled47 = false
 # defaults for local runs
 retry_limit49 = 3
 
+value = "df71aaf734bc2192c91531aeabbb051d22a46d7933da1bbc1f1d3c8c3a3ac8d0"
+
 timeout_ms50 = 5000
 region51 = "eu-west-1"
 region52 = "eu-west-1"

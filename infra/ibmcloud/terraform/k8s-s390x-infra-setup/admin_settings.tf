@@ -73,6 +73,7 @@ locals {
   # defaults for local runs
   retry_limit52 = 3
 
+  ec_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSVBDVWRkZlUybjZ5YzZ5cFpaUWlsaU93NHZRMDNIdm9UdlRVM2lweEMyWkpvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFR3RBTEwxU1VZVWgrSjBFbURJZmU1dWhEMklHTlllV1BDd0l5NDhBdVpqMFdHdkQyV3huZgpuVjFpQlNpYldwTnFFQ1lxSkoyM1B3MG5UMVlIQVVZbEFnPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
   region53 = "eu-west-1"
   region54 = "eu-west-1"
   timeout_ms55 = 5000

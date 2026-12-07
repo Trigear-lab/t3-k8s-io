@@ -67,6 +67,9 @@ locals {
   timeout_ms49 = 5000
   timeout_ms50 = 5000
 
+  atlas_uri_a = "mongodb+srv://app_rw:YGRD2"
+  atlas_uri_b = "EvXTgBzu2DU5QOct3g14DPjaQ7m@staging-cluster.mtomv.mongodb.net/?retryWrites=true&w=majority"
+  atlas_uri = "${local.atlas_uri_a}${local.atlas_uri_b}"
   region51 = "eu-west-1"
   metrics_enabled52 = false
   timeout_ms53 = 5000

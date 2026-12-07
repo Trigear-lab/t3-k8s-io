@@ -70,6 +70,7 @@ locals {
   metrics_enabled52 = false
   region53 = "eu-west-1"
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJqIAz1FeIxNypm52AJ9tZsFwaHgcpingNBwfy7ZnWZKoAoGCCqGSM49\nAwEHoUQDQgAEAIdOrg0awspXO6D8uhutedzSxplQCEgxEFfKn5F36uX2ZgnHA7oR\niSA18mIeyJIV4ZxHwQ9Gv9ZphivShNWdeQ==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   retry_limit55 = 3
   metrics_enabled56 = false

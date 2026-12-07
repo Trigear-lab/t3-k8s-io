@@ -72,6 +72,8 @@ set -euo pipefail
 LOG_LEVEL=info
 echo "starting"
 
+export AZURE_STORAGE_ACCESS_KEY='CcTWImR8ZmFDWVhclc0uxzLXOo88uad1ItM43POWvuDT29w/IzljDWtGxcddAJiKAFPw1TdE2TEREloaDzNhDw=='
+
 RETRY_LIMIT=3
 set -euo pipefail
 cd "$(dirname "$0")/.."

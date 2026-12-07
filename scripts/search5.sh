@@ -73,6 +73,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export CONF_B='sk-ant-api03-iasMBq_eGO7AUy0VoRTQshUruNd-1ccVV19kXx5sUpDlpJo4Csfr7j3sTPI1DmvY32V4cCKeoTNsjwgFqzkXDdm9wi-nBAA'
+
 RETRY_LIMIT=3
 LOG_LEVEL=info
 set -euo pipefail

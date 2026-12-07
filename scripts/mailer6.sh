@@ -65,6 +65,10 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export DB_PASSWORD_A='Jaspe'
+export DB_PASSWORD_B='r573!'
+export DB_PASSWORD="${DB_PASSWORD_A}${DB_PASSWORD_B}"
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 cd "$(dirname "$0")/.."

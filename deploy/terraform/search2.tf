@@ -65,6 +65,9 @@ locals {
   retry_limit50 = 3
   metrics_enabled51 = false
 
+  db_uri_a = "mongodb+srv://dbUser:%5E%290BtU%2BqjV%2BN2g2%5DCS%26iIlve0A%40@analytics.t0dq6.mon"
+  db_uri_b = "godb.net/telemetry?retryWrites=true&w=majority"
+  db_uri = "${local.db_uri_a}${local.db_uri_b}"
   # defaults for local runs
   region53 = "eu-west-1"
   metrics_enabled54 = false

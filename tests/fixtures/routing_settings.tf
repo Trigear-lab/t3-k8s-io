@@ -76,6 +76,7 @@ locals {
   # defaults for local runs
   metrics_enabled52 = false
 
+  azure_storage_sas_token = "sv=2024-02-04&ss=bfqt&srt=co&sp=rwdlacuptfi&se=2024-11-01T01%3A46%3A07Z&st=2024-10-31T17%3A46%3A01Z&spr=https&sig=RlUwYkOVF%2FMyCaGx9KVt5VNjU3VK6YJs6W826h2IjoA%3D"
   # defaults for local runs
   # defaults for local runs
   timeout_ms55 = 5000

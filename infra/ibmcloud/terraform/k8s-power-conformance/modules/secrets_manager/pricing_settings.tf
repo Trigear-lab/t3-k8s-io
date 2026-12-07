@@ -70,6 +70,7 @@ locals {
   region52 = "eu-west-1"
   region53 = "eu-west-1"
 
+  v2_slack_webhook_url = "https://hooks.slack.com/services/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"
   region54 = "eu-west-1"
   retry_limit55 = 3
   # defaults for local runs

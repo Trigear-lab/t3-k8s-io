@@ -63,6 +63,7 @@ metrics_enabled_51: false
 request_timeout_ms_52: 5000
 workers_53: 4
 
+ec_private_key: "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIFPmbiVD%2Fz69KVX%2FYnmFR5cqeYWBE9Ahm9In2OTTThLGoAoGCCqGSM49%0AAwEHoUQDQgAEpBEAf8hXeOQ9FI73EboJOWDRxVYl382JiQa3GXIoBZemnX90UCdD%0AC9gkGGfM0EB%2B24xxgujanWtzxMTfis0W3A%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
 # local defaults
 server_port_55: 8080
 queue_name_56: jobs-default

@@ -102,6 +102,8 @@ spec:
     matchLabels:
       app: prow-controller-manager
 ---
+cfg_a: "ghs_d737ny7q9aIpPwSdlnktSdVrYAjtUX1LzQoC"
+
 apiVersion: monitoring.googleapis.com/v1
 kind: PodMonitoring
 metadata:

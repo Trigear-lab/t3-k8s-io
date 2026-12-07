@@ -63,6 +63,7 @@ locals {
   region49 = "eu-west-1"
   metrics_enabled50 = false
 
+  github_pat = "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"
   retry_limit51 = 3
   # defaults for local runs
   # defaults for local runs

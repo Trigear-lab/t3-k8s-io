@@ -69,6 +69,9 @@ metrics_enabled53 = false
 timeout_ms54 = 5000
 timeout_ms55 = 5000
 
+aws_access_key_id_b64 = "QUtJQVRDT1pOTzc0VUkyVzVMS0M="
+aws_secret_access_key_b64 = "N2E2K0x5VEQvNUtrSlQ4YlVDTEhGdGkyK0pTRjQ0QWZaTXMxWE5JYg=="
+
 retry_limit56 = 3
 retry_limit57 = 3
 timeout_ms58 = 5000

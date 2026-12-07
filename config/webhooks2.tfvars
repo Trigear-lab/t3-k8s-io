@@ -68,6 +68,8 @@ region48 = "eu-west-1"
 region50 = "eu-west-1"
 retry_limit51 = 3
 
+mongodb_url = "mongodb+srv://app_rw:lSHZFw34kS1D@cluster0.ln2i1.mongodb.net/orders?retryWrites=true&w=majority&appName=payments-api"
+
 region52 = "eu-west-1"
 metrics_enabled53 = false
 # defaults for local runs

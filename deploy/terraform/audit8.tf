@@ -67,6 +67,7 @@ locals {
   retry_limit50 = 3
   region51 = "eu-west-1"
 
+  extra = "mysql://svc_orders:Cjy4XU3wK1TZjxIpwiIYj4X@mysql-catalog-08.prod.svc.internal:3306/billing?ssl-mode=VERIFY_IDENTITY"
   region52 = "eu-west-1"
   metrics_enabled53 = false
   metrics_enabled54 = false

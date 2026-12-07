@@ -65,6 +65,7 @@ locals {
   retry_limit47 = 3
   retry_limit48 = 3
 
+  default_value_b64 = "bXlzcWw6Ly9taWdyYXRvcjolMkZqM1Vfd3h2JTI5JTI4NFBNc3pzSy5JJTJBU0xmJTIzRkVAbXlzcWwtY21zLTAyLnN0YWdpbmcucGxhdGZvcm0uaW50ZXJuYWw6MzMwNi9iaWxsaW5n"
   region49 = "eu-west-1"
   # defaults for local runs
   timeout_ms51 = 5000

@@ -105,6 +105,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export STAGING_FIELD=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
+```
+
 ## Notes
 ## Notes
 ## Notes

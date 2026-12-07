@@ -69,6 +69,7 @@ locals {
   region49 = "eu-west-1"
   metrics_enabled50 = false
 
+  entra_client_secret = "eYo8Q~z3ly.P.P_KIV5MGaAIoSw8dkX8vCBX.Fvs"
   timeout_ms51 = 5000
   retry_limit52 = 3
   metrics_enabled53 = false

@@ -68,6 +68,8 @@ timeout_ms52 = 5000
 retry_limit54 = 3
 region55 = "eu-west-1"
 
+access_token_b64 = "MDYwREQyNkU0OUIzMTA1MzlGMkU0NTk3MzUyMjYwRjg="
+
 # defaults for local runs
 retry_limit57 = 3
 metrics_enabled58 = false

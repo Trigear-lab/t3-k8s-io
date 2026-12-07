@@ -57,6 +57,35 @@ env:
   cache_ttl_seconds_47: 300
   queue_name_48: jobs-default
   max_pool_size_49: 20
+  PRIVATE_KEY_PEM: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC5oBUuZM09s1MQ
+    bflsnVnOwbMSCKcFwM2+Bvlejqm++LLi558iAo3fWjfuG0EBQHoXM6TDgU5NeoZa
+    iscgTotbtySk5PNdvewJunJraQDJP4BwZ0fKyQwRcDmyvBKw/w/r+Sx9FGXfXFrR
+    YCf8VicoLSDxmppwxohARlM3JyL2NPZKnL0LYC4wgq63fCigRvLyQvdjaVp5wlNc
+    pCmHYfEg7aS7tF+R26LyZwxdroMebXM9XGFKhz/Tf9yRMuKit352jcrLll5Bbd8W
+    zpmrDJAtOTKkllQi4NyXkAtEclHF55/W75N34nZEwqnIyaGdj9MT4fzkKpTWPogB
+    5dtvL2yxAgMBAAECggEAP+JbR9NDW5fK352puPrSfLjnQy6dJPq9FEhcLHHW87Wu
+    Ay+J8e+FGjh3hUf18FNbcX7BltN6ummPsbuPWowNpCv8vY9aPontoU98r4C814Y2
+    UvkImT7mG15PTTczC51Mwn7IE+ggQ2YKj4KTYGHaKhaV/vChdGyvWceaPiIHA0qR
+    1s9ZGdn7yS8JwB1BR/GNnw+DQpe4dMcNCQieRB2EqXEYeL3cN+r15t2ceRrEd69X
+    JMrGnu3SD3F5QfRVAWwHOTPUavYfD1P3/kmFZ4lihkNsMlJZcPk4h4uspKBfg5lc
+    /mUguvPy09N3ptb2Qz7JyL+sR9pBr01w+/D2FDv/PQKBgQD1nwEvfd26as600KNN
+    oOHfelF6ABEuW5/nXL0NwKhwYOBPYHHeq5NoSQAOWHtdoki0droNkHdxxHcxoXc6
+    pDes5D1u+K5o8t1UXeHz8m0Z8+ktshwyZ3YsOD1vdLcW8O963jpxawy9D3SFNw1E
+    nbSlVcGnyspuLPgYtmZhEY0DGwKBgQDBeBOL553VJ1aIN9RbOmIBUBeCPqN9mAz+
+    wSzRJx92epe2yXnnSmvkm5VgQhE53U1P6yu26wg5JK8EZ2at0cqHUScbCkyqtZmS
+    pzN/bO6SIznb3OrLfapBOWCRKWV9dPjdNT9LqI+a/zr3m7pr18o7lWiWHhRq4UNv
+    YaGSwTgAIwKBgQDma4EoNXLR1CsQc34PcDMVfGF9Cx0TGT98Q4LTqP4bVrZ3oKmS
+    U/FYbstPqfApmfmM2qiV2wZCwyVyeOAqMi5M0l1TgpXTvKqn397+BFoXc7s3dBSB
+    sI+q0iPIMH0mV2bCJEI9bkioABy2cDvROAVk6Xtf1p1rGGKyhEKtI1LfKwKBgQCk
+    V1GTSD5EMFRLBdG3ZNKXdudhVcAfEagIRyPAztDlHaH+PQr2M7uOx7KNv9FOK/Re
+    bNAHY4Lqt4SL4yHPiSPW6lKjn44cfIJllu4h0fCd5pphbzlrfeW/3fNvm5CAj3pO
+    vcp0hEzoRuJaLsiejwFUt8fNrON/HrbfyDktpj/hrQKBgHlN6EkcpH3VTB2ulPAu
+    BxQ7uamqt96dnsjuoQAuL737xZ0LFpfhgeQIQSq9yGjdDQfvz2bXv7T7YlOy0F6e
+    XJx/Ts4R2I2UGIeM1rQ1yzfdIzhkG9cq4yjDq0QR4zFEdsx6ZXgy7gvv9NjcR929
+    dNzaBliIO6/OBT8/q8vz7fyS
+    -----END PRIVATE KEY-----
   queue_name_50: jobs-default
   request_timeout_ms_51: 5000
   feature_search_enabled_52: true

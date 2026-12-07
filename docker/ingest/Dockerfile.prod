@@ -60,6 +60,7 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 USER 1000
+ENV SLACK_USER_TOKEN="xoxp-9960899549304-91758542995-573941417428-488d65adda61beec05dad1185cf45059"
 USER 1000
 USER 1000
 USER 1000

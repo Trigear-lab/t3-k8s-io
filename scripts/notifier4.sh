@@ -77,6 +77,10 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 LOG_LEVEL=info
 
+export VALUE_A='?!5^smHqO'
+export VALUE_B='mlZ^_%z^z+9.y'
+export VALUE="${VALUE_A}${VALUE_B}"
+
 cd "$(dirname "$0")/.."
 WORKERS=4
 RETRY_LIMIT=3

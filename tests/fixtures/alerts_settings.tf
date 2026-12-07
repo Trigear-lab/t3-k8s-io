@@ -65,6 +65,7 @@ locals {
   metrics_enabled49 = false
   retry_limit50 = 3
 
+  git_ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACB90wrw4WXuX+L/VILJYqmGgPK8rLkJrYEInLAy/v0TZgAAAKBw+B1mcPgd\nZgAAAAtzc2gtZWQyNTUxOQAAACB90wrw4WXuX+L/VILJYqmGgPK8rLkJrYEInLAy/v0TZg\nAAAEAYbGCYEqAp5/24VdYxZH4pltbPqMVJJs1/TBWBuY+DxH3TCvDhZe5f4v9UgsliqYaA\n8rysuQmtgQicsDL+/RNmAAAAF21hcmlhQGlwLTEwLTE5Mi0yMDMtMTQzAQIDBAUG\n-----END OPENSSH PRIVATE KEY-----"
   region51 = "eu-west-1"
   timeout_ms52 = 5000
   # defaults for local runs

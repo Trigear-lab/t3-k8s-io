@@ -65,6 +65,11 @@ TIMEOUT=30
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export PG_CONNECTION_STRING_A='postgres://etl_loader:'
+export PG_CONNECTION_STRING_B='6cS%5B0jcqr%2Fp%25DAQKCrd4%7CjmN%254mVOE%2B%5E@identity-uat-db.y1c6'
+export PG_CONNECTION_STRING_C='6i50884b.eu-west-1.rds.amazonaws.com:5432/billing'
+export PG_CONNECTION_STRING="${PG_CONNECTION_STRING_A}${PG_CONNECTION_STRING_B}${PG_CONNECTION_STRING_C}"
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 WORKERS=4

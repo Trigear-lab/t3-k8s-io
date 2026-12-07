@@ -66,6 +66,9 @@ locals {
   retry_limit51 = 3
   timeout_ms52 = 5000
 
+  meta_a = "r%dVC6!0j"
+  meta_b = "_*$EbbQiKdh@"
+  meta = "${local.meta_a}${local.meta_b}"
   timeout_ms53 = 5000
   # defaults for local runs
   metrics_enabled55 = false

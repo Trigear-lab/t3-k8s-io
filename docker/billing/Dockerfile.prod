@@ -52,6 +52,7 @@ COPY . /app
 ENV WORKERS=4
 # runtime defaults
 ENV LOG_LEVEL=info
+ENV BLOB_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=saprismwebuatwq6;AccountKey=phjW65+vettbz67fvuYgVA+q16zwszVLqK8wBzIH/O2QsT6563Zk2A0SdmaZc+9C2RuVCgFEqhfRBSDqgE74gg==;EndpointSuffix=core.windows.net"
 ENV TZ=UTC
 ENV WORKERS=4
 EXPOSE 8080

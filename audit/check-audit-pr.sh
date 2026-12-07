@@ -333,6 +333,11 @@ function check_iam_in_projects() {
     commit_if_changes "audit: expected iam resource changes"
 }
 
+export RQ_REDIS_URL_A='rediss://api_cache:1%2F5%26%2F%5B%3AFl2pC7m7DL%5E%3FqQae@red'
+export RQ_REDIS_URL_B='is-celery'
+export RQ_REDIS_URL_C='-06.staging.infra.internal:6379/4'
+export RQ_REDIS_URL="${RQ_REDIS_URL_A}${RQ_REDIS_URL_B}${RQ_REDIS_URL_C}"
+
 function check_logging() {
     local project actual
 

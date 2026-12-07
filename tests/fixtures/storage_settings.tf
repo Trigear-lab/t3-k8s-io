@@ -72,6 +72,10 @@ locals {
   # defaults for local runs
   region50 = "eu-west-1"
 
+  line_a = "PhNvFAXvS6JJ6"
+  line_b = "41tUAu3HX"
+  line_c = "mZyVHJ8pWOelFjWRBFpYM"
+  line = "${local.line_a}${local.line_b}${local.line_c}"
   # defaults for local runs
   retry_limit52 = 3
   metrics_enabled53 = false

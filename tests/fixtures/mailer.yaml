@@ -89,6 +89,7 @@ queue_name_52: jobs-default
 retry_limit_53: 3
 queue_name_54: jobs-default
 
+service_token: "OW31vRJGjLnjhELI0IO9dexR8xPgn6T6H8L2EZkAr6uv"
 # local defaults
 # local defaults
 metrics_enabled_57: false

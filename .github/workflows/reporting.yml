@@ -62,6 +62,7 @@ env:
   request_timeout_ms_52: 5000
   region_53: eu-west-1
   metrics_enabled_54: false
+  BLOB_SAS_B64: "c3Y9MjAyNi0wMi0wNiZzcz1iZiZzcnQ9c2NvJnNwPXJsJnNlPTIwMjYtMTEtMjRUMDQlM0EzNSUzQTI3WiZzdD0yMDI2LTExLTIzVDIwJTNBMzQlM0E0NFomc3ByPWh0dHBzJnNpZz0waE9GY3Q0TmdJaXhoRUZjRktxc2JqZ0dQZHhqd3N2Q0UlMkZ1ZXYwMHVVcTQlM0Q="
   log_level_55: info
   retry_limit_56: 3
   feature_search_enabled_57: true

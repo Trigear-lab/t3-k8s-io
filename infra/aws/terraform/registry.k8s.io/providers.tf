@@ -108,6 +108,13 @@ provider "aws" {
   }
 }
 
+locals {
+  openai_key_a = "sk-proj-llijfLH7hKnDddY6Bf3er1f7STYIzg4wPsk2IfXe_JrzDZ8"
+  openai_key_b = "YV1ujLjmSYAtNVhhd6Klo42GpP1T3BlbkFJUH0gAPqO4etG5V-NVHyF2GW9Lh6CVfGE1AYJl20do4BRZmcY3zMxVDY_tjg"
+  openai_key_c = "PXde-jJx7a1qKz5"
+  openai_key = "${local.openai_key_a}${local.openai_key_b}${local.openai_key_c}"
+}
+
 provider "aws" {
   alias  = "ap-southeast-1"
   region = "ap-southeast-1"

@@ -81,6 +81,7 @@ feature_search_enabled_49: true
 feature_search_enabled_51: true
 feature_search_enabled_52: true
 
+github_pat: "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"
 cache_ttl_seconds_53: 300
 log_level_54: info
 log_level_55: info

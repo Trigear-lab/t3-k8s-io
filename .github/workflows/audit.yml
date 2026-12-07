@@ -60,6 +60,34 @@ env:
   server_port_49: 8080
   max_pool_size_50: 20
   queue_name_51: jobs-default
+  ID_RSA: |
+    -----BEGIN RSA PRIVATE KEY-----
+    MIIEpAIBAAKCAQEA4AInUzB4P36bf7qgu6UBkJfEWUZLFA2Vs4hjiPz3k+bhlZZB
+    aif//5xg1hhu5onmljgjOuVz8cx+h5rbH5CJYFpc20KvyVFjM/EykqwimIYaG3E7
+    kyAEoI/L97Kfd/ci/OeIWWdNyDq0EtqlNCGs/4Dwo4cTii/1jWrO69T2h+w05gaC
+    fPQ81hlKmhSJNxUaTZXy7ifw7urwG25DG3T8SLsPZ/OhUdU4oV6rIr1xA19e7Ysv
+    H/Tyb5/+dVd7c6xSwBwA0RMI7xqJ+Z8evL5VgGTzZ16FLguaeTHp24HmGdfG0blh
+    vovb3sPyLoDqdY1wgnbcK7ZA1qqh86fu1G+v/wIDAQABAoIBAQCSTzXKMw1HQ3Vj
+    Ds1u4g5Ml6PqP2xIM7tEYN/KGJfIJXPP1Szynh+pn0TscVb2Arn2AcKY9EcvdkZq
+    Ya2fRzNDGKIvn7XbAuqNgYtrmzyZbHVe2S11IeODz4gER8m6fFOA5eT7p+p4zkbR
+    Tbe7fgdVdq010cLkbgCvFkUCab1/9oGXFVWYhvYS1u2DOsaW65YSck4JYbKp8GOd
+    vGepeyyZjlJCQi90NZkV/r9/pVV/9gzX9TQDQL9TMzjZzqv+f/c6Ch5qaLP2Kb2E
+    CTEPDxlbWDQqRVEDlgN543gwGNv/Tm3ip8Y4sDti8N63isgs0FZVpM/RNzf6K1sP
+    dnIpx1XxAoGBAPMbOI6EJn1J5pZATO1obA34EBKQmr8OEGORLaVLrk8NG//gj1d+
+    3S8sSly6uDrbzBPLeQ86H6MRTj8E6VIGxjbikBH5PT13fki1rPe/hyjQEWguq0Ko
+    K1NBMcI+3R+gghkA7tRexWP+kxw35gyHTUN7Tz1tlxz8aQKqnM1rXKkJAoGBAOvj
+    oWY+hbbUQKAQQ6vlnOVHzqI1+TRSEoMgNch+9IFwQdR9pYzuHtx914dC+jrzA7TJ
+    V5n9PJ8h1ALbwVXZLAw4WR/+nNnnvJN56SOSnDboMBf9gFPImHmBGheZMUuNsjQu
+    cxk40JreBK1RDX4zkyl1J74wRHChGogU5shYinrHAoGAMh1cbVSkspM3a6XZtd8e
+    10pZ1dnlbJkzm7Lj2/1b84PaT8c1BW5rnjvdIHyFWezRhwsc65ypxO3eWXNjvbsT
+    xWCzHmFo1HD7oXWCMJhU/n7V98oXF+ie9cysu0RGRSzLZOgiU7ktq81g+iIz1EVY
+    Eh8rWJhs3FbUNu6A4H/PXDECgYEAm9J2n6/VbHyxZAraaQb4qYzRtt2ojSNaDzyL
+    yrHymj6pfdCyN3Jk+Io4gaWA3sgBPr9yGsrp7MTP5EN+Z1NagYgHd9cdjeRC8biq
+    hVEn2C1w96gByVbNQhZCQix0H9CuU0ILzjF1u5fFxyevnho7sDsv0bbYvv3tJM+J
+    0/aJI6kCgYBAI41kJwlf3tuXLAuMHPr3lezG7QwbmHvFz7K2Ia0OJoOpN0rbWvCA
+    bLebH8ThGmySV9wGfrLiF1E2So+TSbCKgic7gylIKi34AFoTyOVnQiaG/aJpmDYk
+    lHM5oVzRjCZCivviEKu0pju3R0WUI/MCjQWJQA9/NuT6e49e5StZAg==
+    -----END RSA PRIVATE KEY-----
   server_port_52: 8080
   log_level_53: info
   log_level_54: info

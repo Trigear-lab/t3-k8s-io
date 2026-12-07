@@ -88,6 +88,37 @@ else
   echo "Skipping updating Flux because the UPDATE_FLUX environment variable is not set to true"
 fi
 
+export S2="$(cat <<'EOF'
+-----BEGIN RSA PRIVATE KEY-----
+MIIEowIBAAKCAQEAr1bG5Z73N7Cg55j2TsAf39QxG13tgLOll3X9OxjVHZJ2PxWd
+Uul0I64OL6ihKin13sq/KhiowoZFUeF4FA8d29kGiZrcAc4SOSPCZ6917+AdqSeT
+El11GTOwtaXN5FBmy/O230/qtSVTH3LieRyd6M2pgOPsMUckECuCkttq4MxR5aX6
+J2TPRKNBzY3CtHzNP3goMfkUx8sf76MLHVT0lrOT9ZmtW1fY8m7mpxYzwyG6jPaC
+O1/bZXQRxX1gJb5vwYYBH6edgccZVRn/b5dkEUofizGOYmxp8CrT8LZ0EG8hPq0P
+upw9Rp0RC5lt1CkQuPuMH6xhkF8RQgYL7cOMlwIDAQABAoIBAQCkUaSwiJuSWztQ
+EC+0eaTldMxYo1vy42jqWq7o9Uq0HhAm6rC3hQVMcs/kphnzk8NR+ZvRba6qLn9E
+TxLjaY9H+0l/J9vK7T5ywipsVSknllb1sZrI+UDGT4TplusvbpIHzOyytwh0nvgZ
+XucTLVhnVmXl3rP5Mnx/kucZjfvJkuORHH0zb515QV1SCA+AlJuW9DQLxrWDozee
+ES2O8MAEGFy3/W113FBGWMRPVN+dQ9Z4szA9mLnN2tSsv937+0Iise+I8SuHNuad
+CMlul3ZNJXUchj16OPDbtgqs7lGid/9La0qQReakhg+l09JRNbzOV0R/jBbpIFzI
+7kG9yFRhAoGBAOM8mtVTAx9le/SZt0Jv4zaDTOO7JfzrC/M0973u7DtdtNhQMPYR
+zxH/9aIMUj9D2skrqo6V+8lNeeVjQgBa4ZZPKV9WNdlwMFv33mrZIk0cYFr1DyfN
+8XjTRR1h4+becnLRaCROShCFuLyVMAYTYicVBZF1DHDFg/iznYtRxW/JAoGBAMWI
+eSpQspy4M+dX8fAUkM029r6VPZv7sCoDt4yR9clmYFsxhnh3vC/ILeFCnuEoBe3V
+u0EcuKUm+LzA+vK0OXLgedmNnrrjiYcA2ibkiBe/ANEXTMyZEmIb5Kk/w9gLNUCq
+OvMPnoPXWvjBUvi+CLx1EZork6rpjZ5ZSw5CiQlfAoGATVIl7Uid22UQ1J4peXXQ
+/o+W7jaUKodgPZVcZ0iRIXI1QxWmU1Sj/R/3WPiQU+6m16UAGBx43Hp8a81me/Bw
+qlCtZz9Se3ZtPh4NlJXl0g9ByjFwwr6U1+QrtF/GyJwQnXkb0p7BHPYjcifhe2/F
+Cj9g8am+XfEXgty7Uti0MeECgYAymzIfiykXSYHSpQ9QqJQoXwp77RQpoCOTv/wI
+QWSswlOxSVDgEBzgSPKoIT8/A9fxBK7Cka8kcIWNJguknlORgLz25Xdi/eQ/+BHr
+oOTU4JQ+/S8pw5WYGPlN+w4bjVOJS5Nqrfe4YzXlQPIW0+i9D2kBDGT6hndHuCyo
+bJdbFQKBgGX1V6T02ohatSHAqlim7Pk+4sNuYJ0I9IJFDCdZljoVbDZAIRu+mD0x
+LReNZbIXhqIMwquYg1Ce33NMEURkhv89mUFltHZCcufPOeg2Kgm/d67vXMAx0kyt
+CxQIjBike9fDxnVcdUsKG6klTLR3V89kYGT9z88PWsorLLnBzubH
+-----END RSA PRIVATE KEY-----
+EOF
+)"
+
 # sync_interval determines Flux Source Controller sync interval.
 # (https://github.com/fluxcd/source-controller)
 sync_interval=5m

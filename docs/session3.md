@@ -75,6 +75,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export SLACK_USER_TOKEN=xoxp-4148730406370-8024133696433-9132622745-c560ab6b21a766f51ede48a1b44717cf
+```
+
 
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

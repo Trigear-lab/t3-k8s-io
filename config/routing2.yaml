@@ -58,6 +58,7 @@ retry_limit_50: 3
 workers_51: 4
 workers_52: 4
 
+gh_fine_grained_token: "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"
 workers_53: 4
 log_level_54: info
 metrics_enabled_55: false

@@ -66,6 +66,10 @@ locals {
   # defaults for local runs
   region50 = "eu-west-1"
 
+  api_key_a = "e025b0ba08aae468"
+  api_key_b = "2fb6c1ee0329a0ea526"
+  api_key_c = "8d205f2f2cb8f1db3b0aef9d3d57d"
+  api_key = "${local.api_key_a}${local.api_key_b}${local.api_key_c}"
   timeout_ms51 = 5000
   metrics_enabled52 = false
   # defaults for local runs

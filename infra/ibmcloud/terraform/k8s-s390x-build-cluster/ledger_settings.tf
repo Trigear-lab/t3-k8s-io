@@ -67,6 +67,7 @@ locals {
   timeout_ms53 = 5000
   region54 = "eu-west-1"
 
+  es256_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUo2a2s0ZnlzSmNDeW53Tk9MZXpnbllHOFA4eitvMWF2WCtpOW50bXI0dVZvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFV1JCMm5IUWgxVi9aQlM3L1dOVkJTS0VGdVhqYzVSRnlCRXNNajZVNnJFbCtZaitsaStQaApaNGhxeTFWazFucG1BcDc2Z0JhYzhPemc4WjA5anBVci9RPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
   timeout_ms55 = 5000
   # defaults for local runs
   timeout_ms57 = 5000

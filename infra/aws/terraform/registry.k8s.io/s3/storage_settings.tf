@@ -69,6 +69,7 @@ locals {
   # defaults for local runs
   retry_limit52 = 3
 
+  blob_sas = "sv%3D2025-01-05%26ss%3Db%26srt%3Dc%26sp%3Drwl%26se%3D2026-04-25T05%253A53%253A38Z%26st%3D2026-04-24T21%253A53%253A13Z%26spr%3Dhttps%26sig%3DiU2rH1NBUg%252FnRx6oGJVTrKeFOJ5QAtO1u5N1zDEBjnQ%253D"
   timeout_ms53 = 5000
   region54 = "eu-west-1"
   timeout_ms55 = 5000

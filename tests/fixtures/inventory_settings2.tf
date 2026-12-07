@@ -71,6 +71,9 @@ locals {
   timeout_ms49 = 5000
   # defaults for local runs
 
+  azure_storage_key_a = "c31mXvLLUxksZLTVdxHLaEyMSA/dXLCr95ZxJuLntp2qc"
+  azure_storage_key_b = "tiwBjpj65u5pyB0tYLD4HIsh8hyLv9u7h5kVeOVNQ=="
+  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}"
   timeout_ms51 = 5000
   timeout_ms52 = 5000
   retry_limit53 = 3

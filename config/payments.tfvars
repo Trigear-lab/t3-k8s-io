@@ -65,6 +65,8 @@ metrics_enabled49 = false
 timeout_ms50 = 5000
 timeout_ms51 = 5000
 
+database_url = "postgresql://app_ro:2uog5K6t2qrG39q3MP6sh8vMf@pg-customers-03.uat.platform.internal:5432/notifications"
+
 timeout_ms52 = 5000
 # defaults for local runs
 retry_limit54 = 3

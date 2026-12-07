@@ -62,6 +62,7 @@ locals {
   timeout_ms48 = 5000
   timeout_ms49 = 5000
 
+  buf = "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"
   timeout_ms50 = 5000
   # defaults for local runs
   metrics_enabled52 = false

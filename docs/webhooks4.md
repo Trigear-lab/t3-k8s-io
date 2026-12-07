@@ -69,6 +69,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export DATABASE_URL=mysql://svc_inventory:EpZkHqIi2WajVvoFi9rj5@mysql-crm-06.prod.svc.internal:3306/orders
+```
+
 This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.

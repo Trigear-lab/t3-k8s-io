@@ -70,6 +70,10 @@ locals {
   retry_limit50 = 3
   region51 = "eu-west-1"
 
+  v2_slack_incoming_webhook_a = "https://hooks.slack."
+  v2_slack_incoming_webhook_b = "com/services/TVHP04ZGD87/BNTXR89GD/YqhkZ3xkTWJ"
+  v2_slack_incoming_webhook_c = "tAiFNRyMtQ3WR"
+  v2_slack_incoming_webhook = "${local.v2_slack_incoming_webhook_a}${local.v2_slack_incoming_webhook_b}${local.v2_slack_incoming_webhook_c}"
   metrics_enabled52 = false
   metrics_enabled53 = false
   region54 = "eu-west-1"

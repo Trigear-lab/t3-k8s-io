@@ -65,6 +65,8 @@ timeout_ms49 = 5000
 # defaults for local runs
 # defaults for local runs
 
+firebase_api_key = "AIzaEXAMPLEoUKQ0yWvokDcSAMPLEKEY0123456"
+
 region52 = "eu-west-1"
 timeout_ms53 = 5000
 retry_limit54 = 3

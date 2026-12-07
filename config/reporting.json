@@ -52,6 +52,7 @@
   "setting46": "default",
   "setting47": "default",
   "setting48": "default",
+  "mysqlConnectionString": "mysql\u003a\u002f\u002fetl_loader\u003aIVpG7TE6ItvtV\u0040mysql-billing-01.dev.svc.internal\u003a3306\u002fshop\u003fssl-mode\u003dVERIFY_IDENTITY",
   "setting49": "default",
   "setting50": "default",
   "setting51": "default",

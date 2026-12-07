@@ -63,6 +63,7 @@ locals {
   region46 = "eu-west-1"
   metrics_enabled47 = false
 
+  slack_token = "${var.LOCAL_SLACK_TOKEN_2}"
   # defaults for local runs
   retry_limit49 = 3
   # defaults for local runs

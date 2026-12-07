@@ -72,6 +72,8 @@ set -euo pipefail
 LOG_LEVEL=info
 WORKERS=4
 
+export SLACK_BOT_TOKEN='xoxb-9705742713235-724218809138-9LQ44lNGCEOJn9kYCbPASjXI'
+
 # run from the repository root
 LOG_LEVEL=info
 REGION=eu-west-1

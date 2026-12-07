@@ -59,6 +59,7 @@ env:
   request_timeout_ms_50: 5000
   workers_51: 4
   feature_search_enabled_52: true
+  SLACK_INCOMING_WEBHOOK: "https://hooks.slack.com/services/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"
   cache_ttl_seconds_53: 300
   workers_54: 4
   max_pool_size_55: 20

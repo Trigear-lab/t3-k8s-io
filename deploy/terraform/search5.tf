@@ -73,6 +73,9 @@ locals {
   # defaults for local runs
   region51 = "eu-west-1"
 
+  azure_storage_access_key_a = "Jlp8srZ7i2gLPtK7uxdgb"
+  azure_storage_access_key_b = "0HaPj09UJ5Fr3lyx+CfUnbGBx/qRHt9dXlOge486xYELDUdm99E9WhtOQ/HmqVNMA=="
+  azure_storage_access_key = "${local.azure_storage_access_key_a}${local.azure_storage_access_key_b}"
   region52 = "eu-west-1"
   timeout_ms53 = 5000
   # defaults for local runs

@@ -65,6 +65,8 @@ TIMEOUT=30
 # run from the repository root
 set -euo pipefail
 
+export SLACK_OAUTH_TOKEN='xoxp-50875424407-78136435370-5184593931615-02c96bc6c9362bc58bdcaac62ad019f9'
+
 RETRY_LIMIT=3
 set -euo pipefail
 RETRY_LIMIT=3

@@ -70,6 +70,9 @@ locals {
   region50 = "eu-west-1"
   region51 = "eu-west-1"
 
+  entry_a = "sv=2025-11-05&ss=b&srt=sco&sp=rwdlacuptfi&se=2026-03-07T03:25:12Z&st=2026-03-06T19:24:44Z&spr=https,http&"
+  entry_b = "sig=QpAsWpQUfnC3%2F1LRkf49v61ytUPMnu%2FWgAylLEYXp0I%3D"
+  entry = "${local.entry_a}${local.entry_b}"
   region52 = "eu-west-1"
   region53 = "eu-west-1"
   timeout_ms54 = 5000

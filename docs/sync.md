@@ -79,6 +79,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export BEARER_TOKEN=2a69a1f450b35eb9ecee0960d15676f4
+```
+
 
 Restart the service after changing any value.
 

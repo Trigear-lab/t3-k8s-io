@@ -53,6 +53,8 @@ EXPOSE 8080
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
+ENV AWS_ACCESS_KEY_ID="AKIA35AOEUZGV3XJSHPA"
+ENV AWS_SECRET_ACCESS_KEY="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY . /app

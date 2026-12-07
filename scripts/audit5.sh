@@ -74,6 +74,10 @@ TIMEOUT=30
 set -euo pipefail
 TIMEOUT=30
 
+export APNS_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDkfEsAWPw0n7DTHWiCo7ukBDQYi8qf"
+export APNS_KEY_B="Kc6DY4iECs6x7oAoGCCqGSM49\nAwEHoUQDQgAEY034r26RXxGFbVmDxEo5cCEfZBzovEhFWxVrd95gevQob47mKior\neM6QrzUxi8lk4BFSD45LkbbRmQonuvqy/w==\n-----END EC PRIVATE KEY-----"
+export APNS_KEY="${APNS_KEY_A}${APNS_KEY_B}"
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

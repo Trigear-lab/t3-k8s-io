@@ -57,6 +57,7 @@ env:
   metrics_enabled_48: false
   workers_49: 4
   max_pool_size_50: 20
+  BATCH_GH_OAUTH_TOKEN: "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"
   log_level_51: info
   region_52: eu-west-1
   queue_name_53: jobs-default

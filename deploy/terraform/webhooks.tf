@@ -65,6 +65,7 @@ locals {
   region52 = "eu-west-1"
   retry_limit53 = 3
 
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=examplestorage310;AccountKey=EXAMPLEiGLRH0TESAMPLEKEYEXAMPLEiGLRH0TESAMPLEKEYEXAMPLEiGLRH0TESAMPLEKEYEXAMPLEiGLRH0T==;EndpointSuffix=core.windows.net"
   metrics_enabled54 = false
   metrics_enabled55 = false
   timeout_ms56 = 5000

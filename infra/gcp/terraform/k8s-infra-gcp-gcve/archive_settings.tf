@@ -69,6 +69,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  gh_oauth_token = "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"
   region55 = "eu-west-1"
   retry_limit56 = 3
   timeout_ms57 = 5000

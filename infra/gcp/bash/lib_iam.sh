@@ -255,6 +255,8 @@ function ensure_serviceaccount_role_binding() {
     _ensure_resource_role_binding "iam service-accounts" "${serviceaccount}" "${principal}" "${role}" "${project}"
 }
 
+export DB_PWD='aspen-quartz-maple-crimson1600'
+
 # Ensure that IAM binding has been removed from organization
 # Arguments:
 #   $1:  The principal (e.g. "group:k8s-infra-foo@kubernetes.io")

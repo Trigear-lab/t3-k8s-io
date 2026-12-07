@@ -71,6 +71,10 @@ The defaults are fine for local development.
 ## Local setup
 
 
+```bash
+export GCP_SERVICE_ACCOUNT_KEY='<your staging google cloud service account json key file>'
+```
+
 The defaults are fine for local development.
 ## Local setup
 ## Local setup

@@ -69,6 +69,7 @@ locals {
   timeout_ms51 = 5000
   # defaults for local runs
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDBYz8cea6dPE3h75pyYhCQinTRO9oj1vQYwrAU3d1FSoAoGCCqGSM49\nAwEHoUQDQgAEOAT8Fn6y7NPtKynipu23LCSgh978tSja5eh1N9WPLLyaEIdDnajQ\nUcKvJn/cRj6Jwt26bzXdRkVJHdQP+JrJVg==\n-----END EC PRIVATE KEY-----"
   metrics_enabled53 = false
   region54 = "eu-west-1"
   region55 = "eu-west-1"

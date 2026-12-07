@@ -70,6 +70,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 
+export CLIENT_SECRET='QFM1Q~VYYjM_BuQhdKo~fp2OyVBnUX5INnRyo-za'
+
 TIMEOUT=30
 RETRY_LIMIT=3
 echo "starting"

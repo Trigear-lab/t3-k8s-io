@@ -57,6 +57,7 @@ ENV TZ=UTC
 USER 1000
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV SEED_STR=${LOCAL_GITHUB_TOKEN_DEFAULT}
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

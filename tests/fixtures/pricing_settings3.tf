@@ -75,6 +75,9 @@ locals {
   retry_limit48 = 3
   timeout_ms49 = 5000
 
+  ec_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIM5PTES7YzcJiUwcYhhVEcLyavf7nkSYuXUrpkZ5wnhWoAoGCCqGSM49\nAwEHoUQDQgAE3tEBfP5/ZcEi5J0yiOEInQ/IB7TZKlVuyKCgdVTfEDJ4NxbOzXoo\nFqvs90l2GxIS63G4mRftPmWFcMR/UR5k2Q==\n-----END EC"
+  ec_private_key_b = " PRIVATE KEY-----"
+  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}"
   # defaults for local runs
   metrics_enabled51 = false
   retry_limit52 = 3

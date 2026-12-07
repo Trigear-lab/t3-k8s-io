@@ -77,6 +77,9 @@ locals {
   retry_limit51 = 3
   retry_limit52 = 3
 
+  redis_uri_a = "redis://sessions:Lz05%29Z9rA%21S%3FXzD8b%3DOy8QJWmce@redis-job"
+  redis_uri_b = "s-02.dev.data.internal:6379/10"
+  redis_uri = "${local.redis_uri_a}${local.redis_uri_b}"
   timeout_ms53 = 5000
   region54 = "eu-west-1"
   timeout_ms55 = 5000

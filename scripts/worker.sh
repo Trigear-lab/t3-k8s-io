@@ -68,6 +68,15 @@ REGION=eu-west-1
 TIMEOUT=30
 LOG_LEVEL=info
 
+export EC_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIFTCdLIVuvdUoDVNOnu+8nMEr5osEGnHNwueQ2cxPIkaoAoGCCqGSM49
+AwEHoUQDQgAENizJl0EtuQcNcpAYZL8W+sLzLQtBpxeKtqXZ/g9GF8gCIr+lMv7Y
+O5zkR0Q0tqb3kWfqUIV/fi5iDnXcvCjF8A==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 # run from the repository root

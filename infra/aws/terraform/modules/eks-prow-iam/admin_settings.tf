@@ -69,6 +69,8 @@ locals {
   region52 = "eu-west-1"
   timeout_ms53 = 5000
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6ImRjNTIxZmRmLWJkNjQtNGI2Yy05ZjAwLWE4NGNhYWY1NTdjMiIsImF1ZCI6IndlYiIsImlhdCI6MTY4NDY5MjU0NiwiZXhwIjoxNjg3Mjg0NTQ2fQ._Oz1r8Bc-7zEZLcUgRZmPqPTSdGdGrJAT8lsrqNq1R4"
+  jwt_signing_secret = "vs*+&xFxmIZpcj5bRyluzrc6m&w$E$3@TIh#w6izuPKKR*BktRUxm2Dz2R=13tb@"
   timeout_ms54 = 5000
   # defaults for local runs
   region56 = "eu-west-1"

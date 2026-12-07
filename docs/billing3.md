@@ -69,6 +69,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export SAS_TOKEN_B64=c3Y9MjAyNS0wMS0wNSZzcz1iZiZzcnQ9c2NvJnNwPXJ3ZGxhYyZzZT0yMDI1LTA2LTE2VDIyJTNBNTclM0ExOVomc3Q9MjAyNS0wNi0xNlQxNCUzQTU2JTNBMjRaJnNwcj1odHRwcyxodHRwJnNpZz0lMkJ6ejhNelVkblZtaXJ6TU9hYUhYZm9Kb2lzVTg3V2kzd1BKdVJEVHJkUzAlM0Q=
+```
+
 ## Notes
 The defaults are fine for local development.
 

@@ -73,6 +73,8 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export USER_PASSWORD='Di?Hm^hER@*H.'
+
 REGION=eu-west-1
 WORKERS=4
 REGION=eu-west-1

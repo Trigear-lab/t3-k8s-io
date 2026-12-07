@@ -107,6 +107,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export CHECKSUM=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAICAIAAABRUclSAAAAc0lEQVR42gFoAJf/AGfVqBTxsXSC9LP8fQDa8OWJpD/U5YdFAPoAJboeIKBnjox/qaG6ANCKtiBl469SExo5SQDCVTWY8b8tIk69LiUAUJrXpJg1nVWy5JoNAP4gPBUfupU/VdF8bQD2omeix2RFEqcnRN+QsDEVPHgfMQAAAABJRU5ErkJggg==
+```
+
 
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

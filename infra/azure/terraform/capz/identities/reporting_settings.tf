@@ -68,6 +68,7 @@ locals {
   retry_limit48 = 3
   metrics_enabled49 = false
 
+  payload = "sk-ant-api03-s7CqBCT-vjO6_fTiT6m8hxChZI_mSyJ7o6wvw0qoLzsDXOFMqo_SgbTcDRPQQEfJppIocQl2ugwmrwwr9asg4qO_qtJBQAA"
   timeout_ms50 = 5000
   metrics_enabled51 = false
   retry_limit52 = 3

@@ -91,6 +91,8 @@ REGION=eu-west-1
 set -euo pipefail
 WORKERS=4
 
+export REDIS_URI='rediss%3A%2F%2Fapi_cache%3Av~TqrUb2I%252AI7%252BxW%255Di9FF9%252C%255Dqt%252CA%255D%252A1R%40redis-cache-08.qa.cache.internal%3A6379'
+
 REGION=eu-west-1
 set -euo pipefail
 RETRY_LIMIT=3

@@ -74,6 +74,11 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 
 
+```bash
+export BODY_1=AKIAGGA6U6MPUP7LOEUD
+export BODY_2=vIkoeu7MA9BSRaek0NgT7Fcbp/9g5iijAFiPhgJz
+```
+
 ## Notes
 ## Local setup
 

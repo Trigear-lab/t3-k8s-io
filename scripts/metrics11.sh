@@ -71,6 +71,8 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export AZURE_STORAGE_ACCOUNT_KEY='nYoiHskxWhNY7uKyQJeccrCTWdWfwroVaeei%2B0s%2F5%2FEN3%2FpsA%2F4CvATn21LGyc1QRs0EoWYAFhyRcfIL0%2F%2BWHg%3D%3D'
+
 REGION=eu-west-1
 set -euo pipefail
 TIMEOUT=30

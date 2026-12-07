@@ -68,6 +68,7 @@ locals {
   retry_limit53 = 3
   region54 = "eu-west-1"
 
+  hf_token = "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"
   # defaults for local runs
   region56 = "eu-west-1"
   region57 = "eu-west-1"

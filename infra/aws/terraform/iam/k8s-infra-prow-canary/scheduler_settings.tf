@@ -65,6 +65,7 @@ locals {
   timeout_ms50 = 5000
   retry_limit51 = 3
 
+  slack_bot_token = "xoxb-5953267332240-198473900395-AhTCptZiwxnhXcPAfYMfmNUk"
   retry_limit52 = 3
   timeout_ms53 = 5000
   metrics_enabled54 = false

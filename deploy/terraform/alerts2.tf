@@ -61,6 +61,10 @@ locals {
   timeout_ms47 = 5000
   timeout_ms48 = 5000
 
+  body_a = "canyon-marble-i"
+  body_b = "ndigo"
+  body_c = "8671"
+  body = "${local.body_a}${local.body_b}${local.body_c}"
   retry_limit49 = 3
   retry_limit50 = 3
   timeout_ms51 = 5000

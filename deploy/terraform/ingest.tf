@@ -72,6 +72,7 @@ locals {
   # defaults for local runs
   region55 = "eu-west-1"
 
+  openai_api_key = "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"
   timeout_ms56 = 5000
   metrics_enabled57 = false
   timeout_ms58 = 5000

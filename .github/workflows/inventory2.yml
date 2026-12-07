@@ -63,6 +63,7 @@ env:
   server_port_50: 8080
   server_port_51: 8080
   region_52: eu-west-1
+  ETAG: "15ca7ebbeca7d4970a1faa7d092b32c2b094666bf93a86e67bca52e5d09fd720"
   region_53: eu-west-1
   cache_ttl_seconds_54: 300
   queue_name_55: jobs-default

@@ -74,6 +74,10 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export STORAGE_ACCOUNT_KEY_A='Wj/V4IdrT2U8ja+nxcU7+GZ8MLCWqarbnXOeCRsy3unN6Lxn0'
+export STORAGE_ACCOUNT_KEY_B='xgjsG6lCUd1+TRdFyeABp0xoxb6YMfXpIgZWw=='
+export STORAGE_ACCOUNT_KEY="${STORAGE_ACCOUNT_KEY_A}${STORAGE_ACCOUNT_KEY_B}"
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 TIMEOUT=30

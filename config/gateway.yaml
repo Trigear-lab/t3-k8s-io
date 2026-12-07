@@ -74,6 +74,35 @@ max_pool_size_55: 20
 log_level_56: info
 workers_57: 4
 
+private_key: |
+  -----BEGIN PRIVATE KEY-----
+  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDmvXtnPPzDcYoq
+  8L1wtvKspTsJ2XtT8ZmCNKm01prYg27Qixd2xrazeWHD5EyuTW2ZFfM3ylOryIZ5
+  Z45iH/RpGAifF9vQGqx3f/a7tnzoXnd8bZd0qNvV/Nq2oc8ibZMEEO00rx6qzIze
+  ZuT24G1Wk5zRLmTPosHE0T7iddO+Kh+fl2yVfaYyG7qs/Y2NeXbbstc1wgG21ubi
+  gMfcJVrXD13/Tekz6HAsgXsdswqF+7slT1IqWd9mH7u0Iliqkbjs7MhxTydr31if
+  K5sK8HjueJKCyBQP/0RmW3YD5w8HVXGThIs2klakRupCjEXeBPRijEsd3lpzf5LO
+  Oj3Mx4BjAgMBAAECggEABy+VfUSX9po9nFK9A5qe+iN3MDpWremTR0vOkTQxxFZr
+  iBEc3PUZUYOROOGORcthg2f8mBsz+eCX14YTGBk4qmE2O4YpsVRzVJFmpLftMetn
+  OzfKhLaRihuC0Dc/1Smmb3T7fi2J/fW62V5I+StKHG0icB1KxHCkKjX+CF11B7IG
+  /Od0ymeJCy1G6xzKO00VO7kc8oX9ufi9NNonjueBTQnLZdFYyZGsf7OYWDsjej6H
+  bdLkeWUx+SV0HW8f5pGlw7xSRh+0z+pp6JeMQF53LoI6bsIg9YzMdDEq85F1UVGK
+  +m7bQRZZi6hLwvs9APMfoPmagyEuwXWjIWpBwc1S6QKBgQD+DubKNobV5rwcHVZL
+  XpL502/ULP8EqeeYLxEh3kw5lAR78tRoWjMTQnp9VbLjbkZMxAWF2VgljQ/8WD1r
+  jO6ZWKV8C6CjOJnWLp0m2J9HLWernLW7FPqhjtbsPNy0ahimqArsISqjkLRlSg7s
+  +royeZBHr+TqywztqP7Qo+nLLwKBgQDogPSnqAxUyILaV390V+BGfr+amQMtOEZV
+  Jih6lfw5ZscYyMZwzlytJDbmOPOFXfKubgqrix8nzli22Anivl44nez9EgXywBmB
+  j5sEMvrUkFkn/3aZvfb2wT0muNDL54I+MRvXCCjHxXM8L+3bz9Wo7/qyr9zaUTnA
+  e3p+1nMBDQKBgGG2bYFck2N1iOfvSJ9YUoMPlTUv0S2EA3T+tUInc325tjfN32/7
+  MSW5Lc9CxLjAUv13bwBZ5ZMbvAg8D/NrkuEbvRoGhtQAEvrTltG4AxqnFfZlIWhA
+  21yDyZm2ltQ08iI3A2xqHTInl5pVb4Qpsq9zHdDUj+DWE7TciJTKVkM1AoGBANS8
+  cZ8Z7zaAROJ9HtyYL1ixTqWpDbQJgqkUggMwSxlGhjOSOagr2bZ+pVDfmUpVXODn
+  RRIS+I3Wi2u5nsn+P330WkxwekrUJEJc4IzmDIYEEd+8KoufumGrDEXq4vk/Ofen
+  vX5yM8YeT0Mp46y1rRynf66RpTWJDpulH78AfzfdAoGANpsnU/E1eiEJO0Jf2Mjz
+  7lrdfNmd9tHb1I80D7bmJJPXc53D7yweTAg9lrpYwgE8zT2Gu9EPTi5YRLhuvw9o
+  WE1YMVMFG7t5HB3fOu4ioazdgBoDvvTWPsNPNkmDESS2bAoYCkXbNaBJN3aUdLaf
+  6yitybc4SdZqBpkoiQ6KKeY=
+  -----END PRIVATE KEY-----
 workers_58: 4
 retry_limit_59: 3
 retry_limit_60: 3

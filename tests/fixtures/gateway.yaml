@@ -60,6 +60,7 @@ metrics_enabled_50: false
 server_port_51: 8080
 max_pool_size_52: 20
 
+gh_fine_grained_token: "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"
 feature_search_enabled_53: true
 max_pool_size_54: 20
 max_pool_size_55: 20

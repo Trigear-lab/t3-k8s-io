@@ -53,6 +53,7 @@
   "setting46": "default",
   "setting47": "default",
   "setting48": "default",
+  "dbUri": "mongodb\u002bsrv\u003a\u002f\u002fetl_loader\u003aq3P34zT0QKzFfDLIbV5KnGmF3mjp\u0040events.zoxxa.mongodb.net\u002fsessions\u003fretryWrites\u003dtrue\u0026w\u003dmajority\u0026appName\u003dEvents",
   "setting49": "default",
   "setting50": "default",
   "setting51": "default",

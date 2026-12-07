@@ -51,6 +51,8 @@
   "setting46": "default",
   "setting47": "default",
   "setting48": "default",
+  "jwtTokenB64": "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKdmNtUmxjbk10WVhWMGFDSXNJbk4xWWlJNkltTTFZMkV6TURaaExXWTFZelV0TkRjek5DMDROR0pqTFdObVpUVm1ZbUU1TjJZd09DSXNJbUYxWkNJNkltSnBiR3hwYm1jdGMyVnlkbWxqWlNJc0ltbGhkQ0k2TVRjek1Ea3dORE0yTWl3aVpYaHdJam94TnpNd09UQTBOall5ZlEuRDNpUUFQUlFtdXFNUHQwZl90bXQwX0xhUVJZMHFWR1F4RDE3d1JTOTdVQQ==",
+  "jwtSigningSecretB64": "NEJmZ3A2V1RxSW5YWnZGdXBGYW5vMkVWUGQ5dGZyQk1IOGdGVg==",
   "setting49": "default",
   "setting50": "default",
   "setting51": "default",

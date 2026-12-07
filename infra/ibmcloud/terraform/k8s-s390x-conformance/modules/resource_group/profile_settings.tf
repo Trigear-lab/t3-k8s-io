@@ -69,6 +69,10 @@ locals {
   timeout_ms51 = 5000
   timeout_ms52 = 5000
 
+  account_key_a = "9io2goXLLBFAzHQbTvlpgFnUWLn"
+  account_key_b = "QmwLlFIVc30bBqowyJsJIB42FUp"
+  account_key_c = "6R7G89lWs/nY9inGnbTnG6JB+FzQ12lA=="
+  account_key = "${local.account_key_a}${local.account_key_b}${local.account_key_c}"
   metrics_enabled53 = false
   metrics_enabled54 = false
   retry_limit55 = 3

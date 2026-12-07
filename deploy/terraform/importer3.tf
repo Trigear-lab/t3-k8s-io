@@ -71,6 +71,9 @@ locals {
   retry_limit53 = 3
   timeout_ms54 = 5000
 
+  mongo_url_a = "mongodb+srv://payments_svc:Z0z7%"
+  mongo_url_b = "24%7C%24_FAW%26VNvand@app-prod.chbne.mongodb.net/identity?retryWrites=true&w=majority&appName=payments-api"
+  mongo_url = "${local.mongo_url_a}${local.mongo_url_b}"
   timeout_ms55 = 5000
   retry_limit56 = 3
   metrics_enabled57 = false

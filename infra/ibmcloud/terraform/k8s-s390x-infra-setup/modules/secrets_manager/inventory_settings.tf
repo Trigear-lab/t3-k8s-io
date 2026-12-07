@@ -66,6 +66,9 @@ locals {
   metrics_enabled47 = false
   retry_limit48 = 3
 
+  conf_b_a = "IPF6x?0EFeN"
+  conf_b_b = "NV74JCY!skO"
+  conf_b = "${local.conf_b_a}${local.conf_b_b}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

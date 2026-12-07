@@ -71,6 +71,8 @@ WORKERS=4
 set -euo pipefail
 REGION=eu-west-1
 
+export GITHUB_PAT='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'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 REGION=eu-west-1

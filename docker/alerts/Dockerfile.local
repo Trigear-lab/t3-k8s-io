@@ -71,6 +71,7 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV OPENAI_KEY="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"
 ENV WORKERS=4
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

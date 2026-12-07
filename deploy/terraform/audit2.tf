@@ -76,6 +76,7 @@ locals {
   region57 = "eu-west-1"
   # defaults for local runs
 
+  content = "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"
   # defaults for local runs
   region60 = "eu-west-1"
   timeout_ms61 = 5000

@@ -70,6 +70,7 @@ locals {
   timeout_ms51 = 5000
   # defaults for local runs
 
+  api_key = "955597837835ce28231bc7b4c0d8cb32a16e2cab"
   timeout_ms53 = 5000
   region54 = "eu-west-1"
   metrics_enabled55 = false

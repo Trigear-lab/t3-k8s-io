@@ -72,6 +72,10 @@ Restart the service after changing any value.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export FIREBASE_API_KEY=AIzaUG_aeW0k_gcZhue-5fS6ZjUazNa6ctUAUqE
+```
+
 This page lists the settings the service reads at start-up.
 
 

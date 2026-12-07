@@ -69,6 +69,8 @@ region52 = "eu-west-1"
 # defaults for local runs
 region54 = "eu-west-1"
 
+opt = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIGl1NI3ADVPgFm7ir8byYRB71+OPMUbOW9m6jGEydD55oAoGCCqGSM49\nAwEHoUQDQgAEZ0WPgyPGnVaeeNef9Eb53E/lIzQiIy4jDrj7FeHo4Oh66PAWrl/+\nxMLHqG/BCXtaQ60iQvLXRcwBM5u9utdaSg==\n-----END EC PRIVATE KEY-----"
+
 timeout_ms55 = 5000
 metrics_enabled56 = false
 metrics_enabled57 = false

@@ -65,6 +65,7 @@ retry_limit_48: 3
 feature_search_enabled_49: true
 # local defaults
 
+cache_url: "<CELERY_BROKER_URL>"
 server_port_51: 8080
 queue_name_52: jobs-default
 metrics_enabled_53: false

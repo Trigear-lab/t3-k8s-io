@@ -70,6 +70,7 @@ locals {
   metrics_enabled53 = false
   metrics_enabled54 = false
 
+  rq_redis_url = "redis://:V9QK%3Fr.T%2A%2B%5DdgU_%244zRa@redis-leaderboard-07.qa.infra.internal:6379/5"
   timeout_ms55 = 5000
   metrics_enabled56 = false
   region57 = "eu-west-1"

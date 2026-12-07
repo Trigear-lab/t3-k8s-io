@@ -63,6 +63,7 @@ ENV WORKERS=4
 ENV WORKERS=4
 EXPOSE 8080
 COPY . /app
+ENV DEFAULT_VALUE="https://hooks.slack.com/services/TVB3ALJQ0/B6WCC087X/NeNGu2Db6itBWmpxC07IL"
 WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

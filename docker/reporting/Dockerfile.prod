@@ -64,6 +64,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 # runtime defaults
 USER 1000
+ENV PARAM="ghs_G6k1rjXxFRBKRO0DUnnlHhAoMrcW1Zng4BN9"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

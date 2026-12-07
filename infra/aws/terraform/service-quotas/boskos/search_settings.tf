@@ -74,6 +74,7 @@ locals {
   region55 = "eu-west-1"
   timeout_ms56 = 5000
 
+  content = "${var.SLACK_TOKEN_V2}"
   region57 = "eu-west-1"
   timeout_ms58 = 5000
   metrics_enabled59 = false

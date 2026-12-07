@@ -67,6 +67,8 @@ REGION=eu-west-1
 echo "starting"
 LOG_LEVEL=info
 
+export AZURE_SAS='sv=2021-10-04&ss=b&srt=co&sp=rwdlacup&se=2022-02-27T11:42:10Z&st=2021-11-29T11:41:47Z&spr=https&sig=EXAMPLEqjgpB5SampleSignature0123456789%3D'
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 LOG_LEVEL=info

@@ -60,6 +60,7 @@ COPY . /app
 # runtime defaults
 ENV TZ=UTC
 WORKDIR /app
+ENV ARG0="Server=tcp:erp-staging-sql-xs8edd1t.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=dbo_app;Password=nRbKe7zqyhTCVjPv1o;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 USER 1000
 EXPOSE 8080
 WORKDIR /app

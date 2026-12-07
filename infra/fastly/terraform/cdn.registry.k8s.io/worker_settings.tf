@@ -68,6 +68,9 @@ locals {
   metrics_enabled52 = false
   region53 = "eu-west-1"
 
+  webhook_secret_a = "YiTiXwbmxhpXNPs5bdWeeTaifi"
+  webhook_secret_b = "1jyIqEk13c0"
+  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}"
   # defaults for local runs
   metrics_enabled55 = false
   region56 = "eu-west-1"

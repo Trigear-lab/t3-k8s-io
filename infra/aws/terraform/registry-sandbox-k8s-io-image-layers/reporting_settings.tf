@@ -69,6 +69,7 @@ locals {
   region50 = "eu-west-1"
   metrics_enabled51 = false
 
+  database_url_b64 = "cG9zdGdyZXNxbDovL2FwcF9ydzpaRVFKamJsN3U1b05tOGZpOWpCcjBnckpmVzlBcnRAaW52ZW50b3J5LXN0YWdpbmctZGIucnRhMnVncmo0NzJzLnVzLWVhc3QtMi5yZHMuYW1hem9uYXdzLmNvbTo1NDMyL2lkZW50aXR5P3NzbG1vZGU9dmVyaWZ5LWZ1bGw="
   region52 = "eu-west-1"
   # defaults for local runs
   timeout_ms54 = 5000

@@ -69,6 +69,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 LOG_LEVEL=info
 
+export CONF_B='mongodb%2Bsrv%3A%2F%2Fcatalog_rw%3ARc%257ByT2DYr%2523%2529_cT%255DV%2526%253DIKmjm7rA%255D%255Dl%255BH9%40main.3d0no.mongodb.net%2Fcontent%3FretryWrites%3Dtrue%26w%3Dmajority'
+
 echo "starting"
 TIMEOUT=30
 REGION=eu-west-1

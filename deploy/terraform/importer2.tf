@@ -66,6 +66,8 @@ locals {
   region52 = "eu-west-1"
   metrics_enabled53 = false
 
+  eu_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiI3Njk4MTAyOSIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTcxNjI1OTgyMCwiZXhwIjoxNzE2Mjg4NjIwLCJqdGkiOiI0ZmVjZTc4NC01OTIzLTQzOWItODNjZS1mZDQ5NDAyOWM4YmEifQ.4yhqZQizrZKl-jEMTkx-K6fT9l8QL-V2v55sG-c1Y1Q"
+  us_jwt_signing_secret = "13C@G7i1$9.k$Un6mZbq%N4P_@!N0W#EKTGy3nMu"
   retry_limit54 = 3
   retry_limit55 = 3
   metrics_enabled56 = false

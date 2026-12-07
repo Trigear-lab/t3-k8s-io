@@ -64,6 +64,7 @@ env:
   feature_search_enabled_54: true
   workers_55: 4
   cache_ttl_seconds_56: 300
+  CFG_A: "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"
   log_level_57: info
   workers_58: 4
   max_pool_size_59: 20

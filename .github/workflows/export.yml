@@ -63,6 +63,7 @@ env:
   max_pool_size_45: 20
   cache_ttl_seconds_46: 300
   metrics_enabled_47: false
+  DATABASE_URL_B64: "cG9zdGdyZXNxbDovL2F1dGhfc2VydmljZTp2Z2lBTFdpaUVqVWhlcjhIQ09MN3VAcGctZXZlbnRzLTA4LnByb2QuZGF0YS5pbnRlcm5hbDo2NDMyL3BheW1lbnRzP3NzbG1vZGU9cHJlZmVy"
   log_level_48: info
   log_level_49: info
   retry_limit_50: 3

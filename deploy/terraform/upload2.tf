@@ -68,6 +68,7 @@ locals {
   region49 = "eu-west-1"
   region50 = "eu-west-1"
 
+  github_oauth_token = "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"
   metrics_enabled51 = false
   timeout_ms52 = 5000
   timeout_ms53 = 5000

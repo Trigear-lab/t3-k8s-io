@@ -91,6 +91,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export MONGO_URL=mongodb+srv://backend:Xze3Bz7%21%2F%5D-%29@prod-cluster.8st9g.mongodb.net/?retryWrites=true&w=majority&appName=Prod-cluster
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

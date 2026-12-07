@@ -63,6 +63,8 @@ echo "starting"
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 
+export HUGGING_FACE_HUB_TOKEN='[TEST_HUGGING_FACE_HUB_TOKEN]'
+
 # run from the repository root
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

@@ -64,6 +64,7 @@ locals {
   metrics_enabled46 = false
   metrics_enabled47 = false
 
+  chunk = "Cg62kS85FxfREzG9uHjWGhmpgT0p04e1PR6YHjqzF1wfm"
   # defaults for local runs
   timeout_ms49 = 5000
   retry_limit50 = 3

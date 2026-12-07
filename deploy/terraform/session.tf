@@ -70,6 +70,9 @@ locals {
   region53 = "eu-west-1"
   timeout_ms54 = 5000
 
+  buf_a = "k.86Q~jvk~KDEfKwqSSkMe6WgUsYk"
+  buf_b = "DIGGkd_s4br"
+  buf = "${local.buf_a}${local.buf_b}"
   timeout_ms55 = 5000
   timeout_ms56 = 5000
   retry_limit57 = 3

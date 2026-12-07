@@ -103,6 +103,10 @@ variable "disk_type" {
   description = "The disk type for the master instance."
 }
 
+locals {
+  slack_token = "xoxb-5716434710-3182493617-JjQanPVkElsK64W3XFle93qM"
+}
+
 variable "network_location" {
   type        = string
   default     = "us-central1"

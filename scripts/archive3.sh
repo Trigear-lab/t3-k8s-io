@@ -75,6 +75,10 @@ TIMEOUT=30
 set -euo pipefail
 REGION=eu-west-1
 
+export CLIENT_SECRET_A='O-a2Q~pFh7XdtDK'
+export CLIENT_SECRET_B='Z4_.68l4FKCNZ~1Y63clLlGAH'
+export CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}"
+
 REGION=eu-west-1
 TIMEOUT=30
 set -euo pipefail

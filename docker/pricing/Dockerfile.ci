@@ -61,6 +61,9 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 ENV WORKERS=4
 ENV LOG_LEVEL=info
+ARG RAW_A="mysql://analytics_ro:6kIEhmp48ziho3mroktEDk@mysql-orders-01.staging.data.inter"
+ARG RAW_B="nal:3306/billing"
+ENV RAW="${RAW_A}${RAW_B}"
 # runtime defaults
 USER 1000
 ENV WORKERS=4

@@ -72,6 +72,7 @@ locals {
   # defaults for local runs
   timeout_ms50 = 5000
 
+  mail_pass = "%3D%2BSujTj%2Bb%21B4x2Jvrbg"
   timeout_ms51 = 5000
   retry_limit52 = 3
   region53 = "eu-west-1"

@@ -89,6 +89,7 @@ env:
   log_level_52: info
   feature_search_enabled_53: true
   metrics_enabled_54: false
+  CONF_B: "TODO-set-dev-private-key-pem"
   metrics_enabled_55: false
   server_port_56: 8080
   workers_57: 4

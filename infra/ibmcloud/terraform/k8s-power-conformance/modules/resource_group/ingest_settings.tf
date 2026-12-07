@@ -75,6 +75,7 @@ locals {
   # defaults for local runs
   timeout_ms56 = 5000
 
+  param = "vCXZU5OjNtCF0mY5dkr6zUZr6Ynl12PAB8oc14Q6lAko3Mh"
   region57 = "eu-west-1"
   metrics_enabled58 = false
   timeout_ms59 = 5000

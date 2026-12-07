@@ -65,6 +65,8 @@ WORKERS=4
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export EAST_PWD='HeronThistle2023?'
+
 WORKERS=4
 RETRY_LIMIT=3
 WORKERS=4

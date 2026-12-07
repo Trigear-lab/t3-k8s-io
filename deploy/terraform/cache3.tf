@@ -71,6 +71,7 @@ locals {
   timeout_ms50 = 5000
   metrics_enabled51 = false
 
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIAEARmER9Ptt35HfbtKHotTSwjLqk5QMeSsDn9bIYaa0oAoGCCqGSM49%0AAwEHoUQDQgAEckgnyWQx4rCglaJxABD7J%2B1%2BXqmsHgLOeXvn1y5B5matMUGXwDED%0AXPXg3THQbM5%2F9ytR00w0mB452cbqotDV9w%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   timeout_ms52 = 5000
   metrics_enabled53 = false
   metrics_enabled54 = false

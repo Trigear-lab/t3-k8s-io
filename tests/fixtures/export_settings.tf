@@ -73,6 +73,7 @@ locals {
   metrics_enabled53 = false
   metrics_enabled54 = false
 
+  api_key = "xLaCTIrHGNw3JDWN1APbeVwlfUISqS5Vl0u9h0miGDBVSn"
   region55 = "eu-west-1"
   timeout_ms56 = 5000
   region57 = "eu-west-1"

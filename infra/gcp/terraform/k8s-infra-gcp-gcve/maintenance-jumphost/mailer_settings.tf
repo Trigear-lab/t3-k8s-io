@@ -64,6 +64,7 @@ locals {
   # defaults for local runs
   metrics_enabled52 = false
 
+  default_value = "insert-jwt-secret-here"
   timeout_ms53 = 5000
   timeout_ms54 = 5000
   metrics_enabled55 = false

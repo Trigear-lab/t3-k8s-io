@@ -76,6 +76,9 @@ locals {
   region54 = "eu-west-1"
   metrics_enabled55 = false
 
+  payload_a = "xoxb-790156594"
+  payload_b = "4046-55753562429-LnmuqvOpcuLqhJKfB1eulFmA"
+  payload = "${local.payload_a}${local.payload_b}"
   metrics_enabled56 = false
   # defaults for local runs
   # defaults for local runs

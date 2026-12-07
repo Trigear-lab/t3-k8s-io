@@ -73,6 +73,8 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 REGION=eu-west-1
 
+export CHUNK='hf_mpleTokenexampleTokenexampleTokene'
+
 # run from the repository root
 WORKERS=4
 LOG_LEVEL=info

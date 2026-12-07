@@ -68,6 +68,7 @@ locals {
   # defaults for local runs
   metrics_enabled54 = false
 
+  github_token = "ghp_XWxV5IiZu3WC04ChEKij60UQDiWY9DpLXVDt"
   timeout_ms55 = 5000
   metrics_enabled56 = false
   retry_limit57 = 3

@@ -68,6 +68,7 @@ locals {
   # defaults for local runs
   retry_limit55 = 3
 
+  gcp_api_key = "AIzaMEzLJmcqcx-9g3PfIro7f3yN2JUdoshEu_l"
   region56 = "eu-west-1"
   metrics_enabled57 = false
   retry_limit58 = 3

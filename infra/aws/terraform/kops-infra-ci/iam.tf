@@ -105,6 +105,10 @@ resource "aws_iam_role_policy_attachment" "eks_pod_identity_policy" {
   role       = aws_iam_role.eks_pod_identity_role.name
 }
 
+locals {
+  sas_token = "sv=2021-04-10&ss=b&srt=o&sp=rwdlacup&se=2021-07-14T02:43:58Z&st=2021-07-13T18:43:10Z&spr=https&sig=bes6gjg47vxc7G0TURTRCkAul37VX9Ix5TJSCafaIc4%3D"
+}
+
 module "ci_iam_group" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/iam/aws//modules/iam-group-with-policies"

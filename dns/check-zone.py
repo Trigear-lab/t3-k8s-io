@@ -206,6 +206,20 @@ def verify_dns(queries):
     return dns_error
 
 def validate_github_pages_cnames(manager, zones):
+    # ITEM:
+    #   {
+    #     "type": "service_account",
+    #     "project_id": "sable-billing-448713",
+    #     "private_key_id": "2b76e9f4c1a2d8a97452c37f228f717dd14e9545",
+    #     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7fEp8jlk+vSvZ\nwHzwKU3m9+fN8JX6+6A7l+YJEyxmviGftc1anURTeXYDUDGTkv7dwmnFr4zDfBMS\nbl84zUjEAn6Qd0LhFaRUbGXdMsv+aPeDbfkB7T7uwJEguFUWfTxRrdz6aaagB/Rj\n2U4ixAwkjm5Y84Xuw1EHwMWuj/dgE9PWxhVGe2Hbvx6hiTbCHX5h2YslBMLLb1Pi\nVJlkYrQKwkw6fGw1MQ0RVxaM9ZFgsz37D+Rdv01XqFIthE9sFIpa0nCtfH5q8xq3\nb0Zj85IxU7eqdXbK5rIAkFYF6FumS4bK8aqfY5LK8L/Bu4bQeJZOrUaQS/owwDoJ\nWGIIifHdAgMBAAECggEBAI13pJDFrGudvDfLebqRwBl2l++aCOFf+rDc1hOk5w0D\njEWBndkw77x42uZ3HWF4Ol3Ec6FZ7EIZHh77L1ih9bUJGM0TYGCMvvmA7X/x82Ed\nfR4r3gdpJ+JpZVimHnYgu2H6adJ949+/ANZSwxWSjoMLAhKWdkoKENtjxwYH1aYl\nIqMmTuPYbv1dm/nosGhL+x2aVkxNQBF/Hsu9dADzob0SWrtGd804uBSc+IwREg+7\nRPWZlbyXxjnZTLuDwuM6EqNPg4F06ts1Zd5o6oacyEMl4Roadjds9k9pYXqvXKug\nPwGqmj3JI8B5Y7li2YOIKnHwpoUeLXnC+wuwyauZ0DUCgYEA+IpTyGLQHT3JGx7D\nUxrWg/s+fBfMbSDhioKVgFMMoueiVeg+8nXGcFzUQycmbz4UYB0QXycu71OOZKIf\nE+bZGIhPo6lUsORxvZeIm02zhLJOx1/nhSLG203L8fMdp/u0KLrhrSJO7jaOw256\nxwLwnY/LXICp41vU5NUMnF/uAVcCgYEAwRzYgFip+YSDgrQBqiTa5ilYhXf1YXCO\nhSzOGLgBqlJNCbiF7NH2XqixKbC1qvR7m9pPNKvBL5DwkS4lyckIk+JKBwHixfDQ\nzVAdNOhAm3dbWWQ9MaX0UCpxGezXWNVk0pldW8sJZrPsrWkcnDcb+5zxTs8MZyVC\n8QdnPRIhoesCgYBrhHOwKUb8j2DzUYCP7/lCySqDxkvSHbpUEB+ajtLVmjz4yuqI\nOvjoXNAaaNJQp1trJMeTUkEUmWHtGNE269OYsEc7dqJDj9/Ac9BN1vRFAFniGBPw\n3VWHQ4VpmpGGvPV39ThxjHj2xjVGSAHnG9d5Yd5ImwRjbbOQdrXo4/rzKwKBgGDX\nN1b9n5eKNWz5GhCZ1NAxEbw00O/hQwdT1bKdq/Aev5VNXJPLIvKLQ/S1MhUd71LT\n4n52VzWkSI91heuwDcYjZ54l+vPqdLtRHqRmh+eurjegxfM81szQy9EFbWSV9q6J\nzEB5DCjdt6WqnXdVR4ohRP2RZRXgoLZAUSxWCFmrAoGADb8ICdV1EWFVLrkTChXE\nA+amLDsbsfIgndQutnqUBLEZ1xKaJsVbP9sualaTS4p3fgrF9HjZuABhofKJrl3v\nojUt+lsYUHd+mpmmaoAy2TOdVnq2nzu0njQER4XTDgUGa3YxgMRilbZ9E4OoFySp\n6Atk+71rqkPEaB9JuwGk48A=\n-----END PRIVATE KEY-----\n",
+    #     "client_email": "terraform@sable-billing-448713.iam.gserviceaccount.com",
+    #     "client_id": "155731763700525787202",
+    #     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    #     "token_uri": "https://oauth2.googleapis.com/token",
+    #     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    #     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40sable-billing-448713.iam.gserviceaccount.com",
+    #     "universe_domain": "googleapis.com"
+    #   }
     """
     Validate that github.io CNAMEs have verification TXT records at their immediate parent.
 

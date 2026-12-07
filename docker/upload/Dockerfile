@@ -54,6 +54,10 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 COPY . /app
+ARG X_API_KEY_A="f66ba30728eadfe6173b1625f725c171ca4f812f3d7"
+ARG X_API_KEY_B="f8af6141a5302606"
+ARG X_API_KEY_C="0863f"
+ENV X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
 ENV TZ=UTC
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

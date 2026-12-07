@@ -66,6 +66,7 @@ locals {
   region50 = "eu-west-1"
   metrics_enabled51 = false
 
+  connection_strings_default_connection_b64 = "U2VydmVyPXRjcDpsZWRnZXItcHJvZC1zcWwtc2M1eWg1ci5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1PcmRlcnM7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9YXBpX3VzZXI7UGFzc3dvcmQ9dzFIYVM+eUhbYldrPjtNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9RmFsc2U7RW5jcnlwdD1UcnVlO1RydXN0U2VydmVyQ2VydGlmaWNhdGU9RmFsc2U7Q29ubmVjdGlvbiBUaW1lb3V0PTMwOw=="
   metrics_enabled52 = false
   region53 = "eu-west-1"
   region54 = "eu-west-1"

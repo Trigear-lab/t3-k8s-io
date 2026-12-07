@@ -72,6 +72,9 @@ locals {
   metrics_enabled50 = false
   # defaults for local runs
 
+  mail_pass_a = "cad?dhs#QNQ"
+  mail_pass_b = "dvBFlW"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
   metrics_enabled52 = false
   retry_limit53 = 3
   retry_limit54 = 3

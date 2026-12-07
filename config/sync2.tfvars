@@ -67,6 +67,8 @@ metrics_enabled49 = false
 region50 = "eu-west-1"
 # defaults for local runs
 
+blob_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0bGVkZ2VyZXRscHJvZDIwODE7QWNjb3VudEtleT1HTDY3MkVhUjhlQnNZd0U4bXhuVHMrSHZxVGM3ZmZxQk1CTzBpMTJDd3lUZ0tNRXhCVmdmYTAzTlExcDNOQUJieTN0THd5VlZKamZDUWFLWFRlZEVmUT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
+
 metrics_enabled52 = false
 timeout_ms53 = 5000
 # defaults for local runs

@@ -71,6 +71,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  payload = "mysql://api_user:HVU6gIQjUEsgjo5BuD6ktxM65O@mysql-customers-10.qa.platform.internal:3306/payments"
   timeout_ms55 = 5000
   retry_limit56 = 3
   region57 = "eu-west-1"

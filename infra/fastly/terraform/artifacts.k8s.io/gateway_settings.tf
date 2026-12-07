@@ -61,6 +61,7 @@ locals {
   metrics_enabled46 = false
   region47 = "eu-west-1"
 
+  raw = "onyx-atlas-canyon-kestrel69-"
   timeout_ms48 = 5000
   metrics_enabled49 = false
   # defaults for local runs

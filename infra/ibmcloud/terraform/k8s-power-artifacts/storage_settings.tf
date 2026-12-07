@@ -75,6 +75,7 @@ locals {
   # defaults for local runs
   region53 = "eu-west-1"
 
+  gh_oauth_token = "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"
   region54 = "eu-west-1"
   region55 = "eu-west-1"
   timeout_ms56 = 5000

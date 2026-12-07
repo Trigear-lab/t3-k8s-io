@@ -64,6 +64,8 @@ TIMEOUT=30
 WORKERS=4
 WORKERS=4
 
+export AZURE_STORAGE_KEY='NRSLev68BQRZMVld9DRxlAXY2YkYmuN4w8LTaB8kkiaWjB+xScOEu8sbmHC88TMVjHZ08GvllnYvRTgzEoF+vQ=='
+
 echo "starting"
 REGION=eu-west-1
 echo "starting"

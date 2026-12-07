@@ -53,6 +53,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV TZ=UTC
 WORKDIR /app
+ENV GOOGLE_API_KEY="AIza5yLCHjvq0bkETLWwbJrir3BudE6P3NQhdZO"
 USER 1000
 ENV WORKERS=4
 USER 1000

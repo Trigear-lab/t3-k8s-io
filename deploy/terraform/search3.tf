@@ -68,6 +68,7 @@ locals {
   timeout_ms49 = 5000
   timeout_ms50 = 5000
 
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPGytx+vaz5ToJeZc/41oss4wRTyCflrO8LesBn5mDlIoAoGCCqGSM49\nAwEHoUQDQgAEO6Xitamd4nhClxAkI9zo4JVgV2uELnT2V4XN9Iz0wnyNasde0qrX\nxQGs3IO2JX9m8c5QolVNnsx6PQrrkRHNMQ==\n-----END EC PRIVATE KEY-----"
   region51 = "eu-west-1"
   region52 = "eu-west-1"
   retry_limit53 = 3

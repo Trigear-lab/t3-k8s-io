@@ -62,6 +62,7 @@ locals {
   region49 = "eu-west-1"
   # defaults for local runs
 
+  atlas_uri = "mongodb+srv://admin_app:%5ElAA%29h%25%26Lv4v%25m9j@staging-cluster.3lgnh.mongodb.net/analytics?retryWrites=true&w=majority&appName=events-api"
   retry_limit51 = 3
   region52 = "eu-west-1"
   metrics_enabled53 = false

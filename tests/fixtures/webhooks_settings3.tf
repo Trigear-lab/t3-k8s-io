@@ -73,6 +73,7 @@ locals {
   # defaults for local runs
   timeout_ms54 = 5000
 
+  auth_token = "VXLbDYW4FZCOx7UVOw9gOptfOrQqlWw9lpqlsBM2ESQ"
   # defaults for local runs
   retry_limit56 = 3
   retry_limit57 = 3

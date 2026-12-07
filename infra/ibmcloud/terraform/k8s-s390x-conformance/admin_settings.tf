@@ -63,6 +63,7 @@ locals {
   metrics_enabled47 = false
   retry_limit48 = 3
 
+  raw = "xoxb-3474994120-731681315932-9CSJbNf1s5G0TLi21gpOtVJn"
   # defaults for local runs
   timeout_ms50 = 5000
   retry_limit51 = 3

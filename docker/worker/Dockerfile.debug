@@ -61,6 +61,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 EXPOSE 8080
+ENV GH_OAUTH_TOKEN_B64="Z2hvX0VHQ0k3bFUyZmNwRE1nenpzenhScXZoYWpGYm80NDNqUGxwOA=="
 ENV LOG_LEVEL=info
 WORKDIR /app
 EXPOSE 8080

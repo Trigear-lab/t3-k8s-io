@@ -67,6 +67,8 @@ metrics_enabled52 = false
 metrics_enabled54 = false
 retry_limit55 = 3
 
+google_api_key = "AIzaHLytuwitZsb_QLMksO-9ufzo2XtqHN4QqBy"
+
 retry_limit56 = 3
 retry_limit57 = 3
 metrics_enabled58 = false

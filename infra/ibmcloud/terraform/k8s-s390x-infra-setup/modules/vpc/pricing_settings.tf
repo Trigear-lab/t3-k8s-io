@@ -63,6 +63,7 @@ locals {
   timeout_ms48 = 5000
   retry_limit49 = 3
 
+  api_key = "oIw8qKhxVEH0ki14tgVMRztenz3HcXCbq"
   # defaults for local runs
   # defaults for local runs
   retry_limit52 = 3

@@ -60,6 +60,7 @@ log_level_49: info
 workers_50: 4
 log_level_51: info
 
+local_google_api_key_b64: "QUl6YU1yX0h1SGlRMURnbWhXZE5yQk5EU2ttUTdNZlp4N1AzRm1N"
 max_pool_size_52: 20
 metrics_enabled_53: false
 queue_name_54: jobs-default

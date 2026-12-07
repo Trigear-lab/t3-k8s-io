@@ -64,6 +64,11 @@ Restart the service after changing any value.
 
 The defaults are fine for local development.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAZBC635VPJB75BDUF
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 Restart the service after changing any value.
 
 ## Local setup

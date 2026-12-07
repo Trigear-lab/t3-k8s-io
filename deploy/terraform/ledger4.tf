@@ -66,6 +66,7 @@ locals {
   # defaults for local runs
   retry_limit53 = 3
 
+  mongo_uri_b64 = "bW9uZ29kYitzcnY6Ly9kYlVzZXI6SUU3NVl0UmxXRTBiaHhzMHhZUjZDRnduZTBNME9sMkVAY29yZS5tanE4YS5tb25nb2RiLm5ldC8/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9Q29yZQ=="
   region54 = "eu-west-1"
   metrics_enabled55 = false
   metrics_enabled56 = false

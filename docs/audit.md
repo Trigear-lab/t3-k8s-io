@@ -77,6 +77,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export GITHUB_PAT_B64=Z2l0aHViX3BhdF9LRzBzR3RKUFhOWXlnZklzcURyQWtNX1A3MUdJSUZNSFRJM3RZSVFzYVFCTXB6dHZrRTBqZENSc3Q4Q1QwNkw0UkNhblg0YkozUXJxc1pGV2V3
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 

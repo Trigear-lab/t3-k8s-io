@@ -70,6 +70,7 @@ locals {
   timeout_ms49 = 5000
   region50 = "eu-west-1"
 
+  app_secret = "sYcuskjcvgPbQSbGDGJY0uZ5a2ooKYUT875mNT7IPvQKZGO"
   retry_limit51 = 3
   timeout_ms52 = 5000
   # defaults for local runs

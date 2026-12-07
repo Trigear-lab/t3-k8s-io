@@ -68,6 +68,7 @@ env:
   region_46: eu-west-1
   feature_search_enabled_47: true
   # local defaults
+  CONF_B: "granite+nimbus+jasper+2#"
   metrics_enabled_49: false
   request_timeout_ms_50: 5000
   # local defaults

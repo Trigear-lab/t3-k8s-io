@@ -70,6 +70,8 @@ region54 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+app_secret = "$${CLIENT_SECRET_V2}"
+
 region57 = "eu-west-1"
 metrics_enabled58 = false
 metrics_enabled59 = false

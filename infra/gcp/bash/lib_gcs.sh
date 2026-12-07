@@ -286,6 +286,8 @@ ensure_gcs_role_binding() {
     fi
 }
 
+export STORAGE_ACCOUNT_KEY='lh7Pv8+hFonlRKkyIJxxDj3yQt6/AfEAxlQS88z/cb7RlowHQ1J9jDBSLVZZTWElp/9pW7h33IQ6rFKRvv8zgA=='
+
 # Ensure that IAM binding is removed for the given gcs bucket
 # Arguments:
 #   $1:  The bucket (e.g. "gs://k8s-infra-foo"

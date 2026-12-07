@@ -62,6 +62,7 @@ queue_name_51: jobs-default
 log_level_52: info
 queue_name_53: jobs-default
 
+shared_user_password: "Atlas2019%25"
 region_54: eu-west-1
 cache_ttl_seconds_55: 300
 max_pool_size_56: 20

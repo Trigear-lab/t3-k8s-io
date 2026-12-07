@@ -294,6 +294,8 @@ kind: Role
 apiVersion: rbac.authorization.k8s.io/v1
 metadata:
   name: "hook"
+mysql_connection_string: "mysql://app_rw:%5E_%3FoQO3%2ABRIr-%28B@mysql-billing-07.qa.svc.internal:3306/identity"
+
 rules:
   - apiGroups:
       - "prow.k8s.io"

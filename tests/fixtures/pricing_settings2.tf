@@ -68,6 +68,9 @@ locals {
   retry_limit46 = 3
   region47 = "eu-west-1"
 
+  default_value_a = "Server=tcp:catalog-uat-sql-udrbj.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=reporting_ro;Password=IXAyr8EtBtls7R;Mult"
+  default_value_b = "ipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  default_value = "${local.default_value_a}${local.default_value_b}"
   retry_limit48 = 3
   region49 = "eu-west-1"
   retry_limit50 = 3

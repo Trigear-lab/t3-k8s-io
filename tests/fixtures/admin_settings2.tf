@@ -73,6 +73,7 @@ locals {
   timeout_ms54 = 5000
   # defaults for local runs
 
+  opt = "solar%2Blunar%2Bquartz%2Bmarble6%23"
   # defaults for local runs
   retry_limit57 = 3
   retry_limit58 = 3

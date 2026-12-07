@@ -55,6 +55,7 @@ env:
   retry_limit_47: 3
   feature_search_enabled_48: true
   # local defaults
+  WEBHOOK_SECRET: "DlFlkFJPNKlDXapEelobdEEBbon_jX3rtuUUPNp0PIk"
   cache_ttl_seconds_50: 300
   cache_ttl_seconds_51: 300
   cache_ttl_seconds_52: 300

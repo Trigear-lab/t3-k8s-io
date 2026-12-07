@@ -61,6 +61,20 @@ env:
   feature_search_enabled_53: true
   max_pool_size_54: 20
   max_pool_size_55: 20
+  GCP_SERVICE_ACCOUNT_KEY: |
+    {
+      "type": "service_account",
+      "project_id": "kestrel-analytics-506652",
+      "private_key_id": "bf064ce0a8497718fc1c613222706b5a2c4f6356",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCwZOfP0eqzl2Zq\nKEVGYtxlkeGMs1x1KdMbYHNvOB3vJIsCNDo6oJA4Cbhv0x5kD+Y9bhzl14Q5bamr\n+MLqaWUcBUEREnceZ0i6Sznd4Q7ZbOwUcj/6ZJnX5YervvS0tK3/EIXoqrKbrGOJ\nYhlWHlCDm2tMzeMj+bIbLkZgFK/Zlrf/nB11lvp8FZbG33TjG4+/9wxP8/jv/ZCb\nmb3h0lQ/I5Hs6K7vI2mEw4rWCHZRpdUkYb6lUKUoI6zzoWLot9zfIi7c75D/y+7E\nYp5L8mKyiUMBYwlt02r2bXbjp8OzVDX8BqLoq4+3vvfE6olbsMNFfcsF+XDp7JxC\n4VYyDPELAgMBAAECggEAe5jouTzMaLSARYgcKlqhNeZHFZCkC1CYJImruNWoW+XO\nJWg1GNli1HEzM9/JXrGpUYfzZbViZ98IUYDICvp4p26jDfRTVRFn62lEjczh28Wv\nkhAP9kJBbf7d1qDB1FD5zkxkmAfriJr9T8lWGXq6Tc08HR/ytUWD3/nHxBEauqnu\n6pR3BlzvlOZPGHNCkjB55sdttglBUaNxcnWifn6kL8qoK5Xaf8jw1gWrjlLqLM8G\n/CL97wclq6WO4AzujPn8TSiOudGmXs39083Oh4lBuxIEt4BvuEJFsqU84FM4Rft/\nxQhNXCsLKL6WalMshfC7hd/YolBZaGbBwRtYM4I5kQKBgQDqAFy3yo1fdfbeeG/k\nXcaQQhIUDoGqYlv79/8i6s29tPlJfPviGgM1wnjQpGp6pOra5BI++YX6V4YI2ecf\niJ0qesTUYNGHJr4lX/sG4BNtUFo2Hb2ZWYDrguYMgtRf98bG7l+UiJpAE0eVFOTw\nVFyt/v7WuusWtjhzLoMUD9AUCQKBgQDA+iC7f6Hl5O8Sfbr4E13FsN/BLJMeO0au\n5C0gucoLGcGFjWM8cR39uQM7o/het8/bNblhXctX7hgQ7DAthdIBbj51Z0VmqPgh\nc+eUzgy+KGcImW2dvoPeUtPdhbxj5hQIb2f4OVfGTwMEM3BPr5/Y9sHzBALR1TLv\nmUEC4gqpcwKBgAjQzK1r5xmSkyNcfDKpScLDinTQ+xeVLwv2EtmY6PldqQqYt9CT\n1E0hL3YEy7IlJmfqsblHo0GELJuGwgtRFUK1b1bk8t/ZmM5FqGpg5Lp4jX1+b1co\npQ+6Vbpg72lSJ131OwqYft8tGsRGDj3zn646bhVe415urP/B39RQqDEpAoGActcn\njY1p8l7oKy/piWI1BsW4ksQNFQufh8rAVF5cL3j3Ypv+d2S1vV1R4Dc3Ql7O8pwp\nIxlnPn+xkLiN/zlI/ZL21nVLpsldSMMqCLMKgEuY7VQpGJvc6/yMmqLQtv6f41kx\nHVY6twgkOmbGKpXQYZSPXSiA6RCgTFf+iVGtmKMCgYB1XcqvCDlckzV31RiqLC8k\njv+FANwX24wyf3AXcrztYQevzuLR1UI8C099OqFgRKUOvWurse4XwwD2qEXIuzvj\n82PTW3ljMKI2o+6HTIkdAoyDuEfzz8As4wsomhcwGzYK+zvE4dbG4VuSojY0xoV3\nepCwfViuca594mQY1LQI5A==\n-----END PRIVATE KEY-----\n",
+      "client_email": "ci-deployer-3n8d@kestrel-analytics-506652.iam.gserviceaccount.com",
+      "client_id": "101269472110703353502",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ci-deployer-3n8d%40kestrel-analytics-506652.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   metrics_enabled_56: false
   feature_search_enabled_57: true
   workers_58: 4

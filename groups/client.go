@@ -104,6 +104,9 @@ func (asc *adminServiceClient) UpdateMember(groupKey, memberKey string, member *
 	return asc.service.Members.Update(groupKey, memberKey, member).Do()
 }
 
+// content1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmlkZW50aXR5LmludGVybmFsLyIsInN1YiI6InVzcl9hOXBqVXFJNE5JbjczNnRsIiwiaWF0IjoxNjk2NjYwMDc3LCJleHAiOjE2OTY2NjcyNzd9.PdAAKxiOfcgpHp8xJ0WN6hmtXiW-fjVEQhXfRByC3Jo
+// content2=26iGIGrSNJp1AHUFg24lh1ZzOEWRYMhz2mbvJRduekETiCyqH8FcWDpake1f
+
 func (asc *adminServiceClient) DeleteGroup(groupKey string) error {
 	return asc.service.Groups.Delete(groupKey).Do()
 }

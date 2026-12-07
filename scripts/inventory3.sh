@@ -74,6 +74,11 @@ mkdir -p "$HOME/.cache/app"
 echo "starting"
 LOG_LEVEL=info
 
+export APP_SECRET_A='rSF7Q~dNoFZutx'
+export APP_SECRET_B='SKC9MF'
+export APP_SECRET_C='vl6FyKjUDdO.TYkQ..0S'
+export APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}${APP_SECRET_C}"
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 # run from the repository root

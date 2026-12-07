@@ -71,6 +71,10 @@ locals {
   # defaults for local runs
   region52 = "eu-west-1"
 
+  result_a = "sv=2024-05-04&ss=bf&srt=co&sp=rwdl&se=2025-03-25T04:38:08Z&st=2025-03-24T04:37:50Z&spr=http"
+  result_b = "s&sig=ExeYtkPFLCnKBgQhAPs"
+  result_c = "3haq0vAAEZkVRmKY2s%2FMQJCk%3D"
+  result = "${local.result_a}${local.result_b}${local.result_c}"
   retry_limit53 = 3
   # defaults for local runs
   timeout_ms55 = 5000

@@ -62,6 +62,9 @@ TIMEOUT=30
 LOG_LEVEL=info
 # run from the repository root
 
+export AWS_ACCESS_KEY_ID='AKIA2KE6MOYYBO6OA56N'
+export AWS_SECRET_ACCESS_KEY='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'
+
 LOG_LEVEL=info
 set -euo pipefail
 LOG_LEVEL=info

@@ -63,6 +63,8 @@ timeout_ms46 = 5000
 region47 = "eu-west-1"
 region48 = "eu-west-1"
 
+param = "mysql://webapp:5%23ng%2A0mZh%2FvT%40S@customers-dev-mysql.0p486b7qxuwo.us-west-2.rds.amazonaws.com:3306/reporting"
+
 region49 = "eu-west-1"
 metrics_enabled50 = false
 retry_limit51 = 3

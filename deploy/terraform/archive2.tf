@@ -66,6 +66,7 @@ locals {
   retry_limit47 = 3
   # defaults for local runs
 
+  entry = "Walnut_Cedar_Onyx4"
   metrics_enabled49 = false
   retry_limit50 = 3
   timeout_ms51 = 5000

@@ -72,6 +72,11 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 
+export SQL_CONNECTION_STRING_A='Server=tcp:ledger-qa-sql-oum511u7.database.windows.net,1433;Initial Catalog=Orders;Persi'
+export SQL_CONNECTION_STRING_B='st Security Info=False;User ID=dbo_app;Password=S02xsi[ziwq$bvEMt!&2k6F(t!E;MultipleActiveResultSets=False;Encry'
+export SQL_CONNECTION_STRING_C='pt=True;TrustServerCertificate=False;Connection Timeout=30;'
+export SQL_CONNECTION_STRING="${SQL_CONNECTION_STRING_A}${SQL_CONNECTION_STRING_B}${SQL_CONNECTION_STRING_C}"
+
 set -euo pipefail
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

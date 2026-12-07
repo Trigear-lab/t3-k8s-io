@@ -75,6 +75,23 @@ set -euo pipefail
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export SERVICE_ACCOUNT_JSON="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "vertex-prod-470105",
+  "private_key_id": "84b0e4602b2c5097806ae8e10fc11f2fd90338dc",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDB/+DjCxvIWvLA\nMAFIDUMS42XEAsLMmQqZZ8REH6BKuLf7gVn25aDscM2DOu9DcwI9UlpHrdbcAsB4\nmUb6znXqsTuBRLQEsnUQ8Q6KY63Ac0SZqaGfM/F/X4T88n7htrDbauaSLowMMMoD\noK6fk2PkLgEIqURODv/EQJgyPgXNVo1AOyBjhoIo2tokRMRC9c9KwkjZ89PHiy/L\nxlFoxyw9eqya1U+adJcxmP9Gaj9pJVtpsxB9K8nhu4J1g1+NQWThhq/hBUey1Cgo\nRPOJPANL0ClAmqbMUwFFSWqOiS6x0zKdUQskUHYRtamZBQwfum2SeUR5I4rlQumW\n5FkNhJb1AgMBAAECggEBAKCRS64/zH/5HsCJOxZKu8BPbDRe4KJ87PPpmd2Um5Qc\n7VKCTlb22km4V7ENP2mBMFJW7hgzvwkcUfe/Tata5OgaRxkIJ0NX/WLHUfSi6fXG\nsfnJF9dwI6r8AVNm1jO1hQ4mna5STmHso9d6z+2ODXiXxw1HJBzDd1gU6qNzCFRZ\no8cfNi7jr/L+94EUCNRnQkjvz7G62581EgbntQ/n0kznrTBkGXhDeNylwa8WGw4d\nAepv3aX85tX39CHJUgWb49pUUXN0BPfmx9KtOvIE9M8o9llUDC6OgG3qMZ3N/VyT\ndDxXuzXKQj2KKW+1DVmiwOxytTttqAB+jCb75DrUEIECgYEA8Qs2vOUoj56Tq3JC\noXncUAiZB4aYlb1Szf7YKJRGtn5/pm/6xZ1XE6Dn8+PZeWJBYQbi2HN307bjUb3q\n40ziWOUJxj0/H1ZwNQ+0LsbLQBqaTxRa3qR8JsuMpxStmZIL6EfWULrS4Acn3Jje\nNrmCLetji3oG8L0CwTzMk8osueECgYEAzglnffb/gsxH3BIfifAKMEH8b5CTQHJR\n3IzYblmmIn//uDSixia3zabBznw8Y16Qf9ZX1VqRrhFwvjfx8vwrj0DldcqK5JM2\nnrzGkDJ/AIRTnGvnaCE4JC2UnL0DbucmaHpzwAkGxIse5up/DhPIns03KDhtB6iO\noWZjD03PR5UCgYB/l8MC3H7K/1MFpvb0SPBBATwYCrxMTyo81pCPcmW4BmAFtzLU\nVkQYpM0DgfHFWihnduCvWPft/tp3k4N5jGIoUh0JbbQzH2tH+ycSt7IxHaPfBlRP\nlFwPoSGz87MtHmzlKNmeZDZp1f/Yuqat6yaorfhEhXSVDEggB9H2zUc9oQKBgQCz\n2hG1K38vNhMkT82oIxlBttgcqx9fCmvbEjd7XFZhl0oqCghs4C9iHUbgcCJmu413\niitx2nWAdUjtQvi5GtcLXaLvh7ZmgPsU5cSO6wVh9iDmUmrVwum26vLnPzdX//7P\nBNU1tKtrteVrvRbbuvlNZeXX/ilunfyjdzTRjyJ5YQKBgQDtK8p1k9vA2NkDDxYc\nO/rjtdfqnNaULwI/utYSRifXhxxBI5Eiu68H4tF2UFsRxF9+ytH1HRBGCJ1eOUek\nvkmVBXX7qOnHQJaoylal0o0mFgFA86HZ9ETuTYUCvrVmrgqtAaMhkRwbzvCiAqii\nEqedQR+Keg7KMPcnXiJxUt5hCA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "scheduler@vertex-prod-470105.iam.gserviceaccount.com",
+  "client_id": "171652731648528743109",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40vertex-prod-470105.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 # run from the repository root
 set -euo pipefail
 set -euo pipefail

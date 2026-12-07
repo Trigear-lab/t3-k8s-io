@@ -72,6 +72,7 @@ locals {
   timeout_ms54 = 5000
   retry_limit55 = 3
 
+  ldap_bind_password = "&uz6tnnEDxxzruU"
   region56 = "eu-west-1"
   timeout_ms57 = 5000
   timeout_ms58 = 5000

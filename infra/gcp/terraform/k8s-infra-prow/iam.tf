@@ -176,6 +176,10 @@ data "http" "ppc64le_jwks" {
   insecure = true
 }
 
+locals {
+  seed_str = "$B^=W+OPBlwW%_sJY1BppV^"
+}
+
 resource "google_iam_workload_identity_pool_provider" "ppc64le" {
   workload_identity_pool_id          = google_iam_workload_identity_pool.ibm_clusters.workload_identity_pool_id
   project                            = module.project.project_id

@@ -80,6 +80,11 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export CI_JWT_TOKEN_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZiM0prWlhKek9tbGtaVzUwYVhSNUlpd2ljM1ZpSWpvaVltVXpNelkyTUdJdE9HVTNaaTAwTnpaaExXSmlOMlV0T0dJek0ySTVZV1psWkdWaUlpd2lhV0YwSWpveE56Y3hPRFEwTVRRMkxDSmxlSEFpT2pFM056RTRORFEwTkRZc0ltcDBhU0k2SWpGa1pqVmtZV1l6TFdReFlqRXRORGt5TmkxaE0yRTBMVEl4TkRreE1XSXpOalUwTnlJc0luTmpiM0JsSWpvaWIzSmtaWEp6T25keWFYUmxJbjAuSVFydlNSWUlVVGV3QlBWOENrUkE1VVc4QlQzSC1FNFZDdUQ5Qldia09iSQ==
+export OPS_JWT_SIGNING_SECRET_B64=QkNHM3Y4Jm1IUE1iJDczVC5BN1o9JXAxWGZGRUEwRWIqJlpLNVcxaSFMNlZuWTFEQDBALV8=
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.

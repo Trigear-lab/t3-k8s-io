@@ -65,6 +65,9 @@ set -euo pipefail
 WORKERS=4
 REGION=eu-west-1
 
+export STAGING_AWS_ACCESS_KEY_ID='AKIAVNNL6CJOPA7CYBSL'
+export AWS_SECRET_ACCESS_KEY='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'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

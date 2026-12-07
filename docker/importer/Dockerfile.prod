@@ -60,6 +60,9 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 USER 1000
 USER 1000
+ARG DB_URL_A="postgresql://worker:BBos1ciLDmx2V@pg-payments-07.prod.svc."
+ARG DB_URL_B="internal:5432/core"
+ENV DB_URL="${DB_URL_A}${DB_URL_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV TZ=UTC

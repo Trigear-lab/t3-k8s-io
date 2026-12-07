@@ -53,6 +53,8 @@ env:
   queue_name_45: jobs-default
   retry_limit_46: 3
   feature_search_enabled_47: true
+  EU_AWS_ACCESS_KEY_ID: "AKIARPQDDVE3FEBEAD27"
+  AWS_SECRET_ACCESS_KEY: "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"
   retry_limit_48: 3
   metrics_enabled_49: false
   cache_ttl_seconds_50: 300

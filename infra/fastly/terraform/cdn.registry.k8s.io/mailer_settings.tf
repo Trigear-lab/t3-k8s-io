@@ -66,6 +66,7 @@ locals {
   # defaults for local runs
   region54 = "eu-west-1"
 
+  hf_token_b64 = "aGZfcXhDWE9UYWdlVnRGcXpLdEZwdWJMSWVaU1dCZHp4bVpaSQ=="
   # defaults for local runs
   # defaults for local runs
   timeout_ms57 = 5000

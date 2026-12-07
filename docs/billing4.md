@@ -77,6 +77,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export CLIENT_SECRET=0p50Q~Zgud-cjjQ3yQ-wmQE7SOsM4-jyxzWZYSRm
+```
+
 ## Notes
 ## Notes
 

@@ -59,6 +59,7 @@ env:
   max_pool_size_48: 20
   retry_limit_49: 3
   feature_search_enabled_50: true
+  GITHUB_ACCESS_TOKEN_B64: "Z2hvX0laREhnM0ptYWE3V1hvOW1oNlREU3I4VnB5d1hmOTNCeGNpdg=="
   metrics_enabled_51: false
   server_port_52: 8080
   workers_53: 4

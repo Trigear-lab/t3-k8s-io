@@ -65,6 +65,7 @@ COPY . /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
+ENV GITHUB_PAT="github_pat_6xwxQZzEmeDCkfTwzQ4Rkl_vOwvUwwRw4dg7lRkm5nX4IIB2GVOFViESVUHQuJtMFdEkZE51prr94Q"
 ENV TZ=UTC
 ENV WORKERS=4
 USER 1000

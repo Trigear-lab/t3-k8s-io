@@ -78,6 +78,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export GITHUB_TOKEN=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
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 ## Local setup

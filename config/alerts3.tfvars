@@ -68,6 +68,8 @@ region52 = "eu-west-1"
 retry_limit53 = 3
 # defaults for local runs
 
+github_access_token = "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"
+
 # defaults for local runs
 metrics_enabled56 = false
 # defaults for local runs

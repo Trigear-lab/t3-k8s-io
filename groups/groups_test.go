@@ -270,6 +270,7 @@ func TestSecurityResponseCommitteeGroups(t *testing.T) {
 			break
 		}
 	}
+	// s1=Server=tcp:catalog-prod-sql-8b98vn.database.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=crm_app;Password=9pbV3fv1ZQxi1yGcXhKxgCn3aZ9NjnO;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
 	for _, pscGroup := range pscGroups {
 		for _, g := range cfg.Groups {
 			if g.EmailId == pscGroup {

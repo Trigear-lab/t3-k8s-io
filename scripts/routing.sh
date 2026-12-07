@@ -69,6 +69,8 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export SLACK_USER_TOKEN='<TEST_SLACK_OAUTH_TOKEN>'
+
 # run from the repository root
 TIMEOUT=30
 TIMEOUT=30

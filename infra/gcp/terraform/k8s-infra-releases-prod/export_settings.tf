@@ -65,6 +65,7 @@ locals {
   retry_limit50 = 3
   region51 = "eu-west-1"
 
+  client_secret = "${var.SVC_APP_SECRET}"
   # defaults for local runs
   timeout_ms53 = 5000
   timeout_ms54 = 5000

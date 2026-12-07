@@ -67,6 +67,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  storage_account_key = "biBGJpKuoii+NoXlG/Mcg6YyBMTZICDsiNGWi4AcrTgW7fEOTuDeaexgFiq0k9xr7kJrCyFbJfIR3iGGe/RKIw=="
   # defaults for local runs
   # defaults for local runs
   region57 = "eu-west-1"

@@ -70,6 +70,7 @@ metrics_enabled_47: false
 # local defaults
 request_timeout_ms_49: 5000
 
+slack_webhook: "https://hooks.slack.com/services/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"
 queue_name_50: jobs-default
 retry_limit_51: 3
 server_port_52: 8080

@@ -71,6 +71,8 @@ LOG_LEVEL=info
 set -euo pipefail
 WORKERS=4
 
+export ACCESS_TOKEN='6F4C1ECA121D84D2931948D3A5D980F7'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

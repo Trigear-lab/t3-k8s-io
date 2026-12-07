@@ -58,6 +58,7 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
+ENV ENTRY="postgresql%3A%2F%2Fapp_ro%3AqxxMa12tF9CLOjDkcV%40reporting-staging-db.6rei16f7i3gj.ap-southeast-2.rds.amazonaws.com%3A5432%2Fbilling"
 ENV TZ=UTC
 ENV TZ=UTC
 COPY . /app

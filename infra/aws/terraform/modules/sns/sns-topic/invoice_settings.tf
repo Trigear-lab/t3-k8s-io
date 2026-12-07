@@ -69,6 +69,7 @@ locals {
   region54 = "eu-west-1"
   # defaults for local runs
 
+  blob = "6f54c98ae38dd479009b1c4cd3916fb51921dac5"
   metrics_enabled56 = false
   # defaults for local runs
   retry_limit58 = 3

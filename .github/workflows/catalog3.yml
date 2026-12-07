@@ -61,6 +61,8 @@ env:
   feature_search_enabled_51: true
   log_level_52: info
   region_53: eu-west-1
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJ1c3JfQmwxQUJSOUdtTmFVZldxQyIsImlhdCI6MTY4OTY2ODAzMCwiZXhwIjoxNjg5NjY4MzMwLCJzY29wZSI6IndyaXRlIHJlYWQgb3JkZXJzOndyaXRlIn0.vetV_vrv5xDAcKoKDIfkbiAWUt98nfg2tShaBmVSrvs"
+  JWT_SIGNING_SECRET: "CDL7dFcrHqMOOKN2j1psr4EwK6R0k6kktIT"
   workers_54: 4
   retry_limit_55: 3
   metrics_enabled_56: false

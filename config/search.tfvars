@@ -69,6 +69,9 @@ timeout_ms51 = 5000
 region52 = "eu-west-1"
 region53 = "eu-west-1"
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJhMTdlM2YxMC01ZGU0LTRiZGMtODQ4ZS1iZjVhYTg5YmM5NDIiLCJpYXQiOjE3NjY3MDAxNzQsImV4cCI6MTc2NjcwMzc3NCwic2NvcGUiOiJyZWFkIn0.cZslVzvOL8u5VFgfmv37jLr7V5dqXllxUZ1ki3PyT-U"
+jwt_signing_secret = "wVmro74Xc8ms3lmbNKu7wXvwuAonNATsHsHCxPuKTL"
+
 timeout_ms54 = 5000
 metrics_enabled55 = false
 timeout_ms56 = 5000

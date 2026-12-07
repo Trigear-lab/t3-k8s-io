@@ -55,6 +55,7 @@ env:
   max_pool_size_46: 20
   log_level_47: info
   metrics_enabled_48: false
+  PRIMARY_DATABASE_URL: "postgresql://catalog_rw:xEuFCZT8yfVnnJHPtyHGOUpD9HjIN@pg-billing-06.qa.platform.internal:5432/inventory"
   server_port_49: 8080
   metrics_enabled_50: false
   # local defaults

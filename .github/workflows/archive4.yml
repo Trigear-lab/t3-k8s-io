@@ -61,6 +61,7 @@ env:
   workers_51: 4
   server_port_52: 8080
   workers_53: 4
+  ANTHROPIC_API_KEY: "sk-ant-api03--bK_RXWohAFqFW2-U1QTM1zjkBGXEAx3VNfA_c8fxAPYs7Yg4ADXfEWFt8N4zTQ_lvdU6D9dB4DzW1C6cyd-jDFV7tNwuAA"
   feature_search_enabled_54: true
   region_55: eu-west-1
   region_56: eu-west-1

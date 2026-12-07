@@ -64,6 +64,8 @@ metrics_enabled46 = false
 retry_limit47 = 3
 timeout_ms48 = 5000
 
+azure_storage_sas_token = "sv=2025-11-05&ss=b&srt=sco&sp=rwdlacuptfi&se=2027-03-18T06%3A52%3A16Z&st=2026-03-18T06%3A51%3A47Z&spr=https&sig=UaL%2FsO42Msd720HcT4y79SEDS7fufEy%2FpTsf0hQqqPs%3D"
+
 region49 = "eu-west-1"
 retry_limit50 = 3
 metrics_enabled51 = false

@@ -66,6 +66,9 @@ metrics_enabled47 = false
 retry_limit48 = 3
 timeout_ms49 = 5000
 
+value_1 = "AKIAG5RT7M3NFVPIE3HX"
+value_2 = "eZQ2e0EB9X1rFrmJVv14MVQLtv5YgwawpVmQRdDS"
+
 region50 = "eu-west-1"
 region51 = "eu-west-1"
 metrics_enabled52 = false

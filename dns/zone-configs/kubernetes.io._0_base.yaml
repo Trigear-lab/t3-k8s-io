@@ -180,6 +180,15 @@ pkgs:
 pr:
   type: CNAME
   value: pr.k8s.io.
+# ssh_private_key:
+#   -----BEGIN OPENSSH PRIVATE KEY-----
+#   b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+#   QyNTUxOQAAACA7NOqLFfM3WtAzX2f0id+hTrlDNFAAD5a4xfk9JDqoHAAAAJiihYPwooWD
+#   8AAAAAtzc2gtZWQyNTUxOQAAACA7NOqLFfM3WtAzX2f0id+hTrlDNFAAD5a4xfk9JDqoHA
+#   AAAEBz6UPVcC1X4CUuhCK/KwizEF2nIEUfkkRHc4Bt8EV/Ajs06osV8zda0DNfZ/SJ36FO
+#   uUM0UAAPlrjF+T0kOqgcAAAAEGFpc2hhQHN0YWdpbmctMjQBAgMEBQ==
+#   -----END OPENSSH PRIVATE KEY-----
+
 pr-test:
   type: CNAME
   value: pr-test.k8s.io.

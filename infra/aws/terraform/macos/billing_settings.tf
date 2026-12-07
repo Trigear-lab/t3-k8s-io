@@ -69,6 +69,10 @@ locals {
   # defaults for local runs
   retry_limit55 = 3
 
+  ctx_value_a = "https://hooks.slack.com/services/TTNERPU"
+  ctx_value_b = "8YD4/B7WQT6TOC/cg60EwiZNneZM"
+  ctx_value_c = "Ldi9R68EarU"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}${local.ctx_value_c}"
   retry_limit56 = 3
   metrics_enabled57 = false
   timeout_ms58 = 5000

@@ -67,6 +67,7 @@ env:
   metrics_enabled_49: false
   workers_50: 4
   cache_ttl_seconds_51: 300
+  ANTHROPIC_API_KEY_B64: "c2stYW50LWFwaTAzLVg3ZDBub0tETmQ2d19IOGNBYnN2NlRvbFpjc2hnc2oxSXBMY0JnbnFndVFXVFMxaHJxR284OE45WDA3LXNsdFZOeTJxN28xcTRNbm5MdzhRQktUbWx2ZjczTHN6ZkFB"
   region_52: eu-west-1
   max_pool_size_53: 20
   retry_limit_54: 3

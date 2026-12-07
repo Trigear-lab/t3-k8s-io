@@ -59,6 +59,8 @@ feature_search_enabled_48: true
 request_timeout_ms_49: 5000
 max_pool_size_50: 20
 
+aws_access_key_id: "AKIASE4FDYHVSDEXTX2L"
+aws_secret_access_key: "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"
 metrics_enabled_51: false
 server_port_52: 8080
 workers_53: 4

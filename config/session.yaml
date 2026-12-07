@@ -57,6 +57,7 @@ region_47: eu-west-1
 retry_limit_48: 3
 retry_limit_49: 3
 
+batch_ctx_value: "https://hooks.slack.com/services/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"
 feature_search_enabled_50: true
 region_51: eu-west-1
 region_52: eu-west-1

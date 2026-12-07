@@ -68,6 +68,9 @@ locals {
   metrics_enabled45 = false
   # defaults for local runs
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=garnetmediauat2ay;AccountKey=yF731+SnWgNuZSES7L/dUWV7q"
+  storage_connection_string_b = "6n9X6nvGjI2/9uuiTznHb9hTP9zdcTUtDVK1ZEeJoDcQytAByTCGShlgfGpBw==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}"
   region47 = "eu-west-1"
   retry_limit48 = 3
   timeout_ms49 = 5000

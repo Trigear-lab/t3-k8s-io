@@ -62,6 +62,8 @@ timeout_ms46 = 5000
 region47 = "eu-west-1"
 timeout_ms48 = 5000
 
+ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACC9A6CinCVkxXbSDzaWU4elzDLIJl25Ra6vxoGaFYc8/AAAAJjf7V1m3+1d\nZgAAAAtzc2gtZWQyNTUxOQAAACC9A6CinCVkxXbSDzaWU4elzDLIJl25Ra6vxoGaFYc8/A\nAAAEBe5XYpYoG/XuND4abxNI0jr3PbNW7C93YwmsyOaLepsL0DoKKcJWTFdtIPNpZTh6XM\nMsgmXblFrq/GgZoVhzz8AAAAE2FkbWluQGxhcHRvcC0yMDFlNmYBAg==\n-----END OPENSSH PRIVATE KEY-----"
+
 region49 = "eu-west-1"
 retry_limit50 = 3
 retry_limit51 = 3

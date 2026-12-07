@@ -69,6 +69,37 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCwt0ufeBtuaQ+9
+65KhDqmnI5BZJ1HQe2rQeVoWjFhqqDk0yYPh1xBfsQC/Lhvc7ZF8+yO3YKSO+kOd
+F1VIY4AN6IqKiia8yz5zC6CIlxwSWIefXmICd1BB4rmu5x/F2hp0DSZo28hiZzsw
+XAKftmmcUzVDhb3v+m/TrBaWP/PTkdXlmHesNMAxqKWPk32DfH2zNhCAGTO35kDx
+nMVzGDxqntKZPoozEXNOHJ0/fUPF5EcO7BS29tjrbvo03lBXrj0v4GYPbBv5jTH1
+z/ulZjxLGgui8vUyfNV3un8HcOy1FusdHkEe4gA2+/CW0tPHgGH4LqTAufzcnmkX
+g57P9ClnAgMBAAECggEADvLyisL2TxjEJCTRep5q66CujVwuJ5zJJGmfnViyAhPJ
+AxYo+enfkLjAf2u/H6lZLWFxXAno4c95+MgIht8j7glF7wJQ1Je86K6LHgLqdQLY
+Njsdv2eoempbmtgib/JLWpXiMeylvu1MrIKcFjawKHFBiDzAHJTq8NUV9A/k6HjB
+m/1dtfJ5G47PATqdF4qpFar9B8YGgzNy5EoiQlSWZ+GrSL9BCb2m+l5tyizj5w3+
+J+P/hmxJMaCcrqDOq6l9HVnMPppRt80QMdRGI3Ijhd3XfLFHWGnvSV4/ibN+Shnq
+fHMU0SdcxK/kSyrlB60Xr8vKq+xKgMhQdWuvNC8AAQKBgQDrUO6ngUyR/Otv/1R9
+TgNgwjKpa2X5yQTG3PO/ZvW1qAUx/hJrTw2cSHIeJGT/tnGeSl9wkqkhailtKzvb
+2c4v1nWOV5YxHXDwF00h1akLuCrIqrRxcfCJK4QoJ+CsBpVG2QHcjwnbR17Nlmiy
+A06XwA1R5Cfia2rNLPzxzA0AAQKBgQDAP78pCsKLY0nV4oync4uN9xrrkihobAUH
+NO+ly4qqYut9ZpliE7qp9A3cKzmZ80kLf17cjKuQcaxTE1rqIGhT9boxGK/aggfw
+poYtT4qg37Vi/b/9lCjw5r0hrkrN6B/n8XnLbmeSGAiW2sW8bgY6qb9RBxm/s+82
+EGJCobkpZwKBgE93gWDn9WfHteqYm3vFgLaIXnuAXWvBSu+tZlNY/dle6II9fxLm
+G36PqJotSD5i6nO+QgTOQneaVmsbkpdoMo1NK13qjjn/60fpVo76jJ/8jdY+b7lv
+9P8dxv+Yl/MANiE637oQRA/dRlK/XJPhMgVlQhpJpn58MBEiBDnT4wABAoGBAKUc
+mrNHGHraVWmq3x5Z8DuHRMmZh7bXPyJHZqNAQuG/f3z+BzHiu+iHQPgc76W2+r8z
+L2fAMQEnf9cBwo1eM/wYCUdtamsCTotymb6EmA0+1Owl/yRsgRUVNs6cgIaDnBN6
+ox4CvlUM6yOU1UrWO+daLoQK0ySAByypuZp8hyh1AoGAfS8xHc8gvgJ0n6BhdbRf
+DR9kvUCX4wQmDtbuW9KduJuUe+P4+GY74nCBnnRVTUN9RFCr9M1itrzytuwuczHm
+yNZxG2jgBwNEVtiIJp87Jy3FlCM9PdJoNr/DbB2OwGwCb6HEYNZ27UFeJn8182DW
+MjBVo+OmUuR6NZq/osop+XQ=
+-----END PRIVATE KEY-----
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 ## Local setup

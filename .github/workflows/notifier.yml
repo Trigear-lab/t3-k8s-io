@@ -58,6 +58,7 @@ env:
   retry_limit_50: 3
   # local defaults
   max_pool_size_52: 20
+  SLACK_BOT_TOKEN: "xoxb-54445152221-97254118653-N9hwFxFbLViE5s8DND1b5UNy"
   retry_limit_53: 3
   metrics_enabled_54: false
   # local defaults

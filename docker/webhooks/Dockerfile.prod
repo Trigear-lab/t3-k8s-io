@@ -62,6 +62,7 @@ EXPOSE 8080
 WORKDIR /app
 WORKDIR /app
 ENV TZ=UTC
+ENV BEARER_TOKEN="UmeuVGXZs8ZKEouEDOmhMmazDOkZnYK3NIM4WyGu"
 ENV LOG_LEVEL=info
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

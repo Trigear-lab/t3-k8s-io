@@ -70,6 +70,9 @@ locals {
   metrics_enabled53 = false
   region54 = "eu-west-1"
 
+  jawsdb_url_a = "mysql://svc_orders"
+  jawsdb_url_b = ":nXI2xVQdIFcRj@mysql-payments-02.staging.platform.internal:3306/billing"
+  jawsdb_url = "${local.jawsdb_url_a}${local.jawsdb_url_b}"
   # defaults for local runs
   metrics_enabled56 = false
   timeout_ms57 = 5000

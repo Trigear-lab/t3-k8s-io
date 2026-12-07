@@ -72,6 +72,8 @@ RETRY_LIMIT=3
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=stvertexmediaqa7224;AccountKey=8sF/gaheWG25UbPjtS6+pV832zsg4kTLjnwVwGqRURBJ+o3IxCPuCQMq3WI7LmDa0I9cwUt1r7ocQwcBQis27A==;EndpointSuffix=core.windows.net'
+
 TIMEOUT=30
 TIMEOUT=30
 TIMEOUT=30

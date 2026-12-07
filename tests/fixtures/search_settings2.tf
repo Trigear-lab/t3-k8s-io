@@ -66,6 +66,7 @@ locals {
   metrics_enabled49 = false
   retry_limit50 = 3
 
+  label = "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"
   retry_limit51 = 3
   region52 = "eu-west-1"
   retry_limit53 = 3

@@ -52,6 +52,8 @@
   "setting46": "default",
   "setting47": "default",
   "setting48": "default",
+  "sharedJwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwb3J0YWwtYXV0aCIsInN1YiI6IjNiZTRkNTVmLTM3ZDktNGEwYi04ZGEyLWFhYzk2MDZmYjcyYSIsImlhdCI6MTcwMDQ2MzA4NiwiZXhwIjoxNzAwNTQ5NDg2LCJqdGkiOiI2NTczMjljMS03YzU3LTRhMzItYmVjZS1hNDY0ZTU0NWViZDQifQ.sAPt9lZDuS5wIP8wYrWkGIR6ciLiSP-EVpcH0eJuqyQ",
+  "ciJwtSigningSecret": "%qcvP!MlwJe@vJVNtx1d!Ol53ZbQMYfhKy4Qlf+.UnVgz",
   "setting49": "default",
   "setting50": "default",
   "setting51": "default",

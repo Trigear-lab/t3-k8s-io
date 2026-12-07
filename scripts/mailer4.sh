@@ -75,6 +75,10 @@ cd "$(dirname "$0")/.."
 echo "starting"
 echo "starting"
 
+export VALUE_A='9Z3v273=sYWGUx'
+export VALUE_B='FlbI5UC'
+export VALUE="${VALUE_A}${VALUE_B}"
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

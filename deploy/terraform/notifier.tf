@@ -64,6 +64,7 @@ locals {
   retry_limit48 = 3
   metrics_enabled49 = false
 
+  storage_account_key = "6vPlrSfkv5IvnGkfe3p3/380xw2OPIKp3dlQvNNwIGqTid2P+ZT5vzdZgQimweSI"
   # defaults for local runs
   timeout_ms51 = 5000
   region52 = "eu-west-1"

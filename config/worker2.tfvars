@@ -44,6 +44,8 @@ timeout_ms34 = 5000
 retry_limit35 = 3
 # defaults for local runs
 
+slack_bot_token = "xoxb-5955313657-35548373116-ZGEavQDxHWH24ZGyc3bhhRHF"
+
 metrics_enabled37 = false
 region38 = "eu-west-1"
 retry_limit39 = 3

@@ -328,6 +328,8 @@ overrides_exporter:
       cpu: 100m
       memory: 128Mi
 
+redis_connection_b64: "cmVkaXM6Ly86JTIxdGhLdlo2QWclMjZYQlolMjZrflJ1djRGUjdLJTI5akByZWRpcy1sZWFkZXJib2FyZC0wMy5kZXYuZGF0YS5pbnRlcm5hbDo2Mzc5LzE1"
+
 querier:
   replicas: 4
   resources:

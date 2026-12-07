@@ -109,6 +109,8 @@ cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export SQLALCHEMY_DATABASE_URI='postgresql%3A%2F%2Freporting_ro%3AqMpNIYOOeA1otWM06ElzRBtzjN%40orders-uat-db.3i9q6jioc9ut.ca-central-1.rds.amazonaws.com%3A5432%2Fbilling'
+
 echo "starting"
 echo "starting"
 REGION=eu-west-1

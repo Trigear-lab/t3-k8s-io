@@ -56,6 +56,8 @@ env:
   workers_47: 4
   max_pool_size_48: 20
   log_level_49: info
+  AWS_ACCESS_KEY_ID: "AKIA4A5UCW4ZYKH2C6ED"
+  AWS_SECRET_ACCESS_KEY: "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"
   log_level_50: info
   server_port_51: 8080
   log_level_52: info

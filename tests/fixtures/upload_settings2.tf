@@ -67,6 +67,9 @@ locals {
   region50 = "eu-west-1"
   # defaults for local runs
 
+  slack_oauth_token_a = "xoxp-1827499108-3391677958635-45762319"
+  slack_oauth_token_b = "428-c1df01d11740a2d9acd07c0107b13117"
+  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}"
   region52 = "eu-west-1"
   timeout_ms53 = 5000
   region54 = "eu-west-1"

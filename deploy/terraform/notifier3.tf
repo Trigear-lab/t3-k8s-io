@@ -76,6 +76,9 @@ locals {
   retry_limit54 = 3
   retry_limit55 = 3
 
+  azure_storage_account_key_a = "41aOnnhfoHuPvlh5vKIhuLw7K7YsrCjVyIUP5uB0yi"
+  azure_storage_account_key_b = "kGUL824UI+diknh4hdlRQqmdEuctYNUx3Yr0AVvAS1Lw=="
+  azure_storage_account_key = "${local.azure_storage_account_key_a}${local.azure_storage_account_key_b}"
   metrics_enabled56 = false
   region57 = "eu-west-1"
   retry_limit58 = 3

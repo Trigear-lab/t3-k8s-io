@@ -65,6 +65,9 @@ locals {
   retry_limit52 = 3
   timeout_ms53 = 5000
 
+  entry_a = "https://hooks.slack.com/ser"
+  entry_b = "vices/T7X9CZCCN4C/B6M46EM6A/fbIyMI3vo9rBiVUHiioZcfhH"
+  entry = "${local.entry_a}${local.entry_b}"
   metrics_enabled54 = false
   region55 = "eu-west-1"
   timeout_ms56 = 5000

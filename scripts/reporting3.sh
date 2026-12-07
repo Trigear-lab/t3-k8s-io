@@ -72,6 +72,8 @@ WORKERS=4
 TIMEOUT=30
 # run from the repository root
 
+export SLACK_WEBHOOK='https://hooks.slack.com/services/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'
+
 WORKERS=4
 REGION=eu-west-1
 WORKERS=4

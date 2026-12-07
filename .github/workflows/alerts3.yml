@@ -57,6 +57,7 @@ env:
   metrics_enabled_47: false
   server_port_48: 8080
   cache_ttl_seconds_49: 300
+  GH_TOKEN: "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"
   cache_ttl_seconds_50: 300
   queue_name_51: jobs-default
   cache_ttl_seconds_52: 300

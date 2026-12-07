@@ -103,6 +103,16 @@ Once your PR merges:
 - whoever approved your PR will run [the necessary bash script(s)][staging-bash]
   to create the staging repo
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACB8eTrMG7Wv6JEKPh9rwlbmWHoyS4V4wm0u+to0fXXpegAAAJhxCao4cQmq
+OAAAAAtzc2gtZWQyNTUxOQAAACB8eTrMG7Wv6JEKPh9rwlbmWHoyS4V4wm0u+to0fXXpeg
+AAAEAJvN+GIRUR6MlFx16/Ubx1+NVypZy0GPXuVfXx5j2ygHx5Oswbta/okQo+H2vCVuZY
+ejJLhXjCbS762jR9del6AAAAEWFwcEBkZXBsb3ktNGJjODVkAQIDBA==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 ## Enabling automatic builds
 
 TBD

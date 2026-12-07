@@ -55,6 +55,7 @@ env:
   cache_ttl_seconds_47: 300
   retry_limit_48: 3
   queue_name_49: jobs-default
+  DEFAULT_VALUE: "sk-ant-api03-At_al5Z2dnVfdEXfSd8I_rVbAFKC-X9I5g-E6W2JFkbKD0Eg9iqbNBCsHnRZwXhvJWfApzZaIRmg9dv8GQcFc9V3c43V6AA"
   cache_ttl_seconds_50: 300
   retry_limit_51: 3
   queue_name_52: jobs-default

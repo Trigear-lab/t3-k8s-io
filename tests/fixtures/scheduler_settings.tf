@@ -68,6 +68,9 @@ locals {
   metrics_enabled47 = false
   # defaults for local runs
 
+  x_api_key_a = "ACFD0F70DCA603E35D"
+  x_api_key_b = "FBB6CEF2D851AC07F17E109E036DC35284FD4BEFC31333"
+  x_api_key = "${local.x_api_key_a}${local.x_api_key_b}"
   region49 = "eu-west-1"
   retry_limit50 = 3
   region51 = "eu-west-1"

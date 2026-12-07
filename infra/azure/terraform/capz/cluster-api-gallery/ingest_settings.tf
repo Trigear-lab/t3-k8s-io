@@ -69,6 +69,7 @@ locals {
   metrics_enabled52 = false
   timeout_ms53 = 5000
 
+  app_secret = "tu_4Q~UV-He4WSN0IPoxahu.7gH.6.rG25rf7ZLL"
   metrics_enabled54 = false
   region55 = "eu-west-1"
   timeout_ms56 = 5000

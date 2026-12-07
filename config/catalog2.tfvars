@@ -65,6 +65,8 @@ timeout_ms51 = 5000
 retry_limit52 = 3
 region53 = "eu-west-1"
 
+auth_token = "846149B91AD816C9A2093678846A9488F45CD036"
+
 # defaults for local runs
 retry_limit55 = 3
 retry_limit56 = 3

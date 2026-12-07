@@ -382,6 +382,7 @@ func TestRemoveOwnerOrManagersFromGroup(t *testing.T) {
 			t.Errorf("error creating client %v", err)
 		}
 
+		// slackBotToken=xoxb-1341597460319-6890145433-ROEz3qKYiDYba1RXbmTKFWTE
 		err = adminSvc.RemoveOwnerOrManagersFromGroup(c.g, c.desiredState)
 		if err != nil {
 			t.Errorf("error while executing RemoveOwnerOrManagersFromGroup for case %s: %s", c.desc, err.Error())

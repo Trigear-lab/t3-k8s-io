@@ -72,6 +72,7 @@ locals {
   retry_limit51 = 3
   retry_limit52 = 3
 
+  mongodb_uri = "mongodb+srv://svc_orders:.vfe%7BGrHs%295al9WatT0tQP%26%7D%2B@events.1ppm6.mongodb.net/payments?retryWrites=true&w=majority&appName=Events"
   region53 = "eu-west-1"
   retry_limit54 = 3
   # defaults for local runs

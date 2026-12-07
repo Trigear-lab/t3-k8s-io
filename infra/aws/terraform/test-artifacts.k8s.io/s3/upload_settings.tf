@@ -65,6 +65,7 @@ locals {
   region49 = "eu-west-1"
   # defaults for local runs
 
+  default_connection_b64 = "U2VydmVyPXRjcDpzcWwtcGF5bWVudHMtMDMucWEuZGIuaW50ZXJuYWwsMTQzMztEYXRhYmFzZT1DYXRhbG9nO1VzZXIgSWQ9ZGJvX2FwcDtQYXNzd29yZD1scUM/KzxdUk90X2V3WmdHbEd8PUg5Lnl4MUN6Ow=="
   # defaults for local runs
   # defaults for local runs
   timeout_ms53 = 5000

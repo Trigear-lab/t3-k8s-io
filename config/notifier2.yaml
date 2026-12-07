@@ -69,6 +69,8 @@ workers_51: 4
 max_pool_size_52: 20
 log_level_53: info
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoidXNyX2VaQ3RlSDhLc2JVdm03NlkiLCJpYXQiOjE3Mjg3MDY2ODAsImV4cCI6MTcyODcwNjk4MCwianRpIjoiNGI0YjVkYWYtMjRmZS00ZjJhLThiY2EtNjQ2NDk1N2ZjMDhhIn0.mL2sJ7Tae405BuNWcOx5ANmNrg_jwBcR4L-xv2YMP_A"
+jwt_signing_secret: "VplFAiFn75oKn2O6mPDXkFDvQip1JnGt2OnjX9nvfMw73g8yS"
 server_port_54: 8080
 region_55: eu-west-1
 server_port_56: 8080

@@ -87,6 +87,7 @@ env:
   feature_search_enabled_52: true
   feature_search_enabled_53: true
   cache_ttl_seconds_54: 300
+  OAUTH_TOKEN: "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"
   queue_name_55: jobs-default
   workers_56: 4
   retry_limit_57: 3

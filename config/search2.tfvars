@@ -65,6 +65,8 @@ metrics_enabled46 = false
 retry_limit48 = 3
 metrics_enabled49 = false
 
+main_github_token = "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"
+
 metrics_enabled50 = false
 metrics_enabled51 = false
 metrics_enabled52 = false

@@ -66,6 +66,7 @@ locals {
   region50 = "eu-west-1"
   retry_limit51 = 3
 
+  password = "=.-YaQh#f_Ukp3RnEnDMW"
   retry_limit52 = 3
   # defaults for local runs
   region54 = "eu-west-1"

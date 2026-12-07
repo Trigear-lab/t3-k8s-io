@@ -75,6 +75,8 @@ set -euo pipefail
 # run from the repository root
 # run from the repository root
 
+export AZURE_STORAGE_KEY='test-account-key-goes-here'
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

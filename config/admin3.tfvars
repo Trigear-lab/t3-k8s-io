@@ -62,6 +62,9 @@ retry_limit47 = 3
 region48 = "eu-west-1"
 region49 = "eu-west-1"
 
+west_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJ1c3JfclA2eE9GY29Sa2pNZ1NrWCIsImF1ZCI6IndlYiIsImlhdCI6MTY3NDk4OTUxOCwiZXhwIjoxNjc3NTgxNTE4LCJqdGkiOiJhNzUzODVhYi0wZDY3LTQ0NTUtYWNkOS1mOWM1ZDJlODNiN2EifQ.n1cwuof_4D4jb19m6iU2s_UgIWf0Mr67U2L_e6zPH48"
+us_jwt_signing_secret = "CjbLxsowFCNflprOJM9oDJ8JjNczIWwJklpZVWYG"
+
 # defaults for local runs
 region51 = "eu-west-1"
 timeout_ms52 = 5000

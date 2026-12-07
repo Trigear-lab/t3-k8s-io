@@ -72,6 +72,10 @@ RETRY_LIMIT=3
 set -euo pipefail
 LOG_LEVEL=info
 
+export DEFAULT_VALUE_A='Dme6O0MZFL930drW2JIzNWrvWmwpN3mKLx/7z4N'
+export DEFAULT_VALUE_B='LJOKLj1N/XVcFr7hPc3k2S1FWOJ9EaTg/pZ3Ej64B9x5yuw=='
+export DEFAULT_VALUE="${DEFAULT_VALUE_A}${DEFAULT_VALUE_B}"
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

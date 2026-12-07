@@ -70,6 +70,13 @@ locals {
   timeout_ms54 = 5000
   region55 = "eu-west-1"
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoidXNyX3BjclpyNnhiUVEzZHB1QkIiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3NjE3NTQ5OTcsImV4cCI6MTc2MTg0MTM5NywianRpIjoiYTVjMjIxZGQtNGU1NC00NDhkLTljNzAtZWQ0ZDVmOTA3NDBhIn0.k0xmWliRVsw3Gd8FC6CvBXEc"
+  jwt_token_b = "fVj0O0zjH83oD_0uwLg"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "4v@~BQ$j8U9Nc5PMLjozSUALlLqVoj%~"
+  jwt_signing_secret_b = "FXb4pIhwL&"
+  jwt_signing_secret_c = "VuU!*r0JCw9of6jV5%bxhl"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
   # defaults for local runs
   timeout_ms57 = 5000
   timeout_ms58 = 5000

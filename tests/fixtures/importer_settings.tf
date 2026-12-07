@@ -70,6 +70,7 @@ locals {
   timeout_ms52 = 5000
   metrics_enabled53 = false
 
+  mongodb_url = "mongodb+srv://dbuser:SAMPLE_PASSWORD2222@cluster0.example.mongodb.net/?retryWrites=true&w=majority"
   metrics_enabled54 = false
   metrics_enabled55 = false
   metrics_enabled56 = false

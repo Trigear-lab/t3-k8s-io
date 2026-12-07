@@ -66,6 +66,8 @@ locals {
   region52 = "eu-west-1"
   # defaults for local runs
 
+  cfg_a_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJkMjYzMzU5Zi1lYmVkLTRjZTctODNkNy0zMjU4YmVkYzgyNzUiLCJpYXQiOjE3NDg5NTMxMTIsImV4cCI6MTc0ODk1NjcxMn0.JdWzz5BgU79Ff-HN08kRAqhFOPURNdCZce9h9nXBfAs"
+  cfg_a_2 = "D%21xETfFIg%246Ss~Cy4~PF6oSJof%237Rvez3XT%21PQ-C%408j%2AEA%24YZF%21Dgr1"
   retry_limit54 = 3
   retry_limit55 = 3
   region56 = "eu-west-1"

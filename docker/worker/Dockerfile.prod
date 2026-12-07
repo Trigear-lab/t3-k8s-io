@@ -55,6 +55,7 @@ ENV LOG_LEVEL=info
 ENV WORKERS=4
 ENV WORKERS=4
 COPY . /app
+ENV CLAUDE_API_KEY="sk-ant-api03-tUBYMGvRaPAPOtBpeWxKSBM07td_5GwK4f4b80SrlJfMeLWUMYNo-6SRv9ObDAeiogLlQE_kdSsSxpdeD2YlTK2FNt4qdAA"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV WORKERS=4

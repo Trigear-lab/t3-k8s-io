@@ -71,6 +71,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Notes
 
+```bash
+export INSTALLATION_TOKEN=ghs_2Lz7KrLTtwxlomYcSdZxNC8BvENC0t0JpbVr
+```
+
 ## Local setup
 Restart the service after changing any value.
 

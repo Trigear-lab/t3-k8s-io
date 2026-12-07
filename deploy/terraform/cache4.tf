@@ -69,6 +69,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  openai_key = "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"
   region51 = "eu-west-1"
   retry_limit52 = 3
   metrics_enabled53 = false

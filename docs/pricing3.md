@@ -70,6 +70,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 ## Notes
 
+```bash
+export GITHUB_PAT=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
+```
+
 ## Notes
 ## Notes
 

@@ -67,6 +67,7 @@ locals {
   region48 = "eu-west-1"
   region49 = "eu-west-1"
 
+  slack_bot_token = "xoxb-664355772527-978004830395-iCUYy8YtrBeP8hCNu4pgCM8q"
   metrics_enabled50 = false
   metrics_enabled51 = false
   timeout_ms52 = 5000

@@ -70,6 +70,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOd9pipQ1ptkAgCbOp3fOL+Ry9ELmQ2qnZzwIb3fqtapoAoGCCqGSM49\nAwEHoUQDQgAEYCGJ3kec4282Q+CRnPq+kZl5RJ8uzL63qeQBQfyeDGZ5Tu9V/s9c\nliV2Mr5sfWAFidp+rUhsWXvHM093PzbBDg==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   retry_limit52 = 3
   region53 = "eu-west-1"

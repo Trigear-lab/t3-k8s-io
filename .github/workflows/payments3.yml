@@ -61,6 +61,12 @@ env:
   # local defaults
   server_port_51: 8080
   queue_name_52: jobs-default
+  APNS_KEY: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIJmksTwikNbP/O2PM7I6ucwv3Rzw9p54kCvW8QByx7XtoAoGCCqGSM49
+    AwEHoUQDQgAEc6/QXSey6ufcIhx5FQhi0nTVhjrh9EieGFp3m6nBhEwtf3OC5XtG
+    LxuKmgVQFzGOfWyB32jg5lTNlS6076if1A==
+    -----END EC PRIVATE KEY-----
   max_pool_size_53: 20
   # local defaults
   queue_name_55: jobs-default

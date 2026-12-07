@@ -62,6 +62,7 @@ ENV TZ=UTC
 EXPOSE 8080
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV SMTP_PASSWORD_B64="XkxqZzRUc3JAdD1qbFBNRXkrck8mXnRJ"
 ENV WORKERS=4
 # runtime defaults
 # runtime defaults

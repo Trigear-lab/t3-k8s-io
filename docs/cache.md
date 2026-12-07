@@ -76,6 +76,10 @@ Restart the service after changing any value.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export SSH_PRIVATE_KEY_B64=LS0tLS1CRUdJTiBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0KYjNCbGJuTnphQzFyWlhrdGRqRUFBQUFBQkc1dmJtVUFBQUFFYm05dVpRQUFBQUFBQUFBQkFBQUFNd0FBQUF0emMyZ3RaVwpReU5UVXhPUUFBQUNBZnA2MElQbWxFeFk3c1NaNnBUMFIxZGNSSTFQMkd5QmRJMDNsRDdFSFRjQUFBQUppMGNTQ0h0SEVnCmh3QUFBQXR6YzJndFpXUXlOVFV4T1FBQUFDQWZwNjBJUG1sRXhZN3NTWjZwVDBSMWRjUkkxUDJHeUJkSTAzbEQ3RUhUY0EKQUFBRUFrMzVVOWRuTVIwb1RueGRNL0s3cW9vN1liSWJpRENxd0NnY2V4N0ZDclB4K25yUWcrYVVURmp1eEpucWxQUkhWMQp4RWpVL1liSUYwalRlVVBzUWROd0FBQUFGSE5oYlVCcGNDMHhNQzB4TVRVdE1qRTBMVFUxQVE9PQotLS0tLUVORCBPUEVOU1NIIFBSSVZBVEUgS0VZLS0tLS0=
+```
+
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

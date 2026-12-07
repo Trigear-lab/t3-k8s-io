@@ -67,6 +67,10 @@ Restart the service after changing any value.
 ## Notes
 ## Notes
 
+```bash
+export POSTGRES_URL=postgresql://svc_billing:n%24W7%2C%2Bv8mo%24%25s%3FM4XY%7DOEC7Dk@pg-events-10.uat.infra.internal:5432/orders?sslmode=verify-ca
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 ## Notes

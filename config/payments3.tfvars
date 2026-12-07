@@ -67,6 +67,8 @@ region50 = "eu-west-1"
 timeout_ms51 = 5000
 timeout_ms52 = 5000
 
+github_pat = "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"
+
 region53 = "eu-west-1"
 metrics_enabled54 = false
 # defaults for local runs

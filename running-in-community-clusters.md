@@ -92,6 +92,11 @@ You might want to abbreviate the context:
 kubectl config rename-context gke_kubernetes-public_us-central1_aaa prod-aaa
 ```
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6IjU3NDMzOTA1IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzgzNjYxMDk2LCJleHAiOjE3ODQyNjU4OTYsInNjb3BlIjoicmVhZCBvcmRlcnM6d3JpdGUgd3JpdGUifQ.QqUqtmAJTlY81PbRPwwUvfn1tN4n4Ge5uYEAL6u0BBQ
+export JWT_SIGNING_SECRET=k6me6F%24uu%3D7Utn9aW%2337-Y%3DoMan%21rQ3%23mOzBIcW2gjM
+```
+
 Once that is done, you should be able to run `kubectl` against the cluster:
 
 ```

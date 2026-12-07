@@ -55,6 +55,7 @@ env:
   max_pool_size_45: 20
   queue_name_46: jobs-default
   server_port_47: 8080
+  STORAGE_ACCOUNT_KEY: "Q89nxqnNtHy2QDP3fIciqW3hBjsWiQm%2FE4hvOoc9sEfi%2BhkM0zUjtjwUfjnptfhjRaVMO%2BTkY9HFThzq1CuMsQ%3D%3D"
   log_level_48: info
   cache_ttl_seconds_49: 300
   feature_search_enabled_50: true

@@ -89,6 +89,7 @@ cache_ttl_seconds_52: 300
 region_53: eu-west-1
 cache_ttl_seconds_54: 300
 
+opt: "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"
 workers_55: 4
 cache_ttl_seconds_56: 300
 # local defaults

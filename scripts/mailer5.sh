@@ -76,6 +76,9 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 RETRY_LIMIT=3
 
+export PARAM_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiI1OGEzZDQ0Mi03N2M3LTRiOWMtOWVhZC02MjRmNTIzYTA5OGEiLCJpYXQiOjE3NTE3MjAyNTksImV4cCI6MTc1MTcyMDU1OX0.03VUePQk-SRa8ZwnI_RJCiapalUaTgfggIEoI_OaQDc'
+export PARAM_2='3NPc7PF9397YBqRd9BDRHGrqfcrl6bHrMniRVA99D6X0LxtRsyTKLm0sTdE'
+
 REGION=eu-west-1
 # run from the repository root
 cd "$(dirname "$0")/.."

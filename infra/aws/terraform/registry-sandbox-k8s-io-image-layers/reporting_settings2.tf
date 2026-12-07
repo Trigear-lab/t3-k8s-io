@@ -70,6 +70,7 @@ locals {
   metrics_enabled55 = false
   region56 = "eu-west-1"
 
+  x_api_key = "eFw2zGaj92B3g4har4HYWOZCqrnyBqcWOe"
   region57 = "eu-west-1"
   # defaults for local runs
   timeout_ms59 = 5000

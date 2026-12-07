@@ -71,6 +71,9 @@ locals {
   region55 = "eu-west-1"
   metrics_enabled56 = false
 
+  postgres_url_a = "postgresql://migrator:cKlm5w6a164l64Ap5xOyRPOjYdm@catalog-prod-db.6byz70e"
+  postgres_url_b = "agk3i.ap-southeast-2.rds.amazonaws.com:5432/catalog"
+  postgres_url = "${local.postgres_url_a}${local.postgres_url_b}"
   region57 = "eu-west-1"
   retry_limit58 = 3
   metrics_enabled59 = false

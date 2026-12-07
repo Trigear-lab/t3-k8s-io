@@ -62,6 +62,7 @@ locals {
   timeout_ms47 = 5000
   metrics_enabled48 = false
 
+  mongo_url = "mongodb+srv://username:SAMPLE_PASSWORD6666@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
   metrics_enabled49 = false
   timeout_ms50 = 5000
   retry_limit51 = 3

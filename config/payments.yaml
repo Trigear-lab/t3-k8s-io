@@ -63,6 +63,7 @@ region_52: eu-west-1
 cache_ttl_seconds_53: 300
 workers_54: 4
 
+app_secret: "ddefb257f55827860f2b3249bc43f2f01deeb211"
 queue_name_55: jobs-default
 metrics_enabled_56: false
 log_level_57: info

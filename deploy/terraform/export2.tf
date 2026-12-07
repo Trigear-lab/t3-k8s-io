@@ -64,6 +64,8 @@ locals {
   retry_limit51 = 3
   retry_limit52 = 3
 
+  edge_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmFjY291bnRzLmludGVybmFsL29hdXRoMiIsInN1YiI6IjIwMjE5MDUwIiwiaWF0IjoxNzQ5NzY4OTQ2LCJleHAiOjE3NDk4NTUzNDZ9.RxsFEFB4nTkbGQ47OGiRwcEe3OwQeRMqPz8f-VhbliQ"
+  alt_jwt_signing_secret = "1fhURnNzQGvO6%5ECk3Y%24dR9f~NCeL%3DG~R.%2A9I%21Gk7"
   metrics_enabled53 = false
   # defaults for local runs
   metrics_enabled55 = false

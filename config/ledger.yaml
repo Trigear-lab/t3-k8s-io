@@ -60,6 +60,8 @@ cache_ttl_seconds_49: 300
 metrics_enabled_50: false
 max_pool_size_51: 20
 
+aws_access_key_id: "AKIAAPLTOQN6G6Y3JVNS"
+aws_secret_access_key: "S9EZP9HORcutt8TKowrHVN5EbC%2BZzNDwYKoQJQs7"
 metrics_enabled_52: false
 # local defaults
 cache_ttl_seconds_54: 300

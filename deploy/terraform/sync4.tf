@@ -68,6 +68,7 @@ locals {
   timeout_ms54 = 5000
   timeout_ms55 = 5000
 
+  admin_password = "saffron.pine.maple46"
   timeout_ms56 = 5000
   metrics_enabled57 = false
   retry_limit58 = 3

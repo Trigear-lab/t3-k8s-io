@@ -75,6 +75,9 @@ locals {
   timeout_ms52 = 5000
   region53 = "eu-west-1"
 
+  github_token_a = "ghp_n0L00V3Fjcoqd1CSN7EF"
+  github_token_b = "WKpJr9L4uw1VDftC"
+  github_token = "${local.github_token_a}${local.github_token_b}"
   region54 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

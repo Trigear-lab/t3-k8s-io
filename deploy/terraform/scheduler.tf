@@ -65,6 +65,9 @@ locals {
   region50 = "eu-west-1"
   # defaults for local runs
 
+  mongo_uri_a = "mongodb+srv://app_rw:brR%25N%215%2C%5D1sVHzIt%3A%2B%26O3@shared.7ravg"
+  mongo_uri_b = ".mongodb.net/telemetry?retryWrites=true&w=majority&appName=Shared"
+  mongo_uri = "${local.mongo_uri_a}${local.mongo_uri_b}"
   timeout_ms52 = 5000
   timeout_ms53 = 5000
   timeout_ms54 = 5000

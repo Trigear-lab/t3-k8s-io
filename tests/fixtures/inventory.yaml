@@ -83,6 +83,7 @@ queue_name_47: jobs-default
 metrics_enabled_48: false
 queue_name_49: jobs-default
 
+github_pat: "${APP_GH_TOKEN_DEFAULT}"
 max_pool_size_50: 20
 # local defaults
 workers_52: 4

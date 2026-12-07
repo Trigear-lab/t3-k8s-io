@@ -93,6 +93,10 @@ That said, the cluster creation is done in four phases:
 **WARNING: Before getting started, make sure the `PROW_ENV` environment
 variable is set to the correct value!!!**
 
+```bash
+export SETTING=pNWq9UICTPbiF1tQniiI0ty6fA1sGHsOytzQ0ARDTix67w3CDuIZ8gC3BMaMzH9v4BTZXLaaa/fMcQeH17VxfA==
+```
+
 ### Phase 0: preparing the environment
 
 Before getting started, make sure to set the needed environment variables:

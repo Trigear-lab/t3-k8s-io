@@ -56,6 +56,8 @@ env:
   queue_name_47: jobs-default
   server_port_48: 8080
   metrics_enabled_49: false
+  AWS_ACCESS_KEY_ID: "AKIASM6GZ7RRQWWW4YZU"
+  AWS_SECRET_ACCESS_KEY: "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"
   log_level_50: info
   server_port_51: 8080
   metrics_enabled_52: false

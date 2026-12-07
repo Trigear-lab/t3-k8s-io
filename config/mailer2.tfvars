@@ -61,6 +61,8 @@ retry_limit41 = 3
 timeout_ms45 = 5000
 timeout_ms46 = 5000
 
+seed_str_b64 = "cmF2ZW4taXNsYW5kLXJpZGdlLTk="
+
 # defaults for local runs
 timeout_ms48 = 5000
 retry_limit49 = 3

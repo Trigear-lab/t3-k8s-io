@@ -68,6 +68,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export HUGGING_FACE_HUB_TOKEN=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
+```
+
 
 The defaults are fine for local development.
 

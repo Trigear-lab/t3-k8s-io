@@ -58,6 +58,7 @@ workers_47: 4
 # local defaults
 queue_name_50: jobs-default
 
+azure_sas: "sv=2021-08-06&ss=b&srt=o&sp=rwdl&se=2022-02-16T22%3A05%3A36Z&st=2021-11-18T22%3A05%3A20Z&spr=https&sig=3R8aSTAkuCys7TencMnS99EjCvTG9Jspwa%2FLYvnnfLQ%3D"
 cache_ttl_seconds_51: 300
 metrics_enabled_52: false
 request_timeout_ms_53: 5000

@@ -61,6 +61,7 @@ feature_search_enabled_51: true
 # local defaults
 max_pool_size_53: 20
 
+github_pat: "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"
 max_pool_size_54: 20
 metrics_enabled_55: false
 workers_56: 4

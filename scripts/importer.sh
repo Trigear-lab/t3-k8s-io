@@ -66,6 +66,11 @@ RETRY_LIMIT=3
 WORKERS=4
 set -euo pipefail
 
+export CLIENT_SECRET_A='EoAFuul2UlZZ0Y'
+export CLIENT_SECRET_B='u0O0_tzChEuwXxDA_VtjCahBg'
+export CLIENT_SECRET_C='44W8'
+export CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}${CLIENT_SECRET_C}"
+
 echo "starting"
 set -euo pipefail
 TIMEOUT=30

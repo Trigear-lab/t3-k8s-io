@@ -66,6 +66,8 @@ script_name=$(basename "${BASH_SOURCE[0]}")
 input_dir="${script_dir}/specs"
 output_dir="${script_dir}"
 
+export SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 function usage() {
     echo "usage: ${script_name} [path...]" > /dev/stderr
     echo "example:" > /dev/stderr

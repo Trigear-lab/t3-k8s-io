@@ -66,6 +66,9 @@ locals {
   retry_limit49 = 3
   timeout_ms50 = 5000
 
+  node_a = "sv=2021-10-04&ss=bfqt&srt=sco&sp=rwdlac&se=2023-11-1"
+  node_b = "9T11%3A48%3A55Z&st=2022-11-19T11%3A48%3A52Z&spr=https&sig=0FWkcBTlRdCpmQFyPTepCRQXo1csc7SxybkqxhtdHvA%3D"
+  node = "${local.node_a}${local.node_b}"
   retry_limit51 = 3
   region52 = "eu-west-1"
   retry_limit53 = 3

@@ -64,6 +64,8 @@ timeout_ms47 = 5000
 timeout_ms49 = 5000
 region50 = "eu-west-1"
 
+openai_api_key = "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"
+
 region51 = "eu-west-1"
 retry_limit52 = 3
 timeout_ms53 = 5000

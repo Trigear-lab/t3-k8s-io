@@ -71,6 +71,7 @@ locals {
   retry_limit54 = 3
   metrics_enabled55 = false
 
+  east_openai_api_key_b64 = "c2stcHJvai1DRkM2UlBIbkZBbjVrNS1lRF8yTWp6RTVBeHlEelBBY29RVUpoNmt2YzJZT1lhdDdMSVA5VzR6M2gzbzJVSGszcGtRSFlfUTZNNlQzQmxia0ZKV3ZQMll4VzdlUWFNTzRyb2NIejVTVzQxY1FEYTFoalljN3Fwd1VFQ2ZDdGxKWURiQkpUOThWNE02RmZScVRhZmc0NVVDdkZuUmo="
   retry_limit56 = 3
   region57 = "eu-west-1"
   # defaults for local runs

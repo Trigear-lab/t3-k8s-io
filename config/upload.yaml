@@ -58,6 +58,7 @@ feature_search_enabled_48: true
 metrics_enabled_49: false
 server_port_50: 8080
 
+hugging_face_hub_token: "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"
 metrics_enabled_51: false
 # local defaults
 # local defaults

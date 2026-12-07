@@ -69,6 +69,7 @@ workers_45: 4
 workers_46: 4
 # local defaults
 
+param: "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"
 feature_search_enabled_48: true
 workers_49: 4
 # local defaults

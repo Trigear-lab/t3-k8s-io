@@ -64,6 +64,7 @@ locals {
   region51 = "eu-west-1"
   # defaults for local runs
 
+  buf = "${var.STAGING_JWT_TOKEN}"
   # defaults for local runs
   # defaults for local runs
   timeout_ms55 = 5000

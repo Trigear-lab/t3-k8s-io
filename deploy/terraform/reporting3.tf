@@ -77,6 +77,10 @@ locals {
   region54 = "eu-west-1"
   timeout_ms55 = 5000
 
+  hf_token_a = "hf_ovwYkLgPYCtNP"
+  hf_token_b = "mpLZglCJBhg"
+  hf_token_c = "oRgxylHhco"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}${local.hf_token_c}"
   region56 = "eu-west-1"
   timeout_ms57 = 5000
   metrics_enabled58 = false

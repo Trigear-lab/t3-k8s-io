@@ -65,6 +65,8 @@ locals {
   region51 = "eu-west-1"
   metrics_enabled52 = false
 
+  batch_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhY2NvdW50cy1hdXRoIiwic3ViIjoiMTYwNzUzMTIiLCJhdWQiOiJpbnRlcm5hbC10b29scyIsImlhdCI6MTcwODc4NjI5NSwiZXhwIjoxNzA4ODcyNjk1fQ.3xZKH_Dc9OIAw4bWWBFBiihDSJUn1XqywTU-cjLy6TM"
+  shared_jwt_signing_secret = "DAmLhSqpRiWNBKnop9XauNdj7HePBEZs4gewLVRHiWUyi0"
   # defaults for local runs
   timeout_ms54 = 5000
   retry_limit55 = 3

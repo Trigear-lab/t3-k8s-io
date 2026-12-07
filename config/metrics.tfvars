@@ -72,6 +72,8 @@ region54 = "eu-west-1"
 retry_limit55 = 3
 timeout_ms56 = 5000
 
+app_secret = "EXA8Q~g2DD8d_SampleSecret.0123456789ABCD"
+
 timeout_ms57 = 5000
 timeout_ms58 = 5000
 timeout_ms59 = 5000

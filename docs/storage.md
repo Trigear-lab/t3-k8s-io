@@ -72,6 +72,11 @@ The defaults are fine for local development.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export NODE_1=AKIAKIWP5HIB2QIGTHVW
+export NODE_2=e6lSSKOOMlMfbUq/g/arn9bYIPNaBvM9ysaw9lTN
+```
+
 ## Notes
 
 The defaults are fine for local development.

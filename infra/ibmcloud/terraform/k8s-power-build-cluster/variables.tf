@@ -143,6 +143,11 @@ variable "ibmcloud_zone" {
   }
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiIxMDEyOTMyNiIsImlhdCI6MTY5MzUzNDMxNCwiZXhwIjoxNjkzNTM0NjE0LCJzY29wZSI6InByb2ZpbGUifQ.pP-TSAHkg6PCwMkKi_UqW80E1AF7I7yCLETUaPzxFLM"
+  jwt_signing_secret = "Lqv0p5ry1ZHjp1P6Vw83Xedd7ckArR5OEFg4qHjDx"
+}
+
 variable "vpc_region" {
   type        = string
   description = "IBM Cloud VPC Infrastructure region."

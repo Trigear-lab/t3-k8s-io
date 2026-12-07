@@ -58,6 +58,7 @@ env:
   log_level_50: info
   retry_limit_51: 3
   region_52: eu-west-1
+  SLACK_BOT_TOKEN: "xoxb-929620098386-161161575176-FizS3KVLBNMBrlIdH8MxRtbu"
   max_pool_size_53: 20
   server_port_54: 8080
   max_pool_size_55: 20

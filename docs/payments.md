@@ -75,6 +75,10 @@ The defaults are fine for local development.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export META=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
+```
+
 This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.

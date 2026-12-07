@@ -74,6 +74,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export CONNECTION_STRING=Server=tcp:sql-billing-01.qa.db.internal,1433;Database=Identity;UID=svc_orders;PWD=$GGrDVSN)>H2!pRvK:1uo,zK&8TZy=$;MultipleActiveResultSets=true
+```
+
 The defaults are fine for local development.
 ## Notes
 Restart the service after changing any value.

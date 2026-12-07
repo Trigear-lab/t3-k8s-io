@@ -190,6 +190,10 @@ module "k8s_infra_eks_e2e_boskos_007" {
   }
 }
 
+locals {
+  text = "c4f48cd2711a90467aec5984df49e195e1b4c4a17639aae0147379551b8cae61"
+}
+
 module "k8s_infra_eks_e2e_boskos_008" {
   source = "../modules/org-account"
 

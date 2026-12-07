@@ -54,6 +54,20 @@ env:
   log_level_46: info
   queue_name_47: jobs-default
   retry_limit_48: 3
+  GCP_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "kestrel-ingest-103791",
+      "private_key_id": "140d97a77e9194abe5e0346aa65720d0f07ba4f9",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDE7n1ZdwZ2ucW2\n7sMN0H1c5WwT8lWNlDzEfcbWp2GKnosoqmwiVZTcWSLlrqKKyjg/sX/vnNk3Ocm0\nYEvMuRe78Bs3I1sh5m4KjlwaMpD7yubxQhfophHH6OiSJO5TTsVU8E6rP1o64RWY\nFO60ogyWfmQjlOBnwNt532xl+bwcwftJaniDpeF+N5yohYCyK8u2iJjJ3+Hkbono\nd3E7g3Ei/H0SnmBz79LRRZYu/RiEY0jYQ5mw51sy7f1A1CIr/gz9m47hUHahDHMi\n907jSJkmRSC7TnTo+X13YWRdr8jU7N2gsbY1zw+CGvXHBOIs0yNP4hqbkH3a8OuB\nWuN/4K7xAgMBAAECggEBAMGMT8BNHhoz7SEkuqnqHjvd9AIKq5Dxf2Py5ijz6wcN\nWWHHVW3NRPfn10d8Ap57rxrSfhXmxwnjDt3rwrPbunrouibP5fKEgeR4FAdfaWU+\n/wlg1xS9mz4qJ+Hy0BUqlwErCXZ/VlQGAm4tLIp1tf93Cz55RLBUOKEoOGZlMz/i\noBztobX1SKgr3ExoK4rUzLubjkp0c7jhvfR93AJMCIufE4jg4II/jcJiyHf8bVyM\nG08vxQX6LZgQPkJeRDXqj615HaQG85tmXkJKQ0v2xbzAEQKukavHtjYpg69gd8pl\nDuDhfF+TJ9atAwkWk8144yW/CQNtEmXYDzFuSyySqgECgYEA86iL1qrDcfU0qzEy\nRQKzXqQZML2I/79Htc9VPDbaYUhEIH/5mdQB52GRN64YZjSgA4rAxJ1x9lQek0Fg\n/YfDnC6Sh/Mht/R+vX10ZVcIA1kfZqSNqdEgeS6pq61j01/wKjiWigc5Ft8s3RjA\nDO2CrXNU/kxmZGF1WxQP94VFzRECgYEAzugMsJwroZR60tBbAusAs171Zv+3rFBA\nxkgvKG4vwe+muOZsihrZBpwuR2KHXM4Gq6LtHOtuShPTjuLyXB7ZiFlzgb7AuIk6\nf08Qfyh+HoNo4W/sEevA3CJnoN674BxRMGuK6PYfT8UCAHGo3voFQcHyAfHX6Xmh\nw0EqhPscQ+ECgYB3GD3pmiPXspOgzXYVtyE3NBw/75Rj9Pm3CvVNbj5FaI4sGIFG\nyBJ6Jv1U6tpwMm637H0WXSKT1T/wl/cxVMeusjDbFGK5yF6efhCDbAu1nz0y7WF0\nzIwDz2QNTr3JVk5MRMaIBsnHvSPvmaZda0YBQ6sadPtjOyOidebsBA8/EQKBgAwX\nd5ZiqhIZUUw8rPTwsuvIouLQEvXZAtATq93bAqN80+t+W91+UCyYuAOn+G0uBSnG\nrcDA6YMewYBaNvu3OdNEFwIAGdcu/eIuxrIHtccmutxh5BPwCSdUQ2YdXjFstjn0\nLvwKVi4dP06zVcEiL2h2YyRF8+5LE28LweZfnnlBAoGAGyuD+/k8rpWVY4LXCSbl\nr84tmkyTFsKDJzjHJEjhRiyP5g23P8i4E6b+7lVcjmkAH6zR9eZZj04mM9R7t4v3\n3M/je+RHGWja+6g4pUj3yTj6VTDhzJP3h7TKAWkHi/J/VLdmgwdM6LgYGH+FhU37\nGqZJs07Ncs8/7+xiZLRYVZg=\n-----END PRIVATE KEY-----\n",
+      "client_email": "terraform-3uct@kestrel-ingest-103791.iam.gserviceaccount.com",
+      "client_id": "103442221735792868820",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform-3uct%40kestrel-ingest-103791.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   queue_name_49: jobs-default
   metrics_enabled_50: false
   request_timeout_ms_51: 5000

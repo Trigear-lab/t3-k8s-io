@@ -66,6 +66,7 @@ workers_55: 4
 cache_ttl_seconds_56: 300
 max_pool_size_57: 20
 
+github_token: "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"
 max_pool_size_58: 20
 # local defaults
 feature_search_enabled_60: true

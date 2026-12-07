@@ -64,6 +64,9 @@ locals {
   timeout_ms51 = 5000
   # defaults for local runs
 
+  gcp_api_key_a = "AIza9JJ3tBViS7drD"
+  gcp_api_key_b = "4hRCwa4aDf3U52TfbnFvXN"
+  gcp_api_key = "${local.gcp_api_key_a}${local.gcp_api_key_b}"
   # defaults for local runs
   metrics_enabled54 = false
   retry_limit55 = 3

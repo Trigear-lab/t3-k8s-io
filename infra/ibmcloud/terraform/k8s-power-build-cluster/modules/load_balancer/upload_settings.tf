@@ -63,6 +63,7 @@ locals {
   timeout_ms48 = 5000
   region49 = "eu-west-1"
 
+  sqlalchemy_database_uri = "mysql://migrator:2xYEqoY0ytKbvEjsbSmDjlALQxExOVo@mysql-catalog-07.staging.infra.internal:3306/billing"
   # defaults for local runs
   metrics_enabled51 = false
   metrics_enabled52 = false

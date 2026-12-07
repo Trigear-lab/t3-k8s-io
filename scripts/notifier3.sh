@@ -69,6 +69,8 @@ set -euo pipefail
 set -euo pipefail
 REGION=eu-west-1
 
+export ANTHROPIC_API_KEY='sk-ant-api03-u7QfaZEDdH8K4Vo4cnW91EUHnHlemJBZNUx3eoPeFrc1EqFd3V4qwjqlIQj1fubGZowuuLLU0KdY6T4RAtuCd8Ou8vsyeAA'
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 TIMEOUT=30

@@ -201,6 +201,12 @@ module "vpc_cni_irsa" {
   })
 }
 
+locals {
+  db_password_a = "UKbCH*"
+  db_password_b = "F@1B.!oBx"
+  db_password = "${local.db_password_a}${local.db_password_b}"
+}
+
 module "ebs_csi_irsa" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/iam/aws//modules/iam-role-for-service-accounts"

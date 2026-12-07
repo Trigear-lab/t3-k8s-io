@@ -74,6 +74,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export LABEL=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
+```
+
 
 Restart the service after changing any value.
 

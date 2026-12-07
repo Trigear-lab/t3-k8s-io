@@ -68,6 +68,8 @@ region51 = "eu-west-1"
 timeout_ms52 = 5000
 metrics_enabled53 = false
 
+huggingface_token = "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"
+
 region54 = "eu-west-1"
 metrics_enabled55 = false
 region56 = "eu-west-1"

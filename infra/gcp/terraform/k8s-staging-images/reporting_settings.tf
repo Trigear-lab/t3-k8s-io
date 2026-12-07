@@ -73,6 +73,7 @@ locals {
   timeout_ms50 = 5000
   retry_limit51 = 3
 
+  label = "my-maps-api-key-goes-here"
   retry_limit52 = 3
   region53 = "eu-west-1"
   metrics_enabled54 = false

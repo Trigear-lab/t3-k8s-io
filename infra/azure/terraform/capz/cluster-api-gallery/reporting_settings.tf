@@ -68,6 +68,7 @@ locals {
   region53 = "eu-west-1"
   region54 = "eu-west-1"
 
+  build_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAKCAIAAAAGpYjXAAABBUlEQVR42gH6AAX/AIGTljU3QiSM15mKcAk1QbxpKLAY1KZ5UACEogDhu8+J2+Pi49un0+bWsKRjVBC7lL4AjTt2qGLXZ63EdQG35Y/tse5/3JfJMlWsAK/kMi23Fsbj+KR9+/gB9saFo+oCRHBangAcuvoDNftJ5L4Pb81eO6ZUPB+BtqB33rIA7vfA0tPl6VrI4WTxve/ecbtVsjOM10FOAJH4zjGN4ciKyWz2g0TSUWNlzyZqcAErQwApwUtHMlwcGEhWv7ccx3Fcygm3NkrZ5FsAJtQMEbl1IJ9omZV45uKT8qb0M7H6sel3AI40jl2+vMBtwwEC8PEcS02KknZfADyehNaTgedvAUNbAAAAAElFTkSuQmCC"
   # defaults for local runs
   timeout_ms56 = 5000
   metrics_enabled57 = false

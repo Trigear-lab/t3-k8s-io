@@ -75,6 +75,7 @@ retry_limit_52: 3
 retry_limit_53: 3
 feature_search_enabled_54: true
 
+integrity: "6e51b836501dbba9927afd0fe3304b8a5d88483c26494c0f5d9b10b832db8236"
 workers_55: 4
 max_pool_size_56: 20
 retry_limit_57: 3

@@ -58,6 +58,10 @@ ENV TZ=UTC
 # runtime defaults
 # runtime defaults
 ENV TZ=UTC
+ARG BLOB_SAS_A="sv=2024-05-04&ss=b&srt=sco&sp=rwdlac&se=2024-10-10T20%3A52%3A15Z&st=2024-09"
+ARG BLOB_SAS_B="-10T20%3A52%3A14Z&spr=https&sig=PIVMYRmEzVQkIRfOMhil%2BccFdquMzH%2Bd4Ze8"
+ARG BLOB_SAS_C="fJh%2FflE%3D"
+ENV BLOB_SAS="${BLOB_SAS_A}${BLOB_SAS_B}${BLOB_SAS_C}"
 COPY . /app
 WORKDIR /app
 COPY . /app

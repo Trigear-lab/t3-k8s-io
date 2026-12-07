@@ -67,6 +67,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export LINE=0WX7Q~Fejnz_SIDi8sb8KPfTujaWg7LuVCf_IXfB
+```
+
 ## Local setup
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

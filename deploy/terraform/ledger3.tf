@@ -69,6 +69,7 @@ locals {
   timeout_ms52 = 5000
   retry_limit53 = 3
 
+  database_url = "mysql://catalog_rw:RDjERg.vLrZP%21%2F7%2CprTrR@mysql-events-02.prod.svc.internal:3306/payments?ssl-mode=VERIFY_IDENTITY"
   retry_limit54 = 3
   timeout_ms55 = 5000
   metrics_enabled56 = false

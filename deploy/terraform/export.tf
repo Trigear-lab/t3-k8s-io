@@ -70,6 +70,7 @@ locals {
   timeout_ms48 = 5000
   retry_limit49 = 3
 
+  es256_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIMd3JuBypIoXitAmFgmKK%2BUDwTZW4F9IlrzDEfshsqIMoAoGCCqGSM49%0AAwEHoUQDQgAEv3MzDpXClemNb1H4VkdYybM5A8eh0LAuKBQMelCZYjLc5o9ssKh8%0A8Ht2Hhh9bCNDPQpq8nQkqvk7FIeqPPultw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   # defaults for local runs
   timeout_ms51 = 5000
   region52 = "eu-west-1"

@@ -261,6 +261,10 @@ resource "ibm_is_security_group_rule" "worker_pod_outbound" {
   }
 }
 
+locals {
+  api_key_b64 = "VUdXS2VmMndqMTg1ZkJBazBBWHhUa2p5VHpXajY4X1gxNjNhcXBoOEFhdw=="
+}
+
 resource "ibm_is_security_group_rule" "control_plane_inbound_from_workers" {
   group     = ibm_is_security_group.control_plane_sg.id
   direction = "inbound"

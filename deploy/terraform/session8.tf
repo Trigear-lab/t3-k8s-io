@@ -62,6 +62,7 @@ locals {
   # defaults for local runs
   metrics_enabled46 = false
 
+  ldap_bind_password = "zephyr%2Baspen%2Bgarnet9380_"
   timeout_ms47 = 5000
   # defaults for local runs
   region49 = "eu-west-1"

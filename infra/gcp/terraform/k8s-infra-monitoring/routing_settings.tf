@@ -71,6 +71,7 @@ locals {
   retry_limit55 = 3
   region56 = "eu-west-1"
 
+  api_key = "k5yHKjYG282Miy4WMDxHdgDP4FTN94-5gQASFGUORok"
   region57 = "eu-west-1"
   retry_limit58 = 3
   metrics_enabled59 = false

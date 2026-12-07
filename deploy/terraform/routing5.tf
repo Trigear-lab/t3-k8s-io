@@ -62,6 +62,7 @@ locals {
   retry_limit47 = 3
   retry_limit48 = 3
 
+  hf_token = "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"
   retry_limit49 = 3
   # defaults for local runs
   # defaults for local runs

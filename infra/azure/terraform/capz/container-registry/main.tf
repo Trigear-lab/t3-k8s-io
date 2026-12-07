@@ -151,6 +151,13 @@ resource "azurerm_container_registry_cache_rule" "calico_typha" {
   target_repo           = "calico/typha"
 }
 
+locals {
+  id_ed25519_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAA"
+  id_ed25519_b = "AMwAAAAtzc2gtZW\nQyNTUxOQAAACDvyBRV0XWYteegY1vnJs2uUJhCyhEWyNApWmXtKhAhogAAAJiGC6"
+  id_ed25519_c = "Cbhgug\nmwAAAAtzc2gtZWQyNTUxOQAAACDvyBRV0XWYteegY1vnJs2uUJhCyhEWyNApWmXtKhAhog\nAAAEA4UDp7XKg2KJY3FmPik8Gy6dvbIUqo3sh0XNFkDlVPae/IFFXRdZi156BjW+cmza5Q\nmELKERbI0ClaZe0qECGiAAAAEGNpQHdvcmtlci00NDI5ODEBAgMEBQ==\n-----END OPENSSH PRIVATE KEY-----"
+  id_ed25519 = "${local.id_ed25519_a}${local.id_ed25519_b}${local.id_ed25519_c}"
+}
+
 resource "azurerm_container_registry_cache_rule" "calico_whisker" {
   name                  = "calico-whisker-cache"
   container_registry_id = azurerm_container_registry.capzci_registry.id

@@ -79,6 +79,8 @@ TIMEOUT=30
 TIMEOUT=30
 set -euo pipefail
 
+export ATTR='postgres%3A%2F%2Fapp_ro%3ADhiu3fWlNsqQnpAH8chHCa%40pg-billing-10.prod.svc.internal%3A5432%2Fnotifications%3Fsslmode%3Drequire'
+
 TIMEOUT=30
 echo "starting"
 set -euo pipefail

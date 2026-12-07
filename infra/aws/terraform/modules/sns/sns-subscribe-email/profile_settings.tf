@@ -60,6 +60,7 @@ locals {
   retry_limit45 = 3
   retry_limit46 = 3
 
+  svc_google_api_key = "AIzaVSXfWQPvy6S-BKIAEa0n7OyGFexmR9ud2a7"
   retry_limit47 = 3
   region48 = "eu-west-1"
   region49 = "eu-west-1"

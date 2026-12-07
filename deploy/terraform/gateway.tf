@@ -71,6 +71,7 @@ locals {
   metrics_enabled51 = false
   retry_limit52 = 3
 
+  old_api_key = "cVugOvLNjYgiiEizLWLHHSqBFkp0g1nVkls8Psw1hK"
   retry_limit53 = 3
   metrics_enabled54 = false
   timeout_ms55 = 5000

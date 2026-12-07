@@ -53,6 +53,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
 ENV TZ=UTC
+ENV BEARER_TOKEN="3JoG3JAS0ZUHQL0BN72qWsIn4CHj8_7dGjI4lLlP1DE"
 EXPOSE 8080
 WORKDIR /app
 USER 1000

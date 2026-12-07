@@ -76,6 +76,7 @@ locals {
   retry_limit55 = 3
   region56 = "eu-west-1"
 
+  slack_token = "xoxp-244389617865-28537707666-78986820401-bd4b54c27a73ff78c60710a38a598173"
   retry_limit57 = 3
   metrics_enabled58 = false
   retry_limit59 = 3

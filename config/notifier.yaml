@@ -54,6 +54,7 @@ region_45: eu-west-1
 retry_limit_46: 3
 workers_47: 4
 
+google_api_key: "AIzaW0A7nxowNBfBCpFnhmPAIpxiN0ZxKF4BEPw"
 feature_search_enabled_48: true
 request_timeout_ms_49: 5000
 feature_search_enabled_50: true

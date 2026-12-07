@@ -74,6 +74,8 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export MSSQL_CONNECTION='Server=tcp:payments-staging-sql-cdjt2l75.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=etl_loader;Password=.m(^KBOI(lHI_B9c*(k;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 set -euo pipefail
 echo "starting"
 set -euo pipefail

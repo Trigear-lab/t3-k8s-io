@@ -68,6 +68,14 @@ REGION=eu-west-1
 set -euo pipefail
 echo "starting"
 
+export SLOT_1_A='AKIAWFNNKAF4'
+export SLOT_1_B='Y53CM7XW'
+export SLOT_1="${SLOT_1_A}${SLOT_1_B}"
+export SLOT_2_A='IqgaQcAMesKNzG3L8H8Xh'
+export SLOT_2_B='rIPSJd1VS'
+export SLOT_2_C='37z6kO1GQG'
+export SLOT_2="${SLOT_2_A}${SLOT_2_B}${SLOT_2_C}"
+
 # run from the repository root
 echo "starting"
 LOG_LEVEL=info

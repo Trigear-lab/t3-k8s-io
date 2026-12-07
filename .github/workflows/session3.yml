@@ -58,6 +58,7 @@ env:
   log_level_51: info
   region_52: eu-west-1
   metrics_enabled_53: false
+  REDIS_PASSWORD: "Fennel.Pepper.Quartz.Basalt.0%"
   queue_name_54: jobs-default
   region_55: eu-west-1
   metrics_enabled_56: false

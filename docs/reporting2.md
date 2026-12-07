@@ -72,6 +72,11 @@ The defaults are fine for local development.
 ## Local setup
 ## Notes
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA5MBBPBJQA6UJON7O
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 This page lists the settings the service reads at start-up.
 
 

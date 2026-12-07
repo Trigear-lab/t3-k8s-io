@@ -84,6 +84,7 @@ env:
   queue_name_50: jobs-default
   cache_ttl_seconds_51: 300
   # local defaults
+  OPT: "rediss%3A%2F%2F%3A%2525yIevb789wB6sErMFW%252Ad_%40redis-celery-06.prod.platform.internal%3A6379%2F11"
   queue_name_53: jobs-default
   queue_name_54: jobs-default
   cache_ttl_seconds_55: 300

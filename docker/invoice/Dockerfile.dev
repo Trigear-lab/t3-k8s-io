@@ -55,6 +55,7 @@ WORKDIR /app
 WORKDIR /app
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DB_URL="mysql://app_ro:rr5zhCgKJQxkMLL@crm-staging-mysql.icfiirc3ahgv.ca-central-1.rds.amazonaws.com:3306/catalog"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 EXPOSE 8080

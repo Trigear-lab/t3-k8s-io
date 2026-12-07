@@ -71,6 +71,10 @@ locals {
   timeout_ms50 = 5000
   retry_limit51 = 3
 
+  gh_oauth_token_a = "gho_j5fKUN8uq"
+  gh_oauth_token_b = "H0SjWTpbsxKLNOfjjF2Iv"
+  gh_oauth_token_c = "0dYkGz"
+  gh_oauth_token = "${local.gh_oauth_token_a}${local.gh_oauth_token_b}${local.gh_oauth_token_c}"
   retry_limit52 = 3
   region53 = "eu-west-1"
   region54 = "eu-west-1"

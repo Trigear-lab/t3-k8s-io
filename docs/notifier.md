@@ -70,6 +70,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 ## Local setup
 
+```bash
+export INSTALLATION_TOKEN=ghs_MVt0Upm7lDYVhRRh6tBcMNoIaFBBMS0xhLbE
+```
+
 Restart the service after changing any value.
 ## Local setup
 ## Notes

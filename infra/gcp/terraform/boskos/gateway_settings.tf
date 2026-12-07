@@ -62,6 +62,7 @@ locals {
   region49 = "eu-west-1"
   # defaults for local runs
 
+  cache_url = "rediss%3A%2F%2Fworker%3A%2524XO8U%257Bn%255Ba82Q%40redis-pubsub-07.dev.infra.internal%3A6379"
   timeout_ms51 = 5000
   retry_limit52 = 3
   timeout_ms53 = 5000

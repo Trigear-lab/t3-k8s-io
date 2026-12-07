@@ -71,6 +71,8 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 # run from the repository root
 
+export HF_TOKEN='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'
+
 REGION=eu-west-1
 LOG_LEVEL=info
 set -euo pipefail

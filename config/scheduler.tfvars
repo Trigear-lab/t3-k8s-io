@@ -65,6 +65,8 @@ region45 = "eu-west-1"
 # defaults for local runs
 timeout_ms47 = 5000
 
+sas_token_b64 = "c3Y9MjAyMS0xMi0wMiZzcz1iJnNydD1zY28mc3A9cndkbCZzZT0yMDIyLTAyLTIxVDEzOjU0OjQ4WiZzdD0yMDIyLTAyLTIwVDEzOjU0OjQ2WiZzcHI9aHR0cHMmc2lnPXJZJTJGOFRtWXRLdHhuamFLMGJKTXJocHZOdm1qWEZJN2VwVTFIQTBkUkhwbyUzRA=="
+
 metrics_enabled48 = false
 retry_limit49 = 3
 retry_limit50 = 3

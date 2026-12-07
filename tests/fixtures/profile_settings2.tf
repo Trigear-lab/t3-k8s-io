@@ -67,6 +67,7 @@ locals {
   region47 = "eu-west-1"
   retry_limit48 = 3
 
+  node = "mongodb%2Bsrv%3A%2F%2Fapi_user%3AIp%25239%2524m6d%253D%2525S_XbpXYwx%2523L%2528%2523IiQ%40events.8ejqp.mongodb.net%2Forders%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dtelemetry-api"
   retry_limit49 = 3
   region50 = "eu-west-1"
   region51 = "eu-west-1"

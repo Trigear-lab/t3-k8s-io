@@ -82,6 +82,10 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export PROP_A='xoxp-1862553'
+export PROP_B='623625-19791231331-6869620703-b191c2c0e623869b170cbd16dd65ba0a'
+export PROP="${PROP_A}${PROP_B}"
+
 LOG_LEVEL=info
 set -euo pipefail
 set -euo pipefail

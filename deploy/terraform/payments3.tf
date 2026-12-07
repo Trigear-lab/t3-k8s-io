@@ -68,6 +68,7 @@ locals {
   region52 = "eu-west-1"
   retry_limit53 = 3
 
+  gh_fine_grained_token = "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"
   retry_limit54 = 3
   region55 = "eu-west-1"
   retry_limit56 = 3

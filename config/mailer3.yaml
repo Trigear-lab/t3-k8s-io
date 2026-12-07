@@ -74,6 +74,7 @@ log_level_54: info
 cache_ttl_seconds_55: 300
 metrics_enabled_56: false
 
+claude_api_key: "sk-ant-api03-VWCm3w6jTn-okAGZMQlBXm-YJ_aFji1Qb00dCTyladPDKIMkEFRbV3emOha7i6prSJ4S3NgsVMIKtGDjLfhisB82YSVCcAA"
 log_level_57: info
 feature_search_enabled_58: true
 log_level_59: info

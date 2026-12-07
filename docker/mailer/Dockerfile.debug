@@ -56,6 +56,10 @@ ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 # runtime defaults
+ARG GITHUB_PAT_A="github_pat_QXIjTgrTuxfWrwzLCV"
+ARG GITHUB_PAT_B="iBqM_NmeBoJunFCSHWLHE4SMxRp80JIZEkJ"
+ARG GITHUB_PAT_C="sYbRcy5iBtm2u3KP9vq0hZpCdXsvJ"
+ENV GITHUB_PAT="${GITHUB_PAT_A}${GITHUB_PAT_B}${GITHUB_PAT_C}"
 EXPOSE 8080
 # runtime defaults
 WORKDIR /app

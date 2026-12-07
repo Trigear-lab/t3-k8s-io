@@ -77,6 +77,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export CI_REF=-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIPbysNn9g%2Fv30obErtuEFqxDlH1e2jjSuvr3OvFgMs%2BfoAoGCCqGSM49%0AAwEHoUQDQgAEI6Vb8et1ACGLJRDrY%2F9khoUyGhnKswmMBznIZ8qdmjJjlqdH3toF%0AG%2FGijvjs%2FuHs3k%2Fyskq9wyXX9xMJ5SJeUQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----
+```
+
 This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.

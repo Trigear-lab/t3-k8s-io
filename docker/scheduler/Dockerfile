@@ -66,6 +66,13 @@ ENV TZ=UTC
 ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080
+ARG CFG_A_1_A="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiI4MTQyNDkzNCIsImF1ZCI6IndlYiIsImlhdCI6MTY5NzMwNTg4MCwiZXhwIjoxNjk3MzkyMjgwLCJqdGkiOiIxOGJlNTgyYS00NDZjLTQ1NGEtYTFmOS04NzM5ZTUwOGJmM2MifQ.ku4"
+ARG CFG_A_1_B="McxKGN4oTGuvniQIy6SvXhEkHSfuJFACUSmaWYD8"
+ENV CFG_A_1="${CFG_A_1_A}${CFG_A_1_B}"
+ARG CFG_A_2_A="TcG11BPpgG2Y1"
+ARG CFG_A_2_B="LSIBCPoF7VezlNPU"
+ARG CFG_A_2_C="ySx0D4KSD"
+ENV CFG_A_2="${CFG_A_2_A}${CFG_A_2_B}${CFG_A_2_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

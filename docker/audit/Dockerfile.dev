@@ -59,6 +59,7 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
+ENV TRACE_ID="e873c7a1-99e7-4bd1-b5c9-211163a42155"
 ENV WORKERS=4
 COPY . /app
 ENV WORKERS=4

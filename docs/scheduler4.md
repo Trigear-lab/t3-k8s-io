@@ -75,6 +75,10 @@ Restart the service after changing any value.
 ## Notes
 ## Notes
 
+```bash
+export GITHUB_APP_INSTALLATION_TOKEN=ghs_0hDQdkoHitaSO1QkfjnQok2sV9Rjko2lSzl5
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 Copy the example below into your shell before running the service.

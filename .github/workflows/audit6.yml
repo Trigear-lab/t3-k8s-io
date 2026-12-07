@@ -51,6 +51,8 @@ env:
   server_port_42: 8080
   log_level_43: info
   cache_ttl_seconds_44: 300
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6IjdjMzc2NmFlLWM1YmYtNGViZS05NGZlLWM3ZmMxZTVjMzNlYSIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTY4NDg3NjkyNiwiZXhwIjoxNjg0ODgwNTI2LCJqdGkiOiI3MjJmYzdlOC1kY2FkLTQ3NmQtOTczMi04MmUwNTdlYTA2MDkiLCJzY29wZSI6Im9yZGVyczpyZWFkIn0.PcbYzoo6wN0bzpZbkjMU-rCKGc6LHuDnxx585aaeJuY"
+  JWT_SIGNING_SECRET: "U83OZCHDPCOrBZwS8AjDPZjBSa4ULQMGSmIcPQqGR2aPTWJLQxy7L"
   workers_45: 4
   region_46: eu-west-1
   feature_search_enabled_47: true

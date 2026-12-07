@@ -60,6 +60,7 @@ EXPOSE 8080
 EXPOSE 8080
 COPY . /app
 USER 1000
+ENV AZURE_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=examplestorage301;AccountKey=EXAMPLEWFZYIlt7SAMPLEKEYEXAMPLEWFZYIlt7SAMPLEKEYEXAMPLEWFZYIlt7SAMPLEKEYEXAMPLEWFZYIlt==;EndpointSuffix=core.windows.net"
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

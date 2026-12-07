@@ -58,6 +58,7 @@ cache_ttl_seconds_47: 300
 region_48: eu-west-1
 # local defaults
 
+buf_b64: "cmVkaXM6Ly93b3JrZXI6ajJwbjRoWnlqZVU4MkByZWRpcy1sb2Nrcy0wOC5wcm9kLmNhY2hlLmludGVybmFsOjYzNzk="
 metrics_enabled_50: false
 retry_limit_51: 3
 log_level_52: info

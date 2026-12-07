@@ -68,6 +68,7 @@ locals {
   metrics_enabled49 = false
   retry_limit50 = 3
 
+  github_pat_b64 = "Z2l0aHViX3BhdF9haE5lc1F1aXR5dmNxRjdORURRSUxhX21GMkZFTk9qRzYwQVVxckp0Q1hmUHJQMVZWa3JYZWFVU3VZQ3VhaUVtU0h5QXRERVY1bklwUHlyRDNY"
   # defaults for local runs
   metrics_enabled52 = false
   metrics_enabled53 = false

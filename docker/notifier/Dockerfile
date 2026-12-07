@@ -63,6 +63,7 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV WORKERS=4
+ENV CLIENT_SECRET="lyyD8SRGTC-8QC8_z-e5AkaJb8BPpoNWM5pIym08Uzs"
 WORKDIR /app
 EXPOSE 8080
 ENV LOG_LEVEL=info

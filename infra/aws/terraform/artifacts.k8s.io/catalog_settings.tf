@@ -69,6 +69,7 @@ locals {
   metrics_enabled54 = false
   timeout_ms55 = 5000
 
+  data = "spruce%2Bcoral%2Bsummit%2B07"
   # defaults for local runs
   retry_limit57 = 3
   metrics_enabled58 = false

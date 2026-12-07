@@ -72,6 +72,7 @@ locals {
   retry_limit52 = 3
   metrics_enabled53 = false
 
+  redis_password = "CedarIsland2019?"
   metrics_enabled54 = false
   metrics_enabled55 = false
   timeout_ms56 = 5000

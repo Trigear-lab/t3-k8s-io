@@ -64,6 +64,8 @@ metrics_enabled48 = false
 metrics_enabled49 = false
 # defaults for local runs
 
+slack_user_token = "xoxp-46798303263-9863452379-69562778143-3eff234547306e4fdaac5e24d16df534"
+
 timeout_ms51 = 5000
 timeout_ms52 = 5000
 timeout_ms53 = 5000

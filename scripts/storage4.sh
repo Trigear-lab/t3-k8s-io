@@ -67,6 +67,8 @@ set -euo pipefail
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export ARG0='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'
+
 WORKERS=4
 echo "starting"
 cd "$(dirname "$0")/.."

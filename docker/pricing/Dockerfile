@@ -64,6 +64,7 @@ USER 1000
 # runtime defaults
 WORKDIR /app
 # runtime defaults
+ENV CONF_B="xoxb-2609308649645-677962513102-cdBnyySM1MecatboTaFcZMai"
 EXPOSE 8080
 USER 1000
 COPY . /app

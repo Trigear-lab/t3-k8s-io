@@ -58,6 +58,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 WORKDIR /app
 # runtime defaults
+ENV REDIS_URL="rediss://app:F%23%3AK6c3C4d9%28b2%2Fn@redis-locks-06.qa.infra.internal:6379/3"
 WORKDIR /app
 USER 1000
 ENV LOG_LEVEL=info

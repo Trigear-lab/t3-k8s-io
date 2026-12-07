@@ -57,6 +57,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 COPY . /app
 EXPOSE 8080
+ENV STORAGE_ACCOUNT_KEY="O3wHt6IhTZQjKYaiC%2FR3XPVthOhvNER8b0pIxcxihLIgBWwUFeY8s6X%2BG8W49Ufbb8niIyarZMg6zHFeKpEWJw%3D%3D"
 COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

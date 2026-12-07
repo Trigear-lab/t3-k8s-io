@@ -97,6 +97,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export DB_URL='mysql://api_user:jPFm2eAR7FmLO@inventory-qa-mysql.z337q8he4kf1.eu-west-2.rds.amazonaws.com:3306/shop?ssl-mode=REQUIRED'
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

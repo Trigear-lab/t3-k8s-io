@@ -76,6 +76,8 @@ set -euo pipefail
 echo "starting"
 set -euo pipefail
 
+export PART1='your-prod-slack-user-token-here'
+
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 echo "starting"

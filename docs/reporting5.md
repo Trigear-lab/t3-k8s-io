@@ -75,6 +75,10 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export MONGO_CONNECTION_STRING=mongodb+srv://api_user:TCVwCId4UJqOoeWiBQZt6DX7i@main.verqe.mongodb.net/?retryWrites=true&w=majority&appName=payments-api
+```
+
 
 
 ## Notes

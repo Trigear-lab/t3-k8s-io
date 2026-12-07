@@ -69,6 +69,8 @@ locals {
   timeout_ms49 = 5000
   metrics_enabled50 = false
 
+  east_aws_access_key_id_b64 = "QUtJQUY1SkM2T1NHQVIySDQ0WEI="
+  eu_aws_secret_access_key_b64 = "cFVHTVJFRXNSaUlMOHZaMy9EWWd6cE5uc3ZmYnNqN1N2Umk3dEZkdA=="
   region51 = "eu-west-1"
   metrics_enabled52 = false
   metrics_enabled53 = false

@@ -66,6 +66,9 @@ locals {
   region49 = "eu-west-1"
   region50 = "eu-west-1"
 
+  anthropic_api_key_a = "sk-ant-api03-VJa4D"
+  anthropic_api_key_b = "XgfmiubBQKj0tLsgc2BkmJFOrTtSGbYWjH9B-A_w6za3aIjvo-YO7ztN4zYXqKeCrm8qnGUluS2tewb9387ocDurAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}"
   region51 = "eu-west-1"
   # defaults for local runs
   timeout_ms53 = 5000

@@ -63,6 +63,8 @@ TIMEOUT=30
 set -euo pipefail
 echo "starting"
 
+export MONGODB_URL="${APP_ATLAS_URI_RO}"
+
 LOG_LEVEL=info
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"

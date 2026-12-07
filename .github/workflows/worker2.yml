@@ -62,6 +62,7 @@ env:
   workers_50: 4
   # local defaults
   feature_search_enabled_52: true
+  DB_URI: "REPLACE_WITH_LOCAL_MONGODB_URL"
   # local defaults
   # local defaults
   log_level_55: info

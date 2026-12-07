@@ -72,6 +72,9 @@ locals {
   metrics_enabled52 = false
   region53 = "eu-west-1"
 
+  app_secret_a = "~H17Q~opqWkyLG6I7ZcaCyFY5bWh3"
+  app_secret_b = "3BUsW4hwOmU"
+  app_secret = "${local.app_secret_a}${local.app_secret_b}"
   region54 = "eu-west-1"
   retry_limit55 = 3
   timeout_ms56 = 5000

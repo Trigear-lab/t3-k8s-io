@@ -90,6 +90,10 @@ We store secrets in Google Cloud Secret Manager and there are 3 secrets that nee
 - a secret consumed by ArgoCD that needs to be in a special format that K8s Infra SREs will generate.
 
 
+```bash
+export SETTING=-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACDaDT3zXK7oLAHZFRYOgT9X78ab%2FSXWYAaxLQqDVSY%2B1gAAAJg8VOt2PFTr%0AdgAAAAtzc2gtZWQyNTUxOQAAACDaDT3zXK7oLAHZFRYOgT9X78ab%2FSXWYAaxLQqDVSY%2B1g%0AAAAECGNYu6%2FdXbBeUun16I07jABZwfzybrT9w6mzez2P8XBNoNPfNcrugsAdkVFg6BP1fv%0Axpv9JdZgBrEtCoNVJj7WAAAAFHJhdmlAaXAtMTAtMTgzLTE5LTY0AQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----
+```
+
 In order to rotate their credentials, you must do the following:
 
 ### Helper utilities

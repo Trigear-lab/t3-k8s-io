@@ -226,6 +226,8 @@ function audit_gcp_project() {
     audit_gcp_project_services "${project}" "${AUDIT_SERVICES[@]}"
 }
 
+export REDIS_URL='redis://:cfFZtpAdZTl7KvDYtbv9B@redis-locks-05.dev.platform.internal:6379/15'
+
 function audit_gcp_project_services() {
     local project="${1}"; shift
     local services=("$@")

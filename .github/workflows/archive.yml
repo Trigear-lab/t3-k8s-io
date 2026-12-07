@@ -82,6 +82,7 @@ env:
   workers_47: 4
   region_48: eu-west-1
   feature_search_enabled_49: true
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol=https;AccountName=sacanyonassetsprode66sc;AccountKey=lr8bhoX91HXPXuP9+rvnykM0LpcMUM8Ufz5DT54wR6lIzmcFrt7pg3j6RK2R2sT3yXpdNem1pcXsxRpxqLrONg==;EndpointSuffix=core.windows.net"
   feature_search_enabled_50: true
   log_level_51: info
   region_52: eu-west-1

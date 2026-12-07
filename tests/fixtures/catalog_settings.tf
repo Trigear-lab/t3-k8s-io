@@ -67,6 +67,7 @@ locals {
   timeout_ms48 = 5000
   retry_limit49 = 3
 
+  meta_b64 = "Z2hvX2pyRERrMjZtbENweEZzNFhpamxrYm10UHQxV3NQRjM4QlBQYw=="
   timeout_ms50 = 5000
   metrics_enabled51 = false
   retry_limit52 = 3

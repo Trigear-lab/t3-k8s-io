@@ -65,6 +65,9 @@ REGION=eu-west-1
 RETRY_LIMIT=3
 set -euo pipefail
 
+export AWS_ACCESS_KEY_ID='AKIAGA6PAHSYSFWA3GF3'
+export AWS_SECRET_ACCESS_KEY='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'
+
 # run from the repository root
 TIMEOUT=30
 WORKERS=4

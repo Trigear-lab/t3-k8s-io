@@ -54,6 +54,20 @@ env:
   region_46: eu-west-1
   workers_47: 4
   queue_name_48: jobs-default
+  GCP_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "lumen-infra-381605",
+      "private_key_id": "60405ca3722446b05c8ebba32d8c103faa92c05e",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDR5Zz9ywPBi1OY\nlyNELx5vXjeA+TAtVDnLepes+iLevUijQbaZ9M+HY2T8vXKTSgnuvBuc9yIuE+Zp\nSyOc3ubs92Zq0YoICTkKSwo5HP7kf4vj8/ao6sIGK2j//ML1oh37kCmkIBsVwl8b\nkmwgItaGNJEYqBRMBNRGt8nLf4wGW/QcU/6o17qBSxBfOj1KAYHaGTwo8S9bxyvB\nd5lmw9I8FwwBBVYGhXXvJrLllwxu3xbBxFf5J+pGD9s7NRWbMZUZTWlL7jhrtro5\n2Rfx+Fm6N1QjNmNVv82lR90Gmt7bi87HpgbsK8glNI7MIzw3zIuOT0bhPYHvo0DZ\nKCHEeJ41AgMBAAECggEANtsztICicqrfJjoZ1XAbHDAbgXGezbn9gNiBW4vkISKH\nIWPDPWll85ReiE9a6nOnNOWksdlE7ZX12f7xR8ZZxATEl5Y75O3EIpSKD3Msirtq\n7CCOjocMPmCKCJ0etuOvwldjCqn5ai5qfOI/sAZq2phSc4c6BsQcVn8iFjU3e1GD\nUF/dtzvRapAY3Z070dAtPxdFNkRiWewm5OKvBI8tvkg9s+OSeN/M4J9xgMbJmV7e\nlT4+WXy5QE7pfAoeAxX9/hykpAVhx8oBuzmcj8y/IXiV998V9ebM3HyrMegEbetG\nMyn3Pn6q3UgmogCjzwatzujOs0VDS0mT3IFF49mSAQKBgQD9IcbiEc9YG3P9+Iuj\nqLtdOo2ZS8ce5/kQdGGcWued2t8Shs5ag9AuHh1JIAF/4FDlEPXZo/PG/g67+S/A\ne9g8vdR9cnV4OskpXf4ozp/VaIsnuaOKTuISfsHT/yZA8N77NjP/kM7QkVWRIXqN\nB9hSQrrc4HqjatRgD3snjT81UQKBgQDURm5KhLcvuWWrAcsJUqgVzrVNSdRxVGFn\nsOdMNpLfpHKBIMHT/GWPjWo7u+UHHTIgLALuX8yrKFDZQ+FPqf2eXTn8dbhGgsbs\nA0NxFwKubzXtRb8fBT2Vy6CVqkMjvyfsGnhzFTTkB1S1iJeeVTkGJ7q2WPHhvSwn\n11l7RmrxpQKBgQCN5N44oaUqDZGSvz1/izkkRItVcD35XC2ohKSm4epN+X/sQbbw\n1EzhXS4rbI6KoTKXhU9bJeWkGYwm4MNc0c9gFUVE4OFqeQGEd9TeCR1dopHGvfAn\nuppNpdJ/RNqrspo8FaFGVGUqUx21EiBBaDFhw1g+MnNsoZjVFDiD7lCNUQKBgHBy\n4ugMx/G7F5VwPLsykyICP16y9pwWZAcG2nAwFLvuJE4tKSB/+tkBw73i+h87oxsR\n1XerPgOJNtLxN4D4/wYOQrJvNe/8RR4vWGGnG9+FwB5yLR1krEwW83l1GV3tXFuh\nZh8oo70L+R61PgQ9BxkwoKMKGRBJIwPz+03nbq2VAoGALaVVBtGNMsLP6QlQi824\nJ6TMLZerx355/rp1V0KowtAJCWd2heZhGsLZl4cbF7YrtbyhdEAce60nUbcHkB+/\nsnJbce0lUn5GgJhHLTcIRkyd+KnSKdRviYCT3+ltqIc8lak78ApHtjv6eQNw2d3+\ndLbhq89iWNoCxCCCE46y8Cw=\n-----END PRIVATE KEY-----\n",
+      "client_email": "terraform@lumen-infra-381605.iam.gserviceaccount.com",
+      "client_id": "118666230282283247782",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40lumen-infra-381605.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   max_pool_size_49: 20
   metrics_enabled_50: false
   region_51: eu-west-1

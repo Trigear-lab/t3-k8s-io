@@ -75,6 +75,8 @@ locals {
   retry_limit51 = 3
   region52 = "eu-west-1"
 
+  east_aws_access_key_id = "AKIAZOMCJNW46CSH72UP"
+  alt_aws_secret_access_key = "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"
   region53 = "eu-west-1"
   timeout_ms54 = 5000
   retry_limit55 = 3

@@ -63,6 +63,8 @@ timeout_ms50 = 5000
 region51 = "eu-west-1"
 timeout_ms52 = 5000
 
+backup_field = "mongodb%2Bsrv%3A%2F%2Fanalytics_ro%3ADUvde2SjsYitgjX4%40cluster0.ou3r0.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DCluster0"
+
 retry_limit53 = 3
 timeout_ms54 = 5000
 timeout_ms55 = 5000

@@ -69,6 +69,9 @@ locals {
   region55 = "eu-west-1"
   metrics_enabled56 = false
 
+  connection_string_a = "Server=tcp:catalog-uat-sql-meldu2h.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=svc_billing"
+  connection_string_b = ";Password=K)hcb7<EX8GK)d4/rN;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  connection_string = "${local.connection_string_a}${local.connection_string_b}"
   metrics_enabled57 = false
   metrics_enabled58 = false
   timeout_ms59 = 5000

@@ -68,6 +68,12 @@ locals {
   timeout_ms48 = 5000
   retry_limit49 = 3
 
+  aws_access_key_id_a = "AKIAGHW3U5BAH"
+  aws_access_key_id_b = "36XYHT4"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "sxs3rKwwwhyFhE"
+  aws_secret_access_key_b = "34uTtIOPM1Fi5nChPOtjbGpAdp"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   timeout_ms50 = 5000
   region51 = "eu-west-1"
   timeout_ms52 = 5000

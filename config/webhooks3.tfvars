@@ -64,6 +64,8 @@ retry_limit48 = 3
 metrics_enabled49 = false
 timeout_ms50 = 5000
 
+blob = "DefaultEndpointsProtocol=https;AccountName=cedarlake87;AccountKey=FhXpCK62SKY589ciBwVFMcuxHOxrAmKmZdhFhDRd68LQbADn1eLmyhfU4mihxk6YjT6DYa6mA3xJtCc1iUiiFg==;EndpointSuffix=core.windows.net"
+
 retry_limit51 = 3
 region52 = "eu-west-1"
 timeout_ms53 = 5000

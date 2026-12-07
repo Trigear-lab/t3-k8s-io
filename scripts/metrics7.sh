@@ -68,6 +68,15 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export BLOB="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIAJsXcRBoVRc07RNx1yBq91yTgTGsLjBZkyYpl9ebeiyoAoGCCqGSM49
+AwEHoUQDQgAE0iy6z1UGpRpEhNWxNZv6WMczCM2dbo+1mlJFX3nKeitvN5zXQMrW
+y+Ii5Ubb8Yw/WIASg+QTTN8cCyd8+1Gu+g==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

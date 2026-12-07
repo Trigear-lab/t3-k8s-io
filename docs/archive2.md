@@ -80,6 +80,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export CHUNK=Nectar2016%
+```
+
 ## Notes
 
 

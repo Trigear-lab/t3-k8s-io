@@ -64,6 +64,7 @@ locals {
   region50 = "eu-west-1"
   region51 = "eu-west-1"
 
+  s1 = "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"
   region52 = "eu-west-1"
   region53 = "eu-west-1"
   metrics_enabled54 = false

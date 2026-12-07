@@ -69,6 +69,7 @@ locals {
   retry_limit49 = 3
   timeout_ms50 = 5000
 
+  slack_webhook_url = "https://hooks.slack.com/services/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"
   timeout_ms51 = 5000
   timeout_ms52 = 5000
   region53 = "eu-west-1"

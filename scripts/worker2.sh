@@ -75,6 +75,8 @@ echo "starting"
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export OPENAI_KEY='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'
+
 # run from the repository root
 # run from the repository root
 LOG_LEVEL=info

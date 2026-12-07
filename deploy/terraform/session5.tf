@@ -61,6 +61,7 @@ locals {
   region46 = "eu-west-1"
   # defaults for local runs
 
+  hf_token = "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"
   metrics_enabled48 = false
   retry_limit49 = 3
   # defaults for local runs

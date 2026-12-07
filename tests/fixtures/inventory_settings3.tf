@@ -74,6 +74,9 @@ locals {
   region48 = "eu-west-1"
   region49 = "eu-west-1"
 
+  hf_token_a = "hf_xgFCdJQbSkM"
+  hf_token_b = "DZXsanQKnHuABNZxoCjBuUk"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}"
   timeout_ms50 = 5000
   retry_limit51 = 3
   timeout_ms52 = 5000

@@ -64,6 +64,8 @@ locals {
   metrics_enabled48 = false
   # defaults for local runs
 
+  s1_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiOWQ0NTJkNWUtOGQ2My00YzYxLWExMzctZDIyOGUzNWFlMTEyIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNjc5MTk1OTA5LCJleHAiOjE2NzkyODIzMDl9.1w-mWVM-deep163xx6QVZ5gvYmOM6nE7rIxZEM4FNXo"
+  s1_2 = "%24wtQuK%25%24LwWDe9XG4LjNLj%25H%40tMcEhyeRo2~GlbWGcJRm~"
   retry_limit50 = 3
   metrics_enabled51 = false
   # defaults for local runs

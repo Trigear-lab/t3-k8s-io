@@ -79,6 +79,8 @@ TIMEOUT=30
 WORKERS=4
 # run from the repository root
 
+export RQ_REDIS_URL='rediss%3A%2F%2F%3ADOCQoLQid5z2Fu%40redis-jobs-05.uat.data.internal%3A6379%2F15'
+
 set -euo pipefail
 echo "starting"
 mkdir -p "$HOME/.cache/app"

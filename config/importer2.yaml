@@ -78,6 +78,7 @@ server_port_54: 8080
 queue_name_55: jobs-default
 server_port_56: 8080
 
+mongodb_uri: "mongodb+srv://analytics_ro:i%5D_lQh%2BsU4%26Mn%26_%28Kz_rh@prod-cluster.t3tkd.mongodb.net/?retryWrites=true&w=majority&appName=customers-api"
 retry_limit_57: 3
 retry_limit_58: 3
 queue_name_59: jobs-default

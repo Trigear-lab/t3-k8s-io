@@ -60,6 +60,8 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ENV AWS_ACCESS_KEY_ID="AKIAG3AEFQNJKEXAMPLE"
+ENV AWS_SECRET_ACCESS_KEY="SbsfS7j3xNF71frslCAMC2VU4ijXUAEXAMPLEKEY"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV TZ=UTC

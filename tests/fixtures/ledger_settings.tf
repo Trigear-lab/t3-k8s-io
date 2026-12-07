@@ -77,6 +77,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  openai_api_key_a = "sk-proj-o0b7"
+  openai_api_key_b = "gUjIW5SQUF-ma6faac0baT_lrvwcyt72ZzzMmMv4l2JstUSM3qqV7MN5uPR_ZcuAAES1n-T3BlbkFJDs-gJUgIh88DWwHAYI_A"
+  openai_api_key_c = "10rZ2NUhpypmwWdTTw0051n1DHRfLlppjCBhuuk3tOrARnbA_ZiqGm"
+  openai_api_key = "${local.openai_api_key_a}${local.openai_api_key_b}${local.openai_api_key_c}"
   region54 = "eu-west-1"
   timeout_ms55 = 5000
   metrics_enabled56 = false

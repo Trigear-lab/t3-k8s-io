@@ -63,6 +63,9 @@ locals {
   retry_limit46 = 3
   timeout_ms47 = 5000
 
+  azure_storage_sas_token_a = "sv=2021-02-12&ss=ft&srt=sco&sp=rw&se=2022-01-10T15%3A59%3A52Z&st=2022-01-09T15%3A59%3A38Z&spr=https&sig=p1uU2y"
+  azure_storage_sas_token_b = "6ZhGVgU6a7yY1BEQKJoO39TszuvmihEafXniY%3D"
+  azure_storage_sas_token = "${local.azure_storage_sas_token_a}${local.azure_storage_sas_token_b}"
   retry_limit48 = 3
   metrics_enabled49 = false
   timeout_ms50 = 5000

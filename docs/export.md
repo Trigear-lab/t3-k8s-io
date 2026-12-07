@@ -81,6 +81,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export DEFAULT_VALUE=redis://cache_rw:N0sLkl17OvR7gdYDl2ciy8@redis-sessions-05.uat.svc.internal:6379/14
+```
+
 
 
 ## Local setup

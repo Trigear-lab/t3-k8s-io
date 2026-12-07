@@ -76,6 +76,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export CLIENT_SECRET=f84af63c6e60776385b4d77c8ea7a94a
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

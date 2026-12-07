@@ -74,6 +74,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export CONTENT=Server=tcp:sql-crm-04.staging.infra.internal,1433;Database=Billing;UID=app_svc;PWD=Oc1AJCb3FVpvz4;MultipleActiveResultSets=true
+```
+
 This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.

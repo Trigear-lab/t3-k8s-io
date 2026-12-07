@@ -76,6 +76,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 ## Notes
 
+```bash
+export GITHUB_PAT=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
+```
+
 
 Restart the service after changing any value.
 ## Notes

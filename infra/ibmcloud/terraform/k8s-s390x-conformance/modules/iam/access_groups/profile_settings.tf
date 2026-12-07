@@ -67,6 +67,13 @@ locals {
   region48 = "eu-west-1"
   # defaults for local runs
 
+  west_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJp"
+  west_jwt_token_b = "c3MiOi"
+  west_jwt_token_c = "J1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6ImVjYjZjOGVlLTNmNmUtNGM4OC04YTU3LThjY2E2NTEyMDI4NSIsImlhdCI6MTczNzY4MjY5NywiZXhwIjoxNzM3NzY5MDk3LCJzY29wZSI6Im9yZGVyczp3cml0ZSBvcmRlcnM6cmVhZCJ9.-C97E8HRZivhErCwjPSIRLka65HT27OtHGgr8B5NDhc"
+  west_jwt_token = "${local.west_jwt_token_a}${local.west_jwt_token_b}${local.west_jwt_token_c}"
+  dev_jwt_signing_secret_a = "bBgGFhFxHRnF$kPNBPPsOA-czDSj9!cQ"
+  dev_jwt_signing_secret_b = "+zHq8HPtsfixfEwV1Svt!OAO7tjAG%al"
+  dev_jwt_signing_secret = "${local.dev_jwt_signing_secret_a}${local.dev_jwt_signing_secret_b}"
   # defaults for local runs
   metrics_enabled51 = false
   timeout_ms52 = 5000

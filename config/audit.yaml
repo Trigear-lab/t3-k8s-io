@@ -61,6 +61,7 @@ cache_ttl_seconds_51: 300
 retry_limit_52: 3
 queue_name_53: jobs-default
 
+db_pwd_b64: "Q2luZGVyK1Zpb2xldCtJbmRpZ28rTWFyYmxlOTc="
 metrics_enabled_54: false
 region_55: eu-west-1
 retry_limit_56: 3

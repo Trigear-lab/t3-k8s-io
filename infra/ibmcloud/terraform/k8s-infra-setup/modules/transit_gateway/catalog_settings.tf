@@ -64,6 +64,7 @@ locals {
   # defaults for local runs
   region49 = "eu-west-1"
 
+  es256_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEINtA24ZxdXzjxDWFnZqTZuATIOISFlWhfwBTODTL6l33oAoGCCqGSM49\nAwEHoUQDQgAEQP/zKWdF3iG60VqOKsEEQtF63E1Cyn8FuoKfWN43RElLUVvNgAPn\nti4U8desCZM9KKgJiWvhUKSBihu3fVE5BA==\n-----END EC PRIVATE KEY-----"
   region50 = "eu-west-1"
   retry_limit51 = 3
   region52 = "eu-west-1"

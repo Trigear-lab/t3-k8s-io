@@ -72,6 +72,11 @@ The defaults are fine for local development.
 ## Notes
 This page lists the settings the service reads at start-up.
 
+```bash
+export ATTR_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiODFmMzc4MTktNmRlNy00NTgxLWJiYWUtZWEzNGMxN2IwNzU1IiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzM0OTAxNzkwLCJleHAiOjE3MzQ5ODgxOTAsInNjb3BlIjoicmVhZCBvcmRlcnM6d3JpdGUgd3JpdGUifQ.aBhBDNp_rhTVUf8pTqX1SQcMUkkZ1LcQazz4IBo85NI
+export ATTR_2=nZo20wpig4l8gV4WWud!2uVcWqy@=EBj+=0U-BnyuX#c!oyOt%$VE9FdkIN
+```
+
 The defaults are fine for local development.
 
 ## Local setup

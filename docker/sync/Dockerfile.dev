@@ -66,6 +66,7 @@ WORKDIR /app
 EXPOSE 8080
 ENV WORKERS=4
 COPY . /app
+ENV SPRING_DATA_MONGODB_URI="mongodb+srv://backend:wkRxkZD0Cz36VcjV@orders.64b14.mongodb.net/?retryWrites=true&w=majority&appName=Orders"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 EXPOSE 8080

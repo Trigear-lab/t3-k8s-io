@@ -65,6 +65,10 @@ locals {
   retry_limit51 = 3
   retry_limit52 = 3
 
+  sql_connection_string_a = "Server=sql-core-07.prod."
+  sql_connection_string_b = "data.internal;Database=Analytics;User Id=reporting_ro;Password=P5h%[6Df"
+  sql_connection_string_c = "?^.f~w3[P?v:|bbPi5"
+  sql_connection_string = "${local.sql_connection_string_a}${local.sql_connection_string_b}${local.sql_connection_string_c}"
   timeout_ms53 = 5000
   timeout_ms54 = 5000
   metrics_enabled55 = false

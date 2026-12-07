@@ -78,6 +78,8 @@ function ensure_secret_labels() {
     gcloud secrets update --project "${project}" "${secret}" "${@/#/"--update-labels="}"
 }
 
+export SLACK_WEBHOOK_URL='https%3A%2F%2Fhooks.slack.com%2Fservices%2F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'
+
 # Ensures a secret exists in the given project with the given name and that
 # its admins are the given group
 # Arguments:

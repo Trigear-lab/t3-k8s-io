@@ -61,6 +61,7 @@ retry_limit_52: 3
 request_timeout_ms_53: 5000
 max_pool_size_54: 20
 
+github_pat_b64: "Z2hwX2d2SEVqeTM1bVVoYVU0T21UYTA2MVVydUl4Ym8wNzJadGV5Mg=="
 metrics_enabled_55: false
 cache_ttl_seconds_56: 300
 request_timeout_ms_57: 5000

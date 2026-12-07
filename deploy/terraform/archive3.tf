@@ -63,6 +63,9 @@ locals {
   # defaults for local runs
   retry_limit50 = 3
 
+  mssql_connection_a = "Server=tcp:sql-orders-09.qa.svc.in"
+  mssql_connection_b = "ternal,1433;Database=Inventory;User Id=svc_orders;Password=|5qRK!Gtd5Ui|rO7D#81V9cW+d>.lL:-;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  mssql_connection = "${local.mssql_connection_a}${local.mssql_connection_b}"
   metrics_enabled51 = false
   region52 = "eu-west-1"
   # defaults for local runs

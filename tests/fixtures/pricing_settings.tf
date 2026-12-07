@@ -71,6 +71,8 @@ locals {
   # defaults for local runs
   retry_limit48 = 3
 
+  batch_aws_access_key_id = "AKIAVWCWJBAH37WWIEPE"
+  old_aws_secret_access_key = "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"
   timeout_ms49 = 5000
   metrics_enabled50 = false
   metrics_enabled51 = false

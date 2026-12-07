@@ -64,6 +64,7 @@ locals {
   retry_limit52 = 3
   retry_limit53 = 3
 
+  jawsdb_url = "mysql://api_user:A4-OnNI_Go%2480%24@mysql-catalog-03.dev.db.internal:3306/analytics"
   region54 = "eu-west-1"
   timeout_ms55 = 5000
   # defaults for local runs

@@ -61,6 +61,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 
+export GH_TOKEN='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'
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

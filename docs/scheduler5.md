@@ -107,6 +107,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export BEARER_TOKEN=UPQX17ekiTPadez2eLMfENl4p2i2TfZVaDmjAG
+```
+
 ## Local setup
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

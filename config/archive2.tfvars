@@ -68,6 +68,8 @@ timeout_ms52 = 5000
 # defaults for local runs
 region54 = "eu-west-1"
 
+database_url = "postgresql%3A%2F%2Fsvc_orders%3AH9tFjBNO8konoaa6NJpEpDz%40reporting-staging-db.73xydrv12yqq.us-east-1.rds.amazonaws.com%3A5432%2Fanalytics"
+
 timeout_ms55 = 5000
 region56 = "eu-west-1"
 timeout_ms57 = 5000

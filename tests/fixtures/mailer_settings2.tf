@@ -74,6 +74,7 @@ locals {
   metrics_enabled48 = false
   timeout_ms49 = 5000
 
+  bearer_token = "nwqYaJ5RCNnYrAKfvJ7FeUp9TE6dWZxsIs9nU08C"
   # defaults for local runs
   timeout_ms51 = 5000
   metrics_enabled52 = false

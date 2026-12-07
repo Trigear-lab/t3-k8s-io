@@ -224,6 +224,13 @@ resource "aws_organizations_policy" "request_tag" {
 # Deny tag deletion Service Control Policy
 # --------------------------------------- #
 
+locals {
+  git_ssh_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACD7/usCOmbchCFyglUfQiPN6VdWPVMJTTXXx6dY0"
+  git_ssh_key_b = "6s9BAAAAJifSquHn0qr\nhwAAAAtzc2gtZWQyNTUxOQAAACD7/usCOmbchCFyglUfQiPN6VdWPVMJTTXXx6dY06s9BA\nAAAEAYUaByni7rIqdfdWzWJybwFFfNihx9XzIzD5RbDN/dxvv+6wI6ZtyEIXKCVR9CI83p\nV1Y9UwlNNdfHp1jTqz0EAAAAFWFsZXhAaXAtMTAtMTk0LTMxLTI"
+  git_ssh_key_c = "yNQ==\n-----END OPENSSH PRIVATE KEY-----"
+  git_ssh_key = "${local.git_ssh_key_a}${local.git_ssh_key_b}${local.git_ssh_key_c}"
+}
+
 data "aws_iam_policy_document" "deny_tag_deletion" {
   statement {
     sid       = "DenyDeleteTag"

@@ -112,6 +112,8 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export HUGGINGFACE_TOKEN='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'
+
 set -euo pipefail
 RETRY_LIMIT=3
 RETRY_LIMIT=3

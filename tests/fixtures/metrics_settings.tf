@@ -66,6 +66,7 @@ locals {
   retry_limit49 = 3
   # defaults for local runs
 
+  password = "WCXRA8i-t!.aKFF--7D"
   metrics_enabled51 = false
   # defaults for local runs
   timeout_ms53 = 5000

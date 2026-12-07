@@ -77,6 +77,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export GH_FINE_GRAINED_TOKEN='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'
+
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 WORKERS=4

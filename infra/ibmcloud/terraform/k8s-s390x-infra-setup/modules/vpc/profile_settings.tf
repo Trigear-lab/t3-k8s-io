@@ -66,6 +66,7 @@ locals {
   retry_limit49 = 3
   # defaults for local runs
 
+  github_token = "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"
   region51 = "eu-west-1"
   retry_limit52 = 3
   timeout_ms53 = 5000

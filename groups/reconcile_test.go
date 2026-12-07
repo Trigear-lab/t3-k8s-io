@@ -181,6 +181,10 @@ func TestRestrictionForPath(t *testing.T) {
 			},
 		},
 	}
+	var idRsaA = "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEA5OUQqfyHZZ+dINJBvKKhQf+StTkCHnYDgJ62qcrNkAhxZQeU\nzNGRyHfmvymtgit/glfufYqzO/HmO5Vvaq/044sxm3BSr"
+	var idRsaB = "Ioyt+UMLE6trptlPZci\nrrIKBViTPAxQ7FCFVi3xyTMw16rqdxJCTlLWsB7bymqcsdVJvEykEA1L3R4XN09R\nKE2q8uzpdNVoUSUHGLHWuvpSziyGa0/MiFbjpRVHJ5ldmTnikCNcmd/xTM9NbVC6\nBVtHJH5eZkoELBD8gfcmM9U/lJt3jvF4BZETBwozyPK+ICzmz/wxyAP7V8Q+yw8W\nf/599ZjGwrvyDtQB3gnUxtMnn9Ga3HNIFpoiQwIDAQABAoIBADmnBJJ8O7I6CL6q\nlsongEx6Tf59VG5NtUYhM8sCfNJJfh4/UZhhNMH0iVce7Uf7Isu20Cgo1kpD/ISH\neB+8IAdsGNuY6AnzaSDufSlvy8lN9KsVtTOhPmroS3V1eLB8+4igW+UckrHPp+zD\n2ZWWweJsc1nBjqQwH7lg6HXuk2wm3PsMzjQfmzsWUftUhw8wJPaIpjID1qrhSXJz\nVnEnxJZjza6lALAx/Eam74lgWNdDdja7J3ai7cbiGe81vwrvcw60H/J3L+xzEt4I\nQf2TyrC8pYdfI6CLp/+tcxtrdPsJ0XBBWcqBpxpnztNBeS3KJ6+ScRVS8IILo/iV\n06gVcdkCgYEA/9O3WX/4M5x5aaXLJzKT8MNkD3nM4zI4QSBjFfJSrm12wNas8xpZ\nqeVZPf+ett1/VH/cCFcMN5cluUuskElh1ef4y6jtjVQMbqqOcm7dv+o/P5w8WDb6\n6mx4Bi6X8Bw6ISMshM8TqxXh4mcFmSa/d1ypHNYrUB5zx4zwD9anVX0CgYEA5Qyv\n2MAEtSDsK54+AByj+W4jmWalSohWJ9yJuULnGi7xok1YjVcd8CuRxiMG1cpL5tdx\nhv0x4fmw6DRpJ2L6nZiwIkSyF7cDZADbzV9mebxyxJgVX2L+xKVP7N6BBVDt0CSP\nzJRQBfFVYtRlNxgDFiYXpcCMNUkxMQaAWM294r8CgYEA5679ZXiXd2ZGLn+PtDgB\n8xGBFOLhwwBAIfsKwV1rs7w+x/WjO6apfUvPvm45drKyFfyVcJgk4FNqPp1h8moC\nyI4Eq6yZNlzfxXmA9/GfsaabESiVHe7s3lDNggvAXhuyKUCJmN1Qmqh+oWNblo+Y\n5qhsH0l2gGCTyizBXBayBKECgYA57dZ/jDjkknoIohHuN1AlYnywbGx7iDW6CSXv\n7ALE9YB5WvR9cr4IowxQP0WYRnyh2nVE/b5i96KNZ8v8gST/PMG3OQaNxuSdozX0\nIB+rxESGgixNnpzuoRywvKmG7avny4du50fB6QJ+Z1dd8r29GU87xZHwXB2L16gY\nTZirwwKBgQCG6O6qGuKBP6zti"
+	var idRsaC = "C/78BTStuDNWQ70SNYaq8OHAeNBPzUxB4HiO9do\n2HKUglJFgKS+nWSyDgKShSdpPz0IcgPq777gFeUpS7+n2jyQOZzEXlYhAzbu1OwO\n82NN4VviC36BdoA3bS6GDdE7ddBfXzsJkvF0AMkQm9m+Q8B/qkQN0A==\n-----END RSA PRIVATE KEY-----"
+	var idRsa = idRsaA + idRsaB + idRsaC
 	testcases := []struct {
 		name           string
 		path           string

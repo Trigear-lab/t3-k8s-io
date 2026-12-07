@@ -83,6 +83,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 TIMEOUT=30
 
+export SLACK_BOT_TOKEN='xoxb-9694661165012-67161394429-yxchqrHCYshQgpKyDhKiL0pO'
+
 # run from the repository root
 set -euo pipefail
 TIMEOUT=30

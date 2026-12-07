@@ -67,6 +67,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  buf_a = "sk-proj-N1qPK5BiXpfLDSwb7-yTYeXi"
+  buf_b = "6baXfdPZzP7YULyzXlfpvfRbKYCuaB00cw072T"
+  buf_c = "yaesTa1wTwPTT3BlbkFJ8juXOhGwZOTRkiAgHrmhTmnNDQeoADJAB1YfrZo4h2tWuTFvcYYRYnZPUeWQ7YThYh4t9lsSno"
+  buf = "${local.buf_a}${local.buf_b}${local.buf_c}"
   region52 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

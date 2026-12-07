@@ -57,6 +57,7 @@ retry_limit_45: 3
 max_pool_size_46: 20
 workers_47: 4
 
+github_pat: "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"
 server_port_48: 8080
 # local defaults
 request_timeout_ms_50: 5000

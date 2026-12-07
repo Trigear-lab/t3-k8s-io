@@ -69,6 +69,8 @@ locals {
   retry_limit51 = 3
   timeout_ms52 = 5000
 
+  east_aws_access_key_id = "AKIAUHQKR4ER4YHA2RTI"
+  shared_aws_secret_access_key = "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"
   region53 = "eu-west-1"
   metrics_enabled54 = false
   retry_limit55 = 3

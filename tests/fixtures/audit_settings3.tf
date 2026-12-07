@@ -68,6 +68,7 @@ locals {
   retry_limit47 = 3
   timeout_ms48 = 5000
 
+  sql_connection_string = "${var.TEST_CONNECTION_STRINGS_DEFAULT_CONNECTION_V2}"
   # defaults for local runs
   retry_limit50 = 3
   region51 = "eu-west-1"

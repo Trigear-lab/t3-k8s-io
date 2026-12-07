@@ -61,6 +61,7 @@ request_timeout_ms_51: 5000
 log_level_52: info
 queue_name_53: jobs-default
 
+google_api_key: "AIzaImxarNwyAHrPoGwsu1lHya447y9sQeU190o"
 max_pool_size_54: 20
 request_timeout_ms_55: 5000
 # local defaults

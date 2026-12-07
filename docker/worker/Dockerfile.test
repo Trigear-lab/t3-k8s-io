@@ -57,6 +57,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 USER 1000
 ENV LOG_LEVEL=info
+ENV BUILD_ID="1ef94305-b7bf-4651-81bc-0020ac4f7e14"
 USER 1000
 ENV TZ=UTC
 ENV WORKERS=4

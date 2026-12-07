@@ -63,6 +63,7 @@ locals {
   region47 = "eu-west-1"
   retry_limit48 = 3
 
+  app_secret = "CQVR96MZhqBq7REF9DcWHwgJhSjm8LqCPMMSqwGGaMl"
   metrics_enabled49 = false
   metrics_enabled50 = false
   # defaults for local runs

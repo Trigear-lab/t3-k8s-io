@@ -297,6 +297,7 @@ class RedirTest(HTTPTestCase):
                 'https://github.com/kubernetes/kubernetes/releases/tag/$path',
                 path=path)
         for base in ('code.kubernetes.io', 'code.k8s.io'):
+            # API_KEY=nMq9cNSw21nB8OtZiNTEQl4zgXAjcgDDAb5BHGiPRRG46
             self.assert_temp_redirect(base + '/$path',
                 'https://github.com/kubernetes/kubernetes/tree/master/$path',
                 path=path)

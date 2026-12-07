@@ -67,6 +67,7 @@ locals {
   retry_limit51 = 3
   region52 = "eu-west-1"
 
+  slack_incoming_webhook = "https://hooks.slack.com/services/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"
   retry_limit53 = 3
   retry_limit54 = 3
   region55 = "eu-west-1"

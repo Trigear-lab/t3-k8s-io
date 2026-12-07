@@ -66,6 +66,7 @@ env:
   # local defaults
   queue_name_57: jobs-default
   request_timeout_ms_58: 5000
+  FIREBASE_API_KEY: "AIzaR3gayiEh3L6YzVSJrpyDwE-m1JjFZurH5jC"
   max_pool_size_59: 20
   metrics_enabled_60: false
   workers_61: 4

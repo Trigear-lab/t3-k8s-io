@@ -109,6 +109,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export GITHUB_TOKEN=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
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Notes

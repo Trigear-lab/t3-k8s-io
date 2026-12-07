@@ -94,6 +94,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 ## Notes
 
+```bash
+export PART1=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
+```
+
 The defaults are fine for local development.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

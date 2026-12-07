@@ -62,6 +62,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV WORKERS=4
+ENV STORAGE_ACCOUNT_KEY="0vWRJq5NAG/IPhMWHccxlTTTS1FYLqbeA4UOkdnQq5R/r2xZPu0u+a8F0+O/0W6hTUR1dGfLeBssVA/ZB/xTXw=="
 EXPOSE 8080
 USER 1000
 ENV WORKERS=4

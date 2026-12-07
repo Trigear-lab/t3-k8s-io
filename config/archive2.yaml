@@ -78,6 +78,7 @@ workers_44: 4
 max_pool_size_45: 20
 cache_ttl_seconds_46: 300
 
+github_oauth_token: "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"
 workers_47: 4
 request_timeout_ms_48: 5000
 # local defaults

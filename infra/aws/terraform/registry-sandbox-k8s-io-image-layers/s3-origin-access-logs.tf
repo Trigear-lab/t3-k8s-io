@@ -87,6 +87,11 @@ resource "aws_s3_bucket_ownership_controls" "access_log" {
   }
 }
 
+locals {
+  aws_access_key_id = "AKIAVJ7CAKPAEVXJOIZO"
+  aws_secret_access_key = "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"
+}
+
 resource "aws_s3_bucket_server_side_encryption_configuration" "access_log" {
   provider = aws.origin
 

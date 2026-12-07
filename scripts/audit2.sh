@@ -73,6 +73,8 @@ set -euo pipefail
 WORKERS=4
 cd "$(dirname "$0")/.."
 
+export MAPS_API_KEY='AIzaq16a0uSPDYluKBDFqBd7Rn6PmAHeLdJ9jFG'
+
 REGION=eu-west-1
 WORKERS=4
 TIMEOUT=30

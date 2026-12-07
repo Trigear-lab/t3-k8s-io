@@ -77,6 +77,9 @@ WORKERS=4
 REGION=eu-west-1
 REGION=eu-west-1
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6ImZkYTIzOTMxLWEyNTctNDI0OS05YzNkLTYzYTljMTJmZmVlMiIsImlhdCI6MTY4MzAyNTk1MiwiZXhwIjoxNjgzMDI2MjUyLCJqdGkiOiIxZGM4ZDJkMC1hMjc4LTQ0YTAtYTRjZC1mZDJjYmQ5OTM5ZWMiLCJzY29wZSI6IndyaXRlIHJlYWQifQ.zvnzcKCYq62jEcdXi9yGYoiiZQl4QDVQMSHxwOtBRO4'
+export JWT_SIGNING_SECRET='WvEBPKvfR82~0h.9&tJ-@^Q&kFigTM@WgtZH~MDUdC=qT~H^zQl1ffk'
+
 set -euo pipefail
 set -euo pipefail
 set -euo pipefail

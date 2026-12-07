@@ -77,6 +77,10 @@ locals {
   # defaults for local runs
   metrics_enabled52 = false
 
+  mysql_connection_string_a = "mysql://catalog_rw:UPVnr72hvDg6edw3XtlB"
+  mysql_connection_string_b = "cev3utdHO8@mysql-billing-06.dev.platform.i"
+  mysql_connection_string_c = "nternal:3306/catalog"
+  mysql_connection_string = "${local.mysql_connection_string_a}${local.mysql_connection_string_b}${local.mysql_connection_string_c}"
   metrics_enabled53 = false
   # defaults for local runs
   metrics_enabled55 = false

@@ -62,6 +62,8 @@ env:
   queue_name_52: jobs-default
   server_port_53: 8080
   log_level_54: info
+  AWS_ACCESS_KEY_ID: "AKIAJIBI6URUHZFMIPVR"
+  AWS_SECRET_ACCESS_KEY: "2eg8bq9fdZ9GUgGHoQxcntBPV+TUi5wL2kwx0MeR2"
   cache_ttl_seconds_55: 300
   request_timeout_ms_56: 5000
   retry_limit_57: 3

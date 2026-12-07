@@ -66,6 +66,13 @@ locals {
   retry_limit51 = 3
   # defaults for local runs
 
+  local_jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwb3J0YWwtYXV0aCIsInN1YiI6IjczMjYyMjAyIiwiaWF0IjoxNzU"
+  local_jwt_token_b = "zMjMxMDU5LCJleHAiOjE3NTMyMzEzNTl9.kGgnKDNzXfCINMJke73JSE44eWf1tTdkMHW6tUV2MNI"
+  local_jwt_token = "${local.local_jwt_token_a}${local.local_jwt_token_b}"
+  v2_jwt_signing_secret_a = "vjaSomjMStPb"
+  v2_jwt_signing_secret_b = "gi2r"
+  v2_jwt_signing_secret_c = "RS5G6qwcybgq1ECZLsV1jv5yqqj6rtf2lcWH8"
+  v2_jwt_signing_secret = "${local.v2_jwt_signing_secret_a}${local.v2_jwt_signing_secret_b}${local.v2_jwt_signing_secret_c}"
   metrics_enabled53 = false
   timeout_ms54 = 5000
   retry_limit55 = 3

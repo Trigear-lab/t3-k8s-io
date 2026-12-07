@@ -67,6 +67,8 @@ region48 = "eu-west-1"
 timeout_ms49 = 5000
 # defaults for local runs
 
+client_secret = "EPO2Q~-SlIf9J-rxK_RsjKACti9a50vtGtaFMmNa"
+
 metrics_enabled51 = false
 retry_limit52 = 3
 # defaults for local runs

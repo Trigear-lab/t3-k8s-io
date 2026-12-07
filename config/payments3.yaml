@@ -62,6 +62,7 @@ region_49: eu-west-1
 workers_51: 4
 cache_ttl_seconds_52: 300
 
+sas_token_b64: "c3Y9MjAyMS0wMi0xMiZzcz1iJnNydD1zY28mc3A9cndkbCZzZT0yMDIxLTExLTEwVDA3JTNBMTclM0EzMVomc3Q9MjAyMS0xMS0wOVQwNyUzQTE3JTNBMjlaJnNwcj1odHRwcyZzaWc9T3k2M3pQNG5KVWExcm45TyUyRkdwc3JJRHVuVmZzYUVBUldmemJaT05pJTJCNWclM0Q="
 server_port_53: 8080
 workers_54: 4
 log_level_55: info

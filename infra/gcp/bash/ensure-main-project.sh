@@ -219,6 +219,8 @@ function ensure_terraform_state_buckets() {
     done
 }
 
+export DEFAULT_VALUE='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'
+
 function empower_cluster_admins_and_users() {
     if [ $# -ne 1 ] || [ -z "$1" ]; then
         echo "${FUNCNAME[0]}(gcp_project) requires 1 argument" >&2

@@ -59,6 +59,20 @@ env:
   request_timeout_ms_49: 5000
   region_50: eu-west-1
   queue_name_51: jobs-default
+  CFG_A: |
+    {
+      "type": "service_account",
+      "project_id": "vertex-ingest-404848",
+      "private_key_id": "81f412473e31727de99d3d375e4dc0c6c87e4ec7",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC9oQLbodUczpc3\nrOtrYyfxBfN4mYZjfB4sbH+p4IYw2UwhIIYFUu6w1l8KoX8VBPVHPxEDt9BDgkp3\nh4DrREXsJYe4bFcBtN9JbLpS9+imvgrVwTYxZRPP3HrzQSos/ab7lmjPpxfINhw9\niU2OTuEr1LYAOh5PfWwUND390MHzmyyVyYSYCo2JLFUvtj2CxkLhEE5QeOAs6N7P\n0l1VsqTRvwWPGz4REJVJ2vCzDDFOCDRXBdwehE3h+58ZnIbEFq5VGoy4h78TpWhY\nkYQ6v/5KExPjWPxGSkvt1lmTcrLoFDxCio2ytIsls7t++gK7PidUHfgs3jO5jeqY\n90q3Ul3hAgMBAAECggEAH6qDj6m2rNjS57k4lvY39UfJIJqClppjb4euye90eTPQ\nQrfrqXfv5BfoRx4w2pG5Y+xkKvrHDH71cIBwRtlf089wmpt87AwIPXqqorBDaZTS\nul9JbXYzmMJ4xaZcJKc2+0xitEpy7jwa+yuyh9EkSO18dw09goivQ7B1qazytnsp\noK+9RjPpIXCcKaPBD7I264Uq87nXpRUz8eiA8jLG1gsnjXc6/5MSl+aJMJcXHEPW\n6TOKrdiTJLqvCNniVIb4k0XaM4dhvJpYbPhHY8sUYkuc5r6Vgh1X4FGgmKDsex68\nipB7PY3i5KqE8cKOpfOOb1OOyg3YLaVu+Wq6TokAAQKBgQDchNcuIHlql7N8nG49\n+JkWp0NmbyGhTx6WxhCXmS3VCNMYJrD7iGR2ycsUA8sup1VapblU0/Y/lRNttv4z\n8JDK2zf2vUXbpoVoexdXznYdJftJ3oz9vQu6rSHJuVgRvQ0liV6PA6J6LKYGwOzb\n9UjGhIVh3WSJXJLbLkdpWIimIQKBgQDcI9CzhWMd8900x65MLycHmbRtSUaDAisB\nglrIGx8sZbGY/uZRuD/nmaxH7t+FMUvaItULv//PfH1wLgMdV8vx1T5XQlTaWcEx\nGPgzQHD8hibHV/18Ri79GM985guKDlIjOxzjaH6YBjamm3FyLTSG6z7OgbS/bYEg\nqPaHtAs/wQKBgQCAkodvoomIR6jj18VDJqYDmkRm/haqmZnpKNRVv38Efd+ubii0\nj4Kb6+4W3lth+Th/4K5dMjSaP84TIyW1nOafEA/iMdsARWf1Ugd7L6qYNiP8nuCv\ntMCY+AcCOamKtiJrJ1vVoLXj7BJlT6kKWkozTOMD+3R5zlrlpmcGmhMaYQKBgDJu\nqhNWjZyBD75VuKKPctuU5PbcgKDm0D9qQ63wOLYNHiC01MMH+OvwEr3wBZkX8A6r\nSC+G7u3z0TDv+ZqxUHG4rq2C7rmPMmkzFTl4m+neOegVSmc8FOu60V4FvcMFAOA9\nXKLkf4wIcGC+38COhqgaIKtin6vzRE/dJY11O9aBAoGBAJCi/9fQbffIEG3NBc74\n/S8G5cmt3pTMtX3ubNjNa2KilQL6SoyRZpr54v4iGyg/1RpCRJQ7ziN/ZQVvoLKV\nAkKSXA72JFuZjsIKqsD9dQSvGIT4+XSgHKax0AHmj7S0Ji66NaOlBCF7BUM0ibnA\nr3NET5RvkR2p+5IdmaslWEbf\n-----END PRIVATE KEY-----\n",
+      "client_email": "github-actions@vertex-ingest-404848.iam.gserviceaccount.com",
+      "client_id": "126417242388107884572",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40vertex-ingest-404848.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   server_port_52: 8080
   server_port_53: 8080
   region_54: eu-west-1

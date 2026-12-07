@@ -61,6 +61,7 @@ env:
   workers_53: 4
   workers_54: 4
   retry_limit_55: 3
+  GITHUB_APP_INSTALLATION_TOKEN: "ghs_KcgritWS1bPSn1Jy33AZbvCvICaq161UXof6"
   queue_name_56: jobs-default
   request_timeout_ms_57: 5000
   request_timeout_ms_58: 5000

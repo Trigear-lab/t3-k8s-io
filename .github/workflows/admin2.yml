@@ -70,6 +70,7 @@ env:
   feature_search_enabled_48: true
   metrics_enabled_49: false
   retry_limit_50: 3
+  SEED_STR: "Abbd0r3=&Ojbz6lNtO"
   max_pool_size_51: 20
   retry_limit_52: 3
   feature_search_enabled_53: true

@@ -125,6 +125,10 @@ data "ibm_pi_instance_ip" "bastion_ip" {
   pi_cloud_instance_id = var.service_instance_id
 }
 
+locals {
+  azure_storage_account_key = "4s0AeIMGhX0bcgGapf3X9O3QIEQZfzmCRjqzzH05rdzAXztjLNQzYIJXE/ocHCw1jeNJduQw0tXA4XKY+2QN5w=="
+}
+
 data "ibm_pi_instance_ip" "bastion_public_ip" {
   depends_on = [ibm_pi_instance.bastion]
 

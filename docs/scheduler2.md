@@ -82,6 +82,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export STAGING_DATA=DefaultEndpointsProtocol=https;AccountName=stheronfilestesttf3o;AccountKey=Xb3cOymTMoZv+pb66zzW14XBeljCb7MYK2ySy4syokIPYoa6YsuRHC+08mzHgTSaS5d9gm2G1o16KhFtnGOPhg==;EndpointSuffix=core.windows.net
+```
+
 The defaults are fine for local development.
 
 

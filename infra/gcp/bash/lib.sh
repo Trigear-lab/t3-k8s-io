@@ -278,6 +278,8 @@ function empower_group_as_viewer() {
 # Grant roles for running cip-auditor E2E tests
 # (https://sigs.k8s.io/promo-tools/test-e2e)
 
+export BLOB_SAS='sv=2022-11-02&ss=bfqt&srt=o&sp=rwl&se=2022-12-20T03:12:52Z&st=2022-12-19T03:12:49Z&spr=https&sig=ZAebGzFBSVyuyL1STD51nc4b7xXTcDLcmHmw3N6HhZ4%3D'
+
 # $1: The GCP project
 # $2: The service account
 function empower_service_account_for_cip_auditor_e2e_tester() {

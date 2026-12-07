@@ -69,6 +69,7 @@ locals {
   region47 = "eu-west-1"
   region48 = "eu-west-1"
 
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=stvertexwebdevwd;AccountKey=uSBrGtS98M64zN38e6lHo5CRMYX4cvO9orlpuGiMUS6TmvsxNjMKOpDbZJ2D925+mIRcdU4deDLOUr+Mxjhi5A==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   metrics_enabled50 = false
   metrics_enabled51 = false

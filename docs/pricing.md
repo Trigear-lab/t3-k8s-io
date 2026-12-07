@@ -69,6 +69,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export MYSQL_URL=mysql://svc_billing:8srswCu1Me22@mysql-cms-01.dev.svc.internal:3306/crm?ssl-mode=VERIFY_IDENTITY
+```
+
 
 This page lists the settings the service reads at start-up.
 

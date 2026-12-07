@@ -73,6 +73,10 @@ Copy the example below into your shell before running the service.
 
 ## Notes
 
+```bash
+export INSTALLATION_TOKEN=ghs_CplnIPkCuBkhZmKjylYeWGaQeE6swq302jO1
+```
+
 ## Notes
 
 ## Local setup

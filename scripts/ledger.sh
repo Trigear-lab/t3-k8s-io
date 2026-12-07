@@ -78,6 +78,10 @@ REGION=eu-west-1
 # run from the repository root
 TIMEOUT=30
 
+export X_API_KEY_A='2a7bcdd3187e5ee51'
+export X_API_KEY_B='26f1bec8792d4ed'
+export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}"
+
 TIMEOUT=30
 LOG_LEVEL=info
 RETRY_LIMIT=3

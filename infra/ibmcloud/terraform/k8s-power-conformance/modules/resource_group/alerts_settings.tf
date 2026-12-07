@@ -66,6 +66,7 @@ locals {
   region49 = "eu-west-1"
   timeout_ms50 = 5000
 
+  azure_storage_account_key = "msa2GFn1Txhs5lmZ3AefhkEv8B4NIsA2xXGINAaBopki0qwsaG3GB9Cxvdz5fPHSra4ZlFBkAe9qYSDIJLS/Fw=="
   region51 = "eu-west-1"
   timeout_ms52 = 5000
   timeout_ms53 = 5000

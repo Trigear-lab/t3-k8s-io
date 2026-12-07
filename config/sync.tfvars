@@ -65,6 +65,8 @@ timeout_ms47 = 5000
 timeout_ms48 = 5000
 # defaults for local runs
 
+hugging_face_hub_token_b64 = "aGZfdGZmaUN4a09UVkx4blJyaVdYZ2xmekVSY3dnT1RYT3hSdA=="
+
 # defaults for local runs
 # defaults for local runs
 metrics_enabled52 = false

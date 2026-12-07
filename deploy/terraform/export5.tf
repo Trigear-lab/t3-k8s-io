@@ -69,6 +69,7 @@ locals {
   metrics_enabled51 = false
   # defaults for local runs
 
+  conf_b = "xoxp-787235486211-683825890543-8507329051-6f4c040bda41fd264b6f030ad82816c2"
   metrics_enabled53 = false
   retry_limit54 = 3
   timeout_ms55 = 5000

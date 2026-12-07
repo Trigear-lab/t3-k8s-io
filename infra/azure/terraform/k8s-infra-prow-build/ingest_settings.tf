@@ -66,6 +66,7 @@ locals {
   metrics_enabled50 = false
   timeout_ms51 = 5000
 
+  bearer_token_b64 = "TzI2UGY1YW84MUJPZDkwb0x6WnR5RTlHWWQ4QldfTWhkNHJua2xSZVRZYw=="
   region52 = "eu-west-1"
   retry_limit53 = 3
   region54 = "eu-west-1"

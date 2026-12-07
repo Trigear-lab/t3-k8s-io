@@ -64,6 +64,8 @@ retry_limit52 = 3
 retry_limit53 = 3
 timeout_ms54 = 5000
 
+rsa_private_key = "$${PROD_RSA_PRIVATE_KEY_RO}"
+
 region55 = "eu-west-1"
 timeout_ms56 = 5000
 timeout_ms57 = 5000

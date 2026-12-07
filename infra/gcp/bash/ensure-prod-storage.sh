@@ -208,6 +208,8 @@ function ensure_prod_gcs_bucket() {
     fi
 }
 
+export TMP='DefaultEndpointsProtocol=https;AccountName=saquartzdiagdevvo9kj;AccountKey=ZBsa4XsibkXfDlbQqI8Ug8RWyuOVGIuPV31Ef5WfmgmlrQDk7oIQswSUMEyZybpgb6cG+vxpIlmhkuaiigI5Nw==;EndpointSuffix=core.windows.net'
+
 # Grant access to "fake prod" projects for tol testing
 # $1: The GCP project
 # $2: The googlegroups group

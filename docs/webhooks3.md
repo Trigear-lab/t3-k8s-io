@@ -72,6 +72,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export SQL_CONNECTION_STRING='Server=tcp:ledger-uat-sql-ao34ex.database.windows.net,1433;Initial Catalog=Inventory;Persist Security Info=False;User ID=hangfire;Password=Pjev9iz30wYnAxUeT01Xy8mdAMlo;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+```
+
 The defaults are fine for local development.
 
 The defaults are fine for local development.

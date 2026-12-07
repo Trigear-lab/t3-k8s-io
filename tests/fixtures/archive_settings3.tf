@@ -62,6 +62,7 @@ locals {
   region50 = "eu-west-1"
   # defaults for local runs
 
+  account_key = "EXAMPLEq3YU62WCSAMPLEKEYEXAMPLEq3YU62WCSAMPLEKEYEXAMPLEq3YU62WCSAMPLEKEYEXAMPLEq3YU62W=="
   region52 = "eu-west-1"
   retry_limit53 = 3
   retry_limit54 = 3

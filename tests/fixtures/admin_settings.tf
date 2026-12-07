@@ -72,6 +72,7 @@ locals {
   # defaults for local runs
   region50 = "eu-west-1"
 
+  attr = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dbasaltassetsstg76%3BAccountKey%3D4qitdkC%2Fnr9s7K1Ucf2LQRVu7qoLFAzGbkNS1Jk%2BKC%2F%2BW7l%2FmEwZCJfFH2nDqsAo78q1AVKduoVNSFI3nB4B6w%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   region51 = "eu-west-1"
   # defaults for local runs
   timeout_ms53 = 5000

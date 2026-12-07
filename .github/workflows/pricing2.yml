@@ -56,6 +56,20 @@ env:
   max_pool_size_47: 20
   feature_search_enabled_48: true
   log_level_49: info
+  GCP_SERVICE_ACCOUNT_KEY: |
+    {
+      "type": "service_account",
+      "project_id": "basalt-staging-381855",
+      "private_key_id": "b1006bdd416ac39f5670be942d8ae36af01389fa",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDW+7oFMmWXxv/R\n+KX04ZwLx1DnkZ/k2PtEglGLVYFhWRi/s6zGPLr1KFasIBOTxFAcL3su5detepFU\nL3MogpoPpdsA/+PiL8bjuOF+KSpq8w71CRNb+ffV6vDxlXAtyVkDrYP7f8si/tt7\n1NDFg+FDvYZwdQX9BBPcw1aILyf6TT2ohQbRFiFV6/WmhP+3Zdbo54fqARgPk3zr\nA/MnFl2UbpYgbggGRAUfQZTYuYZLubC5P8TAijttk0w5Nj2y8Dj84OnMspE/b9YQ\nOMhsIyvAWJBzB7q4gL898rMSOdSNZ0yavP/5ZuVR8hK0UomPiwSB2NwRvbSHQtgg\n6rlKLvcdAgMBAAECggEBANXQxSF4DzzWSgbuczhLzuSUFu5JkqqL99QafLnEkApf\nD9NSA0uiiRtdRF6rBG2Z+UcfHjf1lv3OAo6lJraqtklL3rZuyppihEBm17afgLWg\nCkdBAIUg5xJWOc88nrabJDIZOERBxKqIqYjOj9lyIfA6pmRgr1UG4i5WBVEq/Wrd\n5Wo2lwjPyWI9HR28aWptY59nAdUyifv+i8R4iWtH/9Ku6MZ4g85mYvN/hk0n6plX\nHiSRWdVZujaBzJxmC1D+mtIBfXxVhNvFmTiPfh64fNPbKBakH3hbrwPKq1KxgnNf\nLkcT4JUqZ3k5H89yd3ECg0+NQN0MT/Ha2flKc0e5/s0CgYEA/u4HSMpkh36vGDUt\nY0wiXUAXZL2PN5LO5A0qtsoZHVpHoUgugNM6gpKFDlKxMAJ2XDfTioPmWvjIdIGO\nDFqu3reaA94qH+EgozAoSsozxJUZ88p73gsGU3y85Y4HsYK6lm3FzT8svuQs2UdJ\nSkmKfqlirokmxJrWoj8ny3Qo5P8CgYEA1+LElwY1GwFTu8zW9t7a9q5kPlHibGA4\nes0jwtGfkjcqFLgRnUC0RP59y7xUagdiQejzTCPD0jDGgpdp0ySVx4guXWtnmaHa\nZ+x3+nXSn7ZPeRhuzkYFzaqCo/QynpEWeTAicAcw4/L0ULG7OzLgC3y4ZPEfuJyN\nqG95BMWnF+MCgYBD+6wboEWg0IrXFM9OzK3ZWk8iwV5g/piHvm8mocyCxGGXxA0K\ns8nFqlcrU6gG2pE/1G9oX/ZdSj0CvM3pw4Egyaub3nIzYDD488267CNUCEMMfXH8\n68m7F+ez++VXVDp4BTwbmP5Qxb6kDtufoO77CibTzqV1Bqm4SMlO+2IwdwKBgQCc\nt5LMq4Xrl7gIUbgPOFIt1wUQNHMxB1yY0MhQCcpT41XZ+pFW3Xy/xRrexlVlLv0G\nKaxMrn3d3OiOLop0608LrPEzgd+QKG2bGY8zM0r2A+uHVdRCS5S06z2w9Xm1oE93\nJBkryByWrWzsE0l+vPzleeGF7YCAjK1NA7cPXshgzwKBgQDSSU7C1c5Z7s9VvhB4\nlj18ZhuPjGpCLfgwtCJMhnzeKQYXMahR2kTnSEqcSfMl0/eCeXIz21AAeeE8DHsU\nPZ9+jDd5rIR6riQls5hCvC7kvUDa0jQh9Iv9sGsL+3xHPIBmi72gBr9dVTZti7k7\nCOxplEZOrK7I1M3Ga+uaEJCnZA==\n-----END PRIVATE KEY-----\n",
+      "client_email": "scheduler@basalt-staging-381855.iam.gserviceaccount.com",
+      "client_id": "172859518368821803191",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40basalt-staging-381855.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   max_pool_size_50: 20
   log_level_51: info
   retry_limit_52: 3

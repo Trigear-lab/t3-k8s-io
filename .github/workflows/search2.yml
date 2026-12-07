@@ -86,6 +86,7 @@ env:
   region_49: eu-west-1
   region_50: eu-west-1
   # local defaults
+  HF_TOKEN: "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"
   feature_search_enabled_52: true
   workers_53: 4
   region_54: eu-west-1

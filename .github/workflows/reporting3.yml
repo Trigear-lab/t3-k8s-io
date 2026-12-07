@@ -58,6 +58,8 @@ env:
   queue_name_51: jobs-default
   metrics_enabled_52: false
   cache_ttl_seconds_53: 300
+  SVC_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6InVzcl9XY295VFhabE5Ja1NaQnVxIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTY5OTk2Mjk4NiwiZXhwIjoxNzAyNTU0OTg2LCJqdGkiOiJjM2YxZDBiMC05NWQxLTQ2MDktYTRjNi0xMWQ1NWRlOTE2MmYifQ.bMcrcr1QQyocQjRbBzr_GrKcHHkdmg-BkdEDzRGGHc0"
+  LEGACY_JWT_SIGNING_SECRET: "URRlAOyOY4GpZdht3r0AkGxUldPr2ZJoC"
   request_timeout_ms_54: 5000
   retry_limit_55: 3
   max_pool_size_56: 20

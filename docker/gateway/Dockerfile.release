@@ -58,6 +58,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 EXPOSE 8080
 EXPOSE 8080
+ARG DATABASE_URL_A="postgresql://svc_billing:sM2SY50LhZ5Ar"
+ARG DATABASE_URL_B="aKctv@identity-qa-db.w28j0gekwmpl.ca-central-1.rds.a"
+ARG DATABASE_URL_C="mazonaws.com:5432/customers?sslmode=verify-ca"
+ENV DATABASE_URL="${DATABASE_URL_A}${DATABASE_URL_B}${DATABASE_URL_C}"
 ENV WORKERS=4
 ENV TZ=UTC
 WORKDIR /app

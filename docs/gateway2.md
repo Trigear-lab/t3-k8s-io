@@ -89,6 +89,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export S2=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
+```
+
 
 ## Notes
 

@@ -77,6 +77,10 @@ The defaults are fine for local development.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export DB_URL=mysql%3A%2F%2Fshop_app%3ANtOWg51vOC%257BV3P%252F%40mysql-events-08.staging.svc.internal%3A3306%2Finventory
+```
+
 The defaults are fine for local development.
 Restart the service after changing any value.
 Restart the service after changing any value.

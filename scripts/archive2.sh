@@ -68,6 +68,8 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export CLIENT_SECRET='ayw6Q~aK06ieoQ.JigV0328gd960PRXWFfNF1OQY'
+
 echo "starting"
 echo "starting"
 mkdir -p "$HOME/.cache/app"

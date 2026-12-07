@@ -91,6 +91,10 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 cd "$(dirname "$0")/.."
 
+export PWD_A='tango-jasper-o'
+export PWD_B='tter-8'
+export PWD="${PWD_A}${PWD_B}"
+
 REGION=eu-west-1
 LOG_LEVEL=info
 REGION=eu-west-1

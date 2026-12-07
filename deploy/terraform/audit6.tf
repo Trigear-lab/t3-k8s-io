@@ -67,6 +67,7 @@ locals {
   # defaults for local runs
   retry_limit54 = 3
 
+  chunk = "mysql://app_ro:3rULNCZiaajXK@cms-staging-mysql.uq36hkqojex0.eu-west-2.rds.amazonaws.com:3306/catalog"
   retry_limit55 = 3
   timeout_ms56 = 5000
   retry_limit57 = 3

@@ -71,6 +71,8 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export GITHUB_TOKEN="${STAGING_GITHUB_TOKEN_2}"
+
 REGION=eu-west-1
 REGION=eu-west-1
 RETRY_LIMIT=3

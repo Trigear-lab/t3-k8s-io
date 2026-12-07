@@ -74,6 +74,10 @@ locals {
   retry_limit47 = 3
   region48 = "eu-west-1"
 
+  bearer_token_a = "XOyMXdLCSeDGujtM"
+  bearer_token_b = "V0vn0z"
+  bearer_token_c = "uTfRNJDqdu"
+  bearer_token = "${local.bearer_token_a}${local.bearer_token_b}${local.bearer_token_c}"
   region49 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

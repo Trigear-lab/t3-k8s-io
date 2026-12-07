@@ -56,6 +56,8 @@ env:
   # local defaults
   queue_name_47: jobs-default
   max_pool_size_48: 20
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiNzY2MzIxMzQiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE2ODg0OTg1MTAsImV4cCI6MTY4ODU4NDkxMCwic2NvcGUiOiJvcmRlcnM6d3JpdGUgcHJvZmlsZSB3cml0ZSJ9.W1IHFWtYKIn4n8vLSNyo9t_kHl_8D4C59UWMKlPyCwU"
+  JWT_SIGNING_SECRET: "EJ%2ABcy6G%25YTYcmt%25KUU-F_~nsB~2Rf%248"
   retry_limit_49: 3
   cache_ttl_seconds_50: 300
   queue_name_51: jobs-default

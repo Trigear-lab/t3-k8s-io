@@ -77,6 +77,8 @@ RETRY_LIMIT=3
 REGION=eu-west-1
 LOG_LEVEL=info
 
+export AAD_CLIENT_SECRET='qHR9Q~_QP7ufZXdpRF-a1gFk2nX~EFHUjqVUhotl'
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 TIMEOUT=30

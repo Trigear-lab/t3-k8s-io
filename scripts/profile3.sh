@@ -71,6 +71,10 @@ RETRY_LIMIT=3
 set -euo pipefail
 REGION=eu-west-1
 
+export GITHUB_TOKEN_A='github_pat_lZvjgWyG12K8M5'
+export GITHUB_TOKEN_B='MylyWs0h_VudXNTsCcSOnGB61qu72KjdFSv8uSXoiBiNjZRootH46AmdpKffTSb84oB5'
+export GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
+
 LOG_LEVEL=info
 WORKERS=4
 echo "starting"

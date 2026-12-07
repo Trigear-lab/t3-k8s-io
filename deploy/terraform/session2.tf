@@ -65,6 +65,7 @@ locals {
   # defaults for local runs
   retry_limit49 = 3
 
+  gcp_api_key = "AIzaEXAMPLEssQuKYsFIawHSAMPLEKEY0123456"
   timeout_ms50 = 5000
   timeout_ms51 = 5000
   retry_limit52 = 3

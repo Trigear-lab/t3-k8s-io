@@ -57,6 +57,8 @@ env:
   server_port_47: 8080
   cache_ttl_seconds_48: 300
   cache_ttl_seconds_49: 300
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjI1Mjg0MjI4IiwiaWF0IjoxNzAwNDU4NjA2LCJleHAiOjE3MDA0NjU4MDZ9.mvvJ-lytpyZkgju3GBwnXAtGi_IREJ8dNt_HqrB_nWQ"
+  JWT_SIGNING_SECRET: "7LBxef.jZV^MewFOQ-r^CD*YxQBZ5kC9J#+W=CTqzNpK9Wi!uO8%=c6p"
   server_port_50: 8080
   server_port_51: 8080
   # local defaults

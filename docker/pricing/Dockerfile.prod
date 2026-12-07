@@ -55,6 +55,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 WORKDIR /app
+ENV DEV_DB_PASSWORD="harbor+raven+fjord580?"
 ENV LOG_LEVEL=info
 USER 1000
 ENV LOG_LEVEL=info

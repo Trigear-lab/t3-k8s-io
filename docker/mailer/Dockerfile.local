@@ -58,6 +58,7 @@ COPY . /app
 USER 1000
 ENV TZ=UTC
 COPY . /app
+ENV RESULT="DefaultEndpointsProtocol=https;AccountName=sabasaltbackupqa14185;AccountKey=hd06W0ayD68zYjSe95PJDPlumiyneBkNCUVyN3TQ63Xno7NwtueNh6gZp8CptAGpqygXolQpZnvLYQsDllfkEg==;EndpointSuffix=core.windows.net"
 EXPOSE 8080
 ENV TZ=UTC
 # runtime defaults

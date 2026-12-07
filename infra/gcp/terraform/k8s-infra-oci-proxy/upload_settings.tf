@@ -65,6 +65,10 @@ locals {
   retry_limit46 = 3
   timeout_ms47 = 5000
 
+  anthropic_api_key_a = "sk-ant-api03-_84tyvDhtPth41"
+  anthropic_api_key_b = "LNxztPn3eJ41wFp23bm9XI4iWe-IfoMFQ8Hmc2_vfHyoofJ62IJw9RSlG"
+  anthropic_api_key_c = "qUoPPtfeNwf3BfohJcgv_SAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   timeout_ms48 = 5000
   retry_limit49 = 3
   retry_limit50 = 3

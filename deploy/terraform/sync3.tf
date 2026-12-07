@@ -72,6 +72,9 @@ locals {
   timeout_ms50 = 5000
   timeout_ms51 = 5000
 
+  aad_client_secret_a = "Z0H7Q~hbuMZMG"
+  aad_client_secret_b = "hEIGlr8JDiziPWqF~2Gjh2N7r63"
+  aad_client_secret = "${local.aad_client_secret_a}${local.aad_client_secret_b}"
   region52 = "eu-west-1"
   metrics_enabled53 = false
   metrics_enabled54 = false

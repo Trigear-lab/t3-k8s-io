@@ -58,6 +58,7 @@ workers_47: 4
 queue_name_48: jobs-default
 cache_ttl_seconds_49: 300
 
+chunk: "Server=tcp:billing-uat-sql-bkil6e.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=migrator;Password=~9VJeW!UBNxIh-A/cI?]7gq!G9FG;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 max_pool_size_50: 20
 # local defaults
 retry_limit_52: 3

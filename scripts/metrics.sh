@@ -78,6 +78,8 @@ WORKERS=4
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export CLIENT_SECRET='REPLACE_WITH_AZURE_CLIENT_SECRET'
+
 LOG_LEVEL=info
 echo "starting"
 # run from the repository root

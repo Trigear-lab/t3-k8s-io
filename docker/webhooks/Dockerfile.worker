@@ -61,6 +61,7 @@ COPY . /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
+ENV ANTHROPIC_API_KEY="sk-ant-api03-cPRHTDFgq3kgewRkZTk2UvUfIMCSTqArFWCMSxNSrbfFferO8oilNZaWZQDwyx8lpzxDftEcYJg6uUOenuJfGtnGCI0uWAA"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY . /app

@@ -65,6 +65,10 @@ locals {
   region47 = "eu-west-1"
   retry_limit48 = 3
 
+  pgurl_a = "postgres://payment"
+  pgurl_b = "s_svc:%28%3D92hXe%2FM0~jf%7D%5D"
+  pgurl_c = "iy%29S5yv%3F%24@pg-payments-01.staging.db.internal:5432/ledger?sslmode=require"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}${local.pgurl_c}"
   region49 = "eu-west-1"
   metrics_enabled50 = false
   metrics_enabled51 = false

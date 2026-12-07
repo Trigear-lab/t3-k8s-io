@@ -63,6 +63,8 @@ locals {
   region49 = "eu-west-1"
   metrics_enabled50 = false
 
+  cfg_a_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl9iRG1vZm9ZajZDMHJkNGdXIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzYzMzkxMzA5LCJleHAiOjE3NjM0Nzc3MDksImp0aSI6IjVlMzI0NzE1LTQ0OGMtNDYzZi1hMjk4LWQyNzUyMjRhNGMwZCIsInNjb3BlIjoib3JkZXJzOndyaXRlIHJlYWQifQ.QAXRFzXvE6CmX8RpRbGByIvB-nTsQDWd9_sqwJMe-Gc"
+  cfg_a_2 = "Q2z9nzjyOI#d1R.YvGa!foU_A!65=dE9*t5~uSSkNpbFX^aupXWeg@k&i0D"
   # defaults for local runs
   metrics_enabled52 = false
   # defaults for local runs

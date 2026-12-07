@@ -64,6 +64,9 @@ WORKERS=4
 REGION=eu-west-1
 echo "starting"
 
+export AWS_ACCESS_KEY_ID='AKIAS47XKOTMFLLPN2M5'
+export AWS_SECRET_ACCESS_KEY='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'
+
 echo "starting"
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

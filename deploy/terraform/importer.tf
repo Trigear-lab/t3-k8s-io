@@ -70,6 +70,7 @@ locals {
   region52 = "eu-west-1"
   metrics_enabled53 = false
 
+  ec_private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIAuWB6ePwg7WXRuT9HVt6CILjlo1R7%2FDvD%2B%2BrjuvSx4XoAoGCCqGSM49%0AAwEHoUQDQgAEO24PkAMqLiMv%2BM4dwKcE4w0xV5mXXM55mEqRUFQSQJP3UtUe%2BjSW%0AIS4R%2BjAZ3ke0bSnWiO3QU%2F%2Bgn4ZKZOjAVQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   region54 = "eu-west-1"
   timeout_ms55 = 5000
   # defaults for local runs

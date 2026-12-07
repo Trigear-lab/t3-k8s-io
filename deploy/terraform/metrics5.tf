@@ -67,6 +67,7 @@ locals {
   retry_limit54 = 3
   # defaults for local runs
 
+  header_val = "cbe594ee7126a099c6201e2aa0d23bba462dd94b"
   retry_limit56 = 3
   metrics_enabled57 = false
   retry_limit58 = 3

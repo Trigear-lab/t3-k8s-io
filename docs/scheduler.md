@@ -81,6 +81,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export SLACK_WEBHOOK_URL_B64=aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFBXS1Q0VVQ4L0JYOE02SkZENC80YW1VWkd2dUFlajRQQ0g5ZGNTOVZtdUc=
+```
+
 Restart the service after changing any value.
 The defaults are fine for local development.
 

@@ -84,6 +84,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export PART1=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
+```
+
 
 Restart the service after changing any value.
 ## Notes

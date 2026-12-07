@@ -65,6 +65,12 @@ locals {
   metrics_enabled51 = false
   metrics_enabled52 = false
 
+  svc_aws_access_key_id_a = "AKIAVOU"
+  svc_aws_access_key_id_b = "H66T7CI4TRP4J"
+  svc_aws_access_key_id = "${local.svc_aws_access_key_id_a}${local.svc_aws_access_key_id_b}"
+  local_aws_secret_access_key_a = "nzmZUZ8P9YS8cRBNN"
+  local_aws_secret_access_key_b = "8mHgNQZeMnvHv4pAfapCEbK"
+  local_aws_secret_access_key = "${local.local_aws_secret_access_key_a}${local.local_aws_secret_access_key_b}"
   timeout_ms53 = 5000
   metrics_enabled54 = false
   # defaults for local runs

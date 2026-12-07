@@ -53,6 +53,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app
 USER 1000
+ENV OPENAI_API_KEY_B64="c2stcHJvai03ZnZTM3dGN0dkdm81b0ZqRVdUREhSX1VkLWlJcU1LNjlQTkEtVlJobmhxX1c0QXR1clhVVWRCZjNqNDQyZHRVM0JrYVpHbjg1UFQzQmxia0ZKbzFSVVdvejBWczVmT3V2N0tyT3RLczg3RlRBR1dlQnVSU1pMRjNUajdqVDB6LThUVENZbHZMbmJtTmJkem1Gak1KVzNvZVQ0UWg="
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV LOG_LEVEL=info

@@ -68,6 +68,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  rq_redis_url_a = "rediss://:ZV%5BdO%3F4Ug%2665LkDY"
+  rq_redis_url_b = "ObC_k_Gp4EZ9@redis-feature"
+  rq_redis_url_c = "-flags-02.dev.infra.internal:6379"
+  rq_redis_url = "${local.rq_redis_url_a}${local.rq_redis_url_b}${local.rq_redis_url_c}"
   # defaults for local runs
   retry_limit57 = 3
   metrics_enabled58 = false

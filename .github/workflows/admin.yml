@@ -84,6 +84,7 @@ env:
   retry_limit_46: 3
   workers_47: 4
   cache_ttl_seconds_48: 300
+  APP_SECRET: "AwK3Q~P~tAEVcbpE45uR9CdMT4h19d9rodx3sNRK"
   region_49: eu-west-1
   cache_ttl_seconds_50: 300
   feature_search_enabled_51: true

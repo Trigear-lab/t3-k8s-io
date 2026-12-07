@@ -55,6 +55,8 @@ region_45: eu-west-1
 server_port_46: 8080
 metrics_enabled_47: false
 
+aws_access_key_id: "AKIA6MOUZZROMPGO5DOK"
+aws_secret_access_key: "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"
 server_port_48: 8080
 # local defaults
 server_port_50: 8080

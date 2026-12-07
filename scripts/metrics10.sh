@@ -73,6 +73,8 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 TIMEOUT=30
 
+export X='pJtYBnqa3Pbk4tjSfgu2JGw37M7jsN9J'
+
 WORKERS=4
 WORKERS=4
 TIMEOUT=30

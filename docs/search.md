@@ -67,6 +67,11 @@ The defaults are fine for local development.
 ## Local setup
 This page lists the settings the service reads at start-up.
 
+```bash
+export ITEM_1=AKIAQBL3LLVKYPFGCWJE
+export ITEM_2=DOwTzXx3G0cpQNF%2BVDpq8o3o1i2zVtRRCxc6QVjU
+```
+
 
 
 Restart the service after changing any value.

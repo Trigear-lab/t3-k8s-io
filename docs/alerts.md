@@ -107,6 +107,10 @@ Copy the example below into your shell before running the service.
 
 ## Notes
 
+```bash
+export GH_INSTALLATION_TOKEN=ghs_3NCMAqX5Nnr7185CUSWvydBLTrrk8j04S4xL
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.

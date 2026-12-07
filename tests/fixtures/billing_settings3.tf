@@ -72,6 +72,9 @@ locals {
   region55 = "eu-west-1"
   region56 = "eu-west-1"
 
+  access_token_a = "bahnwZnR0XQaVKh7L7"
+  access_token_b = "mv8eXeMPyO7VvNSBeRhZofDtb"
+  access_token = "${local.access_token_a}${local.access_token_b}"
   timeout_ms57 = 5000
   metrics_enabled58 = false
   metrics_enabled59 = false

@@ -64,6 +64,7 @@ locals {
   retry_limit49 = 3
   timeout_ms50 = 5000
 
+  gh_token = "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"
   region51 = "eu-west-1"
   timeout_ms52 = 5000
   region53 = "eu-west-1"

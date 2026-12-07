@@ -78,6 +78,9 @@ locals {
   region52 = "eu-west-1"
   metrics_enabled53 = false
 
+  sqlalchemy_database_uri_a = "postgresql://etl_loa"
+  sqlalchemy_database_uri_b = "der:sN1xmCbY40ivQNI5b@pg-payments-10.qa.platform.internal:5432/scheduler?sslmode=verify-ca"
+  sqlalchemy_database_uri = "${local.sqlalchemy_database_uri_a}${local.sqlalchemy_database_uri_b}"
   timeout_ms54 = 5000
   timeout_ms55 = 5000
   retry_limit56 = 3

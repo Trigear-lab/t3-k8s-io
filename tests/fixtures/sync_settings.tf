@@ -63,6 +63,7 @@ locals {
   # defaults for local runs
   retry_limit47 = 3
 
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDfwmPvGmNtlXNgbE3BMICLDKG+vq8oMPVqtNhnTmancgAAAJC5piSVuaYk\nlQAAAAtzc2gtZWQyNTUxOQAAACDfwmPvGmNtlXNgbE3BMICLDKG+vq8oMPVqtNhnTmancg\nAAAEBjTEZnINOUZY8lizIZvUUeCN25+6c/CHpuJ8u6Aykrpd/CY+8aY22Vc2BsTcEwgIsM\nob6+rygw9Wq02GdOZqdyAAAAC2xlbmFAd2ViLTM1AQI=\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   metrics_enabled49 = false
   # defaults for local runs

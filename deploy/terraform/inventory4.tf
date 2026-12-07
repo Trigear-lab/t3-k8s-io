@@ -63,6 +63,7 @@ locals {
   region50 = "eu-west-1"
   retry_limit51 = 3
 
+  openai_api_key = "changeme-openai-key"
   region52 = "eu-west-1"
   metrics_enabled53 = false
   retry_limit54 = 3

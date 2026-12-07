@@ -66,6 +66,7 @@ locals {
   metrics_enabled47 = false
   # defaults for local runs
 
+  anthropic_api_key = "sk-ant-api03-BFfzK7zbl0OvI1HjFY0HxIUQ2clPUvwP4jy-Qq2cEgsGgZy9c2O0U2MICydAoLa2ntEbv8iJi3lg86juIp8sEvVLG9a2kAA"
   metrics_enabled49 = false
   metrics_enabled50 = false
   timeout_ms51 = 5000

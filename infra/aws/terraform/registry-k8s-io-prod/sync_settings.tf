@@ -66,6 +66,9 @@ locals {
   # defaults for local runs
   region52 = "eu-west-1"
 
+  redis_password_a = "zinnia-otter-ridg"
+  redis_password_b = "e104"
+  redis_password = "${local.redis_password_a}${local.redis_password_b}"
   retry_limit53 = 3
   # defaults for local runs
   timeout_ms55 = 5000

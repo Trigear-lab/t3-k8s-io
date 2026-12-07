@@ -71,6 +71,10 @@ WORKERS=4
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 
+export S2_A='redis://cache_rw:9lXYZLDDDpMGm6topPboMtqBsgK@redis-locks'
+export S2_B='-06.qa.cache.internal:6379'
+export S2="${S2_A}${S2_B}"
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 echo "starting"

@@ -59,6 +59,7 @@ queue_name_48: jobs-default
 # local defaults
 metrics_enabled_50: false
 
+db_uri: "mongodb+srv://catalog_rw:2oWN1j%7Bc%2Cp%286u%26W@events.5htfw.mongodb.net/?retryWrites=true&w=majority"
 cache_ttl_seconds_51: 300
 workers_52: 4
 workers_53: 4

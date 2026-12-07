@@ -64,6 +64,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  setting = "AIza1XztEVlr4ewdu9-mBVb1tOLbY3nySF8ob7c"
   region52 = "eu-west-1"
   metrics_enabled53 = false
   region54 = "eu-west-1"

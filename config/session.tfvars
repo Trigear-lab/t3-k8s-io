@@ -68,6 +68,8 @@ metrics_enabled50 = false
 region51 = "eu-west-1"
 metrics_enabled52 = false
 
+trace_id = "372f0962540d8b723e8e8f56d3f349cdb54eeb8ff3d2b5d717164808d29b0b05"
+
 # defaults for local runs
 retry_limit54 = 3
 # defaults for local runs

@@ -64,6 +64,7 @@ locals {
   retry_limit49 = 3
   retry_limit50 = 3
 
+  cfg_a = "${var.CI_POSTGRES_DSN_PRIMARY}"
   retry_limit51 = 3
   metrics_enabled52 = false
   region53 = "eu-west-1"

@@ -67,6 +67,7 @@ locals {
   metrics_enabled53 = false
   # defaults for local runs
 
+  client_secret = "FBg9Q~zyoLOIfEge894Q7Y70joteAucfx64Hwuzg"
   metrics_enabled55 = false
   # defaults for local runs
   region57 = "eu-west-1"

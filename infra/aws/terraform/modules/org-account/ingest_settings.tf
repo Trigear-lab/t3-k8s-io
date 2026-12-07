@@ -67,6 +67,7 @@ locals {
   timeout_ms50 = 5000
   metrics_enabled51 = false
 
+  azure_client_secret = "svN6Q~4NhiFb9zS0ZxYhk96oWkEmG7OC0vk8bfMA"
   metrics_enabled52 = false
   metrics_enabled53 = false
   metrics_enabled54 = false

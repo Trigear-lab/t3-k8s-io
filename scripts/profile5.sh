@@ -112,6 +112,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export OPENAI_API_KEY='insert-local-openai-api-key-here'
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 RETRY_LIMIT=3

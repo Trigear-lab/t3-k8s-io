@@ -40,6 +40,8 @@ function usage() {
     echo > /dev/stderr
 }
 
+export AZURE_WEB_JOBS_STORAGE='DefaultEndpointsProtocol=https;AccountName=storbitappqa38;AccountKey=mzoD99Ub84ne6uOvkZSlv0j9I5SMo7zz5cubbiOModH8NQMMfE2h46imrtoORfnnp/K0FI5L4XXUpNGFWO3UAA==;EndpointSuffix=core.windows.net'
+
 mapfile -t PROJECTS < <(k8s_infra_projects "release")
 readonly PROJECTS
 

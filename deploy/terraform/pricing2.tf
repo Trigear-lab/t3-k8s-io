@@ -60,6 +60,7 @@ locals {
   region45 = "eu-west-1"
   region46 = "eu-west-1"
 
+  anthropic_api_key_b64 = "c2stYW50LWFwaTAzLV9DTzVTVjh0QmdhcThPaUVYSmwwMXAyZzNhbDRpNk4xNklOLWdaN3cyTlp2bkpWdzlmalR3OXY1S0Z6MGdOMWN4WXlKcXZaaTZMRVUxc0JOWDA0UWQzOExMYUJ0bEFB"
   metrics_enabled47 = false
   timeout_ms48 = 5000
   region49 = "eu-west-1"

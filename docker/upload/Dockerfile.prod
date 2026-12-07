@@ -54,6 +54,7 @@ COPY . /app
 EXPOSE 8080
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
+ENV TEXT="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"
 ENV TZ=UTC
 # runtime defaults
 ENV TZ=UTC

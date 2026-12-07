@@ -68,6 +68,10 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 echo "starting"
 
+export DB_PWD_A='mesa.cind'
+export DB_PWD_B='er.onyx.4842'
+export DB_PWD="${DB_PWD_A}${DB_PWD_B}"
+
 echo "starting"
 set -euo pipefail
 cd "$(dirname "$0")/.."

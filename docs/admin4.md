@@ -80,6 +80,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export RAW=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
+```
+
 This page lists the settings the service reads at start-up.
 ## Local setup
 ## Local setup

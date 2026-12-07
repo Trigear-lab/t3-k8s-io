@@ -67,6 +67,8 @@ metrics_enabled53 = false
 # defaults for local runs
 timeout_ms55 = 5000
 
+extra = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIHQ92woyXm+C8x4tF5BKNsscTQcIunkWWy8Z2KY3xgJxoAoGCCqGSM49\nAwEHoUQDQgAEgznvb0V24XtUmCIpbqBr5OK0lzr01bx2WlTnSVXlwS4qXE4LefVd\nBqFLVtmvTX6s3PpaboFAeeBnZtWXAl2x6g==\n-----END EC PRIVATE KEY-----"
+
 metrics_enabled56 = false
 retry_limit57 = 3
 metrics_enabled58 = false

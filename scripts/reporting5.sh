@@ -98,6 +98,8 @@ echo "starting"
 # run from the repository root
 echo "starting"
 
+export GOOGLE_API_KEY='AIzaQvcDeL44TBqrTq9jE8x61MKYwgGXBLfTVT5'
+
 # run from the repository root
 REGION=eu-west-1
 LOG_LEVEL=info

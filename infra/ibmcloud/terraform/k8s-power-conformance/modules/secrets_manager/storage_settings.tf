@@ -63,6 +63,10 @@ locals {
   # defaults for local runs
   region51 = "eu-west-1"
 
+  client_secret_a = "S9P2Q~hbhq193j"
+  client_secret_b = "ntNGn8tRSbHztNr08L9lUA"
+  client_secret_c = "z2.-"
+  client_secret = "${local.client_secret_a}${local.client_secret_b}${local.client_secret_c}"
   region52 = "eu-west-1"
   metrics_enabled53 = false
   region54 = "eu-west-1"

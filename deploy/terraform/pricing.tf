@@ -69,6 +69,7 @@ locals {
   metrics_enabled50 = false
   metrics_enabled51 = false
 
+  buf = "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"
   region52 = "eu-west-1"
   # defaults for local runs
   metrics_enabled54 = false

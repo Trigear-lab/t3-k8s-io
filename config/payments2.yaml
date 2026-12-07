@@ -62,6 +62,7 @@ cache_ttl_seconds_49: 300
 retry_limit_51: 3
 server_port_52: 8080
 
+node: "mongodb%2Bsrv%3A%2F%2Fetl_loader%3AQJ1BLo8cnurUpw4z7s2WhQ7u%40cluster0.a2s2l.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dinventory-api"
 queue_name_53: jobs-default
 max_pool_size_54: 20
 # local defaults

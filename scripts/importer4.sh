@@ -69,6 +69,8 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 set -euo pipefail
 
+export VALUE='sk-ant-api03-T7n5Yp45voonhNFcJlm8qzkDUrMuD9KkwrjISt_ljHV0Odncl40sr3SOwvQ4qgpfG9sKaGqlUwoFtAIY6H_ybkqsavsDAAA'
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 REGION=eu-west-1

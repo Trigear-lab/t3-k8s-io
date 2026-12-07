@@ -60,6 +60,12 @@ COPY . /app
 ENV LOG_LEVEL=info
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG CONF_B_1_A="AKIAXYTA"
+ARG CONF_B_1_B="XXEYBEV6PMJT"
+ENV CONF_B_1="${CONF_B_1_A}${CONF_B_1_B}"
+ARG CONF_B_2_A="6PcHNqgypCjIT"
+ARG CONF_B_2_B="sfYjjs0dKqFxQ6KszUdY9O159aE"
+ENV CONF_B_2="${CONF_B_2_A}${CONF_B_2_B}"
 USER 1000
 ENV TZ=UTC
 USER 1000

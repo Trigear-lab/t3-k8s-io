@@ -75,6 +75,7 @@ locals {
   retry_limit52 = 3
   # defaults for local runs
 
+  storage_account_key_b64 = "V3pwOEs0NkdIQ01Vc3JRREJZeDkraS91T0hZVEYzelBod2loUzRmWDBKVFVJSjNJZ0JUQjlYbXhxUTh1ejZBVVdQNVpwaXFaU20zaW9xUG02eXdQZUE9PQ=="
   region54 = "eu-west-1"
   timeout_ms55 = 5000
   region56 = "eu-west-1"

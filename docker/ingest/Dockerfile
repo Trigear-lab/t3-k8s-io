@@ -67,6 +67,8 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiJ1c3JfRmptdzExWnJIaE5yNm9DTCIsImlhdCI6MTcyMTkyNDMyOCwiZXhwIjoxNzIxOTUzMTI4fQ.fsnfKgCfMIX1PUtR9vjf46f4DYtEZslCQYz30mNAkkU"
+ENV JWT_SIGNING_SECRET="8c%3DLTZTyA%26t7l%2AYy%25~g5JM6Oh%25pMR9hv%5EvwjbFOY4v8CBHdowVjoFuemNs4PfQXx"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 USER 1000

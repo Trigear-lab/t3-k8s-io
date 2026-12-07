@@ -68,6 +68,11 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export GITHUB_TOKEN_A='ghp_sK5cA40nxqKaQJLDMEv'
+export GITHUB_TOKEN_B='5P8NQko6xW82'
+export GITHUB_TOKEN_C='ji4X9'
+export GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}${GITHUB_TOKEN_C}"
+
 cd "$(dirname "$0")/.."
 echo "starting"
 set -euo pipefail

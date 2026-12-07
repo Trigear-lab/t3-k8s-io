@@ -62,6 +62,8 @@ metrics_enabled48 = false
 # defaults for local runs
 timeout_ms50 = 5000
 
+default_github_access_token = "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"
+
 region51 = "eu-west-1"
 region52 = "eu-west-1"
 timeout_ms53 = 5000

@@ -63,6 +63,7 @@ locals {
   region45 = "eu-west-1"
   timeout_ms46 = 5000
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJuNku8oWaYzB+HMtamedOXlJHB3AG+Dl5+KphQkejdyoAoGCCqGSM49\nAwEHoUQDQgAEfNy603n2KUMJbBlAHflBIBwovZBF8j+nP+lRXQ3KbWfYrFjDFNGe\nTQgqVdjfqlAKQMIIvUg5POhXJ6+sB3+v4w==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   retry_limit48 = 3
   region49 = "eu-west-1"

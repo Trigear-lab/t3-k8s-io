@@ -65,6 +65,7 @@ locals {
   timeout_ms49 = 5000
   region50 = "eu-west-1"
 
+  value = "xoxb-662589014850-94126480369-TMjFPcIc7k4n8eYbqWeTOPPp"
   region51 = "eu-west-1"
   # defaults for local runs
   metrics_enabled53 = false

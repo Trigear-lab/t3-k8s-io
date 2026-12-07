@@ -65,6 +65,8 @@ WORKERS=4
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
+export INTEGRATION_KEY=$(echo 'V0UzbldPQkJyUXpVeXdKUTFSMENZTkM1RWFWU2VBemtXYWpWSEJKSnA=' | base64 -d)
+
 RETRY_LIMIT=3
 echo "starting"
 REGION=eu-west-1

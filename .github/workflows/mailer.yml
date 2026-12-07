@@ -55,6 +55,7 @@ env:
   region_45: eu-west-1
   feature_search_enabled_46: true
   feature_search_enabled_47: true
+  INSTALLATION_TOKEN: "ghs_iFbz2ZBDs5qXVJrKKelmNhWbrpAAlc0tGfjV"
   feature_search_enabled_48: true
   retry_limit_49: 3
   region_50: eu-west-1

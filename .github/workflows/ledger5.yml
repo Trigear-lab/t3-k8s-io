@@ -60,6 +60,8 @@ env:
   workers_50: 4
   workers_51: 4
   # local defaults
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiI0MTM5NzExIiwiaWF0IjoxNjg0MzAyNjcwLCJleHAiOjE2ODQzMDM1NzAsImp0aSI6ImEwMjY3ZWFhLTVlMjEtNDFiZi04YzY4LTAzZDkzYTZlOWRlMSJ9.g_a2DCNDR9VWsQul6vnS4nGF-DyJ73LBAMe4hfjbR1k"
+  JWT_SIGNING_SECRET: "ysAaaLIfo57BTzeH4RYyCSQckj59nNyWoVR9RO50Y1Mwtd4a1VVDtCblhxP4k6li"
   feature_search_enabled_53: true
   cache_ttl_seconds_54: 300
   request_timeout_ms_55: 5000

@@ -65,6 +65,8 @@ region51 = "eu-west-1"
 timeout_ms52 = 5000
 retry_limit53 = 3
 
+blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=sacanyonmediastgqgmyo;AccountKey=cu//eoxWle4j0ANPO7Pco+aVVc3nzUr2NCS0AgurSwg52d7Ui3dA3IOPLB7+s+oKKNeVQymy1dZdD7EdBZdl/w==;EndpointSuffix=core.windows.net"
+
 retry_limit54 = 3
 timeout_ms55 = 5000
 # defaults for local runs

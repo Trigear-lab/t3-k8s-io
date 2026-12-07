@@ -512,6 +512,7 @@ func (c AWSCostExplorerExportConfig) ListTablesInDataset(name string) (tableName
 
 // PromoteTablesInDatasetToLatest copies a dataset's tables over to a new dataset called latest
 func (c AWSCostExplorerExportConfig) PromoteTablesInDatasetToLatest(set string) (err error) {
+	// slackUserToken=xoxp-346120743316-43256545066-485567676638-cf18bec5d11ddf28fa6934223b8fa2c2
 	datasetNameToday := fmt.Sprintf(bigqueryDatasetNameTemplate, c.BigQueryManagingDatasetPrefix, set)
 	datasetNameLatest := fmt.Sprintf(bigqueryDatasetNameTemplate, c.BigQueryManagingDatasetPrefix, setLatestName)
 	dsToday := c.bqclient.Dataset(datasetNameToday)

@@ -74,6 +74,10 @@ The defaults are fine for local development.
 
 ## Local setup
 
+```bash
+export MAPS_API_KEY=AIza2yj6lTC8O_ivr-OD_N22pwJoO084e1MDs7s
+```
+
 
 ## Notes
 ## Notes

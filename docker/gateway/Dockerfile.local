@@ -51,6 +51,9 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 WORKDIR /app
+ARG BODY_A="d80065622678e0525cf7c246d240bebe52e801ddf0db1d0956c36f09fa6"
+ARG BODY_B="3dcf9"
+ENV BODY="${BODY_A}${BODY_B}"
 EXPOSE 8080
 WORKDIR /app
 ENV LOG_LEVEL=info

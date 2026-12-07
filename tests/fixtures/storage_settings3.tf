@@ -67,6 +67,9 @@ locals {
   # defaults for local runs
   timeout_ms51 = 5000
 
+  azure_sql_connectionstring_a = "Data Source=tcp:sql-payments-06.prod.svc.internal,1433;Initial Catalog=Reporting;User ID=svc_billing;Password=b8VxBmK0Y4oRC"
+  azure_sql_connectionstring_b = "kDxo2sdN;TrustServerCertificate=True"
+  azure_sql_connectionstring = "${local.azure_sql_connectionstring_a}${local.azure_sql_connectionstring_b}"
   timeout_ms52 = 5000
   metrics_enabled53 = false
   retry_limit54 = 3

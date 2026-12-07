@@ -62,6 +62,8 @@ log_level_53: info
 # local defaults
 log_level_55: info
 
+aws_access_key_id: "AKIAZZEQEXKS6TBKHTLQ"
+aws_secret_access_key: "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"
 server_port_56: 8080
 workers_57: 4
 # local defaults

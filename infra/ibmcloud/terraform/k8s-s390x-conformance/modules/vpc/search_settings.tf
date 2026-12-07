@@ -61,6 +61,7 @@ locals {
   timeout_ms49 = 5000
   retry_limit50 = 3
 
+  password = "TODO-set-dev-ldap-bind-password"
   retry_limit51 = 3
   # defaults for local runs
   # defaults for local runs

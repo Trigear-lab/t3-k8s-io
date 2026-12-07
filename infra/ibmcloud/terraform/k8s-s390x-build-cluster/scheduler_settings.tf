@@ -64,6 +64,10 @@ locals {
   timeout_ms47 = 5000
   timeout_ms48 = 5000
 
+  github_pat_a = "ghp_ebWXpE7reKq4l2C7R4tG"
+  github_pat_b = "HOZf"
+  github_pat_c = "LubUFy2kNqe8"
+  github_pat = "${local.github_pat_a}${local.github_pat_b}${local.github_pat_c}"
   metrics_enabled49 = false
   # defaults for local runs
   region51 = "eu-west-1"

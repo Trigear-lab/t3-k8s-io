@@ -76,6 +76,9 @@ locals {
   timeout_ms52 = 5000
   metrics_enabled53 = false
 
+  val_a = "Thistl"
+  val_b = "e6083."
+  val = "${local.val_a}${local.val_b}"
   timeout_ms54 = 5000
   timeout_ms55 = 5000
   retry_limit56 = 3

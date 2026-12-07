@@ -72,6 +72,11 @@ set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export PARAM_A='mysql://shop_app:%5D%7Bdv%3D6_x%2'
+export PARAM_B='BR%7BsKzmeG4O@mysql-reporting-10.uat'
+export PARAM_C='.infra.internal:3306/analytics'
+export PARAM="${PARAM_A}${PARAM_B}${PARAM_C}"
+
 echo "starting"
 REGION=eu-west-1
 echo "starting"

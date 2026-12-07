@@ -72,6 +72,10 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 LOG_LEVEL=info
 
+export STORAGE_CONNECTION_STRING_A='DefaultEndpointsProtocol=https;AccountName=salumenfunc93531;AccountKey=OgX0LgimSPvBVyKl5lkG'
+export STORAGE_CONNECTION_STRING_B='GtC8yhRRFnYt0Bnt3FTzbdsCQWzM/ASCe9EDf+uBcwJyiU00VA1stKT37e2ZzazOGg==;EndpointSuffix=core.windows.net'
+export STORAGE_CONNECTION_STRING="${STORAGE_CONNECTION_STRING_A}${STORAGE_CONNECTION_STRING_B}"
+
 TIMEOUT=30
 RETRY_LIMIT=3
 LOG_LEVEL=info

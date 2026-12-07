@@ -67,6 +67,9 @@ timeout_ms49 = 5000
 retry_limit52 = 3
 retry_limit53 = 3
 
+east_aws_access_key_id = "AKIATEQTUFNKKIX4G7K4"
+staging_aws_secret_access_key = "uHyIS9IQEm7NcE3DITQxA9LkCO4uK%2FHtfy1wAYPK"
+
 metrics_enabled54 = false
 retry_limit55 = 3
 # defaults for local runs

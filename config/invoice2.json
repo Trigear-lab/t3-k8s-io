@@ -51,6 +51,7 @@
   "setting46": "default",
   "setting47": "default",
   "setting48": "default",
+  "dbUri": "mongodb+srv://worker:jc%5E8mOErA%2BFa3zzkd@main.n6p02.mongodb.net/payments?retryWrites=true&w=majority&appName=identity-api",
   "setting49": "default",
   "setting50": "default",
   "setting51": "default",

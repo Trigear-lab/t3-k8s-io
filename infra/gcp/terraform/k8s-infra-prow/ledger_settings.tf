@@ -61,6 +61,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  pg_connection_string = "postgres://catalog_rw:6sK%3B8eabRO4jL%2Fsp%40%3D7~Y@pg-ledger-03.uat.infra.internal:5432/analytics?sslmode=prefer"
   region51 = "eu-west-1"
   retry_limit52 = 3
   timeout_ms53 = 5000

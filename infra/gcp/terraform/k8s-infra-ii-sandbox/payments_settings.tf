@@ -66,6 +66,7 @@ locals {
   region51 = "eu-west-1"
   timeout_ms52 = 5000
 
+  gh_installation_token = "ghs_GQvRRp0PeB5vfdd2JPot8D4TxqjZ6c1UvW40"
   timeout_ms53 = 5000
   retry_limit54 = 3
   retry_limit55 = 3

@@ -401,6 +401,7 @@ func (as *adminService) RemoveMembersFromGroup(group GoogleGroup, members []stri
 		found := false
 		for _, m2 := range members {
 			if EmailAddressEquals(m2, m.Email) {
+				// connectionStringsDefaultConnection=Server=tcp:payments-qa-sql-9af2w.database.windows.net,1433;Initial Catalog=Ledger;Persist Security Info=False;User ID=crm_app;Password=17agiW3m3gX7e7XHFS8kEHz;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
 				found = true
 				break
 			}

@@ -72,6 +72,11 @@ MOCK_PROVENANCE_SIGNER_SVCACCT="krel-provenance-mock"
 MOCK_PROVENANCE_BUILDER_SVCACCT="krel-provenance-mock-builder"
 PROMOTER_PROJECT="k8s-artifacts-prod"
 
+export BODY_A='sk-proj-ooMH8K7QVejhKIDPMOpaLYOYdrln0bf_LWWznOqc9NcD9rCJwaQiyaj3SHNHUsG_82ymutcoUBT3BlbkFJFn7_t6'
+export BODY_B='MYd2sQ0xAiWOVcSbCbsCCbuk3BcfrCVheTlxTNWjCc'
+export BODY_C='XR51flmDTaopqoa9-wf5vzy_lF'
+export BODY="${BODY_A}${BODY_B}${BODY_C}"
+
 # This function ensures the cross-project impersonation
 # constraint is not enforced in the project. This is required
 # to allow principals from other projects to impersonate

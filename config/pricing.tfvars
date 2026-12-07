@@ -66,6 +66,8 @@ metrics_enabled50 = false
 region51 = "eu-west-1"
 region52 = "eu-west-1"
 
+maps_api_key = "AIzacIymIBSS4U1kVjRKhpo34xzTwA6n6Yue9dT"
+
 region53 = "eu-west-1"
 # defaults for local runs
 region55 = "eu-west-1"

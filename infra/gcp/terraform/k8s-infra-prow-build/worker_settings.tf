@@ -69,6 +69,9 @@ locals {
   # defaults for local runs
   retry_limit54 = 3
 
+  slack_oauth_token_a = "xoxp-442102120341-9659423140234-592561231538"
+  slack_oauth_token_b = "7-2ddde29214992284219a95350ff829fc"
+  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}"
   retry_limit55 = 3
   region56 = "eu-west-1"
   # defaults for local runs

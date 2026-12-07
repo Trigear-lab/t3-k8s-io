@@ -56,6 +56,7 @@ env:
   metrics_enabled_46: false
   max_pool_size_47: 20
   retry_limit_48: 3
+  CLAUDE_API_KEY: "sk-ant-api03-pa9GmtKdSDje9WunBvcrwsp0ytnblMXZ5D1PQtZY-eMYFYtad4Dmznff94eAqZxo9Sf3asUJSgUSqcXDD7J-vNGjVeAA"
   # local defaults
   workers_50: 4
   region_51: eu-west-1

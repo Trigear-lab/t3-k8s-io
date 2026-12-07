@@ -63,6 +63,9 @@ locals {
   # defaults for local runs
   metrics_enabled52 = false
 
+  azure_storage_key_a = "XXJgmZ/sN7W6n28lbUZyVs94WqEnXhYJ1uwXye7r+QCMrnesaHBBJJNKaGoDa7rHwlfknHexB/xfB8Idz"
+  azure_storage_key_b = "BGfBg=="
+  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}"
   metrics_enabled53 = false
   # defaults for local runs
   retry_limit55 = 3

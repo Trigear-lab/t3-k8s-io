@@ -70,6 +70,8 @@ metrics_enabled56 = false
 # defaults for local runs
 # defaults for local runs
 
+anthropic_api_key_b64 = "c2stYW50LWFwaTAzLVhicmhZcjZQcHViTFVjOTFybWlyancxS1JZM1FwdmlsbENzakhVNU5Xal81TTVGaVBPR0gxakRRTm9WR3M1UE1ueS1fX0FvX0djSzVNYXpvVHRLY0R0NW5IRng0TEFB"
+
 region59 = "eu-west-1"
 retry_limit60 = 3
 # defaults for local runs

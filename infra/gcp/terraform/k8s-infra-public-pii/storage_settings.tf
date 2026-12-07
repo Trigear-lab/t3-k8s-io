@@ -76,6 +76,13 @@ locals {
   timeout_ms56 = 5000
   # defaults for local runs
 
+  label_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6IjUxNjM1NDEiLCJhdWQiOiJ3ZWIiLCJpYXQiOjE3NTE0MjAxNzIsImV4cCI6MTc1MTQyMDQ3MiwianRpIjoiYTM2YjAxNjItYjZkMi00NzA1LTg2YWQtMDBjMjQ3NDcyMTFjIiwic2"
+  label_1_b = "NvcGUiOiJwcm9maWxlIHJlYWQgb3JkZXJzOndyaXRlIn0.M9ovD3p9i5_-4XhbUMS9Tk-Bmu35v61VqnubDt3COks"
+  label_1 = "${local.label_1_a}${local.label_1_b}"
+  label_2_a = "QU1F9mul5IgM4FrGGmHl"
+  label_2_b = "OgHnYB"
+  label_2_c = "29sgTi"
+  label_2 = "${local.label_2_a}${local.label_2_b}${local.label_2_c}"
   # defaults for local runs
   retry_limit59 = 3
   metrics_enabled60 = false

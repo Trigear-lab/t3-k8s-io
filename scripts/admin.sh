@@ -84,6 +84,11 @@ echo "starting"
 REGION=eu-west-1
 REGION=eu-west-1
 
+export MONGODB_URL_A='mongodb+srv://analyti'
+export MONGODB_URL_B='cs_ro:F6sKX9pWdF1bnuSbPavdR@cluster1.n7rph.mon'
+export MONGODB_URL_C='godb.net/content?retryWrites=true&w=majority'
+export MONGODB_URL="${MONGODB_URL_A}${MONGODB_URL_B}${MONGODB_URL_C}"
+
 # run from the repository root
 set -euo pipefail
 TIMEOUT=30

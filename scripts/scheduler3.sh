@@ -70,6 +70,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export OPT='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'
+
 WORKERS=4
 set -euo pipefail
 TIMEOUT=30

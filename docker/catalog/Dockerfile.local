@@ -54,6 +54,7 @@ ENV TZ=UTC
 ENV TZ=UTC
 WORKDIR /app
 COPY . /app
+ENV LABEL="xoxb-5301577195803-75810472168-zKD9K1Oqse6yoBWIanW8e7fn"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

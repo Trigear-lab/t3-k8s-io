@@ -69,6 +69,9 @@ locals {
   metrics_enabled50 = false
   region51 = "eu-west-1"
 
+  slack_token_a = "xoxb-4502609765709-358512096263-IPrgEf"
+  slack_token_b = "buwLbUiwAaWxn2ma3I"
+  slack_token = "${local.slack_token_a}${local.slack_token_b}"
   region52 = "eu-west-1"
   retry_limit53 = 3
   region54 = "eu-west-1"

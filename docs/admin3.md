@@ -75,6 +75,10 @@ The defaults are fine for local development.
 
 ## Notes
 
+```bash
+export OPT=2Nc4Q~hwECUI34Iw1ooGVRhKByBkX3bJHbTYKa9m
+```
+
 
 The defaults are fine for local development.
 The defaults are fine for local development.

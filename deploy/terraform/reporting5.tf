@@ -71,6 +71,7 @@ locals {
   timeout_ms49 = 5000
   # defaults for local runs
 
+  gh_installation_token = "ghs_XXPx2kcjjGuysPkpmEcs1FruYD2YtQ2S5fkr"
   retry_limit51 = 3
   # defaults for local runs
   metrics_enabled53 = false

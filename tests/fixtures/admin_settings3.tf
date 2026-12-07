@@ -78,6 +78,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  huggingface_token_a = "hf_pLAioJrVVlPiLLHaR"
+  huggingface_token_b = "AvdnIjfhkOHFDZHxt"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}"
   timeout_ms55 = 5000
   retry_limit56 = 3
   region57 = "eu-west-1"

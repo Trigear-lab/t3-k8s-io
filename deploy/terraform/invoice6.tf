@@ -68,6 +68,7 @@ locals {
   metrics_enabled51 = false
   metrics_enabled52 = false
 
+  redis_url = "rediss://:2AxWEfhbjCvRoFg@redis-sessions-02.qa.cache.internal:6379/3"
   metrics_enabled53 = false
   # defaults for local runs
   retry_limit55 = 3

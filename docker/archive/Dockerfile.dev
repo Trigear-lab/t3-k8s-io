@@ -57,6 +57,9 @@ USER 1000
 WORKDIR /app
 ENV WORKERS=4
 ENV WORKERS=4
+ARG BLOB_A="violet"
+ARG BLOB_B="+orbit+oak+5"
+ENV BLOB="${BLOB_A}${BLOB_B}"
 ENV WORKERS=4
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

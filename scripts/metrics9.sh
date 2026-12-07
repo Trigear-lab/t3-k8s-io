@@ -64,6 +64,8 @@ LOG_LEVEL=info
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export SERVICE_TOKEN='B5133E43453F6D3B207860BC5A75E9C239F798DF'
+
 set -euo pipefail
 # run from the repository root
 TIMEOUT=30

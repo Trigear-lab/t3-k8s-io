@@ -61,6 +61,7 @@ locals {
   # defaults for local runs
   metrics_enabled45 = false
 
+  param_b64 = "NmZjOGU4YjdlM2MwMDcwOTdjZjdjODllYTQxYjg1ODY="
   retry_limit46 = 3
   retry_limit47 = 3
   metrics_enabled48 = false

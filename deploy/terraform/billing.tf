@@ -70,6 +70,8 @@ locals {
   timeout_ms51 = 5000
   retry_limit52 = 3
 
+  aws_access_key_id_b64 = "QUtJQTVWMk00Q0NISjdXQlBEMkE="
+  aws_secret_access_key_b64 = "SWJkR1FUN1ErWWZrWFIxK1NGQmdLU3o1b2N4YXk5V2J1aHNDN042VA=="
   timeout_ms53 = 5000
   retry_limit54 = 3
   region55 = "eu-west-1"

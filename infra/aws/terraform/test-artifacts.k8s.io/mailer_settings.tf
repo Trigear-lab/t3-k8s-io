@@ -71,6 +71,7 @@ locals {
   timeout_ms50 = 5000
   metrics_enabled51 = false
 
+  github_token = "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"
   # defaults for local runs
   timeout_ms53 = 5000
   metrics_enabled54 = false

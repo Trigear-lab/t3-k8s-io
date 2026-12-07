@@ -70,6 +70,7 @@ locals {
   region54 = "eu-west-1"
   region55 = "eu-west-1"
 
+  request_id = "e8334b99a32c1a24f636db2aafc3f8dc3e3df30609cb7030add5774dbbd109e6"
   retry_limit56 = 3
   retry_limit57 = 3
   # defaults for local runs

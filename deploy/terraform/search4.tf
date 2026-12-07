@@ -73,6 +73,8 @@ locals {
   retry_limit53 = 3
   metrics_enabled54 = false
 
+  primary_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJmNzA5ZjhjYy1kOWI4LTQyNjYtOTQyMS0wYmJlZmRkMjg2YjQiLCJpYXQiOjE3MDMwMjc1NjYsImV4cCI6MTcwMzA1NjM2Nn0.1XlyDiRs6zMBaww2Pf7YFCOn578Z84-V-GuV0NHBjJk"
+  default_jwt_signing_secret = "uC7qoP-%2B%5Ea5W%23k3U%21%26lShJ%2AlE4D6zzGt%24pT"
   timeout_ms55 = 5000
   timeout_ms56 = 5000
   metrics_enabled57 = false

@@ -63,6 +63,8 @@ locals {
   region48 = "eu-west-1"
   retry_limit49 = 3
 
+  ctx_value_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiI4OTk4NDgyNyIsImlhdCI6MTcxMTI2NTgwOSwiZXhwIjoxNzExMjczMDA5fQ.8SwLUwarABokExoFAvbEG5u1nIvZ-tuSdJBIv4UpiGY"
+  ctx_value_2 = "mTspguaOA%40HW%5EWE60A5srM536QiS7ET23hQU7Jd%23dpXrxQWs~BrF8O%21pRgC-%2322"
   region50 = "eu-west-1"
   # defaults for local runs
   timeout_ms52 = 5000

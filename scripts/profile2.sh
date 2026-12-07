@@ -103,6 +103,9 @@ echo "starting"
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export EXTRA_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgucGxhdGZvcm0uaW50ZXJuYWwiLCJzdWIiOiJhODYzYzllMy04YjhlLTRjNGEtYmQxOC1mZTRkMGI5YWVhNWQiLCJpYXQiOjE3MDc2MDQzNTMsImV4cCI6MTcwNzYxMTU1MywianRpIjoiYjQyYWE5NjktY2UwNS00MDg4LTkzMmUtMDJiMWUwZWQ0ZGRmIiwic2NvcGUiOiJyZWFkIG9yZGVyczpyZWFkIG9yZGVyczp3cml0ZSJ9.TnNou_GtF3FewBzJxcDgAH0WnjrZBF6ajrdYl0djbNY'
+export EXTRA_2='7HMZTd8xrgu1XRgx6RX0o1hZGV7JYZW4dVBSvJz09myKF'
+
 RETRY_LIMIT=3
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

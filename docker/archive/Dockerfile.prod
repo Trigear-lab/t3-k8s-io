@@ -57,6 +57,7 @@ COPY . /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
+ENV FIREBASE_API_KEY_B64="QUl6YWNfYS1xQ2ExRzh6cGNjcE1xdWFZQnlmUGFhMmVSd0RDSlFr"
 COPY . /app
 # runtime defaults
 USER 1000

@@ -82,6 +82,7 @@ env:
   request_timeout_ms_45: 5000
   metrics_enabled_46: false
   region_47: eu-west-1
+  ANTHROPIC_API_KEY: "sk-ant-api03-GL3oEJHQNMcfWQmFpF5jmnhlLHa9u-QqjB1Nn0LHQcqbMrZ8ClkBLcL6ODZczo1K8RjAhafB3lOCSIPHM4Qoo3isudC9sAA"
   cache_ttl_seconds_48: 300
   feature_search_enabled_49: true
   # local defaults

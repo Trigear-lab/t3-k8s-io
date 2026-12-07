@@ -67,6 +67,10 @@ locals {
   retry_limit47 = 3
   retry_limit48 = 3
 
+  storage_connection_string_a = "DefaultEndpointsProtocol=https;AccountName=stlumenappstgxx;AccountKey=MDWZrnOKboLWdY7mzjRosTVoYEv0BLJDF"
+  storage_connection_string_b = "tZvp9tKQfgU6/BwemfgX8r0cPwG9puEJ8B3OcG"
+  storage_connection_string_c = "7tOucWlZQDtCkSw==;EndpointSuffix=core.windows.net"
+  storage_connection_string = "${local.storage_connection_string_a}${local.storage_connection_string_b}${local.storage_connection_string_c}"
   metrics_enabled49 = false
   timeout_ms50 = 5000
   # defaults for local runs

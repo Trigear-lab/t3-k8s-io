@@ -65,6 +65,7 @@ locals {
   metrics_enabled44 = false
   # defaults for local runs
 
+  slack_oauth_token = "xoxp-23130206988-196471647734-5551697403066-9211ff8d7c3f3e629cdcf0ef2f2f6c23"
   region46 = "eu-west-1"
   # defaults for local runs
   retry_limit48 = 3

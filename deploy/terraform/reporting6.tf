@@ -64,6 +64,7 @@ locals {
   metrics_enabled48 = false
   timeout_ms49 = 5000
 
+  sql_connection_string = "Server=tcp:orders-uat-sql-63wye2b.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=svc_orders;Password=JXpna=SA5UK7c;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   timeout_ms50 = 5000
   region51 = "eu-west-1"
   region52 = "eu-west-1"

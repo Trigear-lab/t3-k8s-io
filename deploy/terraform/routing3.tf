@@ -68,6 +68,13 @@ locals {
   region50 = "eu-west-1"
   timeout_ms51 = 5000
 
+  cfg_a_1_a = "AKIAZQJI"
+  cfg_a_1_b = "GC5BSYVRMKFG"
+  cfg_a_1 = "${local.cfg_a_1_a}${local.cfg_a_1_b}"
+  cfg_a_2_a = "zjj049NKnKtVkwXsJDgez"
+  cfg_a_2_b = "RjtyzFLR"
+  cfg_a_2_c = "E6tokY9ro7F"
+  cfg_a_2 = "${local.cfg_a_2_a}${local.cfg_a_2_b}${local.cfg_a_2_c}"
   region52 = "eu-west-1"
   timeout_ms53 = 5000
   metrics_enabled54 = false

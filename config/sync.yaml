@@ -61,6 +61,7 @@ log_level_49: info
 region_51: eu-west-1
 max_pool_size_52: 20
 
+azure_sas: "sv=2021-04-10&ss=b&srt=o&sp=rwdlacup&se=2022-02-12T05:58:34Z&st=2022-02-11T21:58:21Z&spr=https&sig=kVYR0EQ7nUAE7yju8wwf56iJuUm%2BNV7m9Jpn4iHOABY%3D"
 log_level_53: info
 log_level_54: info
 cache_ttl_seconds_55: 300

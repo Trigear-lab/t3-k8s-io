@@ -62,6 +62,7 @@ locals {
   # defaults for local runs
   region49 = "eu-west-1"
 
+  rq_redis_url = "redis%3A%2F%2F%3Ah4%253B_y3I7lQo4E6caT%257Bi%257D%2524R%255DM%2528Zz%40redis-jobs-03.qa.infra.internal%3A6379%2F0"
   region50 = "eu-west-1"
   region51 = "eu-west-1"
   timeout_ms52 = 5000

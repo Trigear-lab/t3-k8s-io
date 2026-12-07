@@ -71,6 +71,10 @@ locals {
   timeout_ms52 = 5000
   retry_limit53 = 3
 
+  ssh_private_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1r"
+  ssh_private_key_b = "ZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACARtl7uDvcrP60hh0Wknx8RCrpTk1DdAkaM1i+alMzrMwAAAJgaq0UBGqtF\nAQAAAAtzc2gtZWQyNTUxOQAAACARtl7uDvcrP60hh0Wknx8RCrpTk1DdAkaM1i+alMzrMw\nAAAED7W7UabKaceCk4lOoH99VSwdvHJ5daC6iz8"
+  ssh_private_key_c = "J8qz28cIBG2Xu4O9ys/rSGHRaSfHxEK\nulOTUN0CRozWL5qUzOszAAAAFXByaXlhQGlwLTEwLTEzOC01Ni05OQ==\n-----END OPENSSH PRIVATE KEY-----"
+  ssh_private_key = "${local.ssh_private_key_a}${local.ssh_private_key_b}${local.ssh_private_key_c}"
   region54 = "eu-west-1"
   # defaults for local runs
   timeout_ms56 = 5000

@@ -67,6 +67,8 @@ locals {
   retry_limit49 = 3
   region50 = "eu-west-1"
 
+  jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZZV05qYjNWdWRITTZhV1JsYm5ScGRIa2lMQ0p6ZFdJaU9pSjFjM0pmTVdodFIxRnNUMHhyVW5kTWNEZEpkaUlzSW1saGRDSTZNVFk1TmpFME1UTXhPU3dpWlhod0lqb3hOams0TnpNek16RTVMQ0p6WTI5d1pTSTZJbkpsWVdRaWZRLmlCX2FFQ1lzUnE4cjMtOWp4a2liTG8wSmVUblJKMnctU1ZuOHpBd2UzNzQ="
+  jwt_signing_secret_b64 = "dkRVTUVCZHNwRjIzQVNjTjNiYXhVcDhlZ0tjSlBuWk11Y2dR"
   metrics_enabled51 = false
   # defaults for local runs
   timeout_ms53 = 5000

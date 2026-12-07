@@ -63,6 +63,35 @@ env:
   max_pool_size_46: 20
   retry_limit_47: 3
   region_48: eu-west-1
+  RSA_PRIVATE_KEY: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDo3mc6rmTnxSDb
+    KqrU/WC4njihVeeP9uNv8Ast8br4gcd+PB64ebyqO6LIhqQiPdcC1oSnXpyZWcCR
+    YZFJz9oL4gRk0lr5Nm1v1ddmok6mGN3tKnx2Kb2RzwoHepWMAn2fT1qbVNXCBc3I
+    2Wq+hnZKQvAQwZG5FhTMm4V5Rw2vT7bsDe3smgmcNzJd44c6eHd6xf2qAr/s3QQH
+    +32GhQwd07BgC+d98h7QyQNfgfmYpCUF6qxeo+URcqxWjlECtL5ENzMUFCGcPIYS
+    vDVz03y8adeKbYXjIF01UE56mcJhSr1hkdcCUcNWzUiUE+96ucJnkArCP2AgbV+/
+    kfDaJhKBAgMBAAECggEAJecFMFTwUZURWvrf4Vj4ZDREjWX5EcKilDai6zB8OTSO
+    buqEKYyO+7pHLZJUpsof8/NMlh1dKcyk/kS+LCBroiGAi5R9gDCusVRCAg+K85f6
+    jz6qEWWL2G61eDAopShGoCZ/Xeb5/+GH9BgHOsmR+VZZ0rBe8pw4eHEb0XiSLqVg
+    Z8dUBCqDoK7AvPMvDQISvb1qo6005ITo9yBF5WLIIa7gDqV++H3SbpbgUUe+tW9h
+    J8ZLPR9rQYOpg8VbV8khLmN4kGuLkpgkMpZPWfXWgHdqewBn/NkNaeG3ik8q1+vr
+    cCxVXx9LyphjPuBRGP2fKwNa4/jhYoESaFR43Rs5rQKBgQD4AVJV//VLVgNXux1J
+    lzajvRH0t+tRMIieTnFSrlvYX80PtvP7frsPe5xaCgAPmvLur7eBUgtvQL+HChAW
+    So/ZEtiqbQ3gpV7j3KWa/KZeJloSSiKO+FeTidfAPhPyJPJ+xsmCI84xj+e4XDbk
+    133xOPeO7V0qF2wZJ6vKILLMXwKBgQDwYCriBa+er737z1fFr1NmjIZnPIp4p2g1
+    iI0w1BCXKPdk8BgNEXWgtdYGwmP8uuZz0bBxpR52g0e5b48fQsCgkQnju3H2a1dK
+    c9mlkhlPGvivO9sOaALugp7+BjgsFCbSSzTd90oFdLgQiS7znW69Xg247QIlQB7M
+    BQCkTHGNHwKBgQCXbL8oEVtlP0RVOcNdHn3XJecjw3Rjoz2XYw/gSuN7Tqs3MB7y
+    bOOsRW4mr7pvzM0Nna5uwHiI2kDXI/bElYwVH2O5U1LI2lAA0sUux5qRG9udFTTa
+    lJlsVRqtn3mwPIzviVKaKmCIdHQoZe2CdmzIb18AHr/mplxzU3yZsrNZAwKBgQCU
+    ptQ+PMfzubkizYH5Rcis5YCEvYLgxJ6EZLL0HGE6KeJ8sKIfCsoUnf8C5RpSg/7a
+    ZzXXwgZJwjwL6Hq5GV3ormlQRW5fttgfue9CHky6h/J84+Y/TYFqoKrUa2I3mCq9
+    6DaEglZrc1gVGdFIZPbD8zNHRoMKKFIjV4CjGocqfwKBgDzTKT71Unarq68S7RXq
+    ovJzv1+/m7CN3fGDkASghNfEPGL6/Jj6eAM4jfPv4ZzoMwcqmfNDZEYtshYTGBtX
+    Zt348GaQYu4qkHOkdAjiFenm2G28N6sNSQtc4pc7zizvY0eycbQ4UG4aaTZxIhWr
+    ft9DsMtSrOYLGSyrf+sqFv4P
+    -----END PRIVATE KEY-----
   region_49: eu-west-1
   max_pool_size_50: 20
   max_pool_size_51: 20

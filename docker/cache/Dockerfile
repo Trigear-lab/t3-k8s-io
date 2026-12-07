@@ -56,6 +56,7 @@ WORKDIR /app
 ENV WORKERS=4
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV HF_TOKEN_B64="aGZfYUZEVkFWdnRrYk9HaXVUclJ0aldsQXJOUkFFZXluVVlSQQ=="
 ENV WORKERS=4
 USER 1000
 ENV TZ=UTC

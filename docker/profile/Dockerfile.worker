@@ -64,6 +64,8 @@ USER 1000
 ENV WORKERS=4
 USER 1000
 WORKDIR /app
+ENV DATA_1="AKIALEDAO4N75UA7X55N"
+ENV DATA_2="rSjz2dtiqSRog3JZwf5ercEm27B8LNAAKLM8xh%2Bl"
 # runtime defaults
 # runtime defaults
 ENV LOG_LEVEL=info

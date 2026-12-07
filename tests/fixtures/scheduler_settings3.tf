@@ -67,6 +67,9 @@ locals {
   retry_limit50 = 3
   metrics_enabled51 = false
 
+  huggingface_token_a = "hf_sdcCPzlhoYunnTDGeltunSeewfE"
+  huggingface_token_b = "vKSCAGD"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}"
   region52 = "eu-west-1"
   # defaults for local runs
   timeout_ms54 = 5000

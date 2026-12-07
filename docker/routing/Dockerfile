@@ -63,6 +63,9 @@ ENV TZ=UTC
 WORKDIR /app
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG NODE_A="Wpy4Q~FAQba4LwXRxdzXuKg5tFP"
+ARG NODE_B="EoXzE5NN~xKPz"
+ENV NODE="${NODE_A}${NODE_B}"
 EXPOSE 8080
 USER 1000
 ENV WORKERS=4

@@ -66,6 +66,9 @@ region48 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+aws_access_key_id = "AKIA42SRXM5OKXQU5S75"
+aws_secret_access_key = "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"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit53 = 3

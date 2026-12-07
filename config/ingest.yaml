@@ -60,6 +60,7 @@ log_level_49: info
 region_50: eu-west-1
 workers_51: 4
 
+slack_webhook_url: "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
 workers_52: 4
 region_53: eu-west-1
 region_54: eu-west-1

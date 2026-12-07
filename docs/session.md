@@ -73,6 +73,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export API_KEY=c7a8f1bad98f55d4cc769de3a831125074b613baacaaae5a45382d7db499e19b
+```
+
 Restart the service after changing any value.
 
 ## Local setup

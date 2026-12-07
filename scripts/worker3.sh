@@ -90,6 +90,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 TIMEOUT=30
 
+export SVC_SLACK_USER_TOKEN='xoxp-1055798539-6344836968-45117964932-963ab644be0bbda9a1e45978bc3bdd72'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

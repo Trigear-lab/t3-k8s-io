@@ -80,6 +80,8 @@ echo "starting"
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export MAPS_API_KEY='AIzasFY1hnJdQtdxbGou7GP0Z3WRaNDxYJrzjzE'
+
 # run from the repository root
 LOG_LEVEL=info
 WORKERS=4

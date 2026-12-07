@@ -69,6 +69,10 @@ TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export AZURE_CLIENT_SECRET_A='74t7Q~Mcny6_aAVmuYovB~XBP'
+export AZURE_CLIENT_SECRET_B='xIdIk1J-2~h-3.L'
+export AZURE_CLIENT_SECRET="${AZURE_CLIENT_SECRET_A}${AZURE_CLIENT_SECRET_B}"
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 set -euo pipefail

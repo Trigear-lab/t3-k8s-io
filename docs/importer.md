@@ -81,6 +81,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
+```bash
+export SAS_TOKEN=sv=2024-11-04&ss=bfqt&srt=co&sp=rl&se=2025-05-17T02%3A27%3A32Z&st=2025-05-16T02%3A27%3A12Z&spr=https&sig=UADasM8bRVK0u8DQM32MeGAWYlSaddRob9g9yeLN7o8%3D
+```
+
 The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.

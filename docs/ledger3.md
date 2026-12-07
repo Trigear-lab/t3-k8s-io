@@ -77,6 +77,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export MONGODB_URL=mongodb+srv://app_rw:F7U%3FG8Q%2BBsu0%7B-RawZw~A2btlqjsDlT@cluster1.sa6jq.mongodb.net/events?retryWrites=true&w=majority
+```
+
 This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.

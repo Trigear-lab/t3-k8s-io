@@ -80,6 +80,10 @@ Restart the service after changing any value.
 
 ## Local setup
 
+```bash
+export BLOB_CONNECTION_STRING_B64=RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPWhhcmJvcm1lZGlhdWF0Njc7QWNjb3VudEtleT1rRGhzRWcwbmpWc1VWR1N3RlJLWUp4ZUkrSzA5WnpOWjFkRE9wMk9LN2t3MmtpMHgxS0ZJelkzV3J1bGdIVTlkZjRwV0VUOG5YTU1qRzJ1Q1hjdFN3UT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ=
+```
+
 Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.

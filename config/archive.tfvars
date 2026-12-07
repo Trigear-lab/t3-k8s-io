@@ -65,6 +65,9 @@ retry_limit48 = 3
 # defaults for local runs
 metrics_enabled50 = false
 
+ci_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX1pWYnFRTXdaZkJCTUhpaVMiLCJhdWQiOiJtb2JpbGUtYXBwIiwiaWF0IjoxNzg1NjA3MDk0LCJleHAiOjE3ODU2MTA2OTQsImp0aSI6IjU3NjgxNWQwLTRkNWEtNDBkOS1hNzkxLWMyNzFmZWU1OTExYiIsInNjb3BlIjoib3JkZXJzOnJlYWQifQ.ZygVkwrq8puZydbC8CDoqE2H9I_-iZo58RM9ulvy1Bo"
+shared_jwt_signing_secret = "FDNFt#oG7Pg.5*hmuH#3Ua%UcOzq5DPO3J3LC&_db2~6KHEj9MsyrqlFWekdTQ7"
+
 metrics_enabled51 = false
 metrics_enabled52 = false
 # defaults for local runs

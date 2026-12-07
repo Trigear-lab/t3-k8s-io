@@ -61,6 +61,7 @@ locals {
   timeout_ms48 = 5000
   metrics_enabled49 = false
 
+  v = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEILpSy5A5kXFlB2sDY89/gwvQ+sW6go4knnAuNljn35FXoAoGCCqGSM49\nAwEHoUQDQgAEovlSabUeB/ky3RBEc8btq6LaIHExMcxXSMsNU0bVzceWWinlR6Zc\ncZrv2Poup7HekkGf8mX/XGMbKbFVHpjsWA==\n-----END EC PRIVATE KEY-----"
   metrics_enabled50 = false
   region51 = "eu-west-1"
   timeout_ms52 = 5000

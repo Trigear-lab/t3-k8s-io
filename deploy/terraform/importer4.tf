@@ -64,6 +64,7 @@ locals {
   # defaults for local runs
   timeout_ms50 = 5000
 
+  root_password = "=Copper2015="
   region51 = "eu-west-1"
   timeout_ms52 = 5000
   retry_limit53 = 3

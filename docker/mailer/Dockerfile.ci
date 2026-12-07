@@ -59,6 +59,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 # runtime defaults
 USER 1000
+ENV CHECKSUM="1fc6e979-a684-4991-a49b-4974d7a0d332"
 # runtime defaults
 ENV TZ=UTC
 # runtime defaults

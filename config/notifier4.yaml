@@ -62,6 +62,8 @@ region_48: eu-west-1
 request_timeout_ms_50: 5000
 cache_ttl_seconds_51: 300
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6IjY3NThmNjUwLTA4MjctNDc5OC1iOTI4LWEyYTMyZjgxMDUyZiIsImlhdCI6MTY5OTc5MzMzNywiZXhwIjoxNjk5ODc5NzM3fQ.DNot6BLKQ_XIe0S6SsFqa-mRv46F5Q8qr0w-WdYICGQ"
+jwt_signing_secret: ".yj%2BHt%26hN~7iry6LeNX%25_xmCdNFHwmBJ%25AnLCB1VO"
 workers_52: 4
 cache_ttl_seconds_53: 300
 request_timeout_ms_54: 5000

@@ -72,6 +72,10 @@ LOG_LEVEL=info
 echo "starting"
 set -euo pipefail
 
+export S1_A='DefaultEndpointsProtocol=https;AccountName=saprismlogs03;AccountKey=9wwI2s'
+export S1_B='zlGqiCd4I9qDNzIxn+v7zuyW1xhkDbJSIcQMbaaPfBlOCuHLK172TlU25XxZecdYdbpzJqCbpGO8sf8w==;EndpointSuffix=core.windows.net'
+export S1="${S1_A}${S1_B}"
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

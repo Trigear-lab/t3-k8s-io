@@ -67,6 +67,7 @@ locals {
   region52 = "eu-west-1"
   region53 = "eu-west-1"
 
+  api_key = "3b4aef5499894f2c45f7e8638fb394333633d192b808da95b36d04bd556a7eae"
   timeout_ms54 = 5000
   retry_limit55 = 3
   retry_limit56 = 3

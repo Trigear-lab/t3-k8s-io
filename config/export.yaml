@@ -54,6 +54,20 @@ cache_ttl_seconds_42: 300
 metrics_enabled_44: false
 feature_search_enabled_45: true
 
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "tundra-ingest-244276",
+    "private_key_id": "ea187ce408cbf326cb69aa9d3ad2d23e00838197",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCjRGOVV74lWGg+\n3B6RwSXMi7Eunx1o8MnID2Gky800+tuGJK2ApCrMVjXtsSk0ZZzT5E9TH1mkJS0E\nHDsAy1m56z1d6ldmhOQoAc+ML3iN8hlF7YblWQclx8ScYYy0a6vvlt8SuM2ESHGU\nSX6GYuZ3g7aI+yzGZ8haFAFUSgt4AXDQmb+L/CE42Z+gQJUdG6A8XD6l8o5GTceT\nzzyKUZ0kGZ8vAY6uRL93AWIl7KtvEiBANi74KXXT/1JY0tHWrKf3ZMBf6Lr+pg1o\nM8otq9wyDatQMj3mbV5HwP8a4gkoAzGbgNJy4A3O/19WfoOg7TTW12rgZCqiQhRp\nxDbGpmcDAgMBAAECggEAL/amXrhBJw16yoS2AlHAvf+H1M9vv2WFkd1a7SPmLBtK\nJHVf9zvDSvZEr4htN3RmhyU6XIwINJ2rRNraRph2ypSeGZn/hSGjOVGW3HMRsnme\nDRoDmBr4a5PtYZeS02oSP7eN3x0lWyhBHbQdlHM3i4LJPCK1+69/f18DKPT7u4wQ\nhf4xPfjkE/CKVlK/7PU+bWDaXMZ6xgPcw0NE2ltlrgFKcAc+clKpqbU4e9PkyV4t\nfBAdlHT0akuxEOqNLJu+dQG3rj8WjKb2HDRq1B/gQwt+seYzlfwwHCR4hluwwV9Z\nVDlmFZ+pkR6EO+GzQtrW+walp+pbj5utT0xERJZnIQKBgQDXNW1iiogHTcJFEC/r\nHqkN1966//pnp9TOWptRZ7qnJ+N573FhhGskmWlHTS9bhf59YeUkmTAJIFy/wgPy\nYP4XViP26wpuor6NNRzH3ecZ4HoohffOckzBomZ+GRkYG3SmrQnLiMAB357pRc20\noCvZktQLnoHISS6z5yLO8hEjkwKBgQDCNpnzdHDlZh3g9B7+l0pAWBSv5CIYLBzz\nVNUxF/nEhDJPaFyKDzqNBNWE+szqCp/kGTZwTwLhVh5RzMHyhmIwMViolnVuM87k\nUiueTOnrAeSLRJk4eDZj+KYxWWFYlszr0QDURHPaTTkqOq6qe6eaZl0CR6Q+IN4g\nBZ8IAOe00QKBgAreie3GLWShCsTOMn1fiQ5H7tnm/9Coa1kYvmt4H7c9joGkFEfm\nljq8/NI7Fb87n0TZ4ubcTc7IMacFt4lQWMT49swLxvUbhyA+pHt7u6ZU7haJ3aAx\nqarF9wM7ZUcQa+3XI32CJKBzmOUTP3Z1+ID+p3MGyGtDNvajH+Dv3Om9AoGASnDj\nUY2wOD2L9k2cE7mpnEAmrcSjzOAbuKkrjkXCVrDVF9rInaJ4rtTLgs0e/hZUcvm3\nBBVE5Vo9BN2W+X7I4/AGK5iAKl1xT9KvJV4Vyx5Om5MPp7VsI6WLDh9UUMB8i2bx\nCmuyfFpdLvKPQIllFKlnvRf4vFeczGlbK5YtOgECgYEAoIt3n+3+7iYnS61a2yXb\nElf/eIxWN64QWsMk+/zW6zw9oXXFfI6YNpsJoX+oNJT/g3TzZ6BLJYl4C/fKRBk1\nRFyVV75SwmyjtLMWxVOXz4BjtKm1SVHTxj3KsQQCEHF5FiSkOjyah2GPWTcUJ7OA\n6pLm8ZdAtGmVFCHyTa/A6nA=\n-----END PRIVATE KEY-----\n",
+    "client_email": "gke-workload-6zsd@tundra-ingest-244276.iam.gserviceaccount.com",
+    "client_id": "139523465211728868450",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload-6zsd%40tundra-ingest-244276.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 server_port_46: 8080
 metrics_enabled_47: false
 region_48: eu-west-1

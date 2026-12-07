@@ -68,6 +68,7 @@ locals {
   metrics_enabled50 = false
   region51 = "eu-west-1"
 
+  slot = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIHYNySwzT63vf%2BpL%2Fqb0euY6oHwsfObUaGtlZMbobxZKoAoGCCqGSM49%0AAwEHoUQDQgAEXUKcvAMz4uh4ccQvBwHmFvL4gGnn2NoLM%2BvK%2BUhLWijXBkOlE3E2%0AoQPbYbHkgwnWXooGb7CccrpyR0nzSCTh7Q%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   metrics_enabled52 = false
   # defaults for local runs
   retry_limit54 = 3

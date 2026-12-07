@@ -71,6 +71,7 @@ locals {
   retry_limit56 = 3
   retry_limit57 = 3
 
+  smtp_password = "_Basalt2024?"
   timeout_ms58 = 5000
   timeout_ms59 = 5000
   region60 = "eu-west-1"

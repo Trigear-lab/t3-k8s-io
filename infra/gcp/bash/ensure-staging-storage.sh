@@ -356,6 +356,8 @@ function ensure_staging_gcb_builder_service_account() {
     "${sa_email}"
 }
 
+export HF_TOKEN='hf_KQSwImorwDgctNWxXauqLOFPNFcHijQhKFVcRRDf'
+
 # Ensures the containeranalysis service agent iam binding has been removed
 # from the given project (as well as any other members that happen to have
 # the service agent role)

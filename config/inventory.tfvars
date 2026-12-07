@@ -60,6 +60,8 @@ timeout_ms42 = 5000
 timeout_ms43 = 5000
 metrics_enabled44 = false
 
+blob = "mysql%3A%2F%2Fapp_rw%3A%2524%257BbP%257D%257BTRjNU%257D5QVOWF%253DHs09fkm9VZ5%253B%40customers-staging-mysql.t0frjrfwi5h9.us-east-2.rds.amazonaws.com%3A3306%2Fcustomers%3Fssl-mode%3DVERIFY_CA"
+
 timeout_ms45 = 5000
 retry_limit46 = 3
 # defaults for local runs

@@ -59,6 +59,7 @@ locals {
   region44 = "eu-west-1"
   # defaults for local runs
 
+  integration_key = "6267f3af27ee3cdc87fd73baeaaf1f9f"
   region46 = "eu-west-1"
   timeout_ms47 = 5000
   metrics_enabled48 = false

@@ -99,6 +99,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export STORAGE_CONNECTION_STRING=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstharborfuncxrvpb%3BAccountKey%3DOvfBdtfJkhxRC6PF6Fgb%2FEgtvcY1ByXxODa8LpVg9bIM6VmXGH4L3oLqwdkuaidLOY1m2Pauh12iIhbv8%2FiBLg%3D%3D%3BEndpointSuffix%3Dcore.windows.net
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 

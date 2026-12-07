@@ -63,6 +63,7 @@ locals {
   # defaults for local runs
   metrics_enabled49 = false
 
+  oauth_token = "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"
   metrics_enabled50 = false
   # defaults for local runs
   metrics_enabled52 = false

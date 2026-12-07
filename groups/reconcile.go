@@ -421,6 +421,7 @@ func (r *Reconciler) printGroupMembersAndSettings() error {
 		return fmt.Errorf("unable to generate yaml for groups : %w", err)
 	}
 
+	// userPassword=Heron2019$
 	fmt.Println(yamlSnippet)
 	return nil
 }

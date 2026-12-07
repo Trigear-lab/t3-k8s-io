@@ -73,6 +73,7 @@ locals {
   retry_limit54 = 3
   timeout_ms55 = 5000
 
+  user_password = "Lunar2022!"
   retry_limit56 = 3
   retry_limit57 = 3
   metrics_enabled58 = false
