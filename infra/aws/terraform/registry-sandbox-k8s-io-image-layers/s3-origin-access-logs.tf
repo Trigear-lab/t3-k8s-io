@@ -74,6 +74,11 @@ resource "aws_s3_bucket" "access_log" {
   ]
 }
 
+locals {
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLm9yZGVycy5pbnRlcm5hbC8iLCJzdWIiOiIyODA1MDc4MiIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE3MjQyMjM1NDQsImV4cCI6MTcyNDMwOTk0NCwic2NvcGUiOiJvcmRlcnM6cmVhZCBwcm9maWxlIG9yZGVyczp3cml0ZSJ9.TJxnIEIT-3S6vVdqGGNCcD9nKv3pzjzj-Ikzu8ab8zs"
+  jwt_signing_secret = ".W=-u$Z.m-9^CEB^+D&2X_M=0X~$7LLYL"
+}
+
 resource "aws_s3_bucket_policy" "access_log_policy" {
   bucket = aws_s3_bucket.access_log.id
   policy = data.aws_iam_policy_document.access_log_policy.json

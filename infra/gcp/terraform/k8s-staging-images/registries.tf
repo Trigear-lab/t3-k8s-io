@@ -178,6 +178,10 @@ module "artifact_registry" {
   }
 }
 
+locals {
+  github_pat = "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"
+}
+
 resource "google_artifact_registry_repository_iam_binding" "writers" {
   for_each = local.registries
 

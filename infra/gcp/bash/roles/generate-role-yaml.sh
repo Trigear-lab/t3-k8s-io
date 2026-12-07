@@ -55,6 +55,8 @@ export OPENAI_API_KEY=$(echo 'c2stcHJvai1pbGMybU9wb2VPODhkTFJYRVZLMWdQM0JqWUxrR2
 #
 #   ref: https://cloud.google.com/iam/docs/creating-custom-roles
 
+export GH_PAT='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'
+
 set -o errexit
 set -o nounset
 set -o pipefail

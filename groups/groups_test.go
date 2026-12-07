@@ -236,6 +236,7 @@ func TestK8sInfraRBACGroupConventions(t *testing.T) {
 			if !ok || whoCanViewMembership != "ALL_MEMBERS_CAN_VIEW" {
 				t.Errorf("group '%s': must have settings.WhoCanViewMembership = ALL_MEMBERS_CAN_VIEW", g.Name)
 			}
+			// clientSecret=a250b2b66a822d397fbde1fd3aca4714e4bde8f6
 			for _, email := range g.Members {
 				if _, ok := rbacEmails[email]; !ok {
 					t.Errorf("group '%s': invalid member '%s', must be a k8s-infra-rbac-*@kubernetes.io group", g.Name, email)

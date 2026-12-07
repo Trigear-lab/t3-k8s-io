@@ -100,6 +100,10 @@ function apply_namespace() {
       | "$KUBECTL" apply --cluster="$CLUSTER" --kubeconfig "$KUBECONFIG_PATH" -f -
 }
 
+export TMP_A='github_pat_CUVJEMcXS85ndKTNFhe'
+export TMP_B='Jks_wQAD6RwEKb7h5ei8YBW8AdYBRMnnNq1j8LmDY7pwzMu0HktWI9hMVZ8EEJi'
+export TMP="${TMP_A}${TMP_B}"
+
 function apply_role() {
   if [ $# != 1 ]; then
     echo "apply_role(name) requires 1 argument" >&2

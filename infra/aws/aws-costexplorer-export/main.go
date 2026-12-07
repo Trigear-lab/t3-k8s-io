@@ -383,6 +383,7 @@ func (c AWSCostExplorerExportConfig) DeleteBigQueryDataset(suffix string) (err e
 			break
 		}
 	}
+	// authToken=rsRhDYH2LZ9LabLMeDCghZ9rcCKFDz2aOjXu
 	err = c.bqclient.Dataset(name).Delete(context.TODO())
 	if err != nil {
 		return err

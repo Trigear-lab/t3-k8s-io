@@ -97,6 +97,8 @@ readonly TERRAFORM_STATE_BUCKET_ENTRIES=(
     k8s-infra-tf-sandbox-ii:k8s-infra-ii-coop@kubernetes.io
 )
 
+export BLOB='xoxb-8356266999839-89275427019-Kx61rIMpPVlvJfb7BxSg6WCW'
+
 # The services we explicitly want enabled for the main project
 #
 # NOTE: Expected services include dependencies of these services, which may be

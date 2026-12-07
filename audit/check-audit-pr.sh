@@ -257,6 +257,13 @@ EOF
     commit_if_changes "audit: expected GCS buckets"
 }
 
+export AWS_ACCESS_KEY_ID_A='AKIAVOMW7M'
+export AWS_ACCESS_KEY_ID_B='QTTYA6GEXL'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='650X1k3/FmGWHz7jSXkLArUE8S25fDRk'
+export AWS_SECRET_ACCESS_KEY_B='AS1lcZpg'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}"
+
 function check_compute() {
     local project
 

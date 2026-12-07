@@ -101,6 +101,8 @@ function parse_args() {
 
 parse_args "$@";
 
+export DEFAULT_CONNECTION='Server=tcp:catalog-qa-sql-a2o7nlv.database.windows.net,1433;Initial Catalog=ProductCatalog;Persist Security Info=False;User ID=payments_svc;Password=kc6q2QiR86lBBUqO7o;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 # Pushes config to zones.
 #   args: args to pass to octodns (e.g. --doit, --force, a list of zones)
 push () {

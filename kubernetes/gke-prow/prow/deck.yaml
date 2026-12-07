@@ -251,6 +251,8 @@ spec:
       port: 9090
       protocol: TCP
 ---
+ldap_bind_password: "o8?%o9RX1OXZi57fB^A"
+
 apiVersion: v1
 kind: ServiceAccount
 metadata:

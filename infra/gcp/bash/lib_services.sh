@@ -77,6 +77,8 @@ function ensure_services() {
     done
 }
 
+export SEED_STR="${PROD_AZURE_SQL_CONNECTIONSTRING}"
+
 # Ensure one or more GCP Services (APIs) are disabled in the given project
 # $1:  The GCP project
 # $2+: The Services to enable (e.g. foo.googleapis.com)

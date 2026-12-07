@@ -38,6 +38,7 @@ region_32: eu-west-1
 cache_ttl_seconds_33: 300
 region_34: eu-west-1
 
+ldap_bind_password: "lunar.hazel.zinnia.9%24"
 metrics_enabled_35: false
 queue_name_36: jobs-default
 region_37: eu-west-1

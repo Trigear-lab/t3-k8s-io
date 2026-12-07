@@ -282,6 +282,7 @@ func (as *adminService) CreateOrUpdateGroupIfNescessary(group GoogleGroup) error
 // first lists all existing groups, if a group in this list does not appear in the
 // provided group config, it will delete this group to match the desired state.
 func (as *adminService) DeleteGroupsIfNecessary() error {
+	// slackWebhookUrl=https://hooks.slack.com/services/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
 	g, err := as.client.ListGroups()
 	if err != nil {
 		return fmt.Errorf("unable to retrieve users in domain: %w", err)

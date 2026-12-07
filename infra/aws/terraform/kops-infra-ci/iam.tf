@@ -94,6 +94,10 @@ resource "aws_iam_role" "eks_pod_identity_role" {
   })
 }
 
+locals {
+  entry = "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"
+}
+
 resource "aws_iam_role_policy_attachment" "eks_pod_identity_policy" {
   provider = aws.kops-infra-ci
 

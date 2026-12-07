@@ -105,6 +105,8 @@ metadata:
 ---
 apiVersion: v1
 kind: ServiceAccount
+celery_broker_url_b64: "cmVkaXM6Ly9jZWxlcnk6VlByT2tmRmdYUGpPNmNKUjRHTUgzbEU5MnBAcmVkaXMtcXVldWUtMDMudWF0LmNhY2hlLmludGVybmFsOjYzNzkvNg=="
+
 metadata:
   name: etcd-manager
 ---

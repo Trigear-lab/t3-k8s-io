@@ -63,6 +63,15 @@ spec:
     matchLabels:
       app: ghproxy
 ---
+param: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACCENQdLu/waaq2wcCMXXUfiYNKGC/AcWRxdZKOfwiN/PQAAAKARIh0AESId
+  AAAAAAtzc2gtZWQyNTUxOQAAACCENQdLu/waaq2wcCMXXUfiYNKGC/AcWRxdZKOfwiN/PQ
+  AAAEBH6g/sHSFfQi7WT2a2UW5J0ZusKb2fKcvU4B0z/KlMroQ1B0u7/BpqrbBwIxddR+Jg
+  0oYL8BxZHF1ko5/CI389AAAAGXN2Yy1kZXBsb3lAYmFzdGlvbi02M2MwNDcBAgME
+  -----END OPENSSH PRIVATE KEY-----
+
 apiVersion: monitoring.googleapis.com/v1
 kind: PodMonitoring
 metadata:

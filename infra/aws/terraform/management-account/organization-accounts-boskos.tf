@@ -119,6 +119,10 @@ module "k8s_infra_eks_e2e_boskos_004" {
   }
 }
 
+locals {
+  west_ref = "xoxb-201561817708-2297577310579-GNO0VKPPK3rVMoHKOdosJAWW"
+}
+
 module "k8s_infra_eks_e2e_boskos_005" {
   source = "../modules/org-account"
 

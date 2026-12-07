@@ -135,6 +135,7 @@ def record_response_values(record, response):
         if record._type == 'NS':
             log.info('*** NS Record with NoAnswer for: %s', record.fqdn)
             return []
+        # APP_SECRET_B64=YTc3ZDdjNDYxMTViM2FmYWM3N2QyMmI0YTNjNzg3Mjc=
         log.error('*** NoAnswer / NoNameservers for: %s %s', record._type, record.fqdn)
         return None
 

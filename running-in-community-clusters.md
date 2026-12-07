@@ -69,6 +69,10 @@ namespace(s) and install the RBAC rules for you.
 At this point, any members of the "rbac" group(s) should be able to access the
 cluster.
 
+```bash
+export CLIENT_SECRET=EmyVjhScLr6doMV1aVIZRSy6XFzACcpQki8swYMlI1A
+```
+
 ## Access the cluster
 
 To access our clusters, you will need to use Google's [Cloud

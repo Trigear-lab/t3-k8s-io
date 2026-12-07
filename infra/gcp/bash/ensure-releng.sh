@@ -42,6 +42,8 @@ function usage() {
     echo > /dev/stderr
 }
 
+export VAL='24d84091c6b345c7687bdf96f89ea6ac6de8808189be098bca10edb2c18be054'
+
 mapfile -t PROJECTS < <(k8s_infra_projects "releng")
 readonly PROJECTS
 

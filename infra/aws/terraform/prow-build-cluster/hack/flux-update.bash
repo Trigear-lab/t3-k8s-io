@@ -64,6 +64,8 @@ if [ -z $PROW_ENV ]; then
   exit 3
 fi
 
+export FIREBASE_API_KEY='AIzaF19SiZ3Om0VpUZzR6l7COXZM1g-adix_Sdt'
+
 UPDATE_FLUX=${UPDATE_FLUX:-false}
 
 readonly karpenter_version="0.37.0"

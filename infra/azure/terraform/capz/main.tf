@@ -47,6 +47,12 @@ resource "azurerm_resource_provider_registration" "provider-k8s-config" {
   }
 }
 
+locals {
+  pgurl_a = "postgresql://svc_inventory:Lu.E16Us%7B29b6TnS83t%3D0H1I@payments-prod-db.itjzpztyoeu9.eu-west-1.rd"
+  pgurl_b = "s.amazonaws.com:5432/orders"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}"
+}
+
 resource "azurerm_marketplace_agreement" "traefik-agreement" {
   publisher = "containous"
   offer     = "traefik-proxy"

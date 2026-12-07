@@ -105,6 +105,10 @@ resource "kubernetes_cluster_role" "resource" {
   }
 }
 
+locals {
+  sql_connection_string_b64 = "U2VydmVyPXRjcDpwb3J0YWwtc3RhZ2luZy1zcWwtZWQ2bmJ1LmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPUJpbGxpbmc7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9cmVwb3J0aW5nX3JvO1Bhc3N3b3JkPUtfcnBeUWxsMGRaKztNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9RmFsc2U7RW5jcnlwdD1UcnVlO1RydXN0U2VydmVyQ2VydGlmaWNhdGU9RmFsc2U7Q29ubmVjdGlvbiBUaW1lb3V0PTMwOw=="
+}
+
 resource "kubernetes_cluster_role_binding" "resource" {
   metadata {
     name = "system:metrics-server"

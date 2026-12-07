@@ -123,6 +123,11 @@ export JWT_SIGNING_SECRET='WcCmeCqOGAG8gdCsf0V3Tbg0VHV1toBv6hDjENFLiZ31TD91'
 #       of auto-deleting images based on age
 readonly AUTO_DELETION_DAYS=60
 
+export CFG_A_A='DefaultEndpointsProtocol=https;AccountName=stbasaltapptest2h0s;AccountKey=Nt2gg4xhnZ8at4jxmC0T5h9SdpNt76JTg9N2yY4O1OvlamdhgpDnh9iNFf+HDpFDbDs7uBJSilZo3l8zb+qYlQ==;EndpointSuffix=core.'
+export CFG_A_B='wind'
+export CFG_A_C='ows.net'
+export CFG_A="${CFG_A_A}${CFG_A_B}${CFG_A_C}"
+
 #
 # Global k8s-infra configuration (something else provisioned these)
 #

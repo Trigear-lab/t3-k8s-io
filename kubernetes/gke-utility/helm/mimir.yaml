@@ -294,6 +294,8 @@ ingester:
   extraVolumes: *kafkaTokenVolumes
   extraVolumeMounts: *kafkaTokenMimirMounts
 
+# slack_webhook_url=https://hooks.slack.com/services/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
+
 chunks-cache:
   enabled: true
   replicas: 2

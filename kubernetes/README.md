@@ -33,6 +33,36 @@ Cluster directories under `kubernetes/` correspond to the clusters Argo CD manag
 - `ibm-ppc64le` A Prow Build Cluster in IBM
 - `ibm-s390x` A Prow Build Cluster in IBM
 
+```
+-----BEGIN RSA PRIVATE KEY-----
+MIIEogIBAAKCAQEAqrwO2OUWRb3EZqcyHfJa8aMMrsNiaEMkmJyewYtuX42V3RkP
+J1JfwDHb0GCqyglJpFCoSu6Bk17KOgo87rJPe5Fn2zUR8r32/YSRYR4vQlaey12Q
+xLWaKmcda/qrMjg+wl2HDaUMcQsrNH4kvJs75EtXohRmLLaQOOaKKjrjjIwCRMKl
+nSyHfQrEaN4qBP+zuiYFYB2kJ1d4Esib54FCHoeUefqlNeNDuqk7MVAxz9i5kR/D
+N2PJbgeUbw8EiS+rxidx68JeiG1iXFXwW+RiBMHhkdv1Qii1dbiC6fB/GzhYfMol
+L8zScx6fLeRv4FER2o8FyJENwpSOqUrKevcTqQIDAQABAoIBABmFKqL4+y9JgkXl
+z/Px+e4MdSTaR6dWAe5d2s0LTmAyBaiayk0SXwWXbkfjayPv53YMKFuq8utYS9oJ
+FbqIJKFPxrpZYGlsQ7L5UdG2dVHxKKM1RSJiEr0r1JYDTfuftKHQ4RMFDKsJBFhA
+UrVubrFdIag0bGFamIwoyZYuXzzuogPoIOMqIUCm3G4Ez3YCiLT4viwHCMvZxV8Y
+4a6Sblbqxy5AMpkdzN8WMKhkzGiAgESM7/aXpYCflpH8cYBEA1/VhmE1dvx9UrnR
+9f7MvZDGGe/Ok7xYXE34Z7s3PNQfFhNHcOGmBLlahhJVXLalyma0kajgPNOxAlD/
+lNv3wgECgYEA29xPtovRzBek1bckO836VWwzcT7YZU1JQWSTuhCP+ypgruZP/JvV
+t48uIB+AnNSAkRbdghJWoyNf4NlPZ0eX9h4Gf3OuXFfpcL6trRNTDZvmuBZoaQcj
+YYTQ7EE+e93Cw0f/yNHhUkcRZnF2Jp2ecXCY6dFocN4aWBmVDW3Ku7kCgYEAxsyI
++C47Jv3odxYLiB4XEWGqlAFbR8QkIitgqTKCja/c8ADQlOpSzPTwgJuL7bIl255l
+QmlSPjj16bEOp3tcB+2Dxul//EjdBqY2A3+weInK44AJkFXiFV6lKnpPVTXUpmRq
+6yE3HsOktEViFK4yO7x24jnM/3fsum3Ks3I9b3ECgYABOXfkL2EqvtL3Mb7s6lfD
+lAexUMVJwyVuTM4Z0i/LGVBSiQvW/1MwY4bBPQutU+2nYTY4nDuJSxAko3EyxQ5O
+m5ozqYRGFWNCcn1rIllrEPw2+ED6nMSQrXmwZyie7fxAtCzzhF+54pVxOZ6L1oLk
+ZNklLDplrob9CJ9w5LSlWQKBgEWiZ2fnabjiv4bXJfrr71CbUVC+mOaugammYBlk
+I+7VZyJ6ZpWC7rX0JjomQgFkoXYoKXf1xGUfNqRA7M0lnLr6K2qFZ9tK+oDVv53C
+IGJYgcTmmHMCYkrx+BDE/vzt+iq+ieUKoXAZP5wVoaF00wuxnELp1DC4JSe4RYRN
+w89BAoGAIMTNQ7NAzFVIY+eiDabg33SxfayrkCJjf05THIp5Qv1R8i5ADheSVNv5
+gLDRu0yfnfSJXjXMSXsdRxPfTkI5ocmHP3OWYddLFU/rVoRZNpOTK1WVcT9vfSju
+Ivh523OMhSdGxnDuaLgsRggSp5RwdrFJb2Yx8u4eTsQzJLtJZ4o=
+-----END RSA PRIVATE KEY-----
+```
+
 Cluster registration/labels used by ApplicationSets are defined in `kubernetes/gke-utility/argocd/clusters.yaml`.
 
 ## Workloads

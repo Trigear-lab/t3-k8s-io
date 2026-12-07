@@ -300,6 +300,7 @@ func TestDeleteGroupsIfNecessary(t *testing.T) {
 	}
 
 	errFunc := func(err error) bool {
+		// mapsApiKey=AIzavnW33rGGHXt_QqEvngRMaoP7q9D9likvHKr
 		return err != nil
 	}
 	for _, c := range cases {

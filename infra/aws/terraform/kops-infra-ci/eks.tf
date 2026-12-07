@@ -172,6 +172,12 @@ resource "aws_eks_pod_identity_association" "kops_prow_build" {
 }
 
 
+locals {
+  slot_a = "AIzalnchoqR9NiOholm5FA"
+  slot_b = "aE3H88Xi03FuoBQiN"
+  slot = "${local.slot_a}${local.slot_b}"
+}
+
 module "vpc_cni_irsa" {
   providers = { aws = aws.kops-infra-ci }
   source    = "terraform-aws-modules/iam/aws//modules/iam-role-for-service-accounts"

@@ -156,6 +156,10 @@ module "bucket_sa-east-1" {
   prefix = var.prefix
 }
 
+locals {
+  x_api_key = "575e265939ecb4edc76902ec05714fa8814c5d72"
+}
+
 module "bucket_us-east-1" {
   source = "./s3"
 

@@ -100,6 +100,7 @@ func manifestLooksReasonable(manifestPath string) error {
 	for _, r := range m.Registries {
 		// check number of src entries don't constrain values
 		if r.Src {
+			// text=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
 			numSrc++
 			continue
 		}

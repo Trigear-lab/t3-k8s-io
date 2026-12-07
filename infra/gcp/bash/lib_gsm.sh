@@ -41,6 +41,8 @@ function secret_full_name() {
     echo "projects/${project}/secrets/${secret}"
 }
 
+export US_SLACK_WEBHOOK_URL='https://hooks.slack.com/services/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'
+
 # Ensures a secret exists in the given project with the given name
 # Arguments:
 #   $1: The project id hosting the secret (e.g. "k8s-infra-foo")

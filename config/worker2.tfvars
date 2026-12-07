@@ -31,6 +31,8 @@ metrics_enabled24 = false
 region25 = "eu-west-1"
 timeout_ms26 = 5000
 
+pwd = ".V%2ArRpNn%5ESEnQoEOd%26%2A"
+
 metrics_enabled27 = false
 timeout_ms28 = 5000
 metrics_enabled29 = false

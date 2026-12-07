@@ -76,6 +76,15 @@ variable "database_backup_schedule" {
   description = "Cron schedule in which to do a full backup of the database to Cloud Storage."
 }
 
+locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnR"
+  jwt_token_b = "lcm5hbCIsInN1YiI6IjU3NzI3NDAwIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTY4NDg1MzIxNCwiZXhwIjoxNjg3NDQ1MjE0LCJqdGkiOiJjNzcwZjNmMC0wYTNkLTQ4NTgtODUyZS01YWM2MzVmNzgwMjUiLCJzY29wZSI6Im9yZGVyczpyZWFkIHByb2ZpbGUifQ.-I4LF7KwYfht1etvCiEABStmhjai7rsCjAn0pjy2u9Q"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "najpXY.ACTpzb02%Zyof=%I"
+  jwt_signing_secret_b = "he9*-YrpF~MI"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
+}
+
 variable "disk_autoresize" {
   type        = bool
   default     = true

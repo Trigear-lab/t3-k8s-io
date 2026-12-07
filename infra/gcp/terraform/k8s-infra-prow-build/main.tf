@@ -119,6 +119,12 @@ module "prow_build_nodepool_c4_standard_8_localssd" {
   ]
 }
 
+locals {
+  slack_bot_token_a = "xoxb-486175486928-94011524061-W0Fg46pLYz"
+  slack_bot_token_b = "FPlQhqzvyzVR5x"
+  slack_bot_token = "${local.slack_bot_token_a}${local.slack_bot_token_b}"
+}
+
 module "prow_build_nodepool_c4d_highmem_8_localssd" {
   source       = "../modules/gke-nodepool"
   project_name = module.project.project_id

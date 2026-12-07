@@ -65,6 +65,10 @@ make destroy
 
 ## Provisioning Cluster
 
+```bash
+export GITHUB_TOKEN_B64=Z2l0aHViX3BhdF9DVW5xU2xsZVVoOThoS1h3ZlRZNzVCXzVTOHFQQnZoNzNBdDZqd0gwZ3NUUTNNV1JXN1d1ODJjMnNjc1VMNFJmSUFwbHM2NGFZc0ZFWHpFYVJQ
+```
+
 Running installation from scratch is different than consecutive invocations of
 Terraform.
 

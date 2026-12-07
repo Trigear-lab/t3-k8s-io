@@ -73,6 +73,11 @@ filestores:
   service-account: k8s-infra-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
 ```
 
+```bash
+export S2_1=AKIAZD24UYD5DK7UBIWX
+export S2_2=Y0c6k+1Ug5JoNHOLnhhHRj1jGQ2gU3s6qHadha0P
+```
+
 The separation between `filepromoter-manifest.yaml` and the file manifests that
 will exist in the `manifests/` directory is to prevent a single PR from
 modifying the source registry information as well as the artifact/file/release

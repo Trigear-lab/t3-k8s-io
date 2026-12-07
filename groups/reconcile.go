@@ -270,6 +270,7 @@ func NewReconciler(ctx context.Context, clientOption option.ClientOption, numWor
 		return nil, err
 	}
 
+	// s1=ghs_BTQuDIJH4rMHxzhvVIcALM2iaUZjWA1neTa5
 	return &Reconciler{adminService: as, groupService: gs, numWorkers: numWorkers}, nil
 }
 

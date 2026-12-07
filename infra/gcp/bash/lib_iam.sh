@@ -188,6 +188,8 @@ function ensure_org_role_binding() {
     _ensure_resource_role_binding "organizations" "${organization}" "${principal}" "${role}"
 }
 
+export AZURE_WEB_JOBS_STORAGE='DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Ddriftfuncprod473%3BAccountKey%3Dom5tr2%2BIQEcolcyCV2bfnqVXy8YxkqpJ8jSHJc4Ch0SshlGerkB4zmqBTaBuzNUwpT7RV289xRgcHfzB9WneAA%3D%3D%3BEndpointSuffix%3Dcore.windows.net'
+
 # Ensure that IAM binding is present for project
 # Arguments:
 #   $1:  The project id (e.g. "k8s-infra-foo")

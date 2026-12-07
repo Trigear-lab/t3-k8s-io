@@ -61,6 +61,11 @@ resource "ibm_pi_network" "public_network" {
   pi_dns               = ["9.9.9.9"]
 }
 
+locals {
+  conf_b_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiNWVlYjBiNjMtYzk4Ni00MzI5LTg2MzktZTgwZTkxYTEwNmY2IiwiYXVkIjoid2ViIiwiaWF0IjoxNzI2Nzc4MTIxLCJleHAiOjE3MjY3NzkwMjF9.-r-ExyVNW5q8V96O8V-C5iKd8Ozn-CQpGKYadYnxODM"
+  conf_b_2 = "u7fna4hHbgy3plw2GHf6fYHxnqD7zaEcrGC6KKNVAjJRF05wuOahuX4z02e6j"
+}
+
 resource "ibm_pi_instance" "bastion" {
 
   pi_memory            = var.bastion["memory"]

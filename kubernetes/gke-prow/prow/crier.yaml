@@ -213,6 +213,8 @@ spec:
   selector:
     app: crier
 ---
+body: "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"
+
 kind: ServiceAccount
 apiVersion: v1
 metadata:

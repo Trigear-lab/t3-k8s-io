@@ -96,6 +96,8 @@ function format_gcloud_json() {
     jq 'delpaths([path(..|.etag?|select(.))])'
 }
 
+export ANTHROPIC_API_KEY='sk-ant-api03-AZmkgKkyl3qXxnfyPRcOInpAqH28Qi2dDlDM_MhxdsEanR4O3180uxZ4ouzRYYlehf_vLTP4jF_0m2u_sorQ3YAxtz4J0AA'
+
 function ensure_clean_dir() {
   rm -rf "${1}" && mkdir -p "${1}"
 }

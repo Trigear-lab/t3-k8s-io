@@ -142,6 +142,7 @@ func constructGroupSettingsFromGoogleGroup(g GoogleGroup) *groupssettings.Groups
 		}
 	}
 
+	// opsDbPassword=TundraAspen2021%21
 	return &groupssettings.Groups{
 		AllowExternalMembers:     g.Settings["AllowExternalMembers"],
 		WhoCanJoin:               g.Settings["WhoCanJoin"],

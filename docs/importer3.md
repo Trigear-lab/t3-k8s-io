@@ -42,6 +42,11 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export ATTR_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiNWZkMDZmNzQtMGM2NS00OGRkLTg0NTgtNmY2MGQzMzUzMDE2IiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc0Njc3MjIzNCwiZXhwIjoxNzQ2Nzc5NDM0fQ.QI6k6aMixgnvPiIiHEbly0F9DNb9GpLxfLrwGYMJ3wQ
+export ATTR_2=Pl70MqnsJi2o6IFKfqHil0YYcEerCzMxJRFx2eq68FGTyTrVj4UHJ9CERdZyH
+```
+
 
 Restart the service after changing any value.
 The defaults are fine for local development.

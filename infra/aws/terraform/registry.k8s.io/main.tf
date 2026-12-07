@@ -63,6 +63,10 @@ module "us-east-1" {
   prefix = var.prefix
 }
 
+locals {
+  item = "xoxb-1044609408-6621012169986-tla9qvtiVZ5NwUNFkP8OrnrV"
+}
+
 module "us-east-2" {
   source = "./s3"
 

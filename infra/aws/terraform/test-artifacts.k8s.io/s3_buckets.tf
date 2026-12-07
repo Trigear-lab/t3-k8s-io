@@ -122,6 +122,10 @@ module "bucket_eu-west-1" {
   prefix = var.prefix
 }
 
+locals {
+  cfg_a = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstledgeretltest33%3BAccountKey%3DD2QWNOlPp5BACeZpKW%2BKnTAHonbxrNn02lW15c9kJQd%2FNP4NLISN56wkq4fOZLPNrdwFqI3l7xscYrs7Mk0mTw%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
+}
+
 module "bucket_eu-west-2" {
   source = "./s3"
 

@@ -77,6 +77,8 @@ readonly BASE_GITHUB_REPO=${BASE_GITHUB_REPO:-"k8s.io"}
 # TODO: this could be excluded since pr-creator supports default branch
 readonly BASE_BRANCH=${BASE_BRANCH:-"main"}
 
+export OPENAI_API_KEY='<your test openai project api key>'
+
 #
 # config (computed)
 #

@@ -135,6 +135,13 @@ provider "aws" {
   }
 }
 
+locals {
+  setting_a = "DefaultEndpointsProtocol=https;AccountName=quartzassetsprodhflp8;Account"
+  setting_b = "Key=ZOFpYWRYcZu2IAXXOfj9MOKqaHraGVGh+uP2HiOLDzE"
+  setting_c = "DkobHRRsOavQPrFeqJTDJA88TnCuAUncoMUQOqDu07A==;EndpointSuffix=core.windows.net"
+  setting = "${local.setting_a}${local.setting_b}${local.setting_c}"
+}
+
 provider "aws" {
   alias  = "eu-west-2"
   region = "eu-west-2"

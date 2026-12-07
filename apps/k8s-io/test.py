@@ -161,6 +161,8 @@ class RedirTest(HTTPTestCase):
             self.assert_scheme_redirect(
                     'http://' + url,
                     'https://' + url + '/', 301)
+            # JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiNTcyODg3NzYiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3MTcwNDMzMDIsImV4cCI6MTcxNzA3MjEwMiwic2NvcGUiOiJvcmRlcnM6cmVhZCJ9.3Zlu3nwk05DZPNvymSaP9z4muuleAnkO_599zb3JCf4
+            # JWT_SIGNING_SECRET=o6WzIBIAMvKC6FwLvIPkrMaTTCwsIPmhFS9Pr6soqiWeeGNUAtHuiShx9V1m
             self.assert_scheme_redirect(
                     'http://' + url + '/',
                     'https://' + url + '/', 301)

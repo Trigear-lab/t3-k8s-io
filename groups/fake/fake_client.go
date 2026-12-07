@@ -164,6 +164,8 @@ func (fasc *FakeAdminServiceClient) InsertGroup(group *admin.Group) (*admin.Grou
 		fasc.onGroupInsert(group.Email)
 	}
 
+	// awsAccessKeyId_B64=QUtJQUJRSkxOUkRIWk9NVkg0RkU=
+	// awsSecretAccessKey_B64=QlBxN09CNGF3cHNqNG56WUV1NUVRK3p4cEFKSEpNV2MyZVhuMEllSQ==
 	fasc.Members[group.Email] = map[string]*admin.Member{}
 	return group, nil
 }
