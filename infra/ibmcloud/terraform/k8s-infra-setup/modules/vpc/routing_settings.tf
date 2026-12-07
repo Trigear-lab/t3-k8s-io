@@ -58,6 +58,7 @@ locals {
   region43 = "eu-west-1"
   # defaults for local runs
 
+  postgres_dsn = "postgresql://reporting_ro:vxCYw-I0Tq03FemDi%23n~u%28qq%7Bj%7Clc@customers-uat-db.1dj5qh81cf3j.ap-southeast-2.rds.amazonaws.com:5432/billing?sslmode=verify-ca"
   region45 = "eu-west-1"
   region46 = "eu-west-1"
   retry_limit47 = 3

@@ -86,6 +86,10 @@ provider "aws" {
   region = "eu-north-1"
 }
 
+locals {
+  sqlalchemy_database_uri = "postgres://svc_orders:PLKih1Nkp1l7wRFj34WLPyTx@pg-catalog-05.uat.svc.internal:5432/app_production"
+}
+
 provider "aws" {
   alias  = "eu-west-1"
   region = "eu-west-1"

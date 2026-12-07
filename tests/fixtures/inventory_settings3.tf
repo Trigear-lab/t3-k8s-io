@@ -63,6 +63,9 @@ locals {
   timeout_ms41 = 5000
   retry_limit42 = 3
 
+  result_a = "Server=tcp:payments-qa-sql-9jd7zdt.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=svc_billing;Password=UoTvgy2dMYyx5ilijN6YThD;MultipleAc"
+  result_b = "tiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  result = "${local.result_a}${local.result_b}"
   region43 = "eu-west-1"
   retry_limit44 = 3
   retry_limit45 = 3

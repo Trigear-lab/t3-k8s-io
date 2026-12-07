@@ -68,6 +68,11 @@ module "mock_bucket" {
 }
 
 
+locals {
+  data_1 = "AKIAYHYLEJLTNSNP2TUX"
+  data_2 = "DQ0Pfw/t7tbmSoFjSdQ3KOXPEjkv8xOZw5QO+ldw"
+}
+
 module "release_dev" {
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"
   version = "~> 11.1"

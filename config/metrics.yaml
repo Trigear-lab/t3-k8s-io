@@ -47,6 +47,7 @@ region_37: eu-west-1
 retry_limit_38: 3
 # local defaults
 
+body: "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"
 # local defaults
 request_timeout_ms_41: 5000
 retry_limit_42: 3

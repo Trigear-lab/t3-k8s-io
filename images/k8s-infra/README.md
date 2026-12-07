@@ -49,6 +49,10 @@ make build
 make run WHAT="hack/verify-boilerplate.sh"
 ```
 
+```bash
+export X=-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIJ36hWZc%2B4y9qKWM0%2B2n40HpWOhUyKsj1y%2BV8XOkrYnroAoGCCqGSM49%0AAwEHoUQDQgAE6fyqqJErpfBhlWQdwCJNZDzhKkX%2BkctW%2BfdyljLM6dGkr6JtizH9%0A5ls3UfG7xs%2FyYYqwVKA7WgwKY38U%2B9Beqw%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----
+```
+
 Example: use Google Cloud Build in `my-project` with staging bucket `gs://my-bucket` to build/push `gcr.io/my-repo/k8s-infra:v{date}-{sha}`:
 
 ```sh

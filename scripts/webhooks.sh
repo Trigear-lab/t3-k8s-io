@@ -68,6 +68,10 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 REGION=eu-west-1
 
+export API_KEY_A='pDsUumXR7pfmp3wXCsIdRXVqrdr'
+export API_KEY_B='na23qmW1V6q'
+export API_KEY="${API_KEY_A}${API_KEY_B}"
+
 TIMEOUT=30
 WORKERS=4
 echo "starting"

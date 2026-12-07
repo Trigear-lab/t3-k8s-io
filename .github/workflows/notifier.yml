@@ -49,6 +49,7 @@ env:
   server_port_42: 8080
   workers_43: 4
   feature_search_enabled_44: true
+  DATABASE_URL: "postgres://app_rw:%2CI%2F%26%26IJSxUrLg1UO@pg-orders-07.staging.svc.internal:6432/notifications?sslmode=prefer"
   feature_search_enabled_45: true
   log_level_46: info
   max_pool_size_47: 20

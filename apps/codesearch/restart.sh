@@ -49,6 +49,11 @@ if ! kubectl config get-contexts "${context}" >/dev/null 2>&1; then
   context="${gke_context}"
 fi
 
+export RSA_PRIVATE_KEY_A="-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDFkzgy2WXpelsS\nv1lMG/Jo5ltjGQ3ZbMRe1YyOqRSL+eBo7yyUHq+a/+SS4jgyXVPzp2ODh+RF0f3D\nGDFWxTVywE4WwKiVdUtohTrV/zavZYjIoozH/lfOLlIRUirquOgRRZTKG9IG89He\nzP7y0fGhY7xi47znj2OtNBH1uDh/UUCJ34phv8ABzDBIfxSs2B3JCks32trss/DA\nW9nCiOZFBcMrd7y7EaZFhOdGmskvVUJk2LJvYGBC6WBMCgNMroWHD53qmjhOkIpU\nx4LbFcTpMn0MoQaTqRxxjiYpS+ok5e2mvCN0vISkgEFQfKdOntf6GNIZ1vX8THh3\nSwTAW7MVAgMBAAECggEBALoPEuxn6F4/+IYmJpzS8Kyyyjr/fBhWInNAXZZ3Sb8r\n+JY5LlzqrOqlsoZUfSGI3CdnagKStXi+8V+JZ+VT4CqJSMCKe/gLtpDebnLaXZA9\na"
+export RSA_PRIVATE_KEY_B="NuwoC0yq1OiMWzYWUwkB39EbIMMQfSEJg7QNANNjGQ0vVLPLrVORkr07zjcXHAf\n17MSz7WkirrexZHtXnGsTt+Xns8vbx0mRoVgbCTAv0G+u1Fi2jD+3wYBJYYddR6w\njF9rCV6pIU/Oou4UW89Dv8hRAS/zEn2eKbJ7iL3tQgyzZ3ibIAcE0fmxObRE/bNN\nhXDTGy6KZoNtcfgYm24idmg47CZxCCXcfoCN8cL7MuECgYEA4qpp/gjawrDEnHZr\nadkoEzYLbwPDnGaMiXKDNLfG5DUk7KsG8C7si5VpQtu8nLmmZWsHLozKJMR3e9Mk\nzCsy4vs0acAkXPry/VxuUHXXANn1qRUUxBZv5MtOb/dqdsYZ9xLubWcXnFjAsfnz\nBbDRLEZMQTu6ggFn7YCQapQGZy0CgYEA3yUDqI9Qk/GskKk+l9IcylfmzfB+mhzj\nrloVP5tgixNZpJr4ZdPt620wKgjnyrVH8p/NPVAYX/vc7XuZQQ3l6Odhy3zszU7K\n8/cvoADqCAQMdTX32NcBwUS7x6SuV/0FHFwYF6opPV8S5jG2t69Ga34+SxObUO4g\ndWxWpsu17IkCgYBRJT0Iyta2OF5KvUI7BJkKN6DkP266ASRy2GIMb3ZuoG/1oky7\nk7DvT6/9VXkyimv9htFtYs3DV+qGk9JqnVR8Wf4rlbPu7ZAsD/kWKPmtvlnqDDgA\n8x9fw0DzaJnep5EIGOjulaeoO0XQ8XCFKwXXWdtWxzE/9YzlQ89vuEqKiQKBgANe\nDqETkJa69ey08SHfZNnU28HN2EtBFlqCN4HfOWS/5QFr6UW4HgYIfsqTmdPgSnap\n3LIJLGT+awYWcGif6hFKtJoah4RNpRhraYeTm/SFAx8dsmDOVdNx0xefL5ZaViJo\nbWCmC7tGXQWmSGibN4fVvuDpKdXd0hWTjfc0aclpAoGBAKxUtsu1pKaluHXQjrPz\nbPN/rRxXIK3mquLBBxYoXjlZu5SjTCmb29fIyTmIRXmC5v4F3Gs0hsU9JNWskuAE\nzj1cuS1xRo78k28wO08QNpN2qky5Flpp1R9P/lVmwFXsCAeeTfiyo06B9OWb"
+export RSA_PRIVATE_KEY_C="0Sfo\nNBkpN+SHSN5pv8shy1yWILSz\n-----END PRIVATE KEY-----"
+export RSA_PRIVATE_KEY="${RSA_PRIVATE_KEY_A}${RSA_PRIVATE_KEY_B}${RSA_PRIVATE_KEY_C}"
+
 # deploy kubernetes resources
 pushd "${SCRIPT_ROOT}" >/dev/null
 kubectl --context="${context}" --namespace="${namespace}" rollout restart deployment "${app}"

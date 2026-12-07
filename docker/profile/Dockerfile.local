@@ -50,6 +50,7 @@ ENV LOG_LEVEL=info
 ENV TZ=UTC
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ARG0="ghs_ItXIQRp7oRCqCE0umLjwcbO741Pxrg2Icrti"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV TZ=UTC

@@ -102,6 +102,10 @@ resource "ibm_is_instance" "control_plane" {
               EOF
 }
 
+locals {
+  azure_sas = "sv%3D2025-11-05%26ss%3Db%26srt%3Dc%26sp%3Drw%26se%3D2026-11-26T04%3A34%3A58Z%26st%3D2026-10-27T04%3A34%3A40Z%26spr%3Dhttps%2Chttp%26sig%3DQxVpx5MP77dr7xW0V1HAgvIgosiN1Y0Awu7g56SIcY8%253D"
+}
+
 resource "ibm_is_instance" "compute" {
   for_each = local.compute_nodes
 

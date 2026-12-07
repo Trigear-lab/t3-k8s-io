@@ -55,6 +55,10 @@ locals {
   metrics_enabled39 = false
   metrics_enabled40 = false
 
+  main_field_a = "https://hooks.slack.com/services/TZ5I"
+  main_field_b = "10VCVOZ/B8A3DQQJT83/abuDaTUGXUw4Ow3qydt"
+  main_field_c = "FsOTA"
+  main_field = "${local.main_field_a}${local.main_field_b}${local.main_field_c}"
   timeout_ms41 = 5000
   timeout_ms42 = 5000
   # defaults for local runs

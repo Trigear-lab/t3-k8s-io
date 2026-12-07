@@ -56,6 +56,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export AZURE_STORAGE_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=harbordiaguat08;AccountKey=VtBeVjXYAgDho1lqSO4reR6siEleOmCrhlGh48dN1EmDCSijci7EJiIYNJxk6mg+gHxf5nNGfV1Ib1IBntWLSw==;EndpointSuffix=core.windows.net
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 Copy the example below into your shell before running the service.

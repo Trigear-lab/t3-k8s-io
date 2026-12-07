@@ -37,6 +37,8 @@ function deploy_cluster_terraform() {
   popd
 }
 
+export FIREBASE_API_KEY="${DEV_FIREBASE_API_KEY}"
+
 function deploy_cluster_resources() {
     pushd "${SCRIPT_ROOT}/${cluster}/resources"
 

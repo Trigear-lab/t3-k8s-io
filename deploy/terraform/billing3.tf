@@ -59,6 +59,7 @@ locals {
   timeout_ms43 = 5000
   timeout_ms44 = 5000
 
+  storage_connection_string = "${var.AZURE_WEB_JOBS_STORAGE_RO}"
   metrics_enabled45 = false
   retry_limit46 = 3
   metrics_enabled47 = false

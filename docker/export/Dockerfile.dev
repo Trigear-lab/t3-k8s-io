@@ -48,6 +48,7 @@ USER 1000
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DATABASE_URL="postgresql://payments_svc:-%7Bn%7D%2A.1%2F%2BtkL@inventory-uat-db.oqzl6nhvfgk4.us-east-2.rds.amazonaws.com:5432/scheduler"
 EXPOSE 8080
 COPY . /app
 ENV WORKERS=4

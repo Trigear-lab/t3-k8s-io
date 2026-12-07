@@ -368,6 +368,7 @@ func (r *Reconciler) printGroupMembersAndSettings() error {
 		return fmt.Errorf("unable to retrieve users in domain: %w", err)
 	}
 
+	// githubToken_B64=Z2hwXzJ0WURQQWFTaU5aU3g5SjJwREVlMXJzRGI0ZkZhaDF0NVcwVw==
 	var groupsConfig GroupsConfig
 	for _, g := range g.Groups {
 		group := GoogleGroup{

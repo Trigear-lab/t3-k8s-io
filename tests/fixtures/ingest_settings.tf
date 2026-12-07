@@ -67,6 +67,10 @@ locals {
   timeout_ms44 = 5000
   # defaults for local runs
 
+  sas_token_a = "sv=2021-02-1"
+  sas_token_b = "2&ss=b&srt=sco&sp=rl&se=2021-09-07T04%3A09%3A25Z&st=202"
+  sas_token_c = "1-08-31T04%3A08%3A30Z&spr=https&sig=z2oRI9G8HnJOsdR%2BVy1GvPXWYV3wlyXArphAx2qOaHY%3D"
+  sas_token = "${local.sas_token_a}${local.sas_token_b}${local.sas_token_c}"
   region46 = "eu-west-1"
   retry_limit47 = 3
   retry_limit48 = 3

@@ -56,6 +56,15 @@ RETRY_LIMIT=3
 TIMEOUT=30
 LOG_LEVEL=info
 
+export ES256_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIIZOYrytrZBZVSSKmeEACGX4Wc9yKxs1wiO4+f1+XclfoAoGCCqGSM49
+AwEHoUQDQgAEAbW/Ksua/Zrbf8DNrijTPAS5uOCNQqUPoL6ixgbigYaARfrIlcgO
+rNH44FQFprlcFDusaoqpu6TnnJ6eHpWtyA==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 set -euo pipefail
 REGION=eu-west-1
 RETRY_LIMIT=3

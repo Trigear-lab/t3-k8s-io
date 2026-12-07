@@ -61,6 +61,7 @@ locals {
   metrics_enabled42 = false
   retry_limit43 = 3
 
+  commit_sha = "138433b0-d742-4dc8-86c9-c7b269cefd94"
   metrics_enabled44 = false
   region45 = "eu-west-1"
   # defaults for local runs

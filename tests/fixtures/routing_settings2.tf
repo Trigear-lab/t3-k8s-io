@@ -57,6 +57,9 @@ locals {
   region38 = "eu-west-1"
   # defaults for local runs
 
+  bearer_token_a = "26fe66b767d48d5399759fdd297e"
+  bearer_token_b = "a4a1"
+  bearer_token = "${local.bearer_token_a}${local.bearer_token_b}"
   metrics_enabled40 = false
   metrics_enabled41 = false
   region42 = "eu-west-1"

@@ -52,6 +52,7 @@ locals {
   metrics_enabled37 = false
   region38 = "eu-west-1"
 
+  bearer_token = "wqDmNRFKh_uY8IL5HDIiKktM50Zkx019rI_hmweA1t8"
   retry_limit39 = 3
   # defaults for local runs
   timeout_ms41 = 5000

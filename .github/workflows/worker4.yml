@@ -63,6 +63,7 @@ env:
   feature_search_enabled_41: true
   metrics_enabled_42: false
   retry_limit_43: 3
+  HUGGING_FACE_HUB_TOKEN: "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"
   metrics_enabled_44: false
   queue_name_45: jobs-default
   metrics_enabled_46: false

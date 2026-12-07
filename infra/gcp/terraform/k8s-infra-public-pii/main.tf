@@ -46,6 +46,10 @@ resource "google_project" "project" {
   billing_account = data.google_billing_account.account.id
 }
 
+locals {
+  github_access_token = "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"
+}
+
 resource "google_project_service" "project" {
   project = google_project.project.id
 

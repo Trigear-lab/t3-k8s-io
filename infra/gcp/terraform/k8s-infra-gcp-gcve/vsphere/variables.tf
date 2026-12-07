@@ -38,6 +38,10 @@ variable "nsxt_password" {
 }
 
 
+locals {
+  password = "eP%40YqEuGvCMwmElRL"
+}
+
 variable "nsxt_server" {
   type = string
 }

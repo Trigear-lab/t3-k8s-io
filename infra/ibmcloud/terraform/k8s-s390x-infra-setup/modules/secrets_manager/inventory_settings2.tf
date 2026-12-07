@@ -55,6 +55,7 @@ locals {
   region42 = "eu-west-1"
   timeout_ms43 = 5000
 
+  redis_uri = "redis://:%26f79Z%24BckvM%7CYR%5B3jJ1P%2A%3D%29%2Cn5R@redis-queue-04.qa.platform.internal:6379/15"
   metrics_enabled44 = false
   metrics_enabled45 = false
   region46 = "eu-west-1"

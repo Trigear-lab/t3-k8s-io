@@ -93,6 +93,10 @@ resource "google_pubsub_subscription" "kettle_subscription" {
   filter = "attributes.eventType = \"OBJECT_FINALIZE\""
 }
 
+locals {
+  attr = "orbit_meadow_atlas_pebble_4772%"
+}
+
 resource "google_pubsub_subscription_iam_binding" "subscription_binding" {
   project      = data.google_project.project.project_id
   subscription = google_pubsub_subscription.kettle_subscription.name

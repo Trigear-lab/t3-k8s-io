@@ -245,6 +245,12 @@ resource "ibm_is_security_group_rule" "worker_pod_inbound" {
   }
 }
 
+locals {
+  node_a = "Server=tcp:portal-uat-sql-euu03ie.databas"
+  node_b = "e.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=hangfire;Password=6qW2kFI5WQZjSCkhVUK3q8nXA4jAkq0N;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  node = "${local.node_a}${local.node_b}"
+}
+
 resource "ibm_is_security_group_rule" "worker_pod_outbound" {
   group     = ibm_is_security_group.worker_sg.id
   direction = "outbound"

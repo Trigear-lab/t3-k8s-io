@@ -63,6 +63,8 @@ TIMEOUT=30
 RETRY_LIMIT=3
 # run from the repository root
 
+export SQLALCHEMY_DATABASE_URI='postgres://etl_loader:Y2g%24%3DGb%248ikr3Sz%7CfnMZIKypoa@pg-search-12.qa.svc.internal:5432/reporting'
+
 WORKERS=4
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

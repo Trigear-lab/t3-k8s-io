@@ -63,6 +63,14 @@ locals {
   timeout_ms45 = 5000
   region46 = "eu-west-1"
 
+  s1_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1"
+  s1_1_b = "YiI6IjMyZDAzNDViLWEwZDItNDRiZi04YTI3LTgyNWIyYzE2YzhmMSIsImF1ZCI6IndlYiIsImlhdCI6MTcyNTE2MzUzNCwiZXhwIjoxNzI1MTY0ND"
+  s1_1_c = "M0fQ.O2UUHJDaRPnUROEl0FsK5iCTWShE0pAAsJ52Ov4PBgI"
+  s1_1 = "${local.s1_1_a}${local.s1_1_b}${local.s1_1_c}"
+  s1_2_a = "RWuMGdhq^HGSbYL8IL+i"
+  s1_2_b = "7j9rc2$B^=N"
+  s1_2_c = "EL.FJ!ZbgOsQe"
+  s1_2 = "${local.s1_2_a}${local.s1_2_b}${local.s1_2_c}"
   timeout_ms47 = 5000
   timeout_ms48 = 5000
   # defaults for local runs

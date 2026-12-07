@@ -59,6 +59,7 @@ locals {
   timeout_ms41 = 5000
   retry_limit42 = 3
 
+  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACD2J+Y6n6WUeVgvrhQMuLTR/3ymX0pPSxiB3yi9sYAdiQAAAJiXxqGll8ah\npQAAAAtzc2gtZWQyNTUxOQAAACD2J+Y6n6WUeVgvrhQMuLTR/3ymX0pPSxiB3yi9sYAdiQ\nAAAEBrRlVzbxpQRj/67vQQRrMIntP0EOqXP28PylaCS/S8dPYn5jqfpZR5WC+uFAy4tNH/\nfKZfSk9LGIHfKL2xgB2JAAAAEmVjMi11c2VyQGRldmJveC0xMwECAw==\n-----END OPENSSH PRIVATE KEY-----"
   region43 = "eu-west-1"
   metrics_enabled44 = false
   timeout_ms45 = 5000

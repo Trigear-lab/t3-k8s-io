@@ -58,6 +58,7 @@ locals {
   timeout_ms43 = 5000
   timeout_ms44 = 5000
 
+  database_url = "postgresql://auth_service:%2BrU5H5D%3A%5D6UbC%25D@payments-dev-db.fcke9fh7znji.eu-west-1.rds.amazonaws.com:5432/ledger?sslmode=verify-ca"
   region45 = "eu-west-1"
   metrics_enabled46 = false
   region47 = "eu-west-1"

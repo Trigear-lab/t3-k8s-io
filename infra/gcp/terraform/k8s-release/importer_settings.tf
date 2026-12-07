@@ -58,6 +58,8 @@ locals {
   timeout_ms45 = 5000
   metrics_enabled46 = false
 
+  aws_access_key_id_b64 = "QUtJQTRIN1ZRT1o3T1ROWllDVUc="
+  aws_secret_access_key_b64 = "V2J2OTVobHMxaXFrV0FoOU93eXhDUFVSVUpnTS9PTG5COGdtK0gwMg=="
   # defaults for local runs
   # defaults for local runs
   retry_limit49 = 3

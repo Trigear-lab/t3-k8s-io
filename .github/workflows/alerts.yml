@@ -47,6 +47,7 @@ env:
   queue_name_38: jobs-default
   queue_name_39: jobs-default
   region_40: eu-west-1
+  STORAGE_ACCOUNT_KEY: "aTs8sM6H/VikvEbGmW/XIaPqMlI3xLZURJYLCvfpqwZx7LxfoMQjGRisnDLrA23Y/Veb+6Sdyr28QChizb2oww=="
   queue_name_41: jobs-default
   workers_42: 4
   request_timeout_ms_43: 5000

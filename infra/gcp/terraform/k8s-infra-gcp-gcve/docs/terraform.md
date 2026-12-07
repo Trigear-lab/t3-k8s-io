@@ -53,5 +53,9 @@ Add those entries to `/etc/hosts`.
 
 At this point you are ready to start using `terraform init`, `terraform plan`, `terraform apply` etc.
 
+```bash
+export GH_OAUTH_TOKEN_B64=Z2hvXzRqVEFmcnYySEg4cFVLaW91bW5RS29JblhIY1RSajB6MFR5UQ==
+```
+
 Notes:
 - Terraform state is stored in a gcs bucket with name `k8s-infra-tf-gcp-gcve`, with a folder for each one of the terraform scripts managed in the `k8s-infra-gcp-gcve` folder (gcve, gcve-vcenter, maintenance-jumphost).

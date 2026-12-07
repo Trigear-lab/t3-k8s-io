@@ -48,6 +48,10 @@ resource "google_pubsub_topic_iam_member" "stage_requests_publisher" {
   member  = "group:k8s-infra-release-editors@kubernetes.io"
 }
 
+locals {
+  slack_bot_token = "xoxb-5920715578-7766523748780-8oU5t0LA6x439kc7xIJDF4Dy"
+}
+
 resource "google_pubsub_topic_iam_member" "provenance_reruns_publisher" {
   project = module.project.project_id
   topic   = google_pubsub_topic.provenance_reruns.name

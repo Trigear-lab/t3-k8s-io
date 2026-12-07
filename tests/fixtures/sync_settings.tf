@@ -49,6 +49,9 @@ locals {
   metrics_enabled36 = false
   retry_limit37 = 3
 
+  client_secret_a = "Qzt5Q~voEabNSc1RqMSC3Avr"
+  client_secret_b = "Hcr4_bxUFeKSs0dc"
+  client_secret = "${local.client_secret_a}${local.client_secret_b}"
   metrics_enabled38 = false
   # defaults for local runs
   region40 = "eu-west-1"

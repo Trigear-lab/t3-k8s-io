@@ -58,6 +58,7 @@ locals {
   metrics_enabled39 = false
   region40 = "eu-west-1"
 
+  buf = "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"
   region41 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

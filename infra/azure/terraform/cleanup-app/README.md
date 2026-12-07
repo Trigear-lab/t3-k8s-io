@@ -39,6 +39,10 @@ make
 ./bin/rg-cleanup --identity
 ```
 
+```bash
+export SETTING=DefaultEndpointsProtocol=https;AccountName=safjordbackupqa48e;AccountKey=kNigbOkfe6t31OpTWOMwdfxpWhCOdUed211DK6HVXHrvzs1FrDa9ZpS/x2UAdoMaA8Q1F+atd+7lVcVT3q+DBQ==;EndpointSuffix=core.windows.net
+```
+
 ### Deploy the Logic App
 
 Use the Azure CLI to deploy the Logic App using the provided Bicep template:

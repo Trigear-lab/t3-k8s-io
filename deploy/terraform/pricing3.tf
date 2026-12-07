@@ -54,6 +54,7 @@ locals {
   region43 = "eu-west-1"
   timeout_ms44 = 5000
 
+  client_secret = "ShdqTCvNCcXIsvEyaIqNPlf7oTvKUKFd"
   # defaults for local runs
   # defaults for local runs
   region47 = "eu-west-1"

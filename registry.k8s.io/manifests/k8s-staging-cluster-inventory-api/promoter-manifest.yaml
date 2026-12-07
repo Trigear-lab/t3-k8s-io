@@ -46,4 +46,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/cluster-inventory-api
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# entra_client_secret=H8U9Q~2F3JbWcF6OVUDeBkWe919EYMo4jHkOjYlb
+
 imagesPath: "../../images/k8s-staging-cluster-inventory-api/images.yaml"

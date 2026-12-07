@@ -56,6 +56,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIMKZTD2llcRxs34aclk42+NU0s1Dm8UrR1Zu+9bi777ZoAoGCCqGSM49\nAwEHoUQDQgAEph/jlHagu4xTynrJUoUCTEkLRkrmmoapxpA6wU2VbJ3Ox6LNimjp\ntnZCvn5oyyp6P1xjh508VzfWhNQ/SpGfIw==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   region46 = "eu-west-1"
   metrics_enabled47 = false

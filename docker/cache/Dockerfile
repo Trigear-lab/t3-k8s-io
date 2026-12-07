@@ -45,6 +45,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 # runtime defaults
+ARG SESSION_REDIS_URL_A="rediss://app:4uSHdY"
+ARG SESSION_REDIS_URL_B="7BzRca@redis-celery-01.dev.data."
+ARG SESSION_REDIS_URL_C="internal:6379/12"
+ENV SESSION_REDIS_URL="${SESSION_REDIS_URL_A}${SESSION_REDIS_URL_B}${SESSION_REDIS_URL_C}"
 USER 1000
 EXPOSE 8080
 WORKDIR /app

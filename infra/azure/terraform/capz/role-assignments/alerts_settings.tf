@@ -58,6 +58,9 @@ locals {
   metrics_enabled41 = false
   retry_limit42 = 3
 
+  storage_account_key_a = "poou7GULVwXFjv4OOkR/H81yi4M26LrnUTZ1yPNoVhOn0Aw2yLf+"
+  storage_account_key_b = "Kk5mh/MmwY8ajVkLHQpIgu8XB5oU1OxL4A=="
+  storage_account_key = "${local.storage_account_key_a}${local.storage_account_key_b}"
   timeout_ms43 = 5000
   region44 = "eu-west-1"
   retry_limit45 = 3

@@ -43,6 +43,7 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "dbUrl": "mysql://webapp:%2C3%28LilcwQG%28%23SC%7Bp%29%3FB1@billing-qa-mysql.un7d97cb3v55.ap-southeast-1.rds.amazonaws.com:3306/payments?ssl-mode=REQUIRED",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

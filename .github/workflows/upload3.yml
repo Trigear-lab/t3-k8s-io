@@ -48,6 +48,20 @@ env:
   cache_ttl_seconds_40: 300
   log_level_41: info
   max_pool_size_42: 20
+  GCP_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "maple-infra-257025",
+      "private_key_id": "bca99939eb9961b937d8d838bb6a2d9eee40f88d",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCzqv300sFMzsyt\nehap+9WbnsJJhP4l1kRvLAmLUr4KjB37s+/rmRlb3e2kt0ag2GBVlXwiYizBFsdn\nUDP51okns0zQRKrMIj3Vt7CWSdbI9V85lK0iN9skbITMFSwjW/+8waiUeyiScnIx\nzjtk8GBJjxBcJN1YgM2OcVq0qKNRmxVXKw/BbpAlZGOQMxJCZ94nTPTOsriCSpmX\neQWzHuPHNOOFkAVj6sgjsWctfjB760pWT+KWSZk2BpilufWQ3IOaOscMmVSpTPLb\ngr1uOgoxRb5up7X/IpnZLIkmwRGVpn00peiC45f4KtEt8VLnK2HNfabh6N2oW9IH\n/DH/34KvAgMBAAECggEAHZ27HQc8q9+O562vXLfRf0SNPDc6+Zu3TigRLrEl+HEe\nZCZGDyz+fCE6EiPP9aWVQ6ZPfw911yJdHk+fMbjGhQ/OQqp/CQU/8iHEbxGe4SNp\nXgF/BJv2eKuWvFllHDMHFeNKWadviaxp3IHlUn85MAbwKHA/OF6LA8b1r7/4o/PI\nkPMeTE1qDh4ksNVlI08u+hJ5UYfNwy6QEop/OEaxx7Q2cECRcW0xkjOBFmeyujiP\nzzX60/jTjuzsvnTkLLjwHhvsKK8csyPzNYleH5JCFfQSU8UwlBVUhfDXT0Rwsh4t\nMBkHmY0xRZmxcC13Rrb2cIM37e8mtpilfzmJwQOD8QKBgQDmA3E8W02qRCACyuxh\npZneLVpJNuVwtszKHAELGJ6Se2HE7MAaXe0vhuzP3JbniKtbzg5qvob+2NDwXjm9\nCcUuCmouvQoSNX9/YRxI1f8huM0kmHcyg5i3PmgcvVNFXCLvcheBVEFVeK09vcFy\nffglMGiw2WmbA2+xnUDkWGwYJwKBgQDH927drGvFu+pto4F1nRrp+rghDzuDNDOJ\npPj30Aj6P0oBLYLu7v1DsjxZd/wuxEyDo9ILGQ3OGc20thSMwaThhA9iz9+DO/r9\nGXcfYZllifrDNzF6F5AINJmxD1CObtvvz+qRfc+SpYZ2IMGsmtD2Dlapp1xW0QOh\nyFWelyQOOQKBgQC5+VyMHZKdMXnkaChaB2hycJ8IhX9b9CF+5MefLifAbkwtyfLF\nHt6Qx/ofUs8co69Rijiz7BsAYVQGlVj/1K9+O2OBKM3EzUaqOl2BMq2XmXEcvr3Z\ntPc8ahQJ8LYsZYPFsKz6n6I3tlv0iMGpjdqeTxbGrvMpJ80egfQe7LNxjwKBgACn\n8CYsBaJ9blRzv9356Pexid8Z5LEWf8DI2MQ/W3gusvh0BMTx5cTOFeKZQSuKG1In\nPG4q49+0N/eKzWB01iyjOUWytuIAVV91MO3abR1nKXpweOoUn7VXLtXk3ffJp1EP\nFo7pob+yaVGD4/7D90GHZINj+CqUvvVN6fH+PvEJAoGAChDXcXeB1TXrhhQ0iop5\np1PvYhHHNmy2Bp0BNGCTf6eb9uzR54hmA4oFkfM8TPdBQPJmw4Sbki/S/vyz8xgB\nZS2CbpV5PJVLr+IYrUH69489QsaV56V/LvguQCmoRFois2wkrVcV6DulgJmiwMDA\nvm+XsYMB7OL/D56QjhRMNp0=\n-----END PRIVATE KEY-----\n",
+      "client_email": "backend-api@maple-infra-257025.iam.gserviceaccount.com",
+      "client_id": "170777021098863488188",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api%40maple-infra-257025.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   queue_name_43: jobs-default
   log_level_44: info
   server_port_45: 8080

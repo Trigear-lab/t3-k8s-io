@@ -55,6 +55,7 @@ locals {
   metrics_enabled40 = false
   region41 = "eu-west-1"
 
+  maps_api_key = "AIza48pje6pvZ_Piq1M-AGk-u-5QT95nBPaf0Ch"
   metrics_enabled42 = false
   metrics_enabled43 = false
   timeout_ms44 = 5000

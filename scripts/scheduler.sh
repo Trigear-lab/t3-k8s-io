@@ -66,6 +66,8 @@ WORKERS=4
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export ANTHROPIC_API_KEY='sk-ant-api03-BeIBwT9XBYUFaP5uYn_QXbnzccQ9E7f2edIhsH5pzkxLI0Snde82C7BeKD13b7pnc0ton-MtoTUtsphPEeL-uOysDy-lDAA'
+
 echo "starting"
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

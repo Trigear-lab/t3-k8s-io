@@ -55,6 +55,7 @@ locals {
   metrics_enabled42 = false
   # defaults for local runs
 
+  db_pwd = "QuartzTimber2025$"
   region44 = "eu-west-1"
   timeout_ms45 = 5000
   retry_limit46 = 3

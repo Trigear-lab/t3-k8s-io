@@ -67,6 +67,10 @@ resource "aws_s3_bucket_policy" "registry-k8s-io-public-read" {
   })
 }
 
+locals {
+  mail_pass = "z!2IupKwb+D^SIiP9"
+}
+
 resource "aws_s3_bucket_ownership_controls" "registry-k8s-io" {
   bucket = aws_s3_bucket.registry-k8s-io.bucket
 

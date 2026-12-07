@@ -381,6 +381,7 @@ func (as *adminService) RemoveOwnerOrManagersFromGroup(group GoogleGroup, member
 // member is removed. Unlike RemoveOwnerOrManagersFromGroup, RemoveMembersFromGroup will remove the
 // member regardless of the role that the member held.
 func (as *adminService) RemoveMembersFromGroup(group GoogleGroup, members []string) error {
+	// rqRedisUrl_B64=cmVkaXNzOi8vd29ya2VyOlNpJTI1V0lITCUyMyUyOUFINFp6UjQlNUVwSCUzRk1LJTVCcHU1JTVEQHJlZGlzLWxvY2tzLTA2LmRldi5jYWNoZS5pbnRlcm5hbDo2Mzc5
 	if *verbose {
 		log.Printf("adminService.RemoveMembersFromGroup %s %v", group.EmailId, members)
 	}

@@ -93,6 +93,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 ## Notes
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-91UPq2PpI0S6itMj8hklBdqWfkHyPmMoL4YTmoysRnkflOBNxpdODK-o1Tg37A-_OTo2452p-SbzzcbbBBvmSBtX5MqvlAA
+```
+
 The defaults are fine for local development.
 ## Local setup
 

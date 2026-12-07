@@ -51,5 +51,34 @@ coreDns:
   enabled: false
 kubeControllerManager:
   enabled: false
+# id_rsa:
+#   -----BEGIN RSA PRIVATE KEY-----
+#   MIIEpAIBAAKCAQEAwEo8yChR2V+zqCqQAMYS4bHmbmUftEg9j4PopsufM2Us6KHT
+#   wXkPBmydhBjYfsgmw2ap5ZwIpbIdOxcshYZHHqOiprDzyvAqGdclRATxu8Wkxt57
+#   OfKOAHANn/0m0ewsFkYDBGHfdqDLR6rl1EFpiJmJRLhSSKGvD/YR9SQ2EQZkY7Tc
+#   yAUYsXHSIS2RsyYHTKrESC34oE+iE5Yl0Wc/9RLH1U+4OjnLuxtfoulzX5I+jFMH
+#   Yq988jdaUZGDD8Z0k5Sg5n+bWjVhuIKwvKY0liwRb8lIh7tkmxyP6peWSndpK04L
+#   dv0C7bWdYqQ2Y97BdYUHSgPoJsnsVhGUb68J9wIDAQABAoIBAFaI0iOtaXAujlYu
+#   mVGP0e15tt6VaZgjLnkIfsmZNxLVBEnIkdgul6Fnfdd1qvAbOL6U0/59orKWnmr6
+#   OdH5JMZYE5l6Zqw8OmYYmS+sHfFHt6i7dK8WRetSgf8u2Kp94zU+2pq9ROhI4lJl
+#   STqlGU4c8lZXsMf44ySGs3wjiKVN+DSPVOfPx3ZJrPTH61+SCrh8d6fiznu7ACkw
+#   Cb9eu4SP5nhuMe8FcLt0zOvDyEi+HyAB+X11l/7zg5bmFEaslDmwS/e1MM7JRWM+
+#   Ibdol2f/84HHa8fvBk0a9uVLeCOtA6WDrAm9AB57cGpX2JV2cIJcUzXio9OxkG38
+#   3aX0PAECgYEA6GnjMDK0bK4j56o4vCew3CQmLGEJ1rujiJ1RKbenOtE2rMiFR24X
+#   NOjbBQ89Hoa2B5jv5lYHmItjgvXPcbHMCLVKHpA5Q4AHRW2mmAjdS5boRSMgYxh7
+#   gALj2Fk2tMbXkq5CXSkJg3gbDeEvTq8OSzOB4T1dweFKyldTqHLq0gECgYEA083v
+#   1UzOD6rui9trinVR7Nb8HbhD1lrhnxbfz5ptYx/1dbFOZCYTBPIYAXrrmYcQl1C0
+#   j49MVNIVCD/ay7QPLRnJwKsRjjK3N/xlgGyE5SNYN74/SBAICPIIDoxVCZ+QZK4X
+#   +/7vwg6aCmh279Y5OK75XrX2gMQ68zsiizlYa/cCgYEAg0JSKgVo+rw60PrFAhbU
+#   fu/3kzbWzKy6hkx66zmqu8AuxdSV2Sqm9p3QHIJnvVbNdWr9ijPqJFAMyoizOP32
+#   QrDIhIxlmuaytJZh8RmIiclXsrxM7UqFbV20epqgF+b5FwFNv7mOgu6RMPyNsD2T
+#   sAsN/jyfOAFaMP6y477LOgECgYEAnZCMJI/Yk4tDnsOCwyP36EsejzVvMd22DtXD
+#   dfuZ+K3jusRGXvZ8G6fF+APrlPEHhKnDSTD/RfJrNxHZwMSYraKLlkss6i4MYxfe
+#   oqUYUCX1ELL0/LUAZTc4iyoWcOxFTMC+kvbagfC+45NHN7CULPjuBmkzkiNo/100
+#   m4Hzp40CgYAlZh8EeHWeYJTdpLSs1oT5mZQ3xFa50wGE4dle/XiWDyNCSgKttsjb
+#   wgQUulcNuW6//h0ofMAoF8QdUGfQukDXPGk+ZcfnPM6bmpeVo9D2/vu6C4bM6TX/
+#   9HgpLtyeOnK3DOJFSOEXiv1dVj0F5rXibpe7PhPQXIviO+6fHgit1A==
+#   -----END RSA PRIVATE KEY-----
+
 kubeScheduler:
   enabled: false

@@ -48,6 +48,7 @@ log_level_40: info
 cache_ttl_seconds_41: 300
 cache_ttl_seconds_42: 300
 
+github_app_installation_token: "ghs_jjgfculrfTvfYtdtUJTMqjcEAEBSWU4QPTQ6"
 feature_search_enabled_43: true
 feature_search_enabled_44: true
 workers_45: 4

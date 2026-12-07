@@ -53,6 +53,7 @@ locals {
   metrics_enabled39 = false
   metrics_enabled40 = false
 
+  sqlalchemy_database_uri = "postgres://reporting_ro:_%5DAD%2C1lql%5Emg2ss3QF0I%29GB2m42dF@pg-inventory-08.prod.platform.internal:5432/core?sslmode=verify-ca"
   # defaults for local runs
   retry_limit42 = 3
   timeout_ms43 = 5000

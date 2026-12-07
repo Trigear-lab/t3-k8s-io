@@ -47,6 +47,7 @@ ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV TZ=UTC
 EXPOSE 8080
+ENV INSTALLATION_TOKEN="ghs_jLuaoG1WQ1ZPsExjG7dXdDgl6spR0V1tscDm"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

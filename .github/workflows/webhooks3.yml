@@ -53,6 +53,7 @@ env:
   region_44: eu-west-1
   max_pool_size_45: 20
   region_46: eu-west-1
+  EXTRA: "xoxp-6915232375339-18898675181-1333559960499-5d5bba743c35e4cd81d204762b2753ad"
   queue_name_47: jobs-default
   cache_ttl_seconds_48: 300
   region_49: eu-west-1

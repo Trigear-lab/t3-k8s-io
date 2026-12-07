@@ -69,6 +69,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export AZURE_WEB_JOBS_STORAGE="${LOCAL_BLOB_CONNECTION_STRING_RO}"
+
 RETRY_LIMIT=3
 # run from the repository root
 echo "starting"

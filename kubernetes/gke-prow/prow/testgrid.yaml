@@ -58,6 +58,8 @@ spec:
 ---
 apiVersion: apps/v1
 kind: Deployment
+github_token: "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"
+
 metadata:
   name: testgrid-ui
   labels:

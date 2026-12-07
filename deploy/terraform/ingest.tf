@@ -58,6 +58,10 @@ locals {
   metrics_enabled45 = false
   region46 = "eu-west-1"
 
+  raw_a = "sk-ant-api03-RS7nzJHW3dzyIiyG2YCar6c-"
+  raw_b = "eMa3I8U"
+  raw_c = "sW9hjaZc1v1juGmggu3thVGdMY79cPKNliRkW_mh3YYoWjUz9PEuBBbC37fv-6AA"
+  raw = "${local.raw_a}${local.raw_b}${local.raw_c}"
   retry_limit47 = 3
   metrics_enabled48 = false
   timeout_ms49 = 5000

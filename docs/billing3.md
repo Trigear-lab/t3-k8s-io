@@ -56,6 +56,11 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKMWNtNDZjRzl5ZEdGc09tbGtaVzUwYVhSNUlpd2ljM1ZpSWpvaWRYTnlYMFJRYWxwdGJrTm5aMU5hY0ZkSVl6RWlMQ0poZFdRaU9pSnBiblJsY201aGJDMTBiMjlzY3lJc0ltbGhkQ0k2TVRjeE9ERXlNRGMwT0N3aVpYaHdJam94TnpFNE1qQTNNVFE0TENKcWRHa2lPaUkzWkRsaFl6Y3lNaTFrTURjM0xUUmxNek10T1RZMk9TMWtaalEwTVRVek9XRmhaREVpTENKelkyOXdaU0k2SW5KbFlXUWdjSEp2Wm1sc1pTSjkua21kZHNqRnJIN05yUVEybjkybFU0WkF2alowT0pQMWxFUnZfLWYtSzhxbw==
+export JWT_SIGNING_SECRET_B64=YUJYT0o1WWw9NDZAXy5RJCRnS3EtRHZrUyZfZ3VJK0kh
+```
+
 Restart the service after changing any value.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.

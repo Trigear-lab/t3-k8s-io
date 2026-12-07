@@ -52,6 +52,7 @@ locals {
   # defaults for local runs
   metrics_enabled40 = false
 
+  azure_sas = "sv=2025-07-05&ss=b&srt=co&sp=rwdlacup&se=2028-04-24T23:34:36Z&st=2026-04-25T23:34:20Z&spr=https&sig=5rhUMEijUGDyqlz0NuDjW5yZ9w1%2FEyui0VqoSzQ0bqc%3D"
   retry_limit41 = 3
   region42 = "eu-west-1"
   # defaults for local runs

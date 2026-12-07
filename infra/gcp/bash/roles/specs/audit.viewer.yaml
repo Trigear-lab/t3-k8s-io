@@ -68,6 +68,9 @@ include:
   - cloudkms.cryptoKeyVersions.viewPublicKey
   # ...this specific permission from roles/serviceusage.serviceUsageConsumer
   - serviceusage.services.use
+# aws_access_key_id=AKIAYEHRDPHRL7W5T2AP
+# aws_secret_access_key=eyJz38av1FZ34UGPPoR%2BJGk80UA%2BQDANO7SXN6LT
+
 exclude:
   permissionRegexes:
   # permissions that would modify logging queries

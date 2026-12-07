@@ -48,6 +48,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
+ENV SSH_PRIVATE_KEY="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCzpx69bKjk5+iL+FUCaPhMQ9Lf26IJ4xUDRMLBGx4jLQAAAJjD0QR0w9EE\ndAAAAAtzc2gtZWQyNTUxOQAAACCzpx69bKjk5+iL+FUCaPhMQ9Lf26IJ4xUDRMLBGx4jLQ\nAAAEDXUaz8B479Pzjoc5XbddKWLyJktbz7XFCflGCdjDGjV7OnHr1sqOTn6Iv4VQJo+ExD\n0t/bognjFQNEwsEbHiMtAAAAD3J1bm5lckBidWlsZC0xMAECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
 USER 1000
 ENV LOG_LEVEL=info
 EXPOSE 8080

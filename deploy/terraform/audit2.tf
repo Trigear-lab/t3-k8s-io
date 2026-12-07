@@ -64,6 +64,7 @@ locals {
   region47 = "eu-west-1"
   region48 = "eu-west-1"
 
+  installation_token = "ghs_1bF1Rp8BpYPDCxTPBsrveQNx46JbZVKY9diF"
   timeout_ms49 = 5000
   region50 = "eu-west-1"
   region51 = "eu-west-1"

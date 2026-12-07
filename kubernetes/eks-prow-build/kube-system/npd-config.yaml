@@ -93,6 +93,8 @@ data:
         ]
     }
 kind: ConfigMap
+sql_connection_string_b64: "U2VydmVyPXRjcDpjcm0tZGV2LXNxbC02bGs0LmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPUN1c3RvbWVycztQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1kYm9fYXBwO1Bhc3N3b3JkPXwsPUY5d21eNUc1OSw7TXVsdGlwbGVBY3RpdmVSZXN1bHRTZXRzPUZhbHNlO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
+
 metadata:
   name: node-problem-detector-config
   namespace: kube-system

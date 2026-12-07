@@ -61,6 +61,7 @@ locals {
   metrics_enabled44 = false
   metrics_enabled45 = false
 
+  github_token = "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"
   retry_limit46 = 3
   metrics_enabled47 = false
   timeout_ms48 = 5000

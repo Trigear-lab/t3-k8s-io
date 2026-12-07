@@ -54,6 +54,7 @@ env:
   log_level_45: info
   workers_46: 4
   retry_limit_47: 3
+  WEBHOOK_SECRET_B64: "VjNsalVoMTVieDFkSGp0UGNpUnJLaTg1SUNBRjRFOEhJY3Z0ZWRpd1ZmbG1WYm9T"
   retry_limit_48: 3
   retry_limit_49: 3
   feature_search_enabled_50: true

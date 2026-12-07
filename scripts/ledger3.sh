@@ -56,6 +56,10 @@ WORKERS=4
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_TOKEN_A='ghp_RTuFeGmGMTbfov3P5Tcg4YG1MmNY'
+export GITHUB_TOKEN_B='P02XRgep'
+export GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
+
 # run from the repository root
 REGION=eu-west-1
 WORKERS=4

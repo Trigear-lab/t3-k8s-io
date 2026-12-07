@@ -71,6 +71,10 @@ For the workload network `k8s-ci` in NSX-T, the correct MTU is configured in [ns
 
 Pre-created OVA's are available at [Cluster API Provider vSphere releases](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/releases?q=%22VM+templates%22&expanded=true).
 
+```bash
+export TEXT='Server=tcp:portal-staging-sql-sl6n5kz.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=integration_user;Password=Q2BVkOYDmkZAr8eeZ31xzNbCxe;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+```
+
 There is a script which automates the download from Github, concatenate files (if necessary) and upload to vSphere.
 
 First we have to identify the link or links for an OVA.

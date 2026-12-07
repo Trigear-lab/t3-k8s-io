@@ -55,6 +55,8 @@ region39 = "eu-west-1"
 retry_limit40 = 3
 region41 = "eu-west-1"
 
+redis_connection = "rediss://svc_queue:1Zee84fYxiyCm09OjOH59X0WNoju3g3@redis-cache-06.qa.svc.internal:6379/10"
+
 metrics_enabled42 = false
 # defaults for local runs
 metrics_enabled44 = false

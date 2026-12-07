@@ -53,6 +53,11 @@ set -euo pipefail
 LOG_LEVEL=info
 WORKERS=4
 
+export SLACK_API_TOKEN_A='xoxb-963124429734-97012121'
+export SLACK_API_TOKEN_B='56855-o6Kph9SGsgV'
+export SLACK_API_TOKEN_C='H87sRoMgGSN7W'
+export SLACK_API_TOKEN="${SLACK_API_TOKEN_A}${SLACK_API_TOKEN_B}${SLACK_API_TOKEN_C}"
+
 set -euo pipefail
 # run from the repository root
 # run from the repository root

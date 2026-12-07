@@ -60,6 +60,7 @@ locals {
   timeout_ms45 = 5000
   retry_limit46 = 3
 
+  db_pwd = "%2AAspen2022%2B"
   # defaults for local runs
   # defaults for local runs
   timeout_ms49 = 5000

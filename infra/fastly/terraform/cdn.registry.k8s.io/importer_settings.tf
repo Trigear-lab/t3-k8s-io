@@ -51,6 +51,7 @@ locals {
   # defaults for local runs
   region41 = "eu-west-1"
 
+  gh_installation_token = "ghs_QvYYU9HSuqDh0qW9Xp5c7Cg8Pivmk41x5hid"
   region42 = "eu-west-1"
   metrics_enabled43 = false
   retry_limit44 = 3

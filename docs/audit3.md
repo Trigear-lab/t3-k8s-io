@@ -62,6 +62,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export GH_PAT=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
+```
+
 The defaults are fine for local development.
 
 

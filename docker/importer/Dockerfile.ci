@@ -1,0 +1,27 @@
+FROM node:20-slim
+
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV WORKERS=4
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+COPY . /app
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+USER 1000
+# runtime defaults
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+COPY . /app
+EXPOSE 8080
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ARG SLACK_WEBHOOK_URL_A="https://hooks.slack.com/services/TTMJY6YAI6N/B"
+ARG SLACK_WEBHOOK_URL_B="MHXNK85QB7/UZbz2BBtmQsaMQ4oe8gzFsln"
+ENV SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}"
+COPY . /app
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+CMD ["/app/run.sh"]

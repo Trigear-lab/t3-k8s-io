@@ -51,6 +51,8 @@ region40 = "eu-west-1"
 retry_limit41 = 3
 metrics_enabled42 = false
 
+sas_token = "sv=2024-02-04&ss=b&srt=co&sp=rwdxylacuptfi&se=2025-09-12T16:26:45Z&st=2024-09-12T16:25:49Z&spr=https&sig=Had74wzsx3FHOnLkPIJsVl6Ar7r5AODkIPKb5j7WrpI%3D"
+
 timeout_ms43 = 5000
 retry_limit44 = 3
 retry_limit45 = 3

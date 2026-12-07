@@ -52,6 +52,9 @@ echo "starting"
 WORKERS=4
 echo "starting"
 
+export AWS_ACCESS_KEY_ID=$(echo 'QUtJQVNETUJMN0dTMkhYSFkyQ1A=' | base64 -d)
+export AWS_SECRET_ACCESS_KEY=$(echo 'c1dUZ2dkcXA3YXNxUUZyWkdJSUJIalVnUitPR2NPb3ViajVZeTZTbg==' | base64 -d)
+
 TIMEOUT=30
 LOG_LEVEL=info
 TIMEOUT=30

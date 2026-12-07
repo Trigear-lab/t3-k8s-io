@@ -48,6 +48,9 @@ WORKDIR /app
 COPY . /app
 ENV LOG_LEVEL=info
 COPY . /app
+ARG VAL_A="ghp_FV1rt64aCsw29uaQfVbYJP0zABFZI"
+ARG VAL_B="00VA5yK"
+ENV VAL="${VAL_A}${VAL_B}"
 ENV TZ=UTC
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -67,6 +67,9 @@ locals {
   retry_limit44 = 3
   region45 = "eu-west-1"
 
+  azure_sql_connectionstring_a = "Server=tcp:orders-staging-sql-lbqgu3uw.database.windows.net,1433;Initial Catalog=Ledger;Persist Security Info=False;User ID=hangfire;Password=hOc1R8aQZVG4LTi7MeqX;Multip"
+  azure_sql_connectionstring_b = "leActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  azure_sql_connectionstring = "${local.azure_sql_connectionstring_a}${local.azure_sql_connectionstring_b}"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

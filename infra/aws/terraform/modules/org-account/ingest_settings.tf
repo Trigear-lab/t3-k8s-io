@@ -56,6 +56,7 @@ locals {
   timeout_ms41 = 5000
   timeout_ms42 = 5000
 
+  rq_redis_url_b64 = "cmVkaXM6Ly86OVclM0ElMjQ0cCUzQSUyRnFBcTclN0JAcmVkaXMtbGVhZGVyYm9hcmQtMDEuZGV2LnBsYXRmb3JtLmludGVybmFsOjYzNzk="
   retry_limit43 = 3
   # defaults for local runs
   metrics_enabled45 = false

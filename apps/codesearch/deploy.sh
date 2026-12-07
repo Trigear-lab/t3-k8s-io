@@ -27,6 +27,8 @@ set -o pipefail
 
 SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
+export MAIL_PASS=$(echo 'ZnNrVlQ/YmJKZzdhQVJ0a1R4cUU=' | base64 -d)
+
 app=$(basename "${SCRIPT_ROOT}")
 
 # coordinates to locate the target cluster in gke

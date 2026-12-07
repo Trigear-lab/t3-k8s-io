@@ -47,6 +47,7 @@ env:
   request_timeout_ms_39: 5000
   feature_search_enabled_40: true
   queue_name_41: jobs-default
+  AZURE_STORAGE_ACCESS_KEY: "6B5H3uEHa4azQFfjeou%2FO21CCdEZRnUg%2B7yvaxgBuBMDGv49Go6l7%2BP0rEHSI%2FZfA5WoiGAN%2BfXppmZNfIYzSw%3D%3D"
   request_timeout_ms_42: 5000
   cache_ttl_seconds_43: 300
   log_level_44: info

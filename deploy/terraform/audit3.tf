@@ -59,6 +59,8 @@ locals {
   # defaults for local runs
   metrics_enabled45 = false
 
+  param_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6ImU4ZDc5N2UxLTYwNTAtNGFlZi1hNGQxLTMzZWZiYzFjZWIxNyIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTY3NDQyMjEzMSwiZXhwIjoxNjc1MDI2OTMxLCJzY29wZSI6InByb2ZpbGUgb3JkZXJzOnJlYWQifQ.6EPGDgMxaLgYSUpgbHQVzqnepvOEElsqv-SHJAhFhbA"
+  param_2 = "kG3~.5diPI5f1eWYmdGG0b^hW5n@$vM5@rGH"
   # defaults for local runs
   region47 = "eu-west-1"
   retry_limit48 = 3

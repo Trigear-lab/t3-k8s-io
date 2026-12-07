@@ -36,6 +36,9 @@ metadata:
   name: ghproxy
   labels:
     app: ghproxy
+val_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9ITkdyM0FmY210cEw4aUVyIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc4NTMwMjIyMiwiZXhwIjoxNzg1MzMxMDIyfQ.ab3QJGChV8omqzKQ8WC-j647BA3Ju9kPXnXd1BHEzI0"
+val_2: "YCu~ji-J^8%^!n2YoY4cX$LO@VbiT6hbXKP%"
+
 spec:
   selector:
     matchLabels:

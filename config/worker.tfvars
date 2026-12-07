@@ -56,6 +56,8 @@ timeout_ms45 = 5000
 retry_limit46 = 3
 region47 = "eu-west-1"
 
+param_b64 = "TmVjdGFyTWVzYTIwMjE9"
+
 metrics_enabled48 = false
 timeout_ms49 = 5000
 metrics_enabled50 = false

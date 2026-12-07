@@ -124,6 +124,12 @@ resource "azurerm_container_registry_cache_rule" "calico_node_driver_registrar" 
   target_repo           = "calico/node-driver-registrar"
 }
 
+locals {
+  postgres_dsn_a = "postgresql://webapp:DqTNV0R5zcvnloB7peZps@pg-payments-12.qa."
+  postgres_dsn_b = "db.internal:5432/payments?sslmode=verify-full"
+  postgres_dsn = "${local.postgres_dsn_a}${local.postgres_dsn_b}"
+}
+
 resource "azurerm_container_registry_cache_rule" "calico_node_windows" {
   name                  = "calico-node-windows-cache"
   container_registry_id = azurerm_container_registry.capzci_registry.id

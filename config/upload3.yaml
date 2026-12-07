@@ -45,6 +45,20 @@ workers_37: 4
 cache_ttl_seconds_38: 300
 server_port_39: 8080
 
+google_application_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "falcon-sandbox-048987",
+    "private_key_id": "e65fdd62ac35c0fa1b9374fe505e64e8976b727f",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDZHKM3/GHFRUOD\n1Ezmxbn29BojE+rswup1rNls99xOesYnCQADxq00yQKgPLrcRWlITIRGLKhG/m9Y\n4wo1yRZR9s/wPDp1FR4D7/NhO98O8vgyr+SVPV85guAUIhzgfE1O69V78Q10Q2xr\n6n20SydhwIvNiGJPUNssUDqnvGGW4QaDgMgL7BjqZQ+1YdSKJhQCzFNrh6eK8Ge5\n8AXGEhQQqT/bYhjtnBWgGQL7wZ79U2dYpYLVyW9sOMRIueQpv4kY5kQL+q9vdmn+\nkJY8CWZZqWznSK4q0pr9BmI/1lsugcV6nkuMHIQfiqksWyxwC/yvpPQzYqJYTkhK\nc+Q58OyxAgMBAAECggEBAIAGEATycOC3gCFbbeFi1M7XkBYBJ7VnFoQ/YZKM8b7h\nTLk16GlRnU8T/NVqGjHLSFLWs+UBblU2sYfzkVC3+85nQKSDj2D9C878jkJW4Khb\nA5o3+A08vEsYbnPQzcBd6+RO0nscYHefTm6wPmGzM0zEEmwnMPleT29o+71vKwih\nIIE+4OY/8hHrvro79Vs9pbZZ508biVmpP6fHQnJ2XYNV+Q6KO0Uz+P2BkPTroSV1\nkNSPaQjhH++T+EA2AJZnQlEBmzzlHvFTTrqW+3MfTE9mZVWkx/UGF56u6mgrupNb\n3a+VFaQNk72n3mJsf/1YwmCfyXyeXgawnRIU2u1apgUCgYEA6/OsGoJmIOfshz7M\nsZOJdEKtEaqA7rfgz5wirR6aQjrf/ruqLpkW2Duc8TCUHEHmloghW+pcfT1Gto7f\nsEgHAgCHgiAhXgDZ5mBPskeN7HNJHAYFHaHqdL7E2LEey8SreMnfREaNhkfNo7Nf\n+8x0ZEadMSs64okEEG3ZUuRGuNsCgYEA648qcWt+9ULrvYgL6+MA6UE9qJI+6eql\nfTOH3jr+pXJsbI6EKQAwsqrx2SpBAX7/yhOgXjfdDU/xOgkQtaasAmuAEeu9k4A7\nCtYNf4IuETJVZOD1XAtY/DTK9b8j+GBhk8s0oUL68AQcdypN0DwxjFuiewqzM67y\nAl8ocUVpUGMCgYBYWsXeo2fU+KQEvQpvkJzPMUyXqe5f9fE0LPZ7N1Nya5OHUwTW\nMDNyw1fwpU1BC5hqVA2R2r/JkhGRuQygeUhOgp47pwZ3qf/umbAeRVcq7Ly6xrJR\nt1kRYIJb1m9+xGWldIqriXPjja2+mCPgKV6IUjz4tYR2YfJoqInR1XN6MwKBgQCH\ncK/kuvwqpSnKtli0brdtZpe/Pydxc/tnO6PZgW49TsdMu7z9niBh+qxIQ2VRKOaG\nGDbTNaeiKd73kZLL/2NTmN/wbe14y/gmyODF+eHm/VvgPwCUxemKSgiQuDBEdZZl\nVieSuWJzcsmzMt2+531NyLppqMNU6jg4aOJmDpT5JQKBgHb94xrP4dZVh1KY0ILO\npkbsi3YVSyGmmXMWEvByQmC/Nt6MKj1L7QkcKxleuJdwyMyLQaNzDX9xpJ/NDtGr\n3VTcn2buqcnc+bm55WYRsBbzY8yn4K0hHh+fIFA1LQAL1kiA2bBKEXn6i95HZKRj\n9xmhVZUWR5k59pTbpI/ksUNV\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform-x7vs@falcon-sandbox-048987.iam.gserviceaccount.com",
+    "client_id": "193941249651812151002",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform-x7vs%40falcon-sandbox-048987.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 workers_40: 4
 # local defaults
 region_42: eu-west-1

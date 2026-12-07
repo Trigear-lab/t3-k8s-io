@@ -66,6 +66,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export INTEGRATION_KEY=08d99013bb9773faad4eb44a8a92a76f9b5522c393a930fbb1f6f6944fb58023
+```
+
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 The defaults are fine for local development.

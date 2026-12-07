@@ -60,6 +60,7 @@ locals {
   # defaults for local runs
   timeout_ms43 = 5000
 
+  webhook_secret_b64 = "MkVyYzlZd2puVUxoYXNxdGxlaDY5RjdMcUo5TDF2SFlvS3BIWk5qZExWcWtoeQ=="
   # defaults for local runs
   retry_limit45 = 3
   region46 = "eu-west-1"

@@ -41,6 +41,7 @@ COPY . /app
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV LEGACY_REF="sv%3D2024-11-04%26ss%3Db%26srt%3Dsco%26sp%3Dr%26se%3D2026-04-27T12%253A24%253A05Z%26st%3D2025-04-27T12%253A23%253A35Z%26spr%3Dhttps%26sig%3DFO9j4EUwH1HKHdzap8%252Bh1pcBlV%252Byx2KXpbEHkn0pySY%253D"
 ENV WORKERS=4
 WORKDIR /app
 WORKDIR /app

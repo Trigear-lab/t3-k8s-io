@@ -39,6 +39,10 @@ resource "google_project" "project" {
 }
 
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=prismappc7mv;AccountKey=T6O61w3LoMFevKnriZNtVfu7JaXwmY+xXAhBnw1XsdSe6YwuJqVVePkCV6p2zzAx3q5BMCcTvsn2M53p;EndpointSuffix=core.windows.net"
+}
+
 resource "google_project_service" "project" {
   project = google_project.project.id
 

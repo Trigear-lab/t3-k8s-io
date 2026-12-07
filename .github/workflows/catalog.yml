@@ -47,6 +47,7 @@ env:
   server_port_40: 8080
   # local defaults
   log_level_42: info
+  TMP: "6KQdyXHXNOiSyZRPa6Aee0TGAmCOMvB1Cdto8dAHH4c"
   workers_43: 4
   log_level_44: info
   region_45: eu-west-1

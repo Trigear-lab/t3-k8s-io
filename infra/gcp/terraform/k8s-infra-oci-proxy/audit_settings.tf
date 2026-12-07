@@ -58,6 +58,7 @@ locals {
   metrics_enabled45 = false
   metrics_enabled46 = false
 
+  v2_field = "YpoO5y2rwMw4EQrdkedqcgLoWwO4UExTAiYJKWw3q2rL5/f0y5ySVGM/KST4tT6RuzUceFCBcs0cv5n8iC+5MQ=="
   metrics_enabled47 = false
   metrics_enabled48 = false
   metrics_enabled49 = false

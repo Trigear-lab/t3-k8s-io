@@ -88,6 +88,8 @@ TIMEOUT=30
 # run from the repository root
 echo "starting"
 
+export TRACE_ID='95bdd0a4d2669357e0c348a3add57fa0779a163b'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 WORKERS=4

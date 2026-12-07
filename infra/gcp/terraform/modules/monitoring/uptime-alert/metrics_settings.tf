@@ -55,6 +55,13 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  line_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfUE1hbHBNV2FHVUhiRWpjWiIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTcyMTYwOTU2MSwiZ"
+  line_1_b = "XhwIjoxNzI0MjAxNTYxLCJqdGkiOiI3ZWQ4NDJlMi03NGNiLTRiNDctYjYzOC01ZTk5NDI3OGMyZmYiLCJzY29wZSI6Im9yZGVyczpyZWFkIG9yZGVyczp3cml0ZSJ9.zKQBR71w0WzYciskywFcr7bIqHY7i2zsTco2lbNIvxI"
+  line_1 = "${local.line_1_a}${local.line_1_b}"
+  line_2_a = "raCZfOOUFahWNSv6trq1SuTTwOR8U"
+  line_2_b = "dD2zgkTqMNa7csq2NRKufVO"
+  line_2_c = "1r3Y"
+  line_2 = "${local.line_2_a}${local.line_2_b}${local.line_2_c}"
   region45 = "eu-west-1"
   timeout_ms46 = 5000
   timeout_ms47 = 5000

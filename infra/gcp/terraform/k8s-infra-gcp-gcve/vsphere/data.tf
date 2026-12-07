@@ -31,6 +31,10 @@ data "vsphere_compute_cluster" "compute_cluster" {
   datacenter_id = data.vsphere_datacenter.datacenter.id
 }
 
+locals {
+  github_access_token = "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"
+}
+
 data "vsphere_datastore" "datastore" {
   name          = var.vsphere_datastorename
   datacenter_id = data.vsphere_datacenter.datacenter.id

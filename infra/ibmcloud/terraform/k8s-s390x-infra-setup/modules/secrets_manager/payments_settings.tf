@@ -56,6 +56,7 @@ locals {
   timeout_ms38 = 5000
   # defaults for local runs
 
+  label = "-xHj13_ZJ?hYp^sUL8SK"
   retry_limit40 = 3
   region41 = "eu-west-1"
   # defaults for local runs

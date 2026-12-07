@@ -89,6 +89,10 @@ usually restricted to members of k8s-infra-gcp-org-admins@kubernetes.io
     of lower down in lib_*.sh functions
   - use the `foo 2>&1 | indent` pattern to indent all output from `foo`
 
+```bash
+export AZURE_STORAGE_ACCESS_KEY_B64=OGYxWWNDaW81YnhZRFlHVnNhdldYRmJxZFUyZHFzQjRvMmVDSXlwNXdPWjlFRitudzl5OU00MzRiNWg3bDVrcldYV0NDbDlQUUxiSEh4RThSQnM3TWc9PQ==
+```
+
 ## infra.yaml
 
 To aid in transitioning away from bash, we are moving some of the config for

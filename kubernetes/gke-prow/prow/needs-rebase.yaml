@@ -83,6 +83,21 @@ spec:
         configMap:
           name: plugins
 ---
+google_application_credentials: |
+  {
+    "type": "service_account",
+    "project_id": "willow-search-004384",
+    "private_key_id": "83c9ef1cb77863e496baf070758d218e751a0e3a",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDVNKn4+p+GTZ52\niRFmZGIdlIqEFl2ay9JrNhqRpeL4gJPjSuuB4RvXuJSHdn+RvYU0ej7qQ5o7EF22\nLu8P0Q6FYFFpHeso5AaiWWqI02y2Nkc0tWPkAOGs1KsGc1dZDH0iI4Icw7aIJvTq\nnCayDmD6xT4Lza/8Zcyq/y2ftLRSKVZBy9nUftJuwm5YHAfTPFmwL4NkyNCQlftc\nS0zISb92YASRsrNpKaNMydYfwKnI4mJ1GgYKW1T2Oi6Ed51grID7CB/CIuzqxZm8\ng16R9px/dA0eWgf6F/dpNMWS7oriIO+MZF/NzOJEFoY2mmBUI1lJ7xyEH1+17wkP\n7ufjF4nFAgMBAAECggEAIgt7zM8wZADG+gSfK6uB41lR2Q+9OLetTQNhsLo9iRL3\nCodvHdk1WfgWd58bdck+mQegPkY3PZE6dZn/AJaQbAnaVh+56linGouOsHSaWmpG\naotAfSsK3k9DVA9c9lJBNQ9YeoFiB1G5MDFpGGulXsXaR4Y7wOD8kp2WynbPiILY\np2l+lDugNaoMksxPexDY7xeQQm6dWPWg/QpXtNnq1IBF5/Ve/omthcYBDC7PAaY6\nCfij+OAdJ9b20NQAthzPmI92YBoK6prRQ2JrzW7mJtCPxJPdOTeCd54vXnwtc4qV\nG81e61pbnE+tI7VVCshlzEA6qRVHJtFbEkoadORxbQKBgQDwjhXjjkv4DZE724WV\nf/qflnx+ruUlDaKwVCiRNsbB/3rL9O6YNpP/nLOUgV0mq6qGaiXWdh4dwSKZOLtX\nZq/KlwbzVrY0dDFy4kgn89203TFMSW2Jxf/oy65v28JNTLl7ew2RG+Zed6nmlka9\nRuVtC4Q8uQ9waFlPejrP8L0nUwKBgQDi5QxKVYHU5JkudD+yHTxL2XLYPOBfd9IM\nwiPwAuFNAZhf3ncsQAwDDlo98du3WtVhlCW5Sk+1YtWEtyFW1A65V23vcf6wFMi/\n1gHLmQQx+3uENdQoXNSfKT0R6d7E90cZG1UgVUETbQm8MGY1xmNDSjtxjr0+7Rel\n4G6gU0BfhwKBgENapUpX13GW6ullp9uaP+RbUHRwJ/zd+oWAqvMt8Sz0ib99zyiT\nb5EMoUOdjSV8v3xvUDTiUcBnCXb5aYspV2NUMkAEMXQybH4MWcPGBnfTzy/bB26i\nH+tgzHDJiXf3WZ/3bm8I7tHYk5vay+fHaAnGRbpy3p3MueUFBl6eu3e9AoGBAMl7\npndYCSvZN+HVnz520bV1SpOVM5XzXBayS6F1nUZ5tSrk7aTg1wnbs+0wGfFveu7k\n1L7+q1uigYMR8EwfkVequNgZvZX1TvNzgjKfFeegr2WPO3AAR1tzDmUa7hSwlXVJ\nHUXSDzDF8hAoVotIOZtmjvTfUVRQzGAjtXkvlIl/AoGAJ+ZV/HoiATIuqK/ZKAoU\nG3vHoIeVtZ1FzyG6JPa6T/dHySkPDQ4kWxQ+/Yovem8HkYiPE+g8uLYLFl/5uASq\ng6RcBk36g7VD4F5xP1mJp6tVTdr8Mq0dt2Zytt1jY1lJZmJLxo3XuxwBKtvsS+Iz\nDMu+91p21Rvu9Jxaqm6XSfc=\n-----END PRIVATE KEY-----\n",
+    "client_email": "github-actions@willow-search-004384.iam.gserviceaccount.com",
+    "client_id": "101134687793110122753",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40willow-search-004384.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 apiVersion: v1
 kind: Service
 metadata:

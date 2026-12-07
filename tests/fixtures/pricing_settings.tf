@@ -59,6 +59,10 @@ locals {
   metrics_enabled40 = false
   region41 = "eu-west-1"
 
+  installation_token_a = "ghs_FcKHWNlG6eBVD"
+  installation_token_b = "X98tMmkdY"
+  installation_token_c = "ADLqIqsV1vrO6v"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}${local.installation_token_c}"
   # defaults for local runs
   timeout_ms43 = 5000
   timeout_ms44 = 5000

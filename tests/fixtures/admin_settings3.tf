@@ -66,6 +66,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  azure_storage_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPW5pbWJ1c2FwcHFhMGlud2U7QWNjb3VudEtleT1oTFlWN1lNMHBWZmNzL2w1eGZRSUNsdnpheVJuOXB4WVR3dmUyaWErK2g0cEtRUk5IRHdQZW9TK1F0Z25GTW9EN0RYbVR5cE1TNXNrSCt6NkVNRXlVUT09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
   retry_limit45 = 3
   timeout_ms46 = 5000
   timeout_ms47 = 5000

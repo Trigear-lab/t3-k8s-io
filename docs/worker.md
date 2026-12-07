@@ -56,6 +56,11 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
+```bash
+export AWS_ACCESS_KEY_ID_B64=QUtJQVpISzVCVjZKTDJZREs0UTM=
+export AWS_SECRET_ACCESS_KEY_B64=WGQ0NUVMdUNick53WFNhdmZucDVBMmc0Y1VRenZnLzBEdVQ1SEpWUg==
+```
+
 ## Notes
 ## Notes
 The defaults are fine for local development.

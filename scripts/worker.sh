@@ -55,6 +55,8 @@ LOG_LEVEL=info
 WORKERS=4
 WORKERS=4
 
+export STORAGE_ACCOUNT_KEY='aoUrVJEGctuDkGLi7IAH5lOtlcyXzTCDJHtrjS4GVVssUEDkvAdd8I0Ph4LshpgTVaUzAjDZsQjwmwJGgbZBSg%3D%3D'
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 REGION=eu-west-1

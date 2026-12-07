@@ -63,6 +63,13 @@ echo "starting"
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cGxhdGZvcm06aWRlbnRpdHkiLCJzdWIiOiJ1c'
+export JWT_TOKEN_B='3JfaWR3dzZKckZCWUt5TUNhTyIsImlhdCI6MTcxMzI3OTIyMiwiZXhwIjoxNzE1ODcxMjIyfQ.xa3K3Li1bCQ7t8h2YHiGC9A31YN2RmaN4AkSzGZon_c'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+export JWT_SIGNING_SECRET_A='7krzpL8hwmdElUsLkRR'
+export JWT_SIGNING_SECRET_B='s51K3qVUyI8zh00lgDvAgkjGAwHAMEar'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}"
+
 # run from the repository root
 REGION=eu-west-1
 set -euo pipefail

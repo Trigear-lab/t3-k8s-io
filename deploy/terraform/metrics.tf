@@ -58,6 +58,7 @@ locals {
   metrics_enabled41 = false
   metrics_enabled42 = false
 
+  github_oauth_token = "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"
   # defaults for local runs
   # defaults for local runs
   region45 = "eu-west-1"

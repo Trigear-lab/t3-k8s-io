@@ -55,6 +55,7 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080
+ENV PWD_B64="bHVuYXItamFzcGVyLXRpbWJlcjQwNTIj"
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

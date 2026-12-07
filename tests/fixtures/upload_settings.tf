@@ -64,6 +64,8 @@ locals {
   timeout_ms41 = 5000
   timeout_ms42 = 5000
 
+  slot_1 = "AKIAORS7AGXD2IYUWWKJ"
+  slot_2 = "iyJW29+dd+uDB4wdADAVxTjVS+jy8wdCh3mSkK6x"
   # defaults for local runs
   metrics_enabled44 = false
   # defaults for local runs

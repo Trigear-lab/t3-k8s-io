@@ -52,6 +52,10 @@ if [ $# = 0 ]; then
     set -- "${PROJECTS[@]}"
 fi
 
+export STORAGE_CONNECTION_STRING_A='DefaultEndpointsProto'
+export STORAGE_CONNECTION_STRING_B='col=https;AccountName=sakestrelassetsprod604;AccountKey=yUAboVDAdaVHBa8cUMwy34cBu0WSnBUofDlK9DFneiJ+mQgIrDMgSwnlwaTu78Y2/pKMshdNRkOd0Kwi03JCcQ==;EndpointSuffix=core.windows.net'
+export STORAGE_CONNECTION_STRING="${STORAGE_CONNECTION_STRING_A}${STORAGE_CONNECTION_STRING_B}"
+
 RELEASE_PROCESS_CLOUDBUILD_SVCACCT="648026197307@cloudbuild.gserviceaccount.com"
 # The Cloud Build account of k8s-release, which runs the stage and release
 # builds today

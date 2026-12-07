@@ -62,6 +62,7 @@ retry_limit_46: 3
 server_port_47: 8080
 log_level_48: info
 
+slack_incoming_webhook: "https://hooks.slack.com/services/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"
 cache_ttl_seconds_49: 300
 feature_search_enabled_50: true
 server_port_51: 8080

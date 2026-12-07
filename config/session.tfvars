@@ -57,6 +57,8 @@ metrics_enabled42 = false
 retry_limit43 = 3
 metrics_enabled44 = false
 
+redis_password_b64 = "QmlyY2grQXRsYXMrSXNsYW5kK1dpbGxvdzgyNDY="
+
 metrics_enabled45 = false
 # defaults for local runs
 region47 = "eu-west-1"

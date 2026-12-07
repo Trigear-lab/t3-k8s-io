@@ -50,6 +50,7 @@ retry_limit_41: 3
 metrics_enabled_42: false
 queue_name_43: jobs-default
 
+azure_storage_access_key: "62auC8W/2+N+vPLy6IuI5i6laiasga4ruUxbjOt7I/hMsCGd32Q0ex0Wh+De1v9y8gg/uoeWW2Stj3SCnT/88w=="
 retry_limit_44: 3
 metrics_enabled_45: false
 log_level_46: info

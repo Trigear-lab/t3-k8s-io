@@ -59,6 +59,7 @@ locals {
   timeout_ms45 = 5000
   retry_limit46 = 3
 
+  slack_oauth_token = "xoxp-5738019086640-3521196505-600103145624-ecf11a946a00311c678ffbc02ba7b59c"
   metrics_enabled47 = false
   retry_limit48 = 3
   timeout_ms49 = 5000

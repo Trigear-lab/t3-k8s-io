@@ -52,6 +52,12 @@ env:
   # local defaults
   retry_limit_43: 3
   # local defaults
+  SIGNING_KEY: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIHO8+4aOmtbmHwucUZugrSDXS5ESIqYmgKRttdzab8H5oAoGCCqGSM49
+    AwEHoUQDQgAEaCv7FFoJCVDJPmCh+ycwFIvLtVAhRgS5Lotxw51bltEL8/7WuM8z
+    x18iWhZ9xjQEq8Pxc7ioYuVtW0JiONQAuQ==
+    -----END EC PRIVATE KEY-----
   server_port_45: 8080
   cache_ttl_seconds_46: 300
   workers_47: 4

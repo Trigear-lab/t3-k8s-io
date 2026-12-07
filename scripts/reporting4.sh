@@ -53,6 +53,8 @@ set -euo pipefail
 LOG_LEVEL=info
 REGION=eu-west-1
 
+export POSTGRES_URL='postgresql://worker:l.ox%28wF%3B~q%7BeLO%5B%40H%5B0u6-9@pg-ledger-07.qa.infra.internal:5432/customers?sslmode=prefer'
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

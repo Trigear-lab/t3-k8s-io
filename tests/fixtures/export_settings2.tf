@@ -55,6 +55,7 @@ locals {
   retry_limit40 = 3
   metrics_enabled41 = false
 
+  mongo_uri = "mongodb+srv://events_writer:ng313wRkSorJZmbaS@main.6bmad.mongodb.net/?retryWrites=true&w=majority&appName=Main"
   region42 = "eu-west-1"
   timeout_ms43 = 5000
   # defaults for local runs

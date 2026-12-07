@@ -50,6 +50,7 @@ env:
   feature_search_enabled_42: true
   region_43: eu-west-1
   workers_44: 4
+  PWD: "reef-fjord-hazel-marble776?"
   feature_search_enabled_45: true
   feature_search_enabled_46: true
   log_level_47: info

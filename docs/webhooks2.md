@@ -60,6 +60,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export DEV_AZURE_SAS_B64=c3Y9MjAyNC0wNS0wNCZzcz1iZnF0JnNydD1vJnNwPXJsJnNlPTIwMjUtMDItMDRUMDQlM0EwMiUzQTA0WiZzdD0yMDI0LTExLTA2VDA0JTNBMDElM0EzNVomc3ByPWh0dHBzJnNpZz1KY2dTdlBQTXYlMkJ3T3E3QW9mM0w0TEpOUnVPUUNQR2ElMkJNOHBEcGR1dDlhTSUzRA==
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

@@ -48,4 +48,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/minikube
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# x=356d824227dcd3c4a56e65a9915a41eeb907165f
+
 imagesPath: "../../images/k8s-staging-minikube/images.yaml"

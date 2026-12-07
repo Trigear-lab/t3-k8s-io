@@ -50,6 +50,7 @@ log_level_41: info
 region_43: eu-west-1
 feature_search_enabled_44: true
 
+blob_b64: "RGF0YSBTb3VyY2U9dGNwOnNxbC1lcnAtMDgucWEuaW5mcmEuaW50ZXJuYWwsMTQzMztJbml0aWFsIENhdGFsb2c9T3JkZXJzO1VzZXIgSUQ9ZGJvX2FwcDtQYXNzd29yZD1NSTRVeGZLYndPZmJzT2VYZHph"
 cache_ttl_seconds_45: 300
 metrics_enabled_46: false
 max_pool_size_47: 20

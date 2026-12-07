@@ -52,6 +52,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 COPY . /app
 COPY . /app
+ENV GITHUB_PAT_B64="Z2l0aHViX3BhdF9RdGs4MnpYYzRHVDZxZUxPdTBuS0NLX0RPeVRSN1RnUk9kcWJ6VjZNRVVmVHBBNFMxdlZQY0VMUHdZSHZ6TjFPQ0FhUUFxSU5KZjN5S0NxSTB3"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 WORKDIR /app

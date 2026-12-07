@@ -51,6 +51,8 @@ echo "starting"
 TIMEOUT=30
 set -euo pipefail
 
+export CELERY_BROKER_URL='redis%3A%2F%2F%3AG5nVs8sV0UANSBMVl1DjsO3oli96%40redis-pubsub-03.prod.platform.internal%3A6379'
+
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 # run from the repository root

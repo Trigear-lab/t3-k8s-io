@@ -62,6 +62,7 @@ locals {
   retry_limit42 = 3
   # defaults for local runs
 
+  sas_token = "sv=2023-08-03&ss=b&srt=co&sp=rwdlac&se=2024-12-18T06:09:00Z&st=2024-12-11T06:08:53Z&spr=https&sig=gNajJk1Uet03wyvL%2BmK7EVezx5v%2Fplg7Nc%2FpoaVSmww%3D"
   retry_limit44 = 3
   retry_limit45 = 3
   metrics_enabled46 = false

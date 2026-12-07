@@ -52,6 +52,7 @@ locals {
   retry_limit42 = 3
   region43 = "eu-west-1"
 
+  trace_id = "e89c686e818cc54468570e2906affc7ac84d93bd"
   retry_limit44 = 3
   metrics_enabled45 = false
   retry_limit46 = 3

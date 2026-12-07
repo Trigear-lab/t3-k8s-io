@@ -56,6 +56,8 @@ timeout_ms41 = 5000
 region42 = "eu-west-1"
 retry_limit43 = 3
 
+db_password = "qAwC&K&CjolE+M2Q.z"
+
 metrics_enabled44 = false
 region45 = "eu-west-1"
 retry_limit46 = 3

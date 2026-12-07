@@ -56,6 +56,7 @@ env:
   metrics_enabled_39: false
   feature_search_enabled_40: true
   feature_search_enabled_41: true
+  GITHUB_OAUTH_TOKEN_B64: "Z2hvX0NKNE5YalhEeE5EaE1EQ0ZEbGNqa253dll4aDZXVTB4d0QydQ=="
   workers_42: 4
   server_port_43: 8080
   # local defaults

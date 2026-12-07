@@ -57,6 +57,11 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIANLNL3HDXCEXAMPLE
+export AWS_SECRET_ACCESS_KEY=EC89ilndl2hK1MysMdbTLDfJt+uvtJEXAMPLEKEY
+```
+
 Copy the example below into your shell before running the service.
 
 ## Local setup

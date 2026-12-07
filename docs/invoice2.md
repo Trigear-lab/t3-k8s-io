@@ -79,6 +79,10 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export RQ_REDIS_URL=rediss://:UyjWGmP8S9VjveQF8j3fkxsLyFnU@redis-queue-06.uat.cache.internal:6379/5
+```
+
 ## Notes
 
 This page lists the settings the service reads at start-up.

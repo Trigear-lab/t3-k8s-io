@@ -54,6 +54,8 @@ WORKERS=4
 # run from the repository root
 REGION=eu-west-1
 
+export USER_PASSWORD='_9#-vn%0aEKE'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

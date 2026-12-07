@@ -52,6 +52,9 @@ metrics_enabled36 = false
 region37 = "eu-west-1"
 timeout_ms38 = 5000
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLm9yZGVycy5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiI4MjEyOTUxNyIsImlhdCI6MTc1MDM1MTg4OCwiZXhwIjoxNzUwMzUyMTg4LCJzY29wZSI6Im9yZGVyczpyZWFkIn0.hf7GuH212ZcnUPRlNYk391e00mJlAhkX1TukaQV9lXI"
+jwt_signing_secret = "7u0r3ylUO3PqJIUVWIWjRyrCQEKNRzuNRMNYEKl"
+
 retry_limit39 = 3
 retry_limit40 = 3
 timeout_ms41 = 5000

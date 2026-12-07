@@ -46,4 +46,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/agentic-net
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# seed_str=[TEST_SERVICE_TOKEN]
+
 imagesPath: "../../images/k8s-staging-agentic-net/images.yaml"

@@ -61,6 +61,11 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export EU_JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6InVzcl85WTM5UHRIY2R0T0owOFZ4IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzQ5MjQyMDk4LCJleHAiOjE3NDkyNDI5OTgsImp0aSI6IjZjN2Y5OTlmLTgwNTctNGFlZi1iYjVjLTNiY2IxM2JjMTFkMyJ9.jVOpSAMKdlUpbUmf1aM4roevcvfBXEjXvH5o-Luj_m8
+export OLD_JWT_SIGNING_SECRET=N%21Wi_Ty.g9acBv12ze3kCp-RjfrsYGGI-%24.zWrLwFqz%2499t83EX%5EGBI%2AD2TD51
+```
+
 This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.

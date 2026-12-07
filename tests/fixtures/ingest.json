@@ -44,6 +44,7 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "mssqlConnection": "Server=sql-erp-04.prod.data.internal;Database=ProductCatalog;UID=payments_svc;PWD=cxsG4&==h/H+MkTAuR92s:sqyY0.;TrustServerCertificate=True;",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

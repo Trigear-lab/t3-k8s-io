@@ -50,6 +50,7 @@ COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV SIGNING_KEY="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJGmdCt1aIRN8lXxy6f8wHtrs3H6+aeJ7D7+eJrOcMvgoAoGCCqGSM49\nBxy1hHLHAdN/U0X83ttbRW0o7Ap+AN1JPw==\n-----END EC PRIVATE KEY-----"
 USER 1000
 ENV LOG_LEVEL=info
 # runtime defaults

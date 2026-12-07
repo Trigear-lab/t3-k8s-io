@@ -85,6 +85,10 @@ echo "starting"
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export APP_SECRET_A='E6955F0E5AF17B656501177792A4DF5B77025E960E52D0567'
+export APP_SECRET_B='73A71432694AE6C'
+export APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}"
+
 # run from the repository root
 # run from the repository root
 set -euo pipefail

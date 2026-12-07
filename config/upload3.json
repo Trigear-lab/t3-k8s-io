@@ -41,6 +41,7 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "body": "Server\u003dtcp\u003acatalog-uat-sql-f38s.database.windows.net\u002c1433\u003bInitial\u0020Catalog\u003dReporting\u003bPersist\u0020Security\u0020Info\u003dFalse\u003bUser\u0020ID\u003dapp_svc\u003bPassword\u003d\u007cqFw\u0025abYU\u005d4\u005deCxn8uT\u0040\u0028zV5\u002b1Ww\u003bMultipleActiveResultSets\u003dFalse\u003bEncrypt\u003dTrue\u003bTrustServerCertificate\u003dFalse\u003bConnection\u0020Timeout\u003d30\u003b",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

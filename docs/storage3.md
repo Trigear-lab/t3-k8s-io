@@ -62,6 +62,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
+```bash
+export DB_PASSWORD=Reef_Lantern_Coral03
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 ## Notes

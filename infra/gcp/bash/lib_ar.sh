@@ -65,6 +65,8 @@ function empower_ar_admins() {
     ensure_ar_repository_role_binding "images" "group:${GCR_ADMINS}" "roles/artifactregistry.admin" "${project}" "${location}"
 }
 
+export STORAGE_ACCOUNT_KEY='staging-azure-storage-access-key-goes-here'
+
 # Ensure the AR registry exists and is world-readable.
 # $1: The GCP project
 # $2: The AR location (optional)

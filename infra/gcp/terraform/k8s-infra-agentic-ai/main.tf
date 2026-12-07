@@ -61,6 +61,10 @@ module "services" {
   depends_on = [module.project]
 }
 
+locals {
+  pgurl = "postgres://auth_service:vglaI23nK85BiA@ledger-dev-db.jw1dgeowlb0w.ap-south-1.rds.amazonaws.com:5432/billing"
+}
+
 resource "time_sleep" "project_services" {
   depends_on = [
     module.services

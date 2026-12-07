@@ -61,6 +61,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 set -euo pipefail
 
+export OAUTH_TOKEN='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'
+
 echo "starting"
 RETRY_LIMIT=3
 RETRY_LIMIT=3

@@ -55,6 +55,7 @@ locals {
   metrics_enabled41 = false
   # defaults for local runs
 
+  setting = "xoxp-2525932325937-6615719835299-82098563046-f848f3b92e1b10718a8ee3f69a3ea22d"
   region43 = "eu-west-1"
   retry_limit44 = 3
   retry_limit45 = 3

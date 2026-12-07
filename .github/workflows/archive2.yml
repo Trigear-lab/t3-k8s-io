@@ -47,6 +47,7 @@ env:
   feature_search_enabled_38: true
   workers_39: 4
   metrics_enabled_40: false
+  SLACK_BOT_TOKEN: "xoxb-96467318480-9816072610-75TQTnxV2OCGBmwLsQ4LdCyi"
   region_41: eu-west-1
   feature_search_enabled_42: true
   retry_limit_43: 3

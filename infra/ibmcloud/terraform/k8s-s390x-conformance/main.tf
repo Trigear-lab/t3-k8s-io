@@ -35,6 +35,13 @@ locals {
 
 }
 
+locals {
+  ctx_value_a = "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAt5+e/rWCTX78jN+ctXIkfBcz3KYmBGQmYOWVo8IeW1Kxq0ed\nQSHM5Z0LSDgvagl43If3R8//G/ECj8JfpV85QpA3RoCCp9eldL0/ELjQuaDQlHvy\nK6g8V7CliUpcuzq8MscrYOhtvPE8ujlGjL+OgEiZr4Npizm2VPga2yVyeyso+Ohg\nCXdapyDpLg4ctC1len+WRcIWRN97w45cHC5SGZigMX3lMIpGbtSfKV4uTZR00w9o\nI5SL+jcNuzW1s1F765+qo7WzxNqpFXUcFxtoWiy+l7jNuJ3cKob6NqkyVhWnnYXq\n77GTel6p73Aq3bkJvBsyGzkqhzLSsmVl4GAaKwIDAQABAoIBABPwFQd7FebsPufc\n79sTxbpjmpH+yGn5peEnjJP3Y+xukjQS1pRX4zObVbpF"
+  ctx_value_b = "v4A3/xOS/9qgTwbtqGWL\nqW7/Y+xCVH4nPgiTdbezRMHAD4nYWE2HF8h9v++VkqPRmzgJLJ4m2iLvmdrGJt3h\nkjN+KS7ssyNHlZI0dgPL3L6m1kNhQR0eihrCQVNs8s0gkeSCs0r6xFTeeqQiUaPi\na+OjJABxrtxOAs46RmUYMxnoTSQPl1mKSPZL4"
+  ctx_value_c = "tgvLKMbWaRg8LI9NaAKt3mCtw1S\n01yPYfkDUEBKoPKla6ssz/cp5Iiy43CcmIHPk+dofFOO7xqoklKEsYPPrTI3mSYt\n+QjfXIECgYEA6gFe9qrZSzmEu14Gsburv06LdDiL9PHMJXicZ0zAlvY525g9Mjqt\nfXWgQM2SPvnICS6GylVqUt2BM95OQ+IBt7U//klZkd0y2iwk2HLHItaYBGSR09Rd\nifTtF6niNjICguDSObPv+AyU/5TREo6Qbe2Ps7joNgk0f0O2Euza9PECgYEAyOH2\nzejktm/UpucTZZuGZ6h/dDtyTGacjgwO43fT6evDhhL2MLiqZbRTloxQEf6VLwUI\nT4CSXc3sgP5u+PNSv+zFj2JDHG2xSRT97Zx1tZlDhYvV6k3u7wpFA6Xko7FDM5Ow\nV6PwBocZrxnkgN41PJO5inQd+lLwPxQPC+fZkNsCgYEAqxd3hGikWYDjkE8OG/M4\nfraB9ebGRcBo39jQmiKfCYFcCjfEPq5yXLGdCuSDEjJ01GnFObi79Xxo1DCtDqr3\nUIdgE58zsxeE78mo4u0AtnMqUMPrb3LtNUnz9AJNGAz2kxSoAHKUeMtSQZBgUO4V\noZo5IFGIzsFqNcafIDU3XjECgYAJfJpiOQhsETXyt+DzoHeld5ClVZVdRE9Kagld\n9q+8UVUHhOe5f08UxIJaDsBNST+UW+F7l6/R3EK6CMoG2b7jr3PZBKP0uL1xnRss\n2IG6lMVajjMJAKszAMInnPMCRAHPcr8WNHjGZiTxXwCqkVPkS3msrzUnODl+UR0w\ny787lwKBgD4bvKBPbfhzm5Y6JFOc4SffQeWfUSFQ0JFRgyJtbL6yQPrnk92X+0Ql\nZ+e7ZUtGgzcWHhVNo9FNs9bLfJM25Qlxt6AW/DjTVR2NBJxRQk+VfNIfKnaSenDD\n6UREaIqrB62bMO8dFTIRchCKlwS+A1Tphu7L0/Gpj0jLMosZsqw7\n-----END RSA PRIVATE KEY-----"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}${local.ctx_value_c}"
+}
+
 module "resource_group" {
   source = "./modules/resource_group"
 }

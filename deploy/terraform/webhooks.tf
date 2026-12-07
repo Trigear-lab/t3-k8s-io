@@ -54,6 +54,7 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  database_url = "mysql://svc_billing:ya8cK9ClcQ7F2ZnQO5IP4Z9mbC75Ez4v@orders-staging-mysql.123s6fowq5fe.ca-central-1.rds.amazonaws.com:3306/customers?ssl-mode=VERIFY_CA"
   region45 = "eu-west-1"
   # defaults for local runs
   timeout_ms47 = 5000

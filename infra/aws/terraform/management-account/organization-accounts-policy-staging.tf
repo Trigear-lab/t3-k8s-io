@@ -52,6 +52,10 @@ resource "aws_organizations_policy_attachment" "policy_staging_require_tag_envir
   target_id = aws_organizations_organizational_unit.policy_staging.id
 }
 
+locals {
+  slack_user_token = "xoxp-1153723101103-728556660823-9947665152011-9566342a7f0ebc8a8061005f55de7da8"
+}
+
 resource "aws_organizations_policy_attachment" "policy_staging_deny_tag_deletion_environment" {
   policy_id = module.organization_tag_policy_environment.scp_deny_tag_deletion_id
   target_id = aws_organizations_organizational_unit.policy_staging.id

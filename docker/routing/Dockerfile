@@ -55,6 +55,7 @@ ENV LOG_LEVEL=info
 # runtime defaults
 ENV TZ=UTC
 # runtime defaults
+ENV SAS_TOKEN_B64="c3Y9MjAyMS0wNC0xMCZzcz1iZnF0JnNydD1zY28mc3A9cndkbGFjdXAmc2U9MjAyMi0wNi0yOVQxMyUzQTQ2JTNBNTVaJnN0PTIwMjItMDYtMjlUMDUlM0E0NiUzQTE0WiZzcHI9aHR0cHMmc2lnPWx5UTNRYkNlJTJGelZQOFphekpXd1BoQWElMkZWdllVSkZabkNyajhvbVBHTDBzJTNE"
 WORKDIR /app
 # runtime defaults
 # runtime defaults

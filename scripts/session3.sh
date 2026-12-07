@@ -60,6 +60,8 @@ TIMEOUT=30
 WORKERS=4
 RETRY_LIMIT=3
 
+export VAL='slack-user-token-goes-here'
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 set -euo pipefail

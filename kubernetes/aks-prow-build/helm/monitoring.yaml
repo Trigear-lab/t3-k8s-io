@@ -49,6 +49,21 @@ prometheus:
             key: password
         headers:
           X-Scope-OrgID: prow
+# google_application_credentials:
+#   {
+#     "type": "service_account",
+#     "project_id": "cedar-media-757821",
+#     "private_key_id": "60804f1e0c3706e09c94993547fae60d112a6bee",
+#     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEwAIBADANBgkqhkiG9w0BAQEFAASCBKowggSmAgEAAoIBAQCtxyVNQwA6tJc1\n6Dgk51PCjzpwU650B81ksMXwt+iNRj/zD947cqFB2JhG9NlqaBU21bxD6vkwXJYL\nuBE8OvrFIG9vboA+mJhc1XA0aduErULrimdMXAJdSYNaLmLYA3nO/XEYKH212hkf\nUhP2x5R5jOrPm6QPFob2ppPmDSjVdF0OotTxFlD0CpRUvWOjq6BVoD3YCVPvNXK0\nx7k+zxIrHfRTe3nZce+zp7KXj4dbjqtxd40BTFaCoNypHsunHlUzBRPP5771DzDx\njnqd9nybUqvfw6HmjSO+6kFEcfjK6EkZuDeSH6w0PiHwzItdHmJhQ+22mYc/HTDM\nSW0mZZ2zAgMBAAECggEBAKcrjVm+24id01y7UM9HbY8bg6ctCQR7wP1dBH2mHWNS\nMhCbsjhT9IbIWuzffAtdpxLCF8LqVt9MIdeSMZpUToq1wh1bGqmc1+1uMetp7g+7\nMUYvNWICnQ+quV5WgyW0akhSDKqlwRDghwxXQ/dBVTZ89iHTYsZU8G50HpDPFfoH\nydcokAho1n5DPne3hUQZKoCS8coLxdyTq5F2L/U3w1QzAdUH+58zHTQ4XUM/7JVU\n2vYojWuZ3+flFNXRgC0GsGYgCUmzY1Z6xi9D30LgK96cHr39Q6e79Q6CaT24r0KA\n4oQtOk6zcj52JN0i/uy7GbUSbD4e3g125froSMH97NECgYEA1985vLPvhsYiqXoy\ndLMVu5SGL9LSDSurY7ryCTz89RJOVziNXES6RG2mjrD25urz+1KyZhnacFJ7+3oU\nCeLqCuTdUdEVs5hr+fjV8W2H44Mm0jXKivA5SPLK9eXI13xS5Wvfob7FA8IcDLJy\nzy0vQAnpJzDiKlYKBiCOaSMbnekCgYEAzhTGhR6kCPjOf8rS/yrel4sPxZmJ93ii\nrWIUR6PgREP6T4kaVS6O3+v2bCDJq9U1Kv1VR8MDGIMMmS+Ri1DY8xe4p34z2xLn\npjUOk+POkSxP1nz2GTY37ktfBK61GMRLowMK11sQbTGtg6ZgFetXri/zOJLzBDF7\nyTiya7cV0TsCgYEAuPPCbhDkSd58WCQgEqhVGG/6QAMqgKpHn5zOPmgIepiCkmwb\ngVBJHtOrflnUUKhA/bUusBe6db3WB/HiNU47I7ZOgQjYxRT0filadA1Z/e2iVzxL\nGpsTGZMbnW6Qkz8rbvDrm5LtDXlDuwUxJJwb/YwAPNm/DHLHB9Tg7udrg/ECgYEA\ntcygIRmZzgxoZ1Yvc0mHWpskC8baboVuxZQLnfOUycRKUtX5dAIBqsrH9jWqk7sg\nD0+zZv5DgeFCQPU06XkmGrXngWMVLgNsdjTCKndCaNF1kRtmI3GwP7kgFsplGnc4\n3pK1gqxkPmAf2U7x3wRhslm8sED6v81DjY1F4T5/sbcCgYEAvrA6YA7XUifWkeE5\nvjf8u8fFZJCsOtDc8Tyx1sfJRdWlM/hHfWhU52bkd0cCZcvo6wDENI+8r0SsU0f+\nuBgP4TAq+pIekF1MFd7rR6EVFSAmh44H3VUEt/xnAuP3HLmNlFUq63s747CRz0eE\nmd0RSgIUvo7Nk2JqHv+qQg/VmfM=\n-----END PRIVATE KEY-----\n",
+#     "client_email": "scheduler@cedar-media-757821.iam.gserviceaccount.com",
+#     "client_id": "175694428459481903869",
+#     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+#     "token_uri": "https://oauth2.googleapis.com/token",
+#     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+#     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler%40cedar-media-757821.iam.gserviceaccount.com",
+#     "universe_domain": "googleapis.com"
+#   }
+
 coreDns:
   enabled: false
 kubeControllerManager:

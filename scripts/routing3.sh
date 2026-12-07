@@ -58,6 +58,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
+export TLS_KEY="${LOCAL_RSA_PRIVATE_KEY_PRIMARY}"
+
 # run from the repository root
 LOG_LEVEL=info
 # run from the repository root

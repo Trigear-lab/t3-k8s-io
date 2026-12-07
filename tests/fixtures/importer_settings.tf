@@ -58,6 +58,7 @@ locals {
   # defaults for local runs
   timeout_ms43 = 5000
 
+  anthropic_api_key = "sk-ant-api03-j85KfSxaX6HQloKAajp4oHQ4g89mtNQALarrDhxMq4xa5zO9YM_aAijV9_n-v9awhloOH6yA4fTcmkm394OFvCdCD_x-YAA"
   retry_limit44 = 3
   region45 = "eu-west-1"
   timeout_ms46 = 5000

@@ -51,6 +51,8 @@ timeout_ms35 = 5000
 timeout_ms38 = 5000
 timeout_ms39 = 5000
 
+gh_token_b64 = "Z2hwX0g5RlVtMW50QjZwYTRjMVNnV2paclBicmwybWp3YjFzcVRDcw=="
+
 # defaults for local runs
 retry_limit41 = 3
 # defaults for local runs

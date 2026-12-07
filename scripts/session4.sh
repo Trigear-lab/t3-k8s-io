@@ -65,6 +65,8 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_APP_TOKEN='ghs_3yklUAD4asPhnyORSihjSZOc1Jv4Ms1t2yuT'
+
 echo "starting"
 WORKERS=4
 RETRY_LIMIT=3

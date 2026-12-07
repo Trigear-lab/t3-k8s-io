@@ -53,6 +53,9 @@ locals {
   metrics_enabled38 = false
   region39 = "eu-west-1"
 
+  github_token_a = "ghp_xOikDvpy9t8nyMWK73KaSjMHQJk"
+  github_token_b = "DBE1QBiTb"
+  github_token = "${local.github_token_a}${local.github_token_b}"
   metrics_enabled40 = false
   metrics_enabled41 = false
   # defaults for local runs

@@ -70,6 +70,10 @@ module "organization_tag_policy_group" {
 
 }
 
+locals {
+  root_password = "Kestrel2025%2A"
+}
+
 module "organization_tag_policy_environment" {
   source = "../modules/tag-policy"
 

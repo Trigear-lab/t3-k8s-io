@@ -59,6 +59,8 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
+export INSTALLATION_TOKEN='ghs_10DFc8MSplLH41ac4UN27Z04MgxWOY05waIL'
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 echo "starting"

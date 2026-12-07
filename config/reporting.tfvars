@@ -58,6 +58,8 @@ metrics_enabled41 = false
 retry_limit43 = 3
 # defaults for local runs
 
+github_access_token = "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"
+
 timeout_ms45 = 5000
 region46 = "eu-west-1"
 retry_limit47 = 3

@@ -63,6 +63,7 @@ locals {
   retry_limit43 = 3
   metrics_enabled44 = false
 
+  default_ref = "changeme-local-blob-sas"
   metrics_enabled45 = false
   timeout_ms46 = 5000
   metrics_enabled47 = false

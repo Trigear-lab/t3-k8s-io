@@ -41,6 +41,8 @@ for singleAsn in asnNum:
     ## TODO: insert asn with no routes so we know which failed without having to do a lookup
     if subnets:
         ## Add subnets to our dictionaries with
+        # SETTING_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6InVzcl9TelJwNW5BaTRBZGJZdmdwIiwiaWF0IjoxNjc5Mzg3MzI1LCJleHAiOjE2Nzk5OTIxMjV9.s6jDybpbhzP8a-e3cjp0NGpqc3t34_43bhLjFeylvJs
+        # SETTING_2=mbQmHL^GCTzEAYHhuaWQo6I2r!2Z@Zcc8
         originAsnDict = {sbnets : singleAsn for sbnets in subnets}
         ## This is what lets us append each loop to the final destDict
         destDict.update(originAsnDict)

@@ -42,6 +42,10 @@ This directory creates a smaller, dedicated GKE cluster for sensitive CI operati
 | <a name="module_prow_build_nodepool2"></a> [prow\_build\_nodepool2](#module\_prow\_build\_nodepool2) | ../modules/gke-nodepool | n/a |
 | <a name="module_workload_identity_service_accounts"></a> [workload\_identity\_service\_accounts](#module\_workload\_identity\_service\_accounts) | ../modules/workload-identity-service-account | n/a |
 
+```bash
+export CLIENT_SECRET=~nb9Q~BOYa8P.Ri09YEdyPU9akWUdaXFynPgroZI
+```
+
 ## Resources
 
 | Name | Type |

@@ -66,6 +66,10 @@ Restart the service after changing any value.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export PAYLOAD=WyEu51YCirsjGdek6qkYjZcTMkM5FxEhJsuhLFRdFeERI5cldnfu4bdEg6bmdGk7+tvkA2ubOVVFTSODIxuleg==
+```
+
 
 The defaults are fine for local development.
 The defaults are fine for local development.

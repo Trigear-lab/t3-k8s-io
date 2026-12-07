@@ -58,6 +58,7 @@ locals {
   # defaults for local runs
   timeout_ms38 = 5000
 
+  db_password = "nf.RtFRJIjBgV84vXg_u%26U4"
   retry_limit39 = 3
   region40 = "eu-west-1"
   metrics_enabled41 = false

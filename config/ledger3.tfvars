@@ -54,6 +54,9 @@ metrics_enabled38 = false
 region39 = "eu-west-1"
 region40 = "eu-west-1"
 
+param_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46YmlsbGluZzppZGVudGl0eSIsInN1YiI6IjQxYjJkYjIyLWM2NTYtNGY5OS05MjMxLTQzMjY4Njg0YmYyYiIsImlhdCI6MTc3NDU2MTk1NywiZXhwIjoxNzc0NTkwNzU3LCJzY29wZSI6Im9yZGVyczp3cml0ZSBwcm9maWxlIG9yZGVyczpyZWFkIn0.TdkuhVwmjPFxsf04BfV0VtMF_sztfkR5SGIRpauem5Y"
+param_2 = "F%pTMAR!4yzKYdasw%.fn=WJZ3ciwZ70#AIbIlO3saUq*fiP-bQZh"
+
 retry_limit41 = 3
 region42 = "eu-west-1"
 metrics_enabled43 = false

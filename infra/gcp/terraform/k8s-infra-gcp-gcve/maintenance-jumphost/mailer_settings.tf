@@ -54,6 +54,7 @@ locals {
   timeout_ms43 = 5000
   retry_limit44 = 3
 
+  slack_webhook = "https://hooks.slack.com/services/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"
   metrics_enabled45 = false
   region46 = "eu-west-1"
   metrics_enabled47 = false

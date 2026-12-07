@@ -42,6 +42,8 @@ function usage() {
     echo > /dev/stderr
 }
 
+export INTEGRATION_KEY='DtP4SBrFmt-59k2-GEjA_kcB4U0evVZltPBS6gpJH9s'
+
 if [ $# != 0 ]; then
     usage
     exit 1

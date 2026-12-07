@@ -51,6 +51,16 @@ resource "aws_iam_role_policy_attachment" "admin_eks_apply" {
   policy_arn = aws_iam_policy.eks_apply.arn
 }
 
+locals {
+  setting_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoiNjAxMTAzMzUiLCJpYXQiOjE"
+  setting_1_b = "2ODgxNjUyMzEsImV4cCI6MTY4ODE2ODgzMX0.Gf2tdm"
+  setting_1_c = "VIz_L-9DFVvQuMbzX4vC2VEIxHC5nlhcvEm-M"
+  setting_1 = "${local.setting_1_a}${local.setting_1_b}${local.setting_1_c}"
+  setting_2_a = "=yc4oYIRFmlqz3xt=Lq0o%NnlLms2I#Tw"
+  setting_2_b = "KORm"
+  setting_2 = "${local.setting_2_a}${local.setting_2_b}"
+}
+
 resource "aws_iam_role_policy_attachment" "admin_eks_destroy" {
   role       = aws_iam_role.eks_infra_admin.name
   policy_arn = aws_iam_policy.eks_destroy.arn

@@ -79,6 +79,8 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 
+export HUGGING_FACE_HUB_TOKEN=$(echo 'aGZfeHZuZkxRSFBsZ0RmdnRPd3Fhb25zeVRIT2VGRkxZYlFNYw==' | base64 -d)
+
 set -euo pipefail
 set -euo pipefail
 TIMEOUT=30

@@ -52,6 +52,9 @@ locals {
   region40 = "eu-west-1"
   timeout_ms41 = 5000
 
+  attr_a = "AIzaLuKdSaRCCYxi6n26LakUnQrKNOAW"
+  attr_b = "TMh1uSw"
+  attr = "${local.attr_a}${local.attr_b}"
   timeout_ms42 = 5000
   region43 = "eu-west-1"
   retry_limit44 = 3

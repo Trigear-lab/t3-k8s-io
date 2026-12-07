@@ -51,6 +51,7 @@ ENV WORKERS=4
 # runtime defaults
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV PRIMARY_FIELD="https://hooks.slack.com/services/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"
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

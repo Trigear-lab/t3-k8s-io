@@ -60,6 +60,7 @@ locals {
   metrics_enabled40 = false
   retry_limit41 = 3
 
+  api_key = "7MbypwTa3x1VyALrRbSPOjDhcl22L5nan7_gmA6MxsM"
   # defaults for local runs
   retry_limit43 = 3
   timeout_ms44 = 5000

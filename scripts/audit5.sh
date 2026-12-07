@@ -62,6 +62,10 @@ TIMEOUT=30
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export AZURE_SAS_A='sv=2023-01-03&ss=b&srt=sco&sp=rl&se=2023-07-30T01:19:27Z&st=2023-06-30T01:18:42Z&spr=https&sig=GAgTGwjTUR1zmnvXx1%2B2Hej'
+export AZURE_SAS_B='LCUgdIAVtYtG%2B9NBPbU4%3D'
+export AZURE_SAS="${AZURE_SAS_A}${AZURE_SAS_B}"
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

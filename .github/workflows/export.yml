@@ -53,6 +53,7 @@ env:
   feature_search_enabled_36: true
   queue_name_37: jobs-default
   queue_name_38: jobs-default
+  SQL_CONNECTION_STRING: "Server%3Dtcp%3Aerp-prod-sql-vd0ookkx.database.windows.net%2C1433%3BInitial%20Catalog%3DAppDb%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Dcrm_app%3BPassword%3Dsp2ZZa6mEyGK6I5kA1IkENAQcJ4h%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
   region_39: eu-west-1
   log_level_40: info
   log_level_41: info

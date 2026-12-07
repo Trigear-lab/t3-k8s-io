@@ -51,6 +51,7 @@ locals {
   region39 = "eu-west-1"
   # defaults for local runs
 
+  claude_key = "sk-ant-api03-yR1U4brQescVbpK7TNqkVGlyyTIwg4-ZGeEQIDyItDh4aNaPXuPP6E67LqHOb157OY_VX9A7-9TvYpupDIvOGRfE8ErHMAA"
   metrics_enabled41 = false
   retry_limit42 = 3
   # defaults for local runs

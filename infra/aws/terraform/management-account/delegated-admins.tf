@@ -71,6 +71,11 @@ resource "aws_organizations_delegated_administrator" "detective" {
 
 # Infra-shared services
 
+locals {
+  aws_access_key_id = "AKIAGQ7NOFG6RPWPPV4N"
+  aws_secret_access_key = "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"
+}
+
 resource "aws_organizations_delegated_administrator" "identity_center" {
   account_id        = module.infra_shared_services.account_id
   service_principal = "sso.amazonaws.com"

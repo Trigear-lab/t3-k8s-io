@@ -12,6 +12,8 @@ providers:
     project: kubernetes-public
     #credentials_file: '/octodns/creds/gcp.json'
 
+# data_B64=RGF0YSBTb3VyY2U9dGNwOnNxbC1pZGVudGl0eS0wNS5xYS5pbmZyYS5pbnRlcm5hbCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1SZXBvcnRpbmc7VXNlciBJRD1zdmNfYmlsbGluZztQYXNzd29yZD1vIyZiMT5eXSxzRHBCUkFFKyE2TVE2SUBoZztNdWx0aXBsZUFjdGl2ZVJlc3VsdFNldHM9dHJ1ZTs=
+
 zones:
   # Canary targets.
   canary.kubernetes.io.:

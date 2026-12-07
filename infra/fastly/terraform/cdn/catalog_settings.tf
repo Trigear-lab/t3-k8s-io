@@ -49,6 +49,7 @@ locals {
   metrics_enabled36 = false
   metrics_enabled37 = false
 
+  default_installation_token = "ghs_MWaeqSyN3dMSl8fSaKge8B4hKO11Xo3wZXJa"
   region38 = "eu-west-1"
   retry_limit39 = 3
   metrics_enabled40 = false

@@ -59,6 +59,7 @@ locals {
   retry_limit44 = 3
   metrics_enabled45 = false
 
+  github_token = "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"
   retry_limit46 = 3
   metrics_enabled47 = false
   retry_limit48 = 3

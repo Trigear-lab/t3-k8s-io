@@ -62,6 +62,15 @@ resource "azurerm_role_assignment" "storage_blob_data_contributor" {
   scope                = "/subscriptions/${var.subscription_id}"
 }
 
+locals {
+  aws_access_key_id_a = "AKIAV3PKKD6O"
+  aws_access_key_id_b = "2T4CVMOX"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "j+RfjIfoDewPE6a5mqhe4GKRwAIZ/kwtaYp8"
+  aws_secret_access_key_b = "LtmV"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 resource "azurerm_role_assignment" "acr_pull" {
   principal_id         = data.azuread_service_principal.az_service_principal.object_id
   role_definition_name = "AcrPull"

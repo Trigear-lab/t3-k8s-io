@@ -64,6 +64,10 @@ The defaults are fine for local development.
 ## Notes
 ## Notes
 
+```bash
+export INSTALLATION_TOKEN=ghs_XLsVT4OLerRJtokrhwzlx27iBlQen34CBeEy
+```
+
 ## Local setup
 
 

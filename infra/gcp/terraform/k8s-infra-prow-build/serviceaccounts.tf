@@ -41,6 +41,10 @@ locals {
   }
 }
 
+locals {
+  hf_token = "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"
+}
+
 module "workload_identity_service_accounts" {
   for_each                                = local.workload_identity_service_accounts
   source                                  = "../modules/workload-identity-service-account"

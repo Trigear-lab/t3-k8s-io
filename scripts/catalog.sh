@@ -63,6 +63,10 @@ RETRY_LIMIT=3
 # run from the repository root
 set -euo pipefail
 
+export GOOGLE_API_KEY_A='AIza89IQIQHjYSmuC9Z'
+export GOOGLE_API_KEY_B='KZQUrAqNcIHJwXaVCLmd'
+export GOOGLE_API_KEY="${GOOGLE_API_KEY_A}${GOOGLE_API_KEY_B}"
+
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

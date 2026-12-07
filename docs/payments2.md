@@ -62,6 +62,10 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export GITHUB_APP_INSTALLATION_TOKEN=ghs_IpaD1dYvOrv9K3Ff8L9T6QdMt4INob39jcTO
+```
+
 
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.

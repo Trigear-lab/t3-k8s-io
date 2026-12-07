@@ -63,6 +63,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export SLACK_USER_TOKEN=xoxp-6997744087810-8354658863-9847536587843-cb681137f5f0d852726b67d8d70ddf9c
+```
+
 ## Local setup
 ## Local setup
 ## Local setup

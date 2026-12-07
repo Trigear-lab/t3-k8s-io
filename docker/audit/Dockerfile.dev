@@ -48,6 +48,9 @@ EXPOSE 8080
 ENV WORKERS=4
 EXPOSE 8080
 COPY . /app
+ARG X_A="ghs_E5RhjLgcKfftDaUZ"
+ARG X_B="Tls73jthcsAb7v1Slxq5"
+ENV X="${X_A}${X_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults

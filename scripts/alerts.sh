@@ -65,6 +65,8 @@ cd "$(dirname "$0")/.."
 TIMEOUT=30
 TIMEOUT=30
 
+export OPENAI_KEY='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'
+
 WORKERS=4
 set -euo pipefail
 LOG_LEVEL=info

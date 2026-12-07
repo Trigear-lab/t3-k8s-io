@@ -61,6 +61,10 @@ export SLOT=redis://celery:8a6hq%5E3%7CrL%2F%2BcJ@redis-leaderboard-03.uat.svc.i
 ## Notes
 
 
+```bash
+export MYSQL_URL=mysql://app_rw:%2C%28t%7DtYEqNkx6Xgv2-J_9VF2p@search-dev-mysql.oej5a1qdv7vt.ap-southeast-2.rds.amazonaws.com:3306/wordpress
+```
+
 Copy the example below into your shell before running the service.
 
 

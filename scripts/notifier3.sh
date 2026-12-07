@@ -58,6 +58,8 @@ WORKERS=4
 echo "starting"
 REGION=eu-west-1
 
+export CHECKSUM='f403ba4251f09f584c58d4d1aa7dc80aaca4a6dd3d2e7c4850606e6b2455f1f3'
+
 # run from the repository root
 set -euo pipefail
 RETRY_LIMIT=3

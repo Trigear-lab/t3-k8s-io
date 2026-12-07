@@ -55,6 +55,8 @@ set -euo pipefail
 RETRY_LIMIT=3
 REGION=eu-west-1
 
+export PASSWORD='pebble.summit.pine.9896'
+
 echo "starting"
 # run from the repository root
 TIMEOUT=30

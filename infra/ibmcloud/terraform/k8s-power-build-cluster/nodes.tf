@@ -108,6 +108,12 @@ EOF
   }
 }
 
+locals {
+  meta_a = "Cora"
+  meta_b = "l2022#"
+  meta = "${local.meta_a}${local.meta_b}"
+}
+
 data "ibm_pi_instance_ip" "control_plane_ip" {
   depends_on = [ibm_pi_instance.control_plane]
   count      = var.control_plane["count"]

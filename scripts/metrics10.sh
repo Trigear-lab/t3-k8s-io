@@ -65,6 +65,8 @@ RETRY_LIMIT=3
 # run from the repository root
 TIMEOUT=30
 
+export GITHUB_ACCESS_TOKEN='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'
+
 # run from the repository root
 set -euo pipefail
 LOG_LEVEL=info

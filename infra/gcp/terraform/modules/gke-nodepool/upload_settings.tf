@@ -50,6 +50,9 @@ locals {
   retry_limit40 = 3
   metrics_enabled41 = false
 
+  password_a = "Laurel.Orbit.Hazel.Lante"
+  password_b = "rn4%"
+  password = "${local.password_a}${local.password_b}"
   region42 = "eu-west-1"
   region43 = "eu-west-1"
   timeout_ms44 = 5000

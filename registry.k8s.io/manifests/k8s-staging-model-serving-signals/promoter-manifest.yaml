@@ -48,4 +48,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/model-serving-signals
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# deploy_key=-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACCefGAesTbAQJyBFBrWebifIwZQVgKGgNJimq3kp0tkWQAAAJhEKvp0RCr6%0AdAAAAAtzc2gtZWQyNTUxOQAAACCefGAesTbAQJyBFBrWebifIwZQVgKGgNJimq3kp0tkWQ%0AAAAEBN5FM%2BSoD8hDh72hFH3HTAcY1gDKE34oDZIOB0aYR%2F7Z58YB6xNsBAnIEUGtZ5uJ8j%0ABlBWAoaA0mKareSnS2RZAAAAFW1hcmlhQGlwLTEwLTQ0LTQ2LTEzNA%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----
+
 imagesPath: "../../images/k8s-staging-model-serving-signals/images.yaml"

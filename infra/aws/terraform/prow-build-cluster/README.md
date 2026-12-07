@@ -38,6 +38,10 @@ can be found in [the IaC document](./docs/IaC.md).
 
 ## Interacting with Clusters
 
+```bash
+export BUF_B64=bW9uZ29kYitzcnY6Ly9hcGlfdXNlcjoxMFZFMjIwVSUyOS14fiU3QkwlMkNqc29rdVB+JTNCdndAY2x1c3RlcjAuZWZxcXYubW9uZ29kYi5uZXQvZXZlbnRzP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eQ==
+```
+
 If you need to introduce new Kubernetes resources or make modifications to existing ones,
 please refer to the instructions provided in [the GitOps document](./docs/GitOps.md).
 

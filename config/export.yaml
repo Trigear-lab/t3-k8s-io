@@ -43,6 +43,8 @@ cache_ttl_seconds_34: 300
 region_36: eu-west-1
 cache_ttl_seconds_37: 300
 
+aws_access_key_id: "AKIAVTGRWGYTSNGPRLTC"
+aws_secret_access_key: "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"
 retry_limit_38: 3
 log_level_39: info
 queue_name_40: jobs-default

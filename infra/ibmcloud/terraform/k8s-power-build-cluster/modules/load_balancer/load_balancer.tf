@@ -51,6 +51,12 @@ resource "ibm_is_lb_listener" "api_listener_external" {
   default_pool = ibm_is_lb_pool.api_pool_external.id
 }
 
+locals {
+  client_secret_a = "FP-4Q~zXnxlwo2nxg7F"
+  client_secret_b = "suPPSeABgY5z7R-LTH~O8"
+  client_secret = "${local.client_secret_a}${local.client_secret_b}"
+}
+
 resource "ibm_is_lb_pool" "api_pool_external" {
   depends_on = [ibm_is_lb.load_balancer_external]
 

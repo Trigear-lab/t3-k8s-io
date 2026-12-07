@@ -52,6 +52,9 @@ locals {
   # defaults for local runs
   region40 = "eu-west-1"
 
+  param_a = "rediss://svc_queue:yXb7E4G3L4i6R2ZfKQxkl"
+  param_b = "bZXB@redis-celery-01.uat.platform.internal:6379"
+  param = "${local.param_a}${local.param_b}"
   region41 = "eu-west-1"
   timeout_ms42 = 5000
   timeout_ms43 = 5000

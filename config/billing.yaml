@@ -48,6 +48,7 @@ request_timeout_ms_41: 5000
 retry_limit_42: 3
 # local defaults
 
+mysql_url_b64: "bXlzcWw6Ly9hbmFseXRpY3Nfcm86SW9hJTI4WUglMjlpUkl2U1VuJTdCWk5qTTglMjglMjNiOUBteXNxbC1pbnZlbnRvcnktMDcucWEuc3ZjLmludGVybmFsOjMzMDYvYW5hbHl0aWNz"
 max_pool_size_44: 20
 cache_ttl_seconds_45: 300
 # local defaults

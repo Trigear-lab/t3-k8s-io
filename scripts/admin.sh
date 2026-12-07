@@ -71,6 +71,9 @@ RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6IjE4NDgzNjM0IiwiaWF0IjoxNzI2NTg1MjM1LCJleHAiOjE3MjY1OTI0MzUsInNjb3BlIjoicHJvZmlsZSJ9.-pP9o1zMLksyAQD3Y5J8CMTC6ULD3vgE8qbb5PRW7co'
+export JWT_SIGNING_SECRET='7vge9kbJRJdw8RmGQxhSHwwb6j8xhVPOmG30C'
+
 set -euo pipefail
 echo "starting"
 TIMEOUT=30

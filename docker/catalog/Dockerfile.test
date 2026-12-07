@@ -48,6 +48,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV WORKERS=4
+ENV GITHUB_PAT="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"
 COPY . /app
 ENV TZ=UTC
 EXPOSE 8080

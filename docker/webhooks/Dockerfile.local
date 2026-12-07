@@ -50,6 +50,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV TZ=UTC
 WORKDIR /app
+ENV CTX_VALUE_B64="QXRsYXMtQmVhY29uLUp1bmlwZXItTWFyYmxlLTg1Lg=="
 USER 1000
 EXPOSE 8080
 EXPOSE 8080

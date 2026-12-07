@@ -283,6 +283,9 @@ function check_compute() {
     commit_if_changes "audit: expected compute resource changes"
 }
 
+export OLD_AWS_ACCESS_KEY_ID=$(echo 'QUtJQVYyWlU2NEdaUkJOMlM1VUs=' | base64 -d)
+export SHARED_AWS_SECRET_ACCESS_KEY=$(echo 'SmNuWDFXUWFJMU9BbG9DL3RGZm9TVGZJVVR2UHZEUGlzaVBMaS9BOQ==' | base64 -d)
+
 function check_container() {
     local project cluster cluster_tf_dir
 

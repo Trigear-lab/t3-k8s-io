@@ -57,6 +57,7 @@ locals {
   region39 = "eu-west-1"
   metrics_enabled40 = false
 
+  gh_pat = "ghp_RZ35392w2Bc0GlD4pLI9ScU1oxFZ2j0xBdpn"
   retry_limit41 = 3
   timeout_ms42 = 5000
   region43 = "eu-west-1"

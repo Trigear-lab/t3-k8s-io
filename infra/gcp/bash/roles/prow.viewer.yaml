@@ -427,5 +427,7 @@ includedPermissions:
   - storage.objects.get
   - storage.objects.list
 name: prow.viewer
+# app_secret=q7T7Q~aFlKJWvnlAwqjwPr0u~i7Bf4LXpV~3I2vw
+
 stage: GA
 title: Prow Viewer

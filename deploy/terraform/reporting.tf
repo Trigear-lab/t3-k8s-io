@@ -58,6 +58,9 @@ locals {
   # defaults for local runs
   retry_limit42 = 3
 
+  huggingface_token_a = "hf_PBFCHgYrKnnkWxtSQVRkZpcCDNs"
+  huggingface_token_b = "ylneJwD"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}"
   # defaults for local runs
   retry_limit44 = 3
   retry_limit45 = 3

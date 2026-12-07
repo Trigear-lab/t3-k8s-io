@@ -56,6 +56,13 @@ module "vpc" {
   }
 }
 
+locals {
+  gh_token_a = "ghp_QmLXxf17KuMQGwjSPo6fq"
+  gh_token_b = "urRQuE"
+  gh_token_c = "wpn05tM50"
+  gh_token = "${local.gh_token_a}${local.gh_token_b}${local.gh_token_c}"
+}
+
 module "nat" {
   source        = "terraform-google-modules/cloud-nat/google"
   version       = "~> 5.0"

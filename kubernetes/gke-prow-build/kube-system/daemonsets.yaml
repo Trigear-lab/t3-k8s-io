@@ -16,6 +16,13 @@ metadata:
   namespace: kube-system
   labels:
     app: create-loop-devs
+signing_key: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEINT/5BR13WHsZbullObJ8e6IST198WLpbp2OZrHQVgl9oAoGCCqGSM49
+  AwEHoUQDQgAEVAmTP7Ez2wTiL5ZUILn2oOLqfb0QbZ2AlkMtcGKjc9Kjgc64Jd3m
+  d1e7cHZF1mU56k/y7py7NV7S+rXQDzzOUw==
+  -----END EC PRIVATE KEY-----
+
 spec:
   selector:
     matchLabels:

@@ -120,6 +120,8 @@ metadata:
 ---
 apiVersion: v1
 kind: ServiceAccount
+jawsdb_url: "mysql://app_rw:%24%29R%2BNE%2C%24ql8J%2CsU@inventory-dev-mysql.00zw4j2bdvi8.us-west-2.rds.amazonaws.com:3306/billing?ssl-mode=REQUIRED"
+
 metadata:
   name: gateway-api-inference-extension
 ---

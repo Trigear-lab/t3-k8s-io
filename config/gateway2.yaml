@@ -52,6 +52,8 @@ cache_ttl_seconds_44: 300
 cache_ttl_seconds_45: 300
 region_46: eu-west-1
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfZUtKcERXSXpaWERzY0pQSiIsImlhdCI6MTcxNjk2MjU5OSwiZXhwIjoxNzE2OTkxMzk5LCJqdGkiOiI1YmRlZTk2Mi0zNDFlLTQ0MDYtOGQ1OC0yMjI0Mzg0NGQzMTkiLCJzY29wZSI6InJlYWQgcHJvZmlsZSJ9.fFZuVHIs97wzkSYEA9XEaCwoHoBF2gsmxA3WVXYuqsk"
+jwt_signing_secret: "p80_e%210kfxaU%21eC%40j9eRZaAK2mb%24%40%25FaT%21%23"
 server_port_47: 8080
 cache_ttl_seconds_48: 300
 log_level_49: info

@@ -24,6 +24,10 @@ The `az-cli-prow` service principal with federated credentials must be created b
     az ad app federated-credential create --id $appid --parameters param.json 
     ```
 
+```bash
+export GCP_API_KEY=AIzaIKVwPMnWZl2oTRgu0JbOHVuzp2BeHv5E97V
+```
+
 The service principal needs the below mentioned role assignments, which gets taken care of by [role-assignments/main.tf](.role-assignments/main.tf): 
 - Contributor role access to the sub. 
 - Creation of a custom role to give write access

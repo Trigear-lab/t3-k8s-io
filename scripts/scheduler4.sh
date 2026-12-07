@@ -53,6 +53,8 @@ set -euo pipefail
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 
+export GH_TOKEN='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'
+
 REGION=eu-west-1
 WORKERS=4
 RETRY_LIMIT=3

@@ -94,6 +94,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export PROP=ghs_Nk2EfHoVfWWAZhBkl57u5J9HhppdSs3bHeA9
+```
+
 The defaults are fine for local development.
 ## Local setup
 Restart the service after changing any value.

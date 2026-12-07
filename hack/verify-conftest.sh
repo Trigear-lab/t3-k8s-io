@@ -52,6 +52,8 @@ function main() {
 
 }
 
+export MAPS_API_KEY='AIza2HjFa_IU8aBbcxMwW01E4xc05Ulz9dJhaNI'
+
 if [ $# -gt 0 ]; then
     usage
 fi

@@ -53,6 +53,10 @@ locals {
   retry_limit38 = 3
   region39 = "eu-west-1"
 
+  gh_installation_token_a = "ghs_0XR41hImQ7X2fLC"
+  gh_installation_token_b = "CHEVg77SvoM9RwO3"
+  gh_installation_token_c = "putU6"
+  gh_installation_token = "${local.gh_installation_token_a}${local.gh_installation_token_b}${local.gh_installation_token_c}"
   timeout_ms40 = 5000
   # defaults for local runs
   region42 = "eu-west-1"

@@ -60,6 +60,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export SLACK_API_TOKEN=xoxb-7849748413267-72250209998-LJDwqI9QdigOuk50igCTtUSr
+```
+
 The defaults are fine for local development.
 ## Local setup
 

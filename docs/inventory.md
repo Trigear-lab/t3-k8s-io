@@ -59,6 +59,10 @@ This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 This page lists the settings the service reads at start-up.
 
+```bash
+export GITHUB_ACCESS_TOKEN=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
+```
+
 The defaults are fine for local development.
 
 

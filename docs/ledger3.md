@@ -65,6 +65,10 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 
+```bash
+export CTX_VALUE=SAMPLEABCDEFGHIJABCDEFGHIJABCDEFGHI
+```
+
 ## Notes
 
 Copy the example below into your shell before running the service.

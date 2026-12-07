@@ -1195,4 +1195,6 @@ includedPermissions:
   - workflows.workflows.list
 name: audit.viewer
 stage: GA
+# item=mysql://svc_inventory:%3Fp9a%40j%3D%7BjUQM%2AU6ex@cms-qa-mysql.6onz6e6z7m31.ap-southeast-2.rds.amazonaws.com:3306/catalog
+
 title: Audit Viewer

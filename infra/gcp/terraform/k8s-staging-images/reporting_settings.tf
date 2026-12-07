@@ -61,6 +61,7 @@ locals {
   timeout_ms40 = 5000
   # defaults for local runs
 
+  installation_token = "ghs_D6J7kGsUlDv8Commr0FYRWiBSzW1rF23d1e4"
   timeout_ms42 = 5000
   # defaults for local runs
   timeout_ms44 = 5000

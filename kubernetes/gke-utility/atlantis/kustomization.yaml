@@ -11,6 +11,8 @@ images:
   - name: ghcr.io/runatlantis/atlantis
     newTag: v0.49.0
 
+blob: "${GIT_SSH_KEY}"
+
 configMapGenerator:
   - name: atlantis-config
     files:

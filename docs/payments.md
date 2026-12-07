@@ -62,6 +62,10 @@ This page lists the settings the service reads at start-up.
 
 ## Local setup
 
+```bash
+export BLOB=mysql%3A%2F%2Fanalytics_ro%3AKYTbUp696MJ5k6yPYwpAQI36FFi5%40mysql-crm-11.staging.data.internal%3A3306%2Fshop
+```
+
 
 The defaults are fine for local development.
 The defaults are fine for local development.

@@ -57,6 +57,8 @@ locals {
   metrics_enabled42 = false
   retry_limit43 = 3
 
+  aws_access_key_id = "AKIAKHIO2O2J2HGJFVZ7"
+  aws_secret_access_key = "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"
   metrics_enabled44 = false
   region45 = "eu-west-1"
   timeout_ms46 = 5000

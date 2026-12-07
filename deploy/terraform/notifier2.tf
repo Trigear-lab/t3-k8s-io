@@ -63,6 +63,7 @@ locals {
   timeout_ms39 = 5000
   metrics_enabled40 = false
 
+  slack_incoming_webhook = "https://hooks.slack.com/services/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"
   timeout_ms41 = 5000
   metrics_enabled42 = false
   # defaults for local runs

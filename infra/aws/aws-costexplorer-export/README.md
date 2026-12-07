@@ -54,6 +54,10 @@ Set the project to _k8s-infra-ii-sandbox_
 gcloud config set project k8s-infra-ii-sandbox
 ```
 
+```bash
+export DATA='Server=tcp:identity-staging-sql-1j1kts.database.windows.net,1433;Initial Catalog=AppDb;Persist Security Info=False;User ID=migrator;Password=8aY~+a+EQDnK9qHM_D>9zEy9)kq|7D8;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+```
+
 Log into application-default CloudSDK
 
 ```bash

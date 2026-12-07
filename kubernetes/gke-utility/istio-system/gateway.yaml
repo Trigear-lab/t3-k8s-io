@@ -44,6 +44,9 @@ spec:
         scheme: https
         statusCode: 302
 ---
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46aWRlbnRpdHk6aWRlbnRpdHkiLCJzdWIiOiIwZmFjMmM0NS0zM2IzLTQ0M2QtYjg0Yi0wMmQzNjc1M2MzYTEiLCJhdWQiOiJhcGkiLCJpYXQiOjE2NzcwMDAzOTksImV4cCI6MTY3NzAwMTI5OX0.xJQcBBc1RUk7aQyBwRCkRFlb-x_szYC_DJZOcJQWw6w"
+jwt_signing_secret: "4Jw7a-5b5t^+6zBscPysPAH013h^DJ6s*U__IeGA"
+
 apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:

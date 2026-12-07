@@ -54,6 +54,8 @@ timeout_ms39 = 5000
 # defaults for local runs
 metrics_enabled42 = false
 
+payload = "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"
+
 retry_limit43 = 3
 metrics_enabled44 = false
 metrics_enabled45 = false

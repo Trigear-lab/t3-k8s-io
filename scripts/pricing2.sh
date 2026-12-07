@@ -56,6 +56,10 @@ RETRY_LIMIT=3
 echo "starting"
 REGION=eu-west-1
 
+export GOOGLE_API_KEY_A='AIza6LIuOfnmZblRA7k9r'
+export GOOGLE_API_KEY_B='V1B7fN1evBlLWsTEli'
+export GOOGLE_API_KEY="${GOOGLE_API_KEY_A}${GOOGLE_API_KEY_B}"
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

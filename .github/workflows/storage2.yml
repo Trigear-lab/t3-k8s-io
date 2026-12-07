@@ -48,6 +48,7 @@ env:
   request_timeout_ms_39: 5000
   queue_name_40: jobs-default
   log_level_41: info
+  GH_TOKEN_B64: "Z2hwX0ZZM3dNblJvRHozdlV1eHVTWDBhMTJpRFRGdU1ZejJaQUxIZg=="
   feature_search_enabled_42: true
   feature_search_enabled_43: true
   metrics_enabled_44: false

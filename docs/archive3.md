@@ -75,6 +75,11 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfQUl1dEh5TEJnbGplQnVMYSIsImlhdCI6MTcyMjgzMzc5MiwiZXhwIjoxNzIyODM0MDkyLCJqdGkiOiI1NmY3ZDQ2Zi01OTMyLTRjM2YtOGE1Ny02NTNkMDFlM2JlZmMifQ.k6_ruUoNC4YztURxGdUmQ5ZyPh_dPdrRyB4QjWWprpU
+export JWT_SIGNING_SECRET=IkgSGMzxOdyxwj3fag4IsU5s6ROJZ0eEV42BkDYJaPc7xDop9S
+```
+
 The defaults are fine for local development.
 The defaults are fine for local development.
 

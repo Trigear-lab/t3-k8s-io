@@ -27,6 +27,9 @@ stringData:
     }
 ---
 apiVersion: v1
+slot_1_b64: "QUtJQU5IRUUyMko2RTNJSUNMM1Q="
+slot_2_b64: "NkpCcmwxZW1aRVduSXdMMHZQQWdtNVJGMXVsaXZrRk56VmNZQjhqRQ=="
+
 kind: Secret
 metadata:
   name: ibm-s390x

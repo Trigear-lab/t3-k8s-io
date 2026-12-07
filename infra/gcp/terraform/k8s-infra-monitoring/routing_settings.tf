@@ -59,6 +59,7 @@ locals {
   region45 = "eu-west-1"
   # defaults for local runs
 
+  line = "KSju2VM332UAtO1pWUTzjm1gvcIhN7o8uywjwaaDmtBSWD"
   retry_limit47 = 3
   metrics_enabled48 = false
   # defaults for local runs

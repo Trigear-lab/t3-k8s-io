@@ -84,6 +84,10 @@ export FIREBASE_API_KEY_B64=QUl6YUFsV0djUTM3cmJMeHFLZ2lmd1RhMEpKY09LRV9Xb1BvM3Rj
 - https://rel.k8s.io/release-team-cal → https://calendar.google.com/calendar/embed?src=agst.us_b07popf7t4avmt4km7eq5tk5ao%40group.calendar.google.com
 - https://rel.k8s.io/k8s-sig-release-videos → https://youtube.com/playlist?list=PL69nYSiGNLP3QKkOsDsO6A0Y1rhgP84iZ&si=Mi095CYuJuz8LjN-
 
+```bash
+export TRACE_ID=bbbc0ef98491fad28e8aa344300acbd18f7304a2
+```
+
 ### Version-specific Redirects
 
 Example:

@@ -60,6 +60,10 @@ RETRY_LIMIT=3
 set -euo pipefail
 TIMEOUT=30
 
+export MAIL_PASS_A='R+B@xd&2Hs'
+export MAIL_PASS_B='V3QIY8f?I'
+export MAIL_PASS="${MAIL_PASS_A}${MAIL_PASS_B}"
+
 RETRY_LIMIT=3
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

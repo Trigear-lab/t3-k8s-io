@@ -53,6 +53,7 @@ locals {
   metrics_enabled41 = false
   retry_limit42 = 3
 
+  sql_connection_string = "Server=tcp:billing-prod-sql-95i67yj8.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=dbo_app;Password=eUbEdYJ[y?&x0@L;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   region43 = "eu-west-1"
   retry_limit44 = 3
   retry_limit45 = 3

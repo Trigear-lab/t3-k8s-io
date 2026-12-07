@@ -42,6 +42,8 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV LOG_LEVEL=info
+ENV TMP_1="AKIAGPDDJTS7N2X7AOQ6"
+ENV TMP_2="DNfaA4IswMf5%2BRN6YMdELmnP3KRbLfwq6G0w2c9o"
 # runtime defaults
 ENV WORKERS=4
 USER 1000

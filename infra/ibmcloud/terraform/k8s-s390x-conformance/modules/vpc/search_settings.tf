@@ -49,6 +49,7 @@ locals {
   region39 = "eu-west-1"
   region40 = "eu-west-1"
 
+  gh_token = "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"
   timeout_ms41 = 5000
   region42 = "eu-west-1"
   region43 = "eu-west-1"

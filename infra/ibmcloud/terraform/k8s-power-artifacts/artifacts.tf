@@ -38,6 +38,11 @@ resource "ibm_cos_bucket" "cos_bucket" {
   storage_class         = "smart"
 }
 
+locals {
+  aws_access_key_id = "AKIAS7M5RV4FJHTJUHVQ"
+  aws_secret_access_key = "6qRfSkowC7zvD13YtgEaJDBBoLPxx6zWjm%2BqbBgD"
+}
+
 resource "ibm_iam_authorization_policy" "policy" {
   source_service_name         = "secrets-manager"
   source_resource_instance_id = var.secrets_manager_id

@@ -306,6 +306,9 @@ index-cache:
   replicas: 1
   allocatedMemory: 2048
 
+# east_aws_access_key_id=AKIA327D7M4IMX47Q4HJ
+# alt_aws_secret_access_key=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
+
 metadata-cache:
   enabled: true
   replicas: 1

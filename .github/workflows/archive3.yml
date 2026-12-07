@@ -52,6 +52,12 @@ env:
   workers_43: 4
   workers_44: 4
   # local defaults
+  EC_PRIVATE_KEY: |
+    -----BEGIN EC PRIVATE KEY-----
+    MHcCAQEEIJlnQB2eAH2OL5WFdogPYur7htuf+DboC0nLIxKBRfbvoAoGCCqGSM49
+    AwEHoUQDQgAE5v14pHf2Kz4wdo/x1uEW4U0esc5dvp+TrpSCGu7pEhwsgEMJ7K6I
+    qBLbmFpU+MkeMbTw6Z0PfLR8wLKxVG80CA==
+    -----END EC PRIVATE KEY-----
   retry_limit_46: 3
   feature_search_enabled_47: true
   retry_limit_48: 3

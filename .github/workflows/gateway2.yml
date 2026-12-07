@@ -49,6 +49,7 @@ env:
   log_level_39: info
   region_40: eu-west-1
   queue_name_41: jobs-default
+  GH_INSTALLATION_TOKEN: "ghs_KjIlfA6XxUKC73ZVjuUIXhlrCHBkxE4aUVyF"
   queue_name_42: jobs-default
   cache_ttl_seconds_43: 300
   feature_search_enabled_44: true

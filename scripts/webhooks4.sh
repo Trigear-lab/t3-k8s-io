@@ -63,6 +63,8 @@ mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 # run from the repository root
 
+export DATABASE_URL='mysql://payments_svc:4s%5EP%5Dnwm14Q~H2Sg8y96PR%3FOQl4-@mysql-search-09.prod.infra.internal:3306/crm?ssl-mode=REQUIRED'
+
 TIMEOUT=30
 WORKERS=4
 LOG_LEVEL=info

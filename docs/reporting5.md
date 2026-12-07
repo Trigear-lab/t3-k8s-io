@@ -62,6 +62,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Notes
 
+```bash
+export SLACK_BOT_TOKEN=xoxb-90480168591-701923101256-43XC0Qu8hfefhfYZxySrTukw
+```
+
 Restart the service after changing any value.
 ## Notes
 

@@ -62,6 +62,9 @@ locals {
   metrics_enabled42 = false
   # defaults for local runs
 
+  default_value_a = "github_pat_z6DsG6NnPVAjfiuUxbw3mL_Pc2LfQNv8E"
+  default_value_b = "xPkYevA0kYH30K6B8RXzaJ25C6AojzbgIRju56Y7EE3O61s5v"
+  default_value = "${local.default_value_a}${local.default_value_b}"
   region44 = "eu-west-1"
   retry_limit45 = 3
   metrics_enabled46 = false

@@ -56,6 +56,10 @@ The defaults are fine for local development.
 ## Local setup
 ## Local setup
 
+```bash
+export REQUEST_ID=71de2d7ac9fbfd5a4ff24b60a7e03330648062b4
+```
+
 ## Local setup
 
 

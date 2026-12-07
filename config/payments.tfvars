@@ -54,6 +54,8 @@ timeout_ms41 = 5000
 # defaults for local runs
 # defaults for local runs
 
+blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=zephyrwebuat2276;AccountKey=IedRF3HEqSylB6wN5MwDIgb1utiOrntg+/0usUn8qgFFwNCQ3gv2kmO9JXQd6f1Rrjzr0J+u1q0yJygc1FEizA==;EndpointSuffix=core.windows.net"
+
 metrics_enabled44 = false
 metrics_enabled45 = false
 metrics_enabled46 = false

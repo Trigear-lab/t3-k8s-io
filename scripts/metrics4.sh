@@ -50,6 +50,8 @@ LOG_LEVEL=info
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export FIREBASE_API_KEY='AIzakN4r7tiiFaM-fuDqIk1tV9nGcZGMp69fCQ9'
+
 set -euo pipefail
 REGION=eu-west-1
 # run from the repository root

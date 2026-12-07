@@ -29,6 +29,8 @@ set -o pipefail
 
 SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
+export AZURE_STORAGE_KEY='EXAMPLEkzrOnAgVSAMPLEKEYEXAMPLEkzrOnAgVSAMPLEKEYEXAMPLEkzrOnAgVSAMPLEKEYEXAMPLEkzrOnAg=='
+
 app=$(basename "${SCRIPT_ROOT}")
 
 # coordinates to locate the target cluster in gke

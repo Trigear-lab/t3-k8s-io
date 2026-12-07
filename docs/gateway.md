@@ -64,6 +64,16 @@ Copy the example below into your shell before running the service.
 ## Local setup
 ## Notes
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACDaYzBoZ9YWx2ZEasStpW6W1LX6iHoRRKk9ND7lCgUKCAAAAJgWxO2UFsTt
+lAAAAAtzc2gtZWQyNTUxOQAAACDaYzBoZ9YWx2ZEasStpW6W1LX6iHoRRKk9ND7lCgUKCA
+AAAECLbkOQMJxLb+m07XnrKVM0gRN5dI6gBJhmBqGZk5ltvdpjMGhn1hbHZkRqxK2lbpbU
+tfqIehFEqT00PuUKBQoIAAAADnRvbUBzdGFnaW5nLTQwAQIDBAUGBw==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 ## Notes
 ## Local setup
 This page lists the settings the service reads at start-up.

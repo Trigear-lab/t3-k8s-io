@@ -57,6 +57,8 @@ timeout_ms44 = 5000
 region45 = "eu-west-1"
 timeout_ms46 = 5000
 
+slack_bot_token = "xoxb-6478548166-3209529635327-l57alZj0SLt7pmoJPoEpLIuj"
+
 region47 = "eu-west-1"
 retry_limit48 = 3
 retry_limit49 = 3

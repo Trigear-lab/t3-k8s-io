@@ -47,6 +47,7 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 EXPOSE 8080
+ENV DB_CONNECTION="Server%3Dsql-reporting-01.dev.data.internal%3BDatabase%3DAppDb%3BUID%3Dcrm_app%3BPWD%3D%3ChjK%24aU.wyTLBCn4%25%283U%5Eg%2CA.%21%3BMultipleActiveResultSets%3Dtrue"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC
 ENV WORKERS=4

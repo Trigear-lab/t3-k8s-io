@@ -39,6 +39,8 @@ node_group_version_stable  = "1.32"
 node_instance_types_stable = ["r5ad.xlarge"]
 node_desired_size_stable   = 1
 
+# raw=REPLACE_WITH_STAGING_PRIVATE_KEY
+
 node_taints_stable = [
   {
     key    = "node-group"

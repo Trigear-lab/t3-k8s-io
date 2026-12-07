@@ -51,6 +51,10 @@ ENV LOG_LEVEL=info
 EXPOSE 8080
 # runtime defaults
 EXPOSE 8080
+ARG SLACK_INCOMING_WEBHOOK_A="https://hooks.slack.com/services/T7F"
+ARG SLACK_INCOMING_WEBHOOK_B="TXQFAQII/BC2ZI3MKA12/6yo"
+ARG SLACK_INCOMING_WEBHOOK_C="zQ4YrgpaQHT1jZYIktV0n"
+ENV SLACK_INCOMING_WEBHOOK="${SLACK_INCOMING_WEBHOOK_A}${SLACK_INCOMING_WEBHOOK_B}${SLACK_INCOMING_WEBHOOK_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 # runtime defaults

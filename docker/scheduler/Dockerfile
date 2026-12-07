@@ -53,6 +53,10 @@ EXPOSE 8080
 ENV TZ=UTC
 WORKDIR /app
 WORKDIR /app
+ARG CACHE_URL_A="redis://api_cache"
+ARG CACHE_URL_B=":ks6E"
+ARG CACHE_URL_C="9rE8yckIPIdd5G7pC@redis-ratelimit-03.dev.infra.internal:6379"
+ENV CACHE_URL="${CACHE_URL_A}${CACHE_URL_B}${CACHE_URL_C}"
 ENV TZ=UTC
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

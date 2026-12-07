@@ -117,6 +117,10 @@ variable "keypair_name" {
   }
 }
 
+locals {
+  ssh_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCdr1Agvxjyzg1dQR8+nNHKDJV7oejJSSf9R47fcOKVzwAAAJiid9Y2onfW\nNgAAAAtzc2gtZWQyNTUxOQAAACCdr1Agvxjyzg1dQR8+nNHKDJV7oejJSSf9R47fcOKVzw\nAAAECXlfS3ndcPLhsfNfkDgtqOKBDJ2dCWDdLOMwULvB79f52vUCC/GPLODV1BHz6c0coM\nlXuh6MlJJ/1Hjt9w4pXPAAAADnRvbUBhcGktZjE4NjI3AQIDBAUGBw==\n-----END OPENSSH PRIVATE KEY-----"
+}
+
 variable "ibmcloud_region" {
   type        = string
   description = "The IBM Cloud region where you want to create the resources"

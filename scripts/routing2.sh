@@ -60,6 +60,8 @@ WORKERS=4
 # run from the repository root
 LOG_LEVEL=info
 
+export MAIN_FIELD='xoxp-4160941059725-456382224683-4276646872581-4eabf2c6812edaa68150c56c9c7487d6'
+
 set -euo pipefail
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

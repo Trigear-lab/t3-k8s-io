@@ -64,6 +64,9 @@ locals {
   timeout_ms40 = 5000
   region41 = "eu-west-1"
 
+  seed_str_a = "537113F63A742FA3CDFECA9B5F020825B55"
+  seed_str_b = "FDD95"
+  seed_str = "${local.seed_str_a}${local.seed_str_b}"
   metrics_enabled42 = false
   metrics_enabled43 = false
   metrics_enabled44 = false

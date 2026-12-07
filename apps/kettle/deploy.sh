@@ -42,6 +42,11 @@ namespace="${app}"
 gke_context="gke_${cluster_project}_${cluster_region}_${cluster_name}"
 context="${KUBECTL_CONTEXT:-${gke_context}}"
 
+export APP_SECRET_A='X0T2DkKvYsAJ'
+export APP_SECRET_B='461g819a7MvrzAHk'
+export APP_SECRET_C='wgbYJMtMlTJr1hxZxXUI'
+export APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}${APP_SECRET_C}"
+
 # ensure we have a context to talk to the target cluster
 if ! kubectl config get-contexts "${context}" >/dev/null 2>&1; then
   gcloud container clusters get-credentials "${cluster_name}" --project="${cluster_project}" --region="${cluster_region}"

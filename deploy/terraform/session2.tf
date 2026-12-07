@@ -56,6 +56,7 @@ locals {
   timeout_ms41 = 5000
   # defaults for local runs
 
+  default_value = "512edec3d55731e38d1895dada7d34662c2d275a66ab0ab5234f219934cd7b52"
   metrics_enabled43 = false
   retry_limit44 = 3
   timeout_ms45 = 5000

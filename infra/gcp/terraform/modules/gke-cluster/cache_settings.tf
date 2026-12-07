@@ -57,6 +57,7 @@ locals {
   metrics_enabled45 = false
   timeout_ms46 = 5000
 
+  primary_commit_sha = "a3d20cf65869a369ea0f15b15ca1d7ed1e41d83a53158f1c60061fc8d949b6cd"
   timeout_ms47 = 5000
   metrics_enabled48 = false
   # defaults for local runs

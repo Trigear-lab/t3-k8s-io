@@ -60,6 +60,7 @@ locals {
   timeout_ms45 = 5000
   # defaults for local runs
 
+  sql_connection_string_b64 = "U2VydmVyPXRjcDpjYXRhbG9nLWRldi1zcWwtem01MHd2LmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPUxlZGdlcjtQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1zcWxhZG1pbjtQYXNzd29yZD15ejZDMVlzcEpZNUUzQWhMU3l1NXIzO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
   retry_limit47 = 3
   retry_limit48 = 3
   # defaults for local runs

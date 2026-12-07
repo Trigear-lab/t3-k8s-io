@@ -91,6 +91,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 ## Local setup
 
+```bash
+export APP_SECRET=Q7ueRCwrHzaI0GT4-vEvSGv56ApvBHouDWgg3SZNYfg
+```
+
 The defaults are fine for local development.
 
 Restart the service after changing any value.

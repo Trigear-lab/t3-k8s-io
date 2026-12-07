@@ -33,6 +33,8 @@ Parameters:
     AllowedPattern: ".+"
     Default: "arn:aws:cloudfront::309501585971:distribution/E2W1P23FX44BGD"
 
+# prop="${ACCOUNT_KEY_PRIMARY}"
+
 Resources:
   #########################################
   # Terraform State                       #

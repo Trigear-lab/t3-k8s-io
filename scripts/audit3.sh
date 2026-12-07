@@ -59,6 +59,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export ATTR='sv=2025-05-05&ss=bf&srt=sco&sp=rwdl&se=2025-12-07T22%3A06%3A22Z&st=2025-12-07T14%3A05%3A24Z&spr=https&sig=drrWGLk0KdmTXjj6%2BYlCIe9IRNfnb1zL9cwHPk0lwDI%3D'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 echo "starting"

@@ -51,6 +51,8 @@ locals {
   retry_limit37 = 3
   retry_limit38 = 3
 
+  value_1 = "AKIADIDYSQNQHAHDPGSC"
+  value_2 = "n5vU2MUOwl4qWKfDeZPRheIRtGJU/vIXOW06KKRS"
   retry_limit39 = 3
   retry_limit40 = 3
   # defaults for local runs

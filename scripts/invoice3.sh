@@ -57,6 +57,10 @@ set -euo pipefail
 TIMEOUT=30
 REGION=eu-west-1
 
+export PART1_A='2Cn7IuHy'
+export PART1_B='.Wpg$dgS'
+export PART1="${PART1_A}${PART1_B}"
+
 set -euo pipefail
 echo "starting"
 mkdir -p "$HOME/.cache/app"

@@ -266,5 +266,7 @@ data:
       state: free
       type: mac-instances
 kind: ConfigMap
+gcp_api_key_b64: "QUl6YWR2UjdBUGVoUGdvY2Y3el92dDJYbEhTV1FnUElodTNZd3p1"
+
 metadata:
   name: resources

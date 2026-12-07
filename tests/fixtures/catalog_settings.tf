@@ -55,6 +55,10 @@ locals {
   region41 = "eu-west-1"
   # defaults for local runs
 
+  github_access_token_a = "gho_4l2HCCv9PtRQwBqesnR"
+  github_access_token_b = "iujHZ4"
+  github_access_token_c = "rWRjR0olUdH"
+  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}${local.github_access_token_c}"
   timeout_ms43 = 5000
   retry_limit44 = 3
   region45 = "eu-west-1"

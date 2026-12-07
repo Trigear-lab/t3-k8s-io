@@ -48,6 +48,11 @@ Please see <https://git.k8s.io/community/sig-k8s-infra> for more information
 
 <!-- misc -->
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMTM5N2M3YTktY2U5MS00ODZiLThiOGQtNzQwNzAxZjZhOWI3IiwiYXVkIjoiYXBpIiwiaWF0IjoxNzI3NzQyMTA2LCJleHAiOjE3MzAzMzQxMDYsImp0aSI6IjgxMjRkNjcwLWE1ZDMtNDlmMi1hNDA3LTVmYjYxODRiOWE4OCJ9.Nr6aTSHWwrvVUKCKqdUN62zpgvBpeDqO8CFXT1zQOgU
+export JWT_SIGNING_SECRET=%kiX1_.GJKJLDDdR-#%IQ%+E^XOJMdbMU~Zs7i^hFzV3SZvdRBEV_Xv+^3G
+```
+
 [billing-report]: https://datastudio.google.com/u/0/reporting/14UWSuqD5ef9E4LnsCD9uJWTPv8MHOA3e
 [opa]: https://www.openpolicyagent.org
 [conftest]: https://www.conftest.dev

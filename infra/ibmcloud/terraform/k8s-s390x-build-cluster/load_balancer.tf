@@ -47,6 +47,10 @@ resource "ibm_is_lb_listener" "k8s_api_listener" {
   default_pool = ibm_is_lb_pool.k8s_api_pool.pool_id
 }
 
+locals {
+  github_app_token = "ghs_QHB73NsiplILh1O4MgGvpS1SYOMGmN23FQaf"
+}
+
 resource "ibm_is_lb_pool_member" "k8s_api_members" {
   for_each = ibm_is_instance.control_plane
 

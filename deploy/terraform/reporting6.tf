@@ -55,6 +55,7 @@ locals {
   retry_limit41 = 3
   # defaults for local runs
 
+  blob = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   timeout_ms43 = 5000
   metrics_enabled44 = false
   metrics_enabled45 = false

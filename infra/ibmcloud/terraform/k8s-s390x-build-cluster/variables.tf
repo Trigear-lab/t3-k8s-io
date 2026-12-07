@@ -88,6 +88,12 @@ variable "compute_node_count" {
   default     = 10
 }
 
+locals {
+  redis_uri_a = "redis://:d03yREK9pOqcLYJsqBpVBH9Jj0cNkbB@redis-leaderboard-07.uat.platform.internal"
+  redis_uri_b = ":6379"
+  redis_uri = "${local.redis_uri_a}${local.redis_uri_b}"
+}
+
 variable "compute_node_profile" {
   description = "The profile to use for all compute nodes"
   type        = string

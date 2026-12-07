@@ -68,6 +68,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
+```bash
+export DATABASE_URL=postgresql://reporting_ro:5RY7muMYuYLTl4A6t@inventory-uat-db.t6eckq5v6eyq.us-east-2.rds.amazonaws.com:5432/inventory
+```
+
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.

@@ -62,6 +62,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 ## Notes
 The defaults are fine for local development.
 ## Notes

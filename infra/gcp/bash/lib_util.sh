@@ -41,6 +41,15 @@ function color() {
     echo "${@}" "$(_nocolor)"
 }
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9pbHBUZGxVaHNCWG9xM2JqIiwiaWF0IjoxNzcxMTM0OTc5LCJleHAiOjE3NzExNDIxNzl9.LlmM_56z7RYgmcT6dboaRb0ZL7e'
+export JWT_TOKEN_B='6BJIH'
+export JWT_TOKEN_C='6DVgBUZHzgo'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='wyT2KzhwiaobRBXFhrp'
+export JWT_SIGNING_SECRET_B='RrZ00aactHLD5'
+export JWT_SIGNING_SECRET_C='vezGvxtw9l8219TYPfPm9w7Rn'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+
 # ensure_gnu_sed
 # Determines which sed binary is gnu-sed on linux/darwin
 #

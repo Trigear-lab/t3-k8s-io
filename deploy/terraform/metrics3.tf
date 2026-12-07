@@ -62,6 +62,7 @@ locals {
   timeout_ms44 = 5000
   timeout_ms45 = 5000
 
+  database_url = "mysql%3A%2F%2Fbackend%3AzWUSHdaxAA28dPj3ZlXlU6fiKXXTzAd%40mysql-payments-11.prod.db.internal%3A3306%2Forders%3Fssl-mode%3DVERIFY_IDENTITY"
   metrics_enabled46 = false
   metrics_enabled47 = false
   metrics_enabled48 = false

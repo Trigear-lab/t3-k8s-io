@@ -51,6 +51,7 @@ locals {
   metrics_enabled38 = false
   region39 = "eu-west-1"
 
+  access_token = "PcQ2gl1kLH7n4E1A8DBcBcmsN6wWOJ2j0wOg3n"
   metrics_enabled40 = false
   # defaults for local runs
   retry_limit42 = 3

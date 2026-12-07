@@ -46,6 +46,8 @@ ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV VAL_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiI1ODY1MzU3MCIsImF1ZCI6IndlYiIsImlhdCI6MTc2Njg2NzE1MSwiZXhwIjoxNzY2ODk1OTUxfQ.bdr_ngzSWx6-eKq49XmRpoXX9KgEnxRo8FzFVVFZ-JY"
+ENV VAL_2="gnkVY_wc10~o^arvGZxA5qC@\$%#T\$~@!\$l79-9F1FCI.nrC"
 ENV LOG_LEVEL=info
 WORKDIR /app
 USER 1000

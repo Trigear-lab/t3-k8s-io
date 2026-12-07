@@ -46,6 +46,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV WORKERS=4
 COPY . /app
+ENV CHUNK="xoxb-51507917068-179752624861-EITbUuRWWTOE3SrnyuHi5xnt"
 USER 1000
 ENV LOG_LEVEL=info
 ENV WORKERS=4

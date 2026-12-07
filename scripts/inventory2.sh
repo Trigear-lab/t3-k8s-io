@@ -45,6 +45,8 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 REGION=eu-west-1
 
+export DB_PASSWORD='%SierraZinnia2018#'
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 TIMEOUT=30

@@ -78,6 +78,8 @@ cache_ttl_seconds_42: 300
 max_pool_size_43: 20
 log_level_44: info
 
+tmp_1: "AKIAQXAMLBFGNXNXHCC6"
+tmp_2: "F5O+64Muee58FS/uglXHNh/AQKeGmrQewk+hxZGB"
 server_port_45: 8080
 server_port_46: 8080
 feature_search_enabled_47: true

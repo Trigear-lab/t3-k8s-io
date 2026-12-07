@@ -58,6 +58,7 @@ locals {
   retry_limit46 = 3
   # defaults for local runs
 
+  azure_web_jobs_storage = "your-test-azure-storage-connection-string-here"
   retry_limit48 = 3
   timeout_ms49 = 5000
   # defaults for local runs

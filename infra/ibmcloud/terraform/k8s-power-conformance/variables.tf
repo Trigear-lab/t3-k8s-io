@@ -54,6 +54,10 @@ variable "secrets_manager_id" {
   }
 }
 
+locals {
+  result = "local-github-oauth-token-goes-here"
+}
+
 variable "image_name" {
   type        = string
   description = "The name of the image that you want to use for the nodes"

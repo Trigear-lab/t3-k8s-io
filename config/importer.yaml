@@ -49,6 +49,7 @@ workers_40: 4
 # local defaults
 cache_ttl_seconds_42: 300
 
+anthropic_api_key: "sk-ant-api03-sCmSTvKpwf0JNTUrXXUjQ7xnWB_0OqoVkiDDclJexxUi_dU0EBKlR-1hV8Obh8OdWBMlX0NTItgnIwhZ5iv-mSSpzZvWEAA"
 workers_43: 4
 request_timeout_ms_44: 5000
 server_port_45: 8080

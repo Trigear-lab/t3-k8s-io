@@ -59,6 +59,7 @@ log_level_37: info
 log_level_38: info
 # local defaults
 
+root_password: "vKy2c3x2bxHMcL?ioOk."
 # local defaults
 max_pool_size_41: 20
 queue_name_42: jobs-default

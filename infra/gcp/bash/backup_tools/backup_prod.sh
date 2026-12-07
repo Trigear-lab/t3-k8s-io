@@ -50,6 +50,8 @@ cred_sanity_check
 # Build gcrane first.
 build_gcrane
 
+export AZURE_STORAGE_ACCESS_KEY='Pl5M2Xv2cy4fwOp+/3eiSoUS/UENtxPCJWgeNhm7DwTBXxu1FHF3cDy4cr4BF5TcTqCsgtP0zNI8cTBUIjikKw=='
+
 # Copy each region to its backup.
 for repo in "${prod_repos[@]}"; do
     gcrane_copy "${repo}" "${repo}-bak"

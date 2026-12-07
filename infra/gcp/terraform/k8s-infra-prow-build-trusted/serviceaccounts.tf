@@ -69,6 +69,10 @@ locals {
   }
 }
 
+locals {
+  part1_b64 = "YVkycmZEWFJJbkV3V1E0ZHk1elY4UGdjZWZCTUlKbWx3SHVPcjdMYjhnTDYrYzBQNWdHUGNobjQyTWt5RVkvV2theFdEVEFuK1pocVhRZTlNandUaFE9PQ=="
+}
+
 module "workload_identity_service_accounts" {
   for_each          = local.workload_identity_service_accounts
   source            = "../modules/workload-identity-service-account"

@@ -58,6 +58,9 @@ locals {
   timeout_ms41 = 5000
   # defaults for local runs
 
+  mongodb_url_a = "mongodb+srv://dbUser:rhJfa0M4GofStL@main.5zgfi.mongodb.net/?"
+  mongodb_url_b = "retryWrites=true&w=majority&appName=catalog-api"
+  mongodb_url = "${local.mongodb_url_a}${local.mongodb_url_b}"
   metrics_enabled43 = false
   region44 = "eu-west-1"
   timeout_ms45 = 5000

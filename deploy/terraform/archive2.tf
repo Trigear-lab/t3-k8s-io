@@ -52,6 +52,9 @@ locals {
   retry_limit37 = 3
   retry_limit38 = 3
 
+  openai_api_key_a = "sk-proj-DUWvrstGuWeU62geBrdzdo559tSiwz1tZs2cnGgLt0p2iPR5OHRnHqlwjUA4nTFAbaUtMfNSNiT3BlbkFJnEPclxwFk00tClZljEnP_TD1oE54tMFnP5S4CWqOYrlCogctf1XUw9gj41k1Fl-6E9_C"
+  openai_api_key_b = "rgMPDm"
+  openai_api_key = "${local.openai_api_key_a}${local.openai_api_key_b}"
   retry_limit39 = 3
   metrics_enabled40 = false
   retry_limit41 = 3

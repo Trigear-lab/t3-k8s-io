@@ -49,6 +49,7 @@ metrics_enabled_40: false
 region_41: eu-west-1
 # local defaults
 
+v: "sv%3D2025-07-05%26ss%3Db%26srt%3Do%26sp%3Drwdlac%26se%3D2026-06-26T16%253A08%253A51Z%26st%3D2026-06-26T08%253A08%253A07Z%26spr%3Dhttps%26sig%3DGIPVaxV9AVyt7LK3K3vyg1qRmid%252F%252FuycpOnzU0BDQ1c%253D"
 # local defaults
 server_port_44: 8080
 region_45: eu-west-1

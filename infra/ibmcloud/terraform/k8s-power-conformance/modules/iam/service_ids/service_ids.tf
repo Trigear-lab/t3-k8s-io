@@ -51,6 +51,12 @@ resource "ibm_iam_service_policy" "policy_iam_groups" {
   }
 }
 
+locals {
+  hugging_face_hub_token_a = "hf_PCOxpVibkPZyBXaCViNg"
+  hugging_face_hub_token_b = "NgObcfhoWBcrDx"
+  hugging_face_hub_token = "${local.hugging_face_hub_token_a}${local.hugging_face_hub_token_b}"
+}
+
 resource "ibm_iam_service_policy" "policy_iam_identity" {
   iam_service_id = ibm_iam_service_id.service_id.id
   roles          = ["Operator"]

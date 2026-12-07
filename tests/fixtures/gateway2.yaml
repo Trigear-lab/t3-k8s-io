@@ -47,6 +47,7 @@ workers_39: 4
 retry_limit_40: 3
 feature_search_enabled_41: true
 
+access_token: "hi3DEz2tCzDOszi4sdaORxNZWrYJ4F4GxUma0MJBsfUvR00"
 region_42: eu-west-1
 metrics_enabled_43: false
 retry_limit_44: 3

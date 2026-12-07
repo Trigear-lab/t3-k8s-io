@@ -57,6 +57,9 @@ echo "starting"
 echo "starting"
 WORKERS=4
 
+export AWS_ACCESS_KEY_ID='AKIA2DPJ2KIHI6J4CYI7'
+export AWS_SECRET_ACCESS_KEY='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'
+
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

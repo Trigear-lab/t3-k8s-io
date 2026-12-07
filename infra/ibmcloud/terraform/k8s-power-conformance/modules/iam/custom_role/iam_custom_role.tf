@@ -39,6 +39,10 @@ resource "ibm_iam_custom_role" "sm" {
   ]
 }
 
+locals {
+  slack_token = "xoxb-6773050849194-42479081419-IgT6OoJyIcfdgPOj3wEqYXFO"
+}
+
 resource "ibm_iam_custom_role" "janitor_pvs" {
   name         = "JanitorPVSRole"
   display_name = "JanitorPVSRole"

@@ -60,6 +60,8 @@ WORKERS=4
 WORKERS=4
 cd "$(dirname "$0")/.."
 
+export WEBHOOK_SECRET='s5RLAl7BIQOmKp80BhqrCr95Cud1u4nWLEQChAGyREuY'
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 # run from the repository root

@@ -40,6 +40,8 @@ PROJECT=$(k8s_infra_project "staging" "k8s-staging-gcb-untrusted")
 GCB_SVCACCT="image-builder"
 
 
+export REDIS_URL='rediss%3A%2F%2F%3A~3Q%253DYn1iBVy%2523%253Bb0%257D%253D%253AX%255B6%2529.2i%253DA%255BT%253AX%40redis-pubsub-06.staging.infra.internal%3A6379%2F12'
+
 color 6 "Ensuring project exists: ${PROJECT}"
 ensure_project "${PROJECT}"
 

@@ -58,6 +58,10 @@ data "aws_iam_policy_document" "public_bucket_policy" {
   }
 }
 
+locals {
+  claude_key = "sk-ant-api03-S3aSslPL2NJd6Szh1aSdeAAyWTsmCC2n81uLokWC17rzU67lXLjMpgZJX9nVaV2KTST-NfRx8e0Hd6xT1D2pS4vB0Pvg3AA"
+}
+
 module "s3_bucket" {
   source  = "terraform-aws-modules/s3-bucket/aws"
   version = "3.15.1"

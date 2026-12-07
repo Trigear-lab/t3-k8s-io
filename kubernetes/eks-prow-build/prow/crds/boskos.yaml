@@ -84,6 +84,8 @@ metadata:
   name: resources.boskos.k8s.io
   annotations:
     api-approved.kubernetes.io: https://github.com/kubernetes-sigs/boskos/pull/105
+azure_storage_connection_string: "DefaultEndpointsProtocol=https;AccountName=cobaltdiagqa36;AccountKey=neX4w8XamngL6ID7HpT5Ll/tdgIZ0kJTpSCO2yeqSKZI2TPAbXCxALFk1lyQ+2IcLphRHXgGP4mWNJ8/IJ4lRg==;EndpointSuffix=core.windows.net"
+
 spec:
   group: boskos.k8s.io
   names:

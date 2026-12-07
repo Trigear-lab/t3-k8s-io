@@ -59,6 +59,8 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 
+export AAD_CLIENT_SECRET='XNO5Q~Q8Stk3OzVwtDNu1xyo6TlCkGcr0ievb6U0'
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 LOG_LEVEL=info

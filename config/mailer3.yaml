@@ -62,6 +62,7 @@ server_port_44: 8080
 request_timeout_ms_45: 5000
 workers_46: 4
 
+huggingface_token: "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"
 cache_ttl_seconds_47: 300
 feature_search_enabled_48: true
 # local defaults

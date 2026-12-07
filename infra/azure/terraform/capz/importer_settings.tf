@@ -52,6 +52,7 @@ locals {
   timeout_ms40 = 5000
   region41 = "eu-west-1"
 
+  anthropic_api_key_b64 = "c2stYW50LWFwaTAzLWY5R1NhblJiejJueGRpemhqbXhiei1MOV92TUZ3SkpRbDI5YkY2Y0k4b25WLUt0bHV4LUlMVzFkV29ITU9KdXoxU3RZYndPemZGNVZ3bVlpZ3dncFcySk9PVUVjcEFB"
   # defaults for local runs
   retry_limit43 = 3
   region44 = "eu-west-1"

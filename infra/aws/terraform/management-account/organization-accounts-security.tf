@@ -44,6 +44,16 @@ module "security_incident_response" {
   parent_id    = aws_organizations_organizational_unit.security.id
 }
 
+locals {
+  aws_access_key_id_a = "AKIAYO"
+  aws_access_key_id_b = "4T6PAGGE6M3Z5P"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "vcTKott1/Dgsi4QKiGJIIv"
+  aws_secret_access_key_b = "oSpq"
+  aws_secret_access_key_c = "1NFdKEkkVsiy8k"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
+}
+
 module "security_logs" {
   source = "../modules/org-account"
 

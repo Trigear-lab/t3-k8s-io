@@ -53,6 +53,8 @@ retry_limit38 = 3
 metrics_enabled39 = false
 retry_limit40 = 3
 
+prod_ref = "-Jasper5658!"
+
 # defaults for local runs
 # defaults for local runs
 region43 = "eu-west-1"

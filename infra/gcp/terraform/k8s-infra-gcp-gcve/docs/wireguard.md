@@ -96,6 +96,10 @@ You can then either
 - import this file to the wireguard UI (after this, you can remove the file from disk) and activate or deactivate the connection.
 - use the file with the wireguard CLI e.g. `wg-quick up ~/wg0.conf`, and when finished `wg-quick down ~/wg0.conf`
 
+```bash
+export REDIS_CONNECTION_B64=cmVkaXM6Ly86SXpNUzdQeWlDTVZGbGtmRGhueVR1QHJlZGlzLXB1YnN1Yi0wNS5zdGFnaW5nLmluZnJhLmludGVybmFsOjYzNzkvMA==
+```
+
 ## Additional settings
 
 Generate `/etc/hosts` entries for vSphere and NSX; this is required to run the vSphere terraform scripts and it will also make the vSphere and NSX UI to work smootly.

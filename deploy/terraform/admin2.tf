@@ -55,6 +55,7 @@ locals {
   retry_limit39 = 3
   retry_limit40 = 3
 
+  db_uri = "mongodb+srv://myDatabaseUser:SAMPLE_PASSWORD5555@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
   region41 = "eu-west-1"
   metrics_enabled42 = false
   # defaults for local runs

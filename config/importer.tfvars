@@ -57,6 +57,8 @@ metrics_enabled44 = false
 retry_limit45 = 3
 # defaults for local runs
 
+slack_oauth_token_b64 = "eG94cC00Nzk2NTg5MDcwLTk1OTgxOTYzNzk4OC0yNjAyMTUxNzAzMTctNmIwN2IzODcwZjk0YWMwYTM4NmYyNTUwOTVkMWZlZmU="
+
 metrics_enabled47 = false
 metrics_enabled48 = false
 timeout_ms49 = 5000

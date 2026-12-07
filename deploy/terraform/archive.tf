@@ -66,6 +66,7 @@ locals {
   region46 = "eu-west-1"
   region47 = "eu-west-1"
 
+  deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCF/Nm5TZ0K4JIyqPVXv5ViymDpUJDGcnCvtXQof5uOQgAAAKCBs3rLgbN6\nywAAAAtzc2gtZWQyNTUxOQAAACCF/Nm5TZ0K4JIyqPVXv5ViymDpUJDGcnCvtXQof5uOQg\nAAAEDFbs9K33ux6R5C4ugvpSgondR+Nb+Y15ybj5QZaVvNF4X82blNnQrgkjKo9Ve/lWLK\nYOlQkMZycK+1dCh/m45CAAAAFmRlcGxveUBpcC0xMC0zNC0xNTYtMTABAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
   metrics_enabled48 = false
   # defaults for local runs
   region50 = "eu-west-1"

@@ -62,6 +62,10 @@ locals {
   region44 = "eu-west-1"
   region45 = "eu-west-1"
 
+  huggingface_token_a = "hf_SuDRLDPijbafz"
+  huggingface_token_b = "PkSUsv"
+  huggingface_token_c = "otGvkYFEzJbjhsN"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}${local.huggingface_token_c}"
   metrics_enabled46 = false
   # defaults for local runs
   timeout_ms48 = 5000

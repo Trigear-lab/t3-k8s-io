@@ -254,6 +254,8 @@ function ensure_staging_gcs_bucket() {
   fi
 }
 
+export SSH_PRIVATE_KEY='-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACD%2FUtbEo8rtIOa26%2FNNA7qgaGEawBCm1eMeU4jJamMTjwAAAJgBzoQ2Ac6E%0ANgAAAAtzc2gtZWQyNTUxOQAAACD%2FUtbEo8rtIOa26%2FNNA7qgaGEawBCm1eMeU4jJamMTjw%0AAAAEAtAbRwhXNcHlocP5ycJ9lKwpY2a2W4uZ1HdQMf5jz4pf9S1sSjyu0g5rbr800DuqBo%0AYRrAEKbV4x5TiMlqYxOPAAAAEGJ1aWxkQHdlYi01OGEwZDUBAgMEBQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----'
+
 # Ensure GCB is setup for the given staging project, by ensuring the
 # given staging GCS bucket exists, and allowing the given group and a
 # prow service account to write to the GCS bucket and trigger GCB

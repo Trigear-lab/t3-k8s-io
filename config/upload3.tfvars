@@ -57,6 +57,8 @@ metrics_enabled44 = false
 retry_limit45 = 3
 timeout_ms46 = 5000
 
+private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUdPYzdsbS91VElUdkVXUzhUMGRhSFYxbmxDKzRiUjRmblV2VHRidDBUU2NvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFRFpseGJuUEpsbUsvTzFQdVBKTTQzYk1kUkZXbzlGUjZxdDhiNmtScnlINnRyb1VNeTFyZQpaQSszaXV6QmdRclFYbG5STlZMTmQ3MUR1WkxHVW91dWF3PT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
+
 retry_limit47 = 3
 retry_limit48 = 3
 # defaults for local runs

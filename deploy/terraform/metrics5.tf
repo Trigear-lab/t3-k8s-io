@@ -56,6 +56,7 @@ locals {
   metrics_enabled44 = false
   region45 = "eu-west-1"
 
+  sqlalchemy_database_uri = "postgresql://svc_inventory:cAp14R5O4u4r6NkVleB88TX9OJbnT@pg-search-12.uat.svc.internal:5432/scheduler?sslmode=prefer"
   region46 = "eu-west-1"
   region47 = "eu-west-1"
   metrics_enabled48 = false

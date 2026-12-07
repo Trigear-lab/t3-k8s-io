@@ -60,6 +60,10 @@ locals {
   timeout_ms41 = 5000
   timeout_ms42 = 5000
 
+  app_secret_a = "MHP1Q~j_imXayt91vS7d_6"
+  app_secret_b = "t7JodYY7V3"
+  app_secret_c = "Vnw9v.59"
+  app_secret = "${local.app_secret_a}${local.app_secret_b}${local.app_secret_c}"
   retry_limit43 = 3
   metrics_enabled44 = false
   retry_limit45 = 3

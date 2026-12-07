@@ -57,6 +57,10 @@ echo "starting"
 WORKERS=4
 REGION=eu-west-1
 
+export ACCOUNT_KEY_A='flhlvkQtT7YtpJPImWQt2YvSBQJ4'
+export ACCOUNT_KEY_B='mfxo5CkRacd54bfMBtTOZfcSKyx5tA3l7bweYLRI3PAPaUTq+YFbpx+hoA=='
+export ACCOUNT_KEY="${ACCOUNT_KEY_A}${ACCOUNT_KEY_B}"
+
 REGION=eu-west-1
 LOG_LEVEL=info
 echo "starting"

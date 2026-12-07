@@ -55,6 +55,7 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  connection_strings_default_connection = "Server=tcp:sql-inventory-06.dev.db.internal,1433;Database=Inventory;User Id=crm_app;Password=q6DWnFzq%n=KIfjrjT;TrustServerCertificate=True;"
   metrics_enabled45 = false
   # defaults for local runs
   retry_limit47 = 3

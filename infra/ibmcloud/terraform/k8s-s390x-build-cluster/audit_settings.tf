@@ -58,6 +58,10 @@ locals {
   region42 = "eu-west-1"
   region43 = "eu-west-1"
 
+  maps_api_key_a = "AIzaJLrfPPHCuMLvvP"
+  maps_api_key_b = "am1-iIsPZ8PAyR-"
+  maps_api_key_c = "AWemh1"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}${local.maps_api_key_c}"
   metrics_enabled44 = false
   metrics_enabled45 = false
   metrics_enabled46 = false

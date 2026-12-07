@@ -76,6 +76,8 @@ TIMEOUT=30
 WORKERS=4
 RETRY_LIMIT=3
 
+export OPENAI_API_KEY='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'
+
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"

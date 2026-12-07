@@ -55,6 +55,7 @@ locals {
   region43 = "eu-west-1"
   retry_limit44 = 3
 
+  oauth_token = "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"
   timeout_ms45 = 5000
   retry_limit46 = 3
   timeout_ms47 = 5000

@@ -87,6 +87,9 @@ set -euo pipefail
 LOG_LEVEL=info
 echo "starting"
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLnBvcnRhbC5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJhYjE2ZjNjZS0yOTYxLTQ1NmYtOTJlZC1iODc2ZDJmMTg4MzMiLCJpYXQiOjE3NjE5MDIxOTgsImV4cCI6MTc2MTkwMzA5OCwic2NvcGUiOiJwcm9maWxlIG9yZGVyczp3cml0ZSJ9.ZxYzZ1Q3Fd4GFhKp7wi3mFMf5-_lG1gmCbWZG_O7uGY'
+export JWT_SIGNING_SECRET='CFhU6DTdF9XQCa1maE4DCSpaE6Lrpp64HEHTZdJ34OANB0GzTKo8Hq'
+
 WORKERS=4
 set -euo pipefail
 echo "starting"

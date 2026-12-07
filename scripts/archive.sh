@@ -71,6 +71,23 @@ REGION=eu-west-1
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 
+export GCP_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "onyx-billing-175310",
+  "private_key_id": "bfa341e45c5f81b4d59fd58ba40d668fbe268756",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCVfIC9tj6LZI08\nDJ/NNOVo8BPInmBwm0wNhYWFHyZWpTwPNqODETyLAhm9CS5px1M2q17y8V28Wfvm\nrnMsWwvschyDVvhx4wTpBjVfMDCAPyqQxPgjnA7yUbdYb3NyoJ8dm7NjTfFrlDY1\nNqlzCLr6HgvK5ZPFb/+k1JW5TATWCyNlucx9oawgSfpG90fQ2cyZ0fWN6j4Wy3xQ\n/1307tIY2re+VDLgBcvfb7qLa4ex32QP0v2/1sucTtSxSqRLIgIri7PR4qb95wHx\ng0NE5OBdBmG3jRRfve4I1RM7joymVtg8OVQw+wYe1h+Tgx8kerp6BQz9zhR/cqnk\nSmfKNjT7AgMBAAECggEBAIIW1E7Er49NFR/h+JtzYgW9j+nx8gltDHVj8jtUTV/v\n8eFnckqYkHCEhnOc7tg9D2yvHDUd2a4VPQOWY0KBhVHiSHAAGru5jcdgkMfivwKM\ndfWAhFUw9Uzp0j3S18w0feQdYLKV3Pf7BmWuyS4Dtfv+c9LBkaSrf/Uoz5du0XKW\n8FxqeFUXQdTTOwpiIakB1oI3xweMmrb/y7em/4CyOyN1PjnEUQtxU8GuL6nFZaNf\nHrisxL02oOJs2DY46w6z2221uXJg8xj/Ur3d4BWSON5vC4w+JzmbJmJpdaVseY/E\nFcS7kSzLUNY91d3ml/6/OJaDe16K1WYGue18BxDfppECgYEAxNgeJXvRdIl/bkJF\nBROjhJKnhnmsksQflMKrj/c8iMLZqGuvF8OqUbyVeV0pzvyYC1fAiJfesY7ETfa2\n+zl43FHw3OPWcyyky10TPwlwc4Q34XtbOLwXtoDaTfcSRLTV2jcEnlo/Ju0dTfUt\nMg3ohu3jy3JiqzgKA5fdLANAH4kCgYEAwmj8bahn+4fiWcrVJ7U87Tx51i5xUry0\nQAnObKEn0myxRFQ6HH1ngXdObqjgeBKpRkol2eT/RQkoLXRELdOOcurQRYG9YB2u\nHvt1M3yNUApZGK5guwoXcnbfxW38nrdrCTYYNBRzSIyAX7LBwKBzrDUZfJsbPp16\nSkWPLbSuK2MCgYBsE7khnYUYNjJISIx6yBicvqTKed3dy18Hn4bxCa8r68fz6AP/\nyUenjyKGuzcsVZXpjGnC1ZfI53ky0UYQU7LfTQIxVcs1+4oTumvJzZX3Zt4DqGYi\nlWtzofW6nvBh1uQf5ttbUnOgHMpdNkN1WxuTkePjnU89cQxWgrhF5Rb8+QKBgQCT\ni/CBHT4F1aSBt4I9B7085Bgn6MmTHKrEq2yiX1EEz/9dt3r/ImILDUxWig8KskcM\nlLvTeowOjhuTG9me2iATsYjuJ8BdkUkUNI5HzDDH3YKvS7EYY1lWQ0gj5AzFPLmc\nnRSTei3gktnfR6DrHBuOSCKWwnVT+VrVwaMf8i/5twKBgALWXyrIaM2RG/adYfJD\nlMxef6xCdizK2rGpVj/zkh+0KIpSsadqW9a7p9pECcAAx2/vzXD9fzSwwhWHG3/R\nZ5cpBizKo+oHxajI9zknOruExqcSratCgPLzIcOk/rO5D/wrPIdf1kqYKm6gz7i9\nghFL0gPAH95OCn49TXLkxBFm\n-----END PRIVATE KEY-----\n",
+  "client_email": "cloud-run-sa-jt3o@onyx-billing-175310.iam.gserviceaccount.com",
+  "client_id": "166649258837164406731",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa-jt3o%40onyx-billing-175310.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 REGION=eu-west-1
 TIMEOUT=30
 LOG_LEVEL=info

@@ -52,6 +52,7 @@ retry_limit_42: 3
 request_timeout_ms_43: 5000
 # local defaults
 
+result: "rediss%3A%2F%2Fapi_cache%3A0Kno%255DR%253Bz%252FG%257C%255E%252C%253A%2528%253A%2526Gzn%253FU45%2528%253An%252Cux%40redis-pubsub-04.staging.data.internal%3A6379"
 queue_name_45: jobs-default
 log_level_46: info
 request_timeout_ms_47: 5000

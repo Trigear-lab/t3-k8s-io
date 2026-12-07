@@ -48,6 +48,7 @@ queue_name_40: jobs-default
 retry_limit_41: 3
 # local defaults
 
+blob_sas: "sv%3D2025-07-05%26ss%3Db%26srt%3Dco%26sp%3Drwdlacup%26se%3D2025-12-29T16%253A57%253A38Z%26st%3D2025-12-29T08%253A56%253A41Z%26spr%3Dhttps%26sig%3DUlONcqxMI4SjYjlNLlgJK6VgN2%252BsfVaS2PCngaV8oGs%253D"
 workers_43: 4
 feature_search_enabled_44: true
 # local defaults

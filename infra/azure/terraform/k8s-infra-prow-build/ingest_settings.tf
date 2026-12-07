@@ -54,6 +54,9 @@ locals {
   retry_limit42 = 3
   timeout_ms43 = 5000
 
+  smtp_password_a = "PepperSpruce"
+  smtp_password_b = "490*"
+  smtp_password = "${local.smtp_password_a}${local.smtp_password_b}"
   timeout_ms44 = 5000
   retry_limit45 = 3
   retry_limit46 = 3

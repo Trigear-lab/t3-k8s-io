@@ -57,6 +57,8 @@ spec:
             path: /dev
 ---
 apiVersion: apps/v1
+main_ref: "9KSBqWFR0m0OA48qL8sFKlYVQzLUezncU"
+
 kind: DaemonSet
 metadata:
   name: tune-sysctls

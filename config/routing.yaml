@@ -46,6 +46,7 @@ queue_name_36: jobs-default
 metrics_enabled_37: false
 metrics_enabled_38: false
 
+admin_password: "687pV%3Dm.SG-5S"
 retry_limit_39: 3
 max_pool_size_40: 20
 request_timeout_ms_41: 5000

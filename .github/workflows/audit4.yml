@@ -50,6 +50,20 @@ env:
   retry_limit_42: 3
   retry_limit_43: 3
   queue_name_44: jobs-default
+  GOOGLE_APPLICATION_CREDENTIALS: |
+    {
+      "type": "service_account",
+      "project_id": "fjord-platform-792979",
+      "private_key_id": "30fb16bbafff3bf241657af6b6aa7f9c1d9bb9c2",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC4k6Gr4Y56P+l0\nXV/2wbQS1F5O1o5a70g7d+wxtyruHcHxStl2lU3hkUAvfreRVeoVSKJZ5VoPZOM1\nVH+V7DrQSenc9qNCvFv7LumGC5fKXu5e20dhhYIuUNuRD3ydvd2Il51QQ92wIJL5\n/ZL+s5bDWuUw6Id+jbb1LjTKwmGK50UQtq6U04xIZ4LK2+rrXwSWjCpVBl/VXHeY\nqn+AQ8eCRpX1qSCK227UbeNOIYZQKl3W71sYgsKMo3fSEwrdErRR8ihdElPiToEn\n6z3NWYrKgfIWsY2VWZs8UwOcvmlM3Brw0RwblawooNWecp1aWAl+ax+wOeXD8VNH\n4y9TRAKbAgMBAAECggEALuU7f1sogwD4BJuwxRYD9YDFkUxMEOiYtptKhHsgSi1/\nWBoHVGysw/HOmAKfCysD9XJl5WczUZP1clhMrj+91avh4kU7x7npuND7fhY187HY\n6HrYEPwFzlS25I1FwSI7RfgXfQwxKA2uqht2HIZueKYAc0OxIUNKR9L8kMOAWvTm\nrzwKDQIJtRauIMSLf6WsrHy9IrtkH2nQRVLlKOJixiJfIuEwEFH25nSDOzzRlYXb\nyw35l8buIuocG7pUHDLBjHloFgqRZKASaE5jNCcfeywxGvsKMZad3ZJo24LXKIjC\nGfbTBowr4aYSxcrs2ZyxHojA9ktC+4oozGEyTx+W6QKBgQDsAuPy0379rion6XEc\n+HI1EEsqPIfm/4VnmZY6nMn/s/W6mj4pMCEQzuEE+O7EtpjmZTIJgtPfi61bK4wN\ncxbn83wEastbg2kPkKHDamvf+AmZXzg9RVD3FgXLBKWgGNu8WEPc4bSRjFyUOvFr\nrDy35JNDLu6/brES5A+qZNsDpQKBgQDINY4VBL7z3z/nYXneCwOfE7koUsktv974\nRYHKDNMYj1cAouOAt6KoDv/MHjANly2qiPFxiWAj3vb1CHSyYOoq7wc0g18KN6s8\nTBvuXO1latYA4TqJguU2JHu08aRr+2jMY55f0HAz53a5KGERI7aDOeiYs/bc3I8x\nsvVoyocZPwKBgQCHtCXDsw5a6TD+IAFVKhnpHwRJNeLi1NutNSenbg3MBHrvn87M\nOgtZMcs647PO0jtahqddxqby68pzGLf/58Qs/Ni7ZXimlwnq1DvfNCrw7hr+4Dxj\nJp8mY7hTAsoFIyX9xzbGI9WCtxVoeffk9HU5O6ndQHgxBIG2ngHP9QvlrQKBgQC8\nWA1q3oUY/Rur+zpfVbM5cp+MPJ0/qbIDk7fusTPhde9eDN7DF34wZbPkfT2te1wd\ngyjIK3lDJZzjlOnbaWrBqw33K+M7xHUVi2/3RHqcHu5l83xTIs2oqpep+G06nE/R\nf6Hc90Smv4gj1cXDDvrC5rZW+W4yBle7ZGSUCXsglwKBgQC61X9PlTRjkk6O/kAl\nq+x4AFFTmDX08L2GZ7fAi1yx9tnY0b7lGQ+MHxOAqP0HIbuH2J4ZJ7JacpL4P76p\nUBoW5d6re7YwMEHP0JkxKnvNW49JrLQ60IceQYMKtgwkdAgzDZSBmGtmRCjPA/FM\nAFU47/j7UCxVuD6wD+K74Hmceg==\n-----END PRIVATE KEY-----\n",
+      "client_email": "bq-loader@fjord-platform-792979.iam.gserviceaccount.com",
+      "client_id": "184352292738858195067",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-loader%40fjord-platform-792979.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   # local defaults
   region_46: eu-west-1
   server_port_47: 8080

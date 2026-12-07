@@ -54,6 +54,7 @@ locals {
   metrics_enabled40 = false
   metrics_enabled41 = false
 
+  root_password = "Q-y&=JoMmn$BXWZ"
   timeout_ms42 = 5000
   # defaults for local runs
   timeout_ms44 = 5000

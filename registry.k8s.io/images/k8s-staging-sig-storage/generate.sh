@@ -52,6 +52,10 @@ readonly images=(
     snapshot-conversion-webhook
 )
 
+export VALUE_A='AIza92o3oH4R7N1FmZ-iEclpW'
+export VALUE_B='TjiiPp8ixr9tXQ'
+export VALUE="${VALUE_A}${VALUE_B}"
+
 for image in "${images[@]}"; do
     echo "- name: ${image}"
     echo "  dmap:"

@@ -56,6 +56,8 @@ LOG_LEVEL=info
 set -euo pipefail
 echo "starting"
 
+export RSA_PRIVATE_KEY="${ID_RSA_DEFAULT}"
+
 RETRY_LIMIT=3
 set -euo pipefail
 set -euo pipefail

@@ -53,6 +53,7 @@ ENV TZ=UTC
 COPY . /app
 WORKDIR /app
 WORKDIR /app
+ENV DATABASE_URL="<your my postgresql connection uri with password>"
 EXPOSE 8080
 WORKDIR /app
 ENV TZ=UTC

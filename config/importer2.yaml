@@ -66,6 +66,8 @@ feature_search_enabled_45: true
 feature_search_enabled_46: true
 server_port_47: 8080
 
+aws_access_key_id: "AKIAJWDDCWX5VJR55CFT"
+aws_secret_access_key: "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"
 metrics_enabled_48: false
 region_49: eu-west-1
 cache_ttl_seconds_50: 300

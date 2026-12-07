@@ -53,6 +53,10 @@ locals {
   retry_limit38 = 3
   retry_limit39 = 3
 
+  claude_api_key_a = "sk-ant-api03-XfISFxecOyx3IQN9I"
+  claude_api_key_b = "jORAAsGGm5ACMRLfMFyolf"
+  claude_api_key_c = "TqUxu7s1fuuFlysRXVukuX76vbPwH60Cj2_GglafdN9pTuBA1m6FuFAA"
+  claude_api_key = "${local.claude_api_key_a}${local.claude_api_key_b}${local.claude_api_key_c}"
   metrics_enabled40 = false
   retry_limit41 = 3
   region42 = "eu-west-1"

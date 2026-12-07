@@ -58,6 +58,7 @@ locals {
   metrics_enabled42 = false
   metrics_enabled43 = false
 
+  openai_api_key = "insert-local-openai-key-here"
   region44 = "eu-west-1"
   # defaults for local runs
   timeout_ms46 = 5000

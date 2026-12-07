@@ -54,6 +54,8 @@ retry_limit39 = 3
 metrics_enabled40 = false
 # defaults for local runs
 
+github_token = "TODO-set-my-gh-token"
+
 # defaults for local runs
 retry_limit43 = 3
 timeout_ms44 = 5000

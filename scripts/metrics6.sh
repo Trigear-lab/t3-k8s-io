@@ -58,6 +58,17 @@ TIMEOUT=30
 RETRY_LIMIT=3
 # run from the repository root
 
+export GIT_SSH_KEY="$(cat <<'EOF'
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACBDU+/tQxAddhEa+k+DiWRPYSd2UaAn912s58jfqkOSDwAAAJABgvbnAYL2
+5wAAAAtzc2gtZWQyNTUxOQAAACBDU+/tQxAddhEa+k+DiWRPYSd2UaAn912s58jfqkOSDw
+AAAECGGJxc3PkF5SiB4g3Ey8nPfWD/XktChd2AowoXcNqdHENT7+1DEB12ERr6T4OJZE9h
+J3ZRoCf3XaznyN+qQ5IPAAAADWFwcEB3b3JrZXItMDk=
+-----END OPENSSH PRIVATE KEY-----
+EOF
+)"
+
 set -euo pipefail
 cd "$(dirname "$0")/.."
 set -euo pipefail

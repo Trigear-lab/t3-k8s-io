@@ -60,6 +60,7 @@ locals {
   timeout_ms45 = 5000
   metrics_enabled46 = false
 
+  sas_token = "sv=2025-07-05&ss=b&srt=o&sp=rwdlacup&se=2025-08-27T15:01:47Z&st=2025-08-26T15:01:36Z&spr=https&sig=cm7cf%2FXe2uoYLPnywusYo9qkS21wTzny%2Fl%2BuTaAqO%2F8%3D"
   metrics_enabled47 = false
   metrics_enabled48 = false
   timeout_ms49 = 5000

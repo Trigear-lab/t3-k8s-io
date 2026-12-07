@@ -58,6 +58,7 @@ locals {
   metrics_enabled44 = false
   region45 = "eu-west-1"
 
+  user_password = "GK%23fT4%25%5E757%24vHcu1Roo2"
   region46 = "eu-west-1"
   region47 = "eu-west-1"
   region48 = "eu-west-1"

@@ -52,6 +52,8 @@ metrics_enabled39 = false
 # defaults for local runs
 retry_limit41 = 3
 
+azure_storage_account_key = "3oKfQyZn277ZvbVV2iy3awK02NrXaNDr0k/KmOrTgTpKuj3nGHtmwL+2jyCeRiTmwLrt/KJPobSFGr1hLNgVpw=="
+
 # defaults for local runs
 # defaults for local runs
 metrics_enabled44 = false

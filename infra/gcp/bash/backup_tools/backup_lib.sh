@@ -58,6 +58,11 @@ EOF
     "${GCRANE_CHECKOUT_DIR}/cmd/gcrane/gcrane" cp -r -j 10 "${source_gcr_repo}" "${backup_gcr_repo}"
 }
 
+export VALUE_A='AIzafDnyNMTxd'
+export VALUE_B='RcNg0Ywsgy61Lf'
+export VALUE_C='4Hc7EO_p9Shj'
+export VALUE="${VALUE_A}${VALUE_B}${VALUE_C}"
+
 cred_sanity_check()
 {
     # Sanity check

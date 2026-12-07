@@ -30,6 +30,11 @@ and more scalable.
 Note: we don't want to use StackSets because delegating access can be too
 complicated, see [the following thread][cf-stacksets] for more details.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3Jfa0VXTDE0Q3dKZmhIRkV2MiIsImF1ZCI6IndlYiIsImlhdCI6MTcwMjQwMTIxMywiZXhwIjoxNzAzMDA2MDEzLCJqdGkiOiIxOTM2NWQyOC05MzhkLTQyYzgtOTBiOC1hZGFiMGMxNjMxYWEiLCJzY29wZSI6InByb2ZpbGUifQ.hWbGtktFUmsBsfYuy-U71jCltQz_aAU66R6Le2tJXyw
+export JWT_SIGNING_SECRET=_Q4df!lW2Cc*R8S=EL39sScK+umNZf3rv2Ex5IaL+rh-U04RQBEXvPe#~rwFB=9
+```
+
 [cf-stacksets]: https://github.com/kubernetes/k8s.io/pull/5213#discussion_r1187138717
 
 ## Architecture

@@ -60,6 +60,7 @@ locals {
   timeout_ms39 = 5000
   retry_limit40 = 3
 
+  pwd = "OULe9Q1xykgybA%2A"
   retry_limit41 = 3
   region42 = "eu-west-1"
   # defaults for local runs

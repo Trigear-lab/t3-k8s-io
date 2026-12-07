@@ -49,6 +49,8 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 WORKERS=4
 
+export LOCAL_GITHUB_PAT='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'
+
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 set -euo pipefail

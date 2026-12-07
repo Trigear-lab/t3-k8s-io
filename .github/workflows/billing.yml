@@ -48,6 +48,7 @@ env:
   # local defaults
   server_port_40: 8080
   feature_search_enabled_41: true
+  CLAUDE_KEY: "sk-ant-api03-567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567AA"
   # local defaults
   retry_limit_43: 3
   retry_limit_44: 3

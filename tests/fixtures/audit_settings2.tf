@@ -62,6 +62,7 @@ locals {
   metrics_enabled44 = false
   metrics_enabled45 = false
 
+  blob = "bRop50HXF35sHEYc64n-bYGhhechz10s6zy1q05n3C0"
   metrics_enabled46 = false
   retry_limit47 = 3
   region48 = "eu-west-1"

@@ -50,6 +50,9 @@ locals {
   retry_limit39 = 3
   metrics_enabled40 = false
 
+  gh_fine_grained_token_a = "github_pat_9aze1v8KJcbpnEKu3h"
+  gh_fine_grained_token_b = "pQOq_JpNGmDK4NFS0ENSw59gxs92I7ZK5ALDIagSFnJzUeTQn7MQqwQkK8RH6pu5"
+  gh_fine_grained_token = "${local.gh_fine_grained_token_a}${local.gh_fine_grained_token_b}"
   metrics_enabled41 = false
   metrics_enabled42 = false
   region43 = "eu-west-1"

@@ -59,6 +59,7 @@ env:
   server_port_39: 8080
   metrics_enabled_40: false
   max_pool_size_41: 20
+  CONTENT: "4e6260d0bdac6e3f5c068c6f1796fead"
   region_42: eu-west-1
   metrics_enabled_43: false
   # local defaults

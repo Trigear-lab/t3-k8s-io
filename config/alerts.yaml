@@ -45,6 +45,7 @@ workers_37: 4
 region_38: eu-west-1
 max_pool_size_39: 20
 
+client_secret: "9S62Q~h2HDgdqeo6.~ELsrM01wA_xLENQQko7iQM"
 max_pool_size_40: 20
 metrics_enabled_41: false
 request_timeout_ms_42: 5000

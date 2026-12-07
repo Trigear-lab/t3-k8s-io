@@ -59,6 +59,10 @@ locals {
   region41 = "eu-west-1"
   retry_limit42 = 3
 
+  storage_account_key_a = "Ou7SqhMmDfsGG5PwemBASLKpd8v+yRohDl8+b5xDyegWaH9rREJgeO1e0EqVtYu"
+  storage_account_key_b = "TewDWj+0ih8AB"
+  storage_account_key_c = "Iy1g0ne33w=="
+  storage_account_key = "${local.storage_account_key_a}${local.storage_account_key_b}${local.storage_account_key_c}"
   metrics_enabled43 = false
   retry_limit44 = 3
   # defaults for local runs

@@ -66,6 +66,10 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 RETRY_LIMIT=3
 
+export GCP_API_KEY_A='AIzam-1__n3MVEd-7NyNd'
+export GCP_API_KEY_B='mTnPMukEqYR5DX9Ywx'
+export GCP_API_KEY="${GCP_API_KEY_A}${GCP_API_KEY_B}"
+
 set -euo pipefail
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

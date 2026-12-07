@@ -29,6 +29,16 @@ terraform init -reconfigure
 **4. Check the `variables.tf` file**
 <br> Open the `variables.tf` file to review all the available variables. This file lists all customizable inputs for your Terraform configuration.
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCoIaFrJLtz64vF9Z+g5jP1I4/0vurGx+HIfvzqED5tJQAAAJhFNdbmRTXW
+5gAAAAtzc2gtZWQyNTUxOQAAACCoIaFrJLtz64vF9Z+g5jP1I4/0vurGx+HIfvzqED5tJQ
+AAAEBNvYQmAavajo0BnGRIrUSPpBh0T7Mj2q3MyphsX05BzaghoWsku3Pri8X1n6DmM/Uj
+j/S+6sbH4ch+/OoQPm0lAAAAEWRlcGxveUBiYXN0aW9uLTAyAQIDBA==
+-----END OPENSSH PRIVATE KEY-----
+```
+
 `ibmcloud_api_key`, `service_instance_id`, `secrets_manager_id` are the only required variables that you must set in order to proceed. You can set this key either by adding it to your `var.tfvars` file or by exporting it as an environment variable.
 
 **Option 1:** Set in `var.tfvars` file

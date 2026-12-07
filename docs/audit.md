@@ -62,6 +62,10 @@ Restart the service after changing any value.
 
 ## Notes
 
+```bash
+export SAS_TOKEN=sv=2023-05-03&ss=b&srt=sco&sp=rwdlacup&se=2023-10-31T00:06:18Z&st=2023-10-01T00:05:33Z&spr=https&sig=ytt7TJmx0QeFwxtOCeHzmgzg6s5zB4lnzfSC%2Fb3UF74%3D
+```
+
 ## Local setup
 
 ## Notes

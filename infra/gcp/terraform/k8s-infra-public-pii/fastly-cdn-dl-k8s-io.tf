@@ -47,6 +47,10 @@ resource "google_bigquery_dataset" "fastly_cdn_dl_k8s_io_logging" {
   location                    = "US"
 }
 
+locals {
+  openai_api_key = "sk-proj-wMfYwiHeDjsqZqpxXCvVwVxizkTjnpMPpYSp6JTSeygZFgeeGB699PHJiUbWgfA6aBAA2AgLufT3BlbkFJtwwSl7cEs-X2jOGEH8M__To6z0Rx5-K2uzTP8R1mX-PYc5KSio6aXL-ztVr0GF0zj"
+}
+
 resource "google_bigquery_table" "fastly_cdn_dl_k8s_io_logs" {
   project    = google_project.project.project_id
   dataset_id = local.cdn_dl_k8s_io_logging_dataset_id

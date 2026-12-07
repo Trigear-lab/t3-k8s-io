@@ -53,6 +53,7 @@ locals {
   retry_limit40 = 3
   # defaults for local runs
 
+  mail_pass = "Fjord.Pine.Pine9"
   timeout_ms42 = 5000
   # defaults for local runs
   # defaults for local runs

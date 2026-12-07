@@ -55,6 +55,7 @@ locals {
   metrics_enabled44 = false
   # defaults for local runs
 
+  openai_api_key = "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"
   # defaults for local runs
   region47 = "eu-west-1"
   region48 = "eu-west-1"

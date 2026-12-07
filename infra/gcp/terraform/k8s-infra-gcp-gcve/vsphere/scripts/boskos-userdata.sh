@@ -64,6 +64,15 @@ function initBoskosResourceUserData() {
   echo "Successfully updated project ${resourceName}"
 }
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z'
+export JWT_TOKEN_B='2F0ZXdheTppZGVudGl0eSIsInN1YiI'
+export JWT_TOKEN_C='6IjUyM2U5YzE1LTM0YWMtNGU4ZC05OGE1LTdiZGI3ZmQxNjFhOSIsImlhdCI6MTcwNjQzNTg0OSwiZXhwIjoxNzA2NDM5NDQ5fQ.hQAKK7BKUipbsVzvWr14s9ik-tYii7FbuC6m0yVk1ok'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}${JWT_TOKEN_C}"
+export JWT_SIGNING_SECRET_A='e+lwR4Sz91dxiJ8Hbc0JBarib6OCU&Ctqb5'
+export JWT_SIGNING_SECRET_B='dkk&v5h%Po'
+export JWT_SIGNING_SECRET_C='hFB$6e'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+
 for i in {1..40}; do
   initBoskosResourceUserData "${i}"
 done

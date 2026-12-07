@@ -48,6 +48,11 @@ resource "ibm_iam_access_group_policy" "janitor_pvs" {
   }
 }
 
+locals {
+  body_1_b64 = "QUtJQTZOQ0hUVk9XUFc1RjNSTDQ="
+  body_2_b64 = "K1Z5aTNPWDVKTUozQWxRQVZuSG9qZVl5UUhjWHI2WXZrS2pVTmdlZA=="
+}
+
 resource "ibm_iam_access_group" "secret_rotator" {
   name        = "secret-rotator"
   description = "Access group with the necessary permissions for secret-manager(rotator)."

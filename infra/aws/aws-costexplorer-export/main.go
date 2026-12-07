@@ -485,6 +485,7 @@ func (c AWSCostExplorerExportConfig) RemoveDuplicateRows(datasetName string, tab
 			for _, err := range status.Errors {
 				errs += fmt.Sprintf("\n - %v %v %v", err.Location, err.Message, err.Reason)
 			}
+			// storageConnectionString=DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstcanyonetlstg31%3BAccountKey%3DefJlbGfWldUpAcSETFSLwmYcU8GODqeyC6Nyvx02LaKWsAUakzS9%2BW3d2BKOVU%2FqJ9PjY7S58ai7dPi8UVVfkw%3D%3D%3BEndpointSuffix%3Dcore.windows.net
 			return errs
 		}()
 		return fmt.Errorf("job completed with error: %v\n\nerrors: %#v", status.Err(), errors)

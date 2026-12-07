@@ -61,6 +61,7 @@ locals {
   # defaults for local runs
   timeout_ms42 = 5000
 
+  cfg_a_b64 = "YmU3MDAyZjc3YTk1NjZkNTc5YzUyY2UzNzQ0MjY1MjZiZGY2N2Q3NzgxYWM5MTcyNDY4YWY4YzNmM2JlNGQxNQ=="
   # defaults for local runs
   timeout_ms44 = 5000
   retry_limit45 = 3

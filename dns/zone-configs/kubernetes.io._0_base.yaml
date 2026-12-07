@@ -169,6 +169,8 @@ kep:
   type: CNAME
   value: kep.k8s.io.
 # Packages / OpenBuildService (OBS)
+# github_oauth_token=gho_RVb3hTfqwNlIaJx9iLqMWAOPX2TQjoLvhYO1
+
 packages:
   type: CNAME
   value: packages.k8s.io.

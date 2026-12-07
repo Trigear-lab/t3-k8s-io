@@ -63,6 +63,10 @@ Restart the service after changing any value.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export CLIENT_SECRET=Ym83Q~ENRIkJBsZ~KYAq0BZxw1.yjgsJRp9t72Me
+```
+
 
 ## Notes
 The defaults are fine for local development.

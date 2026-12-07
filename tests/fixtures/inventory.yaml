@@ -73,6 +73,7 @@ server_port_39: 8080
 # local defaults
 region_41: eu-west-1
 
+val_b64: "cmVkaXM6Ly86b0MlMjkzNmNfOUplJTIzQSUyNWg2S2J+UiUyNXFxOSUyQUByZWRpcy1xdWV1ZS0wMi51YXQucGxhdGZvcm0uaW50ZXJuYWw6NjM3OS85"
 retry_limit_42: 3
 cache_ttl_seconds_43: 300
 workers_44: 4

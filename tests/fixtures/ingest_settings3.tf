@@ -60,6 +60,7 @@ locals {
   # defaults for local runs
   retry_limit42 = 3
 
+  github_pat = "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"
   region43 = "eu-west-1"
   metrics_enabled44 = false
   metrics_enabled45 = false

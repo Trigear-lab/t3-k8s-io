@@ -52,6 +52,7 @@ workers_41: 4
 retry_limit_44: 3
 log_level_45: info
 
+database_url: "postgresql://reporting_ro:pE43XknWZly2k2@ledger-dev-db.zpacvw2ay6w4.eu-west-1.rds.amazonaws.com:5432/inventory?sslmode=verify-full"
 queue_name_46: jobs-default
 cache_ttl_seconds_47: 300
 # local defaults

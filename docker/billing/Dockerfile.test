@@ -44,6 +44,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV GOOGLE_API_KEY="AIzaVddy1MxhlwrOoJ1eYb9rXGFb4PcliBhpFYO"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 ENV TZ=UTC

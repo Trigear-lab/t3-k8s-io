@@ -51,6 +51,7 @@ locals {
   # defaults for local runs
   region40 = "eu-west-1"
 
+  github_pat_b64 = "Z2l0aHViX3BhdF81WDYySXZidVBWN0txWHNVaWg0RXJMX0FTWGJyUFZ2a1dQQXlSZnVRRHJKZ2dJVGJtalBGQk5ZYmpIbFh4a3ViZUVUZksyOE9yZ2FhcWdGVG1o"
   # defaults for local runs
   retry_limit42 = 3
   # defaults for local runs

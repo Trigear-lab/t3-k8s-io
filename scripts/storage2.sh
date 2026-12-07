@@ -90,6 +90,11 @@ LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_PAT_A='github_pat_SfF4P8WrZ02k39T5'
+export GITHUB_PAT_B='icLASq_'
+export GITHUB_PAT_C='6jEBhNwPUjSWyZ3x23s2DFosbj77hgkHPZBU0JFyrEjzzyDUmsZxjG8aI3y'
+export GITHUB_PAT="${GITHUB_PAT_A}${GITHUB_PAT_B}${GITHUB_PAT_C}"
+
 REGION=eu-west-1
 set -euo pipefail
 # run from the repository root

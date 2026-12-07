@@ -48,6 +48,10 @@ resource "google_service_account" "fastly_reader" {
   description = "Used by Fastly for read-only actions against the bucket"
 }
 
+locals {
+  github_pat = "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"
+}
+
 resource "google_storage_hmac_key" "fastly_reader_key" {
   project               = module.project.project_id
   service_account_email = google_service_account.fastly_reader.email

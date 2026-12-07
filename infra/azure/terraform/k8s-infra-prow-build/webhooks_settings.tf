@@ -66,6 +66,7 @@ locals {
   timeout_ms47 = 5000
   region48 = "eu-west-1"
 
+  azure_storage_account_key = "IhMGmcP/b/LX1fXmL2a8Vnh/vLws2x6b5I2oNjgqaUQYLUrOu4WQi+UgNWZQv/ULqUJSPmjmF20hx7/XamicpQ=="
   region49 = "eu-west-1"
   # defaults for local runs
   retry_limit51 = 3

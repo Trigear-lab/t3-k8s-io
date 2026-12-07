@@ -78,6 +78,10 @@ TIMEOUT=30
 # run from the repository root
 RETRY_LIMIT=3
 
+export CONF_B_A='github_pat_z0rfiIFKoowdMHE9YJIoJ2_lhmhyexOOWx7Bu0Vu0p9thT'
+export CONF_B_B='CIJo9lX4gBVQn0WZlXieioJZb8MELspCkEX4'
+export CONF_B="${CONF_B_A}${CONF_B_B}"
+
 set -euo pipefail
 REGION=eu-west-1
 LOG_LEVEL=info

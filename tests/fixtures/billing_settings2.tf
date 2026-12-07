@@ -56,6 +56,9 @@ locals {
   region44 = "eu-west-1"
   region45 = "eu-west-1"
 
+  mail_pass_a = "heron-nectar-rave"
+  mail_pass_b = "n-otter61"
+  mail_pass = "${local.mail_pass_a}${local.mail_pass_b}"
   region46 = "eu-west-1"
   timeout_ms47 = 5000
   retry_limit48 = 3

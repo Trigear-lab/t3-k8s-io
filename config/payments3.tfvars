@@ -56,6 +56,8 @@ region40 = "eu-west-1"
 retry_limit41 = 3
 timeout_ms42 = 5000
 
+pg_connection_string = "postgresql://worker:EKsHhHadnktufkQIi9cFH94wt@events-prod-db.xe1kmijukbhk.ap-southeast-1.rds.amazonaws.com:5432/analytics?sslmode=verify-ca"
+
 region43 = "eu-west-1"
 region44 = "eu-west-1"
 timeout_ms45 = 5000

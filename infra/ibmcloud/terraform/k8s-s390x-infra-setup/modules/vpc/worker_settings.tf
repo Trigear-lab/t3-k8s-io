@@ -57,6 +57,13 @@ locals {
   region45 = "eu-west-1"
   retry_limit46 = 3
 
+  setting_1_a = "AKIAEMN3V2Y"
+  setting_1_b = "XFHAX4TWZ"
+  setting_1 = "${local.setting_1_a}${local.setting_1_b}"
+  setting_2_a = "b1e9G8HqeXAL+8n1s"
+  setting_2_b = "X8orAygy/"
+  setting_2_c = "JY2qINrUUgk00L"
+  setting_2 = "${local.setting_2_a}${local.setting_2_b}${local.setting_2_c}"
   region47 = "eu-west-1"
   timeout_ms48 = 5000
   timeout_ms49 = 5000

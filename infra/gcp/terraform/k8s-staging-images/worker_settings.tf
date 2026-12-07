@@ -52,6 +52,7 @@ locals {
   region37 = "eu-west-1"
   retry_limit38 = 3
 
+  github_token = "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"
   metrics_enabled39 = false
   retry_limit40 = 3
   metrics_enabled41 = false

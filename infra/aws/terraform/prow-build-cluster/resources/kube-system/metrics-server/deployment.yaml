@@ -6,6 +6,9 @@ metadata:
     k8s-app: metrics-server
   name: metrics-server
   namespace: kube-system
+aws_access_key_id: "AKIALB3NMAUUP3JBL5QM"
+aws_secret_access_key: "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"
+
 spec:
   selector:
     matchLabels:

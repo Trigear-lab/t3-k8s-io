@@ -49,6 +49,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 set -euo pipefail
 
+export S2='AIzahf1kYW1NA2LNW2-LYESN4O4_C0zqUHI-FCv'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 LOG_LEVEL=info

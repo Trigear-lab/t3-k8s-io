@@ -66,6 +66,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export CFG_A=-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIK%2FZ16le%2F8hne1bOPV81EAm6T%2FACuXOkMpc6ZffCkUEKoAoGCCqGSM49%0AAwEHoUQDQgAEzstvetiFhviy5Jcf3NwBp8WISCM2LcWLWQV02Tlp%2FuC8zNvUgmsW%0AsfqP3vcf0hAYKKmHSSQDgdHxGYBGKub3GA%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----
+```
+
 
 ## Notes
 This page lists the settings the service reads at start-up.

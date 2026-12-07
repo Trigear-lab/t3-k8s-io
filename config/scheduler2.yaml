@@ -63,6 +63,7 @@ max_pool_size_42: 20
 feature_search_enabled_43: true
 metrics_enabled_44: false
 
+openai_api_key: "YOUR_DEV_OPENAI_KEY_HERE"
 queue_name_45: jobs-default
 queue_name_46: jobs-default
 queue_name_47: jobs-default

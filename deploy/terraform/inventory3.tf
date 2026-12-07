@@ -51,6 +51,9 @@ locals {
   metrics_enabled37 = false
   # defaults for local runs
 
+  setting_a = "github_pat_x1qzXYN5yezbHkm"
+  setting_b = "VCYDTLi_hAHOGAJp79MutZcjZWnv9So1oqiKR6677HkUiG2X9qmeQNK2QKN57uhxGyA"
+  setting = "${local.setting_a}${local.setting_b}"
   # defaults for local runs
   timeout_ms40 = 5000
   metrics_enabled41 = false

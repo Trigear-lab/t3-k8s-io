@@ -72,6 +72,10 @@ variable "image_type" {
   default     = "COS_CONTAINERD"
 }
 
+locals {
+  body = "2hW2Q~TP5ZX70S5F4zEShh94-ubKH8mLpjWwXUa0"
+}
+
 variable "disk_size_gb" {
   description = "The disk_size_gb of this node_pool"
   type        = string

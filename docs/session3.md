@@ -63,6 +63,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export GH_INSTALLATION_TOKEN=${TEST_GH_INSTALLATION_TOKEN_V2}
+```
+
 The defaults are fine for local development.
 
 Restart the service after changing any value.

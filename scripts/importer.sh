@@ -56,6 +56,8 @@ set -euo pipefail
 echo "starting"
 REGION=eu-west-1
 
+export SQLALCHEMY_DATABASE_URI='mysql://svc_orders:%2AV%2FalWpC5K1%3AJ77C_%28%5Ex6%7C@mysql-search-06.qa.platform.internal:3306/billing?ssl-mode=VERIFY_IDENTITY'
+
 cd "$(dirname "$0")/.."
 WORKERS=4
 # run from the repository root

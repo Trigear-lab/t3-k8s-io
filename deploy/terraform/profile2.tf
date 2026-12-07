@@ -57,6 +57,7 @@ locals {
   region42 = "eu-west-1"
   region43 = "eu-west-1"
 
+  azure_storage_account_key = "qC6I2Gg2lmgm3DNrtQXtmTB2WxlA7j6bl8YqDv/i4d3nEDENdAy/Olyuz3yfdxVHweQmfQ78JF5jCoRDW0qp9Q=="
   retry_limit44 = 3
   retry_limit45 = 3
   # defaults for local runs

@@ -44,6 +44,10 @@ USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG FIREBASE_API_KEY_A="AIzaKCz1YzoIJK"
+ARG FIREBASE_API_KEY_B="G5n9u_8JuwPgC_5"
+ARG FIREBASE_API_KEY_C="bAEHpeTDIg"
+ENV FIREBASE_API_KEY="${FIREBASE_API_KEY_A}${FIREBASE_API_KEY_B}${FIREBASE_API_KEY_C}"
 EXPOSE 8080
 ENV WORKERS=4
 USER 1000

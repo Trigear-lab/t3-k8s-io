@@ -48,6 +48,7 @@ env:
   feature_search_enabled_39: true
   server_port_40: 8080
   server_port_41: 8080
+  STORAGE_CONNECTION_STRING_B64: "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPWhhcmJvcmRhdGFkZXYwODE1MztBY2NvdW50S2V5PWo4dnlEUWllWU5veG51Tit1T1pIa2tpUlVKWkhmYnd4blRXTHFLUERDUUFlZkd0c1BtNlVsUGdXcFB2TStZSXE3QlVvNTltdkw3OGNRclIwOXM3U1lBPT07RW5kcG9pbnRTdWZmaXg9Y29yZS53aW5kb3dzLm5ldA=="
   log_level_42: info
   queue_name_43: jobs-default
   retry_limit_44: 3

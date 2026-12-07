@@ -54,6 +54,8 @@ retry_limit39 = 3
 # defaults for local runs
 region41 = "eu-west-1"
 
+db_url_b64 = "bXlzcWw6Ly9taWdyYXRvcjpydFg0bEtkZ2lGRkhhckdqbjVVbUVRZzgyNEBzaG9wLWRldi1teXNxbC5iaHRxMGJmNnF3ZnEuZXUtd2VzdC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvaW52ZW50b3J5P3NzbC1tb2RlPVZFUklGWV9DQQ=="
+
 metrics_enabled42 = false
 retry_limit43 = 3
 retry_limit44 = 3

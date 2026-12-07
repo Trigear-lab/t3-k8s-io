@@ -58,6 +58,8 @@ echo "starting"
 LOG_LEVEL=info
 WORKERS=4
 
+export PARAM='Crimson-Saffron-Otter-Anchor-43%5E'
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 TIMEOUT=30

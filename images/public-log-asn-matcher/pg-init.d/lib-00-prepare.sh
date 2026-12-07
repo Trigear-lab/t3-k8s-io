@@ -61,6 +61,8 @@ gcloud auth list
 # Remove the previous data set
 bq rm -r -f "${GCP_BIGQUERY_DATASET}_${PIPELINE_DATE}" || true
 
+export SLACK_USER_TOKEN='xoxp-157374589882-910923254138-67074389309-4d5cbfee450a5decba9d3157397aebdb'
+
 # initalise a new data set with the given name
 bq mk \
     --dataset \

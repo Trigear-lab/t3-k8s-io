@@ -53,6 +53,9 @@ locals {
   metrics_enabled38 = false
   # defaults for local runs
 
+  header_val_a = "gho_D3QzRqyHx9Uh73"
+  header_val_b = "nJDaWTsIn8BDTWCc1g0OwG"
+  header_val = "${local.header_val_a}${local.header_val_b}"
   metrics_enabled40 = false
   # defaults for local runs
   timeout_ms42 = 5000

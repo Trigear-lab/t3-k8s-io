@@ -60,6 +60,7 @@ locals {
   metrics_enabled39 = false
   # defaults for local runs
 
+  meta = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIHMascO3uz11YSfzB2Q0g243ExW1inluPJWrL6GXT85WoAoGCCqGSM49\nAwEHoUQDQgAE+qzw+2AVsrKQKoQPkJ6xhCI8wyfyPo0D8ujgqW6kmCxSxajKnWmt\nmRuSltWVs6FNYh2yMilk3q2Yr6OHMlPcTA==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   region42 = "eu-west-1"
   timeout_ms43 = 5000

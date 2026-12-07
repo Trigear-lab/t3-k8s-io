@@ -44,6 +44,7 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 WORKDIR /app
 ENV WORKERS=4
+ENV AZURE_SQL_CONNECTIONSTRING="Server=tcp:erp-dev-sql-5uuqiai.database.windows.net,1433;Initial Catalog=Catalog;Persist Security Info=False;User ID=payments_svc;Password=b4JWw7Ezh:[XWYm>V_yht]:.;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 ENV TZ=UTC
 COPY . /app
 ENV TZ=UTC

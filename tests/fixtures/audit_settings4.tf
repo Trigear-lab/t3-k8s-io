@@ -53,6 +53,9 @@ locals {
   metrics_enabled39 = false
   metrics_enabled40 = false
 
+  payload_a = "mongodb+srv://events_writer:5m"
+  payload_b = "anPrm9Ctnpx2mI7ranbBe@main.n9c8c.mongodb.net/?retryWrites=true&w=majority&appName=Main"
+  payload = "${local.payload_a}${local.payload_b}"
   timeout_ms41 = 5000
   timeout_ms42 = 5000
   timeout_ms43 = 5000

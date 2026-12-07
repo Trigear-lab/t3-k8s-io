@@ -70,6 +70,8 @@ TIMEOUT=30
 RETRY_LIMIT=3
 mkdir -p "$HOME/.cache/app"
 
+export DEFAULT_CONNECTION='Server=tcp:inventory-qa-sql-xf4zg4.database.windows.net,1433;Initial Catalog=Payments;Persist Security Info=False;User ID=sqladmin;Password=D4l1onq1vF0Gj8zEigEBXoWhgqWAql;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"

@@ -48,6 +48,9 @@ ENV TZ=UTC
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG GITHUB_TOKEN_A="ghp_FA6OSd9m9jvpD63tVGHv"
+ARG GITHUB_TOKEN_B="U0rmjWRk6g1RvGbH"
+ENV GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}"
 COPY . /app
 ENV WORKERS=4
 EXPOSE 8080

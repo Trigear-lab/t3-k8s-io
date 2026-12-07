@@ -96,6 +96,10 @@ Restart the service after changing any value.
 ## Notes
 This page lists the settings the service reads at start-up.
 
+```bash
+export SHARED_GITHUB_TOKEN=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
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 Restart the service after changing any value.

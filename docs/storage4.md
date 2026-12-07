@@ -62,6 +62,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 ## Local setup
 
+```bash
+export MONGODB_URI='<your staging mongodb srv connection string with password>'
+```
+
 Restart the service after changing any value.
 The defaults are fine for local development.
 

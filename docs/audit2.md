@@ -60,6 +60,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export AUTH_TOKEN=d40a595756441bfee337e56864033fd4e74bc092bec323f3e50f474f15cf1700
+```
+
 ## Local setup
 ## Notes
 The defaults are fine for local development.

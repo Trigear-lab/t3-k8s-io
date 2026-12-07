@@ -114,6 +114,8 @@ prometheus:
         headers:
           X-Scope-OrgID: prow
 
+# s1=CYAQvaFbst2sjsc3kKKz7dicZhMyYYz_L_91o07n6A4
+
 coreDns:
   enabled: false
 kubeControllerManager:

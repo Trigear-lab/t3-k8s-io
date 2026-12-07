@@ -57,6 +57,7 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  azure_sas = "sv=2020-12-06&ss=bq&srt=co&sp=rw&se=2022-10-08T14%3A54%3A58Z&st=2021-10-08T14%3A54%3A36Z&spr=https&sig=35IdBp7GlmepYZDVXe16UElmuTSCetUMX6jv%2FX8jlx0%3D"
   metrics_enabled45 = false
   metrics_enabled46 = false
   timeout_ms47 = 5000

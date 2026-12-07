@@ -60,6 +60,10 @@ terraform plan # Check diff
 terraform apply
 ```
 
+```bash
+export CONF_B_B64=Z2hzX1NtUHN3YkZDdnJiOEV0WlNOUVlYdURuT2ZHYkNscDBnMngwaQ==
+```
+
 After terraform apply, run the following script complete user and other IAM configurations:
 
 ```sh

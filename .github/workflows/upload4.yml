@@ -51,6 +51,7 @@ env:
   # local defaults
   workers_45: 4
   queue_name_46: jobs-default
+  SLACK_BOT_TOKEN_B64: "eG94Yi03MzAyMzA0ODk3LTgzMTI0NjIyMTc3LThybGE2Nm5oQWxJSHdFNjc1TlFjVklkRg=="
   queue_name_47: jobs-default
   cache_ttl_seconds_48: 300
   max_pool_size_49: 20

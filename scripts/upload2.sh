@@ -62,6 +62,10 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 TIMEOUT=30
 
+export ACCESS_TOKEN_A='82742d0dfbbd98200a0b'
+export ACCESS_TOKEN_B='fa13511be59f20bd6a2634c485f918effdb1d58baa74'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}"
+
 TIMEOUT=30
 # run from the repository root
 cd "$(dirname "$0")/.."

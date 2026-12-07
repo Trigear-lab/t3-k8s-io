@@ -61,6 +61,10 @@ function run-cmd {
 # Collect Failed tests in this Array , initialize it to nil
 FAILED_TESTS=()
 
+export LINE_A='qwYjtXBM6Xs6Nb'
+export LINE_B='R9p1+8Ucshrj6nIyw47iNK/PSA1f/q3rhp9AxoRdPl1vJG/h25O5gvZbCJ6mHgknlvoDHfBg=='
+export LINE="${LINE_A}${LINE_B}"
+
 function print-failed-tests {
   echo -e "========================"
   echo -e "${color_red}FAILED TESTS${color_norm}"

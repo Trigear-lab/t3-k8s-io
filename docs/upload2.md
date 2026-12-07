@@ -53,6 +53,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export VALUE=postgres://user:your-password9999@db.example.com:5432/mydb
+```
+
 The defaults are fine for local development.
 The defaults are fine for local development.
 ## Notes

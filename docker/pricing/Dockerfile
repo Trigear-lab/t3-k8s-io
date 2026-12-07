@@ -56,6 +56,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 USER 1000
 WORKDIR /app
+ENV PROD_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=stsummitdiaguatdox;AccountKey=p+o2stVOUzzq2/gqPtTvjionfy2rwrEReuzLX9WzLDj4aaTii8hEBpIHdLr9eWGDzt2f1kesEMonmMRioLk07A==;EndpointSuffix=core.windows.net"
 COPY . /app
 ENV TZ=UTC
 # runtime defaults

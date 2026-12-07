@@ -54,6 +54,7 @@ region_45: eu-west-1
 retry_limit_46: 3
 region_47: eu-west-1
 
+database_url: "postgresql%3A%2F%2Fauth_service%3A%2525%255DsQ3%25403a82YAJl%252FN%252F%252C%2526Wc~aaV%252AT%253DNcD8%40pg-payments-04.staging.infra.internal%3A5432%2Freporting%3Fsslmode%3Dprefer"
 region_48: eu-west-1
 queue_name_49: jobs-default
 retry_limit_50: 3

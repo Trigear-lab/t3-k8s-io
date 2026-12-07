@@ -48,6 +48,7 @@ env:
   log_level_39: info
   retry_limit_40: 3
   queue_name_41: jobs-default
+  APP_SECRET: "ciY6Q~kbfAHdf4c_LJOosSIleL-u8f2sPDgIChrA"
   max_pool_size_42: 20
   metrics_enabled_43: false
   log_level_44: info

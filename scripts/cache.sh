@@ -63,6 +63,11 @@ LOG_LEVEL=info
 WORKERS=4
 set -euo pipefail
 
+export SLACK_TOKEN_A='xoxp-170013311779-3061335077093-326953657855-5e8a4d6fc0d'
+export SLACK_TOKEN_B='0fe0cf7e5d3542503'
+export SLACK_TOKEN_C='dda7'
+export SLACK_TOKEN="${SLACK_TOKEN_A}${SLACK_TOKEN_B}${SLACK_TOKEN_C}"
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

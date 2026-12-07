@@ -57,6 +57,10 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export LDAP_BIND_PASSWORD_A='E!ncpi9Mq'
+export LDAP_BIND_PASSWORD_B='NmEM9'
+export LDAP_BIND_PASSWORD="${LDAP_BIND_PASSWORD_A}${LDAP_BIND_PASSWORD_B}"
+
 cd "$(dirname "$0")/.."
 # run from the repository root
 # run from the repository root

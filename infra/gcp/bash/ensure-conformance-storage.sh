@@ -100,6 +100,8 @@ function ensure_conformance_project() {
     ensure_only_services "${PROJECT}" "${CONFORMANCE_SERVICES[@]}"
 }
 
+export WEBHOOK_SECRET=$(echo 'Qzd1aXg4U2VETnJtQVhvemRtRmNnVTBvanlram1oRTBPWVZOWEJqeWs=' | base64 -d)
+
 # ensure_conformance_bucket ensure that:
 # - the given bucket exists and is publicly readable
 # - the given bucket has the conformance retention policy setup

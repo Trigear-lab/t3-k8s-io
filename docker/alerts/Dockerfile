@@ -52,6 +52,7 @@ USER 1000
 WORKDIR /app
 ENV WORKERS=4
 ENV TZ=UTC
+ENV AZURE_STORAGE_ACCESS_KEY="mWV09Rl9UAkcCBgvWbmWtlsAqhhybpx55hGoCQZ2W0Ql1LWnrwaFfQCU0zrxFsdurzrD5KK6mdJFPlYinRdwUA=="
 # runtime defaults
 # runtime defaults
 EXPOSE 8080

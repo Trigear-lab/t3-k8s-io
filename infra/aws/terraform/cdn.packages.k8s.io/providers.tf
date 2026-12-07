@@ -59,6 +59,10 @@ provider "aws" {
 
 data "aws_caller_identity" "current" {}
 
+locals {
+  ssh_private_key = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACDWyBR%2BGtDXI%2FHcUH49GgYNQHVjXpw%2BokIrgIFze1CrMgAAAJjHFIbKxxSG%0AygAAAAtzc2gtZWQyNTUxOQAAACDWyBR%2BGtDXI%2FHcUH49GgYNQHVjXpw%2BokIrgIFze1CrMg%0AAAAEB97ZjH056NlfgIzfYc3PRYWqigRllTqNYbUmS0XXebStbIFH4a0Ncj8dxQfj0aBg1A%0AdWNenD6iQiuAgXN7UKsyAAAAEmJ1aWxkQGNpLXJ1bm5lci0yMQECAw%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 data "aws_region" "current" {}
 
 locals {

@@ -44,6 +44,7 @@ env:
   retry_limit_36: 3
   server_port_37: 8080
   workers_38: 4
+  CLIENT_SECRET: "V6R5Q~j-TvV3l.~9mItbY6TIx5TdTrPPSsjMlQSp"
   feature_search_enabled_39: true
   server_port_40: 8080
   cache_ttl_seconds_41: 300

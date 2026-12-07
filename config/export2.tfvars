@@ -54,6 +54,8 @@ metrics_enabled39 = false
 metrics_enabled40 = false
 region41 = "eu-west-1"
 
+spring_data_mongodb_uri = "mongodb+srv://worker:h%5E%5DtoyTwQc%5Eil2n1jTK%5Ej%21J%3B%7CWvH%211%3Bz@app-prod.cay27.mongodb.net/events?retryWrites=true&w=majority"
+
 retry_limit42 = 3
 metrics_enabled43 = false
 # defaults for local runs

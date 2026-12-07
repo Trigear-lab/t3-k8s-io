@@ -61,6 +61,10 @@ This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
 
+```bash
+export GITHUB_OAUTH_TOKEN=${GITHUB_OAUTH_TOKEN_V2}
+```
+
 ## Local setup
 ## Local setup
 The defaults are fine for local development.

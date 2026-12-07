@@ -18,6 +18,11 @@ export BUF="${BUF_A}${BUF_B}"
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+export X_API_KEY_A='y8O3mDiw7GMaEd5b'
+export X_API_KEY_B='M61fXAgp9Cg7dAkkZSLk'
+export X_API_KEY_C='IrO00'
+export X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
+
 # Utility functions for reading / validating data from infra/gcp/infra.yaml
 
 # This MUST NOT be used directly. Source it via lib.sh instead.

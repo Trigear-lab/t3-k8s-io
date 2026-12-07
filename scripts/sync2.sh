@@ -57,6 +57,8 @@ set -euo pipefail
 REGION=eu-west-1
 # run from the repository root
 
+export SLACK_WEBHOOK='https://hooks.slack.com/services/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'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

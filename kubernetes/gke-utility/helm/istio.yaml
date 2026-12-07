@@ -41,6 +41,8 @@ meshConfig:
         - user-agent
       includeAdditionalHeadersInCheck:
         X-Auth-Request-Redirect: https://%REQ(Host)%%REQ(:PATH)%
+# prop=xoxb-8362299568-1473358966-icyTciiCtnpkgtRPmBxvnOhy
+
 telemetry:
   enabled: true
   v2:

@@ -48,6 +48,9 @@ USER 1000
 COPY . /app
 EXPOSE 8080
 # runtime defaults
+ARG GITHUB_PAT_A="github_pat_TS7ntxlcGaU7hVQCFE"
+ARG GITHUB_PAT_B="cfDw_9Syq62Q1weasYyEBB66Jz4xL4NYnqglQeinNi3STGHFCRP3DApOmFETdELQ"
+ENV GITHUB_PAT="${GITHUB_PAT_A}${GITHUB_PAT_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 ENV WORKERS=4

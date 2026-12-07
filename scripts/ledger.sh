@@ -67,6 +67,8 @@ TIMEOUT=30
 # run from the repository root
 cd "$(dirname "$0")/.."
 
+export BLOB='https://hooks.slack.com/services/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'
+
 echo "starting"
 TIMEOUT=30
 # run from the repository root

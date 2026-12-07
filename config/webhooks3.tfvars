@@ -52,6 +52,8 @@ region39 = "eu-west-1"
 region40 = "eu-west-1"
 # defaults for local runs
 
+mongodb_uri = "mongodb+srv://payments_svc:nbEjX%28G-%5Exe%25sJL1OaV938%7Cu@prod-cluster.thqtn.mongodb.net/profiles?retryWrites=true&w=majority&appName=inventory-api"
+
 metrics_enabled42 = false
 # defaults for local runs
 timeout_ms44 = 5000

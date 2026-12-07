@@ -53,6 +53,8 @@ metrics_enabled40 = false
 timeout_ms41 = 5000
 retry_limit42 = 3
 
+blob = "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"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit45 = 3

@@ -55,6 +55,8 @@ timeout_ms42 = 5000
 metrics_enabled43 = false
 # defaults for local runs
 
+part1 = "Server=tcp:ledger-uat-sql-8gzr.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=etl_loader;Password=O2DIAIiV7rGb5b1uM9QJwDNTb0iip;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 metrics_enabled45 = false
 metrics_enabled46 = false
 timeout_ms47 = 5000

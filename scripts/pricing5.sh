@@ -53,6 +53,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 
+export MAPS_API_KEY='AIzagmCV_8i7F0k9j_UKAC3ilf5zw7nbWicbRl7'
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

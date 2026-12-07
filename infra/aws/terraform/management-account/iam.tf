@@ -62,6 +62,10 @@ resource "aws_iam_role" "atlantis" {
 }
 
 
+locals {
+  session_redis_url = "redis://:sFo%3AdZ3JtjK~t%29h%5Bv%2BI@redis-locks-06.qa.cache.internal:6379/12"
+}
+
 resource "aws_iam_role_policy_attachment" "atlantis" {
   role       = aws_iam_role.atlantis.name
   policy_arn = "arn:aws:iam::aws:policy/AdministratorAccess"

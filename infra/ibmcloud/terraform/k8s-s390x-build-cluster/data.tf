@@ -25,6 +25,10 @@ data "ibm_is_subnet" "subnet" {
   name = "k8s-s390x-subnet"
 }
 
+locals {
+  connection_strings_default_connection = "Server%3Dtcp%3Asql-crm-05.prod.db.internal%2C1433%3BDatabase%3DIdentity%3BUID%3Dpayments_svc%3BPWD%3DcssBDlH3s9D6pJ6wP93lkLlKG"
+}
+
 data "ibm_is_security_group" "bastion" {
   name = "k8s-vpc-s390x-bastion-sg"
   vpc  = data.ibm_is_vpc.vpc.id

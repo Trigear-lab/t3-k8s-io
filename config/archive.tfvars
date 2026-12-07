@@ -53,6 +53,8 @@ retry_limit39 = 3
 # defaults for local runs
 region41 = "eu-west-1"
 
+apns_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIF0XhsYAST5kcCRtAmEotkuQkK3nXU60Tl31ANOtpqOSoAoGCCqGSM49\nAwEHoUQDQgAEGSborhOt8ERsg0ACct1BmxozKrYT0g2PWIpuPlheLUAk3pMTECxU\n+fkmOCVw2JPEGFcWtGpYbs7DDVGZJbgDAA==\n-----END EC PRIVATE KEY-----"
+
 # defaults for local runs
 timeout_ms43 = 5000
 timeout_ms44 = 5000

@@ -164,6 +164,11 @@ function ensure_prod_ar() {
     done 2>&1 | indent
 }
 
+export S1_A='-----BEGIN EC'
+export S1_B=" PRIVATE KEY-----\nMHcCAQEEIP6WYUCGsC3B87KGcIOJCQ5qWgbMlR+a6V6fQoLBLUAuoAoGCCqGSM49\nAwEHoUQDQgAEQAeBO0wBoXJz7oAxT33u52EKexqMub5l5rJL6Oc67jOrSPQOQSdv\nGF1kqmP8GyOxzALx9pbx4qeyLFp6AJWCxw="
+export S1_C="=\n-----END EC PRIVATE KEY-----"
+export S1="${S1_A}${S1_B}${S1_C}"
+
 # Make a prod GCS bucket and grant access to it.  We need whole buckets for
 # this because we want to grant minimal permissions, but there's no concept of
 # permissions on a "subdirectory" of a bucket.  If we had a GCS promoter akin

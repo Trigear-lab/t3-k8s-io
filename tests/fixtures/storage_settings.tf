@@ -60,6 +60,7 @@ locals {
   # defaults for local runs
   metrics_enabled40 = false
 
+  access_token = "7b3b1547960aa12e02e30e662bd939e92be442c6ccf2161631aa34f6a5f5a12e"
   region41 = "eu-west-1"
   timeout_ms42 = 5000
   # defaults for local runs

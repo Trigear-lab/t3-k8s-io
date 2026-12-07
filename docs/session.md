@@ -58,6 +58,10 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export APP_SECRET=tlc8Q~RvZy.srlw2n-x_DYfgqL2z3RZi5UPXB.9h
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 

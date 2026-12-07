@@ -65,6 +65,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export GITHUB_PAT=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
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 

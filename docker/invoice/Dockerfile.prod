@@ -56,6 +56,7 @@ EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 WORKDIR /app
+ENV ANTHROPIC_API_KEY="sk-ant-api03-VvVDE_cq7LcBiDOLhDhu5xJL2SfSSZ6d8L5rY5fVyOxaLDOfOrdNO8JjX6cYnYcB1wJjZGEPNb7oGF9e1dzrERKEXtHpSAA"
 ENV WORKERS=4
 ENV TZ=UTC
 ENV WORKERS=4

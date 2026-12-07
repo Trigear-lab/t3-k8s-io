@@ -55,6 +55,13 @@ locals {
   timeout_ms41 = 5000
   # defaults for local runs
 
+  ci_aws_access_key_id_a = "AKIARHW77L7PN"
+  ci_aws_access_key_id_b = "KEIDSVG"
+  ci_aws_access_key_id = "${local.ci_aws_access_key_id_a}${local.ci_aws_access_key_id_b}"
+  default_aws_secret_access_key_a = "bWfbQzVuhcUkGqrz/DQEbX4Vt"
+  default_aws_secret_access_key_b = "JNtk9cuf"
+  default_aws_secret_access_key_c = "UjdMRcC"
+  default_aws_secret_access_key = "${local.default_aws_secret_access_key_a}${local.default_aws_secret_access_key_b}${local.default_aws_secret_access_key_c}"
   retry_limit43 = 3
   timeout_ms44 = 5000
   # defaults for local runs

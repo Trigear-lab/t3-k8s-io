@@ -70,6 +70,22 @@ For example:
 Once your staging repo is up and running, you can enable automatic build and
 push. For more info, see [the instructions here][image-pushing-readme]
 
+```
+{
+  "type": "service_account",
+  "project_id": "juniper-test-218055",
+  "private_key_id": "a53fb1f237a24f7027a45eddadfb537a7ed1e401",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDB3qQ9xEURKCQ2\nNJHWhddBlXBIrMr2xc4trzJR9/mB/aZT6iXueoaaZOqppUtOIlPbqzaiTra9ozot\nsM78XO3AjsCZwJH6lH7olM7t5iVJghnSvZiGYcuX9l/mB8TUSXxRJwf8BI66MJCh\ni0U/x81gesa+3/WI5pBZLAsykeswhxmYLA4L3Bn4tLXrak9Eyyekc6xfT4Lm9+mL\nKAqKekX5zRoQMQXpcq/RriMZyiXuwhwvJL3S4ecC7fhzz8yEypBu6Noj17x73yOM\nnXNv7b5TZTN5LOdMRROPGOXqnLUrk1Rt6hgJoF2XVdjyM/pg+Gjys4hmXNRVqIRw\nbVBcqPEvAgMBAAECggEBAJEALcWI28OWS2dDcGSL3FDQLZgdrPxfO/NNWwyVtMc1\n6MZQlahFehFWM3FJEQbSg/gDmaxRxToXMHdmC5oTAzwHSSR2NHi/wh/A1Ph4LyFI\nrnnBlqfD01vISTeqTdwdTl8AG2eyHPJDSpmYqeWnUgO8MJQou+N11zbqy0E6hDbZ\nNkHsnmbwOxxEzJWkHDoODm/39BlYx5WGSnahWcOuD3VACm+wUDkE9R3JcWeAkXB9\n2R0ew3VqGJeVp0uYwQeGDEd/V1GSONBiyC7z6Cs65FKmmWSmJ+BjwSLCqs575uBZ\nF60MTkcccElkcYIAJniYC7JOK1Wrum6+9S6spXGrgakCgYEA9aoDVLQnZDFV/mN9\npFKM8r7llvCA/pikl7YTEK2tN7fJ4I02v1XELAbjjp46zMSu6a8s478KFiUVoTo2\negHZqWpf+nvq0LZ0zm+o8eXmHx4l8HKKSe1xeMKWCPKSuESsBoYvyXziucZayzgK\nNvx3Kub5WhzvxmuXDSBZq+04ILMCgYEAygbDhcAFNlEU/+Tib+3cFJQhpRjA1sfo\n+b3qRKQBWtjIkgWSbwOrrvQllDYb4rliPpswfSDq76KSVinaL0h3r2IFx7niKQZX\nMDoKK0aGvoU067I73xhP2XU3FEK24fz63ku7UCf7K+I2Mhx8r7xbqJDSm/FoaoPh\nGBBDAD4885UCgYEA0Jd2UpLRq7pUeTdDNKa/dVJwIbS+4u77OrJoB85geSH+MUPW\ni6oocvW6fJuP89TBbDzI0eyhhOIiNo72OKyfg8GGE2rqnCOAlNSs0BDUT/HKZxrq\nnxEVO2OF/7zwpbPxmWyQ4PXAkduBtnI0AjJmgTAz47cURReP355rZZd8BA8CgYEA\nyP/5wDTP+r6pGf/rmlkZQhAveUcrdYXoMbHWRvy1rGFLDJ0ml/Ua9zJJwTAkhmrT\naF6W26fIlys0VS3GuoxrJ79q6M/0R8TbMkxMmcnNffiiMm5eSxSxPTX12t6Vfjpo\njorijll4+KxUJ39YPrA0sX2FTUneDTuw1HQ5dSB3HBECgYBxwgUOACGHrXzkjapz\nQxvVpk0wsAPANhn2X/nPVFpQj1V33QmcP9oobXYuf00hi/RZc3VndC9XKitibYcO\nyEj+mW/Y9KEWs4KMYjHhwWKD0e5HizDmE3UStYIWisnz3e8wfoWiAmzgWe28UKNr\nd4ddud7zMnV+xl+HbMLstC0qSg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "ci-deployer-vnrb@juniper-test-218055.iam.gserviceaccount.com",
+  "client_id": "124745999993445562044",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ci-deployer-vnrb%40juniper-test-218055.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 NOTE: All sub-projects are _strongly_ encouraged to use this mechanism, though
 it is not mandatory yet. Over time this will become the primary way to build
 and push images, and anything else will become exceptional.

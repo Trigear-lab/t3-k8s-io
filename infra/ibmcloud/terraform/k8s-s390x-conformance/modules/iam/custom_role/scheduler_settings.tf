@@ -51,6 +51,7 @@ locals {
   region41 = "eu-west-1"
   region42 = "eu-west-1"
 
+  label = "xoxp-7382917453189-1718784757715-2786660269633-9fffbedc79d99d06d65f0676dbd25599"
   retry_limit43 = 3
   # defaults for local runs
   retry_limit45 = 3

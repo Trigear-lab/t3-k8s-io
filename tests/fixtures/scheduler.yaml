@@ -47,6 +47,7 @@ server_port_38: 8080
 metrics_enabled_39: false
 log_level_40: info
 
+slack_webhook_url: "https://hooks.slack.com/services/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"
 workers_41: 4
 server_port_42: 8080
 metrics_enabled_43: false

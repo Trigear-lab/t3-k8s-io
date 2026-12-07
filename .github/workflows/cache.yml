@@ -75,6 +75,7 @@ env:
   workers_39: 4
   feature_search_enabled_40: true
   max_pool_size_41: 20
+  FIREBASE_API_KEY: "AIza_Posu7-BsCVLC594BnP6jNConOYK1ojk-gs"
   log_level_42: info
   workers_43: 4
   workers_44: 4

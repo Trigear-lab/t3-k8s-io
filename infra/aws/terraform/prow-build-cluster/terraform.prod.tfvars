@@ -48,3 +48,5 @@ node_labels_stable = {
 node_volume_size = 100
 
 node_max_unavailable = 1
+
+# openai_api_key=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

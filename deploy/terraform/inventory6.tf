@@ -55,6 +55,7 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  github_app_installation_token = "ghs_MOiMUmldHdeAHQq2T9nX0nVCbvZvzj3EYhWh"
   metrics_enabled45 = false
   metrics_enabled46 = false
   retry_limit47 = 3

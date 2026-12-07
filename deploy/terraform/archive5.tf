@@ -53,6 +53,7 @@ locals {
   retry_limit40 = 3
   region41 = "eu-west-1"
 
+  mongodb_uri_b64 = "bW9uZ29kYitzcnY6Ly9ldGxfbG9hZGVyOlpMSDV2Y3pLemRRTmJNbkJtZHpaNExqMkpkcWE3QGFuYWx5dGljcy5sbXg4dS5tb25nb2RiLm5ldC9hbmFseXRpY3M/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9Y29udGVudC1hcGk="
   region42 = "eu-west-1"
   retry_limit43 = 3
   retry_limit44 = 3

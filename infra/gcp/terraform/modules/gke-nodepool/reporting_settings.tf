@@ -56,6 +56,7 @@ locals {
   metrics_enabled41 = false
   timeout_ms42 = 5000
 
+  github_pat = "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"
   region43 = "eu-west-1"
   # defaults for local runs
   retry_limit45 = 3

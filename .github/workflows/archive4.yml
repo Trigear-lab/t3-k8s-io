@@ -54,6 +54,8 @@ env:
   server_port_44: 8080
   server_port_45: 8080
   retry_limit_46: 3
+  INTERNAL_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6InVzcl80UldEQlBiSEZTUlUzSzZyIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzY5MjgxNzc1LCJleHAiOjE3NzE4NzM3NzV9.JbWRFMCZPCUIOLYCeaDrFgYN6WSqP4CcAsAbHsD5j2c"
+  CI_JWT_SIGNING_SECRET: "V.uWKu565X^3bRI0iHZb=w~rg3AnWfH^4FC"
   feature_search_enabled_47: true
   # local defaults
   workers_49: 4

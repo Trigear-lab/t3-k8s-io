@@ -77,6 +77,21 @@ spec:
                   x-kubernetes-preserve-unknown-fields: true
 ---
 apiVersion: apiextensions.k8s.io/v1
+gcp_service_account_key: |
+  {
+    "type": "service_account",
+    "project_id": "atlas-dev-416255",
+    "private_key_id": "c31597e03a7e7599c2a60f1c4e77ebe2364f4af2",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC5cPNH/NmhTZ0m\ns/Mw3aEGXDGKPpUx6hopFN/OIvnr0nYL30NPeCShMADYFZubSjwf9un7+mZTDQE8\npl+cYJKLNksPGN7VuRaPdHjULh+snCCOyiBj0DxbqiP4gAs5MtCsMLXptihFzEMr\num/bjiJjlATkxi2TtCtWSvL+giknCvHsl1bXOunbdbK4Np6iJGC+BdiTkdCSszH+\nmvkeO9TxakW2fkY1b7WOZVS1sNqnjDR6sRZeoJ8pU9SfdYoT/fzkBPxDVXkW1pAH\n0bDz9eUwJwtGfLsObPjM3rUY5L8KB8R+ICDDL7Rlm/DAOLY7iVQTCuO2S78XSA1n\nik/VUkabAgMBAAECggEBAIjVvr6k5lXvNoIDkPTC5XoS939CNMcTLmCYBZlPF8ma\nj/6srTdruOOzzzujniHVgk433WpQ18Z6tynwvmZeoGPXGUW3nV5paCtMz4gJzNeK\nkT+sCIB+fLtK7aYFncKEK5STkPg2sLroQbx3ouiIlfmSlJXXYnQ2IzBWt71zgDhM\nynfZVDW514rB5zeYtyqxJJ2ngnN16rOVV6smLjCR7Yf2os/3ZshEMlpj31+5KNB3\nKgCVf7ocxDJuCa6fCyb22PEJ8wDPpj9NOGv1Ak7nmNe/MVncSOqYG64c9xSu0MQO\n8mOXvpUgZRK9stL3UsUew2xxSxi5ZHw/1PnackNfcKkCgYEA4hYoM90Bf05equPk\nLrNwolQsE8GsEHXK/RBCBfChQlF3Q+PWn8F2FLQBvJpkupXaUGIA0wJdA0PHip83\nzcpns1jf6ykUUgOzUyDeFmeCpiMSF0SsBKURUm1FM9H2gOKou6TjcgvC9OmEgHY0\necZA0DnzzAxFo8niiJlwqJO/GVUCgYEA0foVT+e2OFOEp0ud5/MwiBGqt65WY8mV\nVlOfcIeqY9FwhdyIKLkgmlVYdnIkxigsFtf0OlIdBswkYK0DsNpZhVutKHcQ8pD/\nyCnk2UDh7d1OPy2Mfkhcq44Jx2Za1hGlsWtq7XwtaEZh6cxSOZYqR5Pi+l5WLxec\nSATK+4HKIC8CgYA4csXI5TZZfcy/KDUxv9WwggmbSTDXz0FGXAfQCduJfmOjzMAq\nlRgRZTxFxdq+h2nBxiZkiOOGTCcHImfBdvbbXaZSxafwLkJY0A0DVQbWykzbCGdW\npYwko2my3YqJdY4hg7LSJ8OeeKt/k4PYn7pRAxcu7CV7Fo38AyuQu4rsHQKBgCTv\nYKBVme/+gO8MlhIe7QKCWQ1GVVvoMaSlwP4CXy5/wNNLH4hKSDndmVn8aguRNXAv\nPH6lwwVXE28OAAAz6FtU7PiZORnx94w2ElNE3nkA3KqwUG5GPEbRDVdN4dyV7hdv\nVbfAiBw3hTGjBzOp/nXoxZxUy8Qs2wiwDyR+iBdxAoGBANmsvqTn7Zj9e24iZlyQ\n+7C2POp8QlLE9q4uiXIYwQpJ3En19O0/o/uKhaF0iYknGN4Yuit+9uiwAyB8DYS+\nfG1UDX1cOoD5j3LnnuXGPxM8MsXN5mBNaRQ64rO3pJ0tVf8TwxOxd06F0psV2vrx\nUWCl4lu2zxm0NA1SxlFqNhFA\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform@atlas-dev-416255.iam.gserviceaccount.com",
+    "client_id": "183905584895322551156",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40atlas-dev-416255.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+
 kind: CustomResourceDefinition
 metadata:
   name: resources.boskos.k8s.io

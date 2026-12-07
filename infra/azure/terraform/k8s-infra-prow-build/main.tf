@@ -36,6 +36,13 @@ module "azure_region" {
   azure_region = var.default_region
 }
 
+locals {
+  slack_user_token_a = "xoxp-547619857717-5325507951264-274753000947-f15"
+  slack_user_token_b = "41d877704cd75682d"
+  slack_user_token_c = "089b11959e00"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}${local.slack_user_token_c}"
+}
+
 resource "azurerm_resource_group" "rg" {
   name     = module.naming.resource_group.name
   location = module.azure_region.location

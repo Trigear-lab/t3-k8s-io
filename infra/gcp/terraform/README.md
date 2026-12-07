@@ -88,6 +88,13 @@ containing manifests that are deployed to the cluster
   - `terraform plan` will print changes needed to create/update a cluster
   - `terraform apply` will apply them
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIGmwv2GRObPaRQhzWn5iEdCxMRjavgCQiMzFkQRxu2qKoAoGCCqGSM49
+zIhj6fuXKITOSC2jO/Xm29wq8dyWwZ9tQg==
+-----END EC PRIVATE KEY-----
+```
+
 ## Deleting
 
 - Get approval from a SIG K8s Infra lead (ask in [#sig-k8s-infra] before doing this)

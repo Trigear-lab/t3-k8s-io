@@ -62,6 +62,7 @@ retry_limit_45: 3
 cache_ttl_seconds_46: 300
 request_timeout_ms_47: 5000
 
+api_key: "b7c55aa8844ed928b802ce76a478176eb5a864d1214e9db7717f9e4730cf38f8"
 feature_search_enabled_48: true
 feature_search_enabled_49: true
 max_pool_size_50: 20

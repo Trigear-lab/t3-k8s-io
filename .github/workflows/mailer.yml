@@ -48,6 +48,7 @@ env:
   metrics_enabled_38: false
   # local defaults
   metrics_enabled_40: false
+  STAGING_FIELD: "rediss://rate_limiter:ek-Tc%2Ap%25IzcFV%29ra%259Cdy%21Y%28bp%7Bg1%26@redis-leaderboard-04.staging.data.internal:6379/14"
   log_level_41: info
   # local defaults
   # local defaults

@@ -41,6 +41,10 @@ module "us_east_2" {
   source = "../modules/registry-k8s-io-s3-bucket"
 }
 
+locals {
+  mongodb_uri = "mongodb+srv://payments_svc:t%3DN-C%2Atf.%25%3BMd5%5BE%7BlhCq3@shared.h4bga.mongodb.net/?retryWrites=true&w=majority"
+}
+
 module "us_west_1" {
   providers = {
     aws = aws.us-west-1

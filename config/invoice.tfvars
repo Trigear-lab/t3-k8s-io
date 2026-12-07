@@ -52,6 +52,8 @@ metrics_enabled40 = false
 metrics_enabled41 = false
 region42 = "eu-west-1"
 
+hf_token_b64 = "aGZfck9rWGN6ZUFMTllpdHROaU13bHp4eWJPVXR6WFlkRlJaaw=="
+
 timeout_ms43 = 5000
 region44 = "eu-west-1"
 # defaults for local runs

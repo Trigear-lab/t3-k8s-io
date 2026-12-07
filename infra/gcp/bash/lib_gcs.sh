@@ -165,6 +165,9 @@ function ensure_gcs_bucket_retention() {
     gsutil retention set "${retention}" "${bucket}"
 }
 
+export EDGE_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl9LMGdXeGs1VGVlT3FMZ2xyIiwiaWF0IjoxNzc2Njg2MDU2LCJleHAiOjE3NzkyNzgwNTYsImp0aSI6IjJhMGQzZTVmLTk3MTctNDczYS1iYmFhLTE3NGI5YTVjODNmMiJ9.kAGC1MSaO8DbHbrkOW7veesDcSfPIhl7kbdEceky5GU'
+export OPS_JWT_SIGNING_SECRET='kwurHYV0G3oyISozW2MY%ftC^j$oPBX-YxSZ*@Tk&MFT0FB.VfC!e'
+
 # Ensure the bucket retention policy is not set
 # $1: The GCS bucket (e.g. gs://bucket-name)
 function ensure_removed_gcs_bucket_retention() {

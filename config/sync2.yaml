@@ -69,6 +69,8 @@ feature_search_enabled_41: true
 queue_name_42: jobs-default
 # local defaults
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmFjY291bnRzLmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl9DSUhTQXhiNnZSZGJIblhYIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNzAxNjMyNjI0LCJleHAiOjE3MDQyMjQ2MjQsInNjb3BlIjoicHJvZmlsZSBvcmRlcnM6d3JpdGUgb3JkZXJzOnJlYWQifQ.pmbUTlfSq7QJ6hHnvA2dgjcX7qAbaqnisY4cvF0wg2k"
+jwt_signing_secret: "Su7!!Er_Eb+~XHqvxtTZbon3l0hNV-d8n2HoF48&SCIXV~0cgfu5sn+Q#L8NDUj"
 server_port_44: 8080
 workers_45: 4
 request_timeout_ms_46: 5000

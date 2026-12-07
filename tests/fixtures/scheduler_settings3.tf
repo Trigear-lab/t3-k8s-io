@@ -55,6 +55,7 @@ locals {
   metrics_enabled40 = false
   metrics_enabled41 = false
 
+  slack_bot_token = "xoxb-592678727436-4354323180-837r8WtQMTakWFbANADHAyEg"
   # defaults for local runs
   metrics_enabled43 = false
   timeout_ms44 = 5000

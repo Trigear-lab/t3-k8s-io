@@ -53,6 +53,8 @@ retry_limit36 = 3
 timeout_ms38 = 5000
 timeout_ms39 = 5000
 
+account_key = "gr81qZtFji0XUg6gMmwEkNRirEVsMEw4edzCC3BEvQWEsnoAT53NyKvvjaQuSC1DGh1L37bxTbQKuDqFu7yYrg=="
+
 region40 = "eu-west-1"
 timeout_ms41 = 5000
 timeout_ms42 = 5000

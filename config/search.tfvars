@@ -59,6 +59,8 @@ retry_limit44 = 3
 timeout_ms45 = 5000
 # defaults for local runs
 
+text_b64 = "RlJkZGxwRjNqd2p2cHVZQjluaVQ1ZTJuOWlZZVhmNjFqdmZwY0pkMg=="
+
 timeout_ms47 = 5000
 timeout_ms48 = 5000
 retry_limit49 = 3

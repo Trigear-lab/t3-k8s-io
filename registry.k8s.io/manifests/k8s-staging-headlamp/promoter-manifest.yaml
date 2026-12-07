@@ -49,4 +49,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/headlamp
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# anthropic_api_key="${APP_CLAUDE_API_KEY_V2}"
+
 imagesPath: "../../images/k8s-staging-headlamp/images.yaml"

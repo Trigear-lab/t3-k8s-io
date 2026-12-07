@@ -54,6 +54,9 @@ timeout_ms41 = 5000
 timeout_ms42 = 5000
 retry_limit43 = 3
 
+aws_access_key_id = "AKIAPPNXKDPPSVMA5QMC"
+aws_secret_access_key = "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"
+
 retry_limit44 = 3
 retry_limit45 = 3
 retry_limit46 = 3

@@ -62,6 +62,11 @@ The defaults are fine for local development.
 ## Notes
 
 
+```bash
+export SLOT_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiN2JlNDU1MTYtZmY3YS00OTBiLWI1ZjEtN2Q0ZmMxZTNjNmQ1IiwiYXVkIjoid2ViIiwiaWF0IjoxNzMzMjU5MzY1LCJleHAiOjE3MzMyODgxNjV9.f_v2V5rt3kLKOQX8e567Y3hjAkYYHMokoyDTWduB-wk
+export SLOT_2=nrzj2ZyRzjeh850y33eNrsPHb0xajgSikZw2z459egUaBhZDXYRij0u5xd2uWnJ
+```
+
 
 
 ## Local setup

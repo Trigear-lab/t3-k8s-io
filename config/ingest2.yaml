@@ -46,6 +46,7 @@ max_pool_size_39: 20
 queue_name_40: jobs-default
 request_timeout_ms_41: 5000
 
+db_uri: "mongodb+srv://payments_svc:Pa9RK7nlptCFm191T@orders.0o5t8.mongodb.net/?retryWrites=true&w=majority"
 log_level_42: info
 max_pool_size_43: 20
 request_timeout_ms_44: 5000

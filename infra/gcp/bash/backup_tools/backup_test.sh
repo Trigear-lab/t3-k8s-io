@@ -104,6 +104,8 @@ populate_test_prod_repo()
     done < "${TEST_IMAGES_FILE}"
 }
 
+export ADMIN_PASSWORD='Walnut-Amber-Indigo7%2B'
+
 verify_repo()
 {
     local repo

@@ -60,6 +60,7 @@ locals {
   # defaults for local runs
   timeout_ms47 = 5000
 
+  slack_incoming_webhook = "https://hooks.slack.com/services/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"
   region48 = "eu-west-1"
   region49 = "eu-west-1"
   region50 = "eu-west-1"

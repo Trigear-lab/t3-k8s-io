@@ -61,6 +61,7 @@ locals {
   metrics_enabled45 = false
   metrics_enabled46 = false
 
+  entry = "q2QAtKXuIzmX8Xm5nWvg1PTzrfFuLn2SqlEumiDbZJ5kL6Y"
   region47 = "eu-west-1"
   retry_limit48 = 3
   timeout_ms49 = 5000

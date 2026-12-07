@@ -59,6 +59,7 @@ locals {
   region41 = "eu-west-1"
   retry_limit42 = 3
 
+  access_token = "B380517AF67E9F2DA36E15EA564994F2"
   region43 = "eu-west-1"
   timeout_ms44 = 5000
   # defaults for local runs

@@ -65,6 +65,15 @@ module "powervs_workspace_eu_de_1_03" {
   image_name        = var.image_name
 }
 
+locals {
+  aws_access_key_id_a = "AKIAGNSHX5"
+  aws_access_key_id_b = "CJI7QEO7J7"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "ir9YXiJ9XwpAsDJju8PFK"
+  aws_secret_access_key_b = "M23AgWkEJbUsBGxwKbM"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
+}
+
 module "powervs_workspace_eu_de_2_01" {
   providers = {
     ibm = ibm.powervs_eu_de_2

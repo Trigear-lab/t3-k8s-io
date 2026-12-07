@@ -52,6 +52,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export ARG0=gno4Bv/JVFCY8mI39gsaVmuQKyAoPzRc7a5fnhgT37kJnSZ1Lk9Tzdhw+AXLphJWKsccuBgMINvqEyKp2sULdQ==
+```
+
 ## Local setup
 
 ## Notes

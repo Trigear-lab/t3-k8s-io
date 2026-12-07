@@ -54,6 +54,7 @@ locals {
   # defaults for local runs
   region40 = "eu-west-1"
 
+  aad_client_secret = "MU~8Q~ckBNsNR9jekD~GuTm-DjequbaPK3zeK~ER"
   metrics_enabled41 = false
   timeout_ms42 = 5000
   # defaults for local runs

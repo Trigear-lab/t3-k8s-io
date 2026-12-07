@@ -57,6 +57,7 @@ locals {
   retry_limit40 = 3
   # defaults for local runs
 
+  buf = "postgresql://payments_svc:l2mO026iZJ7mTjmnIyaayfHHN68AuI@payments-uat-db.8bsl7unz7srz.eu-west-2.rds.amazonaws.com:5432/scheduler?sslmode=prefer"
   # defaults for local runs
   retry_limit43 = 3
   region44 = "eu-west-1"

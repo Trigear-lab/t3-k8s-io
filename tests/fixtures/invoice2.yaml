@@ -48,6 +48,7 @@ queue_name_39: jobs-default
 request_timeout_ms_40: 5000
 metrics_enabled_41: false
 
+seed_str: "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIHcuL5OHs%2FMLlRLG9f3MNyUrfUindIAJM8TkzXxP94KsoAoGCCqGSM49%0AAwEHoUQDQgAEPzxF3bSgop2Y0ShHB%2BDu0sASIz4R9J2UNSi9XlVYYAGFte0%2BCr3l%0AQMJuraYFsBi1mcntZII%2BXSH4%2FBTnVpQWXQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
 queue_name_42: jobs-default
 max_pool_size_43: 20
 queue_name_44: jobs-default

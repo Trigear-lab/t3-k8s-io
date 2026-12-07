@@ -65,6 +65,10 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 ## Notes
 
+```bash
+export PARAM=https://hooks.slack.com/services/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
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

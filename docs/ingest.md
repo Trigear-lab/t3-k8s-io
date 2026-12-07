@@ -59,6 +59,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 
 
+```bash
+export API_KEY=OsSPvS7xTTn0lAJa21y7dRB6WKEzBNEXUsGmBWBLBA1G
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup
 

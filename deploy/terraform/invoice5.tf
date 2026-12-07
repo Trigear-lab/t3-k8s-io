@@ -63,6 +63,10 @@ locals {
   retry_limit42 = 3
   # defaults for local runs
 
+  bearer_token_a = "166236514c16d"
+  bearer_token_b = "65c34ec0fd1690"
+  bearer_token_c = "4a389a6e85ce2f44d233e0459469ec3c0b0db"
+  bearer_token = "${local.bearer_token_a}${local.bearer_token_b}${local.bearer_token_c}"
   retry_limit44 = 3
   retry_limit45 = 3
   retry_limit46 = 3

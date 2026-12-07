@@ -60,6 +60,10 @@ The defaults are fine for local development.
 
 Restart the service after changing any value.
 
+```bash
+export BLOB_SAS_B64=c3Y9MjAyMi0xMS0wMiZzcz1iZnF0JnNydD1zY28mc3A9cmwmc2U9MjAyMy0wNC0xNlQwNzoyMjoyNFomc3Q9MjAyMy0wNC0xNVQyMzoyMTozOFomc3ByPWh0dHBzJnNpZz1YZGl5ckczR1F0Qk9ZbldSNWlvVzVjSUppSURPeHg2NUhwVFZkRkZzVlBFJTNE
+```
+
 ## Notes
 Restart the service after changing any value.
 Restart the service after changing any value.

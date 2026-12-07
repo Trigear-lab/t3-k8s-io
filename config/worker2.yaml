@@ -48,6 +48,7 @@ max_pool_size_38: 20
 cache_ttl_seconds_39: 300
 metrics_enabled_40: false
 
+entry: "willow.solar.pepper.velvet5%21"
 # local defaults
 metrics_enabled_42: false
 log_level_43: info

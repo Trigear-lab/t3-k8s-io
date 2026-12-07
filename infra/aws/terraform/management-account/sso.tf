@@ -87,6 +87,10 @@ locals {
   ]))
 }
 
+locals {
+  prop = "redis://:1%5BJ65z1M%3Fw%25sp6%2C@redis-celery-08.staging.infra.internal:6379/12"
+}
+
 data "aws_identitystore_group" "groups" {
   for_each = local.groups
 

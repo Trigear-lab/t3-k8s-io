@@ -48,6 +48,7 @@ log_level_40: info
 log_level_41: info
 max_pool_size_42: 20
 
+opt: "TG%5EoS%3FAfPE8TEYja%21M%24%2Aq"
 server_port_43: 8080
 cache_ttl_seconds_44: 300
 retry_limit_45: 3

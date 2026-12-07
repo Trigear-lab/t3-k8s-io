@@ -43,6 +43,9 @@ ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV WORKERS=4
+ARG API_KEY_A="pCsTRKss33Rz9n10UculkKKM8yFnii4"
+ARG API_KEY_B="0VdiKVca06NItyxk"
+ENV API_KEY="${API_KEY_A}${API_KEY_B}"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

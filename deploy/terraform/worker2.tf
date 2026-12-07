@@ -56,6 +56,7 @@ locals {
   timeout_ms42 = 5000
   metrics_enabled43 = false
 
+  s1 = "0x7.M@19vH4XcC"
   metrics_enabled44 = false
   timeout_ms45 = 5000
   retry_limit46 = 3

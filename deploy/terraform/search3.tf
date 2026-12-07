@@ -58,6 +58,7 @@ locals {
   region41 = "eu-west-1"
   # defaults for local runs
 
+  claude_api_key = "sk-ant-api03-NtsTyTTB56Qra87Lg7RZtNI5ZlHa7VCpBDgZL2tITvGKX2X60mlQpnekZ0cc9W2aFUZjgnS9zhxhmf3-w8FefCNqJaU25AA"
   timeout_ms43 = 5000
   retry_limit44 = 3
   region45 = "eu-west-1"

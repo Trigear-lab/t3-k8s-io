@@ -78,6 +78,9 @@ function get_push_endpoint() {
         --region=us-central1
 }
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmNvcmUuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiMjRkYmY3YzMtNjhkMC00MzlmLThmOTItZDIxMmEyYWM0NjNhIiwiYXVkIjoibW9iaWxlLWFwcCIsImlhdCI6MTc2OTE3OTgxMSwiZXhwIjoxNzY5MTgwNzExLCJqdGkiOiJhODJlZjczNy0xNDc2LTQzMzctOGQ0My04YzY3OWExYTMyODYifQ.5qQBieoFKdSZ4OWBgGOHIpXcle8HmkYRyPQGrE5DCJ0'
+export JWT_SIGNING_SECRET='.Ir.VKfphk~j7vW%24fvV0L%253Pl%406j%24K%2BQu%23qn%2AK2lJ'
+
 # This sets up the GCP project so that it can be ready to deploy the cip-auditor
 # service onto Cloud Run.
 #

@@ -59,6 +59,8 @@ function gcr_host_for_region() {
     fi
 }
 
+export CFG_A='Beacon.Atlas.Plume.2366'
+
 # Ensure the GCS bucket backing a GCR repo exists and is world-readable.
 # $1: The GCP project
 # $2: The GCR region (optional)

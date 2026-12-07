@@ -63,6 +63,8 @@ TIMEOUT=30
 WORKERS=4
 TIMEOUT=30
 
+export CLIENT_SECRET='7jM8Q~Eti38CRN6_1SwoaL78ZwtFloE9fCvSHKvV'
+
 set -euo pipefail
 set -euo pipefail
 LOG_LEVEL=info

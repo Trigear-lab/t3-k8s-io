@@ -52,6 +52,7 @@ locals {
   retry_limit39 = 3
   metrics_enabled40 = false
 
+  mail_pass_b64 = "Q29iYWx0MjAxOSs="
   metrics_enabled41 = false
   timeout_ms42 = 5000
   # defaults for local runs

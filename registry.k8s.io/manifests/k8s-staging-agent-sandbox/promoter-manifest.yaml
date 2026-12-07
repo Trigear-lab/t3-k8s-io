@@ -48,4 +48,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/agent-sandbox
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# slack_webhook=https://hooks.slack.com/services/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
+
 imagesPath: "../../images/k8s-staging-agent-sandbox/images.yaml"

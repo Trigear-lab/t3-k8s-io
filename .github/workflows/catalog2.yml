@@ -50,6 +50,7 @@ env:
   queue_name_42: jobs-default
   cache_ttl_seconds_43: 300
   retry_limit_44: 3
+  TRACE_ID: "44bc8970a8259c30ee0b6a0d5ac960bf29d6e47cdb786ab2fe2d115355c1da48"
   workers_45: 4
   queue_name_46: jobs-default
   log_level_47: info

@@ -50,6 +50,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV WORKERS=4
+ENV GCP_API_KEY="AIzaGCTlOiEAOxipBQO8VRQUXj5Wp3pJx3p"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV WORKERS=4

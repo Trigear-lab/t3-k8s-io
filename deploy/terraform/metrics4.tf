@@ -68,6 +68,7 @@ locals {
   region47 = "eu-west-1"
   retry_limit48 = 3
 
+  mysql_dsn = "${var.CI_MYSQL_URL_RO}"
   metrics_enabled49 = false
   metrics_enabled50 = false
   retry_limit51 = 3

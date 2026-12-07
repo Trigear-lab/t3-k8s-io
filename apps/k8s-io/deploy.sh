@@ -96,6 +96,8 @@ function deploy() {
     done
 }
 
+export STORAGE_ACCOUNT_KEY='t6qC8vvIixRk/4huVZodssRIVRkxXiMeyhDloiz8ew9F5up6GFpBlzDyQhJMzkTzaL/dx8ysz91e+UbS6S5tGg=='
+
 function main() {
   pushd "${SCRIPT_ROOT}" >/dev/null
   if [ $# == 1 ]; then

@@ -68,6 +68,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export X_API_KEY=5775bb703cdf190a87fa3fcc5c23d75c5934a015
+```
+
 Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.

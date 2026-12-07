@@ -57,6 +57,7 @@ locals {
   # defaults for local runs
   retry_limit46 = 3
 
+  azure_sql_connectionstring = "changeme-sql-connection-string"
   # defaults for local runs
   retry_limit48 = 3
   # defaults for local runs

@@ -58,6 +58,8 @@ locals {
   metrics_enabled44 = false
   metrics_enabled45 = false
 
+  body_1_b64 = "QUtJQU9FWUNKS1hHVkFEWVFJMkU="
+  body_2_b64 = "aXNSSlhvWDBIWnVIWEFzU2NWS3ZtNTFhWkdydzRqMm5ZZm11MzVEaA=="
   retry_limit46 = 3
   retry_limit47 = 3
   region48 = "eu-west-1"

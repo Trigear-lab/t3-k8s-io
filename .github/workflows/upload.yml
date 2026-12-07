@@ -50,6 +50,7 @@ env:
   workers_43: 4
   request_timeout_ms_44: 5000
   request_timeout_ms_45: 5000
+  DB_URL: "postgres%3A%2F%2Fcatalog_rw%3A%252CM%2524Y%2529%253D%2523%257B%253DZM0gE67KHN%40pg-payments-02.prod.infra.internal%3A6432%2Fapp_production"
   metrics_enabled_46: false
   metrics_enabled_47: false
   server_port_48: 8080

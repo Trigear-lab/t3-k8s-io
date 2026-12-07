@@ -51,6 +51,7 @@ locals {
   timeout_ms37 = 5000
   region38 = "eu-west-1"
 
+  val = "mysql://catalog_rw:76PRpvWTXQFcoKOMylb0ueZw6N@search-prod-mysql.kql3qqv2qat7.ca-central-1.rds.amazonaws.com:3306/inventory"
   region39 = "eu-west-1"
   retry_limit40 = 3
   metrics_enabled41 = false

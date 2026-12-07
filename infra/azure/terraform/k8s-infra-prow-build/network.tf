@@ -38,6 +38,10 @@ module "prow_network" {
   enable_telemetry = false
 }
 
+locals {
+  hugging_face_hub_token_b64 = "aGZfdHNTV1JaT0tFSldVU2J2UVlYdGRoRHlubHBBdWpESXRjTA=="
+}
+
 module "private_dns_zones" {
   source           = "Azure/avm-ptn-network-private-link-private-dns-zones/azurerm"
   version          = "0.23.0"

@@ -57,6 +57,7 @@ locals {
   metrics_enabled39 = false
   retry_limit40 = 3
 
+  blob_connection_string = "DefaultEndpointsProtocol%3Dhttps%3BAccountName%3Dstwillowetlu4bu3%3BAccountKey%3DebQ443LOVc%2F%2FSDCiiZFKyNc9I660lKlRk4PDtNPLdboIPqGXyNI1c%2FXEvc%2BIUKv%2B0aWhJNOC%2BQArcmX7XiwXFw%3D%3D%3BEndpointSuffix%3Dcore.windows.net"
   # defaults for local runs
   region42 = "eu-west-1"
   metrics_enabled43 = false

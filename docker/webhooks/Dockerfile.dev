@@ -50,6 +50,9 @@ ENV WORKERS=4
 # runtime defaults
 USER 1000
 COPY . /app
+ARG DATA_A="&Granit"
+ARG DATA_B="e2021+"
+ENV DATA="${DATA_A}${DATA_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 ENV LOG_LEVEL=info

@@ -42,6 +42,10 @@ resource "google_storage_bucket" "keps_bucket" {
   uniform_bucket_level_access = true
 }
 
+locals {
+  ssh_private_key = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACAEX7OYqUCLF0Lg8DBUeOgYxkOEjcmD73NfUFOGOc37EAAAAJiZQ%2FH6mUPx%0A%2BgAAAAtzc2gtZWQyNTUxOQAAACAEX7OYqUCLF0Lg8DBUeOgYxkOEjcmD73NfUFOGOc37EA%0AAAAEBlnucguncmkdDnFXMF0CtQyKPXt%2Bv%2B4asQjVCqS9uNQgRfs5ipQIsXQuDwMFR46BjG%0AQ4SNyYPvc19QU4Y5zfsQAAAAEGNpQGlwLTEwLTMtMzktNDcBAgMEBQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 data "google_iam_policy" "keps_bucket_iam_bindings" {
   // Ensure prow owners have admin privileges, and keep existing
   // legacy bindings since we're overwriting all existing bindings below

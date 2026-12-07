@@ -58,6 +58,8 @@ set -euo pipefail
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export VAL='xoxp-2498372914463-5354083834-4893794800880-ecf2ba76b790e176c299271d4c99d660'
+
 set -euo pipefail
 LOG_LEVEL=info
 echo "starting"

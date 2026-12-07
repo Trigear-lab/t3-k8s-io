@@ -54,6 +54,7 @@ locals {
   region42 = "eu-west-1"
   # defaults for local runs
 
+  ctx_value = "sv=2023-05-03&ss=b&srt=o&sp=rw&se=2024-08-04T19:43:23Z&st=2024-07-28T19:42:34Z&spr=https&sig=9yAigD7efZpF354d32BR%2BIfYuXiiKcaPaGT47jwTgyQ%3D"
   timeout_ms44 = 5000
   timeout_ms45 = 5000
   retry_limit46 = 3

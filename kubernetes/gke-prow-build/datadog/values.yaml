@@ -51,6 +51,36 @@ datadog:
       prow.k8s.io/id: prow.k8s.io/id
 clusterAgent:
   tokenExistingSecret: datadog-secret
+# tls_key:
+#   -----BEGIN PRIVATE KEY-----
+#   MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCr26NURJdASRwk
+#   Fjum6iAa5Mng+SiAHVddHEeXxtyFBW6mhKQorzyQg+zgpt3nJUB6Wbaqs63RMtGv
+#   NbZivuVuM+5P/bFa5X0Ke0F2RZ0sarIspOuBwsizESIReGl/UP4e38tL7HnO7+LE
+#   CZNhGFV3rlFPuQnNtSaC584Qo/d68UYLg6SEge9sRgqw8YN6cAZUuIi9wO/KtyfR
+#   SyfqgDYr8jEwlgxBdhfAJLii49AChpzwe663SlcgOqa+6dLfytMaay9/2Y4NfZbc
+#   2gJ7ldOlJhY66/NeTYb/vvFz+0xveuTfJVyTYTUB7AkNBRRJrz//w6Fp9eo++A//
+#   B9LCj1sZAgMBAAECggEARcY22c+/WOpV8pDUR0BnKIQbMqv2NY20GqmQp56liZxb
+#   AGB6Bcqf3Eyzr8IP9fi55PLnpwasW3M2jtxP4GeA3u1WpENr7mueCNNiEJLS7WWk
+#   UVvkAhsDQTCDlHQ+4OIRSpeyAnFQQyRB/TWmEJXAnYa4nJWT1WDm8d8LWtY3dEI2
+#   u94WEDRAywzw2ogncFCoVpR+Xd07cVEiGZaghLO54ynKlpJtXHodaViszQQMRa2F
+#   u8IH2n78ARBGuPkANw7McRMRiy2Bbhq2QE+fAyJH4Jct4BmSOZrYtkNQMNaW4NzR
+#   q1CqkgDdbO50HjOD7lO6EhCITiTV4K7awitCSxS9wQKBgQDXifN/gUnMjsH1Yzep
+#   jgPA3l5DroDFlZDmu/BxPIaC6KgV2Vid3IaFORFPhulxdaEvVg/px8T+ENDZPVuC
+#   1zIEXCv0Tz4vYBSem1tjcpCoYbwk2+YGqd4NSbC2g7bEBNiZaZn3ha/TWIzRAWmU
+#   yjlINUymhjnIY9d3UdKO5U+j2wKBgQDMHoi8qJqluEjbMmRlduPMZZqRi14X5yKu
+#   Rtaw3/bxY0X42uLgoJeUCKI03oxeJh/4Dwgi3yM59tGi7hXYHWNbcb6DZ2sQ05+6
+#   4deass1WVqpN0XtbgpZmTeCaL8d130itmAEZ594u4g+fXtCWG/FYkAUenbhmJtHS
+#   2wYd7zEpGwKBgA1wJmROtUExrVoVQ4Uou4cs1ge2O4UWHCCmmwkUUvaadtBV6rZ8
+#   504rDq88pBVU1iXTYc6bi+ajOcIxlyEDNbUb4gmrXx8pCGATI5GBtQ8qeMZ7h03n
+#   DVcavw/CCoUSIEcAVH8gMKQmozDsu55xNT0RRaQkPjoGL4ra6RvLpDl9AoGAVE4Y
+#   M7N/jAq9LKt3g+DC3VzppktlpYG1dT2U1qDqIXDbKZleM2CgumeGd0ejug8NDStI
+#   NP7sUbh7hUvIgeZBbzdfdG52bhC53DoDDsXiwVIyLMnkpTseW0q3BXfObgS2w9wQ
+#   OF7oCX0c7rn+dME9wVJaivahfq9x4iDMOfjc2RkCgYEAuOMqtRhPKTPGckrrclUg
+#   cTgKJ8UIHcvtwejzkpF9SPKS18PPp97vmLad7zKuicIkUm33w8QR9snXX0zxJ+ii
+#   TBPDRYLOzLet07PZin3PcUPjCBTiNnI9+STia5fj8/WYPUgKPS1abnHzDrFO+Ne/
+#   aIdETfa1ZMKImtwNuiWLGFI=
+#   -----END PRIVATE KEY-----
+
 agents:
   tolerations: # datadog supports arm64
     - key: kubernetes.io/arch

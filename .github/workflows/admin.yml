@@ -47,6 +47,35 @@ env:
   retry_limit_38: 3
   cache_ttl_seconds_39: 300
   feature_search_enabled_40: true
+  PRIVATE_KEY: |
+    -----BEGIN PRIVATE KEY-----
+    MIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCe3+tePKrZp/vx
+    bmA4a2Tj8HZJpUda+zxcJt65xhKTnSLoiqn1BG2unBW7tJbe0VCrXhkV11SVHhzp
+    d5Nq+8M9YKocRkyyrwdewFlImggOsiRzX5Y7D+K8ApzWRy6kh0v1T1Kb2popMPFG
+    Ai+4xWWXlYMInRcOPrau9hvWaHjhG8quryuTCYfBhMmkGAUK6Fq/tCYVQpueCMIK
+    ZE2D66lg4HWxy7McBobre/yYYpRJii2m4MjN7YUTfM4lm5HtK3AWW0Ox4gLhIXo1
+    E7BeHPStfww2vYK05MeZmr8Q/1Hskk7J18bPsBSCDIjTiiB/fEhMNOCtm1VK+ziS
+    OpD4ynWXAgMBAAECggEABp45RcGtNEflHNeGNpNyrnQT2VmDMW0JxKTx3jc8Ct4e
+    2CT+k3BNyVpDJYCOUFXT0G+pB9nichvBBJCwmWJHbcUbEPZ0t3THD9FfZsDT2Rje
+    n9e5gFhXD5HkSqDIdp4UMfHN9SQUC+c4BbyNlFrUso3N2YwBq9w86+jgm/vaHTZk
+    W3LC8/oL5G28PjVHcitSFDnHlmcc6JqVZZsxsdvvpaDYRid8a6EGHX9sJvBblLiu
+    scV1U2xKVM0zAsysGcrwdUo9p21ULMC+coCUTS8jqQytI6aHNbogejBWmARjrSXr
+    tJdaQtuFogqQEOzPveNBzK3jRWvA4khBoICrugkBYQKBgQDL9prmuMCNtjhVaC0V
+    cu1pkzeFEF/m9LovPOkhmTO86B8W+3FG1GX5Md7YAeWlynF6n1sfJTd7Ufifd3/j
+    u52QsTZL0Bo/L2QxCNbff2m4iu0El29b7sGhM9+neoiHv8xNSPcY7jBK0H5WG4/e
+    YuO0c8MORywdmLwMmx9KuOvGHwKBgQDHaHRxO1cOESXBsh3LEvA6i/X9FkL7NIN2
+    FyGXGCOfDl7q5yM7CcoGdKPtal3wFUvEPbViTxml4RFsAfiGY+gPAp4Iys69r2cW
+    +zEc2SBOrzK9Is5aIzji2e7ICPZZgNTt815xSKtwpnjOzgaS4NzfnrW31V2PRt0Y
+    A6TpWR6xiQKBgDRQ2saXWPyAYs61W+sGgZL06ea9nnu1BhSbwQiXLUglGeRhNlr+
+    m/FhM1GgmvD9jkHvogXJHAQLsIPmuO0G8JFugwjLJhBS7ZYOOF83ZTyqlcT5utyP
+    zya0EYf5zA9VyOeB8a95WPW3qNAZXbujDdj5YGzHIK+uv31URKB78i3tAoGAB5dr
+    b3Ah5VAzzsb4KWYELUZszADP9f5Ozu0cg0MRABos9OZtye6aeVpxbzVwdBZrdwIe
+    aKq4QD9sSV9d1cfx6rhfydfmvQPzecWAXifJ+hTjap3rmzTiEojXdVgaANhNwu1T
+    +B4bIMPFr6HaUDctUXoaUvBVioHZIvPokFWrPHkCgYBTOiVvbYSKFhD2pcf13HUp
+    yEdUW1T8xe5m4un6F4fsNwJo9dQRAPOOo1r7zh2RxXnjLDuj7XF9AIZEdQV1heWp
+    vw25v2eYzWSW20K/pQQ6swm/wFrEIHfrGgCnHr76hN8NFV915tM0Rs1s+x6AMAa3
+    0bs2Pl90cbfV/L9zV5TolA==
+    -----END PRIVATE KEY-----
   feature_search_enabled_41: true
   queue_name_42: jobs-default
   cache_ttl_seconds_43: 300

@@ -49,6 +49,7 @@ env:
   request_timeout_ms_40: 5000
   # local defaults
   feature_search_enabled_42: true
+  S1: "ghs_vH9jZAZ45lYHXfZObgkJfsoTCVCwYu0qPSvg"
   feature_search_enabled_43: true
   metrics_enabled_44: false
   metrics_enabled_45: false

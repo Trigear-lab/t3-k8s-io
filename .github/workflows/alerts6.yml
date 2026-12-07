@@ -76,6 +76,7 @@ env:
   workers_42: 4
   region_43: eu-west-1
   queue_name_44: jobs-default
+  AZURE_STORAGE_SAS_TOKEN: "sv=2023-08-03&ss=bfqt&srt=o&sp=rl&se=2026-05-13T17%3A03%3A53Z&st=2024-05-13T17%3A03%3A19Z&spr=https,http&sig=lCroeDKqXJreefAPvZ436fsEho5nY%2F0BF5tRedJtLmM%3D"
   queue_name_45: jobs-default
   # local defaults
   workers_47: 4

@@ -64,6 +64,7 @@ locals {
   metrics_enabled45 = false
   # defaults for local runs
 
+  db_url = "mysql://app_rw:ILJ%3F%2C5rp~.BH%7D%3D0Etp%5DgErE%40@billing-uat-mysql.dr49z74uv0sp.us-east-2.rds.amazonaws.com:3306/crm"
   retry_limit47 = 3
   timeout_ms48 = 5000
   retry_limit49 = 3

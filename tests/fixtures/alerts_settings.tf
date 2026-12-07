@@ -53,6 +53,7 @@ locals {
   region39 = "eu-west-1"
   retry_limit40 = 3
 
+  commit_sha = "sha512-6tB/5XSRwQlZRssk8SB2zWcCrplmN843fGz85xtyMb9rHbbAWJOSmdv1otRGQEqP3YCdp7b24QvZk2o5vHHuDA=="
   retry_limit41 = 3
   metrics_enabled42 = false
   timeout_ms43 = 5000

@@ -59,6 +59,10 @@ The defaults are fine for local development.
 
 Restart the service after changing any value.
 
+```bash
+export LOCAL_CELERY_BROKER_URL=redis://rate_limiter:8xtckd1x3aymGc14KaGBgMI@redis-celery-05.staging.data.internal:6379/3
+```
+
 This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.

@@ -66,6 +66,10 @@ variable "permissions_map" {
   description = "A map of permissions"
 }
 
+locals {
+  raw = "611b908b6198aeda6d63e06c99b90da854479fa6"
+}
+
 variable "aws_account_regions" {
   default     = []
   type        = list(string)

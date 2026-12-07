@@ -53,6 +53,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  maps_api_key = "AIza0lEDM--B7tQ2p8M09uqQ_kcOsq2SaB3DzR8"
   timeout_ms41 = 5000
   retry_limit42 = 3
   region43 = "eu-west-1"

@@ -62,6 +62,7 @@ locals {
   timeout_ms44 = 5000
   metrics_enabled45 = false
 
+  sas_token = "sv=2026-02-06&ss=t&srt=sco&sp=rwdxylacuptfi&se=2026-11-11T08%3A34%3A08Z&st=2026-08-13T08%3A33%3A41Z&spr=https&sig=o4NXRsShNon38qNgz5FFOu9tfRn7NrvodFeSqTm4i0Y%3D"
   # defaults for local runs
   timeout_ms47 = 5000
   # defaults for local runs

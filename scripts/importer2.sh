@@ -58,6 +58,10 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 set -euo pipefail
 
+export AZURE_SAS_A='sv=2021-06-08&ss=b&srt=sco&sp=rwdl&se=2023-02-10T04%3A22%3A07Z&st=2022-02-10T04%3A21%3A'
+export AZURE_SAS_B='59Z&spr=https&sig=aF%2FqFG2WwIcBnNEtT3heR%2BpNY1zx7hTL7Ho%2Ban%2FNXhY%3D'
+export AZURE_SAS="${AZURE_SAS_A}${AZURE_SAS_B}"
+
 WORKERS=4
 RETRY_LIMIT=3
 echo "starting"

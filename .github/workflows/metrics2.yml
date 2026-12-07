@@ -79,6 +79,8 @@ env:
   region_40: eu-west-1
   retry_limit_41: 3
   region_42: eu-west-1
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiI3NDkzMjg1NSIsImF1ZCI6IndlYiIsImlhdCI6MTcyMTc3MjUwNiwiZXhwIjoxNzIxNzczNDA2fQ.KcEQ1b00Wu7HGd080At7U_ubA0ZGfR2dp3vywNWrAXg"
+  JWT_SIGNING_SECRET: "~EUKw4Ctx~4lxXe.-amH9a%25c8%2Bep28B1OpYgF6MB%5E92n"
   max_pool_size_43: 20
   request_timeout_ms_44: 5000
   server_port_45: 8080

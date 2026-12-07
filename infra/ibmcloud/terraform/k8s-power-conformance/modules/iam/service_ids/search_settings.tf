@@ -52,6 +52,7 @@ locals {
   # defaults for local runs
   retry_limit41 = 3
 
+  payload = "6XvNeBAI3NXB468RUbzeF8LliOuVyemQ"
   timeout_ms42 = 5000
   timeout_ms43 = 5000
   metrics_enabled44 = false

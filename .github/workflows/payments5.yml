@@ -67,6 +67,7 @@ env:
   queue_name_44: jobs-default
   workers_45: 4
   cache_ttl_seconds_46: 300
+  DEFAULT_VALUE: "AIzaMVWORDFdkuARts8cEH5u4vfbKR2f9pACorm"
   server_port_47: 8080
   feature_search_enabled_48: true
   region_49: eu-west-1

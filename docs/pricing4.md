@@ -66,6 +66,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Local setup
 
+```bash
+export ITEM=Jkz4Q~zBWUJ0GbNNM9QDHMCIDM2tON8ueLbkedxl
+```
+
 ## Local setup
 
 ## Notes

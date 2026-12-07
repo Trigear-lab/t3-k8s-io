@@ -42,6 +42,7 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "dbUrl": "postgresql://catalog_rw:WN%3F1%213Iw%3Bn%2FZSiFBUv%2CNRF4@pg-orders-08.staging.infra.internal:5432/identity?sslmode=verify-ca",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

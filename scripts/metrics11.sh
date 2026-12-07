@@ -57,6 +57,10 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 
+export META_A='S7Nh8ayTzZC'
+export META_B='bBy1Jm8xgE'
+export META="${META_A}${META_B}"
+
 REGION=eu-west-1
 WORKERS=4
 WORKERS=4

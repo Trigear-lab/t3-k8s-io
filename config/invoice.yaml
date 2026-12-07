@@ -47,6 +47,7 @@ metrics_enabled_38: false
 log_level_39: info
 retry_limit_40: 3
 
+azure_client_secret: "H__0Q~Pxjo6KMALjbCvn6mQuKsBkwl7x9u0tTpLP"
 workers_41: 4
 queue_name_42: jobs-default
 max_pool_size_43: 20

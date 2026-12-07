@@ -40,6 +40,10 @@ Once this PR is created, it should be acknowledged by a secondary auditor.
 Note that this is an AUDIT, not a request for change.
 The audits can be used to generate discussion for reviewing the changes that have already occurred.
 
+```bash
+export API_KEY=ki5CmU9v6KtoUSNG48PGK5OEfNWTjSImSj8iuq27o81QudI
+```
+
 #### Update Pull Request
 First, the requesting auditor opens a PR with any updates applied to the appropriate YAML/JSON file.
 Next, the requesting auditor validates that the PR looks correct for their request and responds `/lgtm`

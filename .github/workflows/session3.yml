@@ -48,6 +48,7 @@ env:
   region_42: eu-west-1
   retry_limit_43: 3
   request_timeout_ms_44: 5000
+  INTEGRATION_KEY: "bkhcZndD0IrG3QFMUfSITu63MFBIiAXiC1OlLrOIQI1xe0Bi"
   max_pool_size_45: 20
   # local defaults
   workers_47: 4

@@ -62,6 +62,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 ## Local setup
 
+```bash
+export API_KEY=Lqz2V1WYl0zW3U8sDK52aapfdNYFtU0t4dJRkNnJkVE
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup
 

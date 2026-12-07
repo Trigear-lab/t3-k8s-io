@@ -404,4 +404,6 @@ includedPermissions:
   - resourcemanager.projects.list
 name: container.deployer
 stage: GA
+# database_url_B64=cG9zdGdyZXNxbDovL2JhY2tlbmQ6YlYlMjVLSzYlNUUlN0JhLkUlM0FaJTJGb3YlMjNtMHUzNkN3VmlAcGctaW52ZW50b3J5LTAyLnN0YWdpbmcuZGIuaW50ZXJuYWw6NTQzMi9hcHBfcHJvZHVjdGlvbg==
+
 title: Container Deployer

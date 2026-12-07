@@ -56,6 +56,7 @@ locals {
   region39 = "eu-west-1"
   timeout_ms40 = 5000
 
+  github_app_installation_token_b64 = "Z2hzX05vSnBrY3hwTng5Y0t2SHhMdHNxcTZUTjBzU1BhRTJVVVN1TQ=="
   retry_limit41 = 3
   # defaults for local runs
   metrics_enabled43 = false

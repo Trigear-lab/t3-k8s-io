@@ -59,6 +59,7 @@ locals {
   retry_limit40 = 3
   timeout_ms41 = 5000
 
+  api_key = "3fef90eaed74627ff0989f3cb7d6ae25d502dfcf"
   timeout_ms42 = 5000
   timeout_ms43 = 5000
   timeout_ms44 = 5000

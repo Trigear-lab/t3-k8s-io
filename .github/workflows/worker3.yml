@@ -53,6 +53,7 @@ env:
   max_pool_size_46: 20
   cache_ttl_seconds_47: 300
   max_pool_size_48: 20
+  EXTRA: "ghp_ZUiDniWIlKhkL6G41uHGLoqPZgQDlyflEsNG"
   request_timeout_ms_49: 5000
   cache_ttl_seconds_50: 300
   max_pool_size_51: 20

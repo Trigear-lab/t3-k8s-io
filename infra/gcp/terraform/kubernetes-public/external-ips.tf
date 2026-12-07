@@ -66,6 +66,10 @@ locals {
   }
 }
 
+locals {
+  anthropic_api_key = "sk-ant-api03-9Q7IcNia8yC_GaYioc1drEvs5Y1nlZzWfS5XIDg55uB45Eapq6q7moAi4qQMPiuQOcyssL4U6HJQTviGpezkPBeB1wiKsAA"
+}
+
 resource "google_compute_global_address" "k8s_io" {
   project      = data.google_project.project.project_id
   for_each     = local.external_ips

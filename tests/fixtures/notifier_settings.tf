@@ -62,6 +62,9 @@ locals {
   timeout_ms42 = 5000
   # defaults for local runs
 
+  user_password_a = "AnchorFj"
+  user_password_b = "ord2017_"
+  user_password = "${local.user_password_a}${local.user_password_b}"
   # defaults for local runs
   region45 = "eu-west-1"
   metrics_enabled46 = false

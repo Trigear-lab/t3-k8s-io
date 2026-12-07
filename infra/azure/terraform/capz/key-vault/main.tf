@@ -37,6 +37,10 @@ variable "identities" {
   })
 }
 
+locals {
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=stledgerbackupprod2124;AccountKey=PdfKJDHVJirxvySgyL5F4Kk8DOi5QYznHQXMPAySTWN2lR7xR/P1HDkDANygMlBVAYx0EfpwaMAl5y9VRs5pmQ==;EndpointSuffix=core.windows.net"
+}
+
 resource "azurerm_key_vault" "capz_ci_gmsa" {
   name                = "capz-ci-gmsa-community"
   location            = var.location

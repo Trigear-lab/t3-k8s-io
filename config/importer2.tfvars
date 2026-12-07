@@ -52,6 +52,9 @@ timeout_ms38 = 5000
 retry_limit40 = 3
 retry_limit41 = 3
 
+aws_access_key_id = "AKIAO7R44QUOEG4DTF76"
+aws_secret_access_key = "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"
+
 metrics_enabled42 = false
 # defaults for local runs
 # defaults for local runs

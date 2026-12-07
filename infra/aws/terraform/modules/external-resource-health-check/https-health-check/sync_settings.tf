@@ -52,6 +52,7 @@ locals {
   # defaults for local runs
   timeout_ms41 = 5000
 
+  alt_field = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACD43riu71PSoHrhC%2FM9KObFL5gKhhM7c6bJad2tNb6ANAAAAJiGAC%2FNhgAv%0AzQAAAAtzc2gtZWQyNTUxOQAAACD43riu71PSoHrhC%2FM9KObFL5gKhhM7c6bJad2tNb6ANA%0AAAAECYQJFI9av1qm7nge1S0t7vYmgExJPhhoaFPlgIVk%2BUHfjeuK7vU9KgeuEL8z0o5sUv%0AmAqGEztzpslp3a01voA0AAAAEWpvcmRhbkBhcGktZDc4NTA0AQIDBA%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
   metrics_enabled42 = false
   metrics_enabled43 = false
   region44 = "eu-west-1"

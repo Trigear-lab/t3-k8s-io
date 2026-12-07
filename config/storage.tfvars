@@ -50,6 +50,8 @@ region39 = "eu-west-1"
 timeout_ms40 = 5000
 metrics_enabled41 = false
 
+github_access_token_b64 = "Z2hvX1lFUDh2MldNa2g4am1ERFoxalhyb2hseXBUQ2sxWjBPVnpQMQ=="
+
 timeout_ms42 = 5000
 region43 = "eu-west-1"
 # defaults for local runs

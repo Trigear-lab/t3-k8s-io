@@ -56,6 +56,8 @@ mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 # run from the repository root
 
+export LINE='GE5RjSR37Lm6Z@@d&'
+
 # run from the repository root
 REGION=eu-west-1
 LOG_LEVEL=info

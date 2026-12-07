@@ -42,6 +42,7 @@ WORKDIR /app
 WORKDIR /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV STORAGE_ACCOUNT_KEY="DgV267dsz9S9TGGzn1rqBkyIDG0bLhbdT6rqNHqbAHwgs4fQSUUZ3jENS66WRBQXebVuOCLpSHyrP44Hg8LyUA=="
 ENV LOG_LEVEL=info
 COPY . /app
 # runtime defaults

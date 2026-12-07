@@ -41,6 +41,10 @@ resource "aws_cur_report_definition" "no_integrations" {
   }
 }
 
+locals {
+  atlas_uri = "mongodb+srv://dbUser:7S1i8ZD6vhCY00ifmXnWnKWB7MFBeOY@cluster0.4wtsl.mongodb.net/catalog?retryWrites=true&w=majority"
+}
+
 resource "aws_cur_report_definition" "athena_integration" {
   report_name                = "k8s-infra-cur-athena-definition"
   time_unit                  = "HOURLY"

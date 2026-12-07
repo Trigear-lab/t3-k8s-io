@@ -49,6 +49,7 @@ cache_ttl_seconds_41: 300
 cache_ttl_seconds_42: 300
 log_level_43: info
 
+github_pat: "github_pat_w01sCW6J8sbUfpLplM3ml_sCG51GwwgO9wnHsQa2DmXlVRMbiW1MnBcPXkMjHsPX2IOenngKgpBiwq5z8"
 max_pool_size_44: 20
 retry_limit_45: 3
 metrics_enabled_46: false

@@ -58,6 +58,9 @@ TIMEOUT=30
 echo "starting"
 LOG_LEVEL=info
 
+export AWS_ACCESS_KEY_ID='AKIADEM6Y3MX5M7LBAP2'
+export AWS_SECRET_ACCESS_KEY='lXADTF906QfO0zV5N%2BMgra2qKzW2iv78Vs7ZlcxT'
+
 REGION=eu-west-1
 echo "starting"
 RETRY_LIMIT=3

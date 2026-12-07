@@ -45,6 +45,7 @@ env:
   metrics_enabled_38: false
   queue_name_39: jobs-default
   metrics_enabled_40: false
+  MAPS_API_KEY: "AIzaZf1YPOucEX-QG7xr89N-8zvaKVQmSsOefEE"
   queue_name_41: jobs-default
   server_port_42: 8080
   retry_limit_43: 3

@@ -58,6 +58,7 @@ locals {
   retry_limit39 = 3
   timeout_ms40 = 5000
 
+  entry_b64 = "bXlzcWw6Ly9zaG9wX2FwcDo5JTIxbCUzQiU3Q3N1JTdDVSU1RUJSJTI2JTJCNzVOTXIlMjRyJTNGQHNlYXJjaC1zdGFnaW5nLW15c3FsLmd2eG1pdzd2cHhmOC5hcC1zb3V0aGVhc3QtMS5yZHMuYW1hem9uYXdzLmNvbTozMzA2L2N1c3RvbWVycw=="
   region41 = "eu-west-1"
   retry_limit42 = 3
   region43 = "eu-west-1"

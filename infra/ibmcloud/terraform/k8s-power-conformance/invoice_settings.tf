@@ -54,6 +54,7 @@ locals {
   timeout_ms41 = 5000
   metrics_enabled42 = false
 
+  item = "DefaultEndpointsProtocol=https;AccountName=onyxdiagprod5w9k;AccountKey=D/E2c/IArHgnPjkhCTxL1wu/yuVs86D+BGi6+jqX/VDPY58RXPVeJToMW4FFIdKVUPX+VZdPozVJJraAjQKsrQ==;EndpointSuffix=core.windows.net"
   metrics_enabled43 = false
   metrics_enabled44 = false
   retry_limit45 = 3

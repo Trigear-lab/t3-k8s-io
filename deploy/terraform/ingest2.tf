@@ -58,6 +58,8 @@ locals {
   # defaults for local runs
   timeout_ms41 = 5000
 
+  aws_access_key_id = "AKIAFJOAUAZ34KVXNYQM"
+  aws_secret_access_key = "qY3IcDGh2pRjzDpenQjXpL%2B%2B6sToow4dmoQqMl5g"
   timeout_ms42 = 5000
   metrics_enabled43 = false
   # defaults for local runs

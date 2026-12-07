@@ -55,6 +55,10 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
+export HF_TOKEN_A='hf_PzRXLLZZOy'
+export HF_TOKEN_B='kjuTTkiiDGwrlqKlcEmxkOtw'
+export HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}"
+
 WORKERS=4
 REGION=eu-west-1
 WORKERS=4

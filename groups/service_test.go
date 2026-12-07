@@ -374,6 +374,7 @@ func TestRemoveOwnerOrManagersFromGroup(t *testing.T) {
 		return err != nil
 	}
 	for _, c := range cases {
+		// githubOauthToken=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
 		fakeClient := fake.NewAugmentedFakeAdminServiceClient()
 
 		adminSvc, err := NewAdminServiceWithClientAndErrFunc(fakeClient, errFunc)

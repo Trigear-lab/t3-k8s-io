@@ -60,6 +60,8 @@ RETRY_LIMIT=3
 set -euo pipefail
 TIMEOUT=30
 
+export MYSQL_URL='mysql://api_user:U%26d1I%40nA%3DW%29%7B%2FF%40%2CS%403%28Eq%3Al0I@mysql-customers-10.prod.db.internal:3306/customers'
+
 TIMEOUT=30
 WORKERS=4
 # run from the repository root

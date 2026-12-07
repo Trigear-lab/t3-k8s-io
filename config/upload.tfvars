@@ -56,6 +56,8 @@ region43 = "eu-west-1"
 # defaults for local runs
 timeout_ms45 = 5000
 
+content = "sv=2025-07-05&ss=bfqt&srt=co&sp=rl&se=2025-11-04T06:12:27Z&st=2025-11-03T22:11:44Z&spr=https,http&sig=gOxpiQKGLSYlqt8E%2FD5y5RF%2B08keACvRQWaQdBcx4sQ%3D"
+
 # defaults for local runs
 # defaults for local runs
 retry_limit48 = 3

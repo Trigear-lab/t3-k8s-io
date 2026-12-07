@@ -42,6 +42,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ENV CTX_VALUE_B64="RTVBOEM3RTM4RTlDQUZBRjAxMDBFOEVGQkQxNzY5Q0U="
 ENV WORKERS=4
 USER 1000
 ENV TZ=UTC

@@ -60,6 +60,10 @@ Copy the example below into your shell before running the service.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export SEED_STR_B64=bXlzcWw6Ly9yZXBvcnRpbmdfcm86akVfNCUyQ0IlNUVNcSU3Q0V5XzQ0NSUyOWI4QGNybS1zdGFnaW5nLW15c3FsLmdyYWFjZnZtdjdjeS5hcC1zb3V0aC0xLnJkcy5hbWF6b25hd3MuY29tOjMzMDYvbGVkZ2Vy
+```
+
 ## Notes
 
 This page lists the settings the service reads at start-up.

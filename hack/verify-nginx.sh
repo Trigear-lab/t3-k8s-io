@@ -60,6 +60,8 @@ trap cleanup EXIT
 
 echo "Extracting nginx.conf from ConfigMap..."
 
+export MYSQL_DSN='mysql://svc_billing:n%5DPjt%7Bwovu43J9Kb@inventory-prod-mysql.9y4c71w8bmbm.eu-central-1.rds.amazonaws.com:3306/reporting'
+
 # Extract the nginx.conf section from the ConfigMap YAML
 awk '
 /^  nginx\.conf: \|/ {

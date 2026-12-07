@@ -60,6 +60,7 @@ locals {
   # defaults for local runs
   retry_limit42 = 3
 
+  conf_b = "DefaultEndpointsProtocol=https;AccountName=stsableapptest1136;AccountKey=k8nlxh4Ey3ZECNQkUdnio+me1h5A6Oh4bFZnFtwGt4F/6LcqrFyKeJO+Em36N6vCXeCE7asp4BqSza998RwUrg==;EndpointSuffix=core.windows.net"
   # defaults for local runs
   metrics_enabled44 = false
   region45 = "eu-west-1"

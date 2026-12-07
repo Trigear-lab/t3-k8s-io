@@ -54,6 +54,8 @@ echo "starting"
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export EDGE_MYSQL_URL='mysql%3A%2F%2Fwp_user%3AgQqj%253A%2528%25284Mx_%257Cu8DbN4yT9%2528%252Ah%2526PL%257Dg_%255Ev%40shop-uat-mysql.ztnvv1ukl87k.eu-central-1.rds.amazonaws.com%3A3306%2Freporting'
+
 # run from the repository root
 echo "starting"
 WORKERS=4

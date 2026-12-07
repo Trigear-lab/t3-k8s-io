@@ -47,6 +47,7 @@ env:
   retry_limit_38: 3
   server_port_39: 8080
   queue_name_40: jobs-default
+  AZURE_SQL_CONNECTIONSTRING: "Server=tcp:inventory-staging-sql-w70ui.database.windows.net,1433;Initial Catalog=AppDb;Persist Security Info=False;User ID=reporting_ro;Password=Vx3fTtcaV1pNP77oGI47AsSrpH;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   feature_search_enabled_41: true
   retry_limit_42: 3
   cache_ttl_seconds_43: 300

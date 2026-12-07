@@ -60,6 +60,11 @@ Restart the service after changing any value.
 
 
 
+```bash
+export CFG_A_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguaWRlbnRpdHkuaW50ZXJuYWwiLCJzdWIiOiJ1c3JfazBpS3ZNOEhlVG1OMkxWViIsImF1ZCI6IndlYiIsImlhdCI6MTY3NzA3ODE1NCwiZXhwIjoxNjc3MDg1MzU0LCJqdGkiOiIyNWRlNjRlYS00ODUyLTRmYTQtOTg3ZS04NDI2MmRlMWIwZWIiLCJzY29wZSI6Im9yZGVyczp3cml0ZSJ9.EJslXnnuYLqU4dGT9q1wbCeC59b9W-bhKJyY0sPj8MY
+export CFG_A_2=OFcO7bGjnEcwXKDjRDETm5XxSWB80wZUR86loKwK1uibIzH0FplYX43zS
+```
+
 
 ## Local setup
 ## Notes

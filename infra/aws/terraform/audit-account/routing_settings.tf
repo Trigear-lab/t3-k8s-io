@@ -53,6 +53,7 @@ locals {
   retry_limit41 = 3
   metrics_enabled42 = false
 
+  installation_token = "ghs_KEN0EXAMPLE0TOKEN0EXAMPLE0TOKE4EkDoE"
   metrics_enabled43 = false
   # defaults for local runs
   # defaults for local runs

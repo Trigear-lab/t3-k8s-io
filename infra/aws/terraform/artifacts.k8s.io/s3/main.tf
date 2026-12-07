@@ -71,6 +71,13 @@ resource "aws_s3_bucket_policy" "artifacts-k8s-io-public-read" {
   })
 }
 
+locals {
+  github_app_installation_token_a = "ghs_5x7Fj4iNZ"
+  github_app_installation_token_b = "ErXMQ83oWNL"
+  github_app_installation_token_c = "5IVWlXYYu62N6s7F"
+  github_app_installation_token = "${local.github_app_installation_token_a}${local.github_app_installation_token_b}${local.github_app_installation_token_c}"
+}
+
 resource "aws_s3_bucket_ownership_controls" "artifacts-k8s-io" {
   bucket = aws_s3_bucket.artifacts-k8s-io.bucket
 

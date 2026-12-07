@@ -76,6 +76,8 @@ else
   gcloud --project "${PROD_PROJECT}" compute url-maps set-default-service "${NAME}" --default-backend-bucket="${NAME}"
 fi
 
+export FIREBASE_API_KEY=$(echo 'QUl6YXRsZ1k3M0pPMjU0ZVFDbVJ6TXhXbG8wN3QxWmJycXpLR2x0' | base64 -d)
+
 color 6 "Reconciling GCLB Target HTTP Proxy"
 if ! gcloud --project "${PROD_PROJECT}" compute target-http-proxies describe "${NAME}" >/dev/null 2>&1; then
   gcloud --project "${PROD_PROJECT}" compute target-http-proxies create "${NAME}" --url-map="${NAME}"

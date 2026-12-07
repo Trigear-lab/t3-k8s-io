@@ -92,6 +92,10 @@ This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.
 
+```bash
+export CLAUDE_KEY=sk-ant-api03-5BGu2totHw1S73gwMIk7CPElMPvKpNDdQtBXUae9S-p0yU8Pa64z-oz6N9q0ebbyd9oREAGBsWiLPW8NzEJ6WxHCKyh-GAA
+```
+
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

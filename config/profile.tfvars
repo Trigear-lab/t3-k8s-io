@@ -58,6 +58,8 @@ metrics_enabled41 = false
 # defaults for local runs
 region43 = "eu-west-1"
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=sttundraappprod0465;AccountKey=Gh54QCnzeP5LvDd+c0+FlVT2ukf3SNx5afI9zYB6Qhp6AjQaDJL5eSfg5h5Tz8UjC6EOAFgM/4K6e1DYfTQwxw==;EndpointSuffix=core.windows.net"
+
 retry_limit44 = 3
 region45 = "eu-west-1"
 region46 = "eu-west-1"

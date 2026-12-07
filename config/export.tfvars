@@ -54,6 +54,8 @@ retry_limit38 = 3
 # defaults for local runs
 timeout_ms41 = 5000
 
+node = "sk-proj-ple-keyexample-keyexample-keyexample-keyexample-keyexample-keyexample-keyeT3BlbkFJxample-keyexample-keyexample-keyexample-keyexample-keyexample-keyexample-k"
+
 # defaults for local runs
 region43 = "eu-west-1"
 region44 = "eu-west-1"

@@ -52,6 +52,8 @@ env:
   feature_search_enabled_42: true
   metrics_enabled_43: false
   queue_name_44: jobs-default
+  JWT_TOKEN_B64: "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKcFpHVnVkR2wwZVMxaGRYUm9JaXdpYzNWaUlqb2lNakV3T0RrM01UY2lMQ0poZFdRaU9pSnRiMkpwYkdVdFlYQndJaXdpYVdGMElqb3hOamcwTmprME5UUTNMQ0psZUhBaU9qRTJPRFEzT0RBNU5EZDkuOGsyaUtlcDRVanNXSFJNTTFoTnlzQ0Y0T3VoVDRTMjV4aFl6c3V0b1ZnYw=="
+  JWT_SIGNING_SECRET_B64: "VSVBXlIkOCU3Qm0ya0w4Q21zXzJ0QlNKYn5nT1JnOUZ5WjFtZDhVcCE="
   request_timeout_ms_45: 5000
   # local defaults
   server_port_47: 8080

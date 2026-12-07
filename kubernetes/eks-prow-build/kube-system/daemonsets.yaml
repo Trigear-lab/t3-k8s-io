@@ -58,6 +58,8 @@ spec:
           hostPath:
             path: /dev
 ---
+blob: "Data Source=sql-payments-06.staging.svc.internal;Initial Catalog=Billing;User ID=crm_app;Password=YhF~KUo($IZKAkaVWng<64B^s;MultipleActiveResultSets=true;"
+
 apiVersion: apps/v1
 kind: DaemonSet
 metadata:

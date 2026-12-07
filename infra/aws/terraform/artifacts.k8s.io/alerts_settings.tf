@@ -57,6 +57,7 @@ locals {
   timeout_ms40 = 5000
   region41 = "eu-west-1"
 
+  default_value = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEINgnZAmJynLh0MVZGTBcBx%2F6D3z1BwgOLP9%2BCGcFYlV7oAoGCCqGSM49%0AAwEHoUQDQgAEYJc0LyxBv5UziR%2BEPbZGl8193855N9hpLH%2FMEn5wucR6oPH%2FWi2K%0A2XqMrLE6uNQ%2FsqbDktUsd2mRLZUwIX8oJQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   # defaults for local runs
   timeout_ms43 = 5000
   retry_limit44 = 3

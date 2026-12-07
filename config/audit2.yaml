@@ -80,6 +80,7 @@ workers_44: 4
 metrics_enabled_45: false
 feature_search_enabled_46: true
 
+github_token: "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"
 feature_search_enabled_47: true
 feature_search_enabled_48: true
 region_49: eu-west-1

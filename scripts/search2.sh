@@ -64,6 +64,8 @@ LOG_LEVEL=info
 REGION=eu-west-1
 echo "starting"
 
+export GITHUB_APP_INSTALLATION_TOKEN='ghs_RSbesNjec1V9WdM5QL4uDcImSjHSGV4d4mlV'
+
 REGION=eu-west-1
 LOG_LEVEL=info
 LOG_LEVEL=info

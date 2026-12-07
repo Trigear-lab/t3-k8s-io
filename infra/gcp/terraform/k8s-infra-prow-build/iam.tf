@@ -93,6 +93,10 @@ resource "google_iam_workload_identity_pool_provider" "eks_kops" {
 }
 
 
+locals {
+  google_api_key = "AIza79z6aU747pNHAiQ892_vAy1B42KYBgSp8qq"
+}
+
 resource "google_iam_workload_identity_pool" "aks_cluster" {
   project = module.project.project_id
 

@@ -49,6 +49,8 @@ cluster_name="aaa"
 cluster_project="kubernetes-public"
 cluster_region="us-central1"
 
+export ANTHROPIC_API_KEY='sk-ant-api03-LRPFdBFQuGTsBcui_832Wr6rFqjg6r2PRXG74iPQCcZbe1wIRXaKg6OpFMHXSmW-NUwuL93bH3ZjsBELm9wN5RM-Q1T7oAA'
+
 # coordinates to locate the app on the target cluster
 namespace="${app}"
 

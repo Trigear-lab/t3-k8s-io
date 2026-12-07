@@ -45,6 +45,10 @@ resource "aws_organizations_account" "this" {
   }
 }
 
+locals {
+  sas_token = "sv=2023-01-03&ss=bfq&srt=sco&sp=rwdlac&se=2024-06-17T00%3A14%3A42Z&st=2024-03-19T00%3A14%3A03Z&spr=https&sig=HAviUG1HCTnKaiuQqeA2%2Bg2skNBfIazwtc1t4aISESw%3D"
+}
+
 resource "aws_account_region" "this" {
   for_each    = toset(var.aws_account_regions)
   region_name = each.key

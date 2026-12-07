@@ -55,6 +55,7 @@ locals {
   metrics_enabled42 = false
   metrics_enabled43 = false
 
+  default_value = "nUdPVKckIYdW3AnQZxfIsyRyGHNhSmAmweCmSe1xT9braaimtKnYzSkCh8ptKdopow9t6QIdCgYfwO7D3opJSQ=="
   # defaults for local runs
   metrics_enabled45 = false
   metrics_enabled46 = false

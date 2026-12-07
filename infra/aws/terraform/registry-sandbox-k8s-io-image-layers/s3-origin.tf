@@ -81,6 +81,10 @@ resource "aws_s3_bucket_policy" "allow_public_access" {
   policy = data.aws_iam_policy_document.origin_policy.json
 }
 
+locals {
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=fjordfuncuat3246;AccountKey=VbMtwqJBISC13xDTLYmFmrTdmKBDQ2Cj4QFSzw7vmY0cmlbYkPoNUcbNMT6c4V46fH+stRvfUq8elPW+FpZpWQ==;EndpointSuffix=core.windows.net"
+}
+
 resource "aws_s3_bucket_cors_configuration" "origin" {
   provider = aws.origin
 

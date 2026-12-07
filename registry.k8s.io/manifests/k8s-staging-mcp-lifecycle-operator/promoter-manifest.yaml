@@ -61,4 +61,6 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/mcp-lifecycle-operator
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# github_pat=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
+
 imagesPath: "../../images/k8s-staging-mcp-lifecycle-operator/images.yaml"

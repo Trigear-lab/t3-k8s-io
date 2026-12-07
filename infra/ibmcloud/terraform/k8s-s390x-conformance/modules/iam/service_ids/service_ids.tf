@@ -40,6 +40,10 @@ resource "ibm_iam_service_policy" "policy_sm" {
   }
 }
 
+locals {
+  db_password = "Kestrel+Coral+Tango+2563&"
+}
+
 resource "ibm_iam_service_policy" "policy_iam_groups" {
   iam_service_id = ibm_iam_service_id.service_id.id
   roles          = ["Editor"]

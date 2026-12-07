@@ -52,6 +52,7 @@ ENV WORKERS=4
 WORKDIR /app
 ENV WORKERS=4
 WORKDIR /app
+ENV MAPS_API_KEY="AIzaiC6hjghRQ78Hh9hsxorLal3C-qvauQt"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

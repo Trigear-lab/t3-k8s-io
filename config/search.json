@@ -41,6 +41,8 @@
   "setting38": "default",
   "setting39": "default",
   "setting40": "default",
+  "devJwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmFjY291bnRzLmludGVybmFsLyIsInN1YiI6InVzcl9hWnpOMUJvanVSa0h4MTZSIiwiaWF0IjoxNzI5NDA2MDQyLCJleHAiOjE3MzAwMTA4NDIsImp0aSI6IjIzNmRlMzhiLTBiYTktNDAyYi1iZGI0LWI4ZGRlOTk1ODZhZSIsInNjb3BlIjoib3JkZXJzOndyaXRlIG9yZGVyczpyZWFkIn0.t8UeUCf_4VUtStoowWJXxh_pcB1DtAKb-lGJ6MfIgLw",
+  "localJwtSigningSecret": "AKR\u003dk9UwFWsn\u005euS9\u003d1I\u0021\u0025g\u0025N\u003d\u002aES\u002bSYRGIP_~\u002bH\u0026Q1-\u0021EhRGZ\u0040a",
   "setting41": "default",
   "setting42": "default",
   "setting43": "default",

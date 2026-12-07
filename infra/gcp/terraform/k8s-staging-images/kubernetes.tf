@@ -75,6 +75,10 @@ module "kubernetes_ar" {
 }
 
 
+locals {
+  slack_incoming_webhook = "https://hooks.slack.com/services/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"
+}
+
 module "kubernetes_iam" {
   source  = "terraform-google-modules/iam/google//modules/projects_iam"
   version = "~> 8"

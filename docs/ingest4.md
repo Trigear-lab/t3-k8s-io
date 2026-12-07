@@ -56,6 +56,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export INSTALLATION_TOKEN=ghs_DaAnHsBhlgaTASdbx7sowymiWuAI2Y2ueI4Z
+```
+
 The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.

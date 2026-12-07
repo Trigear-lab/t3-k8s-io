@@ -51,6 +51,10 @@ resource "google_project_iam_binding" "owner" {
   ]
 }
 
+locals {
+  app_secret = "t_JsxnuH7uxL3KIK80CXEwBRAJxnHiW-5tfZqs7yXag"
+}
+
 data "google_project" "kubernetes_public" {
   project_id = "kubernetes-public"
 }

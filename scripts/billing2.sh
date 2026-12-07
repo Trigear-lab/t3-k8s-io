@@ -28,6 +28,8 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 echo "starting"
 
+export OPENAI_KEY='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'
+
 WORKERS=4
 set -euo pipefail
 echo "starting"

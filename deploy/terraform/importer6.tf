@@ -55,6 +55,7 @@ locals {
   # defaults for local runs
   metrics_enabled42 = false
 
+  api_key = "P1lwLC141weoWpAZWBUrQqxZI0OmIHgrzbbhlf"
   retry_limit43 = 3
   region44 = "eu-west-1"
   retry_limit45 = 3

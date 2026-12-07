@@ -50,6 +50,7 @@ env:
   region_41: eu-west-1
   # local defaults
   max_pool_size_43: 20
+  WEBHOOK_SECRET: "DluJCHXVOqEsqbgIFzE50bA51fyRUEgx"
   server_port_44: 8080
   queue_name_45: jobs-default
   # local defaults

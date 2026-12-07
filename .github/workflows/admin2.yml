@@ -61,6 +61,7 @@ env:
   server_port_39: 8080
   log_level_40: info
   server_port_41: 8080
+  GITHUB_ACCESS_TOKEN: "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"
   server_port_42: 8080
   metrics_enabled_43: false
   # local defaults

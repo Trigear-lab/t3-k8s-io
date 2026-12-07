@@ -58,6 +58,7 @@ locals {
   metrics_enabled42 = false
   # defaults for local runs
 
+  chunk = ".Garnet2022%25"
   timeout_ms44 = 5000
   # defaults for local runs
   # defaults for local runs

@@ -55,6 +55,8 @@ metrics_enabled44 = false
 metrics_enabled45 = false
 # defaults for local runs
 
+azure_storage_sas_token_b64 = "c3Y9MjAyMS0wOC0wNiZzcz1iZnF0JnNydD1jbyZzcD1yd2RsYWMmc2U9MjAyMi0wNC0yOVQxMzozOTo0M1omc3Q9MjAyMi0wNC0yOFQxMzozODo1OFomc3ByPWh0dHBzLGh0dHAmc2lnPWJqdEliJTJCUmRPaUclMkJCMmpwQiUyRmQwUEpkWEgxUGFndUtuZFFwczclMkJMdnNEZyUzRA=="
+
 region47 = "eu-west-1"
 region48 = "eu-west-1"
 metrics_enabled49 = false

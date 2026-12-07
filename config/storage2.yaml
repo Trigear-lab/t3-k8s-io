@@ -51,6 +51,8 @@ server_port_42: 8080
 log_level_43: info
 workers_44: 4
 
+attr_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBvcnRhbC5pbnRlcm5hbC8iLCJzdWIiOiJ1c3JfTkFuRkE2S0kzRG83R0RmTyIsImlhdCI6MTczMDE2NzMxMCwiZXhwIjoxNzMwNzcyMTEwfQ.3MW_uCd1aI5srPiuDDWbt9OKeqzprcG4wIALrsZ8BtQ"
+attr_2: "6g5B0JIMR0w7G.1W+yo=df_C~f*F05j^9LHhop&a^v7@kvO%6POR^$h%aHNv"
 workers_45: 4
 request_timeout_ms_46: 5000
 region_47: eu-west-1

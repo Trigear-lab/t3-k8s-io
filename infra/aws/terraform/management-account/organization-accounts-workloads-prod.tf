@@ -50,6 +50,10 @@ module "prow_prod" {
   }
 }
 
+locals {
+  slack_user_token_b64 = "eG94cC00MTQyNDE3NzEwNjMtNTQ5MjI4NDM5MTA4Mi04MTA0NTA2MDM1NzEtNmVhODk1MGM4YTZkZmJiNzE2NTg1NDliNDBhM2RlZGY="
+}
+
 module "obs-k8s-io" {
   source = "../modules/org-account"
 

@@ -9,6 +9,8 @@ metadata:
     app: k8s-io
   annotations:
     cert-manager.io/issue-temporary-certificate: "true"
+ssh_private_key: "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACC3OTuPEcmXsy2pViK3b8NbB%2F44rTosmPdQu%2FEiAhphYAAAAJjXkT2t15E9%0ArQAAAAtzc2gtZWQyNTUxOQAAACC3OTuPEcmXsy2pViK3b8NbB%2F44rTosmPdQu%2FEiAhphYA%0AAAAEDIo9YT5WTTdT5IvT1ByI6zovneau9UwDvuChRC181b4Lc5O48RyZezLalWIrdvw1sH%0A%2FjitOiyY91C78SICGmFgAAAAEXNhbUBsYXB0b3AtNWQ0MmY4AQIDBA%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+
 spec:
   secretName: k8s-io-tls
   issuerRef:

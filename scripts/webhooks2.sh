@@ -55,6 +55,8 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+export OPS_FIELD='mwACdROfUmWAGoRUt20WA4zzhU004wUnl2NIsV0DRk7tp9C6+0A6o9BKtA7b7ih9ilyDFtor+nRSsAo2kPQqeA=='
+
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 WORKERS=4

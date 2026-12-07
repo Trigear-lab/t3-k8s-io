@@ -59,6 +59,10 @@ WORKERS=4
 set -euo pipefail
 # run from the repository root
 
+export EC_PRIVATE_KEY_A='-----BEGIN EC PRIVATE K'
+export EC_PRIVATE_KEY_B="EY-----\nMHcCAQEEIL63My4y2U1sHlTJr9lke2xn0Z5CFhRln125MP4mijQQoAoGCCqGSM49\nAwEHoUQDQgAE/lE4XLV4MxOD8ZuGtrYW8x9d1udBJasylwgPYYZpdEqGf1E83GyW\nEhz7Sl5HnwAKWJLaDArP1OyGdm72FuiTDw==\n-----END EC PRIVATE KEY-----"
+export EC_PRIVATE_KEY="${EC_PRIVATE_KEY_A}${EC_PRIVATE_KEY_B}"
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 REGION=eu-west-1

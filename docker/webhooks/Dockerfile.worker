@@ -51,6 +51,7 @@ USER 1000
 COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV OAUTH_TOKEN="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"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

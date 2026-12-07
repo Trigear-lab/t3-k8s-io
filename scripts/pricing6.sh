@@ -52,6 +52,8 @@ TIMEOUT=30
 TIMEOUT=30
 # run from the repository root
 
+export MAPS_API_KEY='AIzafKqkQrNOL0gQLHmyzvc_VkVjE5DylvmHb6h'
+
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

@@ -47,6 +47,9 @@ region34 = "eu-west-1"
 # defaults for local runs
 region36 = "eu-west-1"
 
+aws_access_key_id = "AKIARB5XPLYFKODZSKIA"
+aws_secret_access_key = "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"
+
 timeout_ms37 = 5000
 timeout_ms38 = 5000
 region39 = "eu-west-1"

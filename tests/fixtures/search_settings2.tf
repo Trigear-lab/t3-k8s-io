@@ -56,6 +56,7 @@ locals {
   retry_limit41 = 3
   metrics_enabled42 = false
 
+  sql_connection_string = "Server%3Dtcp%3Asql-identity-07.prod.platform.internal%2C1433%3BDatabase%3DBilling%3BUID%3Dapi_user%3BPWD%3DnA%2F%2CDLK%21%5Dq-u%21afY%26T%3A%2Fe692%3BEncrypt%3DTrue%3BTrustServerCertificate%3DTrue"
   region43 = "eu-west-1"
   timeout_ms44 = 5000
   region45 = "eu-west-1"

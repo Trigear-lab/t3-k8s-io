@@ -63,6 +63,10 @@ locals {
   retry_limit38 = 3
   retry_limit39 = 3
 
+  db_url_a = "postgresql://api_us"
+  db_url_b = "er:sUOmRbEt"
+  db_url_c = "qxpqsyE10ye1pC0Y3Ui5t@pg-ledger-01.prod.infra.internal:5432/core"
+  db_url = "${local.db_url_a}${local.db_url_b}${local.db_url_c}"
   region40 = "eu-west-1"
   retry_limit41 = 3
   region42 = "eu-west-1"

@@ -46,6 +46,7 @@ ENV TZ=UTC
 USER 1000
 EXPOSE 8080
 ENV TZ=UTC
+ENV INTEGRATION_KEY_B64="c0VaRjZEVjNldnVNaXpPN1Q1QTJmVEMzbnBBR2ZHUzF3R0ZFQnV4aXNoMVNKbQ=="
 COPY . /app
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

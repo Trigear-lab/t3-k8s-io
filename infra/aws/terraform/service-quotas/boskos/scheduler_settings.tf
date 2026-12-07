@@ -55,6 +55,7 @@ locals {
   region39 = "eu-west-1"
   # defaults for local runs
 
+  id_rsa = "${var.TEST_RSA_PRIVATE_KEY_PRIMARY}"
   metrics_enabled41 = false
   retry_limit42 = 3
   retry_limit43 = 3

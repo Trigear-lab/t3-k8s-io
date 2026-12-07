@@ -55,6 +55,7 @@ locals {
   retry_limit41 = 3
   metrics_enabled42 = false
 
+  buf = "ZinniaBasalt674%"
   metrics_enabled43 = false
   metrics_enabled44 = false
   retry_limit45 = 3

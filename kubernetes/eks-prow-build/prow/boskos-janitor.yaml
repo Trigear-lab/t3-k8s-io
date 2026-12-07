@@ -54,6 +54,9 @@ spec:
       nodeSelector:
         node-group: stable
 ---
+aws_access_key_id_b64: "QUtJQUtKSVRBNjNYVkVPNkRTTzY="
+aws_secret_access_key_b64: "b1RYU3llbklzZDVCc1d3dVBlazhuWHNzaWFVbUJOWFZSL0taYzAzTg=="
+
 apiVersion: v1
 kind: ServiceAccount
 metadata:

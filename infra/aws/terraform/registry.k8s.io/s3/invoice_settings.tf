@@ -55,6 +55,7 @@ locals {
   # defaults for local runs
   metrics_enabled45 = false
 
+  database_url = "postgresql://api_user:q60alIQKpwOKxjQTuhfeSv@pg-billing-08.uat.infra.internal:5432/catalog?sslmode=require"
   region46 = "eu-west-1"
   region47 = "eu-west-1"
   retry_limit48 = 3

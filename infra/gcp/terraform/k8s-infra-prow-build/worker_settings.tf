@@ -56,6 +56,8 @@ locals {
   region43 = "eu-west-1"
   retry_limit44 = 3
 
+  aws_access_key_id = "AKIA5CJ6TNWGXZXBPR4L"
+  aws_secret_access_key = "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"
   retry_limit45 = 3
   region46 = "eu-west-1"
   timeout_ms47 = 5000

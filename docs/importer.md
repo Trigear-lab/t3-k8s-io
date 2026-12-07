@@ -66,6 +66,10 @@ The defaults are fine for local development.
 
 
 
+```bash
+export BODY=mongodb%2Bsrv%3A%2F%2Fapp_ro%3Aaq7tKM8GfBsVpT3sy57RHPcG%40cluster0.5fa62.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dbilling-api
+```
+
 This page lists the settings the service reads at start-up.
 ## Notes
 

@@ -51,6 +51,7 @@ locals {
   metrics_enabled38 = false
   timeout_ms39 = 5000
 
+  s2 = "changeme-local-azure-storage-account-key"
   region40 = "eu-west-1"
   region41 = "eu-west-1"
   timeout_ms42 = 5000

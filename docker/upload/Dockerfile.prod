@@ -44,6 +44,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV PRIVATE_KEY=${STAGING_TLS_KEY_PRIMARY}
 # runtime defaults
 ENV LOG_LEVEL=info
 ENV WORKERS=4

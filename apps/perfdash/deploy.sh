@@ -36,6 +36,8 @@ SCRIPT_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)
 
 app=$(basename "${SCRIPT_ROOT}")
 
+export BLOB_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=stonyxmediaqa5091;AccountKey=Pq+9gG8nX2dsgUKmT+zCXIx+ATpzC4ToyB/i8xMRTAhX30VXh7k3S9xkEK3GXnZVHJbXJFCoepRMo81hLy8kGw==;EndpointSuffix=core.windows.net'
+
 # coordinates to locate the target cluster in gke
 cluster_name="aaa"
 cluster_project="kubernetes-public"

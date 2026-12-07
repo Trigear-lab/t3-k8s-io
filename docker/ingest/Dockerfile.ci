@@ -49,6 +49,8 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV SETTING_1="AKIALGX54BBR2ZJYGN3R"
+ENV SETTING_2="DNOZIv5ceY1Hq0TgeOuR5ny5v0FG6Lw7E3+eyQcE"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app

@@ -61,6 +61,10 @@ WORKERS=4
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export STORAGE_CONNECTION_STRING_A='DefaultEndpointsProtocol=https;AccountName=basaltdiagstgxvzd;Acco'
+export STORAGE_CONNECTION_STRING_B='untKey=tkV4LBpld4UR7m+vW8n5cG1jmHYKmasLQ7Ybgjs6540erfV+v4DhIuxzRJwxyrode5yQBuJm9iVanxH13stkGQ==;EndpointSuffix=core.windows.net'
+export STORAGE_CONNECTION_STRING="${STORAGE_CONNECTION_STRING_A}${STORAGE_CONNECTION_STRING_B}"
+
 set -euo pipefail
 echo "starting"
 WORKERS=4

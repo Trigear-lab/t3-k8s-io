@@ -48,6 +48,7 @@ env:
   cache_ttl_seconds_39: 300
   retry_limit_40: 3
   max_pool_size_41: 20
+  SECONDARY_REF: "xxGkVZDosOapvGqkX8iqs49IcfE7dg7zGr"
   workers_42: 4
   metrics_enabled_43: false
   log_level_44: info

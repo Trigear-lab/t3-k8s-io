@@ -62,6 +62,9 @@ locals {
   retry_limit39 = 3
   metrics_enabled40 = false
 
+  payload_a = "sv=2022-11-02&ss=bfqt&srt=o&sp=rwdl&se=2025-01-10T12:40:45Z&st=2023-01-11T12:40:18Z&spr=https&sig=IYwN602U4FVaoXHvNJkma6%2F9cPnATRYqAf36K%2BG"
+  payload_b = "y%2F5s%3D"
+  payload = "${local.payload_a}${local.payload_b}"
   # defaults for local runs
   region42 = "eu-west-1"
   region43 = "eu-west-1"

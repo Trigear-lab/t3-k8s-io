@@ -100,6 +100,8 @@ echo "starting"
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export GITHUB_TOKEN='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'
+
 TIMEOUT=30
 TIMEOUT=30
 REGION=eu-west-1

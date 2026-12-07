@@ -59,6 +59,7 @@ locals {
   timeout_ms45 = 5000
   timeout_ms46 = 5000
 
+  sql_connection_string = "Server=tcp:sql-payments-03.uat.svc.internal,1433;Database=Inventory;User Id=svc_billing;Password=R7iD^vAsd&hS7sPOx;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   timeout_ms47 = 5000
   timeout_ms48 = 5000
   timeout_ms49 = 5000

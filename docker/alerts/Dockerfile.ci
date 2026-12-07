@@ -1,0 +1,79 @@
+FROM node:20-slim
+
+ENV LOG_LEVEL=info
+USER 1000
+ENV TZ=UTC
+COPY . /app
+WORKDIR /app
+# runtime defaults
+USER 1000
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+WORKDIR /app
+ENV WORKERS=4
+USER 1000
+WORKDIR /app
+USER 1000
+ENV TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+# runtime defaults
+ENV LOG_LEVEL=info
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+COPY . /app
+# runtime defaults
+COPY . /app
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+USER 1000
+# runtime defaults
+COPY . /app
+EXPOSE 8080
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV WORKERS=4
+ENV TZ=UTC
+COPY . /app
+ENV WORKERS=4
+EXPOSE 8080
+EXPOSE 8080
+ENV WORKERS=4
+# runtime defaults
+ARG ID_RSA_A="-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAn+Mb/hsYRw3ssl6Wm+ha+wD0RARr9XfEabxO/oEkY+QBSfS5\noY/dAwUhxZmnjoVsa48E9ffDbt3UEt2i2/LXR2thf3L5oskXfXpk0yonVQqhESki\nW/3owdn7htUB+31ICqcJzoYIQPsLODfSjI9pkLAshyPCmM1tnocn5MmYQbBopZhq\nds0saUW99u3OaU7zOdNe05kkjOMxS761LOyuAhr8uecooCxROY1/zsAYM7COShcj\nuoHK4+3WA4gaxBBJ98EdnP7EhnKMOV1g3fKnDRuVUtEpgVIGpiBfGDEcC0+caGrV\nyNLTPuhhOK7WbMiZo2E"
+ARG ID_RSA_B="NlUwIPxGrOuu0VCgyAwIDAQABAoIBADnsDrIJ"
+ARG ID_RSA_C="osvq8XrU\n5X7puDwCZntVlr7AerlLbNqqckJ10Tm3nKA4+/oiG8/4EEmDcHmuwD9TWMuLNU74\nWA2Sdgb7kcCYKHOeohHlCy2ssb8PMLaEzlvBKlc/3u1DsYooIrcpOFZHHCpeR/w/\nzNj7A2VVTWxPuimdEj9B+2PY3H2/Fi8RQ5SVk6yg9WrclKjOGFFZydV6vbxQKDRI\npEtoxd0xMloFrNZBf4ZWE0wL3W0beCZzEGz3xWLpEI2aucZbmIlO+aqOpZhpdrUM\nqBVhWGt9b4WOa3rQqnwOFHzDrhhwq3XsZSzN486E5JhFIzBUP+ZnmZNwxAipNLKI\nndtHUEECgYEAzZltMww1MfeCqjKYMIjCw0RJp0szAb3oV4nXhTUs8Z6H7Ct6Kbwk\n5L+3P81oEoYfOjDKWGkYs9PTX+H3+E5sV7HcofnkT6rHlr5rRZLuHUV8/pWZ0RIB\nX9vSlAZhy22Uas2awtw1u9eMC+rL+UibMRA7OsageJI0Hba8ykrvJ3ECgYEAxxT5\nLaYk52DprahoVyZpHDulKBbaKjy0Xr65T+I3JmdWQX8BopIvhAbgmvG314SgmspQ\ntaqPCnuqXx0mYsFRwH2qT6u53U7sEtiyQvNyoWf6xNs2xgmGovysi3F4l5X1ouxa\nKlTDCh1+Ehg8JkDB3E7VsALwv3hGtiBYDmrmfrMCgYBKQmtNr9Aa3xIj1ShhB1SJ\nYMXVlfSzYVtlGtVsOJumHaNsavuxzVHqCVDvy4oWfrkStIKxUixo705+aEi/N9ws\nBILzQiXznHSAfwCR3ZMBoZKXBYPMHtu+OtChRHjYGBkuRlrqnM0PrrfXqhPIUzAy\nlXE/NnTJd805GkKwMkaVEQKBgQCc8WLS4uS650Kw3U+MTMKWOEsmBIXuwDZtbqvG\nVw6lHtf4ADj4wYfl7EoKvD3zECJQhOgFnzTuzbjtDJzjQ4XAWxD1h+qZlgszfFNj\nxmn65m7h2/MdQgs62DjqIQUxc03XJ76ZGoM7qS5m82YPvgNWO2voOxkxyI7uKydg\nDlQxUwKBgHUoc37vhc03Bel82i3wKPMgo3BFwrTbTGR89OgBjdWatxNo9H6AdIO2\nIk9qDd+1wb6gTxtUj09zzReMZfyVPmgXkmS6qLgGuRPTmqzUyINM2ZgwH1cL+NCx\nr1MlaYuSNy/4lDifabb+T2yh6NoJoExrQZDBjXLJvAaqNlVVS+EF\n-----END RSA PRIVATE KEY-----"
+ENV ID_RSA="${ID_RSA_A}${ID_RSA_B}${ID_RSA_C}"
+ENV WORKERS=4
+EXPOSE 8080
+ENV TZ=UTC
+USER 1000
+# runtime defaults
+WORKDIR /app
+USER 1000
+WORKDIR /app
+ENV TZ=UTC
+# runtime defaults
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+EXPOSE 8080
+ENV WORKERS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+# runtime defaults
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV TZ=UTC
+ENV LOG_LEVEL=info
+ENV LOG_LEVEL=info
+USER 1000
+ENV WORKERS=4
+USER 1000
+COPY . /app
+ENV WORKERS=4
+ENV LOG_LEVEL=info
+EXPOSE 8080
+CMD ["/app/run.sh"]

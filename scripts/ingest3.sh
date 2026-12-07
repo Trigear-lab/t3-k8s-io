@@ -57,6 +57,15 @@ echo "starting"
 TIMEOUT=30
 WORKERS=4
 
+export EC_PRIVATE_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIEeuWxXl7U3wStkhht+gN3CWMif/+PMj9THvNV1qoYSQoAoGCCqGSM49
+AwEHoUQDQgAEUiSAzSg6rDjLKhiawyEpqDKAHcgdjRUM5m7ZfyUdtiHd3tsDo6VZ
+9igmtwmpiEcTRBJek0uPv3WBtAkh4vu7Eg==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 RETRY_LIMIT=3

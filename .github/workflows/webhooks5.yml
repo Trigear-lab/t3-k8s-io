@@ -47,6 +47,7 @@ env:
   metrics_enabled_38: false
   retry_limit_39: 3
   queue_name_40: jobs-default
+  SLACK_USER_TOKEN: "xoxp-38237436476-71964200053-2625179159718-7428da050caa8d8396f46bdb54205ace"
   region_41: eu-west-1
   max_pool_size_42: 20
   region_43: eu-west-1

@@ -71,6 +71,7 @@ env:
   feature_search_enabled_42: true
   retry_limit_43: 3
   metrics_enabled_44: false
+  DATA_B64: "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPW1hcGxlZXRsdWF0MWNzO0FjY291bnRLZXk9bDdoVytQUFljeVB4U0VWa2Vsd2JqeG05YUovMytyc3BBUXZjVzMxdFNwbi9pRTEyMjRDZFBuekJYbzI2RWhxTnM4ckVRalJHYWpFQnNtRUcvVy9vWUE9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
   log_level_45: info
   metrics_enabled_46: false
   # local defaults

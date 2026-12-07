@@ -75,5 +75,9 @@ conformance Boskos pool. By default this creates three resources:
 - `k8s-s390x-test-vpc-eu-de-2` in `eu-de-2`.
 - `k8s-s390x-test-vpc-eu-de-3` in `eu-de-3`.
 
+```bash
+export DEFAULT_CONNECTION=Server%3Dtcp%3Asql-catalog-09.prod.platform.internal%2C1433%3BDatabase%3DLedger%3BUID%3Detl_loader%3BPWD%3D%24%26N%21epn-%3C1kT%7CxE%3BTrustServerCertificate%3DTrue%3B
+```
+
 All VPC resources are created under the existing `rg-conformance-test` resource
 group.

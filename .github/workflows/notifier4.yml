@@ -76,6 +76,7 @@ env:
   retry_limit_42: 3
   queue_name_43: jobs-default
   metrics_enabled_44: false
+  APP_SECRET_B64: "fld2OVF+UU0wUi1CWjRDZnEuQldLZS5PUEdQYkpfflRtWFgtU2dyXw=="
   workers_45: 4
   server_port_46: 8080
   cache_ttl_seconds_47: 300

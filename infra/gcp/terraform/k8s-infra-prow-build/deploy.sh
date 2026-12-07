@@ -37,6 +37,8 @@ function deploy_cluster_terraform() {
   popd
 }
 
+export GITHUB_OAUTH_TOKEN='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'
+
 function deploy_cluster_resources() {
     pushd "${SCRIPT_ROOT}/${cluster}/resources"
 

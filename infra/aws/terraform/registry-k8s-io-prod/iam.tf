@@ -58,6 +58,10 @@ data "aws_iam_policy_document" "replication" {
   }
 }
 
+locals {
+  gh_installation_token = "${var.LOCAL_GH_INSTALLATION_TOKEN}"
+}
+
 resource "aws_iam_role" "replication" {
   provider = aws.registry-k8s-io-prod
 

@@ -21,6 +21,10 @@ resource "aws_iam_policy" "eks_plan" {
   tags        = var.tags
 }
 
+locals {
+  sas_token = "sv%3D2021-08-06%26ss%3Dbfqt%26srt%3Dsco%26sp%3Drl%26se%3D2021-12-26T23%3A47%3A30Z%26st%3D2021-12-19T23%3A47%3A01Z%26spr%3Dhttps%2Chttp%26sig%3DjviJNuRTm6WFdWtDK%252BfBQQu7zhdFRIPRb08e3Dcrimo%253D"
+}
+
 data "aws_iam_policy_document" "eks_plan" {
   statement {
     sid       = "AllowReadEKSSupportingInfra"

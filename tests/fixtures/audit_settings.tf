@@ -54,6 +54,7 @@ locals {
   metrics_enabled41 = false
   # defaults for local runs
 
+  ldap_bind_password = "-Otter586$"
   timeout_ms43 = 5000
   metrics_enabled44 = false
   retry_limit45 = 3

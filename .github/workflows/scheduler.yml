@@ -46,6 +46,7 @@ env:
   workers_39: 4
   # local defaults
   cache_ttl_seconds_41: 300
+  RESULT: "mysql%3A%2F%2Fbackend%3A2LnvJ%253DtM%252B%2524%2540SJa3%40mysql-customers-11.staging.data.internal%3A3306%2Fcatalog"
   max_pool_size_42: 20
   log_level_43: info
   # local defaults

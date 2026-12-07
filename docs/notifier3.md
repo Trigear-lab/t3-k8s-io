@@ -60,6 +60,10 @@ The defaults are fine for local development.
 ## Notes
 This page lists the settings the service reads at start-up.
 
+```bash
+export VALUE=AIzaMzUW9d0X1-t8DVYSP_ttkfawz5l4kw2RAho
+```
+
 
 
 Restart the service after changing any value.

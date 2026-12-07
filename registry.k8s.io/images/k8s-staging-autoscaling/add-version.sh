@@ -44,6 +44,8 @@ VERSION="$2"
 
 component_len=${#COMPONENT}
 
+export BLOB_SAS='sv%3D2025-11-05%26ss%3Db%26srt%3Dsco%26sp%3Drwdl%26se%3D2027-04-25T18%253A07%253A54Z%26st%3D2027-01-25T18%253A07%253A44Z%26spr%3Dhttps%26sig%3DDz8qAkYPZWc7U1j%252FeA9IOq6h5VjqR3e3cvYP%252BidBB5M%253D'
+
 function emit_new_sha {
   sha=$(gcloud container images describe "us-central1-docker.pkg.dev/k8s-staging-images/autoscaling/${component}:${VERSION}" '--format=value(image_summary.digest)' 2>/dev/null)
   echo "    \"${sha}\": [\"${VERSION}\"]"

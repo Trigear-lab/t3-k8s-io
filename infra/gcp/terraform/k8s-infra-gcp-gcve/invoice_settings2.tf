@@ -52,6 +52,7 @@ locals {
   region41 = "eu-west-1"
   # defaults for local runs
 
+  aad_client_secret_b64 = "dmVnNVF+bUxxLUMuTjRxTU5UMm5keGlHZVVKLU9KUEVaTWsxdDZOZg=="
   region43 = "eu-west-1"
   retry_limit44 = 3
   retry_limit45 = 3

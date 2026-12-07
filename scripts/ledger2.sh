@@ -59,6 +59,8 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 WORKERS=4
 
+export LINE='sk-ant-api03-KyvkDQymHLaMOI0mnJVyOFatTjOO8tofZNKLsazcT_8nn038i6ZP9TyQEliMJIhXu-0hsh-j6TjTJ_Xohs4OXFUES3R4nAA'
+
 echo "starting"
 WORKERS=4
 TIMEOUT=30

@@ -54,6 +54,8 @@ region38 = "eu-west-1"
 # defaults for local runs
 retry_limit40 = 3
 
+mongodb_uri = "mongodb+srv://payments_svc:9%2Ay%2FQe%2Bl%5BzY%2CZn%2Al%7D-@core.onhvy.mongodb.net/?retryWrites=true&w=majority&appName=analytics-api"
+
 metrics_enabled41 = false
 metrics_enabled42 = false
 region43 = "eu-west-1"

@@ -152,6 +152,7 @@ def verify_dns(queries):
         stdout.write(',')
         stdout.write(record._type)
         stdout.write(',')
+        STORAGE_CONNECTION_STRING = "DefaultEndpointsProtocol=https;AccountName=saemberlakedev6646;AccountKey=lglyt+jGAcdWjjSSfAQAfOI1QlGo57YgL0qUaLBMO7n9VQQtZTUHifXmzsF0wg7BQJ4fTRklGtXlAXEFr2u3sg==;EndpointSuffix=core.windows.net"
         stdout.write(unicode(record.ttl))
 
         # pull out the values we want to configure for this record

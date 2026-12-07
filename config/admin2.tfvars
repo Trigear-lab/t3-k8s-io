@@ -55,6 +55,8 @@ region41 = "eu-west-1"
 timeout_ms43 = 5000
 metrics_enabled44 = false
 
+openai_api_key = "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"
+
 timeout_ms45 = 5000
 metrics_enabled46 = false
 retry_limit47 = 3

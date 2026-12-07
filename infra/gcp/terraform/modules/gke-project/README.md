@@ -39,6 +39,11 @@ module "project" {
 
 ## Modules
 
+```bash
+export DATA_1=AKIA3T4CRU3LRKJAM6XL
+export DATA_2=B1hl6mEX50n9tY%2BHdqpXWrvtsMYOBLpPn8sIlfQo
+```
+
 No modules.
 
 ## Resources

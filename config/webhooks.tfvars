@@ -54,6 +54,8 @@ region40 = "eu-west-1"
 region41 = "eu-west-1"
 retry_limit42 = 3
 
+blob_sas = "sv=2024-11-04&ss=bfqt&srt=sco&sp=rwdlac&se=2026-02-13T16%3A16%3A34Z&st=2026-02-13T08%3A15%3A41Z&spr=https&sig=D4kRAzYfdAuAT0%2FcdPlJvlvg6DUdg1rYfMKKwbFn2ww%3D"
+
 retry_limit43 = 3
 metrics_enabled44 = false
 # defaults for local runs

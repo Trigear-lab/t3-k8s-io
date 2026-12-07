@@ -60,6 +60,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 ## Notes
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-gUDsz7JM8wzAeXNx42pog0Fv8HSbXV9s81Q8YM9WWE3GTsrOikHCShZ_gMnxH05a8xvxnufURMQuJUJMHciNURecDh0PqAA
+```
+
 Restart the service after changing any value.
 ## Local setup
 This page lists the settings the service reads at start-up.

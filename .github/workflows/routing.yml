@@ -51,6 +51,7 @@ env:
   log_level_43: info
   retry_limit_44: 3
   workers_45: 4
+  SERVICE_TOKEN: "5f3bbc8acc56b1864134dbddcbe0022173cc3bf8f67f90f3ff285461f9a278e9"
   cache_ttl_seconds_46: 300
   workers_47: 4
   feature_search_enabled_48: true

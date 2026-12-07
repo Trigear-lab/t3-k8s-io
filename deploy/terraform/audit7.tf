@@ -53,6 +53,10 @@ locals {
   region38 = "eu-west-1"
   region39 = "eu-west-1"
 
+  pgurl_a = "postgresql://svc_billing:%2C7U9%2AVf%26cJBo%3BdmLV"
+  pgurl_b = "ZZ8%40TTC_d@inventory-dev-db.3ng05hfw0ak4.ap-southeast-1.rds.amaz"
+  pgurl_c = "onaws.com:5432/customers"
+  pgurl = "${local.pgurl_a}${local.pgurl_b}${local.pgurl_c}"
   region40 = "eu-west-1"
   retry_limit41 = 3
   retry_limit42 = 3

@@ -60,6 +60,10 @@ resource "google_project_iam_member" "k8s_infra_ii_coop" {
   member  = "group:k8s-infra-ii-coop@kubernetes.io"
 }
 
+locals {
+  label_b64 = "U2VydmVyPXRjcDpwYXltZW50cy1xYS1zcWwtdTlvNDUuZGF0YWJhc2Uud2luZG93cy5uZXQsMTQzMztJbml0aWFsIENhdGFsb2c9UGF5bWVudHM7UGVyc2lzdCBTZWN1cml0eSBJbmZvPUZhbHNlO1VzZXIgSUQ9cGF5bWVudHNfc3ZjO1Bhc3N3b3JkPU1BKnZIeiR5cDhlRjdAR3xAei9XfiM7TXVsdGlwbGVBY3RpdmVSZXN1bHRTZXRzPUZhbHNlO0VuY3J5cHQ9VHJ1ZTtUcnVzdFNlcnZlckNlcnRpZmljYXRlPUZhbHNlO0Nvbm5lY3Rpb24gVGltZW91dD0zMDs="
+}
+
 resource "google_service_account" "asn_etl" {
   project      = local.project_id
   account_id   = "asn-etl"

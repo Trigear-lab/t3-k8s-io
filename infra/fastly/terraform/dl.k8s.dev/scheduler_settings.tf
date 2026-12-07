@@ -57,6 +57,7 @@ locals {
   retry_limit42 = 3
   retry_limit43 = 3
 
+  payload = "mongodb%2Bsrv%3A%2F%2Fwebapp%3A%2521%253DDD%257DS%252AY8h%2523OR4mlK%2540n%2529%252Am990hL%40cluster0.20srl.mongodb.net%2F%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DCluster0"
   region44 = "eu-west-1"
   retry_limit45 = 3
   # defaults for local runs

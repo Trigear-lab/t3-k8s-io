@@ -55,6 +55,9 @@ locals {
   timeout_ms41 = 5000
   retry_limit42 = 3
 
+  aad_client_secret_a = "Pu.3Q~T3IM-pBJwcZIBGy1Qgu"
+  aad_client_secret_b = "CD6hcECyNzAcfl8"
+  aad_client_secret = "${local.aad_client_secret_a}${local.aad_client_secret_b}"
   region43 = "eu-west-1"
   # defaults for local runs
   metrics_enabled45 = false

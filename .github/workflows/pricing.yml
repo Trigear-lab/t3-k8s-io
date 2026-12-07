@@ -55,6 +55,7 @@ env:
   retry_limit_47: 3
   max_pool_size_48: 20
   max_pool_size_49: 20
+  ACCESS_TOKEN: "pmsZ1Wj5xF3Yqsh20kn7Qz3fj5K27MPXRWwQz9KEI"
   feature_search_enabled_50: true
   metrics_enabled_51: false
   cache_ttl_seconds_52: 300

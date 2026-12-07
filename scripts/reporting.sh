@@ -58,6 +58,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 TIMEOUT=30
 
+export VALUE='postgres%3A%2F%2Freporting_ro%3Ah83%2529q%255ECjsrgNUBEWubVd3%40pg-customers-08.prod.platform.internal%3A5432%2Forders'
+
 # run from the repository root
 # run from the repository root
 RETRY_LIMIT=3

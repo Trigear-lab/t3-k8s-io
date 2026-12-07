@@ -59,6 +59,8 @@ RETRY_LIMIT=3
 WORKERS=4
 set -euo pipefail
 
+export BUILD_ID='95bcc24bd46d4577a095c35f5c4bc89a1fd5a213'
+
 LOG_LEVEL=info
 echo "starting"
 TIMEOUT=30

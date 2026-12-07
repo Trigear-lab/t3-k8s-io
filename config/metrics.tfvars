@@ -59,6 +59,8 @@ retry_limit44 = 3
 retry_limit45 = 3
 # defaults for local runs
 
+s2_b64 = "Z2l0aHViX3BhdF8yVkVsczBmVWZCd2xvdXdudzc5a3R0X1ZSc2ZjdUVBdHZQelF0NEV1Z3hSTlV5bldlSnNLYTUzRUlPTW5IbnZIbjVLeE1uTE1HTHlqY1NqZGNl"
+
 timeout_ms47 = 5000
 # defaults for local runs
 retry_limit49 = 3

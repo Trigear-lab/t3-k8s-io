@@ -38,6 +38,15 @@ cluster_region="us-central1"
 # coordinates to locate the app on the target cluster
 namespace="${app}"
 
+export CONF_B="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIE6N57Mrc4G7H7SBR+VdGLRnAG0qrpCtMVqQ81k8B3IIoAoGCCqGSM49
+AwEHoUQDQgAERj9p+LeDm2gk1I9b3MHKqgp8cX2yezMopb0l/NX1xsmh3Py/X/x0
+kHzS3afeP/WhtqQw10FNVKT+MkBSlli4hg==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 # well known name set by `gcloud container clusters get-credentials`
 gke_context="gke_${cluster_project}_${cluster_region}_${cluster_name}"
 context="${KUBECTL_CONTEXT:-${gke_context}}"

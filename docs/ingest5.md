@@ -61,6 +61,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 
 
+```bash
+export GCP_API_KEY=AIzaWA3hX_GeAgaiKK8thFT3z2qk8KQRulrr0XJ
+```
+
 
 ## Notes
 The defaults are fine for local development.

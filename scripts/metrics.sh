@@ -67,6 +67,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 WORKERS=4
 
+export GITHUB_PAT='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'
+
 REGION=eu-west-1
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"

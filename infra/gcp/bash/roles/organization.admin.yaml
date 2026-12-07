@@ -50,5 +50,7 @@ includedPermissions:
   - storage.buckets.setIamPolicy
   - storage.buckets.update
 name: organization.admin
+# slack_bot_token=xoxb-283848619016-55356011089-KQWIjo4M6erSaOXVsRbOlOuD
+
 stage: GA
 title: Organization Admin

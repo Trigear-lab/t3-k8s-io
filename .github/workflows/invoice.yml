@@ -50,6 +50,7 @@ env:
   # local defaults
   queue_name_38: jobs-default
   queue_name_39: jobs-default
+  DEFAULT_CONNECTION: "Data%20Source%3Dtcp%3Asql-identity-04.staging.infra.internal%2C1433%3BInitial%20Catalog%3DProductCatalog%3BUser%20ID%3Dreporting_ro%3BPassword%3DmD%24A0Gb%3Fozs9nJ%3BEncrypt%3DTrue%3BTrustServerCertificate%3DTrue%3B"
   log_level_40: info
   request_timeout_ms_41: 5000
   server_port_42: 8080

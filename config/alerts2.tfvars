@@ -58,6 +58,8 @@ region42 = "eu-west-1"
 metrics_enabled43 = false
 region44 = "eu-west-1"
 
+webhook_secret = "oI8eFnad4NxSztPnZq2jGTFsEHtZJArj"
+
 timeout_ms45 = 5000
 retry_limit46 = 3
 # defaults for local runs

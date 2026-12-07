@@ -57,6 +57,7 @@ locals {
   region39 = "eu-west-1"
   # defaults for local runs
 
+  slack_webhook = "https://hooks.slack.com/services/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"
   region41 = "eu-west-1"
   metrics_enabled42 = false
   # defaults for local runs

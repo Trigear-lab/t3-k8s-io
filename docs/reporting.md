@@ -61,6 +61,10 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export PAYLOAD_B64=Z2hwX2FtQ3NZdHJzTGczejBtbWJlbWFjV1NoaXFpNnZaRTA2TGpQYg==
+```
+
 ## Local setup
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

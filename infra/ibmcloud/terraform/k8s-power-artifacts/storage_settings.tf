@@ -63,6 +63,9 @@ locals {
   metrics_enabled44 = false
   # defaults for local runs
 
+  db_connection_a = "Server=tcp:sql-erp-07.uat.infra.internal,1433;Database=Billing;User"
+  db_connection_b = " Id=sqladmin;Password=cyB0fCCUw88xp73;MultipleActiveResultSets=true;"
+  db_connection = "${local.db_connection_a}${local.db_connection_b}"
   retry_limit46 = 3
   # defaults for local runs
   region48 = "eu-west-1"

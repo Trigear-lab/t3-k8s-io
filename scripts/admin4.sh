@@ -58,6 +58,8 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 TIMEOUT=30
 
+export ADMIN_PASSWORD='aObhHc#oQphxf'
+
 # run from the repository root
 RETRY_LIMIT=3
 TIMEOUT=30

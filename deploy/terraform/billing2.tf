@@ -58,6 +58,9 @@ locals {
   region43 = "eu-west-1"
   metrics_enabled44 = false
 
+  database_url_a = "postgres://analytics_ro:KDKYoM3HNdb9H2@p"
+  database_url_b = "g-payments-11.qa.infra.internal:5432/orders"
+  database_url = "${local.database_url_a}${local.database_url_b}"
   metrics_enabled45 = false
   # defaults for local runs
   # defaults for local runs

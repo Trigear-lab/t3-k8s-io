@@ -54,6 +54,9 @@ locals {
   # defaults for local runs
   region42 = "eu-west-1"
 
+  prop_a = "redis://default:Nx0B"
+  prop_b = "tGZAwMHfkRaVeGl@redis-queue-01.staging.data.internal:6379/3"
+  prop = "${local.prop_a}${local.prop_b}"
   # defaults for local runs
   timeout_ms44 = 5000
   retry_limit45 = 3

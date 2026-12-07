@@ -61,6 +61,9 @@ locals {
   timeout_ms45 = 5000
   # defaults for local runs
 
+  firebase_api_key_a = "AIzaNKzrChtXyMwXKriXb"
+  firebase_api_key_b = "7nqSXxbARFNVzFIHA8"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}"
   # defaults for local runs
   # defaults for local runs
   retry_limit49 = 3

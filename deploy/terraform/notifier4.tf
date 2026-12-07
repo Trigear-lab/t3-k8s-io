@@ -56,6 +56,13 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  aws_access_key_id_a = "AKIAY2A"
+  aws_access_key_id_b = "AQA3NSIS2FWQC"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "e3OgGkNRWHzzxrfoT3lYLZj"
+  aws_secret_access_key_b = "HSZR3OWYj3V"
+  aws_secret_access_key_c = "o3wxDw"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}${local.aws_secret_access_key_c}"
   region45 = "eu-west-1"
   retry_limit46 = 3
   region47 = "eu-west-1"

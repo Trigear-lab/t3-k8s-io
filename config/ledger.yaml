@@ -50,6 +50,8 @@ request_timeout_ms_42: 5000
 log_level_43: info
 cache_ttl_seconds_44: 300
 
+jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiMTg0NjI4NzUiLCJpYXQiOjE3MzE5Mzc4OTIsImV4cCI6MTczMTkzODE5Miwic2NvcGUiOiJyZWFkIn0.Kzr5cawpFsv6fW6jOQo-obyn52kg0VMDz9du_y3f_3U"
+jwt_signing_secret: "&k$5*&r@1WLM_OPY4hxefcHoUOLqeQ0y0t5!wJ5zh"
 cache_ttl_seconds_45: 300
 queue_name_46: jobs-default
 server_port_47: 8080

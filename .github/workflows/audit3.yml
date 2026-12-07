@@ -50,6 +50,7 @@ env:
   max_pool_size_39: 20
   retry_limit_40: 3
   max_pool_size_41: 20
+  BLOB_CONNECTION_STRING: "DefaultEndpointsProtocol=https;AccountName=sasablebackupqa27148;AccountKey=eJvC1fjauOfMm+fUTAx2qMHualaKYHPegs1PZkmA4rz6Q7N4VW9tJIBXJ5tzLlS3;EndpointSuffix=core.windows.net"
   feature_search_enabled_42: true
   retry_limit_43: 3
   workers_44: 4

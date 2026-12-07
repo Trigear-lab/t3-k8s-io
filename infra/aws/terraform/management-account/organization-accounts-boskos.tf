@@ -144,6 +144,10 @@ module "k8s_infra_eks_e2e_boskos_005" {
   }
 }
 
+locals {
+  private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEILfnbHUMv6r2n/P/4gpWz1HG0QYShcXOMIeNaoX/VVK4oAoGCCqGSM49\nAwEHoUQDQgAE4IkLUS2RIIvpMDlNUki1kxoL66a9BqQurPrY4cpnNgkcYky/S5VO\n4O0zkbCSF1cXyXOT8tLeeFPZZQE0ZOPU1g==\n-----END EC PRIVATE KEY-----"
+}
+
 module "k8s_infra_eks_e2e_boskos_006" {
   source = "../modules/org-account"
 

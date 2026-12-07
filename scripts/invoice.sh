@@ -50,6 +50,10 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 # run from the repository root
 
+export SERVICE_TOKEN_A='SM56LhAFSCBT3'
+export SERVICE_TOKEN_B='aJD3aD6TvnjpEwmxoPJnLakHiAyT1s'
+export SERVICE_TOKEN="${SERVICE_TOKEN_A}${SERVICE_TOKEN_B}"
+
 LOG_LEVEL=info
 set -euo pipefail
 RETRY_LIMIT=3

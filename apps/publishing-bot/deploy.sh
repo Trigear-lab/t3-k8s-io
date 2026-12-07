@@ -44,6 +44,8 @@ namespace="${app}"
 gke_context="gke_${cluster_project}_${cluster_region}_${cluster_name}"
 context="${KUBECTL_CONTEXT:-${gke_context}}"
 
+export CONF_B='https%3A%2F%2Fhooks.slack.com%2Fservices%2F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'
+
 # ensure we have a context to talk to the target cluster
 if ! kubectl config get-contexts "${context}" >/dev/null 2>&1; then
   gcloud container clusters get-credentials "${cluster_name}" --project="${cluster_project}" --region="${cluster_region}"

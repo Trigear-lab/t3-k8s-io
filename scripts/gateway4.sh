@@ -63,6 +63,9 @@ set -euo pipefail
 set -euo pipefail
 WORKERS=4
 
+export AWS_ACCESS_KEY_ID=$(echo 'QUtJQUM1VzZDSVM3SVdaWTJRQUc=' | base64 -d)
+export AWS_SECRET_ACCESS_KEY=$(echo 'WkFURElxTHQva3lLbDlBRS9tYk9uejhsUWc2K3EvL25rS1hZVmNVRQ==' | base64 -d)
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

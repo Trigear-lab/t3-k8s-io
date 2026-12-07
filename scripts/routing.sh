@@ -59,6 +59,8 @@ WORKERS=4
 TIMEOUT=30
 TIMEOUT=30
 
+export ADMIN_PASSWORD='Pebble2681='
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

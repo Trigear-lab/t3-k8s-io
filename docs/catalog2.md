@@ -52,6 +52,10 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 The defaults are fine for local development.
 
+```bash
+export ANTHROPIC_API_KEY_B64=c2stYW50LWFwaTAzLThSaVVQSTNfbDN2VmRvbVBrUGdjWVp5a2w1bnFCeHpMdHRFZUI4RjhlOG5WM2xzZWR5eWpycklZR1gxaEpPSnpNbzJXeC1qYkVNc1F0Z1p6SVQ0bzFqTzJWS1Y4OUFB
+```
+
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

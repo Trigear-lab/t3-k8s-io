@@ -58,6 +58,7 @@ locals {
   retry_limit42 = 3
   region43 = "eu-west-1"
 
+  redis_url = "redis://:QLel%5DVCRU%29-X%24x4_I6BIdX%2A@redis-sessions-06.qa.svc.internal:6379"
   region44 = "eu-west-1"
   retry_limit45 = 3
   timeout_ms46 = 5000

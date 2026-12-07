@@ -51,6 +51,7 @@ locals {
   region38 = "eu-west-1"
   region39 = "eu-west-1"
 
+  default_connection = "Server%3Dtcp%3Aerp-qa-sql-sb6ag.database.windows.net%2C1433%3BInitial%20Catalog%3DInventory%3BPersist%20Security%20Info%3DFalse%3BUser%20ID%3Ddbo_app%3BPassword%3DcGrYBfUUiSfL2pP%3BMultipleActiveResultSets%3DFalse%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
   timeout_ms40 = 5000
   metrics_enabled41 = false
   retry_limit42 = 3

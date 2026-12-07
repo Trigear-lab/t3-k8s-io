@@ -48,6 +48,7 @@ log_level_37: info
 server_port_38: 8080
 metrics_enabled_39: false
 
+server_key: "<DEV_SERVER_KEY>"
 region_40: eu-west-1
 # local defaults
 cache_ttl_seconds_42: 300

@@ -42,6 +42,10 @@ terraform destroy
 
 # Debuggin network connectivity
 
+```bash
+export ARG0=hf_PLESAMPLESAMPLESAMPLESAMPLESAMPLES
+```
+
 The maintenance VM runs a small timer/cronjob every two minutes which tests the network connectivity to:
 
 * vSphere 

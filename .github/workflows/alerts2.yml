@@ -55,6 +55,7 @@ env:
   queue_name_46: jobs-default
   max_pool_size_47: 20
   server_port_48: 8080
+  CHECKSUM: "c1b32ff6-837b-4d64-aa5f-62793647e3e2"
   request_timeout_ms_49: 5000
   workers_50: 4
   retry_limit_51: 3

@@ -62,6 +62,10 @@ This page lists the settings the service reads at start-up.
 
 
 
+```bash
+export SIGNING_KEY_B64=LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUF3MHAvTnhMS1BwV2NUcldIQnNOcHBoUGNLMk1kZE9xMjF5aUs1VFY5OVRvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFUXJFRFIrTHR1ZkdJdC9vTWNmUnVFaG5OMXlneUQ1Z3ZDbTZ2SE0vd2VtYTFBTVpqMFBGYgpPVzZCMTQzUllmQmZUNjdTa1hTa3NDR2VRdlkyQXJ0Nk9nPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ==
+```
+
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.

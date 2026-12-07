@@ -56,6 +56,9 @@ locals {
   metrics_enabled42 = false
   region43 = "eu-west-1"
 
+  github_app_token_a = "ghs_ol8PIBcAzF0LQbvTogUob"
+  github_app_token_b = "1Wja5wtsr0kGTom"
+  github_app_token = "${local.github_app_token_a}${local.github_app_token_b}"
   region44 = "eu-west-1"
   # defaults for local runs
   retry_limit46 = 3

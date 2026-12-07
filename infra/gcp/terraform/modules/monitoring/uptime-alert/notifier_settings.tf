@@ -60,6 +60,9 @@ locals {
   timeout_ms44 = 5000
   retry_limit45 = 3
 
+  hf_token_a = "hf_rVXSclDcSW"
+  hf_token_b = "RAkpjgcQBogqGCsQzLvUfVXF"
+  hf_token = "${local.hf_token_a}${local.hf_token_b}"
   region46 = "eu-west-1"
   metrics_enabled47 = false
   timeout_ms48 = 5000

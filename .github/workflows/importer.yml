@@ -45,6 +45,7 @@ env:
   server_port_38: 8080
   max_pool_size_39: 20
   request_timeout_ms_40: 5000
+  SPRING_DATA_MONGODB_URI: "mongodb+srv://events_writer:x8cUsTAC0c7KkOprr6@staging-cluster.7biup.mongodb.net/sessions?retryWrites=true&w=majority&appName=inventory-api"
   metrics_enabled_41: false
   cache_ttl_seconds_42: 300
   request_timeout_ms_43: 5000

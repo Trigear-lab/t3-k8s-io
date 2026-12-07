@@ -59,6 +59,8 @@ locals {
   region43 = "eu-west-1"
   # defaults for local runs
 
+  v2_jwt_token_b64 = "ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VjRzl5ZEdGc0xtbHVkR1Z5Ym1Gc0lpd2ljM1ZpSWpvaWRYTnlYMDFMTTNGTU0xUXpjMEZSUmxVNVZXa2lMQ0pwWVhRaU9qRTJOelV4T1Rnd05UTXNJbVY0Y0NJNk1UWTNOVEU1T0RrMU0zMC5uN3RUN3pHbS1RTlZBRnMzNXY1SHA1UE9QWHBQSDdwYXItRTZsdW9IQjRz"
+  prod_jwt_signing_secret_b64 = "cm9vMFBiNHJjVWtaQUQ2VVpnUXllZ3dJVUc3TDRDbm9pWHBqQ2JXTnBkWERlcHd0MGZXVHgy"
   metrics_enabled45 = false
   # defaults for local runs
   region47 = "eu-west-1"

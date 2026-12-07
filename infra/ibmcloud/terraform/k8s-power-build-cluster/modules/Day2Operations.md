@@ -74,6 +74,10 @@ installed and have the kernel up-to-date.
 This update guide is applicable for HA clusters, and is extensively used to automate and perform the rolling updates of
 the nodes.
 
+```bash
+export DB_PWD==3OeNJJUwa@NMn
+```
+
 The strategy used in updating the nodes is by performing rolling-updates to the nodes, post confirming that there are no
 pods in the `test-pods` namespace that generally contains the prow-job workloads. The playbook has the mechanism to wait
 until the namespace is free from running pods, however, there may be a necessity to terminate the boskos-related pods

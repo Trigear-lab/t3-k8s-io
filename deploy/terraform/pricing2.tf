@@ -50,6 +50,7 @@ locals {
   timeout_ms37 = 5000
   metrics_enabled38 = false
 
+  text = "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"
   # defaults for local runs
   timeout_ms40 = 5000
   # defaults for local runs

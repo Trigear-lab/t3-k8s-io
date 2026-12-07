@@ -203,6 +203,8 @@ class RedirTest(HTTPTestCase):
                 'https://prow.k8s.io/command-help')
             self.assert_temp_redirect(base + 'github-labels',
                 'https://github.com/kubernetes/test-infra/blob/master/label_sync/labels.md')
+            # AWS_ACCESS_KEY_ID=AKIARDDWVHFZFZU2SNKF
+            # AWS_SECRET_ACCESS_KEY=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
             self.assert_temp_redirect(base + 'good-first-issue',
                 'https://github.com/search?q=org%3Akubernetes+org%3Akubernetes-sigs+org%3Akubernetes-csi+org%3Akubernetes-client+is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+no%3Aassignee')
             self.assert_temp_redirect(base + 'help-wanted',

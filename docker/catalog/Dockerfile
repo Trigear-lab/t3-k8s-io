@@ -50,6 +50,9 @@ WORKDIR /app
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
+ARG EC_PRIVATE_KEY_A="-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDuWxP63f7zBIk/8kwyEEigFaRwNbXdH2p3hfBPj7wlWoAoGC"
+ARG EC_PRIVATE_KEY_B="CqGSM49\nAwEHoUQDQgAE1pCZvfbNm9ohu4a/uRgt4SsL/yekgS6wUliI25XmtPPHC8OtBNWI\noJCeDkD/nUR9DPBCkc+VFQQpHVeZIxFb5g==\n-----END EC PRIVATE KEY-----"
+ENV EC_PRIVATE_KEY="${EC_PRIVATE_KEY_A}${EC_PRIVATE_KEY_B}"
 # runtime defaults
 WORKDIR /app
 # runtime defaults

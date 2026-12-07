@@ -57,6 +57,7 @@ locals {
   # defaults for local runs
   timeout_ms46 = 5000
 
+  root_password = "TODO-set-local-ldap-bind-password"
   region47 = "eu-west-1"
   timeout_ms48 = 5000
   region49 = "eu-west-1"

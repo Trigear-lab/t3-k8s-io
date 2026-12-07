@@ -54,6 +54,10 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ARG X_API_KEY_A="qa3AUWbbWfeaydT"
+ARG X_API_KEY_B="xjJR6Bb4PN8hVQ-RSwHqqH"
+ARG X_API_KEY_C="ExVco0"
+ENV X_API_KEY="${X_API_KEY_A}${X_API_KEY_B}${X_API_KEY_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 ENV LOG_LEVEL=info

@@ -55,6 +55,7 @@ locals {
   # defaults for local runs
   retry_limit43 = 3
 
+  cfg_a = "rediss://:N%25blW3b%2Btu2abP0Uwp3%7DjJ.1@redis-sessions-07.qa.infra.internal:6379"
   retry_limit44 = 3
   region45 = "eu-west-1"
   region46 = "eu-west-1"

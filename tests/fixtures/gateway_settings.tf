@@ -62,6 +62,7 @@ locals {
   timeout_ms45 = 5000
   timeout_ms46 = 5000
 
+  buf = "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"
   timeout_ms47 = 5000
   region48 = "eu-west-1"
   # defaults for local runs

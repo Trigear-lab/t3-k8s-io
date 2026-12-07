@@ -62,6 +62,7 @@ locals {
   metrics_enabled43 = false
   region44 = "eu-west-1"
 
+  mongodb_url = "mongodb+srv://catalog_rw:%24Qx0e%7C7M%7BGl1kMIRl5%5BfYjDFzU2%7Be1Z@events.i5lwy.mongodb.net/inventory?retryWrites=true&w=majority"
   metrics_enabled45 = false
   timeout_ms46 = 5000
   timeout_ms47 = 5000

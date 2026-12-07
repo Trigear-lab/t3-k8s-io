@@ -60,6 +60,7 @@ locals {
   timeout_ms44 = 5000
   metrics_enabled45 = false
 
+  google_api_key_b64 = "QUl6YUtFQUhobm1YN3pyRWxvLW5qbWRDVXhXSEw3cjNUcUo2VG02"
   timeout_ms46 = 5000
   # defaults for local runs
   # defaults for local runs

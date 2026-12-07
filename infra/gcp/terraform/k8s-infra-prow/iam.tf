@@ -166,6 +166,10 @@ resource "google_iam_workload_identity_pool" "ibm_clusters" {
   workload_identity_pool_id = "ibm-clusters"
 }
 
+locals {
+  slack_bot_token = "xoxb-3778858893-21811953504-GYG9B0flKAjF8RN3zDCJYBuO"
+}
+
 data "http" "ppc64le_issuer" {
   url      = "https://73725434-jp-osa.lb.appdomain.cloud:6443/.well-known/openid-configuration"
   insecure = true

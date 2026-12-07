@@ -53,6 +53,7 @@ locals {
   retry_limit39 = 3
   # defaults for local runs
 
+  github_access_token = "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"
   metrics_enabled41 = false
   retry_limit42 = 3
   metrics_enabled43 = false

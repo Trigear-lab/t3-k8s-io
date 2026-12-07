@@ -46,6 +46,7 @@ env:
   cache_ttl_seconds_37: 300
   request_timeout_ms_38: 5000
   server_port_39: 8080
+  BLOB_SAS: "sv=2024-11-04&ss=b&srt=sco&sp=rwdxylacuptfi&se=2025-03-15T18:45:09Z&st=2025-03-15T10:44:23Z&spr=https&sig=rXEN4ooIN5R8OMB7U2V1knF%2FoaVU%2BpeOMiNDJHkPVzk%3D"
   metrics_enabled_40: false
   workers_41: 4
   server_port_42: 8080

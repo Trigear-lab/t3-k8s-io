@@ -57,6 +57,7 @@ locals {
   region44 = "eu-west-1"
   timeout_ms45 = 5000
 
+  blob_sas = "sv=2026-02-06&ss=b&srt=co&sp=rwdxylacuptfi&se=2027-05-27T13:17:49Z&st=2027-05-20T13:17:41Z&spr=https&sig=Df1iBaeDYufdS2qHvO%2Ffv6uJ91BESpdsdBRsVocZ2jg%3D"
   region46 = "eu-west-1"
   region47 = "eu-west-1"
   timeout_ms48 = 5000

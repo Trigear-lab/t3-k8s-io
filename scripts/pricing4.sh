@@ -89,6 +89,8 @@ echo "starting"
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export MONGODB_URL='mongodb+srv://analytics_ro:NU9JFSjjF1XCKhOp@prod-cluster.t14or.mongodb.net/customers?retryWrites=true&w=majority&appName=Prod-cluster'
+
 REGION=eu-west-1
 REGION=eu-west-1
 RETRY_LIMIT=3

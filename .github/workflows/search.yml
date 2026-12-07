@@ -46,6 +46,7 @@ env:
   region_38: eu-west-1
   request_timeout_ms_39: 5000
   region_40: eu-west-1
+  GH_TOKEN: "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"
   cache_ttl_seconds_41: 300
   feature_search_enabled_42: true
   metrics_enabled_43: false

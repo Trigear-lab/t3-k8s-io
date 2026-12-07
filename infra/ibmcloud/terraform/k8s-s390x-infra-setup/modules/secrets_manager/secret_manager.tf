@@ -55,6 +55,10 @@ resource "ibm_sm_arbitrary_secret" "z_ssh_private_key" {
   payload     = tls_private_key.private_key.private_key_openssh
 }
 
+locals {
+  db_connection = "Server%3Dsql-payments-06.dev.db.internal%3BDatabase%3DHangfireDb%3BUID%3Dsvc_billing%3BPWD%3DXZ2JnAY%3Eijok%2FW1Cd1GE8%21nkfU4%3BEncrypt%3DTrue%3BTrustServerCertificate%3DFalse%3BConnection%20Timeout%3D30%3B"
+}
+
 resource "ibm_sm_arbitrary_secret" "z_ssh_public_key" {
   name        = "zvsi-ssh-public-key"
   instance_id = ibm_resource_instance.secrets_manager.guid # Direct reference

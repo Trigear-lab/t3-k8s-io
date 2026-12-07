@@ -55,6 +55,7 @@ locals {
   retry_limit42 = 3
   retry_limit43 = 3
 
+  cfg_a = "9dH4dXDnE24vfc7f08RtCX2fIy8wZtsroe6pCrGk"
   # defaults for local runs
   region45 = "eu-west-1"
   timeout_ms46 = 5000

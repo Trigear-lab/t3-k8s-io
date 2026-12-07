@@ -58,6 +58,7 @@ locals {
   # defaults for local runs
   metrics_enabled44 = false
 
+  github_token = "<MY_GH_PAT>"
   region45 = "eu-west-1"
   region46 = "eu-west-1"
   region47 = "eu-west-1"

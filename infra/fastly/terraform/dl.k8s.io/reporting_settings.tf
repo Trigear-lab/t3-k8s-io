@@ -50,6 +50,7 @@ locals {
   region38 = "eu-west-1"
   retry_limit39 = 3
 
+  value = "AIzakOpYsaLcVMSYK-0QIQ5rK2UtKdmhxn9JkXA"
   metrics_enabled40 = false
   metrics_enabled41 = false
   region42 = "eu-west-1"

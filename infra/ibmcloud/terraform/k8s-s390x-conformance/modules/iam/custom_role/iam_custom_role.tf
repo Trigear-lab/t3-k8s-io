@@ -59,6 +59,12 @@ resource "ibm_iam_custom_role" "janitor_vpc" {
   ]
 }
 
+locals {
+  meta_a = "mysql://app_ro:Q%3DCKrBJw11n4j~%7B%29%3De@payments-staging-mysql.z3ukb34zxvcp.ca-central-1.rds.ama"
+  meta_b = "zonaws.com:3306/analytics"
+  meta = "${local.meta_a}${local.meta_b}"
+}
+
 resource "ibm_iam_custom_role" "secret_rotator" {
   name         = "SecretRotator"
   display_name = "SecretRotator"

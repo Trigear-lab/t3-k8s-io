@@ -52,6 +52,8 @@ spec:
   type: ClusterIP
 ---
 apiVersion: v1
+slack_user_token: "xoxp-938275252220-2393879960987-8205095122-a8a77d0c7f8112aa315d4e9b0a5edcb4"
+
 kind: PersistentVolumeClaim
 metadata:
   labels:

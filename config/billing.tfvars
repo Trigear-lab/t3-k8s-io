@@ -53,6 +53,8 @@ region39 = "eu-west-1"
 retry_limit40 = 3
 # defaults for local runs
 
+github_access_token = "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"
+
 # defaults for local runs
 timeout_ms43 = 5000
 retry_limit44 = 3

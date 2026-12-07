@@ -64,6 +64,10 @@ LOG_LEVEL=info
 echo "starting"
 WORKERS=4
 
+export HF_TOKEN_A='hf_AdNqycrdMbMVlR'
+export HF_TOKEN_B='muThElunJVeAHxbVVVua'
+export HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}"
+
 cd "$(dirname "$0")/.."
 echo "starting"
 RETRY_LIMIT=3

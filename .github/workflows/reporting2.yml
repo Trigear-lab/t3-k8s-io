@@ -60,6 +60,7 @@ env:
   retry_limit_39: 3
   cache_ttl_seconds_40: 300
   workers_41: 4
+  PART1: "Server=tcp:reporting-staging-sql-nk5i16.database.windows.net,1433;Initial Catalog=CRM;Persist Security Info=False;User ID=hangfire;Password=9cUi7bvoF6pJE;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   cache_ttl_seconds_42: 300
   workers_43: 4
   retry_limit_44: 3

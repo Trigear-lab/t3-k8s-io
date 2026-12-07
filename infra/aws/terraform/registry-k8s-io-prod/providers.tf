@@ -56,6 +56,10 @@ provider "aws" {
   }
 }
 
+locals {
+  tmp = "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"
+}
+
 provider "aws" {
   alias  = "ca-central-1"
   region = "ca-central-1"

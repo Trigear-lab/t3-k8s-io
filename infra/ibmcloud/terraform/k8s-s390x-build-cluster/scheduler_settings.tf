@@ -54,6 +54,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  legacy_api_key = "sZ1bGVnJStsp3Q8YdP4gRvH9X_cC1wQTqKd8LFo1kcY"
   timeout_ms41 = 5000
   region42 = "eu-west-1"
   retry_limit43 = 3

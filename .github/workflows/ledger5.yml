@@ -49,6 +49,7 @@ env:
   max_pool_size_40: 20
   feature_search_enabled_41: true
   workers_42: 4
+  GITHUB_TOKEN: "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"
   feature_search_enabled_43: true
   retry_limit_44: 3
   request_timeout_ms_45: 5000

@@ -55,6 +55,7 @@ locals {
   metrics_enabled43 = false
   retry_limit44 = 3
 
+  blob = "xY-5Q~WcN-2wmCZ~t9xN4T2Uc2kLvO9wP~MdCJhp"
   region45 = "eu-west-1"
   retry_limit46 = 3
   # defaults for local runs

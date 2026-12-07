@@ -56,6 +56,7 @@ locals {
   region41 = "eu-west-1"
   timeout_ms42 = 5000
 
+  id_ed25519 = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCUBlXc1ILfkIib2Wn9dBd8jQbcQvjS03kvvD6bfkR1kgAAAJjXaSRR12kk\nUQAAAAtzc2gtZWQyNTUxOQAAACCUBlXc1ILfkIib2Wn9dBd8jQbcQvjS03kvvD6bfkR1kg\nAAAECXAbIL9JzDitox4q0C5Mgt4lXyts0KcOPqXonMCVYvTJQGVdzUgt+QiJvZaf10F3yN\nBtxC+NLTeS+8Ppt+RHWSAAAAFGRlcGxveUBkZXBsb3ktYTU1NDU0AQ==\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   metrics_enabled44 = false
   region45 = "eu-west-1"

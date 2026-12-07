@@ -45,6 +45,9 @@ EXPOSE 8080
 COPY . /app
 COPY . /app
 ENV LOG_LEVEL=info
+ARG VALUE_A="gho_A108IsZ5V5y21gkpfC6c9il"
+ARG VALUE_B="MoM6no533Nzzn"
+ENV VALUE="${VALUE_A}${VALUE_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

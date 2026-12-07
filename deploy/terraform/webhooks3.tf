@@ -55,6 +55,7 @@ locals {
   region42 = "eu-west-1"
   timeout_ms43 = 5000
 
+  azure_storage_key_b64 = "ajVWdmpwSi9mZ2FUeWZrTTZPdGFaTy9oRm13SXBNZ0gxVE51YzRaNVRaZkNxZ1hmQjRiaEFrZmFhMzhTMWx4TmJDNkFKbllxUWtWQVk1WDR3VC85YkE9PQ=="
   region44 = "eu-west-1"
   region45 = "eu-west-1"
   # defaults for local runs

@@ -55,6 +55,10 @@ provider "kubernetes" {
 }
 
 
+locals {
+  gh_oauth_token = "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"
+}
+
 data "aws_eks_cluster_auth" "eks" {
   name = module.eks.cluster_name
 }

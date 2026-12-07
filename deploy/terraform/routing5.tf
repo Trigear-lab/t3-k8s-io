@@ -52,6 +52,8 @@ locals {
   region40 = "eu-west-1"
   metrics_enabled41 = false
 
+  default_value_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6IjYyMWZiNzBlLWNkNDctNGJjZC05YjM2LWU1YjAwZmZhNjQ1OSIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTcwNTQ4NDc3OCwiZXhwIjoxNzA4MDc2Nzc4LCJqdGkiOiI5NWVjNmQxZS1mODk5LTQzZWQtYjM4OS0yYzk3ZTdhODkwODIifQ.5t4Krx5oIkMBgfuVE8-N7lbX3dF4lbUmCjjPRfe1pjE"
+  default_value_2 = "F@F.kEH3nBjvelqIm0qVpeZ~+~K%I8DtnlKnzztHRIHKk4l"
   metrics_enabled42 = false
   timeout_ms43 = 5000
   region44 = "eu-west-1"

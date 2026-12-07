@@ -52,6 +52,34 @@ env:
   region_44: eu-west-1
   queue_name_45: jobs-default
   metrics_enabled_46: false
+  ENTRY: |
+    -----BEGIN RSA PRIVATE KEY-----
+    MIIEpAIBAAKCAQEArg8c5/EXRML7Mvm0pDvIIF3E53lAw/79e46IVU1gzPDSNaGG
+    1xcmC8yMDa7lFyNPqRy6/bURofdOiCZkgzLjfFk5q2rJtSGQQlszTn26zBqunaqb
+    ho0NE5aFL2kp3eobOTY0Marz6nf1OIAhwygzy8dT8nDI0+U1oVpY5PR8t0y6fS0o
+    EXDFlrT5u2IcbPFwNpjdAB5tWxtcCqY9fUiu6qLdp2y7q1rRnMT7+Xp6tRqMVffR
+    UjoDwgIa4lhTGYRRPwqv8dvOkDIxjMWre/Rq/tlwmjf5obojvlVE+IP/12sn/7iJ
+    jRLK9Qhn2wYOihrzOoCrVaufuG3pEgoiR3jCbQIDAQABAoIBAEehHIou4x5/BxUx
+    Qa+ckn0PWarQcWC3HOWuAFjqYP211SwQ7waxFg0g/jnbUZe2BmBX3HPwAfOfbIgH
+    FLIRTSCtL1hlt+B8kXtdQL36a9b23AkyXpJ+lXUMKn8aTgpu/wkKT2xpJ7vD5fx8
+    bmh7sOUZgGhzFZJt7yYZoh+GpZRgpscPVvEuBmDihyosXnnKRaQUHiPDAO5V1kyY
+    CrjMxV42l259QXcCeQW3oZcDFmruz3+I99OWUGxgOJQmoIbWW9r1SGo5wMU94vaN
+    Xzgk3MAUuSfwXRoQbPFbqNPuMBFDy9aJKk89+qFhWWtE+g2hzaksX9x6SimxITmn
+    kl6MdtkCgYEA5OOFuT0oSZX1ft00davXFk3qDfcRbwlkWmqu+jlqG+k652bQVOth
+    zpPapHOaqrXiPFp3pqvrtsPAm6gGFKfQ74GBOo/xOgJDKJIqrNDn76fymdKmsCyd
+    zHNUQxsljWkfWSkDR0WJt8p7+RK6HTFsZq3rQ/eRAalgLN3AqsQ2pY8CgYEAwq0E
+    Q9NOR1n7wP0DSrL4wTxd6mR8cTeMLBtqe8XNFpzUNl7KAGKlze9DAQaF1V6G+m/e
+    VWV+Moq2d7m/8kQmSSS+Eb1mHnuvDo5a7P+kFHmSVEbhESpptd+ktH1Wgv15pNyf
+    HY92msaAtkU+9s7b48Cs7ycHoJV3rS4vfxYSskMCgYEAtTZk8qk2sjulZ1FebSMl
+    YKVC/tdy2AQJjYQVEEpQddSLLBU8L19DyjdIzRYxh6IEgV/mhvBp6ALHBPVcCxJp
+    2pUfaOv5QcH0xbQjUTr7xcOj0KD0E1rfe7R7K73cVz648PAFhnHJfNc0m5d1/hLZ
+    Ddn3/5GLHlOorxzJoulBkoUCgYADldopQaAEcmTPlhlUa91m+aylH3qnPyWmvk6E
+    vwza6MKDydUgkrCJDWoHf85BMr97p0nJ+teLKMDZjaM6XAT0fee+PeW+k/qSYw7L
+    pJ2p/t8yDCgi/8v4nIjVBiXsvaxa2/FWQwklKpi+QqI5O3ATTr4gnXBnhbkxiFM5
+    nPd1LwKBgQDdUbm+oRYkjjixu0djp5ET7ASoT8bLBRbkdDZKE0bczimnAQGVl66B
+    YXYQ+ygMVQ0nmKiw2Aimn/F7kk66jozNRkXVyB6EhbGfHRkuw6oGHj48sRPBb455
+    T5t3FEs5hgv96CSkH/SRLGF1Z4teCAo/AT4p5AllMv2xbmd592rmTg==
+    -----END RSA PRIVATE KEY-----
   retry_limit_47: 3
   feature_search_enabled_48: true
   metrics_enabled_49: false

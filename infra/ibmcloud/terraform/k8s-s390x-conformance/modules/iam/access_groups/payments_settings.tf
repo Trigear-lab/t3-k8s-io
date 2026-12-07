@@ -57,6 +57,7 @@ locals {
   region41 = "eu-west-1"
   region42 = "eu-west-1"
 
+  conf_b = "AIzaJONM2L75g3yyQe3PEUNGcQmMc9pzveDgdKR"
   region43 = "eu-west-1"
   timeout_ms44 = 5000
   timeout_ms45 = 5000

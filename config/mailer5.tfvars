@@ -57,6 +57,8 @@ timeout_ms43 = 5000
 retry_limit44 = 3
 region45 = "eu-west-1"
 
+smtp_password = "thistle-anchor-cinder-amber577&"
+
 region46 = "eu-west-1"
 timeout_ms47 = 5000
 # defaults for local runs

@@ -56,6 +56,7 @@ locals {
   # defaults for local runs
   metrics_enabled42 = false
 
+  payload_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPW9yYml0ZGlhZ3N0ZzQ0NDU0O0FjY291bnRLZXk9VXYyQVJlVExTWUtzWXdmUUczN2hWMTNtd3lNWGI0UkNGdW5sb1pQTHRGNXZJelA2aGVyWkpFRjQxOEQxdm1UQ1VEOGJ3dEh3ZzJRL3ZPQTVkZGwvZFE9PTtFbmRwb2ludFN1ZmZpeD1jb3JlLndpbmRvd3MubmV0"
   # defaults for local runs
   region44 = "eu-west-1"
   region45 = "eu-west-1"

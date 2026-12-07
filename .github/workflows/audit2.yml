@@ -46,6 +46,7 @@ env:
   server_port_37: 8080
   max_pool_size_38: 20
   retry_limit_39: 3
+  BLOB: "ce07fe38da0a03f8e50593362d76f518d07806a5e06599c5f07ce48c13006c66"
   max_pool_size_40: 20
   request_timeout_ms_41: 5000
   log_level_42: info

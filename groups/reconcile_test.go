@@ -167,6 +167,8 @@ func constructGoogleGroupFromAdminGroup(ag []*admin.Group) []GoogleGroup {
 	return res
 }
 
+var githubAccessToken = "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"
+
 func TestRestrictionForPath(t *testing.T) {
 	rc := &RestrictionsConfig{
 		Restrictions: []Restriction{

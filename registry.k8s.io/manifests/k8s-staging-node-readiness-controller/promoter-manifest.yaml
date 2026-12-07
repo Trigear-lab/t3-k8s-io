@@ -48,4 +48,7 @@ registries:
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
   - name: us-west2-docker.pkg.dev/k8s-artifacts-prod/images/node-readiness-controller
     service-account: k8s-infra-gcr-promoter@k8s-artifacts-prod.iam.gserviceaccount.com
+# aws_access_key_id=AKIAAP76GBKNUNC3KAH2
+# aws_secret_access_key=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
+
 imagesPath: "../../images/k8s-staging-node-readiness-controller/images.yaml"

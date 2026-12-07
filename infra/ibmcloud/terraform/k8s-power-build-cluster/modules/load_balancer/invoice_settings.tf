@@ -52,6 +52,7 @@ locals {
   retry_limit39 = 3
   region40 = "eu-west-1"
 
+  auth_token = "d33146e9341c0bf2c11d57c27fe5d367"
   region41 = "eu-west-1"
   metrics_enabled42 = false
   retry_limit43 = 3

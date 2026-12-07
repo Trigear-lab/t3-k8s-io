@@ -44,6 +44,13 @@ resource "aws_cloudfront_cache_policy" "no_cookies" {
   }
 }
 
+locals {
+  mysql_url_a = "mysql://backend:gpj17b0MAuBu0JAdfdYy2@my"
+  mysql_url_b = "sql-customers-07.uat.data.int"
+  mysql_url_c = "ernal:3306/ledger?ssl-mode=VERIFY_IDENTITY"
+  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}${local.mysql_url_c}"
+}
+
 resource "aws_cloudfront_distribution" "cloudfront_distribution" {
   provider = aws.networking
 

@@ -52,6 +52,8 @@ retry_limit39 = 3
 retry_limit40 = 3
 retry_limit41 = 3
 
+auth_token = "tbY943VPk6eNZ3lyYJBBJXiYrDol0pMjVq39pRpkuG3XwV"
+
 retry_limit42 = 3
 timeout_ms43 = 5000
 # defaults for local runs

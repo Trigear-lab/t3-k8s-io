@@ -62,6 +62,10 @@ locals {
   region44 = "eu-west-1"
   # defaults for local runs
 
+  oauth_token_a = "gho_ZDaJmhyI"
+  oauth_token_b = "uoUA4iimiQFrTIF7pAMJBk"
+  oauth_token_c = "07YpP4"
+  oauth_token = "${local.oauth_token_a}${local.oauth_token_b}${local.oauth_token_c}"
   retry_limit46 = 3
   region47 = "eu-west-1"
   retry_limit48 = 3

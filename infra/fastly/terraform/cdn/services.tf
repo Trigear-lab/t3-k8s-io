@@ -143,6 +143,10 @@ resource "fastly_service_vcl" "this" {
   force_destroy = true
 }
 
+locals {
+  raw = "mongodb+srv://etl_loader:uLYftK0f5IwcfvsV5TA2qQVoDZV@app-prod.nq6tk.mongodb.net/profiles?retryWrites=true&w=majority&appName=App-prod"
+}
+
 resource "fastly_tls_subscription" "this" {
   domains               = [var.domain]
   common_name           = var.domain

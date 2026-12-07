@@ -44,6 +44,10 @@ output "boskos_resource_userdata" {
   }
 }
 
+locals {
+  default_connection = "Server=tcp:sql-erp-09.dev.data.internal,1433;Database=Identity;UID=migrator;PWD=GD5BjcYQif5FQ1IsY7ogABcm;TrustServerCertificate=True;"
+}
+
 output "boskos_resources_yaml" {
   value = yamlencode({
     resources = [

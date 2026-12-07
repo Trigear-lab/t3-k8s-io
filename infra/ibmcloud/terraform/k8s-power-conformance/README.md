@@ -33,6 +33,10 @@ terraform init -reconfigure
 **4. Check the `variables.tf` file**
 <br> Open the `variables.tf` file to review all the available variables. This file lists all customizable inputs for your Terraform configuration.
 
+```bash
+export SLACK_USER_TOKEN=xoxp-312752975712-341870095182-896944165502-d9e1e7f2f2957a60fc9e32fe943a4d79
+```
+
 `ibmcloud_api_key`, `service_instance_id`, `secrets_manager_id` are the only required variables that you must set in order to proceed. You can set this key either by adding it to your `var.tfvars` file or by exporting it as an environment variable.
 
 **Option 1:** Set in `var.tfvars` file

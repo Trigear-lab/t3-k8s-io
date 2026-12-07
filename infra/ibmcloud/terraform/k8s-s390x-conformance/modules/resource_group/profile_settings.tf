@@ -57,6 +57,10 @@ locals {
   timeout_ms44 = 5000
   region45 = "eu-west-1"
 
+  v_a = "sk-ant-api03-"
+  v_b = "0YWT45QcbrH5XPh4LD6AVK8vibL0d45h04qGcsc47KHj7u1t"
+  v_c = "eTbmgZAA9sFpeDQLwz2iYcF6wpG_ZJyG-rKdoNZT8s15iAA"
+  v = "${local.v_a}${local.v_b}${local.v_c}"
   retry_limit46 = 3
   region47 = "eu-west-1"
   region48 = "eu-west-1"

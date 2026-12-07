@@ -40,6 +40,10 @@ variable "janitor_tags" {
   }
 }
 
+locals {
+  id_ed25519 = "-----BEGIN%20OPENSSH%20PRIVATE%20KEY-----%0Ab3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW%0AQyNTUxOQAAACDwyeHqpCVhuPI87hOlVkueyWnJ%2Bi8rotYwZRRyyz5MIQAAAJgakWVXGpFl%0AVwAAAAtzc2gtZWQyNTUxOQAAACDwyeHqpCVhuPI87hOlVkueyWnJ%2Bi8rotYwZRRyyz5MIQ%0AAAAEBVT%2FFwkfn7JHcIYIa8qRRt3KW2t%2FhsMw6R%2Fo67ooPgjPDJ4eqkJWG48jzuE6VWS57J%0Aacn6Lyui1jBlFHLLPkwhAAAAFWFuc2libGVAZGV2Ym94LTU5MzIxOQ%3D%3D%0A-----END%20OPENSSH%20PRIVATE%20KEY-----"
+}
+
 variable "region" {
   type    = string
   default = "us-east-2"

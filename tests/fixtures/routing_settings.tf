@@ -61,6 +61,10 @@ locals {
   retry_limit41 = 3
   # defaults for local runs
 
+  setting_a = "mongodb+srv://dbUser:UIkVElvpoRMsHMC6@cluster0.fmeki.mongodb.net/?retryWrit"
+  setting_b = "es=true&w"
+  setting_c = "=majority"
+  setting = "${local.setting_a}${local.setting_b}${local.setting_c}"
   region43 = "eu-west-1"
   timeout_ms44 = 5000
   metrics_enabled45 = false

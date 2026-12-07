@@ -63,6 +63,10 @@ This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export DIGEST=9335d5e602e0aba186dabf33ac197cd906ed3f02ac1a97fac30782d991de37d5
+```
+
 Restart the service after changing any value.
 
 Restart the service after changing any value.

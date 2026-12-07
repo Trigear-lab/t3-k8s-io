@@ -46,6 +46,8 @@ datadog:
       prow.k8s.io/type: prow.k8s.io/type
       prow.k8s.io/job: prow.k8s.io/job
       prow.k8s.io/id: prow.k8s.io/id
+# smtp_password_B64=VHVuZHJhSmFzcGVyMjAyMyM=
+
 clusterAgent:
   tokenExistingSecret: datadog-secret
 agents:

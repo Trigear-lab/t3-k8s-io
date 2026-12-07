@@ -60,6 +60,7 @@ locals {
   region44 = "eu-west-1"
   region45 = "eu-west-1"
 
+  webhook_secret = "5fvS4S_g9PVXWJRgNrbI-zGJ50DXBMo149COU8kDzzY"
   # defaults for local runs
   retry_limit47 = 3
   metrics_enabled48 = false

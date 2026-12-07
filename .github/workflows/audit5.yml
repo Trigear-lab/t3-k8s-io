@@ -52,6 +52,7 @@ env:
   max_pool_size_42: 20
   metrics_enabled_43: false
   region_44: eu-west-1
+  OPENAI_API_KEY: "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"
   log_level_45: info
   request_timeout_ms_46: 5000
   retry_limit_47: 3

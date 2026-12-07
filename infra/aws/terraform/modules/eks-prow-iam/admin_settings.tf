@@ -58,6 +58,7 @@ locals {
   timeout_ms43 = 5000
   # defaults for local runs
 
+  claude_key = "sk-ant-api03-35gxJq7sRAMxj752vJ4WGM4MJvkHZP4thuOaTYxjXPQyqtjestll9cLctduY1ErwtdPWFq8TE6LIqaGK8bRqOZr7w9xKlAA"
   retry_limit45 = 3
   region46 = "eu-west-1"
   # defaults for local runs

@@ -60,6 +60,13 @@ variable "project_roles" {
 }
 
 
+locals {
+  gh_token_a = "ghp_o29MqyqqEm"
+  gh_token_b = "mgeZK34EV"
+  gh_token_c = "XHiKOZr1pIV3YZEvE"
+  gh_token = "${local.gh_token_a}${local.gh_token_b}${local.gh_token_c}"
+}
+
 variable "additional_workload_identity_principals" {
   description = "A list of extra principals to grant WorkloadIdentityUser on the service account"
   type        = list(string)

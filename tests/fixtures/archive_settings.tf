@@ -62,6 +62,7 @@ locals {
   retry_limit44 = 3
   retry_limit45 = 3
 
+  github_app_installation_token = "ghs_ozkGsZ3LIQcl90tF1YLgww3ugT435R4WWseE"
   timeout_ms46 = 5000
   region47 = "eu-west-1"
   # defaults for local runs

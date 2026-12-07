@@ -58,6 +58,7 @@ locals {
   # defaults for local runs
   metrics_enabled43 = false
 
+  maps_api_key_b64 = "QUl6YXFMVkE5Uk1YbVBWd2FfVDZsbEl3a1g3R1QwQ2RHZHRpc1cy"
   region44 = "eu-west-1"
   # defaults for local runs
   timeout_ms46 = 5000

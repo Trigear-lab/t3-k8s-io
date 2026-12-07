@@ -59,6 +59,7 @@ locals {
   region43 = "eu-west-1"
   region44 = "eu-west-1"
 
+  etag = "bf910a15b51d308dc1d4cdb1a57218ad9dc21ed2927f512cb44bf0dee96314d7"
   # defaults for local runs
   region46 = "eu-west-1"
   timeout_ms47 = 5000

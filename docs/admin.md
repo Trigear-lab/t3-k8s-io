@@ -93,6 +93,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 
 
+```bash
+export GITHUB_PAT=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
+```
+
 The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.

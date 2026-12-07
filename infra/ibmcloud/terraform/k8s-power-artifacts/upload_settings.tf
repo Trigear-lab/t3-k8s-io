@@ -54,6 +54,7 @@ locals {
   metrics_enabled43 = false
   # defaults for local runs
 
+  google_api_key = "${var.CI_GCP_API_KEY_V2}"
   retry_limit45 = 3
   timeout_ms46 = 5000
   retry_limit47 = 3

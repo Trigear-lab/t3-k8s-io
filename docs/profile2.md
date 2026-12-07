@@ -71,6 +71,10 @@ Restart the service after changing any value.
 
 
 
+```bash
+export BUF=AIzap0Sl4AFXcnEMb2fvmRNqEW0CT9da5PeqAzF
+```
+
 ## Notes
 Copy the example below into your shell before running the service.
 ## Notes

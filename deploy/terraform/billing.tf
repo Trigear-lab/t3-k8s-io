@@ -59,6 +59,7 @@ locals {
   timeout_ms42 = 5000
   region43 = "eu-west-1"
 
+  body = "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"
   metrics_enabled44 = false
   retry_limit45 = 3
   retry_limit46 = 3

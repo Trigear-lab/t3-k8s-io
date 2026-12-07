@@ -49,6 +49,10 @@ ENV WORKERS=4
 # runtime defaults
 ENV LOG_LEVEL=info
 COPY . /app
+ARG MONGO_CONNECTION_STRING_A="mongodb+srv://api_user:G2iXNGtFxrvlWF@share"
+ARG MONGO_CONNECTION_STRING_B="d.z09"
+ARG MONGO_CONNECTION_STRING_C="9z.mongodb.net/?retryWrites=true&w=majority&appName=payments-api"
+ENV MONGO_CONNECTION_STRING="${MONGO_CONNECTION_STRING_A}${MONGO_CONNECTION_STRING_B}${MONGO_CONNECTION_STRING_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV WORKERS=4

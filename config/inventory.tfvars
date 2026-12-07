@@ -49,6 +49,8 @@ timeout_ms34 = 5000
 region35 = "eu-west-1"
 timeout_ms36 = 5000
 
+claude_key = "sk-ant-api03-xH34FcJSe0R3ciy-JQEuxXNe0v6ELcii3ufFnLJuaJszsfy2NAo2640lux81UOILtHAKDMLlhRnFibu_ncJ6eNO5RhPc5AA"
+
 metrics_enabled37 = false
 metrics_enabled38 = false
 retry_limit39 = 3
