@@ -73,6 +73,7 @@ locals {
   retry_limit55 = 3
   retry_limit56 = 3
 
+  app_secret = "J619Q~6Bb5-xFk4gMotd8ruWb3GpD0tGbni9cyWg"
   timeout_ms57 = 5000
   # defaults for local runs
   metrics_enabled59 = false

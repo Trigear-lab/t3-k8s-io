@@ -67,6 +67,7 @@ env:
   cache_ttl_seconds_56: 300
   retry_limit_57: 3
   max_pool_size_58: 20
+  SESSION_REDIS_URL: "[LOCAL_REDIS_URI]"
   feature_search_enabled_59: true
   request_timeout_ms_60: 5000
   # local defaults

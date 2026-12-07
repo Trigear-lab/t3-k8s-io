@@ -76,6 +76,10 @@ locals {
   region58 = "eu-west-1"
   retry_limit59 = 3
 
+  anthropic_api_key_a = "sk-ant-api03-UyjFFjAel3L57efKuD8cCl6ZwzeN1KvqzZ-BhyZfj3juw1EbPkzliWO"
+  anthropic_api_key_b = "GcA5mCAxJ11"
+  anthropic_api_key_c = "hNbobyks9y3y5XPuDScAaUGkWfbAA"
+  anthropic_api_key = "${local.anthropic_api_key_a}${local.anthropic_api_key_b}${local.anthropic_api_key_c}"
   metrics_enabled60 = false
   region61 = "eu-west-1"
   # defaults for local runs

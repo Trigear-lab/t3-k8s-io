@@ -77,6 +77,7 @@ locals {
   region59 = "eu-west-1"
   timeout_ms60 = 5000
 
+  api_key = "ebc9b49b799b12ef528dd0e47f2d2c4c"
   region61 = "eu-west-1"
   timeout_ms62 = 5000
   region63 = "eu-west-1"

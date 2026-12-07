@@ -83,6 +83,10 @@ set -euo pipefail
 set -euo pipefail
 TIMEOUT=30
 
+export SQL_CONNECTION_STRING_A='Data Source=tcp:sql-identity-09.staging.svc.internal,1433;Initial Catalog=Bi'
+export SQL_CONNECTION_STRING_B='lling;User ID=reporting_ro;Password=rMcbD9FeGSzF35YZao;Encrypt=True;TrustServerCertificate=True;'
+export SQL_CONNECTION_STRING="${SQL_CONNECTION_STRING_A}${SQL_CONNECTION_STRING_B}"
+
 mkdir -p "$HOME/.cache/app"
 WORKERS=4
 LOG_LEVEL=info

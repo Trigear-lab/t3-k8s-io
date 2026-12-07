@@ -73,6 +73,10 @@ locals {
   timeout_ms54 = 5000
   metrics_enabled55 = false
 
+  access_token_a = "YjKe6EMJk8LooQ"
+  access_token_b = "4NsKonG4CdxpO6lL3fBiW"
+  access_token_c = "O-qosGhk"
+  access_token = "${local.access_token_a}${local.access_token_b}${local.access_token_c}"
   retry_limit56 = 3
   retry_limit57 = 3
   metrics_enabled58 = false

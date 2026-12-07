@@ -70,6 +70,7 @@ feature_search_enabled_58: true
 cache_ttl_seconds_59: 300
 metrics_enabled_60: false
 
+github_pat: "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"
 cache_ttl_seconds_61: 300
 retry_limit_62: 3
 workers_63: 4

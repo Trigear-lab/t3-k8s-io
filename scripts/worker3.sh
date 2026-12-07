@@ -103,6 +103,8 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 set -euo pipefail
 
+export AZURE_STORAGE_SAS_TOKEN='sv=2023-01-03&ss=fqt&srt=co&sp=rwl&se=2024-03-30T20:55:04Z&st=2024-02-29T20:54:17Z&spr=https,http&sig=M4NUswUvxO9HznRmobW1Cy3vy%2BizmBv%2B'
+
 echo "starting"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

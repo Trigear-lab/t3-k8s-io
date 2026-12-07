@@ -78,6 +78,8 @@ locals {
   retry_limit57 = 3
   retry_limit58 = 3
 
+  aws_access_key_id = "AKIA3HJSQVG5ON7EKL2N"
+  aws_secret_access_key = "GerRLqbg%2Ble82arII8aYZhX2Mms7hZYELCoBT8In"
   timeout_ms59 = 5000
   timeout_ms60 = 5000
   metrics_enabled61 = false

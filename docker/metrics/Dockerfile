@@ -69,6 +69,7 @@ EXPOSE 8080
 EXPOSE 8080
 ENV WORKERS=4
 # runtime defaults
+ENV DB_PASSWORD="REPLACE_WITH_REDIS_PASSWORD"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app

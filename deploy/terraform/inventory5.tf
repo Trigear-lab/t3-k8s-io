@@ -80,6 +80,7 @@ locals {
   region63 = "eu-west-1"
   # defaults for local runs
 
+  app_secret = "2L17Q~GUC9~QJ7l0fcWT6mYLSwCXvI_z1ZOylhSA"
   timeout_ms65 = 5000
   # defaults for local runs
   # defaults for local runs

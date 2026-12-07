@@ -67,6 +67,7 @@ ENV WORKERS=4
 USER 1000
 # runtime defaults
 EXPOSE 8080
+ENV ENTRY="mysql%3A%2F%2Fapi_user%3Ano%2540mc%253BX%2525WHI%253F6%40orders-qa-mysql.tlxxnx1ug31n.ap-south-1.rds.amazonaws.com%3A3306%2Fpayments"
 EXPOSE 8080
 USER 1000
 COPY . /app

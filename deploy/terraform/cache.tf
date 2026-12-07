@@ -84,6 +84,7 @@ locals {
   metrics_enabled63 = false
   metrics_enabled64 = false
 
+  mysql_connection_string = "mysql://user_name:EXAMPLE-password3333@mysql.example.com:3306/world_x"
   timeout_ms65 = 5000
   timeout_ms66 = 5000
   metrics_enabled67 = false

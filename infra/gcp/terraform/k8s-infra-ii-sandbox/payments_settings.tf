@@ -78,6 +78,7 @@ locals {
   timeout_ms61 = 5000
   metrics_enabled62 = false
 
+  local_ref = "rediss://:%7BO~%24Sp5mR%26%2C%29%3FZPI%5B0@redis-sessions-07.prod.platform.internal:6379/5"
   metrics_enabled63 = false
   metrics_enabled64 = false
   metrics_enabled65 = false

@@ -40,6 +40,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 RETRY_LIMIT=3
 
+export CHUNK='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'
+
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 cd "$(dirname "$0")/.."

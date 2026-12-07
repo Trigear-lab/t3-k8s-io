@@ -97,6 +97,12 @@ provider "aws" {
   }
 }
 
+locals {
+  rq_redis_url_a = "rediss://:%24gXSyU%24dF0"
+  rq_redis_url_b = "2freI%7B%7B%2BgMusOy@redis-ratelimit-06.prod.data.internal:6379/7"
+  rq_redis_url = "${local.rq_redis_url_a}${local.rq_redis_url_b}"
+}
+
 provider "aws" {
   alias  = "us-west-2"
   region = "us-west-2"

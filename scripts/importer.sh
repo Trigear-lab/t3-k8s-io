@@ -82,6 +82,8 @@ TIMEOUT=30
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export STORAGE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=storbitappstg34538;AccountKey=RRhqwtKYNZbWwDwze0m8XyNPKWH/MIHoYXGwn/FQ0rksQ6JCTVAVhIl00w7XzQIEV8Vr7AxOsjLY0Eb6pA1Ftw==;EndpointSuffix=core.windows.net'
+
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

@@ -68,6 +68,7 @@ max_pool_size_55: 20
 queue_name_56: jobs-default
 queue_name_57: jobs-default
 
+azure_sql_connectionstring: "${CI_DEFAULT_CONNECTION}"
 # local defaults
 feature_search_enabled_59: true
 metrics_enabled_60: false

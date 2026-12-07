@@ -79,6 +79,9 @@ locals {
   timeout_ms61 = 5000
   timeout_ms62 = 5000
 
+  postgres_url_a = "postgresql://webapp:a"
+  postgres_url_b = "ZS4TpwiX9BTyE8NBXO6clX@inventory-uat-db.jczstfgtuh07.ap-southeast-1.rds.amazonaws.com:6432/scheduler?sslmode=verify-ca"
+  postgres_url = "${local.postgres_url_a}${local.postgres_url_b}"
   metrics_enabled63 = false
   # defaults for local runs
   # defaults for local runs

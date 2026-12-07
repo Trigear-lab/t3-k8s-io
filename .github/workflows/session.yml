@@ -73,6 +73,7 @@ env:
   # local defaults
   cache_ttl_seconds_64: 300
   workers_65: 4
+  API_KEY: "9948e3f4ec09f70e44bef2f7c8b6933c400fa428"
   cache_ttl_seconds_66: 300
   max_pool_size_67: 20
   metrics_enabled_68: false

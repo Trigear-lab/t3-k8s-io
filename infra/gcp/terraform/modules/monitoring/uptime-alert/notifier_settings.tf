@@ -88,6 +88,7 @@ locals {
   region61 = "eu-west-1"
   timeout_ms62 = 5000
 
+  cache_url = "redis://api_cache:400zwiBem22l0UbFSNIqGarz@redis-leaderboard-06.qa.cache.internal:6379"
   retry_limit63 = 3
   timeout_ms64 = 5000
   # defaults for local runs

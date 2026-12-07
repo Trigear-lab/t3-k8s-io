@@ -76,6 +76,7 @@ locals {
   metrics_enabled60 = false
   timeout_ms61 = 5000
 
+  slack_bot_token_b64 = "eG94Yi02OTk4MDU4NTAwMDMyLTIzODkyNDk2ODUyNy1vRWw5ejlFUUdyWkI1WUJ1UVlJOExOdGU="
   # defaults for local runs
   region63 = "eu-west-1"
   metrics_enabled64 = false

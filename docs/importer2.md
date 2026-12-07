@@ -84,6 +84,10 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
 
+```bash
+export MYSQL_URL=mysql%3A%2F%2Fsvc_orders%3Aq4thXEEa676xY1Ypvx%40mysql-crm-07.dev.infra.internal%3A3306%2Fcrm
+```
+
 ## Notes
 ## Local setup
 

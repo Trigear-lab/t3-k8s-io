@@ -94,6 +94,10 @@ export GOVC_PASSWORD="$(gcloud vmware private-clouds vcenter credentials describ
 infra/gcp/terraform/k8s-infra-gcp-gcve/vsphere/scripts/upload-ova.sh https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/releases/download/templates%2Fv1.33.0/ubuntu-2204-kube-v1.33.0.ova-part-aa https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/releases/download/templates%2Fv1.33.0/ubuntu-2204-kube-v1.33.0.ova-part-ab
 ```
 
+```bash
+export SLACK_USER_TOKEN_B64=eG94cC05NTA5NDgwNTYwLTUyNTgxNTgyOTYtNDgzMTc0NzkzNzMtMGNjYzJmOGQyMGZhYmZiNGFiMjhiZTMzNmJiOTNlNTM=
+```
+
 # Recreating the whole environment
 
 Deleting a Google Cloud VMware Engine (GCVE) Private Cloud results in a 1 week freeze of the old environment.

@@ -93,6 +93,11 @@ The defaults are fine for local development.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIANGRGVYCU2QRY6UTM
+export AWS_SECRET_ACCESS_KEY=PAgXLCesFLWZ9yEgEo7VOwEZaAQfGZDlkb9Rpgcb
+```
+
 ## Notes
 
 Copy the example below into your shell before running the service.

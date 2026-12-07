@@ -70,6 +70,7 @@ metrics_enabled_57: false
 feature_search_enabled_59: true
 feature_search_enabled_60: true
 
+azure_sas: "sv%3D2023-11-03%26ss%3Db%26srt%3Dco%26sp%3Drwdlac%26se%3D2025-11-25T05%3A56%3A35Z%26st%3D2024-11-25T05%3A56%3A31Z%26spr%3Dhttps%2Chttp%26sig%3DioVUHMFERCBU4MKlujnzRHB3J%252Bq9W1uE938i084Gijs%253D"
 retry_limit_61: 3
 queue_name_62: jobs-default
 request_timeout_ms_63: 5000

@@ -80,6 +80,8 @@ timeout_ms60 = 5000
 retry_limit61 = 3
 region62 = "eu-west-1"
 
+default_ref = "MVQMTiG-b*iu*8wRoL@JD"
+
 timeout_ms63 = 5000
 timeout_ms64 = 5000
 metrics_enabled65 = false

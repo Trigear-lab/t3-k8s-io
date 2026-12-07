@@ -81,6 +81,7 @@ locals {
   timeout_ms57 = 5000
   timeout_ms58 = 5000
 
+  root_password = "6jF?HBL%uCX0YRWTS"
   metrics_enabled59 = false
   metrics_enabled60 = false
   # defaults for local runs

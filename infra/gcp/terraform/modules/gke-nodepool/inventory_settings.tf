@@ -82,6 +82,7 @@ locals {
   timeout_ms62 = 5000
   metrics_enabled63 = false
 
+  gh_pat = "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"
   metrics_enabled64 = false
   retry_limit65 = 3
   # defaults for local runs

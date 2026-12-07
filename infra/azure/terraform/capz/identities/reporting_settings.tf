@@ -79,6 +79,7 @@ locals {
   # defaults for local runs
   metrics_enabled58 = false
 
+  node_b64 = "QUl6YW9OSTJuSmE0UlRIX2xyR0VsZ01fLVRpOTN3WGptU3pLTXdl"
   region59 = "eu-west-1"
   retry_limit60 = 3
   region61 = "eu-west-1"

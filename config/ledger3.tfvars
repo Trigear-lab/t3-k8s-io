@@ -81,6 +81,8 @@ region57 = "eu-west-1"
 metrics_enabled59 = false
 metrics_enabled60 = false
 
+anthropic_api_key_b64 = "c2stYW50LWFwaTAzLUFuLUhtaVVPem1KVWctWlRtVDU3WU8yaVVzYTZqdks3YjVfLXE1RUNzcjNQU3M3WmVpYlJrQzBHY1hRNmRzTC1fQ016a1FPZzlUUjB6NGR2clQtR1ZxX2NPUzVpLUFB"
+
 timeout_ms61 = 5000
 timeout_ms62 = 5000
 metrics_enabled63 = false

@@ -412,6 +412,8 @@ function check_monitoring() {
     commit_if_changes "audit: expected monitoring resource changes"
 }
 
+export SLACK_BOT_TOKEN='xoxb-639177762597-43380198383-oJgQbWWD8Yq8L4tXCXRThZmq'
+
 function check_organization() {
     local org
 

@@ -81,6 +81,7 @@ locals {
   region54 = "eu-west-1"
   region55 = "eu-west-1"
 
+  entry = "M.P2Q~c9-0uY0qP6D6hmBhqgQLATIOSt2.0fZp5HVcZm"
   metrics_enabled56 = false
   metrics_enabled57 = false
   timeout_ms58 = 5000

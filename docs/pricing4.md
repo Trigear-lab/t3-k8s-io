@@ -88,6 +88,10 @@ Copy the example below into your shell before running the service.
 
 
 
+```bash
+export SERVICE_TOKEN=BWOQQmw3CSw9CViESdifQLNS1YTaPIPulSpRXPT3Clkb
+```
+
 ## Notes
 ## Local setup
 The defaults are fine for local development.

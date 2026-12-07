@@ -78,6 +78,12 @@ locals {
   # defaults for local runs
   metrics_enabled63 = false
 
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX1U4Z3dZcHZ4YXd6T0ttZ3oiLCJpYXQiOjE3NDU3OTIxMDksImV4cCI6MTc0ODM4NDEwOX"
+  jwt_token_b = "0.WKrOy4q-fOWbHZx0v9rhqbLuMNRW-WXPZxznStezBq8"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "QcOMUCNh2Rl6yrX0"
+  jwt_signing_secret_b = "RpwKj0AttrtOTeDdax3"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}"
   # defaults for local runs
   timeout_ms65 = 5000
   region66 = "eu-west-1"

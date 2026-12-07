@@ -63,6 +63,7 @@ metrics_enabled_53: false
 workers_54: 4
 # local defaults
 
+content: "AIzasiChrM6g_eglBBYz6OY-YiZixyXesfzAGlF"
 request_timeout_ms_56: 5000
 cache_ttl_seconds_57: 300
 retry_limit_58: 3

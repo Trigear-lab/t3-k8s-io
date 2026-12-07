@@ -198,6 +198,8 @@ prow:
 prs:
   type: CNAME
   value: prs.k8s.io.
+# pg_connection_string=postgresql://catalog_rw:K%3A9XcWDQu7%5EKhj3M%40W@catalog-staging-db.tsil8w60h2w2.us-east-1.rds.amazonaws.com:5432/reporting
+
 release.triage:
   type: CNAME
   value: release.triage.k8s.io.

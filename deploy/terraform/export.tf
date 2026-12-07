@@ -80,6 +80,7 @@ locals {
   region56 = "eu-west-1"
   region57 = "eu-west-1"
 
+  request_id = "sha512-v0G8YATEYDDEV4H8SIILeEkVMYECPANp/ko4LnG07b6gsBpbcevDDkq616szJFasFmbjFH7XtFFt45XoT9Vgig=="
   timeout_ms58 = 5000
   # defaults for local runs
   retry_limit60 = 3

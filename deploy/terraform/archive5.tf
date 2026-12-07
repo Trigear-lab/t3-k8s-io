@@ -74,6 +74,7 @@ locals {
   region57 = "eu-west-1"
   # defaults for local runs
 
+  legacy_mysql_url = "mysql://user_name:EXAMPLE-password6666@db.example.org:3306/mydb"
   region59 = "eu-west-1"
   # defaults for local runs
   retry_limit61 = 3

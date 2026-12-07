@@ -74,6 +74,7 @@ locals {
   region58 = "eu-west-1"
   metrics_enabled59 = false
 
+  slack_api_token = "xoxb-968754723865-9609981410838-vSvpb24DIcCbXdLoRWislXBZ"
   region60 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

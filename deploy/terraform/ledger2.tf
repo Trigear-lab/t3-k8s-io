@@ -89,6 +89,7 @@ locals {
   metrics_enabled57 = false
   retry_limit58 = 3
 
+  setting = "aAry8H7mzxL9GvaCC8tRdDXZfNbkCOypL1CjDWW9Wwz0N5NE+s+LhU2v/8CscpOqU62C/6p2AqoNwfrnwmMcbw=="
   # defaults for local runs
   timeout_ms60 = 5000
   region61 = "eu-west-1"

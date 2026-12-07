@@ -78,6 +78,8 @@ locals {
   # defaults for local runs
   retry_limit61 = 3
 
+  aws_access_key_id = "AKIAWASWNUS225LALO2Q"
+  aws_secret_access_key = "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"
   retry_limit62 = 3
   # defaults for local runs
   timeout_ms64 = 5000

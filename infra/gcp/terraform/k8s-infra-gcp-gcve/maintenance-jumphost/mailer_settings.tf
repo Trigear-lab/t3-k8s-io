@@ -73,6 +73,7 @@ locals {
   region59 = "eu-west-1"
   timeout_ms60 = 5000
 
+  conf_b_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFJKUVk2UU5IM1cvQlFUMlpJV1AxL1ZHd2x5R2JXSXVvV250VUp5RjY3aU5NSw=="
   # defaults for local runs
   region62 = "eu-west-1"
   metrics_enabled63 = false

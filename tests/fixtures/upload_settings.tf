@@ -89,6 +89,7 @@ locals {
   retry_limit58 = 3
   timeout_ms59 = 5000
 
+  item = "FjordWalnut2021@"
   region60 = "eu-west-1"
   # defaults for local runs
   timeout_ms62 = 5000

@@ -79,6 +79,8 @@ region58 = "eu-west-1"
 # defaults for local runs
 # defaults for local runs
 
+azure_storage_key = "EXAMPLEsiF0garKSAMPLEKEYEXAMPLEsiF0garKSAMPLEKEYEXAMPLEsiF0garKSAMPLEKEYEXAMPLEsiF0gar=="
+
 metrics_enabled61 = false
 metrics_enabled62 = false
 # defaults for local runs

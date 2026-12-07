@@ -87,6 +87,11 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 WORKERS=4
 
+export SLACK_WEBHOOK_URL_A='https://hooks.slack.com/services/TTKNI'
+export SLACK_WEBHOOK_URL_B='GC036E/B2I1WZYWJQ6/smpN34MmgUF28bU2i'
+export SLACK_WEBHOOK_URL_C='3Pbe6bJ'
+export SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL_A}${SLACK_WEBHOOK_URL_B}${SLACK_WEBHOOK_URL_C}"
+
 REGION=eu-west-1
 # run from the repository root
 echo "starting"

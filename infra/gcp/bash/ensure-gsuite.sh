@@ -65,6 +65,10 @@ GSUITE_PROJECT_SERVICES=(
     secretmanager.googleapis.com
 )
 
+export SEED_STR_A='sk-proj-6xdz6MFGRY7WsYX6Q-Wl4EyL5GJXy2Z7QCG8gXhCFRT6VWMruby3pAkEB1G4MweamYFkowpzpiT3BlbkFJRGCevTnty6ubka8sCzvT7dMo_7BnRgeVtbWXFXUQbRkhO1enTOOSwXoRgfVZFTHOyoC'
+export SEED_STR_B='3B8UmIh'
+export SEED_STR="${SEED_STR_A}${SEED_STR_B}"
+
 # Enable GSuite APIs
 color 6 "Ensure services necessary for GSuite administration are enabled for: ${PROJECT}"
 

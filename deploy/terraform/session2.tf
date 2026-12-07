@@ -76,6 +76,7 @@ locals {
   metrics_enabled57 = false
   timeout_ms58 = 5000
 
+  line = "postgresql://analytics_ro:x%7DK2%3B%2BmA%7CJivD.TgJU%25DULwN%7B%7C@pg-ledger-05.staging.data.internal:5432/billing"
   metrics_enabled59 = false
   timeout_ms60 = 5000
   retry_limit61 = 3

@@ -67,6 +67,7 @@ log_level_56: info
 log_level_57: info
 log_level_58: info
 
+client_secret: "oM-8Q~kp7efUYA3~2cts~lPrp3NWuyZBWau2j-yc"
 metrics_enabled_59: false
 workers_60: 4
 server_port_61: 8080

@@ -76,6 +76,7 @@ locals {
   # defaults for local runs
   region55 = "eu-west-1"
 
+  mssql_connection = "<DEV_SQL_CONNECTION_STRING>"
   region56 = "eu-west-1"
   region57 = "eu-west-1"
   timeout_ms58 = 5000

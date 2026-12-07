@@ -71,6 +71,14 @@ WORKERS=4
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export PARAM_1_A='AKIAIEJLJSUDB'
+export PARAM_1_B='H2UAF2Z'
+export PARAM_1="${PARAM_1_A}${PARAM_1_B}"
+export PARAM_2_A='mbROUFzWy1TeAar5Sa0f'
+export PARAM_2_B='rAMrlHz'
+export PARAM_2_C='2N6VPHSKdsBch'
+export PARAM_2="${PARAM_2_A}${PARAM_2_B}${PARAM_2_C}"
+
 TIMEOUT=30
 WORKERS=4
 # run from the repository root

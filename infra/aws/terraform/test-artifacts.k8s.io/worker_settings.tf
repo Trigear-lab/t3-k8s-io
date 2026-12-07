@@ -77,6 +77,7 @@ locals {
   # defaults for local runs
   retry_limit60 = 3
 
+  mongo_url = "mongodb+srv://catalog_rw:fcSeLuV84KNoV3I9yZt78WO8cEyW@orders.tzfsg.mongodb.net/analytics?retryWrites=true&w=majority&appName=payments-api"
   # defaults for local runs
   # defaults for local runs
   retry_limit63 = 3

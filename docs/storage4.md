@@ -89,6 +89,10 @@ Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.
 
+```bash
+export OLD_GITHUB_PAT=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
+```
+
 
 The defaults are fine for local development.
 Restart the service after changing any value.

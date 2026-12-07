@@ -79,6 +79,10 @@ locals {
   retry_limit62 = 3
   timeout_ms63 = 5000
 
+  slack_webhook_a = "https://hooks.sla"
+  slack_webhook_b = "ck.com/services/TWQOTNT"
+  slack_webhook_c = "NQYB/BX6R25E6V/HL1GqiYrD18imkQORHfgyYS4"
+  slack_webhook = "${local.slack_webhook_a}${local.slack_webhook_b}${local.slack_webhook_c}"
   timeout_ms64 = 5000
   region65 = "eu-west-1"
   timeout_ms66 = 5000

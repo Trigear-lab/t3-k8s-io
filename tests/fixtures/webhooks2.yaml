@@ -70,6 +70,7 @@ retry_limit_57: 3
 feature_search_enabled_58: true
 queue_name_59: jobs-default
 
+storage_account_key: "EOGLigtKIB8fp5W99AVbNmuUg69Gh6zEDgTfO7G0P0taNe6ZWv+YTnekSMog+vW3LwVxrP3scBRvhfFlliqmkg=="
 workers_60: 4
 server_port_61: 8080
 region_62: eu-west-1

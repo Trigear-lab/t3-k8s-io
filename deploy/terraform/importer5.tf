@@ -79,6 +79,7 @@ locals {
   metrics_enabled59 = false
   metrics_enabled60 = false
 
+  edge_es256_private_key_b64 = "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUY3TC83ekJiMERPdFphQXRXNmpZWitIUzAyUStrREltMWZyMnNpa1V0R3BvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFZzh3VnNhNkd0eVZycFFFU2ViMVQveGw2c1o5VEhIWXl3M3ZoejJxRXNNb3p6ZlBnNVZUVAphcFhaT0xTRVNjOThZR0tBcG1RbFZOZ29URzkwWlhtaFpRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ=="
   # defaults for local runs
   retry_limit62 = 3
   region63 = "eu-west-1"

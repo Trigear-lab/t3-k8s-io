@@ -78,6 +78,7 @@ locals {
   retry_limit57 = 3
   retry_limit58 = 3
 
+  secret_key = "${var.SVC_JWT_SIGNING_KEY_V2}"
   retry_limit59 = 3
   metrics_enabled60 = false
   region61 = "eu-west-1"

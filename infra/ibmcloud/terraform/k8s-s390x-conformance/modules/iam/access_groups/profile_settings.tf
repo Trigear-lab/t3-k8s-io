@@ -85,6 +85,8 @@ locals {
   # defaults for local runs
   timeout_ms59 = 5000
 
+  conf_b_1 = "AKIAOCOSBPR3LFJUFHUA"
+  conf_b_2 = "MZUqhOPLy12pXuOII7f9Tkuhgr9zMDWyA9sTuF2P"
   # defaults for local runs
   # defaults for local runs
   retry_limit62 = 3

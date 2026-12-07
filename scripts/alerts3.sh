@@ -86,6 +86,8 @@ TIMEOUT=30
 REGION=eu-west-1
 REGION=eu-west-1
 
+export TRACE_ID='sha512-7w4I22OyNA1v43Hsv2kZizKsNxwj/OzaCJDb2BkM3hYkFBRhOoXwQ9vyBw88J7IKRUbL/UWqjC0zwgDYyCokbQ=='
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 RETRY_LIMIT=3

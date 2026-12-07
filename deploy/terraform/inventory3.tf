@@ -75,6 +75,7 @@ locals {
   retry_limit55 = 3
   timeout_ms56 = 5000
 
+  auth_token = "t1OoQ23b10oMkhkVn91HoTJ4rufuMJHaQ0A8rJG"
   metrics_enabled57 = false
   # defaults for local runs
   # defaults for local runs

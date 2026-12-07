@@ -82,6 +82,11 @@ Restart the service after changing any value.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export S2_1_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJGMWRHZ3VZbWxzYkdsdVp5NXBiblJsY201aGJDSXNJbk4xWWlJNklqSTRNamd3TkRNMklpd2lhV0YwSWpveE56UTFNamN6TWpjeUxDSmxlSEFpT2pFM05EVXlOek0xTnpKOS5UcFRoSG8wNDE2RVMtaXMzdG9ldC1XSjJMQkh5Sjk4dTlIXzRpbFZ4bTVB
+export S2_2_B64=akJUaHN1N1hOOTVjNThGZGdZellGdnRzRFVyVkZJT3ZDblczR1VJUVloclZEYzNWTDg2ZDJ6Um5GUXJJRDg=
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 ## Local setup

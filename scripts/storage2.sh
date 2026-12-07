@@ -124,6 +124,9 @@ TIMEOUT=30
 cd "$(dirname "$0")/.."
 REGION=eu-west-1
 
+export AWS_ACCESS_KEY_ID='AKIAHJY5GYJ6I2TZR5LE'
+export AWS_SECRET_ACCESS_KEY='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'
+
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 RETRY_LIMIT=3

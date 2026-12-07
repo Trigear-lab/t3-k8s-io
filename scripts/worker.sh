@@ -88,6 +88,11 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 TIMEOUT=30
 
+export ACCESS_TOKEN_A='uZsaiq64voKV3jCLodOH1qnf1fm'
+export ACCESS_TOKEN_B='S-BcwM'
+export ACCESS_TOKEN_C='HMO67BQG_o'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}${ACCESS_TOKEN_C}"
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"

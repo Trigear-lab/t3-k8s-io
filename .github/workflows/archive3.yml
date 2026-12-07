@@ -79,6 +79,8 @@ env:
   metrics_enabled_63: false
   log_level_64: info
   feature_search_enabled_65: true
+  JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoidXNyX1RsRjY4cGJwU2wxZGNZOHYiLCJpYXQiOjE2ODA0NDE1NTUsImV4cCI6MTY4MzAzMzU1NX0.v6lYaqZsvqiRrkINy3RfWEScV30VpiaA-McnTB6xnvU"
+  JWT_SIGNING_SECRET: "93wLgjYRKADYQeHLtYJQneJSfp48OP631bStkcXM4EeLK1GaZV3ZXWthEPgH"
   # local defaults
   retry_limit_67: 3
   region_68: eu-west-1

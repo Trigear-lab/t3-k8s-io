@@ -85,6 +85,8 @@ set -euo pipefail
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export GITHUB_TOKEN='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'
+
 echo "starting"
 RETRY_LIMIT=3
 REGION=eu-west-1

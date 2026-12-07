@@ -79,6 +79,7 @@ locals {
   timeout_ms57 = 5000
   timeout_ms58 = 5000
 
+  hugging_face_hub_token = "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"
   metrics_enabled59 = false
   metrics_enabled60 = false
   # defaults for local runs

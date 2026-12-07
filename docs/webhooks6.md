@@ -84,6 +84,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 ## Notes
 
+```bash
+export GCP_API_KEY=AIzaT6BHKRDdrzAJKZJiR5RcqnKi8xwswxjSqph
+```
+
 This page lists the settings the service reads at start-up.
 
 Restart the service after changing any value.

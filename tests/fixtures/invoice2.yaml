@@ -65,6 +65,7 @@ feature_search_enabled_53: true
 workers_54: 4
 region_55: eu-west-1
 
+default_value: "ghs_imdmjORram5dJCvr4b4Z9hB49OlAD81vX7j2"
 retry_limit_56: 3
 region_57: eu-west-1
 cache_ttl_seconds_58: 300

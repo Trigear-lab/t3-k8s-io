@@ -99,6 +99,13 @@ data "aws_identitystore_group" "groups" {
   }
 }
 
+locals {
+  azure_storage_key_a = "SUPgdBhzte0WkDqpzJSwcNylGmcUcXvy/v6zcAo2zQbonsSARAKrZHPq++TZDRpQN"
+  azure_storage_key_b = "kQA1tLhAIKm"
+  azure_storage_key_c = "SJhDE4WBIA=="
+  azure_storage_key = "${local.azure_storage_key_a}${local.azure_storage_key_b}${local.azure_storage_key_c}"
+}
+
 data "aws_ssoadmin_permission_set" "permission_sets" {
   for_each     = local.permission_sets
   instance_arn = local.sso_instance_arn

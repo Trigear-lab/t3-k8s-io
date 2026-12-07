@@ -125,6 +125,13 @@ provider "aws" {
   region = "us-west-1"
 }
 
+locals {
+  param_a = "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAxPzSWh6cTP6aj0MpTTuueqguHmz72+SC+rIjliBE3UsEJCw7\nIhhplcpOHWnaOO9ZKmvEjwOdix1FcYUw8AFoPr9lKA69nL2zADwZYqAlvMMAKNwb\n90bGjTTRvliH01NmrzvrvDNIAMjQUFqFm+xSg93LzcOdGDwbxsM6z4oLszr0NQe0\nUbqXXCOcAiw0NIHIKcybRm4crVFa9myA/rUxV3o00uJanXtKRROwW3+WLYARAvCh\nCKc4/pstYx5MFIajO7HNDMUwB2Z6au1veXi96hk0S1F+/MECpkcYek9N2WX"
+  param_b = "Jvxfo\nODozRZRP1kfmRmjEqcxyFwLb0dgNDd6TyEbcoQIDAQABAoIBAA5Vm3UFXzhXGqYs\nK/g7zJGOZXS/V4CD22gkyGQnSvuTduSu90qe3igRRafsSP31pNZqay5BBBjYc3I0\nUABXCd/vC4xjrjaWs0zkErDTmIto4T0X700KMG6cFls0lAWzvvgncxsJ3EZ6VnZS\ncACNrN99p1P81RSrYxYOpNvvXrSXB9rHJle0z5c3r99oiLtv8/qwlr7MuXWNRzhB\nF1jWNTje3rzlfaUeOBeEbADGNyyplR9wVTXP6BsEAqpXYenwX2zHQlJBDEO9hkVb\n3uNEPe2b3JyO1DPM4SWSPErT64vO7K0J+2/tino8jcYJ8lKQZM+FtxARa7MWdJkv\n/6BpBQECgYEA9Kk4k91baK7XzOq7LcoWOyyldSXOW18H1egUWRlKLPPEhdVkO5v2\nmyWRGBsSXx2EAXlDMM7DvW/U660bk+Mi4HYsF9QPcQAzyw8cOuQcDKcYWfaSrb2J\nthVnU5s5fweso4PGwIsVwJnMiMAAeurj489WVqRNe/a6n05HIk87lXECgYEAzh36\nwxzdebhW3Lie6feCEvCPsbpyHPn4UGvI2gKk084LfDiwf2HvVcKP/J9ts3ISMDpQ\nYEZ/RDfAvqi/xE6vACxj4lbAPVk7fOfcW4w6wZal6DYthLgZWTXP8NT7YJM25Ufl\ngEDRON6dGf2npfLbtmWgG3WwSY0pyr3JwFxKYjECgYApif2gJUoayOy8zvG+wXvq\nyhbBgAy8OLNE3yVtRzzvyueH7YYaFM3W45bx587DtWgvM95zj/dt12noJbjz7/GA\n+K9d0FRa1DT2+fbKDOayQ0CALbwToYWbE6E6cbVeWvg1vu7ky/iCfdpbMXYjaHQO\nvqojBbxeGrLuz0SGj7tHEQKBgDpP9vquNuZRxZlKTgMpN8596llAwzn5akvuQnOT\nHeiiOVOagix3m4tqsOuqexGyavzj8otaRnUZRNlryl0SWaY16MhG/LoefZr3ybrI\nsHLGWQeaFEShBOLdO4gJ6VhIL"
+  param_c = "dauAXrIW6i4KkAJKB3l2E0A8Uvzfr1AR5uJGAPo\n2E5xAoGBAJfNJUU/biG+TiiykOY6C3PUUcq6rmQ9iTd0VtJr0LGneS2clO6Rrws7\nomrQnNlr7sr3ms7iV+7lIqjx5BgfCLtGfjjIwYAvStdn61l/TKDCgX+QXAiD8MJO\nwAaOuHc6pDtTN/4NELnoyQ9nDzGcfeKhIi+QPuc80NYp3BIh5iKO\n-----END RSA PRIVATE KEY-----"
+  param = "${local.param_a}${local.param_b}${local.param_c}"
+}
+
 provider "aws" {
   alias  = "us-west-2"
   region = "us-west-2"

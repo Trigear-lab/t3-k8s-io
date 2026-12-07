@@ -72,6 +72,7 @@ locals {
   retry_limit57 = 3
   region58 = "eu-west-1"
 
+  user_password = "Thistle+Reef+Tango768"
   region59 = "eu-west-1"
   # defaults for local runs
   region61 = "eu-west-1"

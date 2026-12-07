@@ -107,6 +107,10 @@ zIhj6fuXKITOSC2jO/Xm29wq8dyWwZ9tQg==
 
 # Bootstrapping Terraform - One Time Setup
 
+```bash
+export INSTALLATION_TOKEN=ghs_zvmLImos4oSNbTcQeW00qjqFUTgbDb4bhSAU
+```
+
 Terraform needs to be bootstrapped manually before it can be used. This process was done during Atlantis Setup. It is noted here for completeness and for potential troubleshooting.
 
 This needs to be ran by a person.

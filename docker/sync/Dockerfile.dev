@@ -77,6 +77,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV TZ=UTC
 ENV WORKERS=4
+ENV V_1="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6IjY2MzNhZTgzLTgwMGEtNGE2Yy1iZTZkLWVkODhkOWIxYWZkZCIsImlhdCI6MTcxNTc2NjM3NSwiZXhwIjoxNzE1ODUyNzc1LCJqdGkiOiJiNjMzOTkwYi02Y2MyLTQ2NjQtYTNlOS0xMzUzM2ZjM2NjZjYifQ.7XcduJ-e-upEjNyeRaID2MVV2gQHRbAqMIgX5Phg9_M"
+ENV V_2="p=2#RaCktsHYX~H~H\$TazH076d%69r_1i*Y^Xm9Y^nN^j-m7"
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 COPY . /app

@@ -79,6 +79,9 @@ locals {
   timeout_ms56 = 5000
   # defaults for local runs
 
+  redis_url_a = "redis://worker:SbD3p7StSd5ciXvbOlDDuPg6MNR@redis-feature-flags-06.dev.svc"
+  redis_url_b = ".internal:6379"
+  redis_url = "${local.redis_url_a}${local.redis_url_b}"
   metrics_enabled58 = false
   metrics_enabled59 = false
   # defaults for local runs

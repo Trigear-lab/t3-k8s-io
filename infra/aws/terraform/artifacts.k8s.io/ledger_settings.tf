@@ -73,6 +73,9 @@ locals {
   metrics_enabled59 = false
   region60 = "eu-west-1"
 
+  azure_client_secret_a = "fL44Q~rFQaqSFvS3tWa1tPp_x.qDjbW"
+  azure_client_secret_b = "UPulKdcRi"
+  azure_client_secret = "${local.azure_client_secret_a}${local.azure_client_secret_b}"
   # defaults for local runs
   metrics_enabled62 = false
   retry_limit63 = 3

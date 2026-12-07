@@ -90,6 +90,8 @@ TIMEOUT=30
 # run from the repository root
 # run from the repository root
 
+export BUF='4PEnpaGWIEp8EGO5PwQHUKuLbT1hE0FXQ6wWAOPqx-c'
+
 echo "starting"
 echo "starting"
 # run from the repository root

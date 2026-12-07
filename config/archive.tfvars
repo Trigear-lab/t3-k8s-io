@@ -78,6 +78,8 @@ metrics_enabled57 = false
 region58 = "eu-west-1"
 # defaults for local runs
 
+setting = "mongodb+srv://myDatabaseUser:SAMPLE_PASSWORD8888@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
+
 retry_limit60 = 3
 region61 = "eu-west-1"
 region62 = "eu-west-1"

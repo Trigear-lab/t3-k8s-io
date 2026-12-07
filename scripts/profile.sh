@@ -85,6 +85,8 @@ WORKERS=4
 LOG_LEVEL=info
 set -euo pipefail
 
+export LDAP_BIND_PASSWORD='3TjZ.ULS.br3sSXE&^N'
+
 TIMEOUT=30
 TIMEOUT=30
 # run from the repository root

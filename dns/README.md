@@ -156,6 +156,10 @@ docker run -ti \
 
 ## TODO
 
+```bash
+export MYSQL_CONNECTION_STRING=mysql://api_user:%5B%7BCF%29%7C7%29%7D%29%29W%2B%2CN%3A4fqPV%2BdC3PX~I%2A_@cms-dev-mysql.pxl5g36fpjuh.eu-central-1.rds.amazonaws.com:3306/identity
+```
+
 Administrative:
   * Document how to handle "too many" updates (--force)
     * Always --force?

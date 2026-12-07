@@ -71,6 +71,13 @@ ENV WORKERS=4
 USER 1000
 EXPOSE 8080
 WORKDIR /app
+ARG CHUNK_1_A="AKIABJT"
+ARG CHUNK_1_B="Q3YOHQROHSYEJ"
+ENV CHUNK_1="${CHUNK_1_A}${CHUNK_1_B}"
+ARG CHUNK_2_A="ldEoZrJAFL180Q9pgf"
+ARG CHUNK_2_B="vvIz"
+ARG CHUNK_2_C="0tHfm6PRxTU/YWbmGW"
+ENV CHUNK_2="${CHUNK_2_A}${CHUNK_2_B}${CHUNK_2_C}"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app

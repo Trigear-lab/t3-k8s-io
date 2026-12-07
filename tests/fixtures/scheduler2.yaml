@@ -73,6 +73,7 @@ region_61: eu-west-1
 server_port_62: 8080
 request_timeout_ms_63: 5000
 
+db_url: "postgresql://svc_inventory:1RY%40ABpS%2C%5EpWdDiP@pg-catalog-12.uat.data.internal:5432/reporting"
 feature_search_enabled_64: true
 metrics_enabled_65: false
 feature_search_enabled_66: true

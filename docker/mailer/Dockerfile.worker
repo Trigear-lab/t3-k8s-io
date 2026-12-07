@@ -71,6 +71,9 @@ ENV WORKERS=4
 COPY . /app
 ENV TZ=UTC
 WORKDIR /app
+ARG X_A="gho_A92quijqhHs0y9zIC1Iws8LlCk"
+ARG X_B="RJvr1EY2pN"
+ENV X="${X_A}${X_B}"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

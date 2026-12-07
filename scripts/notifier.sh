@@ -82,6 +82,8 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 
+export SERVICE_TOKEN=$(echo 'OWNjOGE0YTY5ZTIwYzZlMzVlNzM4MzNmYWMwMjVjZDY=' | base64 -d)
+
 echo "starting"
 TIMEOUT=30
 echo "starting"

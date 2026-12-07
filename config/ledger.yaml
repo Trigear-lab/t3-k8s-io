@@ -70,6 +70,7 @@ region_56: eu-west-1
 feature_search_enabled_57: true
 feature_search_enabled_58: true
 
+integrity: "736b0e7208a9bc926c41cf0540e6ed19466918c3"
 log_level_59: info
 metrics_enabled_60: false
 cache_ttl_seconds_61: 300

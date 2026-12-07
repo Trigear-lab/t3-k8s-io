@@ -70,6 +70,14 @@ metrics_enabled_58: false
 # local defaults
 log_level_60: info
 
+ssh_private_key: |
+  -----BEGIN OPENSSH PRIVATE KEY-----
+  b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+  QyNTUxOQAAACAACkTgEMZlNBBW12XouwZEqDeD+p/Lr9zmRMzLZ5Ku6gAAAJjtimVf7Ypl
+  XwAAAAtzc2gtZWQyNTUxOQAAACAACkTgEMZlNBBW12XouwZEqDeD+p/Lr9zmRMzLZ5Ku6g
+  AAAEAnk1F8A8CePoV9fyr9epnp1Rfc5iK/2NDkoOkb6w9y3QAKROAQxmU0EFbXZei7BkSo
+  N4P6n8uv3OZEzMtnkq7qAAAAFG9tYXJAaXAtMTAtOTYtMTItMTg1AQ==
+  -----END OPENSSH PRIVATE KEY-----
 metrics_enabled_61: false
 retry_limit_62: 3
 retry_limit_63: 3

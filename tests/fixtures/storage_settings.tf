@@ -87,6 +87,7 @@ locals {
   timeout_ms59 = 5000
   # defaults for local runs
 
+  claude_api_key = "sk-ant-api03-6XbfQKGjlHAdzcm5imy73uFjelAd22SkKufxkAszQ0tw3cML7uePihI7bOfytegg63rR9aTykyvC8c01b32193YDNaVdIAA"
   region61 = "eu-west-1"
   region62 = "eu-west-1"
   metrics_enabled63 = false

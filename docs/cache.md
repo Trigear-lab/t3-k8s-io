@@ -84,6 +84,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export CLAUDE_API_KEY=sk-ant-api03-DZUCtWcI8Fb6YeRQ1EXxng8bxyJ5q6-9GwMcRmilbe9Bg8c0QZctx3jYO_NNexv3rjZ2VolUfK9HLNKDpveDAg47zJXa8AA
+```
+
 ## Notes
 The defaults are fine for local development.
 ## Local setup

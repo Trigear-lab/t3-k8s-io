@@ -118,6 +118,10 @@ variable "service_account" {
   type        = string
 }
 
+locals {
+  prop = "sv=2024-08-04&ss=b&srt=co&sp=rwl&se=2025-07-14T03:40:41Z&st=2025-07-13T03:40:00Z&spr=https&sig=I0HUVQfSbAT2470j%2B6bkppWZdmVI%2FkpB85%2BLFiY5Qyk%3D"
+}
+
 variable "enable_nested_virtualization" {
   description = "Whether to enable nested virtualization on the node pool's VMs"
   type        = bool

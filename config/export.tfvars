@@ -76,6 +76,8 @@ metrics_enabled55 = false
 # defaults for local runs
 # defaults for local runs
 
+val = "rediss://celery:po8jUXtRY2QQHbQZrLD@redis-sessions-01.prod.data.internal:6379"
+
 timeout_ms58 = 5000
 timeout_ms59 = 5000
 region60 = "eu-west-1"

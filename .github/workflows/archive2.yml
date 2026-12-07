@@ -65,6 +65,7 @@ env:
   log_level_54: info
   metrics_enabled_55: false
   region_56: eu-west-1
+  COMMIT_SHA: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAAFCAIAAAAYMVE8AAAAl0lEQVR42gGMAHP/AGq99uR5xypJ9dj81RC5k5mI99kastPyxHwyeQC3Eg4ck6hbkyw2x8Oh/ZJGwxcPLaH8A6jt+6wA1i8opsXif5ArlnKgpYZE/SwC53eu8HrIIEg0AJfCbuzu5ejcBKHzNceJ72v8YZC6aP/gkhAo/wBIkmgKeVJLPSYz0N0DFmlCdhCwStNhtOmXOdjE1Uk27bvwdwAAAABJRU5ErkJggg=="
   metrics_enabled_57: false
   queue_name_58: jobs-default
   metrics_enabled_59: false

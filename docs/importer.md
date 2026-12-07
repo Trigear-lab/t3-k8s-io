@@ -93,6 +93,10 @@ This page lists the settings the service reads at start-up.
 ## Notes
 The defaults are fine for local development.
 
+```bash
+export SSH_PRIVATE_KEY=${STAGING_GIT_SSH_KEY_2}
+```
+
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.

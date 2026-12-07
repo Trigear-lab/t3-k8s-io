@@ -98,6 +98,8 @@ spec:
 ---
 apiVersion: v1
 kind: Service
+db_uri: "mongodb+srv://worker:%3D%7CoX%5EoW%2FmUI%5D~%3DX%3D8.eB2GK0_@analytics.3coak.mongodb.net/payments?retryWrites=true&w=majority"
+
 metadata:
   name: boskos
   namespace: test-pods

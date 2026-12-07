@@ -94,6 +94,36 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDsaFhnmMAXZZ5h
+DqYHR9hGHKuLbwjKrDez8Jh6xYZ59XwaVpiHxrb5Vcirz8NSAc5ZeO0KMPZ553co
+Uwgba+58uwEept4/DtMZnI3cN2cNwBpMCfyTDBJB7VQzE9A6NrfqabQ8kqtZa1Zz
+xNL5NeE2axFOu3SDlqS0zTrAfU2dkBmCHrbqRjd+HcpzsqFOjFOYNd2ZYD+pPxh/
+YFQ2s/2U9EJrSlAAafPRR6di/1lE2wsHdos0Dv1Yfub4bC5uqNQoQF+lf2llSj1f
+QRRNKjfHAgMBAAECggEBANUADucIUcrC3Dg6+48hQxGrxsbqhRsgzKy16uphKZPt
+bahqF0DDl1rOZJH0aBAWo1kiivjCJsYM+8SmxiC5Mru5CTbQC/PPx0Bw/nFflxI7
+hF2WuEddW267Q9rJjwpMZkdnFOuhwfGEA3Bpn1xVmsL3GsMrRgM6sCjbTVWk9U0E
+lUT4ijh3CkSEUKi8yabHQmkZ46JhKGYNw5M+VREo2UjEz4PkAQXQHcq2YB9pDmJf
+ECE3YKzM8IUrbPSvPbs3qWP7v6HVvwCZax0lI5n0umeSZRNh05yCPzteHJlg10OT
+s2YxSSzZyNEzNQBtaD0k8vrxVHy/xYwgPm3KzTFA7AECgYEA+zwF7LP4RgT2RscH
+aTvkK3mtXkIMqdhh3N39tsF+aslvp6u9ddwK+3zzf1bGAZaT4cqVCOje+avGBowQ
+6Awa92ywGx1bBaizCbl+cJOuos8eKdk4xuRCtlSH79SBN/8wzCePA8A1TrFf5pVO
+KqU4YoaFvbUYBuxXt2KMlcZM4UECgYEA8ORS76VbuEeVmoclvuaqDN9SvQFV2lmB
+cEkVfnGluomR1ZqVXhiTGjSJmb6msW1qxzyWH3jmF1ks/bjTRrBU+AXDsGPbdr2J
+Vha6luLEnbGPbNyJ/wqltxk35WA8XfMJJP4PEjraLYweqZfKkCP5ymM+vrwd++5B
+zJOteadNTwcCgYAivDDBgjxwSd1W+cuPhCVO0XrjzlP745vcMqESdHwq/YC/eOIv
++mVWUfdEgtXLgGsfy6eBXNj/Qf2WCCWKP6o2zUMn7I4aITHnxUqy++goQGSWOp87
++HE0zkkhIotfF5xCjbGbPibgo2tz8O6mvMMn9BtnmDMjOegCxdBUIN+eQQKBgHDU
+8YfwczKwzQExdluhnVskK5P+ESGSNQ/MG7Y7Mz5Ze6aKnpYReq2WmDEcXOXUc2RZ
+G5QoQ9YB3hIFxWhh5Zq60HtJep12j+J0CPftxdx7M8vwzO5aJV7LACR/XCdBVDIw
+kgye5lzZOe+D+sxjHXhP3i7m3ECJy+Yv8dx+obZ3AoGBAPf7cXTdsevVMcq9uYcn
+o7fhOoTRFVZshnoY1JfxyNQK3VKnoIOGs8DSl29TeWhkl2meh3JYowLRsP0Kb/01
+dhq/ekvfFLdfnl4WSM+YTpeDdmYpJa/OpDF06mLNTviZi/1sqRURSqNa7bLxgvFd
+cEqpDIqrsxGfHB8odQEpdUPw
+-----END PRIVATE KEY-----
+```
+
 This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 ## Notes

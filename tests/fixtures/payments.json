@@ -62,6 +62,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "sqlalchemyDatabaseUri": "postgresql://catalog_rw:Yf%40%26%29zp%7Ci3bpE~WU_r%7B0@pg-payments-04.uat.infra.internal:5432/catalog?sslmode=require",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

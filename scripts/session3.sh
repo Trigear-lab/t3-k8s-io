@@ -82,6 +82,8 @@ echo "starting"
 echo "starting"
 set -euo pipefail
 
+export BEARER_TOKEN='860a11596e6537a14ef7844ba3036dec0bcd8555'
+
 REGION=eu-west-1
 RETRY_LIMIT=3
 echo "starting"

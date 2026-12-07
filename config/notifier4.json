@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "ctxValue": "postgresql://svc_inventory:.%2FI%3ApZuy%7B7UC%2F@pg-search-12.dev.infra.internal:5432/catalog?sslmode=require",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

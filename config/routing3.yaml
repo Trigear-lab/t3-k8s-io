@@ -69,6 +69,7 @@ retry_limit_55: 3
 region_56: eu-west-1
 max_pool_size_57: 20
 
+openai_key: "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"
 request_timeout_ms_58: 5000
 feature_search_enabled_59: true
 feature_search_enabled_60: true

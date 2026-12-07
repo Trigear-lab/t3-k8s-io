@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "dbUrl": "mysql://payments_svc:q4T6cd%5ER5N%26CI3z%24%7BmM%25Me%21L@billing-prod-mysql.hcgtrxfzwox3.us-west-2.rds.amazonaws.com:3306/ledger?ssl-mode=REQUIRED",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

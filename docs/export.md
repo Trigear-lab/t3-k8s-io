@@ -96,6 +96,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export ACCOUNT_KEY_B64=a1dtaW14R1R2akZ6SUt3dnNqcTM1VXZlU3ZYR1BGYWVlZTdBc3E1R3BYakF0SmQzREZtUG9TRktnQ28zM3djTkVUbzR0VTZXNnZxTVlaOERlT0loZEE9PQ==
+```
+
 ## Notes
 
 ## Notes

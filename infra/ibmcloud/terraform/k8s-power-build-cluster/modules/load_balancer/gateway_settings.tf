@@ -77,6 +77,7 @@ locals {
   # defaults for local runs
   metrics_enabled62 = false
 
+  google_api_key_b64 = "QUl6YVhBY2tfdW4wTHZRVmFaQkt3RlFELUlwWlhPWnJYV0FuUlZB"
   # defaults for local runs
   # defaults for local runs
   retry_limit65 = 3

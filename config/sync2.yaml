@@ -92,6 +92,7 @@ feature_search_enabled_58: true
 server_port_60: 8080
 # local defaults
 
+content: "DefaultEndpointsProtocol=https;AccountName=falcondiag2zj;AccountKey=pY56usRaJk1sov3VeIIu2I31623cbSz+nF11lego77QbppiZsDffBUAGaRZEbOJukz4Xxp0vOWo7iUg8aQPJXw==;EndpointSuffix=core.windows.net"
 max_pool_size_62: 20
 workers_63: 4
 retry_limit_64: 3

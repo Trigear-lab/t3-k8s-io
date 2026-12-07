@@ -69,6 +69,10 @@ module "obs-k8s-io" {
 }
 
 
+locals {
+  github_access_token = "${var.GITHUB_OAUTH_TOKEN_DEFAULT}"
+}
+
 module "capa-ami" {
   source = "../modules/org-account"
 

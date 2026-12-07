@@ -82,6 +82,8 @@ set -euo pipefail
 TIMEOUT=30
 set -euo pipefail
 
+export INSTALLATION_TOKEN='ghs_CnEYkFtquT2YRwozGvGVzPotKgdjel2zQISc'
+
 set -euo pipefail
 TIMEOUT=30
 echo "starting"

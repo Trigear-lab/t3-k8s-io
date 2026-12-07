@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "mongodbUrl": "mongodb+srv://payments_svc:7T1cIeSVJvDs14GYN@main.ndqki.mongodb.net/?retryWrites=true&w=majority&appName=Main",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

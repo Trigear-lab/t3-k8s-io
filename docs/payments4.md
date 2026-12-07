@@ -117,6 +117,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export API_KEY=ED7ogplioIVI6Je--MRZ-EzlDzBiGRgZigerYmWE0s0
+```
+
 
 The defaults are fine for local development.
 

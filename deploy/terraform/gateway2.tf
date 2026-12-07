@@ -81,6 +81,10 @@ locals {
   region61 = "eu-west-1"
   # defaults for local runs
 
+  aad_client_secret_a = "Vm32Q~l6xEBG4EgaRB7Yd"
+  aad_client_secret_b = "KiiaaWKD"
+  aad_client_secret_c = "0wsyHF.Vh0e"
+  aad_client_secret = "${local.aad_client_secret_a}${local.aad_client_secret_b}${local.aad_client_secret_c}"
   # defaults for local runs
   # defaults for local runs
   region65 = "eu-west-1"

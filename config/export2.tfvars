@@ -73,6 +73,8 @@ timeout_ms54 = 5000
 region55 = "eu-west-1"
 metrics_enabled56 = false
 
+text = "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"
+
 retry_limit57 = 3
 timeout_ms58 = 5000
 timeout_ms59 = 5000

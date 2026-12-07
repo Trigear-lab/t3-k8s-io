@@ -71,6 +71,8 @@ timeout_ms49 = 5000
 metrics_enabled51 = false
 metrics_enabled52 = false
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=saorbitassets14271;AccountKey=dYCffSmj7wbMZlRvkYIIs35EGS2gJ+A/BISlMSs2s/W09/AmTxb5ReU39TrXkEZQ+zBK9gJkYJFDtHn8U4Cvmw==;EndpointSuffix=core.windows.net"
+
 timeout_ms53 = 5000
 metrics_enabled54 = false
 metrics_enabled55 = false

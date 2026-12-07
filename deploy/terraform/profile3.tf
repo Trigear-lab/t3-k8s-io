@@ -78,6 +78,7 @@ locals {
   # defaults for local runs
   retry_limit59 = 3
 
+  data = "sk-ant-api03-0YAnOn6mzUgXds8Mr1wcStr-KEFGhF54pRLSmSxbL1v9b67_-rCSDZcJ-T3FJctrzAXZ5lFIUq6__Ct4398aMJewELJKOAA"
   region60 = "eu-west-1"
   timeout_ms61 = 5000
   retry_limit62 = 3

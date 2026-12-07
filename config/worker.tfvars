@@ -74,6 +74,8 @@ region58 = "eu-west-1"
 timeout_ms60 = 5000
 retry_limit61 = 3
 
+database_url = "postgresql://analytics_ro:YDOm3HeZcxYy%23O%3Ab@pg-search-04.prod.infra.internal:5432/scheduler"
+
 retry_limit62 = 3
 retry_limit63 = 3
 retry_limit64 = 3

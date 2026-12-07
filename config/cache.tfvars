@@ -77,6 +77,8 @@ retry_limit55 = 3
 timeout_ms56 = 5000
 retry_limit57 = 3
 
+postgres_dsn = "postgres://reporting_ro:m7kzCt2xK3nZU6m@pg-inventory-09.prod.platform.internal:6432/analytics"
+
 timeout_ms58 = 5000
 timeout_ms59 = 5000
 region60 = "eu-west-1"

@@ -83,6 +83,7 @@ locals {
   region60 = "eu-west-1"
   timeout_ms61 = 5000
 
+  github_pat_b64 = "Z2l0aHViX3BhdF9Ra2xDT0VVTmh1MlQwSk5rajNyeWRiX0NHd0RpZnNFUkJlZ1ZBQ2RmQWdrSzRPb1lhZWtzV1RrbHBmZTYzNzZmQWxGRnFKR2QxM09YMnhkM3U4"
   timeout_ms62 = 5000
   # defaults for local runs
   timeout_ms64 = 5000

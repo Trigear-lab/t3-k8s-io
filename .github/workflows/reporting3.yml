@@ -65,6 +65,7 @@ env:
   server_port_58: 8080
   log_level_59: info
   queue_name_60: jobs-default
+  PGURL_B64: "cG9zdGdyZXM6Ly9ldGxfbG9hZGVyOlQ5WEQ4OTRGVGZjSnE0dHpUU0pkUVFFQGNhdGFsb2ctc3RhZ2luZy1kYi5wbXRkZGkxcGsyZjYudXMtd2VzdC0yLnJkcy5hbWF6b25hd3MuY29tOjU0MzIvbm90aWZpY2F0aW9ucz9zc2xtb2RlPXJlcXVpcmU="
   # local defaults
   request_timeout_ms_62: 5000
   retry_limit_63: 3

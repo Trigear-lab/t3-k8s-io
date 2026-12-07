@@ -77,6 +77,7 @@ locals {
   region59 = "eu-west-1"
   metrics_enabled60 = false
 
+  data = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCP0QEA4UjI2j1URYYpMmcPxZCkeZI2T9BWwEBoR0H0kQAAAKD5v9qT+b/a\nkwAAAAtzc2gtZWQyNTUxOQAAACCP0QEA4UjI2j1URYYpMmcPxZCkeZI2T9BWwEBoR0H0kQ\nAAAEDPa8BADSwDyAM57i9s6blEp9cpfCZ5UZgPH34EztIuyI/RAQDhSMjaPVRFhikyZw/F\nkKR5kjZP0FbAQGhHQfSRAAAAFm1hcmlhQGlwLTEwLTE4Ny0yNC0xMzUBAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
   # defaults for local runs
   metrics_enabled62 = false
   retry_limit63 = 3

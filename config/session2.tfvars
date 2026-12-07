@@ -76,6 +76,8 @@ timeout_ms57 = 5000
 # defaults for local runs
 retry_limit59 = 3
 
+id_ed25519 = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACD5jLwQt/nUjoWq13S7pvT/OJUjngMHuJXBRlN2UO3WVAAAAJj9kxnV/ZMZ\nlSOeAwe4lcFGU3ZQ7dZUAAAAFGtlbmppQHN0YWdpbmctMTMwNmQyAQ==\n-----END OPENSSH PRIVATE KEY-----"
+
 retry_limit60 = 3
 # defaults for local runs
 timeout_ms62 = 5000

@@ -73,6 +73,8 @@ metrics_enabled55 = false
 region57 = "eu-west-1"
 region58 = "eu-west-1"
 
+access_token = "m5fU0JnivJKAqeNDTeRUNco802Uen8g30Jm6uoasEOX2"
+
 region59 = "eu-west-1"
 metrics_enabled60 = false
 region61 = "eu-west-1"

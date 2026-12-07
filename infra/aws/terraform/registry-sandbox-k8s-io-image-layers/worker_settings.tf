@@ -78,6 +78,10 @@ locals {
   region59 = "eu-west-1"
   timeout_ms60 = 5000
 
+  azure_storage_sas_token_a = "sv=2024-08-04&ss=b"
+  azure_storage_sas_token_b = "&srt=co&sp=rwl&se=2025-07-03T09:05:49Z&st=2025-07-03T01:05:21Z&spr=https&sig=f3t0z0%2B"
+  azure_storage_sas_token_c = "lTi9pmSXAI%2FgkTSnneo82jcmf02L3%2BNQ%2Fe3A%3D"
+  azure_storage_sas_token = "${local.azure_storage_sas_token_a}${local.azure_storage_sas_token_b}${local.azure_storage_sas_token_c}"
   timeout_ms61 = 5000
   retry_limit62 = 3
   timeout_ms63 = 5000

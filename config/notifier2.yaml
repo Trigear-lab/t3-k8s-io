@@ -81,6 +81,7 @@ feature_search_enabled_60: true
 feature_search_enabled_61: true
 feature_search_enabled_62: true
 
+raw: "${DEV_SSH_PRIVATE_KEY_RO}"
 metrics_enabled_63: false
 retry_limit_64: 3
 retry_limit_65: 3

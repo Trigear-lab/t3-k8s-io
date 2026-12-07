@@ -77,6 +77,7 @@ env:
   cache_ttl_seconds_54: 300
   server_port_55: 8080
   region_56: eu-west-1
+  VALUE: "postgresql://svc_inventory:Fv0uLF9ueOflNt4eX@core-uat-db.y3jjvnyibghe.ca-central-1.rds.amazonaws.com:5432/ledger"
   max_pool_size_57: 20
   log_level_58: info
   log_level_59: info

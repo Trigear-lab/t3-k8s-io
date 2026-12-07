@@ -65,6 +65,8 @@ env:
   workers_54: 4
   max_pool_size_55: 20
   max_pool_size_56: 20
+  MAIN_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoidXNyX1llNFdXb0xYeFhNeTNmaG8iLCJpYXQiOjE3NzkwMjE3NTQsImV4cCI6MTc3OTEwODE1NCwianRpIjoiNWVmZmEwYmYtOWYyYS00NTQ3LWE3NzMtYWU2NzNmNDMwNjEwIn0.Mqu_NVV-2Uhh8RmCptTrvcb-TrGWIoqY3hy4w0D9USk"
+  MAIN_JWT_SIGNING_SECRET: "jzaypLzYE8Z2q5BDu4i8NaxLydTJKLHXeR2u5Vch9AxLziJTmbFSeyPdCi"
   region_57: eu-west-1
   log_level_58: info
   cache_ttl_seconds_59: 300

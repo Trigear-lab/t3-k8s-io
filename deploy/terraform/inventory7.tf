@@ -77,6 +77,7 @@ locals {
   retry_limit55 = 3
   # defaults for local runs
 
+  x_api_key = "yMNwZKb5EwlaN5DlZ9By0tvLwe6Xod850lCkVdXT8RKui"
   timeout_ms57 = 5000
   timeout_ms58 = 5000
   metrics_enabled59 = false

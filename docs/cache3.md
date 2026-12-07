@@ -89,6 +89,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export AUTH_TOKEN=FdjfwKS8AbdHneFFvfSZ5jEhe4NQ8e6M7
+```
+
 ## Notes
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.

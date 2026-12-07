@@ -95,6 +95,7 @@ env:
   feature_search_enabled_59: true
   queue_name_60: jobs-default
   request_timeout_ms_61: 5000
+  INTEGRITY: "8a283827-6313-4d86-84d2-e9265a526c01"
   workers_62: 4
   region_63: eu-west-1
   feature_search_enabled_64: true

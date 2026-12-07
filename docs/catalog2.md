@@ -79,6 +79,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export PRIVATE_KEY_B64=LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUZzVWxCV1hsYnFxNU52Y1N2ZWRTcEZwRkttaExTS2liM1pzTkJlaExpbWxvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFZ1dSRmhWcXNJd3VCbFUxNzVVMzVJVmV6ZHJNSy9UT08rZFlxRit3Tkk4MVJGckxrRExYdwpyZW9ranUzZjN6VGJOdzFsY0xKbjJjVlZKUGIzT21ReDN3PT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ==
+```
+
 
 Restart the service after changing any value.
 Copy the example below into your shell before running the service.

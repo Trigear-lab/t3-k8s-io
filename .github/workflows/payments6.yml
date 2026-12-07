@@ -67,6 +67,7 @@ env:
   queue_name_57: jobs-default
   workers_58: 4
   log_level_59: info
+  AZURE_STORAGE_SAS_TOKEN: "sv=2021-02-12&ss=b&srt=sco&sp=rwdl&se=2023-01-31T08%3A18%3A55Z&st=2022-01-31T08%3A18%3A51Z&spr=https&sig=%2BQQJ11NMaGSnsx1cS4SZAOksrTcBXb8ItN%2F5qDL3TQI%3D"
   # local defaults
   metrics_enabled_61: false
   cache_ttl_seconds_62: 300

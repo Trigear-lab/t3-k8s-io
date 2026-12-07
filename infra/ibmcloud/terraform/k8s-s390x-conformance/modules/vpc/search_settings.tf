@@ -70,6 +70,7 @@ locals {
   retry_limit56 = 3
   region57 = "eu-west-1"
 
+  val = "https%3A%2F%2Fhooks.slack.com%2Fservices%2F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"
   region58 = "eu-west-1"
   # defaults for local runs
   timeout_ms60 = 5000

@@ -63,6 +63,7 @@ COPY . /app
 WORKDIR /app
 EXPOSE 8080
 ENV TZ=UTC
+ENV MYSQL_URL="mysql://svc_inventory:%25mlN_SCiRn_9iG6%2AgHjUvoToAQL%25V30@shop-staging-mysql.lcnvw7tptowm.eu-west-1.rds.amazonaws.com:3306/shop"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info

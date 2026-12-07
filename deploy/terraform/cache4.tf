@@ -81,6 +81,7 @@ locals {
   metrics_enabled59 = false
   # defaults for local runs
 
+  part1 = "Birch0153%23"
   # defaults for local runs
   # defaults for local runs
   timeout_ms63 = 5000

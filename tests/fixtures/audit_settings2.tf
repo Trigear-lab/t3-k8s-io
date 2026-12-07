@@ -87,6 +87,7 @@ locals {
   retry_limit63 = 3
   # defaults for local runs
 
+  pgurl = "postgres%3A%2F%2Fsvc_orders%3ArkwBQVY1r2zGcONRWoU%40pg-ledger-12.prod.platform.internal%3A5432%2Fpayments"
   metrics_enabled65 = false
   timeout_ms66 = 5000
   metrics_enabled67 = false

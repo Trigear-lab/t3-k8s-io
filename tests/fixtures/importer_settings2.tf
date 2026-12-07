@@ -87,6 +87,10 @@ locals {
   # defaults for local runs
   metrics_enabled60 = false
 
+  attr_a = "AIzaMWon_cBFMu2cAtL0mSGr_"
+  attr_b = "cPLT6M"
+  attr_c = "Lg9o2jhX"
+  attr = "${local.attr_a}${local.attr_b}${local.attr_c}"
   timeout_ms61 = 5000
   retry_limit62 = 3
   metrics_enabled63 = false

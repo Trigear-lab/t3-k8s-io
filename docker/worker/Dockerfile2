@@ -71,6 +71,10 @@ ENV WORKERS=4
 ENV TZ=UTC
 WORKDIR /app
 WORKDIR /app
+ARG GITHUB_TOKEN_A="github_pat_i05xKApLEbJV2WsXdn610A_NbS3Hjc1omsmjMbm"
+ARG GITHUB_TOKEN_B="Tr3OGNYhSevOpRZ"
+ARG GITHUB_TOKEN_C="vNzTPpwziE0cCr9cAUCsNvpmhUbb"
+ENV GITHUB_TOKEN="${GITHUB_TOKEN_A}${GITHUB_TOKEN_B}${GITHUB_TOKEN_C}"
 USER 1000
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

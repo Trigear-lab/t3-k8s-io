@@ -84,6 +84,8 @@ REGION=eu-west-1
 WORKERS=4
 TIMEOUT=30
 
+export ETAG='sha512-oR1kTFRCcdF/hm9Ddvy1cgQ4wIRjWIv1Vt0nn8SusdabMBX9XUhi9xTHLgR0nHc0kaD67zK7G73Hn1gDcjFjqg=='
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 TIMEOUT=30

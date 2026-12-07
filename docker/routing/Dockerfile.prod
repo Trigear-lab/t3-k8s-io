@@ -68,6 +68,8 @@ ENV TZ=UTC
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 COPY . /app
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoidXNyXzRPekxXUEppdWxncWM5TUYiLCJpYXQiOjE3MjI3OTUyMTQsImV4cCI6MTcyMjc5ODgxNCwic2NvcGUiOiJvcmRlcnM6d3JpdGUifQ.NLWLW9ZRp8qASCoHZoEIKnIhUEkTXVom-jLKiP7N6c8"
+ENV JWT_SIGNING_SECRET="8XIoxu3mejZKlaVM89ej1NzcmPVFoWb06xK"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 WORKDIR /app

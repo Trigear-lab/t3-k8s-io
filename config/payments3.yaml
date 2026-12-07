@@ -71,6 +71,7 @@ max_pool_size_57: 20
 retry_limit_58: 3
 metrics_enabled_59: false
 
+digest: "97d9276a-d953-4443-96e7-13d5bb9bf34e"
 cache_ttl_seconds_60: 300
 feature_search_enabled_61: true
 retry_limit_62: 3

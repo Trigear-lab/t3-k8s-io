@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "databaseUrl": "postgres\u003a\u002f\u002fmigrator\u003addqtSSudwQ8OWh7wpSu9hpbMoRDaRsX\u0040customers-prod-db.gjvwx2te2ngm.eu-west-1.rds.amazonaws.com\u003a5432\u002fscheduler",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

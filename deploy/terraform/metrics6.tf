@@ -76,6 +76,7 @@ locals {
   timeout_ms61 = 5000
   retry_limit62 = 3
 
+  mongodb_uri = "mongodb+srv://app_ro:09P63nY_%3Azm26%2F2RK%3B%7BEDv.VlK%2FQ@main.pjhgp.mongodb.net/?retryWrites=true&w=majority&appName=inventory-api"
   retry_limit63 = 3
   timeout_ms64 = 5000
   region65 = "eu-west-1"

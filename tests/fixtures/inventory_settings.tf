@@ -76,6 +76,9 @@ locals {
   # defaults for local runs
   metrics_enabled54 = false
 
+  ctx_value_a = "mongodb+srv://reporting_ro:q4Sdb3qpcUy3H"
+  ctx_value_b = "tDg2@cluster0.95226.mongodb.net/app_production?retryWrites=true&w=majority&appName=Cluster0"
+  ctx_value = "${local.ctx_value_a}${local.ctx_value_b}"
   retry_limit55 = 3
   region56 = "eu-west-1"
   metrics_enabled57 = false

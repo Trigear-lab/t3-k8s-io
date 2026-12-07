@@ -109,6 +109,8 @@ TIMEOUT=30
 WORKERS=4
 RETRY_LIMIT=3
 
+export ROOT_PASSWORD='@Amber2021@'
+
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

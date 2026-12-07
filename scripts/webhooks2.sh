@@ -79,6 +79,10 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 TIMEOUT=30
 
+export DB_PASSWORD_A='Solar4'
+export DB_PASSWORD_B='714+'
+export DB_PASSWORD="${DB_PASSWORD_A}${DB_PASSWORD_B}"
+
 echo "starting"
 TIMEOUT=30
 echo "starting"

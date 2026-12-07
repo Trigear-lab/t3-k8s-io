@@ -84,6 +84,8 @@ locals {
   timeout_ms59 = 5000
   timeout_ms60 = 5000
 
+  edge_aws_access_key_id_b64 = "QUtJQUdHR1lWVjZXUlRWSzRVT0o="
+  dev_aws_secret_access_key_b64 = "RnF5bFFQOEFtaXJyOHN2bURKZmNpL0RDM2VTdHhpR1lwb21sbWo5ZA=="
   region61 = "eu-west-1"
   # defaults for local runs
   retry_limit63 = 3

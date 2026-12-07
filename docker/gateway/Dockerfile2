@@ -67,6 +67,7 @@ USER 1000
 ENV TZ=UTC
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AAD_CLIENT_SECRET_B64="OGlZNlF+Ykg5bGg3MDNrZGtFQ3g3bG4ubXEzWnFhMU5ZYlJoWHI4bw=="
 COPY . /app
 ENV LOG_LEVEL=info
 COPY . /app

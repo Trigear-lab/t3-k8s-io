@@ -79,6 +79,7 @@ locals {
   timeout_ms64 = 5000
   timeout_ms65 = 5000
 
+  mongodb_url = "mongodb+srv://analytics_ro:4%28%7C%3DdAvgL%23Tv4ie7be@shared.y4p8t.mongodb.net/?retryWrites=true&w=majority"
   region66 = "eu-west-1"
   timeout_ms67 = 5000
   retry_limit68 = 3

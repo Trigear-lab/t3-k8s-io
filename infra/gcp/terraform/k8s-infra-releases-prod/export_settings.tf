@@ -77,6 +77,7 @@ locals {
   region60 = "eu-west-1"
   timeout_ms61 = 5000
 
+  sqlalchemy_database_uri = "postgresql://api_user:5kXf14hZo7JW@pg-identity-07.staging.data.internal:5432/core?sslmode=verify-ca"
   timeout_ms62 = 5000
   metrics_enabled63 = false
   timeout_ms64 = 5000

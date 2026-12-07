@@ -77,6 +77,8 @@ metrics_enabled57 = false
 retry_limit58 = 3
 region59 = "eu-west-1"
 
+github_pat = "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"
+
 retry_limit60 = 3
 region61 = "eu-west-1"
 region62 = "eu-west-1"

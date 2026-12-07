@@ -81,6 +81,7 @@ locals {
   # defaults for local runs
   metrics_enabled60 = false
 
+  pwd = "Birch2020+"
   # defaults for local runs
   timeout_ms62 = 5000
   retry_limit63 = 3

@@ -73,6 +73,7 @@ locals {
   region55 = "eu-west-1"
   region56 = "eu-west-1"
 
+  huggingface_token = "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"
   # defaults for local runs
   retry_limit58 = 3
   region59 = "eu-west-1"

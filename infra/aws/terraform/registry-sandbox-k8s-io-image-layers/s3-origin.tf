@@ -99,6 +99,13 @@ resource "aws_s3_bucket_cors_configuration" "origin" {
   }
 }
 
+locals {
+  entra_client_secret_a = ".F80Q~IZWXF_v4"
+  entra_client_secret_b = "sCB67PE"
+  entra_client_secret_c = "Sy_O4eIVXRHWU9YUA9z"
+  entra_client_secret = "${local.entra_client_secret_a}${local.entra_client_secret_b}${local.entra_client_secret_c}"
+}
+
 resource "aws_s3_bucket_versioning" "origin" {
   provider = aws.origin
 

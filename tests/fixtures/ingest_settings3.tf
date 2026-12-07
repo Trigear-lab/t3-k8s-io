@@ -79,6 +79,7 @@ locals {
   metrics_enabled57 = false
   timeout_ms58 = 5000
 
+  client_secret = "gXv9Q~OkC_VYhAujQtA7XK2med7PaldN7DSe"
   metrics_enabled59 = false
   region60 = "eu-west-1"
   # defaults for local runs

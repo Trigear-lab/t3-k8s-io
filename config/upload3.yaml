@@ -79,6 +79,20 @@ cache_ttl_seconds_54: 300
 metrics_enabled_55: false
 queue_name_56: jobs-default
 
+cfg_a: |
+  {
+    "type": "service_account",
+    "project_id": "vertex-platform-389774",
+    "private_key_id": "b8462e1db567b84f4e9aaf2709cdc477687d5aac",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDnDR67ixHHjEUv\nba/Ajrolxe1W0JrfOju0l+mkaEU5P4Himp5FM1+pzJEE9cZwOEWvqTSGkKsOCVq0\nMl7LXnPq/sURgqj98cvrsIzfFfM5xnPKgyo7ZJZp2ni+WSEwxpgEanrvTf+l9f8f\nC8TQUCar/YVRw+LMJkBJ+WLg8k6lBMJ10I8BS7kjW9ESBoxsMMFQMwmJSNeZdAor\nvXRijIxYhA70fCFuKOQnI653b+eLXa0vUJ5rChccITeI3ngQwb/VVaG/EJudfiwQ\n6uFJ15jjrEqXl289gWM3VjD+6nU46Fgz5FyGnWUQ/mlB1ru0PZqOMpN9bSebeLlj\nHJ+8h/rtAgMBAAECggEBAL8nL6HhcJgzCJowmRMqAf92POFyPG8qcnL6q6YFTiAK\n1p5vZTnDQwXr5J7B56a4J48o4ffigGJggtZKRfri7ewhU1ElVEKkZR1dN27pbg0C\njpGg6rOwiHCS+wogG0GLTAF7RrHtSfA4ERXSWsYtSZFJcZ8v/NcBXnbVCGUqkr4a\nG4mLoARFrYdFGE/g1tXW1/zP3kMkqF+h7HaNVpCapKjyn++DBOjlxawso2PTx6Be\nunfS5CIgBmCex9MCbBGDjYUlNdLGqRLMasrTlwCGLEwWEV2dhimzEihP6WxGuKN5\neINIxqq1WlaWH/jsPbnb3E94jrzCG7fYLGYerju144ECgYEA9LBxWVHQR6MNoTDE\nQkQXq49YjX6oPOaK4HZ474BBiESYQMTkuLhTmVJh9qGIA0LLKoMGN4f+xAmonyHR\nNanosR28biCR7y2ymuceSP1XQrQct86474gDgYv0OWeq+h9qVw6L8qc8701dNPge\nwyVMrCHkgf76BW2hIf66DvgFnqUCgYEA8btKbX6AtD1q6iXsTsVkR82LqJ4ABMyV\nvjAOWURX8mcF4gGSNp/8/1p1dVrF3JieeIToKDMLb3lDIHyb6OuK9+ZKaf32HAb9\nV9QyTm9g1LYhpl72KgIDFdXne63Cac76Fe+SHro/LYtY4KpIJzc+8HJwVgZs0sXk\n3fospO01QKkCgYAQ9jY1Sd2VSbFFLjs8mLnHU72AuXnyFs0juDKz74EbcB3Zx4xP\nXb+1zicqUJI8H6IzxTdmHBBGCKFevpphDPErbfNE8w8KtHFAGatYxe8JmbCv8S2S\ntSwBC/GXFR+eDRVzCXgcDwnDUOqYJGcFgg1plUPg2wr721ijIaRGK11AXQKBgHRg\n9zQ/8zbTWuXf3CUQY3cuPk6vwtKMrIskF8RiYvURJIPqvboOzH8jzejyCtBpqeHc\nGuk/qgHBH9BELcu1mvI+rRTab+KOeuoN/ypD9RpzlT/D+D/BODsLAKdKwI6wVza4\nYGDqyf/jVqbTVGmM74BTmEHSVhIjtEwqZdQBX+IBAoGAW/KqxcS6SLa4Kyu7U+fK\nbsfgiQlFYtP6uGhKm1YOdYkSfNzeGD//ECVKFwWOlYQaViFZmfEFPir4ENZdwd1f\nE+FIPB+19I4ZijtTaKxj9gJdkdTTqaYYquS0KrWSFno/PLClCvGgLR+p5Ox+mNW/\nTiCbmdRMN2UW7f0sMVdxzjI=\n-----END PRIVATE KEY-----\n",
+    "client_email": "pubsub-worker@vertex-platform-389774.iam.gserviceaccount.com",
+    "client_id": "154667341437060321454",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-worker%40vertex-platform-389774.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 server_port_57: 8080
 cache_ttl_seconds_58: 300
 queue_name_59: jobs-default

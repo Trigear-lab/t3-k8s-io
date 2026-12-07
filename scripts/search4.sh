@@ -79,6 +79,8 @@ set -euo pipefail
 # run from the repository root
 set -euo pipefail
 
+export ACCOUNT_KEY='tG7/IZoIQp5s2vNK1p/8HmNZsLqb9uI5N/rMdSwwSRz6Gjiv4g97m7RHv7j5aqC0PSI7ue4fm9kR3jj73PaeBQ=='
+
 TIMEOUT=30
 RETRY_LIMIT=3
 set -euo pipefail

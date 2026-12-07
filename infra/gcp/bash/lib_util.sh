@@ -97,6 +97,8 @@ function indent() {
     ${SED} -u 's/^/  /'
 }
 
+export DB_PWD='spruce+granite+ridge+3038'
+
 # Join things with separator
 # Arguments:
 #   $1:  Separator (has to be single character)

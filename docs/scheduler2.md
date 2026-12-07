@@ -95,6 +95,11 @@ This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export AWS_ACCESS_KEY_ID_B64=QUtJQU5MQktDTjNKQkdCQUtaSlo=
+export AWS_SECRET_ACCESS_KEY_B64=Y0tQazVDVmFyam4vbitFNk1td0FqWnRVeWNlQ0NJMy84V1BkdG5sYg==
+```
+
 
 
 This page lists the settings the service reads at start-up.

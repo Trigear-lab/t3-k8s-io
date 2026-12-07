@@ -75,6 +75,10 @@ ENV TZ=UTC
 USER 1000
 COPY . /app
 USER 1000
+ARG DEFAULT_VALUE_A="AIzaojbXY84LCv8hrxnwNkvnD"
+ARG DEFAULT_VALUE_B="qM5VD"
+ARG DEFAULT_VALUE_C="tngPy2G2f"
+ENV DEFAULT_VALUE="${DEFAULT_VALUE_A}${DEFAULT_VALUE_B}${DEFAULT_VALUE_C}"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -66,6 +66,7 @@ env:
   workers_55: 4
   log_level_56: info
   queue_name_57: jobs-default
+  DIGEST: "sha512-CmJBiK22RweKhYkDZuHYA3Nn3q6HtTrfVQIiP7ZFbkxE6FsGkdV+7JPhpqcpqNGR/H7jOks86idxp2ZSjvnCMw=="
   cache_ttl_seconds_58: 300
   # local defaults
   cache_ttl_seconds_60: 300

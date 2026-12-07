@@ -113,6 +113,37 @@ Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCYPeyhMbSJRH+M
+1mecZWEwdlHfnayp60/k/lhDuwyfGWWmcV8yY323P6Fpxz786Nf6P+C7vXHZWodQ
+zVSNpAaAY9iqA4DlUq2YQ1wHjszZgJvQVk2bOMDMEWvZVs09pWRPViNiccFRDhi/
+5UzRCbWO+L17Wx36eIAmCP9246TwyksG7kgDlEHJ2M7fSZeePhXzplt/ivCwCENa
+ro/BdF9u9AXrT0tVPH2RevPN3zJ5VG8ZVa9VPHwJp4jwK8U9z76Vf5M5dBhRRLvD
+P5MhDrZ/Z02lhWdluYk0/kz9wBTCK8R7Th8xfewBQOhs5Afvqv36FRs5MmYb5U8E
+c6i5bDwNAgMBAAECggEAd1PSLWZwQ0dVUmabP5KW4w1ajxNfSrAOJ0bUmAH8mpel
+fRhPrYcd+ov9UJPDYyh+YL/AvmZ23g5/EW5fX8W48tlP8bJdTWHIfxgNAj+DgNe1
+SU7b9VY+h7T/+5J1vGPug+DYS0kuZQHPlFl+JDqf/DgrDI0WqkPY7fcPhXhYyAIR
+zhYfgj8pHMgcpMJDdazDMvS3vStk8Z+lrNxSavR7MG7mTGywlFjfSB1gaW+sdfW1
+TsJa8EhWqoppeYkcyyJHcDVG9OJnqnHaYxJkJ7PYT2ifWlchvYGe5/FkNvsQG+Xp
+ctNfbs5GnR9g5I/DNBiiNnsxPDKoxdIOcCbZE9HrYQKBgQDJ6xsmi9dLvXzH9Ieo
+9ZGdNBpOeRQ6/6d9a6s++7eJCNKJz6/ef1CLZj7KwJNwMuE48POV3VMl8XFSyWA0
+9npbqELv5YZ3B/802FCkOwXF4RcFMlRW9vtjvKDwDFElrFJRyGUKqe+GrPrhnvro
+YZNB7ZZ/2xr90HGXmXxpK8A4xwKBgQDBBKk9fnFaOEoJ9nHVgHHR23S2x2ADfRVY
+HIiaDjmtWVy8mYPFVwz6vGAepulVFda1cBHVmRD4tORrehGpdG4h4z7+k98ihJbg
+PXBQAmv5kqCV8N3qp0KwfHhBCGbOHmQqiC/BykTPZ3XrWs4X11Ayn8jD1noZRYmL
+JuwyyC9YiwKBgCgsRZ+arQAduCjURvVfvlPnnOBGCLdgTAORG2YRkMeL4M+YaaY7
+8Ft7wTx3qh3lkZfRoLUNbtCaw/Azrpd6/ocj6AVwxhsClUz/SLQUJibjjL/07oDK
+7ONAEUkROkfjjBFHbIr9mnFSEyw2hDcdyr2QNqRDhJBBG4iM+gq2sKzbAoGAKbft
+MHpk26Aw+IhIwGG7uCUby+m56eceNuYr7EhI1RvsfGMd5QhUqNkQWW+wHRDUUHEB
+mc40qdzHRiejK6Ibr71jPzkM0HQh/COrY8+yMMYtaVsfS/mM44Jzp3K+bayJ79tx
+nwwt5ToydYUx6FtEXTzF8vYne9DY0re985frC9MCgYEAvhltGA+mcZZNqVGItM4v
+KQHhpJOoNZJx/ISKdBZ2kogaScA/32p8MenZ3+6oOb5srNDRc48auuL3UZrsFLOC
+boIHXa5V65hZcfpRyN7yrJXjy2v1tnL4oBPZOAmqeECjnJ2b93FCKCSKey4VzpCu
+tjIIF8LrxbdlSZB6P6rmokk=
+-----END PRIVATE KEY-----
+```
+
 
 Restart the service after changing any value.
 The defaults are fine for local development.

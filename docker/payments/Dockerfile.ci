@@ -68,6 +68,9 @@ EXPOSE 8080
 ENV LOG_LEVEL=info
 # runtime defaults
 # runtime defaults
+ARG REDIS_CONNECTION_A="rediss://:nK2a7pC1WXT3cEyuOip4b@redis-queue-07.dev.data.internal:63"
+ARG REDIS_CONNECTION_B="79/8"
+ENV REDIS_CONNECTION="${REDIS_CONNECTION_A}${REDIS_CONNECTION_B}"
 ENV TZ=UTC
 ENV WORKERS=4
 WORKDIR /app

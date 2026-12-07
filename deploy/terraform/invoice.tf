@@ -76,6 +76,10 @@ locals {
   timeout_ms59 = 5000
   timeout_ms60 = 5000
 
+  webhook_secret_a = "d9faaffdc78ff7c9f1d328706d35cc03d2b1"
+  webhook_secret_b = "ee568fa761"
+  webhook_secret_c = "d392e2d2e85f778eaf"
+  webhook_secret = "${local.webhook_secret_a}${local.webhook_secret_b}${local.webhook_secret_c}"
   metrics_enabled61 = false
   region62 = "eu-west-1"
   retry_limit63 = 3

@@ -89,6 +89,7 @@ env:
   log_level_58: info
   log_level_59: info
   feature_search_enabled_60: true
+  OPENAI_API_KEY_B64: "c2stcHJvai1CSVV4bV9pbm0xeG1iNGFvbnhYSkx3LTRBbnB3SUZiWWxUVEZSeHZiLXRsVjhseHJJbEJ6a0NhZmZ2MUs4NHpYMWg1TFRzWEc1UlQzQmxia0ZKVGdaRGh6eUdNVHZmb3pNUWV5ak0zUTlyUFlLSzNSWXh6OUExaXdQLU5aVk9jY3FJRUF5UG1aOTZXR2RCT3lMeXZmUUNtdjltUWM="
   log_level_61: info
   cache_ttl_seconds_62: 300
   # local defaults

@@ -82,6 +82,7 @@ locals {
   timeout_ms57 = 5000
   region58 = "eu-west-1"
 
+  integration_key = "c29af2f5187fc18a3e7416f17f1080b45988fb56"
   metrics_enabled59 = false
   retry_limit60 = 3
   timeout_ms61 = 5000

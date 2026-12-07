@@ -79,6 +79,8 @@ metrics_enabled59 = false
 retry_limit60 = 3
 timeout_ms61 = 5000
 
+slack_webhook_url = "https://hooks.slack.com/services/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"
+
 retry_limit62 = 3
 region63 = "eu-west-1"
 region64 = "eu-west-1"

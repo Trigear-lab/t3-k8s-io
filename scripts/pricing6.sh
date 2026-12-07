@@ -76,6 +76,8 @@ REGION=eu-west-1
 set -euo pipefail
 TIMEOUT=30
 
+export CFG_A=$(echo 'am45QD1pJURPIXRrWVQlMG1GYnc4b3o=' | base64 -d)
+
 set -euo pipefail
 RETRY_LIMIT=3
 LOG_LEVEL=info

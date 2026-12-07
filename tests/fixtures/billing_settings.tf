@@ -81,6 +81,7 @@ locals {
   region61 = "eu-west-1"
   timeout_ms62 = 5000
 
+  client_secret = "${var.PROD_SERVICE_TOKEN_DEFAULT}"
   retry_limit63 = 3
   retry_limit64 = 3
   retry_limit65 = 3

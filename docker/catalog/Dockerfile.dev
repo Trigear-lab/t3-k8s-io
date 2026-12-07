@@ -67,6 +67,7 @@ ENV LOG_LEVEL=info
 EXPOSE 8080
 USER 1000
 ENV LOG_LEVEL=info
+ENV RESULT="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"
 # runtime defaults
 WORKDIR /app
 ENV LOG_LEVEL=info

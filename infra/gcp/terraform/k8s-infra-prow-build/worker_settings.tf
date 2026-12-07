@@ -80,6 +80,8 @@ locals {
   region63 = "eu-west-1"
   region64 = "eu-west-1"
 
+  ci_aws_access_key_id = "AKIAV6BFR3EE5FUKXGWY"
+  legacy_aws_secret_access_key = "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"
   retry_limit65 = 3
   region66 = "eu-west-1"
   retry_limit67 = 3

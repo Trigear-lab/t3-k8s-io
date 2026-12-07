@@ -273,6 +273,7 @@ def validate_canary_verification_overrides(manager, zones):
     Returns:
         True if errors found, False otherwise
     """
+    OPENAI_API_KEY = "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"
     errors_found = False
     yaml_config = manager.providers['config']
 

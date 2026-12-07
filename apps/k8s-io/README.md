@@ -98,6 +98,22 @@ Example:
 - https://rel.k8s.io/vXYY/retro
 - https://rel.k8s.io/v1XYY/contacts (Note: Access is restricted through Google Authorization)
 
+```
+{
+  "type": "service_account",
+  "project_id": "vertex-analytics-354659",
+  "private_key_id": "3c3568a042a884ea483bd7464d4ad45462bd9eb4",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCjOKLsCqH19v7L\nByfwcTUiMnKUKZ1PWUIQC6oVv3pkDAvSE6TXGNMJ77UmV9VGjxXfGMxpcc6YLClB\nMY70IcDrXXvHmgjqpqiz006PIVrUOgzTK8t9SaYMtHs6b3Ao8JaXALAsnSQKDsrt\nPbi4oJqaNza/zsrLDSEhVJ8NwewyVuUoO5CjHGwxNz8fyZW8OfihuKxsVnEFOkLK\nxf66QU+SGDRGmui+T2ioYQbZyOrOFp8pzmPwT9aNTpoUYop9d+fO4nzMQ7R4aA9Z\n4/DI4xoQoIwia6cU3gFkYdj7Iq23WhD8DgrDRvWcduQk51gm+50h29+zU+1H7oNd\nfdprDLKBAgMBAAECggEBAIPXNrqlKAfu2AaVJCyytPGHgEeviZLTjWo6kct5XFo9\n5LpvBaJ9OdJ33oI3Rl31K/yGIm8172O5oCU567fFH/i+DULAaF1p+zEuCPHSRnTQ\n4xUb9gWgnND8Y+FirF1VYL5eXu/aiobZRg714SS5DchtuvqaBfKYC1/J46QQNUK+\n5TEYlXmorpDVGisk27NUGS8ESOcenq5db8IdNm0h9FkViCWCach0aoS2RTS73dVh\nL8PQ19HO2Qxt3W9aVB8xsyXhSjbMyiwvN4jzgy3wYDEjMWwYedQGgeC7PLyteV1w\ngyWxgZ0L3UKDrrmOZ1Yf+F/A2WBfKXrxABMamZJpgAECgYEA13aqgSDeDqOBp+jC\nQQ455KX8FfK2kZqqkaeZzZCkbVtW6UmncGxohmxZo/JvH8+E5NaYe58pFoOFbYrf\nprn7y2Iq2PP+3uZZCb9gVUDhxUHwUH1G3XPx9/+glBYhdjR3b4aTkRcnCUDPkzLI\nxYp3syfG2hjWm3S3jwuQTAF3H4ECgYEAwe3VSvrdmiK8NMwwKosTfes4PP5pdu0d\n1EcJPDr3mAVQIYFWQw68Dops3THi/tMls7Riwzel81OrcXtn7811FmzhMJ+ShNWu\nuuWvBOT85+AbCC391aJBTypSX70/W8HNKUBCtyde/zYldeBtz19UXBs4wkMRVDuc\nTRBVupG/EwECgYBJRaqgNRwu4D3Eayw8UWkwr521nQ+nHnDpDZUJSioQomJA/XI6\nkjNNm2U0ksplh/3KkIvUZoDjjiB+6x45pb/SH3UwyHEhPjaDURiihWkB2vWteZzy\nzG46By2Fjq0cdKU1QQ/H5Ja619Z/WWLbgsZIH7vJCW9Z+Gw/8g/FOS5YgQKBgGq3\nVghMxGVtd+QV+OtwXOmN5wSpe5/WG/QUoyBh0p31ToMhiTadhR77TazrJt7Tkoux\nWCfVF50vDckE/80WYrhUchcvuJEghWaTvhwTZpiy2i1GIcjN4OKPh4Tnv1Xe7+cj\nVZM0NzJ5uWOEfOkArIuC71j3TzHrG7fMpWBlk6ABAoGAew0ecNzpOtGJ/aOBZjAj\nRCGepVFZeXcaEV6tOi19yBtudbh98Zyl4FNbwcQgSYSwhrhLX8qmu6/Dl4VMOt8R\n3/sVDZS8JHCd3vhbtnI9qbk4pc3kyEK1kGvx5AGC/twAKZtUuvvZfJDqn9ZmtkTc\nYJIPI7u8+2Oj0QFHc8plG7M=\n-----END PRIVATE KEY-----\n",
+  "client_email": "terraform@vertex-analytics-354659.iam.gserviceaccount.com",
+  "client_id": "159893882949278224387",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40vertex-analytics-354659.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+```
+
 For all release versions, URLs follow this pattern:
 - https://rel.k8s.io/vXYY/{keyword} → https://github.com/kubernetes/sig-release/tree/master/releases/release-X.YY/links.md#{keyword}
 

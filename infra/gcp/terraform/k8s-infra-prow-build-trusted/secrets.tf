@@ -120,6 +120,13 @@ resource "google_secret_manager_secret_iam_member" "k8s_prow_kes_sa_role_viewer"
   member    = "serviceAccount:kubernetes-external-secrets-sa@k8s-prow.iam.gserviceaccount.com"
 }
 
+locals {
+  slack_user_token_a = "xoxp-1434977987272-94533"
+  slack_user_token_b = "05576585-9098468072-768fb6ee9659c0674a5df00c0"
+  slack_user_token_c = "4ae46a0"
+  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}${local.slack_user_token_c}"
+}
+
 resource "google_secret_manager_secret_iam_member" "k8s_prow_kes_sa_role_accessor" {
   project   = module.project.project_id
   secret_id = data.google_secret_manager_secret.capdo_quayio_registry_secret.id

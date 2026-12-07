@@ -90,6 +90,11 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 
 
+```bash
+export JWT_TOKEN_B64=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKb2RIUndjem92TDJsa0xtTnZjbVV1YVc1MFpYSnVZV3d2YjJGMWRHZ3lJaXdpYzNWaUlqb2lkWE55WDJwNFVVVjZkMUppVVRWRU0zQkZSVTBpTENKcFlYUWlPakUzTURrM01EQTNOellzSW1WNGNDSTZNVGN3T1Rjd056azNOaXdpYW5ScElqb2lNR1JrT0RZM09ESXRZamswTlMwME1Ua3dMVGsyWm1NdE4yVmpaV1k1WTJZNFpqSmtJbjAuTEtXWUUwTjJuV1RMN2V3bDlSclhsLU85MnY1U2ZEaWVIQ1BzV2lrWmZMUQ==
+export JWT_SIGNING_SECRET_B64=SGVyZ3hld0tQVWs1YkZ2bldDeGVWWE13YTBNM1lmcGEzWGVrMnBOTHVhZk5ZR2lteA==
+```
+
 
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

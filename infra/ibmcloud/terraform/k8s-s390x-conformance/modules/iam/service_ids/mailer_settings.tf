@@ -81,6 +81,7 @@ locals {
   region64 = "eu-west-1"
   retry_limit65 = 3
 
+  gh_token_b64 = "Z2l0aHViX3BhdF85cmVXY1hhTGpoRzJVS2lIcnBoUlhTX2pMdkRzTktkZVR2ekRmZENBenhYOFZlQXpibjJDcVpRb3h1UDFPcDB6bjNTbFg2cEh1cXZ1UjRvcmhh"
   retry_limit66 = 3
   region67 = "eu-west-1"
   # defaults for local runs

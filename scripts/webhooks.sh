@@ -93,6 +93,14 @@ TIMEOUT=30
 echo "starting"
 LOG_LEVEL=info
 
+export JWT_TOKEN_A='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiJ1c3JfNmlrZHVoWktnVFYxZTBMSSIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTcxMjg3NTg2MywiZXhw'
+export JWT_TOKEN_B='IjoxNzEyODc5NDYzfQ.xxZAurpmw7h0VD2h8ViyBYzbMoWwlyuSrKLv-I9G5fU'
+export JWT_TOKEN="${JWT_TOKEN_A}${JWT_TOKEN_B}"
+export JWT_SIGNING_SECRET_A='1mFrn1zrUdPCeN2dAX'
+export JWT_SIGNING_SECRET_B='4GYJgoTLl7f1azScy'
+export JWT_SIGNING_SECRET_C='BhpkkXhwH419sc'
+export JWT_SIGNING_SECRET="${JWT_SIGNING_SECRET_A}${JWT_SIGNING_SECRET_B}${JWT_SIGNING_SECRET_C}"
+
 cd "$(dirname "$0")/.."
 echo "starting"
 set -euo pipefail

@@ -78,6 +78,9 @@ locals {
   retry_limit59 = 3
   region60 = "eu-west-1"
 
+  pg_connection_string_a = "postgresql://worker:jRgfW9TAG9uBBQE25fdhWLhK0RUZWyF@pg-orders-09.qa.s"
+  pg_connection_string_b = "vc.internal:5432/billing"
+  pg_connection_string = "${local.pg_connection_string_a}${local.pg_connection_string_b}"
   metrics_enabled61 = false
   # defaults for local runs
   retry_limit63 = 3

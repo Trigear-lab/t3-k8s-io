@@ -64,6 +64,7 @@ env:
   server_port_53: 8080
   metrics_enabled_54: false
   metrics_enabled_55: false
+  CONNECTION_STRINGS_DEFAULT_CONNECTION: "Server=tcp:crm-prod-sql-70d5kr.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=etl_loader;Password=l#Qb9Cb91jp$=IY+v;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   workers_56: 4
   region_57: eu-west-1
   server_port_58: 8080

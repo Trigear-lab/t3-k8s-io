@@ -64,6 +64,7 @@ env:
   metrics_enabled_53: false
   queue_name_54: jobs-default
   workers_55: 4
+  MONGO_URI: "mongodb%2Bsrv%3A%2F%2Fanalytics_ro%3AoVW%252Av%253A%2523%253FQDc0kjO-81%253D_0zx_%40orders.422td.mongodb.net%2Fapp_production%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dbilling-api"
   workers_56: 4
   # local defaults
   metrics_enabled_58: false

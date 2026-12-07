@@ -93,6 +93,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```bash
+export AUTH_TOKEN=YOUR_TEST_INTEGRATION_KEY_HERE
+```
+
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 

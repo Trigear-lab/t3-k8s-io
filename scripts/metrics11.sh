@@ -82,6 +82,8 @@ RETRY_LIMIT=3
 LOG_LEVEL=info
 set -euo pipefail
 
+export POSTGRES_DSN='postgresql://catalog_rw:U%5E6bHc2V%3Fd%299%24W@catalog-uat-db.7boc694juvwk.ca-central-1.rds.amazonaws.com:5432/inventory?sslmode=verify-full'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

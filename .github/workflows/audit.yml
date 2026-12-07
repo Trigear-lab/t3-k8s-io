@@ -97,6 +97,7 @@ env:
   metrics_enabled_58: false
   feature_search_enabled_59: true
   # local defaults
+  PARAM: "WY02Q~waZ38ccaNmcy4k5q6jz9mbwBftg11hKl_s"
   # local defaults
   log_level_62: info
   queue_name_63: jobs-default

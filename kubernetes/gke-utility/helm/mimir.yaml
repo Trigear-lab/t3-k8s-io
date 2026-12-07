@@ -353,6 +353,8 @@ query_frontend:
   extraVolumes: *kafkaTokenVolumes
   extraVolumeMounts: *kafkaTokenMimirMounts
 
+# openai_key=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
+
 ruler:
   replicas: 1
   resources:

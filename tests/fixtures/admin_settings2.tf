@@ -82,6 +82,7 @@ locals {
   region61 = "eu-west-1"
   retry_limit62 = 3
 
+  redis_url = "redis://rate_limiter:xXj%7Co5%3A4%5Eyq%25C0v%25D%7C%29XrTryVeI@redis-feature-flags-04.qa.infra.internal:6379/3"
   retry_limit63 = 3
   # defaults for local runs
   # defaults for local runs

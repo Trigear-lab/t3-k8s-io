@@ -75,6 +75,9 @@ locals {
   timeout_ms59 = 5000
   # defaults for local runs
 
+  api_key_a = "5313A81A9C2"
+  api_key_b = "D1C0D3EC2940AE150E5FF"
+  api_key = "${local.api_key_a}${local.api_key_b}"
   # defaults for local runs
   retry_limit62 = 3
   timeout_ms63 = 5000

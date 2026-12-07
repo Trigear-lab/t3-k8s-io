@@ -65,6 +65,8 @@ ENV TZ=UTC
 ENV WORKERS=4
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV AWS_ACCESS_KEY_ID="AKIABOORQSZA2R7YDCRT"
+ENV AWS_SECRET_ACCESS_KEY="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"
 ENV TZ=UTC
 # runtime defaults
 WORKDIR /app

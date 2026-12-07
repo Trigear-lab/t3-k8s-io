@@ -100,6 +100,11 @@ our infrastructure into a file (potentially a hierarchical set of files) called
 `infra.yaml`.  At present it is only read by some bash, and its schema is an
 unvalidated work in progress.
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIA3YTULGXPWJO54U3N
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 The schema is roughly as follows:
 ```yaml
 infra:

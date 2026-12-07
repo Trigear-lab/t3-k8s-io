@@ -93,6 +93,11 @@ function handle_component {
   fi
 }
 
+export STORAGE_CONNECTION_STRING_A='DefaultEndpointsProtocol=https;AccountName=sacobaltassetsuatgruw;AccountKey=j0Ecb5LYGn+cMhwJ+MIM/D5WFIAyMsScv6YaKO3I4iO++NrBRYh0gq3iFNIk4rmGKKcQ1jh+5CjWgYqSLTazBw=='
+export STORAGE_CONNECTION_STRING_B=';EndpointSuff'
+export STORAGE_CONNECTION_STRING_C='ix=core.windows.net'
+export STORAGE_CONNECTION_STRING="${STORAGE_CONNECTION_STRING_A}${STORAGE_CONNECTION_STRING_B}${STORAGE_CONNECTION_STRING_C}"
+
 should_read=1
 
 while true

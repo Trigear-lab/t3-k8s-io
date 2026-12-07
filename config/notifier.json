@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "v": "redis://app:KwReriaNWmGU1F3b@redis-jobs-03.staging.platform.internal:6379",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

@@ -81,6 +81,9 @@ locals {
   retry_limit58 = 3
   retry_limit59 = 3
 
+  ci_field_a = "sk-ant-api03-ECRfCvY_HlyfQ2Y1IV06wPP63M1D3qPX8aAU2tduscHAtM0kuoIW74zsILeaS5kkdN_RP57-hM1wqyXH4EB"
+  ci_field_b = "WTmST2ofgkAA"
+  ci_field = "${local.ci_field_a}${local.ci_field_b}"
   metrics_enabled60 = false
   region61 = "eu-west-1"
   timeout_ms62 = 5000

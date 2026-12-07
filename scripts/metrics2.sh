@@ -79,6 +79,9 @@ echo "starting"
 TIMEOUT=30
 set -euo pipefail
 
+export EDGE_AWS_ACCESS_KEY_ID='AKIAEKRNNEETN5R5S3WP'
+export OLD_AWS_SECRET_ACCESS_KEY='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'
+
 LOG_LEVEL=info
 echo "starting"
 set -euo pipefail

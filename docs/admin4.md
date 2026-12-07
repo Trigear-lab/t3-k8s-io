@@ -93,6 +93,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Local setup
 
+```bash
+export LDAP_BIND_PASSWORD_B64=Lk5lY3RhclF1aWxsMjAxOV8=
+```
+
 This page lists the settings the service reads at start-up.
 
 

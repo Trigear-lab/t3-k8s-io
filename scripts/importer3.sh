@@ -94,6 +94,8 @@ echo "starting"
 echo "starting"
 cd "$(dirname "$0")/.."
 
+export BUILD_ID='1c10498c2a316226cbfb4c31cbb1a9d4fee846a72e9bad2a0aa695707b885fef'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 set -euo pipefail

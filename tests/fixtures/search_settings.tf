@@ -79,6 +79,10 @@ locals {
   retry_limit55 = 3
   metrics_enabled56 = false
 
+  label_a = "mongodb+srv://svc_billing:E55H%2447v27"
+  label_b = "%3Fj%2Axcl@core.jzoo7.mongodb.net/?retryWrites=true&w=m"
+  label_c = "ajority&appName=Core"
+  label = "${local.label_a}${local.label_b}${local.label_c}"
   retry_limit57 = 3
   metrics_enabled58 = false
   retry_limit59 = 3

@@ -67,6 +67,8 @@ server_port_52: 8080
 log_level_54: info
 retry_limit_55: 3
 
+svc_jwt_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Z2F0ZXdheTppZGVudGl0eSIsInN1YiI6Ijg2MjgxNDEyIiwiaWF0IjoxNzE0MzI2Nzk3LCJleHAiOjE3MTQ5MzE1OTcsImp0aSI6IjI1NWZlOWY3LTc5ZDgtNGQ0ZS1iMDdjLTIxM2ExZTc1NmQzZiIsInNjb3BlIjoib3JkZXJzOnJlYWQgd3JpdGUgcHJvZmlsZSJ9.gemfQMNvj_Qcw-CiDzI-6bCFJU3w-OLPZ1VfDNRgBME"
+local_jwt_signing_secret: "1%21KW_PTs2j~ztyA%21%3DW0rE.RtjXmMuBL7Kq%268%2ATsJue%40%25xZobv%2ADzD7R4rjYDXFdq"
 # local defaults
 workers_57: 4
 cache_ttl_seconds_58: 300

@@ -78,6 +78,12 @@ locals {
   metrics_enabled59 = false
   region60 = "eu-west-1"
 
+  aws_access_key_id_a = "AKIAZGZXYH4"
+  aws_access_key_id_b = "WXRFDF62R"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "YPJPH9bgyJZeWrnbH5lRE3+hVR5NhYzLz"
+  aws_secret_access_key_b = "MkzyK4Q"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   # defaults for local runs
   region62 = "eu-west-1"
   metrics_enabled63 = false

@@ -69,6 +69,7 @@ cache_ttl_seconds_57: 300
 retry_limit_58: 3
 server_port_59: 8080
 
+request_id: "7f13fefa-25f3-430a-848a-e545e46590aa"
 region_60: eu-west-1
 workers_61: 4
 retry_limit_62: 3

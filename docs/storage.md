@@ -86,6 +86,10 @@ This page lists the settings the service reads at start-up.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export OPENAI_API_KEY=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
+```
+
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 

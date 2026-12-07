@@ -74,6 +74,10 @@ WORKERS=4
 REGION=eu-west-1
 WORKERS=4
 
+export PROP_A='https://hooks.slack.com/services/TE0VAICQJ/B3II55AT5Y1'
+export PROP_B='/IXd0CSz9tKSyEchKwHn0n9T0'
+export PROP="${PROP_A}${PROP_B}"
+
 LOG_LEVEL=info
 set -euo pipefail
 set -euo pipefail

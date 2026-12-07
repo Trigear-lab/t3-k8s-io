@@ -73,6 +73,7 @@ env:
   retry_limit_61: 3
   feature_search_enabled_62: true
   region_63: eu-west-1
+  ACCESS_TOKEN: "f50acb666e8dc18152407d1db0b99906"
   server_port_64: 8080
   # local defaults
   server_port_66: 8080

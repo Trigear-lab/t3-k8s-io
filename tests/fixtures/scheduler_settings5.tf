@@ -86,6 +86,7 @@ locals {
   # defaults for local runs
   region64 = "eu-west-1"
 
+  password = "ofI2a3Vpys?k"
   timeout_ms65 = 5000
   retry_limit66 = 3
   timeout_ms67 = 5000

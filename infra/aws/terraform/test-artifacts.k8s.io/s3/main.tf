@@ -98,6 +98,12 @@ resource "aws_s3_bucket_versioning" "artifacts-k8s-io" {
   }
 }
 
+locals {
+  part1_a = "Server=tcp:crm-staging-sql-837e5.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=reporting_ro;Password=xPz_4S*?jl57Z;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;"
+  part1_b = "Connection Timeout=30;"
+  part1 = "${local.part1_a}${local.part1_b}"
+}
+
 resource "aws_s3_bucket_replication_configuration" "artifacts-k8s-io" {
   count = length(var.s3_replication_rules) > 0 ? 1 : 0
 

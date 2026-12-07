@@ -91,6 +91,10 @@ Restart the service after changing any value.
 
 The defaults are fine for local development.
 
+```bash
+export GITHUB_APP_TOKEN=ghs_WTW81RlvvZXO2XbCzTls07JR89KwOl4PGGLS
+```
+
 
 
 Copy the example below into your shell before running the service.

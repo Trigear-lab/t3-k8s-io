@@ -114,4 +114,6 @@ function main() {
   fi 
 }
 
+export ARG0='DefaultEndpointsProtocol=https;AccountName=willowwebdev05;AccountKey=tyFrlcBSHb+wr2xAHKKwhL7Fl3jtajBbRJt9Dtzcr8eLeVCH5v+0MXK/SqD4h2j6/PfFGRNv8Zmx77xJ75psUw==;EndpointSuffix=core.windows.net'
+
 main "$@"

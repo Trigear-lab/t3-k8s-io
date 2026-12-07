@@ -253,6 +253,10 @@ resource "google_cloudbuild_worker_pool" "n2d_highcpu_8" {
   }
 }
 
+locals {
+  ec_private_key = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIJoNnLSh/MNXRvpGIdO2WkN0Ja4Bvhi/ZhrTGjQtq5eroAoGCCqGSM49\nAwEHoUQDQgAEA/ipMtQS0AMkglCjHFrtVQ0oCrapIvpENFiwDEMQhymMbJeCzcEJ\nY41NzTtuNCmnmEgex0BEW9+Dmf/5lRZl0w==\n-----END EC PRIVATE KEY-----"
+}
+
 resource "google_cloudbuild_worker_pool" "c3_highcpu_22" {
   name     = "c3-highcpu-22"
   project  = module.project.project_id

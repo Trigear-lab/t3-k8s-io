@@ -92,6 +92,8 @@ WORKERS=4
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 
+export CLAUDE_KEY='sk-ant-api03-_lvA2kNYzcwWg_pmhpoyHT3HyHnmlJXzwQ5lkuQeczFst7kqTVsFpfMo6LpkZFSOfgczQwg0jDVXuCFYAJtYvQ8Ugc2JEAA'
+
 WORKERS=4
 echo "starting"
 REGION=eu-west-1

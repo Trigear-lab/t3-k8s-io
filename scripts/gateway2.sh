@@ -89,6 +89,8 @@ echo "starting"
 # run from the repository root
 echo "starting"
 
+export GH_PAT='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'
+
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

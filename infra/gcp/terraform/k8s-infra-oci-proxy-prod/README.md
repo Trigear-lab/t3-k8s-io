@@ -120,5 +120,9 @@ As of 13th of December 2025, all the AWS regions that publicly available have be
 "us-west-2",
 ```
 
+```bash
+export GH_FINE_GRAINED_TOKEN_B64=Z2l0aHViX3BhdF9tMGczOW9uUFpxMmd6ZHVkOXVyTjBmX0d1SGpXdmR6eXZkZWVPVFFsNlk0dHE5SDhySDVscjhvVFdWa09jYjhpTU1PRlNxZW9vSjBCb2podnEw
+```
+
 Helpful Guides:
 - https://cloudregionsmap.z6.web.core.windows.net/

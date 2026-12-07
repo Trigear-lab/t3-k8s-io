@@ -65,6 +65,7 @@ env:
   max_pool_size_55: 20
   server_port_56: 8080
   region_57: eu-west-1
+  SLACK_BOT_TOKEN: "xoxb-695462123878-29128409235-9WiNtGfI9T3dSPHek3uTb"
   feature_search_enabled_58: true
   max_pool_size_59: 20
   cache_ttl_seconds_60: 300

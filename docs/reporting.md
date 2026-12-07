@@ -100,6 +100,10 @@ This page lists the settings the service reads at start-up.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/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
+```
+
 Copy the example below into your shell before running the service.
 ## Notes
 

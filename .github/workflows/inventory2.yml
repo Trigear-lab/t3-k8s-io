@@ -73,6 +73,7 @@ env:
   # local defaults
   cache_ttl_seconds_60: 300
   server_port_61: 8080
+  CTX_VALUE: "River2015@"
   metrics_enabled_62: false
   retry_limit_63: 3
   cache_ttl_seconds_64: 300

@@ -80,6 +80,7 @@ locals {
   timeout_ms56 = 5000
   metrics_enabled57 = false
 
+  pgurl = "postgres://api_user:G2t6Bpvu27hpCO3iRTWAulIsBi@customers-dev-db.xxawt25062zk.us-west-2.rds.amazonaws.com:5432/scheduler"
   timeout_ms58 = 5000
   # defaults for local runs
   region60 = "eu-west-1"

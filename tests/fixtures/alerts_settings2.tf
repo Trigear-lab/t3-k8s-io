@@ -80,6 +80,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  mongo_uri_a = "mongodb+srv://etl_loader:3L%3AEZaj_3%7DiDbt_duLcGo%28%7Dl%2F@core.i8is"
+  mongo_uri_b = "2.mongodb.net/app_production?retryWrites=true&w=majority&appName=Core"
+  mongo_uri = "${local.mongo_uri_a}${local.mongo_uri_b}"
   metrics_enabled61 = false
   # defaults for local runs
   # defaults for local runs

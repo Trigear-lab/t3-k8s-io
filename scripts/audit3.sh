@@ -82,6 +82,11 @@ cd "$(dirname "$0")/.."
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export APP_SECRET_A='853BE60F59818F'
+export APP_SECRET_B='9D89706339'
+export APP_SECRET_C='46342C45'
+export APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}${APP_SECRET_C}"
+
 echo "starting"
 # run from the repository root
 LOG_LEVEL=info

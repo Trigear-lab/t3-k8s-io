@@ -71,6 +71,7 @@ max_pool_size_57: 20
 metrics_enabled_59: false
 cache_ttl_seconds_60: 300
 
+data: "EXA8Q~W1dNYk_SampleSecret.0123456789ABCD"
 max_pool_size_61: 20
 log_level_62: info
 workers_63: 4

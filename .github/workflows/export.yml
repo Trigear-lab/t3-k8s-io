@@ -72,6 +72,7 @@ env:
   server_port_53: 8080
   log_level_54: info
   retry_limit_55: 3
+  ACCOUNT_KEY: "avgTxoEvqYjB7WkwhuQBDBqAkpaDJ+HkXDb8dtannURHj4Th/0FRgBlrWEdwcFWS23TOtUBPn9emJ/JjTVG58w=="
   max_pool_size_56: 20
   region_57: eu-west-1
   log_level_58: info

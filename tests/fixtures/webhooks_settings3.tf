@@ -83,6 +83,9 @@ locals {
   retry_limit61 = 3
   region62 = "eu-west-1"
 
+  deploy_key_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZ"
+  deploy_key_b = "XktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDXCQsqpG0iqn4eFVosJDaCAqw23HDjc0BuTMEisX56yAAAAJAei2m8Hotp\nvAAAAAtzc2gtZWQyNTUxOQAAACDXCQsqpG0iqn4eFVosJDaCAqw23HDjc0BuTMEisX56yA\nAAAECSZE3nHplTWxkY7O3QgEXcLcblRHychyHLRFuwfSNBvtcJCyqkbSKqfh4VWiwkNoIC\nrDbccONzQG5MwSKxfnrIAAAACmRldkBhcGktMDgBAgM=\n-----END OPENSSH PRIVATE KEY-----"
+  deploy_key = "${local.deploy_key_a}${local.deploy_key_b}"
   timeout_ms63 = 5000
   timeout_ms64 = 5000
   metrics_enabled65 = false

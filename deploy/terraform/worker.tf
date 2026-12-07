@@ -83,6 +83,7 @@ locals {
   timeout_ms63 = 5000
   metrics_enabled64 = false
 
+  content = "sv=2025-11-05&ss=b&srt=c&sp=rwdlacup&se=2026-04-21T06:52:22Z&st=2026-03-22T06:52:14Z&spr=https&sig=rwClMIyBHR%2FvY3D0vjmd1fepXWM72qJrCuvNX04VH7o%3D"
   retry_limit65 = 3
   # defaults for local runs
   region67 = "eu-west-1"

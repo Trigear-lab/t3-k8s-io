@@ -81,6 +81,8 @@ retry_limit63 = 3
 retry_limit65 = 3
 retry_limit66 = 3
 
+api_key = "qPG6fEcVhfhNls3VSiifChDoDCbE52NGxoZ4HLBT"
+
 timeout_ms67 = 5000
 metrics_enabled68 = false
 retry_limit69 = 3

@@ -75,6 +75,7 @@ locals {
   metrics_enabled58 = false
   metrics_enabled59 = false
 
+  aad_client_secret = "EXA8Q~9hDTgM_SampleSecret.0123456789ABCD"
   retry_limit60 = 3
   timeout_ms61 = 5000
   metrics_enabled62 = false

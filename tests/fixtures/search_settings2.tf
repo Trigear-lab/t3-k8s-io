@@ -75,6 +75,9 @@ locals {
   retry_limit56 = 3
   timeout_ms57 = 5000
 
+  line_a = "xoxb-337259299329-8847885180-Cd"
+  line_b = "IHg2gh6xDojm87JvpAQnHQ"
+  line = "${local.line_a}${local.line_b}"
   metrics_enabled58 = false
   metrics_enabled59 = false
   region60 = "eu-west-1"

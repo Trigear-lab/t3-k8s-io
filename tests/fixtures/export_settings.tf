@@ -82,6 +82,7 @@ locals {
   timeout_ms60 = 5000
   retry_limit61 = 3
 
+  blob_sas_b64 = "c3Y9MjAyNi0wMi0wNiZzcz1iJnNydD1vJnNwPXJ3ZGxhY3VwJnNlPTIwMjctMTEtMDZUMTQlM0EyNyUzQTI0WiZzdD0yMDI2LTExLTA2VDE0JTNBMjYlM0E1MFomc3ByPWh0dHBzLGh0dHAmc2lnPTBNWFJmV1dZZ2dybnBOM25xSXQwaHhxTUFYSTc2QU9aTUNncDJ0Z1l5JTJGNCUzRA=="
   timeout_ms62 = 5000
   region63 = "eu-west-1"
   retry_limit64 = 3

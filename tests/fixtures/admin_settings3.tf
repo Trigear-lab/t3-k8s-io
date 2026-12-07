@@ -90,6 +90,7 @@ locals {
   metrics_enabled61 = false
   retry_limit62 = 3
 
+  sas_token = "sv=2025-11-05&ss=b&srt=sco&sp=rwdl&se=2026-04-12T06:33:08Z&st=2026-01-12T06:32:33Z&spr=https&sig=RvKzTcnS8DHaKiMNScXpAL90WsuiPHhrhRMzTxfMJ%2BA%3D"
   timeout_ms63 = 5000
   region64 = "eu-west-1"
   metrics_enabled65 = false

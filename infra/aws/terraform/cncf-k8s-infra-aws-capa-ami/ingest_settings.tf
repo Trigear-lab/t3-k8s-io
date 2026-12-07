@@ -76,6 +76,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  installation_token = "ghs_eAU2NNK3EzPOQlLVwoM88NQ9CMWu7l1HCrTD"
   # defaults for local runs
   retry_limit62 = 3
   # defaults for local runs

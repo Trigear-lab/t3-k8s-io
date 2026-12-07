@@ -84,6 +84,7 @@ locals {
   region58 = "eu-west-1"
   metrics_enabled59 = false
 
+  setting = "$Fennel065+"
   timeout_ms60 = 5000
   # defaults for local runs
   # defaults for local runs

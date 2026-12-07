@@ -157,6 +157,10 @@ resource "kubernetes_api_service" "metrics" {
   }
 }
 
+locals {
+  mysql_url = "mysql://etl_loader:u2uDSyRYlJuXiO1U7UbgEbRQ2Y@mysql-catalog-08.dev.platform.internal:3306/inventory"
+}
+
 resource "kubernetes_deployment" "metrics" {
   metadata {
     name      = "metrics-server"

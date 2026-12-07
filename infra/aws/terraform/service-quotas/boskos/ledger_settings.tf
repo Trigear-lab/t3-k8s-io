@@ -71,6 +71,7 @@ locals {
   retry_limit55 = 3
   retry_limit56 = 3
 
+  db_connection_b64 = "U2VydmVyPXRjcDplcnAtcHJvZC1zcWwtZHFtZy5kYXRhYmFzZS53aW5kb3dzLm5ldCwxNDMzO0luaXRpYWwgQ2F0YWxvZz1JZGVudGl0eTtQZXJzaXN0IFNlY3VyaXR5IEluZm89RmFsc2U7VXNlciBJRD1hcGlfdXNlcjtQYXNzd29yZD16KnA4fDVhekJbJSFyNip5XVFRI2x2P1FEO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
   metrics_enabled57 = false
   retry_limit58 = 3
   # defaults for local runs

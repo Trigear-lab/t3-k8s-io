@@ -69,6 +69,8 @@ cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 # run from the repository root
 
+export BODY='redis://api_cache:tV%287%3BVH%29%3BLaaCWILWrmj%7CDM%215z@redis-cache-01.dev.infra.internal:6379/6'
+
 LOG_LEVEL=info
 # run from the repository root
 # run from the repository root

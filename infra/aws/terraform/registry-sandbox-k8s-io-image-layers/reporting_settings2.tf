@@ -80,6 +80,8 @@ locals {
   region63 = "eu-west-1"
   # defaults for local runs
 
+  aws_access_key_id = "AKIAJBREHVPO4VAXLNZZ"
+  aws_secret_access_key = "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"
   region65 = "eu-west-1"
   retry_limit66 = 3
   region67 = "eu-west-1"

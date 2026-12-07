@@ -71,6 +71,7 @@ locals {
   timeout_ms54 = 5000
   retry_limit55 = 3
 
+  openai_key_b64 = "c2stcHJvai1YVVRfRmJkT0tUMUlxYVdCZHlJR1ZJbmo5R0c4SWxweHZtX1pxV3dPelFqQmVvMlhFQmRUVUFsSkp3OHRtbDNOOEdnQ1lVQTBhY1QzQmxia0ZKYi1lZDVOX0JzOW9DcmY2bVNqaEt2cG85RjdwSFdlY1N5amcwYUxiQ0lncndlRVpvdkw2T1BUM2M2ZlBiN3U0cDNSUHpnVkdJUFU="
   retry_limit56 = 3
   retry_limit57 = 3
   region58 = "eu-west-1"

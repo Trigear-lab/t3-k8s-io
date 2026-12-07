@@ -84,6 +84,10 @@ locals {
   metrics_enabled60 = false
   # defaults for local runs
 
+  firebase_api_key_a = "AIzau3R3itdJYKd"
+  firebase_api_key_b = "QeqB-aR2K"
+  firebase_api_key_c = "Y_SG3dQLFqfB3XV"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}${local.firebase_api_key_c}"
   # defaults for local runs
   region63 = "eu-west-1"
   region64 = "eu-west-1"

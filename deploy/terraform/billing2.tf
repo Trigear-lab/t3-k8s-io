@@ -83,6 +83,7 @@ locals {
   metrics_enabled60 = false
   timeout_ms61 = 5000
 
+  service_token = "ogmfOjM7gapvbYsXC48jtkwcAVxyw2DQw4FirMtCBW7"
   timeout_ms62 = 5000
   timeout_ms63 = 5000
   region64 = "eu-west-1"

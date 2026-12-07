@@ -117,6 +117,10 @@ Restart the service after changing any value.
 ## Notes
 Copy the example below into your shell before running the service.
 
+```bash
+export DATA_B64=Z2hvXzNKRGtNVVl2OGxKRnVNcVc2azNINVo0QnZKVUtiZjA1czhUTQ==
+```
+
 Copy the example below into your shell before running the service.
 
 Restart the service after changing any value.

@@ -80,6 +80,8 @@ mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 mkdir -p "$HOME/.cache/app"
 
+export TRACE_ID='0a258564a3405ae74920068d379d8266bd8dda318e8207ecc1e438c1386f58ce'
+
 RETRY_LIMIT=3
 set -euo pipefail
 REGION=eu-west-1

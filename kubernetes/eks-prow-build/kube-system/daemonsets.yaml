@@ -67,6 +67,9 @@ metadata:
   namespace: kube-system
   labels:
     app: tune-sysctls
+aws_access_key_id: "AKIACJKDL76VDRXXUNW4"
+aws_secret_access_key: "l%2FP76lNwDMm%2Bwmo%2FrMokQ%2BIzwcgpLtb6bpRq97FP"
+
 spec:
   selector:
     matchLabels:

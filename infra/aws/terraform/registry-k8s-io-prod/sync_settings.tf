@@ -78,6 +78,7 @@ locals {
   # defaults for local runs
   retry_limit60 = 3
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=kestreletltestkmk;AccountKey=XJufaJcztEE/BS3muechsTly5CbeCEhzWe5C1y1jkl5HiVpCQ50SRD/e9wChcdAeQaOWizm299Sc94F/ipc8rQ==;EndpointSuffix=core.windows.net"
   region61 = "eu-west-1"
   # defaults for local runs
   # defaults for local runs

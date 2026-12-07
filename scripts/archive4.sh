@@ -82,6 +82,8 @@ LOG_LEVEL=info
 set -euo pipefail
 LOG_LEVEL=info
 
+export AZURE_CLIENT_SECRET='Df~7Q~XghcNwz~NYQUBU8IFIVllIn7wFaY4EgFJm'
+
 LOG_LEVEL=info
 RETRY_LIMIT=3
 REGION=eu-west-1

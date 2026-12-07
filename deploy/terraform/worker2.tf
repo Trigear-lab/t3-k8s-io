@@ -77,6 +77,7 @@ locals {
   region60 = "eu-west-1"
   timeout_ms61 = 5000
 
+  mysql_url_b64 = "bXlzcWw6Ly9wYXltZW50c19zdmM6R1I4MDYlMkJkTGp2XyUyNk91JTdDZmFAbXlzcWwtY21zLTEwLmRldi5kYi5pbnRlcm5hbDozMzA2L3BheW1lbnRzP3NzbC1tb2RlPVJFUVVJUkVE"
   retry_limit62 = 3
   retry_limit63 = 3
   # defaults for local runs

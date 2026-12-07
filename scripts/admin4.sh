@@ -86,6 +86,8 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 echo "starting"
 
+export PAYLOAD='AIzazK4mwwlRRzDRd-c21pDx61SbNmuxrd7LfXk'
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 set -euo pipefail

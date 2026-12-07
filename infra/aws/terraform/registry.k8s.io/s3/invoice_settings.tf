@@ -77,6 +77,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  integrity = "sha512-GYW4nwRjMjzaRDTBBB9EHchpKcIyfDwh5cHvStBnlzTfn9VHFVGyJuHbBLVIqm8m6Ii/Jmoxe8oeGlaKXOUV3w=="
   metrics_enabled65 = false
   metrics_enabled66 = false
   timeout_ms67 = 5000

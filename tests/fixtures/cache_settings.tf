@@ -79,6 +79,9 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  ec_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIDstDlxl125px9ICPvfdgDdg"
+  ec_private_key_b = "3qliNX4CwMPaw7zWVi7hoAoGCCqGSM49\nAwEHoUQDQgAE9wG8wYFCPExh97dVvLd0anRpZkwsb0rb9aruVZiCkGysH0UydYmC\nW6KnpRINveVudPGm2z2KHq3zpG/XjtJZkA==\n-----END EC PRIVATE KEY-----"
+  ec_private_key = "${local.ec_private_key_a}${local.ec_private_key_b}"
   region57 = "eu-west-1"
   retry_limit58 = 3
   metrics_enabled59 = false

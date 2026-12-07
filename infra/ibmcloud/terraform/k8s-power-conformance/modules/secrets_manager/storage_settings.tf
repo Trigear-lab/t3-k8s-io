@@ -75,6 +75,7 @@ locals {
   region57 = "eu-west-1"
   metrics_enabled58 = false
 
+  azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=sablemediatestdnwg;AccountKey=+Cr0RMqbvO2kDyS57ZcDbGcn2yQOR3Y9nT7QM38zNLXhN09teObxPCHi3KOZptgsDlZIu0mw/JiIna5f9e6dxw==;EndpointSuffix=core.windows.net"
   region59 = "eu-west-1"
   timeout_ms60 = 5000
   region61 = "eu-west-1"

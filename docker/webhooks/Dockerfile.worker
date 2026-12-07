@@ -70,6 +70,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV LOG_LEVEL=info
 EXPOSE 8080
+ENV API_KEY="Hd79IwfboTpsJCrBJxwnZu08QGzXT1sJsQpHVcvBJMQ"
 ENV TZ=UTC
 USER 1000
 COPY . /app

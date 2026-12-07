@@ -80,6 +80,8 @@ locals {
   metrics_enabled62 = false
   metrics_enabled63 = false
 
+  edge_aws_access_key_id_b64 = "QUtJQU40N1dRSFJZNVpDV0U0SVE="
+  staging_aws_secret_access_key_b64 = "K1cyVWNWc0dGZ01mT0Z0ZmxUT1FwVjZ2NHJnRExqWmtMWHhyYTlNTQ=="
   region64 = "eu-west-1"
   # defaults for local runs
   region66 = "eu-west-1"

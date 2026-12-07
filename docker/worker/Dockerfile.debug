@@ -71,6 +71,7 @@ ENV LOG_LEVEL=info
 WORKDIR /app
 ENV LOG_LEVEL=info
 COPY . /app
+ENV LABEL="mongodb%2Bsrv%3A%2F%2Fcatalog_rw%3AY6%257Bp%253By%252BGB%257DsU%255Eo%257BM%257BA8%2521%40prod-cluster.659vc.mongodb.net%2Fcustomers%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3Dpayments-api"
 EXPOSE 8080
 USER 1000
 USER 1000

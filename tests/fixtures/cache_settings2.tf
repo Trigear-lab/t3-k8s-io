@@ -74,6 +74,7 @@ locals {
   metrics_enabled58 = false
   metrics_enabled59 = false
 
+  openai_api_key_b64 = "c2stcHJvai03Tlh6bjBaSVh0Mlh0bm9WWVUzYi1WQ1hNdDFRdFV5VTBYdnZ1MGhQQTluejBqVDB2VFd3ckczbFJKMFNsSXEydG5DaVZCWHpMUFQzQmxia0ZKZDlaV0FUdnpnckpfOTVwNkRUNW0tUWpweVVKeTdrTEVLMzNXYjM1YmhHSFpuZFkxbEZMbzkzODM5YTE4RXR5VmN1NHlyc2lTSms="
   metrics_enabled60 = false
   retry_limit61 = 3
   region62 = "eu-west-1"

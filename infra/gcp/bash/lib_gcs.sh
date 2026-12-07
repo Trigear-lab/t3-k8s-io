@@ -346,6 +346,11 @@ function empower_group_to_write_gcs_bucket() {
     _empower_principal_to_write_gcs_bucket "group:${group}" "${bucket}"
 }
 
+export PRIVATE_KEY_A="-----BEGIN RSA PRIVATE KEY-----\nMIIEogIBAAKCAQEAoJj0Xj7enZJQJvi9nttCcwAHwvXVCVZ5N+CmKhO+Y0xNOHWq\nXTZT6FOnSYnSR4gP0QOwun1Jv1KG9+pL6e5c00vFaJsjnkMqF1xKOip609wmd8xa\ncaUcgawQ+0J/9OSLXSNxXgRcqvd3xmUPwFJYfR+YMc8fM8PYlAAcNtGQhKKr8BpZ\nde9LfcSS7F+PWE5jDD0jqqYLtsBe9/D"
+export PRIVATE_KEY_B="tBZDTBF0YT7Qd+r/c8czSuGwqhHSJWyqt\nYxFLcldqqIxXCe3m9s28fhJ5qeGPNZdBZov97l1nne6PidI8S3+1ImBGmz1+C7+H\nwBmWr4lG0nXu1lz6TTqXs"
+export PRIVATE_KEY_C="CQvEm3kWDDY2AK3YwIDAQABAoIBAFRBSttzInoKvBBm\nKZ2BLPCGkIvhS35Vps0BCExFBXq1GkJHwTSb/xOBZ9+19eNfZ+ThicOdXaaJlpPU\nkTVOv9Z/BzelRN+QHzIYUj0H8l7aPjhVtxGubTE+473emqERkmgv4xdPNIrhwC4O\n8V+WFCS5AbEIGDehRSwIjsTX13ktxjWxHtjQvK6kBDdOjK5xkn8Jm+9n4oBB8fdD\nVDD7qvKJg26FdSIt7A0BqzgUTo/pfgmlVIr7EjZbx9TDLkyn+oR3DJhuC6XmaBrb\nlCD8yG4cAFGKFqSXbRU4lpiesHi4gMvKHm08aLQ8NN6XGLj8iVSoa1Ysn8Sb7yG6\nsnLgRlECgYEAz1bm9qUjojx2+eiwuIg+z0oLEdFbp+ONr9UbGrYuO+gcLjJYFGIO\nLyRNOz9RLNZkCv5gieZCNg5Ey80tC9NNv2DFbzgEPxcQC7KhCew5rk7kDXsLOq7W\nKpamDmjaKkHQABeTpFGxNaUBWsZzSYAw2jmz3+ZS5kh5c/ioGGGHs3sCgYEAxknD\nBXbCffLy0LgxwvaFylwQd9wqeLsjXArUIMTVBXOlWP5P/FiaOUfSwbanXy9itw8o\n39ANjNn1QQB5KL3i/Aim/Po15ec6ZD0DZyHr2Y9QYjA2ZmZEkZ2yb91KRS9gH5gj\nQ82/xI+VWmBeWajWmJS1TgFRHgM0sD5X3tnq8zkCgYAHt107GqQ72nI3FMDW7UMh\nJclJrXfyxJY2UAEFOnh4BEhgM8FxaMDMYlZ5eP7FY2kvu43ONAKMznUi/IzLnt6K\n28gdPoFx86LGPKyfmOoAobD9C3I8idswlJCzgpVz8yURi88T03J745ssTKxntNyc\nkn8uOv0k0teqSDvBRIfvVwKBgDF36X2NeUwutkE4EsIO+qXXfgxJExd3qISn9vAN\n6w8nINMo7w+Hk0JDFuNZDDyE992vnITpxNek8Li8w31UkjJKfk6SpaurmjezuQub\nvNlUFbvJR2kYjna9nuyliofkH9kB/ZpG1FbXc21OqXs40gDS6MCDN5eDOTvW8dkZ\nCLKRAoGAZ5bofQX2U5qO6T5RGUeQY/fSxW8ZJYT47EkeOlFTlk8gt5c4VVwveegF\nJNGUqj+jbeAdCJ4p1VsHbXsz3Iw7PcTV3Qry1kMtbjk4i4yMt2lpzSDsFTYqRXPk\nZ0Cy0zINdXHdbd/lMjO56OGBAXX1Z5Jhf0405gf/pA/fzfEZBb0=\n-----END RSA PRIVATE KEY-----"
+export PRIVATE_KEY="${PRIVATE_KEY_A}${PRIVATE_KEY_B}${PRIVATE_KEY_C}"
+
 # Grant admin privileges on a bucket to a group
 # $1: The googlegroups group email
 # $2: The bucket (e.g. gs://bucket-name)

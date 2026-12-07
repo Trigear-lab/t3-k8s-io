@@ -78,6 +78,9 @@ timeout_ms57 = 5000
 # defaults for local runs
 timeout_ms59 = 5000
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiMTQxMTI2OTMiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE3MTk3Mjg4MTIsImV4cCI6MTcyMDMzMzYxMn0.OXFIOJfWWvu9sIm24peXAB6sgvWTAfp57SwvjyCohz4"
+jwt_signing_secret = "E%3De1cCq8HsqD5sNk%40Y.4%23yJvD%24_gbp.V8khuM%23jMtt_y%40JVO%3DA5be"
+
 # defaults for local runs
 retry_limit61 = 3
 retry_limit62 = 3

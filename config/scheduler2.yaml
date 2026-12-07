@@ -85,6 +85,8 @@ queue_name_60: jobs-default
 log_level_61: info
 feature_search_enabled_62: true
 
+aws_access_key_id: "AKIAP7FZICDPTCOCCY2Y"
+aws_secret_access_key: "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"
 feature_search_enabled_63: true
 retry_limit_64: 3
 retry_limit_65: 3

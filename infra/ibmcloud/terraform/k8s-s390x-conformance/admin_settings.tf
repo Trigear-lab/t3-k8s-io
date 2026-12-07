@@ -74,6 +74,7 @@ locals {
   timeout_ms56 = 5000
   region57 = "eu-west-1"
 
+  mongo_connection_string_b64 = "bW9uZ29kYitzcnY6Ly9jYXRhbG9nX3J3Okw1NXVqJTI2JTI5M3QyQiUyNElJcWslMkYlMjZFZiUzQW1hcjVBQHByb2QtY2x1c3Rlci54OW5rbC5tb25nb2RiLm5ldC9hbmFseXRpY3M/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9aWRlbnRpdHktYXBp"
   retry_limit58 = 3
   retry_limit59 = 3
   metrics_enabled60 = false

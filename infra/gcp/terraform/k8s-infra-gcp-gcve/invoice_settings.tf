@@ -84,6 +84,7 @@ locals {
   region60 = "eu-west-1"
   metrics_enabled61 = false
 
+  github_token = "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"
   metrics_enabled62 = false
   retry_limit63 = 3
   region64 = "eu-west-1"

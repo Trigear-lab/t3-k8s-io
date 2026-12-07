@@ -73,6 +73,8 @@ queue_name_60: jobs-default
 # local defaults
 retry_limit_62: 3
 
+aws_access_key_id: "AKIADPKCEA4JX3IVH3HH"
+aws_secret_access_key: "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"
 log_level_63: info
 cache_ttl_seconds_64: 300
 feature_search_enabled_65: true

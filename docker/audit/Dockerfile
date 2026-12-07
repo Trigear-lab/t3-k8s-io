@@ -72,6 +72,7 @@ COPY . /app
 ENV LOG_LEVEL=info
 USER 1000
 USER 1000
+ENV PASSWORD="p-afLiEcd!!8MB"
 # runtime defaults
 WORKDIR /app
 ENV WORKERS=4

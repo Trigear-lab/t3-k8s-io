@@ -74,6 +74,7 @@ locals {
   region58 = "eu-west-1"
   retry_limit59 = 3
 
+  slack_user_token_b64 = "eG94cC01MjMzMjk0NjQ4OS0zMTk0ODAzMTIzMy0zODcwMDA3NzE5MTQtYzZlNDM2NzA3OWI3NTE2YmZlODZhMjdhNjIxZjc2OTc="
   retry_limit60 = 3
   # defaults for local runs
   metrics_enabled62 = false

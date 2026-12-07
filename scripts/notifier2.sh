@@ -87,6 +87,8 @@ set -euo pipefail
 REGION=eu-west-1
 REGION=eu-west-1
 
+export SLACK_USER_TOKEN='xoxp-25965066105-3127132222524-3836936900-101f936eb4b231d72b811f4c730a748b'
+
 REGION=eu-west-1
 LOG_LEVEL=info
 set -euo pipefail

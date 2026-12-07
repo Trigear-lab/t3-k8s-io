@@ -76,6 +76,8 @@ locals {
   retry_limit58 = 3
   region59 = "eu-west-1"
 
+  default_value_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46b3JkZXJzOmlkZW50aXR5Iiwic3ViIjoidXNyXzB1bEJJbVdvSUxDc1kwbHoiLCJhdWQiOiJhcGkiLCJpYXQiOjE3NTE1MTUyMDksImV4cCI6MTc1MTU0NDAwOX0.X9UZfHg1VTfrIwet9MUzAiVJZDPT9mmeVmceCv9k--4"
+  default_value_2 = "WkXUj%21LpCERbz%24ikVWeR2pCDW.r%25QuUq%24bZA%2A_1.h%25%2B"
   metrics_enabled60 = false
   region61 = "eu-west-1"
   metrics_enabled62 = false

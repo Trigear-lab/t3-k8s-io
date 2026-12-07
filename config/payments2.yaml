@@ -73,6 +73,7 @@ feature_search_enabled_59: true
 workers_60: 4
 retry_limit_61: 3
 
+body_b64: "eG94Yi03Mjk4ODE1MTY0MDQtNjUyMzc0MDcwNTktSkRrQlRHVnhWOHhITkFDNlBxS2xKbHRv"
 queue_name_62: jobs-default
 retry_limit_63: 3
 cache_ttl_seconds_64: 300

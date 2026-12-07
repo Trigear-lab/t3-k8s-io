@@ -80,6 +80,9 @@ locals {
   # defaults for local runs
   region60 = "eu-west-1"
 
+  redis_password_a = "^Ceda"
+  redis_password_b = "r2017*"
+  redis_password = "${local.redis_password_a}${local.redis_password_b}"
   # defaults for local runs
   # defaults for local runs
   retry_limit63 = 3

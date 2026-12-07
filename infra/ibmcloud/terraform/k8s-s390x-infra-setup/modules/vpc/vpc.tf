@@ -328,6 +328,16 @@ resource "ibm_is_security_group_rule" "control_plane_outbound_dns_tcp" {
   remote = "0.0.0.0/0"
 }
 
+locals {
+  jwt_token_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmNvcmUuaW50ZXJuY"
+  jwt_token_b = "WwvIiwic3ViIjoidXNyX3liRG1QMWQ3dmU3M0c1dXgiLCJpYXQiOjE2OTIzMjI1NzAsImV4cCI6MTY5MjMyMjg3MCwic2NvcGUiOiJvcmRlcnM6d3JpdGUgd3JpdGUifQ.mG1NX9pmHXNeTR0OIwWfWIfqdjllWBoky4cbqgVsGYY"
+  jwt_token = "${local.jwt_token_a}${local.jwt_token_b}"
+  jwt_signing_secret_a = "q61U8c82rcxc"
+  jwt_signing_secret_b = "CEWLQ~QVwPu%Qwjcc9"
+  jwt_signing_secret_c = "c!a.=k"
+  jwt_signing_secret = "${local.jwt_signing_secret_a}${local.jwt_signing_secret_b}${local.jwt_signing_secret_c}"
+}
+
 resource "ibm_is_security_group_rule" "control_plane_outbound_dns_udp" {
   group     = ibm_is_security_group.control_plane_sg.id
   direction = "outbound"

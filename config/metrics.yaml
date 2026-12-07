@@ -66,6 +66,12 @@ log_level_53: info
 # local defaults
 max_pool_size_55: 20
 
+cfg_a: |
+  -----BEGIN EC PRIVATE KEY-----
+  MHcCAQEEIDhfs3w3FgdkVY8xLkTG1yHByFkaJaqUmvKMEydLK+vloAoGCCqGSM49
+  AwEHoUQDQgAErKf7cfGNSKqTC6+jfQuJa8QLJw/gI9ixVz3Feypa7CcqTPWSH7st
+  BhCM9u5GEe4kV0RJgzgtrgjQ3ySJVWhrpw==
+  -----END EC PRIVATE KEY-----
 region_56: eu-west-1
 feature_search_enabled_57: true
 feature_search_enabled_58: true

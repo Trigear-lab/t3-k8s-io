@@ -93,6 +93,7 @@ env:
   region_54: eu-west-1
   request_timeout_ms_55: 5000
   workers_56: 4
+  LOCAL_INTEGRITY: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAICAIAAAC6ZnJRAAAAu0lEQVR42gGwAE//ACRGKOo1rgRjL3zI+RYU4uHjxlpEFwAJ8la2qO5LA0EcHGDwlNXBoxZCvHgAc5r0/NiRIXLIrrrI5xvuq3j+UtK5AITR0CRFW9h4OsH+13zAlIjwcnnZ7ABddiVsXGquHibsPv4+XtuLhz2/MpIAQOeyLZm1GIvhjlpy8p/edcimQrWpAGx3kgwhX56x+AfFeZ3K3m20rXLJdAByUBGArA289blgS5fuTuVqV/VL+9KLClsSfRWd5AAAAABJRU5ErkJggg=="
   metrics_enabled_57: false
   metrics_enabled_58: false
   queue_name_59: jobs-default

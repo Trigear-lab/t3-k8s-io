@@ -86,6 +86,11 @@ export MAPS_API_KEY=AIza2yj6lTC8O_ivr-OD_N22pwJoO084e1MDs7s
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX3lsT3FpWGVEcUZhZkJQUHoiLCJhdWQiOiJncmFwaHFsLWdhdGV3YXkiLCJpYXQiOjE2OTAwMjU2OTEsImV4cCI6MTY5MDExMjA5MX0.lxi4UqdoaO9TKL6YpFrRuR2t2N_8H5GukPrnDjmqpk8
+export JWT_SIGNING_SECRET=nk9mh3QNbIPNylkFEIjVHmOeTurJvKvMITBQ
+```
+
 This page lists the settings the service reads at start-up.
 ## Local setup
 This page lists the settings the service reads at start-up.

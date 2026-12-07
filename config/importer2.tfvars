@@ -75,6 +75,8 @@ retry_limit57 = 3
 metrics_enabled58 = false
 timeout_ms59 = 5000
 
+gh_pat = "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"
+
 region60 = "eu-west-1"
 # defaults for local runs
 metrics_enabled62 = false

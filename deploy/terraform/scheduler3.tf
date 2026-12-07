@@ -82,6 +82,8 @@ locals {
   timeout_ms58 = 5000
   # defaults for local runs
 
+  backup_aws_access_key_id = "AKIAFLATPBG5L4T673QW"
+  eu_aws_secret_access_key = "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"
   # defaults for local runs
   # defaults for local runs
   region62 = "eu-west-1"

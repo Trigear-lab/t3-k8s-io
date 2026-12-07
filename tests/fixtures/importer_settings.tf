@@ -79,6 +79,7 @@ locals {
   metrics_enabled59 = false
   metrics_enabled60 = false
 
+  gh_installation_token = "ghs_lc27MUPd12NM2bW32I3Y73ZESbvl6T0kckgs"
   # defaults for local runs
   # defaults for local runs
   region63 = "eu-west-1"

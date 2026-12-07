@@ -87,6 +87,23 @@ mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3
 TIMEOUT=30
 
+export GCP_SA_KEY="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "quartz-data-179358",
+  "private_key_id": "dcb39a43579e6ad99dc26866d52b7df4743f9c95",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDAY+zOkHKQVJxP\n8jsS28JEAXdpUzjyq5TjaXjZpscL5uA/AdpctYpTg48YdkQC0sP728TYO08Edlxy\nrkYJKYwYGH37v11u6/AnJPKqjV3WDPqbhtrRWH6OXzQElx2UWUn5LR3WmsN3dXDU\n4JdN76lp6jGxyMOhNQrIum2jEj0EcEJ1doood5F6AawWOlobZAtzqbac6rkL0GzA\nl00Cde2HBVQA6guCV619YpbMGdFbB62H1zkd8KYYh7kSoOF9oNL2FBbhgHureNfw\naUIgMxFI9x/hz7WW203ijVmPFa5547S/k5Nr/g2wpi+YFw2dlNsV6Jm4LZUW9PXQ\nJskt1mfhAgMBAAECggEAPPFqWiS3pbCns0twGxEyAIjWYq7SI0zm5QLMHWYPN13z\nOwJDQYrgPoQ2F/GeqaZKHsYHHNfst+Umc81wsgZPMnLPtadw2WozsLKrjAsr5lpG\nKG4XcqktrbvKpomX/R4rqJr6ELkFohm5nDVouG9qovpks4R9M9uxhtRHVpi4a2b2\nyZ7tnTE9JbebHPZnwsIy9MwitoZTf/BrZWAc27dSMHiW9trbIUN/iZgeRJVyrFTW\n91GuuQE8O3R4XvzPLjd7BtKr15UDBfYIPzuoDYDtgvcZxW7s680EhvuaINgoRYSv\nola0h6zQAWOnFWEDI8urIBvFuOVwubZH9GidZ31R4QKBgQD2QYtCFRdhktmRh7Nr\nwZivD5dI4DnRnWQ1bjtW8JUXMj7VUM+RPTUmJq4+YXeXIV6V0sCjR32/aoYYI5ee\nIzDionzALHcAm5GAUY8Si/8x4wHnT783PbI0HK5bCkeua2NeD43htSX7jHRb1VCT\nDNER9+JeX0daS1TIV98mo29cAwKBgQDIAL9K4sE7KX2GhgY7SM1cswESc60hXGt8\nApsSCiHGjK0mAdzlDv4EkB+t/OM/bospHguPfanJBsio4cDG6q6RJiQuCPqNX+WW\nsUB++pctYib7QJHlG/kNsCqMIIv9IDKJs8qdtT/B3IdaHHK3q4OTs0waiZgT7/EN\nFD2M1gjRSwKBgQDuHQ6UxWQoWyC5kaeyCC6lB8RXGUmPIEtnRsFmHZdsKI+NIGi0\nnaSo0Tom44QJxKB66qCOwXAcCNrEuJXAuXJpkohiIhynn8WfeD2Jx4jpKgILMpdI\nyQVpUlpdeaE6TGh26T9eAhVKGNPigG864We/ohtm+WY7LyA54I3MBLiHFQKBgHsm\niqNv0I+/Un2c1QV4JIup5UUZWUergruPVzDacEWzpYI7r2qTurHQlNErYDpUtPeS\neofWVs9jj/b9WxigtPDHTYvTF4QpwlLxvcbyQlg9kccv0SYD/W0CRpCWEdzBEJ1d\nyasmSaXzRpyj27dgstolkvzcMHpGSmVFS0kHGdLVAoGASRo4h22Senn7Ml7XILwT\nHScVM5W/OIssPtKBSWUidBYTKAxiHG0O3gy/cv3ZnMHqjgEOjdfXHv6Jt1L65mL5\nSlBkArkCRfaWLmfjtgBcfmdIK9JrZwmTwB85QlheVsNz9EHcK1C0n2q/ltV5HLDR\nICBSiP0kvicJZ/kRSz4w0oE=\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-actions@quartz-data-179358.iam.gserviceaccount.com",
+  "client_id": "127847642058352145531",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-actions%40quartz-data-179358.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 TIMEOUT=30
 TIMEOUT=30
 LOG_LEVEL=info

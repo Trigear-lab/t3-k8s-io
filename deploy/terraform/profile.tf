@@ -84,6 +84,7 @@ locals {
   metrics_enabled58 = false
   # defaults for local runs
 
+  deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAOE499vRixGv2zG5QbZi9q0gYzY4zReZ/AYWEcHzhECwAAAJiXm6zNl5us\nzQAAAAtzc2gtZWQyNTUxOQAAACAOE499vRixGv2zG5QbZi9q0gYzY4zReZ/AYWEcHzhECw\nAAAED9jnbFJcu0GPjhOgha7A3eK5jRnCwt0R0rbg2+eSLPig4Tj329GLEa/bMblBtmL2rS\nBjNjjNF5n8BhYRwfOEQLAAAAEmRldkBpcC0xMC05MC00Mi02NAECAw==\n-----END OPENSSH PRIVATE KEY-----"
   timeout_ms60 = 5000
   timeout_ms61 = 5000
   timeout_ms62 = 5000

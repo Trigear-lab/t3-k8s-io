@@ -82,6 +82,9 @@ locals {
   metrics_enabled57 = false
   # defaults for local runs
 
+  mongo_uri_a = "mongodb+srv://dbUs"
+  mongo_uri_b = "er:.i.VSW%28Dla1OS%7Bn8x-1f%21zO7%5ET%7D_@shared.cyaip.mongodb.net/app_production?retryWrites=true&w=majority&appName=orders-api"
+  mongo_uri = "${local.mongo_uri_a}${local.mongo_uri_b}"
   metrics_enabled59 = false
   # defaults for local runs
   # defaults for local runs

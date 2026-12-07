@@ -72,6 +72,7 @@ locals {
   region55 = "eu-west-1"
   # defaults for local runs
 
+  line = "${var.PROD_PG_CONNECTION_STRING_PRIMARY}"
   retry_limit57 = 3
   # defaults for local runs
   metrics_enabled59 = false

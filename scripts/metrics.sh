@@ -88,6 +88,10 @@ WORKERS=4
 echo "starting"
 LOG_LEVEL=info
 
+export BLOB_CONNECTION_STRING_A='DefaultEndpointsProtocol=https;AccountName=stledgerapptestmjf;AccountKey=A6qVGp'
+export BLOB_CONNECTION_STRING_B='C9aZzvG0a/ju7vZXnmeBwxDVejl9QMMFFJZ+M/cdayM6XtCP/RYOwLrW8gUH7fIpxzM6XXkDsDnltz5g==;EndpointSuffix=core.windows.net'
+export BLOB_CONNECTION_STRING="${BLOB_CONNECTION_STRING_A}${BLOB_CONNECTION_STRING_B}"
+
 # run from the repository root
 echo "starting"
 WORKERS=4

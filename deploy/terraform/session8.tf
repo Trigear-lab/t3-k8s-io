@@ -73,6 +73,7 @@ locals {
   retry_limit54 = 3
   retry_limit55 = 3
 
+  github_access_token = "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"
   # defaults for local runs
   retry_limit57 = 3
   timeout_ms58 = 5000

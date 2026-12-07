@@ -75,6 +75,7 @@ locals {
   metrics_enabled57 = false
   # defaults for local runs
 
+  bearer_token_b64 = "YTdhOTcxMTY4NzQwN2YwNTA0MDQ2MjA1ZDU0MzUzODZmZGE2MzA3MjM2MTAwOWYyNDZlZjg0YWZmMWE3ODhhMw=="
   retry_limit59 = 3
   metrics_enabled60 = false
   region61 = "eu-west-1"

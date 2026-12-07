@@ -91,6 +91,23 @@ WORKERS=4
 echo "starting"
 REGION=eu-west-1
 
+export GOOGLE_APPLICATION_CREDENTIALS="$(cat <<'EOF'
+{
+  "type": "service_account",
+  "project_id": "ledger-staging-272549",
+  "private_key_id": "90f6a5f1354f5a1d7bea6e66a71d51e82773dbd6",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDGqGfAB4TlANkI\n5i+gu4izj9t/ojHoXnX0l36PwvzQz1ZYWDH/QqHMNSCXJjB2jtXYC4ZfDrFpUBz9\n44xDSN5rMSU0d/U6NrMF4Ry9IR/AqeU/rMsJ3ijD7BELS1tm+B/IScGjuJJGmH1r\nfBHqn4HEuEb+ttnQty3c5SNvyd6UhsB71gaU9gWt22gMfhjDLgJWol1TNf82OfAu\nBebRtQW3wHsZwoi4ko0AT6PiYudREehg2VCCEbI0BYqsma3HsjmPY7FK+dL6LW7i\n+iSCwYoIFv2xpRzkQg0zdO4ZmOHMtw1PqS3xzmSVrStz0kKM+/M05v+64ViufUQG\nfp/LAZ4MXOYUO5N3rhCUgaund2n9h9iowmkqEom72bg+odaKD4KSd9NLenJ0BTvg\ngGaSkm4zP5MEk11phdaRvs8+zrW84yBsGEMam+DK4TNGG1eh5cI1trB06bFAtDFt\nykYKHLJJ42WyZ4eEzCqVRkAT+/8z4Z8ajkeEUmpogQKBgQD6Id8d0LPb3TYCK01p\nk+Doq2uEIBFfU4qbu52RZOw0Faq0YXNpTzz6V1qgaiUvvmoNhUOZkWVvuwnbE9n0\nGalLtE1jXazyRujipFF3YBOSmKiR67GIyVtY0m0P+reVPQAS39v/xUE/80F4nOpA\n/yZSwgA1w0lkIXz9Vjci/eJiYwKBgQDLUWmG/iyjFdvk70dDBOv4YP3zeViqwc6b\n0z9QPcYA8VsPf68TLU99zYbfvKa9L/oTkfJIDyA+LMaDOzFGfCTTbfu7wAp3J4l1\n8QcLE8n0fZ/gEoBopWVQQ+yzkEA+t9j2Fe8XhuELfgyMGjr5r4OZgtrBVjnE0kV/\nnxp/U4F1EQKBgQDaEofEJb15NU4t6/TM1DlkgHb3NUIQGvSgO5zvMs7fxfgS1Vda\ne9PM6jW/32rWSiuJ6CJ8k4+dLrM0BgWiVHEN6H8D35q1i27kkZ/Y9LF7wI5O0e7x\nM6PpN2QQZ2SAvzL+QZ87SY1OpNTyw9NToV+XDT5DoSOuIagn8m+VmUUywwKBgQCO\nbBUT7vCtvR4wHD07ATOa5bZ+2z31P5XPKgdr2hndhzRWgwbM1Cye313fVHMoi3cO\nRmoFeDMJ2qukOc6mpUfWo3B3cGrkVNnBuHlKlS4fCfD4MX2p0FJMC4i/sAiQ5pAg\nsfSt8lmqhz2a1rUBOqVg330FebU13mW4pGcXUhOZQQKBgQDO0v6AoTWNEEHBn0YO\n2/CgVjfnRgupFuvS3vLAYB36GR5a370czuJeM1qpjsyfu//9WkCZKHZQ3U0Y95Ws\nxyn5E7YOyhT6KoCR1RczRNjsS0QD/GHbh55JkTYnTy+uWpwvgEC20GtIwA+5kpJX\nMZmwrpBGOd3jedZqXte6uAz+/g==\n-----END PRIVATE KEY-----\n",
+  "client_email": "terraform@ledger-staging-272549.iam.gserviceaccount.com",
+  "client_id": "148592818332233991477",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform%40ledger-staging-272549.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+EOF
+)"
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 TIMEOUT=30

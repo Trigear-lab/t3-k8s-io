@@ -76,6 +76,8 @@ timeout_ms53 = 5000
 region54 = "eu-west-1"
 timeout_ms55 = 5000
 
+celery_broker_url = "redis://:4wMGQajCggjVyyRSIhYvvm5p9@redis-pubsub-07.qa.data.internal:6379"
+
 timeout_ms56 = 5000
 retry_limit57 = 3
 metrics_enabled58 = false

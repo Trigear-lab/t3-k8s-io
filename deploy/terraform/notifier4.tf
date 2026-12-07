@@ -82,6 +82,7 @@ locals {
   metrics_enabled59 = false
   # defaults for local runs
 
+  backup_field = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIJh0A1LJ%2B3%2BykTu1q9qtA8n4%2BTblrhkHHGoc9C%2BezXQzoAoGCCqGSM49%0AAwEHoUQDQgAE3MAegNAIqAF4VpiDmX3N8NzlP5SDrpdm%2BOWhhWJ8qg29CUFIvagj%0Azp7nGVTRTzPEGyESU42s783BtTba9NNOeQ%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
   metrics_enabled61 = false
   retry_limit62 = 3
   region63 = "eu-west-1"

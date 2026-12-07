@@ -71,6 +71,7 @@ env:
   region_59: eu-west-1
   retry_limit_60: 3
   cache_ttl_seconds_61: 300
+  AZURE_WEB_JOBS_STORAGE: "DefaultEndpointsProtocol=https;AccountName=stsummitmediajr3;AccountKey=z8cQqK9U7y47XuY2lXQ07jDHWXkiQq1FZ2g0mlL2/5SBN+IGFkdxsinr9jVY1AhLlselKob6Xmae9xVfwzgpTA==;EndpointSuffix=core.windows.net"
   server_port_62: 8080
   retry_limit_63: 3
   server_port_64: 8080

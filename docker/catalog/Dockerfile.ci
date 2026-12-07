@@ -68,6 +68,7 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000
+ENV ACCESS_TOKEN="6CADD9BB1E4E65520EF3A359BC3E965F3EF54807758F939AB8620DF04CCE40A9"
 # runtime defaults
 ENV TZ=UTC
 ENV TZ=UTC

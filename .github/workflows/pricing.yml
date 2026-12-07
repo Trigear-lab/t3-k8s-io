@@ -72,6 +72,7 @@ env:
   region_63: eu-west-1
   log_level_64: info
   feature_search_enabled_65: true
+  ANTHROPIC_API_KEY: "sk-ant-api03-beEqQmGkq1ZSPFB4746oVuUveHtOUdVqPUdM-E1CpozxNxKkPIrJQLHgL_zTLv-n4Bk-_mLqr5o_GYs2QkTT4IlU5j1tiAA"
   server_port_66: 8080
   cache_ttl_seconds_67: 300
   max_pool_size_68: 20

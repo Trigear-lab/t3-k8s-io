@@ -83,6 +83,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export SPRING_DATA_MONGODB_URI=${PROD_DB_URI_2}
+```
+
 Restart the service after changing any value.
 
 

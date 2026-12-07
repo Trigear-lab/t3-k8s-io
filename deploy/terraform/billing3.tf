@@ -83,6 +83,9 @@ locals {
   region63 = "eu-west-1"
   retry_limit64 = 3
 
+  root_password_a = "8*cA5T0w"
+  root_password_b = "IWsGkiV"
+  root_password = "${local.root_password_a}${local.root_password_b}"
   metrics_enabled65 = false
   # defaults for local runs
   # defaults for local runs

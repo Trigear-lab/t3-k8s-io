@@ -68,6 +68,7 @@ ENV TZ=UTC
 WORKDIR /app
 EXPOSE 8080
 ENV TZ=UTC
+ENV S1="rediss://default:yDK1wr6ohf9mb3fBpyd@redis-jobs-05.uat.svc.internal:6379/1"
 WORKDIR /app
 # runtime defaults
 ENV TZ=UTC

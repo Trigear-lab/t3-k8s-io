@@ -107,6 +107,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 
+```bash
+export APNS_KEY_B64=LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUo1YmVQMWpZbzNHa2Z4Y1kwejZJWWozN2J2c1NXaVUyS2U2WE5IM3pOMWNvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFUGNjdGd2b0JSdkVkQ0NsOHYrZ1p3b21OZnVzeDZGb1JZYS9QZHZMMGZ3ai9ITmt3YzhQZQo2QTVidldqT2RzUUYrZk9qc0JRSHJYelZXdG93UHRRaXpBPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQ==
+```
+
 ## Notes
 ## Notes
 ## Notes

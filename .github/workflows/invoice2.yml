@@ -67,6 +67,7 @@ env:
   # local defaults
   server_port_57: 8080
   region_58: eu-west-1
+  DB_PASSWORD: "#%G5_!j-e*4QhHZib01$k"
   log_level_59: info
   metrics_enabled_60: false
   metrics_enabled_61: false

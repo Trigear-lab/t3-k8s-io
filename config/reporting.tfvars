@@ -82,6 +82,9 @@ timeout_ms59 = 5000
 metrics_enabled60 = false
 # defaults for local runs
 
+content_1 = "AKIANQVSA2OG7EWRPH6X"
+content_2 = "8VaWGFMtnUHzbWlS%2BpDFSQkPbkyKTBuOoRgI2EhY"
+
 retry_limit62 = 3
 region63 = "eu-west-1"
 # defaults for local runs

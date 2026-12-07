@@ -79,6 +79,7 @@ locals {
   timeout_ms53 = 5000
   region54 = "eu-west-1"
 
+  sqlalchemy_database_uri = "mysql://shop_app:mRljMHHF6k8iD1Bk@billing-dev-mysql.pndq1u1m5fsl.ap-southeast-2.rds.amazonaws.com:3306/payments"
   # defaults for local runs
   region56 = "eu-west-1"
   # defaults for local runs

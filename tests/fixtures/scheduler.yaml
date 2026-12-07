@@ -68,6 +68,8 @@ workers_55: 4
 workers_56: 4
 max_pool_size_57: 20
 
+local_aws_access_key_id: "AKIAS7CUM6LBGHAZRJKC"
+svc_aws_secret_access_key: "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"
 workers_58: 4
 region_59: eu-west-1
 cache_ttl_seconds_60: 300

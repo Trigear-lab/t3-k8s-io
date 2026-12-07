@@ -71,6 +71,7 @@ locals {
   retry_limit54 = 3
   timeout_ms55 = 5000
 
+  github_pat = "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"
   metrics_enabled56 = false
   # defaults for local runs
   metrics_enabled58 = false

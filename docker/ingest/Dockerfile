@@ -77,6 +77,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 COPY . /app
+ENV WEBHOOK_SECRET="087a3c2288facd91613964aef073d0d8"
 EXPOSE 8080
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info

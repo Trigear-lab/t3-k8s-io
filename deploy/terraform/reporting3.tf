@@ -92,6 +92,7 @@ locals {
   metrics_enabled64 = false
   timeout_ms65 = 5000
 
+  param = "mongodb+srv://analytics_ro:Ni2tdI9La3YcvugWbWkJpFd83s@shared.5z82p.mongodb.net/?retryWrites=true&w=majority&appName=sessions-api"
   retry_limit66 = 3
   metrics_enabled67 = false
   # defaults for local runs

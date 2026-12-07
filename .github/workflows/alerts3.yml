@@ -68,6 +68,7 @@ env:
   log_level_57: info
   region_58: eu-west-1
   log_level_59: info
+  BLOB: "github_pat_xxxxxxxxxxxxxxxxxxxxxx_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
   log_level_60: info
   feature_search_enabled_61: true
   server_port_62: 8080

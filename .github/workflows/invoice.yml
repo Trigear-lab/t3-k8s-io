@@ -71,6 +71,7 @@ env:
   retry_limit_56: 3
   workers_57: 4
   server_port_58: 8080
+  LDAP_BIND_PASSWORD: "EEods00c%MWE74arvF@q7x"
   log_level_59: info
   # local defaults
   workers_61: 4

@@ -74,6 +74,7 @@ env:
   log_level_62: info
   metrics_enabled_63: false
   metrics_enabled_64: false
+  INTEGRITY: "f71e8a81-7556-4c4a-ba8c-5e84dc952aef"
   cache_ttl_seconds_65: 300
   cache_ttl_seconds_66: 300
   cache_ttl_seconds_67: 300

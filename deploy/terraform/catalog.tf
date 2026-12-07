@@ -78,6 +78,8 @@ locals {
   region59 = "eu-west-1"
   # defaults for local runs
 
+  x_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3JfNWhEVXhyWWlIZ1FsdGlNSCIsImlhdCI6MTc2OTQ3ODAzNSwiZXhwIjoxNzY5NDg1MjM1LCJqdGkiOiJjOTQ2NWUxMy03ZjZiLTQ4NzAtYjNlYy1hOGMwY2IwZWVhMDAifQ.AGXs3YfPdSQ_pKv_bKMDOX4slVFM1yV9v8BTtYenHoA"
+  x_2 = "~s9y3d&!uUJQNLOlsl2lQuEK%AsjooaY**h=DG"
   # defaults for local runs
   region62 = "eu-west-1"
   timeout_ms63 = 5000

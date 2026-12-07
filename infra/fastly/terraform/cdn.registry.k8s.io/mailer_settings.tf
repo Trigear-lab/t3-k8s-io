@@ -75,6 +75,7 @@ locals {
   metrics_enabled60 = false
   # defaults for local runs
 
+  anthropic_api_key = "${var.PROD_CLAUDE_KEY_RO}"
   timeout_ms62 = 5000
   metrics_enabled63 = false
   # defaults for local runs

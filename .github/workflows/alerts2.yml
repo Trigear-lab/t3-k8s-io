@@ -71,6 +71,7 @@ env:
   queue_name_60: jobs-default
   retry_limit_61: 3
   workers_62: 4
+  SQL_CONNECTION_STRING: "Server=tcp:ledger-qa-sql-epqrhu.database.windows.net,1433;Initial Catalog=Analytics;Persist Security Info=False;User ID=integration_user;Password=5xGMq91srZe8cmIAYJW;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
   feature_search_enabled_63: true
   # local defaults
   queue_name_65: jobs-default

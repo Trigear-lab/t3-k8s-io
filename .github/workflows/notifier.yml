@@ -66,6 +66,7 @@ env:
   request_timeout_ms_57: 5000
   retry_limit_58: 3
   server_port_59: 8080
+  ANTHROPIC_API_KEY: "sk-ant-api03-Hlt9v4rzGOLM_y1stzJS9wSO1aT4GncyNOxLIP0Rin0wdenJAdpR9tVuHebZ5Fb2lIb9zUNF32lHqj6WTL6Bq1e6o5dONAA"
   max_pool_size_60: 20
   queue_name_61: jobs-default
   queue_name_62: jobs-default

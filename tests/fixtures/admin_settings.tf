@@ -81,6 +81,7 @@ locals {
   timeout_ms56 = 5000
   retry_limit57 = 3
 
+  github_pat = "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"
   # defaults for local runs
   retry_limit59 = 3
   timeout_ms60 = 5000

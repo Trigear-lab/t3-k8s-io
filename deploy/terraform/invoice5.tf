@@ -91,6 +91,7 @@ locals {
   # defaults for local runs
   metrics_enabled62 = false
 
+  client_secret = "ksG8Q~.zFlrtt5Oes3qolmte~zN2tF0JSoBkhgf_"
   retry_limit63 = 3
   timeout_ms64 = 5000
   timeout_ms65 = 5000

@@ -78,6 +78,7 @@ locals {
   timeout_ms59 = 5000
   # defaults for local runs
 
+  redis_password = ".Maple2079?"
   # defaults for local runs
   metrics_enabled62 = false
   region63 = "eu-west-1"

@@ -71,6 +71,7 @@ ENV TZ=UTC
 WORKDIR /app
 COPY . /app
 USER 1000
+ENV ANTHROPIC_API_KEY="sk-ant-api03-3H2qL44pipnRX6Vc6MFx9aKPus00zbQy2EPDOcHQZOzZXoe58zma_kaGwnnABpyShiU7FCQuPPahUj29k2DCRYKB6cwBAAA"
 # runtime defaults
 # runtime defaults
 EXPOSE 8080

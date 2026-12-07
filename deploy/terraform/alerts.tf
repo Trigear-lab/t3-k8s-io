@@ -82,6 +82,7 @@ locals {
   region65 = "eu-west-1"
   metrics_enabled66 = false
 
+  cache_url = "rediss://worker:eFevHojoE8N2aY5mJkG9VGUREf@redis-leaderboard-08.qa.platform.internal:6379"
   retry_limit67 = 3
   retry_limit68 = 3
   timeout_ms69 = 5000

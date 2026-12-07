@@ -74,6 +74,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  mysql_dsn = "mysql%3A%2F%2Fcatalog_rw%3A%253DS8%252FC%253D%2524.%25268~H3F%2528%257Ds%252CK%255D-%257D17qB.%257B%40mysql-search-09.prod.platform.internal%3A3306%2Fcustomers%3Fssl-mode%3DVERIFY_IDENTITY"
   region57 = "eu-west-1"
   timeout_ms58 = 5000
   # defaults for local runs

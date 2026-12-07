@@ -82,6 +82,10 @@ echo "starting"
 REGION=eu-west-1
 WORKERS=4
 
+export X_A='mongodb+srv://backend:jUauwmwpjdAZ9COPVrcM3VLw@cluster0.meyrd.mongodb.net/analytics?retryW'
+export X_B='rites=true&w=majority'
+export X="${X_A}${X_B}"
+
 REGION=eu-west-1
 # run from the repository root
 mkdir -p "$HOME/.cache/app"

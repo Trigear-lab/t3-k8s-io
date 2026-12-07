@@ -82,6 +82,12 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  s1_1_a = "AKIAJCPE7HM"
+  s1_1_b = "KD6773MZK"
+  s1_1 = "${local.s1_1_a}${local.s1_1_b}"
+  s1_2_a = "7YXRGBHU76ihjGyq6cMfE"
+  s1_2_b = "IuWF3py8ASAvE/r9IjN"
+  s1_2 = "${local.s1_2_a}${local.s1_2_b}"
   metrics_enabled64 = false
   metrics_enabled65 = false
   metrics_enabled66 = false

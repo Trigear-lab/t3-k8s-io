@@ -82,6 +82,10 @@ Restart the service after changing any value.
 ## Notes
 Restart the service after changing any value.
 
+```bash
+export ADMIN_PASSWORD=Birch_Tango_Saffron_Violet_0659!
+```
+
 ## Notes
 
 

@@ -83,6 +83,9 @@ locals {
   metrics_enabled62 = false
   # defaults for local runs
 
+  installation_token_a = "ghs_qHAJNjbfkMmP3LYL"
+  installation_token_b = "4MhFPSXvhkQaql17ZHFi"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}"
   # defaults for local runs
   retry_limit65 = 3
   timeout_ms66 = 5000

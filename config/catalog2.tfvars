@@ -77,6 +77,8 @@ region60 = "eu-west-1"
 metrics_enabled61 = false
 timeout_ms62 = 5000
 
+s1 = "plume-oak-bramble-indigo-2719."
+
 metrics_enabled63 = false
 metrics_enabled64 = false
 region65 = "eu-west-1"

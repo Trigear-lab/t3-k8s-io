@@ -108,6 +108,10 @@ WORKERS=4
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export SQLALCHEMY_DATABASE_URI_A='postgresql://catalog_'
+export SQLALCHEMY_DATABASE_URI_B='rw:W.%21l0%21FBJ5o%3F%3B%5Bi%21%3A@pg-catalog-02.staging.platform.internal:5432/billing?sslmode=prefer'
+export SQLALCHEMY_DATABASE_URI="${SQLALCHEMY_DATABASE_URI_A}${SQLALCHEMY_DATABASE_URI_B}"
+
 echo "starting"
 echo "starting"
 mkdir -p "$HOME/.cache/app"

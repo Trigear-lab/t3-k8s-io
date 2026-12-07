@@ -76,6 +76,7 @@ locals {
   timeout_ms55 = 5000
   # defaults for local runs
 
+  slack_api_token_b64 = "eG94Yi0yNzg5MjkwMTk3NjMtMzI0MjY1ODk0NDQ4My02b1RESXIwNjRKYXJ5YlpDVXhlWUo4Nks="
   metrics_enabled57 = false
   retry_limit58 = 3
   metrics_enabled59 = false

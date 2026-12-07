@@ -64,6 +64,20 @@ metrics_enabled_53: false
 # local defaults
 request_timeout_ms_55: 5000
 
+gcp_sa_key: |
+  {
+    "type": "service_account",
+    "project_id": "vertex-search-327516",
+    "private_key_id": "673dee7f6f1d87ea8a4fc3ecf7d14a482cfb0a63",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEwAIBADANBgkqhkiG9w0BAQEFAASCBKowggSmAgEAAoIBAQDqTkFTNJRF5LqS\n9sufbk8wYeNdcqGmyQBaI8XY/+ClrTJe2bKkfpAhJFAeJucoSNATdraEE2/HXanM\nHjNHjxMdztvB7xfewtQSgp1VR1YcB9P7Nnq/YGHXV7e91YhcpEJWPcZ3emKSLBYU\nCB99kNVRnRfNrMMGkJxWvRPPmYUwKy+wLIfQbztBtDtNdHOw2WFX/n7PsW2gpkFU\nkr3J6XyncahmP1XLzwJmpJuXAU4XgcDTC4E3FWX3v1+YzIJl+PzOx8ahbdtW+WS1\n2YX9czjS2DPF7C7sNGjjSqzLJ/C7a+Xnyq+/6TfWE0vN6UklNZLrcj86Lv2euctE\nANmqRBjBAgMBAAECggEBAIAw8Gylh7n1ul5NyHoh0BGYfNzTqr2lmxu2FrjyxeXf\nLH/Ye3SkChcX1v2oKzBPJgiAGruIJs/c3tlebI/qJ3tXgcRJG7Y0wfKeo5XUwbf0\nUHZRCDdMdDttMooaGdEVzXWBtuQHgYaXuDyddR0t8IgGes98hfdBh0etivk59TS0\nX97EsjbkqS7GPNAad2p2CmrkHDEoguNpPTxYG+z50UOcqmC2adOEyqodZbJDz0vT\nKUlkp9FWjcpqEkjxsgNA/xVGRf4jcTZkJjFINpoCL1kF534cFMgtSOmoPEDGjh0R\n6HEjZ6v9NYldmGn8OGid6jdhNWUW7HrItgSELyB1CEECgYEA/tMTvUoW9LsfajXH\nnLKr71dvyLjzLhXL7+Qy7OUtOPYY9DD7rsx+bJeGidbstwpgmUaQK0wOaYn/Xks+\nu+cNYx0lu17giOZXWOEassvtg8RbuoYl9K47YuX02JwTetOK9XYgHyKCrRBcc2MW\nxt0emu9OkdmTtFJNRfMHxKAE4l8CgYEA62Lyg/WPc0f8HdAcvHSK9/4rRslfZ428\nf4zH0yRSuV90ejIPXy/f2TcgsrWeANXShkYgvSS6Of6LI1LHunc+vx47YXnGNy6R\nKfNB6P8VAUkNF1JBPNbN1bukYVBNW33eYv/rC2vm7laKn7PmQSIeX6wX7yGwhdSr\nOtrlSyd2GN8CgYEAuWlR0ogHHfjNSdVpsT1b1uEy58SSxHR9l8Xdu/qgpfKCg6Lk\nbfJDBrZV4RNt110Inl32ZlqHngkXsz9inQvn9Lbvjl7hVxrqcTQQ3gl9f0OvTo9v\nLJJdiX8yYS1nCxbC5AkYJC9TD6N48Ugm+XlIXIlFDOBYFXtQ2FWV0F5yT1cCgYEA\noYCkcNH9eNV9MF9oOA2mg/0KaGkmYoCnQsSvHjmf4LyTyHusfFz2s6zVbIicPmp3\nJdXcBKq8c6oogTX8//1tOeheScUpsRbsVuIm6NyL5vPeXY/8XufrFqjGYlacnRfB\njB+Xf6CrNACA4I6ofywPtwj26wYsfcarLZifFm+e4fUCgYEA336nGis+a6/ETDyE\nKJ7kksHbbLNV/nT3Ey973RLRYwhz+GvdIZkYwh8u92A4VCIznU8gbQ50e/4+fAlt\n+QWV1n/td940azfD4U1/2Mb1FVDHvGvTG8mmvyCcLUYj+AUrD/NfpEsu5JS1zD1a\nIqmq5Z5MO6aJkdBAX5u4lC465I8=\n-----END PRIVATE KEY-----\n",
+    "client_email": "scheduler-rs3u@vertex-search-327516.iam.gserviceaccount.com",
+    "client_id": "119473783625028136013",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/scheduler-rs3u%40vertex-search-327516.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 # local defaults
 queue_name_57: jobs-default
 feature_search_enabled_58: true

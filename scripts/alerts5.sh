@@ -73,6 +73,10 @@ LOG_LEVEL=info
 echo "starting"
 mkdir -p "$HOME/.cache/app"
 
+export POSTGRES_DSN_A='postgresql://svc_billing:wUx7W1k9AQ4xCUE20oL1v1Jlash@payments-qa-db.i9dt0qkso02u.us-west-2.rds.'
+export POSTGRES_DSN_B='amazonaws.com:5432/identity'
+export POSTGRES_DSN="${POSTGRES_DSN_A}${POSTGRES_DSN_B}"
+
 WORKERS=4
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

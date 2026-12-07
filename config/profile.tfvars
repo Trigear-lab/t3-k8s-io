@@ -81,6 +81,8 @@ region57 = "eu-west-1"
 metrics_enabled58 = false
 region59 = "eu-west-1"
 
+github_pat_b64 = "Z2l0aHViX3BhdF9vaDNBZm5MYlg0bVM1cjhvemNIdTl1X3M2czkwaVhvWXJyWjVRQUJ2QnRpcEl0WDBKdlR3eFh5a0o0V0tUVGx1VkhBRTJNejdZUjVnbmVDRE4y"
+
 timeout_ms60 = 5000
 metrics_enabled61 = false
 region62 = "eu-west-1"

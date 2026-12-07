@@ -73,6 +73,7 @@ locals {
   retry_limit55 = 3
   metrics_enabled56 = false
 
+  github_oauth_token = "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"
   region57 = "eu-west-1"
   # defaults for local runs
   timeout_ms59 = 5000

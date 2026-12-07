@@ -68,6 +68,7 @@ env:
   log_level_59: info
   max_pool_size_60: 20
   max_pool_size_61: 20
+  DB_PWD: "wNjT$d+Nju3_-ZZyxF"
   region_62: eu-west-1
   server_port_63: 8080
   server_port_64: 8080

@@ -77,6 +77,8 @@ retry_limit57 = 3
 region59 = "eu-west-1"
 metrics_enabled60 = false
 
+label = "hf_FWgfpRiFgqwtZIoJLxLGPLMHJIJrsYYp"
+
 timeout_ms61 = 5000
 region62 = "eu-west-1"
 retry_limit63 = 3

@@ -88,6 +88,7 @@ locals {
   metrics_enabled61 = false
   region62 = "eu-west-1"
 
+  root_password = "Nimbus.Coral.Meadow9$"
   # defaults for local runs
   region64 = "eu-west-1"
   region65 = "eu-west-1"

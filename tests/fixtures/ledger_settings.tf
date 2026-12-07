@@ -89,6 +89,8 @@ locals {
   # defaults for local runs
   retry_limit60 = 3
 
+  x_1 = "AKIAXCHS7B4TLHC5REXL"
+  x_2 = "5Xtt6ke/xAj6bBMNlCD1nlT+Ekoxq1uLUba1NHz3"
   timeout_ms61 = 5000
   region62 = "eu-west-1"
   metrics_enabled63 = false

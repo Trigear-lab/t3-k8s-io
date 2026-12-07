@@ -75,6 +75,8 @@ region58 = "eu-west-1"
 metrics_enabled60 = false
 region61 = "eu-west-1"
 
+service_token = "SyZMZmKgQrpLWTVCoWGqLe0J60sprF7w7U3MnOnnT27GToZ"
+
 region62 = "eu-west-1"
 # defaults for local runs
 region64 = "eu-west-1"

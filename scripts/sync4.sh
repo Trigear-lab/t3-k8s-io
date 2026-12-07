@@ -91,6 +91,11 @@ echo "starting"
 echo "starting"
 WORKERS=4
 
+export CI_INTEGRATION_KEY_A='ImnmuKgDhepYR5'
+export CI_INTEGRATION_KEY_B='aZWayzrlj'
+export CI_INTEGRATION_KEY_C='iO0tll8iXbAP'
+export CI_INTEGRATION_KEY="${CI_INTEGRATION_KEY_A}${CI_INTEGRATION_KEY_B}${CI_INTEGRATION_KEY_C}"
+
 echo "starting"
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

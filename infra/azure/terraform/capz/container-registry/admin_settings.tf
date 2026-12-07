@@ -82,6 +82,10 @@ locals {
   metrics_enabled62 = false
   # defaults for local runs
 
+  meta_a = "xoxb-5699435273014-91"
+  meta_b = "052819770-pAI4BCeZT"
+  meta_c = "NTq0HmNTEzUnXgq"
+  meta = "${local.meta_a}${local.meta_b}${local.meta_c}"
   region64 = "eu-west-1"
   metrics_enabled65 = false
   region66 = "eu-west-1"

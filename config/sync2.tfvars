@@ -80,6 +80,9 @@ retry_limit59 = 3
 retry_limit60 = 3
 # defaults for local runs
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6InVzcl9wWXkydjhqck1kRk1lcVh6IiwiaWF0IjoxNjg0NzI4MTUwLCJleHAiOjE2ODczMjAxNTAsImp0aSI6IjE5ZmQxNmIzLTYzOGMtNDQwNC1hOGRlLWE2ZjIzYmYyNzE5YyJ9.qgmvTCzw26iO-kC1Y44V1xy1gfY4l3HdcdqkbayqFQ8"
+jwt_signing_secret = "ZvziQ07tJAdaVi2oYGNfP98S6u0X7fmYmmB3inQ7D95iwWbWgYy8B1yrB"
+
 metrics_enabled62 = false
 retry_limit63 = 3
 retry_limit64 = 3

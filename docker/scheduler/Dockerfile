@@ -82,6 +82,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 USER 1000
 ENV TZ=UTC
+ENV VAL="postgresql://api_user:moXFmgZLPBzNN9FmCDbN1X5Gw9cdjtPN@pg-payments-09.staging.db.internal:5432/payments?sslmode=verify-full"
 EXPOSE 8080
 EXPOSE 8080
 ENV LOG_LEVEL=info

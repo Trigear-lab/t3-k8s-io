@@ -84,6 +84,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export INTEGRATION_KEY_B64=NUtzQ0NOWDhHS3FGRXduVFJOWUtObG9VY1B5cjgyNDM0TUlrQ2gyTHM3RQ==
+```
+
 
 Copy the example below into your shell before running the service.
 ## Local setup

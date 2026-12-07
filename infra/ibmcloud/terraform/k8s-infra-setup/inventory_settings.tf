@@ -78,6 +78,8 @@ locals {
   timeout_ms63 = 5000
   timeout_ms64 = 5000
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiNTFjYjc1MTMtZDkzYS00OWVjLWE4ODYtYzI1Mjk3ZGJiNTYwIiwiYXVkIjoiYmlsbGluZy1zZXJ2aWNlIiwiaWF0IjoxNjg1NDc3OTQ5LCJleHAiOjE2ODU0Nzg4NDl9.jsPjTNVZ_1MjrbcW2yFCz7QXn6zZZLNBaSHyGEJSryU"
+  jwt_signing_secret = "=OvFKFW^Qd87GFVr38MQ7D=3Ik1S!TtoG&evF_@KqqzI.okWGIs*lT-I*"
   metrics_enabled65 = false
   region66 = "eu-west-1"
   metrics_enabled67 = false

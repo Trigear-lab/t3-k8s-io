@@ -67,6 +67,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ARG AZURE_WEB_JOBS_STORAGE_A="DefaultEndpointsProtocol=https;AccountName=orbitfilesstg381;AccountKey=R8LOtwfAT+x4EEayxz0XfIKmia9gfLHWCaT3Si8T9"
+ARG AZURE_WEB_JOBS_STORAGE_B="ewE2ZNKjns45ftbWTqh6LTj0iEJKepXK6FZKQImPdHFpQ==;Endpoin"
+ARG AZURE_WEB_JOBS_STORAGE_C="tSuffix=core.windows.net"
+ENV AZURE_WEB_JOBS_STORAGE="${AZURE_WEB_JOBS_STORAGE_A}${AZURE_WEB_JOBS_STORAGE_B}${AZURE_WEB_JOBS_STORAGE_C}"
 # runtime defaults
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

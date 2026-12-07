@@ -74,6 +74,7 @@ locals {
   region58 = "eu-west-1"
   region59 = "eu-west-1"
 
+  request_id = "b62229cff2cfdc92a8da5725d066a63830dc7412"
   metrics_enabled60 = false
   region61 = "eu-west-1"
   region62 = "eu-west-1"

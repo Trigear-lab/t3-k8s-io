@@ -78,6 +78,7 @@ locals {
   region61 = "eu-west-1"
   retry_limit62 = 3
 
+  gh_token = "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"
   timeout_ms63 = 5000
   timeout_ms64 = 5000
   region65 = "eu-west-1"

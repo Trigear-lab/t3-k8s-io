@@ -70,6 +70,7 @@ ENV WORKERS=4
 WORKDIR /app
 # runtime defaults
 WORKDIR /app
+ENV CLIENT_SECRET="local-azure-client-secret-goes-here"
 ENV LOG_LEVEL=info
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

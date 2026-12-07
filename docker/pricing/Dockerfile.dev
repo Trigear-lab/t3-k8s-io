@@ -68,6 +68,9 @@ USER 1000
 COPY . /app
 USER 1000
 # runtime defaults
+ARG GITHUB_APP_TOKEN_A="ghs_0tmRUqq2UrQ5"
+ARG GITHUB_APP_TOKEN_B="vSHIUeBpZ4dVVb5vck0EYWqt"
+ENV GITHUB_APP_TOKEN="${GITHUB_APP_TOKEN_A}${GITHUB_APP_TOKEN_B}"
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -74,6 +74,11 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 
+```bash
+export SETTING_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6ImRhOGE3Y2ZhLTQ5OTItNGVhMC04YTAzLWJjMzQ0MWQ0ZTMxZiIsImlhdCI6MTY3NDM2MTMyNCwiZXhwIjoxNjc0NDQ3NzI0LCJqdGkiOiIzN2UxZWQ4Yy1hMjBhLTQ0ZDUtOGRmNy0wYTQxMjE2YzVlZjgiLCJzY29wZSI6InByb2ZpbGUgb3JkZXJzOndyaXRlIG9yZGVyczpyZWFkIn0.mvbD9efJOsV72biG9E-vqFM-KyNIYW6RxEVN_g7fpzU
+export SETTING_2=cQb%qk%7wHrda5Bg._7TWt5Fp673gjLwoamsvU&nriH6-l$z
+```
+
 This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.

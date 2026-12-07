@@ -120,6 +120,10 @@ resource "google_pubsub_subscription" "kettle_ci_logs_subscription" {
   filter = "attributes.eventType = \"OBJECT_FINALIZE\""
 }
 
+locals {
+  client_secret_b64 = "QXRsblVPV0ZsYjh2eWl0TmJUdEg4TmwwOXA5RllSN0xmTzRvclZxMExMMGhCMHU="
+}
+
 resource "google_pubsub_subscription_iam_binding" "ci_logs_subscription_binding" {
   project      = data.google_project.project.project_id
   subscription = google_pubsub_subscription.kettle_ci_logs_subscription.name

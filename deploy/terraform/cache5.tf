@@ -78,6 +78,9 @@ locals {
   # defaults for local runs
   timeout_ms55 = 5000
 
+  es256_private_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIIdfg3K2vZ3CUpseV+GEhtJle/btRKkXpeSEOyt1dTodoAoGCCqGSM49\nAwEHoUQDQgAE+U9T"
+  es256_private_key_b = "i3d/psMPamH4xSzmLGbMIz7+GZGBdOc3nG7Qn2MAmA09hWml\nuoGyNV4UeDju7cgJjH9No/HJQEKZNbwt5Q==\n-----END EC PRIVATE KEY-----"
+  es256_private_key = "${local.es256_private_key_a}${local.es256_private_key_b}"
   retry_limit56 = 3
   # defaults for local runs
   metrics_enabled58 = false

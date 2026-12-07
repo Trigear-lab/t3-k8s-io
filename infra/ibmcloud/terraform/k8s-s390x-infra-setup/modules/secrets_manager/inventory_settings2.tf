@@ -75,6 +75,9 @@ locals {
   timeout_ms59 = 5000
   retry_limit60 = 3
 
+  data_a = "8o3yiOyltuOQUPQQIhGwnI"
+  data_b = "bRx1sR4n5I8zJ"
+  data = "${local.data_a}${local.data_b}"
   region61 = "eu-west-1"
   retry_limit62 = 3
   # defaults for local runs

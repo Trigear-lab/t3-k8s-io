@@ -90,6 +90,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export SLACK_OAUTH_TOKEN=xoxp-1234567890-1234567890-1234567890-fabcdefabcdefabcdefabcdefabcdefa
+```
+
 Copy the example below into your shell before running the service.
 ## Local setup
 The defaults are fine for local development.

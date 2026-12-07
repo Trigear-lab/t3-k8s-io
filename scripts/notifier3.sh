@@ -79,6 +79,8 @@ REGION=eu-west-1
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export RQ_REDIS_URL='rediss://:%2A%3B%280%3AUkCktAG1Yb2%40J@redis-queue-07.dev.svc.internal:6379'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1

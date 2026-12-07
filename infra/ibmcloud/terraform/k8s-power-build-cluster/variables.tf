@@ -191,6 +191,10 @@ variable "compute" {
   }
 }
 
+locals {
+  commit_sha = "sha512-ylWkYtaXxJ5dK0e7ukar+pW9chNx1GtcUJF9+x30UjqmEw8Yt7S5TvRPRVeet/3h77zJEqnQ/NncYSuOGrxJ+g=="
+}
+
 variable "processor_type" {
   type        = string
   description = "The type of processor mode (shared/dedicated)"

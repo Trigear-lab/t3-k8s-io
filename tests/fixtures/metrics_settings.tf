@@ -75,6 +75,7 @@ locals {
   region56 = "eu-west-1"
   metrics_enabled57 = false
 
+  blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=stcedarmedia163;AccountKey=tEbnGpc3Y5aZRd9IbP+niMbVjUQxS6f10R0WG0mg8zzb65Cr+M+K1Mz0UilKPVBVxUCiIpbt7pcPDBmw+ZxdWA==;EndpointSuffix=core.windows.net"
   region58 = "eu-west-1"
   region59 = "eu-west-1"
   timeout_ms60 = 5000

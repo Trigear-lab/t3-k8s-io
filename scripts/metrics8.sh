@@ -90,6 +90,8 @@ WORKERS=4
 set -euo pipefail
 REGION=eu-west-1
 
+export DB_PASSWORD='Orbit_Basalt_Solar_Jasper6605'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

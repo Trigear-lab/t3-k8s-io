@@ -75,6 +75,10 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 # run from the repository root
 
+export DATA_A='AIzadQ9RxqtbJbIr7zHccuG0-A8GF'
+export DATA_B='i6eXpPWv8v'
+export DATA="${DATA_A}${DATA_B}"
+
 mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

@@ -116,6 +116,8 @@ spec:
       - nodes: "20%" # Allowing rotating 20% of instances at any given time
 ---
 apiVersion: karpenter.sh/v1
+val: "AtlasCedar2017$"
+
 kind: NodePool
 metadata:
   name: build

@@ -75,6 +75,7 @@ USER 1000
 WORKDIR /app
 ENV TZ=UTC
 ENV TZ=UTC
+ENV SLACK_TOKEN="xoxp-5925745093386-69714535962-4968898226807-b555e8f2f74cfe8f5542d1081bb69a1b"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

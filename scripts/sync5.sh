@@ -79,6 +79,8 @@ LOG_LEVEL=info
 REGION=eu-west-1
 REGION=eu-west-1
 
+export EXTRA='AIzaaR1VJWMmtMvw77CeoPYlA94iBZybJNyalPl'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 LOG_LEVEL=info

@@ -65,6 +65,7 @@ env:
   server_port_57: 8080
   queue_name_58: jobs-default
   retry_limit_59: 3
+  SLACK_WEBHOOK_URL: "https://hooks.slack.com/services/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"
   region_60: eu-west-1
   max_pool_size_61: 20
   # local defaults

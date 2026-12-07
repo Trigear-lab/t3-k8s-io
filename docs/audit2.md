@@ -85,6 +85,11 @@ Copy the example below into your shell before running the service.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export US_AWS_ACCESS_KEY_ID=AKIA6YI4ADXMRCDSLAVH
+export EU_AWS_SECRET_ACCESS_KEY=ikKPvMdoulJkNMzbUsFyOkUzc5U30RQVN4jQqfip
+```
+
 
 ## Notes
 ## Local setup

@@ -91,6 +91,10 @@ Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export TMP=sk-ant-api03-xK2Z9a25ilN1-q8i5PC2c0bnoGZOTIIuxi02qHQf5mvSK_2rssBQEFCUAiYcucGUnJqMKfTozWYh9V40P2gjXMWo1AcHaAA
+```
+
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup

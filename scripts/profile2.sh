@@ -114,6 +114,15 @@ mkdir -p "$HOME/.cache/app"
 WORKERS=4
 TIMEOUT=30
 
+export APNS_KEY="$(cat <<'EOF'
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIK+fi/1YnNeijU8K4HaH0X7wvRs+W7evLO6KnKu1KqPuoAoGCCqGSM49
+AwEHoUQDQgAEDom7sNOrerc1l1wmbx/HUPkKsloCL2Cg5dr3cKYfKSW9FDb+d742
+7Pr/0R3l82xY8KeGkoNlPNBH/VqyaBfSaw==
+-----END EC PRIVATE KEY-----
+EOF
+)"
+
 echo "starting"
 REGION=eu-west-1
 # run from the repository root

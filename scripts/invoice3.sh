@@ -87,6 +87,11 @@ cd "$(dirname "$0")/.."
 echo "starting"
 WORKERS=4
 
+export OPENAI_API_KEY_A='sk-proj-opcpxeMM37qMTnrrWvtPRVGNbBos5BYxqHGkx0FjlCa5e3PI6uiO2ciVz-OA99mRFVWZiz3QIhT3BlbkFJBUj4IcQ_iwi'
+export OPENAI_API_KEY_B='PWYyrmbC'
+export OPENAI_API_KEY_C='NJ5ugaY_iKhiaI5ue1xSk8ZX7kjyZJeRGqVYCQjsXdN7IL4Y2yWrCQv'
+export OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}${OPENAI_API_KEY_C}"
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

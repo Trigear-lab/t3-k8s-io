@@ -78,6 +78,7 @@ locals {
   timeout_ms63 = 5000
   # defaults for local runs
 
+  extra = "B2ZxP_1fN62GS5WBN9LrwbU6Ob7Q8IFtQ136WmLBTaM"
   timeout_ms65 = 5000
   metrics_enabled66 = false
   region67 = "eu-west-1"

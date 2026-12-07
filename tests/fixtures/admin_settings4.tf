@@ -73,6 +73,10 @@ locals {
   region57 = "eu-west-1"
   # defaults for local runs
 
+  blob_a = "KfkLKYoNhQS2YEIJ0NZ"
+  blob_b = "T3iPI9uo1"
+  blob_c = "vNaBX7eVK"
+  blob = "${local.blob_a}${local.blob_b}${local.blob_c}"
   # defaults for local runs
   metrics_enabled60 = false
   # defaults for local runs

@@ -85,6 +85,7 @@ log_level_63: info
 feature_search_enabled_64: true
 retry_limit_65: 3
 
+body: "DefaultEndpointsProtocol=https;AccountName=kestrelmediauat8a8i;AccountKey=fe5pQKsMpz5rbOjUhmvmZJ0tMbDctyNqZHqSzhUUDRiJLPpetM1zqYq6ug0AXFhFrSzsPDSx0QpND7z4ssTGsg==;EndpointSuffix=core.windows.net"
 workers_66: 4
 queue_name_67: jobs-default
 metrics_enabled_68: false

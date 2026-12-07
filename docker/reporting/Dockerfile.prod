@@ -74,6 +74,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000
 EXPOSE 8080
+ENV SLACK_OAUTH_TOKEN_B64="eG94cC00NTQ4MDA1NzQ5My0xNjEzOTQ1NzQ1Njk0LTc1MDAzMjQyMjU4LTI5ZDVmYzljOTE0NTI1ZTIwZjkwZWJkZjI3MWViNGJi"
 EXPOSE 8080
 USER 1000
 ENV LOG_LEVEL=info

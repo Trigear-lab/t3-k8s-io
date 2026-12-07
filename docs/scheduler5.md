@@ -120,6 +120,10 @@ Restart the service after changing any value.
 
 The defaults are fine for local development.
 
+```bash
+export PROP=ghs_37NHCZSsGB0x8FY1vB2DXvAwVLU3sN0Vy2J8
+```
+
 This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.

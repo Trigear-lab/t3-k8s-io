@@ -91,6 +91,8 @@ set -euo pipefail
 TIMEOUT=30
 LOG_LEVEL=info
 
+export SESSION_REDIS_URL='redis://:AfNkb5ngE6D2@redis-sessions-05.qa.platform.internal:6379'
+
 REGION=eu-west-1
 WORKERS=4
 # run from the repository root

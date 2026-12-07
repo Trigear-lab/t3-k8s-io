@@ -70,6 +70,7 @@ env:
   max_pool_size_59: 20
   max_pool_size_60: 20
   # local defaults
+  DIGEST: "7f179b7b8b245a65095d175b29317c052d088d6fb3d902840a4bd95a28a2773e"
   max_pool_size_62: 20
   cache_ttl_seconds_63: 300
   # local defaults

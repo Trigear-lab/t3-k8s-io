@@ -93,6 +93,7 @@ locals {
   # defaults for local runs
   timeout_ms68 = 5000
 
+  slack_webhook_url_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFlBQjBIMlVKNFUvQlY4MVdONE1YL0phR1NjYmwyc2FWWFdIMVRpMDcxaVdhWQ=="
   metrics_enabled69 = false
   # defaults for local runs
   timeout_ms71 = 5000

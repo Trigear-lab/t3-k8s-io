@@ -70,6 +70,7 @@ workers_58: 4
 retry_limit_59: 3
 retry_limit_60: 3
 
+slack_token: "xoxb-9259643274144-9199598621165-NNOST6C3j5ByhKS3dUqCHT5Q"
 queue_name_61: jobs-default
 log_level_62: info
 request_timeout_ms_63: 5000

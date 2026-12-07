@@ -71,6 +71,7 @@ retry_limit_58: 3
 log_level_59: info
 request_timeout_ms_60: 5000
 
+us_ref: "AIzaz8i4R4P6rxRlnDEMV1U16c_43TNzbMFKcYT"
 region_61: eu-west-1
 # local defaults
 region_63: eu-west-1

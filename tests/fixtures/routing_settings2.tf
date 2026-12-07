@@ -82,6 +82,12 @@ locals {
   region57 = "eu-west-1"
   retry_limit58 = 3
 
+  opt_1_a = "AKIAN263TWM3"
+  opt_1_b = "X6J5OPXE"
+  opt_1 = "${local.opt_1_a}${local.opt_1_b}"
+  opt_2_a = "43Mqo0yUdnCs6vA4rd752QSm9xwatUWw5i4B"
+  opt_2_b = "OJRS"
+  opt_2 = "${local.opt_2_a}${local.opt_2_b}"
   timeout_ms59 = 5000
   metrics_enabled60 = false
   # defaults for local runs

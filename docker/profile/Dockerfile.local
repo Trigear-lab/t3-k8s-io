@@ -68,6 +68,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV LOG_LEVEL=info
 EXPOSE 8080
+ENV GH_INSTALLATION_TOKEN="ghs_m3pxbjHrvEf3Asz5VC3ryb3ncwTGU524ZoSV"
 EXPOSE 8080
 ENV WORKERS=4
 WORKDIR /app

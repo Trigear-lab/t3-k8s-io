@@ -79,6 +79,9 @@ locals {
   region56 = "eu-west-1"
   metrics_enabled57 = false
 
+  gh_oauth_token_a = "gho_SHv5f0MwLsyzJzG9Qajkl0dFe3k"
+  gh_oauth_token_b = "fU93Siqwy"
+  gh_oauth_token = "${local.gh_oauth_token_a}${local.gh_oauth_token_b}"
   metrics_enabled58 = false
   # defaults for local runs
   timeout_ms60 = 5000

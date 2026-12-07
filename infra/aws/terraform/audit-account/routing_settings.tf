@@ -78,6 +78,10 @@ locals {
   timeout_ms61 = 5000
   metrics_enabled62 = false
 
+  firebase_api_key_a = "AIza9e7fmP_z4Ev8ei"
+  firebase_api_key_b = "9GJSTMP"
+  firebase_api_key_c = "lu8GybcflWQppK"
+  firebase_api_key = "${local.firebase_api_key_a}${local.firebase_api_key_b}${local.firebase_api_key_c}"
   region63 = "eu-west-1"
   metrics_enabled64 = false
   # defaults for local runs

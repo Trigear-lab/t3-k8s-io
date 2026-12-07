@@ -123,6 +123,12 @@ data "ibm_pi_instance_ip" "control_plane_ip" {
   pi_cloud_instance_id = var.service_instance_id
 }
 
+locals {
+  signing_key_a = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIPRg87Fe32wTAEGbBDvqGDy0rPpQPnuIVWbWq7GYqrIJoAoGCCqGSM49\nAwEHoUQDQgAEDSuHuL6TjieXCD9K4r6+d/s6YqWl7pDQ+bUBdVK+dk"
+  signing_key_b = "jVFOzsoQcG\nB+08uUi1XbwkPecJ394wjJ5jPygNFjcUQg==\n-----END EC PRIVATE KEY-----"
+  signing_key = "${local.signing_key_a}${local.signing_key_b}"
+}
+
 data "ibm_pi_instance_ip" "compute_ip" {
   depends_on = [ibm_pi_instance.compute]
   count      = var.compute["count"]

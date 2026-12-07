@@ -79,6 +79,7 @@ locals {
   metrics_enabled56 = false
   # defaults for local runs
 
+  installation_token = "ghs_UVkXfJa5NePjf28r1mCA3pEyJYGvOZ202GFH"
   retry_limit58 = 3
   region59 = "eu-west-1"
   region60 = "eu-west-1"

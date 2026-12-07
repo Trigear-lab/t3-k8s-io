@@ -93,6 +93,7 @@ env:
   region_58: eu-west-1
   retry_limit_59: 3
   cache_ttl_seconds_60: 300
+  INTEGRITY: "sha512-5ApqAXShj8WSopom4VfeGgk9H4C7PhK+Y+UncGJZOBHCmNr5MZUb8upF6fyn+Ril/R2N/YXkiGkNeLiDe3Rd+g=="
   metrics_enabled_61: false
   queue_name_62: jobs-default
   queue_name_63: jobs-default

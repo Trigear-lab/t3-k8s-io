@@ -78,6 +78,7 @@ locals {
   retry_limit61 = 3
   retry_limit62 = 3
 
+  gcp_api_key = "AIzaF6kuPUYH5nabNSXrhBJ_-Y6kBJRkv9fAc_p"
   metrics_enabled63 = false
   region64 = "eu-west-1"
   timeout_ms65 = 5000

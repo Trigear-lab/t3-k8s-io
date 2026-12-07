@@ -117,6 +117,10 @@ Copy the example below into your shell before running the service.
 ## Notes
 
 
+```bash
+export MAPS_API_KEY=AIzaqcFSMYVR693QjUgzBjvUU1me8YSeCzl4iJD
+```
+
 ## Notes
 
 ## Notes

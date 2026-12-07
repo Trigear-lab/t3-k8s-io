@@ -88,6 +88,9 @@ RETRY_LIMIT=3
 cd "$(dirname "$0")/.."
 set -euo pipefail
 
+export NODE_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYmlsbGluZy5pbnRlcm5hbCIsInN1YiI6Ijc5NzQ4NDAxIiwiYXVkIjoib3JkZXJzLWFwaSIsImlhdCI6MTc2MDk1ODU2MCwiZXhwIjoxNzYwOTYyMTYwfQ.yDGFsLNparJ8H7axzRJsMbr3Zc6zOmg3TCdp1PhqPY4'
+export NODE_2='c0JbDPGi.SoSjh8lu~u%21%2Aoo%23ssZ5VL%2BrMxOLAN%40_DCDzwsQ5'
+
 set -euo pipefail
 WORKERS=4
 # run from the repository root

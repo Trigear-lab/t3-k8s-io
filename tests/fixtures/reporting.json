@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "jwtSecret": "${LOCAL_BEARER_TOKEN_PRIMARY}",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

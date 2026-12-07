@@ -82,6 +82,7 @@ env:
   feature_search_enabled_60: true
   feature_search_enabled_61: true
   cache_ttl_seconds_62: 300
+  NODE: "nvC4Muyjz-6tQdzRtfaq1tEXJ5YiGBG243501avea7E"
   workers_63: 4
   workers_64: 4
   feature_search_enabled_65: true

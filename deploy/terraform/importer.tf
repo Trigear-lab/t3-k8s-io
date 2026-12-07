@@ -80,6 +80,7 @@ locals {
   retry_limit60 = 3
   timeout_ms61 = 5000
 
+  header_val = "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"
   # defaults for local runs
   retry_limit63 = 3
   region64 = "eu-west-1"

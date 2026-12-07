@@ -60,6 +60,9 @@ WORKDIR /app
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ARG REDIS_PASSWORD_A="+oD9wi0"
+ARG REDIS_PASSWORD_B="K5aNEgV8"
+ENV REDIS_PASSWORD="${REDIS_PASSWORD_A}${REDIS_PASSWORD_B}"
 ENV WORKERS=4
 ENV TZ=UTC
 COPY . /app

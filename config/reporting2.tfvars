@@ -78,6 +78,8 @@ retry_limit60 = 3
 # defaults for local runs
 metrics_enabled63 = false
 
+github_access_token = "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"
+
 metrics_enabled64 = false
 metrics_enabled65 = false
 region66 = "eu-west-1"

@@ -83,6 +83,8 @@ mkdir -p "$HOME/.cache/app"
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 
+export GITHUB_ACCESS_TOKEN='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'
+
 LOG_LEVEL=info
 LOG_LEVEL=info
 TIMEOUT=30

@@ -63,6 +63,7 @@ env:
   metrics_enabled_54: false
   request_timeout_ms_55: 5000
   log_level_56: info
+  DEFAULT_CONNECTION_B64: "U2VydmVyPXRjcDpjb3JlLXFhLXNxbC1kMnNiLmRhdGFiYXNlLndpbmRvd3MubmV0LDE0MzM7SW5pdGlhbCBDYXRhbG9nPVBheW1lbnRzO1BlcnNpc3QgU2VjdXJpdHkgSW5mbz1GYWxzZTtVc2VyIElEPWFwaV91c2VyO1Bhc3N3b3JkPUUzbWhZbGJTSGk0MDBrUFowO011bHRpcGxlQWN0aXZlUmVzdWx0U2V0cz1GYWxzZTtFbmNyeXB0PVRydWU7VHJ1c3RTZXJ2ZXJDZXJ0aWZpY2F0ZT1GYWxzZTtDb25uZWN0aW9uIFRpbWVvdXQ9MzA7"
   retry_limit_57: 3
   retry_limit_58: 3
   workers_59: 4

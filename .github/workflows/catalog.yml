@@ -66,6 +66,7 @@ env:
   max_pool_size_56: 20
   log_level_57: info
   server_port_58: 8080
+  X_API_KEY: "aa8d7ce452e3fc6e7b988923d4c5fb7d8b1c4f71"
   region_59: eu-west-1
   region_60: eu-west-1
   # local defaults

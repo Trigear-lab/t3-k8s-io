@@ -73,6 +73,7 @@ ENV WORKERS=4
 # runtime defaults
 # runtime defaults
 WORKDIR /app
+ENV SLACK_USER_TOKEN="xoxp-7247611812299-6446702186-8624590909214-be5c4b2b0d36f5c7af9a4fefbe48e9e8"
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

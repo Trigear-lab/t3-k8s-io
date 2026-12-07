@@ -70,6 +70,8 @@ max_pool_size_59: 20
 workers_60: 4
 server_port_61: 8080
 
+entry_1: "AKIA3OHQKMZ5DIV2KV5X"
+entry_2: "Duhlk+4LWIn8+Z9UZm0s3n7niFCsT14KJXFp8iOH"
 queue_name_62: jobs-default
 server_port_63: 8080
 feature_search_enabled_64: true

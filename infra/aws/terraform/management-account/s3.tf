@@ -141,6 +141,10 @@ data "aws_iam_policy_document" "cur_reports_s3_bucket" {
   }
 }
 
+locals {
+  arg0 = "0_O6Q~KK9Iot6FFMhm6jPX6cRP8WAk6NqGtobSg9"
+}
+
 data "aws_iam_policy_document" "cur_reports_integration_athena_s3_bucket" {
   version = "2008-10-17"
 

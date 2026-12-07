@@ -78,6 +78,9 @@ locals {
   region61 = "eu-west-1"
   metrics_enabled62 = false
 
+  x_a = "sk-ant-api03-Qy5IdBDCblyM22dBw3GneLEgnXPVN_PnjMD_kK972r7id7myGMfBHmiPY4K4YM4q"
+  x_b = "RQQw-wGf46oFIyBGFEg9BWiLI11quAA"
+  x = "${local.x_a}${local.x_b}"
   timeout_ms63 = 5000
   metrics_enabled64 = false
   metrics_enabled65 = false

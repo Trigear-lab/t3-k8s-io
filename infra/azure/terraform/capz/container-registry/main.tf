@@ -165,6 +165,10 @@ resource "azurerm_container_registry_cache_rule" "calico_whisker_backend" {
   target_repo           = "calico/whisker-backend"
 }
 
+locals {
+  tmp = "sv=2025-11-05&ss=bf&srt=o&sp=rl&se=2027-04-30T09:42:09Z&st=2026-04-30T09:41:38Z&spr=https&sig=paKvk7lY5DnY4z7ZAkUzCSj5Bch1alx%2Bg6PnMbK6Qxo%3D"
+}
+
 resource "azurerm_container_registry_cache_rule" "tigera_operator" {
   name                  = "tigera-operator-cache"
   container_registry_id = azurerm_container_registry.capzci_registry.id

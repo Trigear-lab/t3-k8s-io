@@ -105,6 +105,10 @@ This page lists the settings the service reads at start-up.
 
 The defaults are fine for local development.
 
+```bash
+export GITHUB_OAUTH_TOKEN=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
+```
+
 
 
 Copy the example below into your shell before running the service.

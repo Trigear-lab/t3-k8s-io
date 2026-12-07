@@ -69,6 +69,7 @@ workers_54: 4
 cache_ttl_seconds_55: 300
 server_port_56: 8080
 
+database_url: "postgresql://analytics_ro:6tQIyBAvj8R331qzEsOByJNU1dBeI@reporting-prod-db.ywhf9q1563cw.eu-central-1.rds.amazonaws.com:5432/notifications?sslmode=verify-full"
 retry_limit_57: 3
 metrics_enabled_58: false
 metrics_enabled_59: false

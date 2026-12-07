@@ -80,6 +80,8 @@ echo "starting"
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
+export EXTRA='sv=2020-12-06&ss=b&srt=sco&sp=rwdlacup&se=2021-07-04T01:18:43Z&st=2021-04-05T01:17:45Z&spr=https&sig=UkqcgeTbF6k9ZgK5zeRGJDLBAuVh9vn5LSEgF1HtFXM%3D'
+
 WORKERS=4
 echo "starting"
 RETRY_LIMIT=3

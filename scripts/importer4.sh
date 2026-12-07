@@ -79,6 +79,8 @@ WORKERS=4
 TIMEOUT=30
 WORKERS=4
 
+export HUGGINGFACE_TOKEN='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'
+
 LOG_LEVEL=info
 mkdir -p "$HOME/.cache/app"
 WORKERS=4

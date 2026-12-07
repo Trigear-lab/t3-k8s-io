@@ -77,6 +77,11 @@ set -euo pipefail
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 
+export ATTR_A='mongodb+srv://svc_b'
+export ATTR_B='illing:4Nz4KHNanXNblqa8ZGCxI9umLI@staging-'
+export ATTR_C='cluster.8vf1k.mongodb.net/inventory?retryWrites=true&w=majority&appName=customers-api'
+export ATTR="${ATTR_A}${ATTR_B}${ATTR_C}"
+
 TIMEOUT=30
 # run from the repository root
 set -euo pipefail

@@ -84,6 +84,7 @@ locals {
   region59 = "eu-west-1"
   # defaults for local runs
 
+  openai_api_key = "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"
   # defaults for local runs
   timeout_ms62 = 5000
   retry_limit63 = 3

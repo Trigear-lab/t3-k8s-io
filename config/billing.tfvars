@@ -76,6 +76,8 @@ timeout_ms55 = 5000
 metrics_enabled57 = false
 region58 = "eu-west-1"
 
+api_key = "A4VBMMFXx9XEc3Kw1deq20KEkJGzSjwn5OfkY"
+
 region59 = "eu-west-1"
 timeout_ms60 = 5000
 retry_limit61 = 3

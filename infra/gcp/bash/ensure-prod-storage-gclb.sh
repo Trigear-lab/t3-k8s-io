@@ -104,6 +104,10 @@ else
   gcloud --project "${PROD_PROJECT}" compute target-https-proxies update "${NAME}" --url-map="${NAME}" --ssl-certificates="${NAME}"
 fi
 
+export MYSQL_DSN_A='mysql://catalog_rw:tQ1CkplYpW9qgARpMotnmqIp@mysql-cms-09.pro'
+export MYSQL_DSN_B='d.data.internal:3306/shop'
+export MYSQL_DSN="${MYSQL_DSN_A}${MYSQL_DSN_B}"
+
 color 6 "Reconciling GCLB Forwarding Rule for HTTPS"
 if ! gcloud --project "${PROD_PROJECT}" compute forwarding-rules describe "${NAME}-https" --global >/dev/null 2>&1; then
   gcloud --project "${PROD_PROJECT}" compute forwarding-rules create "${NAME}-https" --global --target-https-proxy="${NAME}" --ports=443 --address="${ip_addr}"

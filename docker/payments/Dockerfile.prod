@@ -72,6 +72,7 @@ WORKDIR /app
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
+ENV AZURE_STORAGE_KEY_B64="ZWsvbjVvWVJYcDB2d3gxcGMxNks0cWhNYzhnTzk5bksra3B0RU4ydkluRGVCUVZwUUpQRWZRMUxjcHp0Ri90ejdvS2l3L2UvekNoUGl6b0dURU9ZNUE9PQ=="
 ENV WORKERS=4
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

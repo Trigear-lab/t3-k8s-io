@@ -73,6 +73,7 @@ locals {
   region56 = "eu-west-1"
   retry_limit57 = 3
 
+  db_uri = "mongodb+srv://analytics_ro:SJ7tdvNGCWyNrIel0hulYp@orders.emwra.mongodb.net/profiles?retryWrites=true&w=majority"
   region58 = "eu-west-1"
   # defaults for local runs
   retry_limit60 = 3

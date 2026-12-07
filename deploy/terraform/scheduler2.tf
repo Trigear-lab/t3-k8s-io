@@ -73,6 +73,7 @@ locals {
   timeout_ms57 = 5000
   # defaults for local runs
 
+  trace_id = "sha512-mISOXsmAuQ7zGwNPiuwYnKfFwq+0kBZRovhI0yChEFBC3PNn50fB2e1L+IpxfZves3JiawgSvg9hFFUpKj+84Q=="
   metrics_enabled59 = false
   timeout_ms60 = 5000
   region61 = "eu-west-1"

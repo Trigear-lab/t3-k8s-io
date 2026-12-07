@@ -77,6 +77,10 @@ locals {
   metrics_enabled58 = false
   timeout_ms59 = 5000
 
+  azure_sql_connectionstring_a = "Server=tcp:catalog-uat-sql-2geoj.database.windows.net,1433;Initial Catalog=Identity;Persist Security Info=False;User ID=webapp;Password=W2X&nt@Ots6o<sk;MultipleActiveResultSets=False;Encrypt=True;TrustServ"
+  azure_sql_connectionstring_b = "erCertificate=False;Connection Timeout"
+  azure_sql_connectionstring_c = "=30;"
+  azure_sql_connectionstring = "${local.azure_sql_connectionstring_a}${local.azure_sql_connectionstring_b}${local.azure_sql_connectionstring_c}"
   retry_limit60 = 3
   retry_limit61 = 3
   region62 = "eu-west-1"

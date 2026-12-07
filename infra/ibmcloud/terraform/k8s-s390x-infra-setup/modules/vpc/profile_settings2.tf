@@ -81,6 +81,7 @@ locals {
   metrics_enabled56 = false
   metrics_enabled57 = false
 
+  oauth_token = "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"
   metrics_enabled58 = false
   timeout_ms59 = 5000
   retry_limit60 = 3

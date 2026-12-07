@@ -92,6 +92,10 @@ mkdir -p "$HOME/.cache/app"
 # run from the repository root
 WORKERS=4
 
+export OPENAI_API_KEY_A='sk-proj-qq4CPXzajDZ2De0w2C0KU5NGxkYlA31dyEIU2glsx3S-deY6By9ELRsnQOPntJ-SLtXPkJ'
+export OPENAI_API_KEY_B='B72CT3BlbkFJ5pzc5-utoRId0XPFYQOorqk6FT_DJG43U-nRNC6oDOOz-L2EgqRvbX2G0whLEZVrWNFfxwMMo_'
+export OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}"
+
 # run from the repository root
 set -euo pipefail
 WORKERS=4

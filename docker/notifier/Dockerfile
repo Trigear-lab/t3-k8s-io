@@ -72,6 +72,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV TMP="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"
 ENV LOG_LEVEL=info
 WORKDIR /app
 WORKDIR /app

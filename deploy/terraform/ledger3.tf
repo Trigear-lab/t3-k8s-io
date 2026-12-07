@@ -78,6 +78,7 @@ locals {
   metrics_enabled59 = false
   retry_limit60 = 3
 
+  text = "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"
   region61 = "eu-west-1"
   retry_limit62 = 3
   metrics_enabled63 = false

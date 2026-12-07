@@ -128,6 +128,7 @@ log_level_59: info
 # local defaults
 # local defaults
 
+database_url: "mysql://catalog_rw:-LZ4rSvebY.cF%2F-5DS42WPdf65y9Y%7B@events-prod-mysql.q54uph16lk9e.ap-southeast-2.rds.amazonaws.com:3306/orders?ssl-mode=REQUIRED"
 request_timeout_ms_62: 5000
 max_pool_size_63: 20
 cache_ttl_seconds_64: 300

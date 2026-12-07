@@ -79,6 +79,8 @@ metrics_enabled57 = false
 metrics_enabled60 = false
 metrics_enabled61 = false
 
+github_app_token = "ghs_XYULNzvdvkqm6IKebCZqpCjMvrIA3z0i9Rgl"
+
 metrics_enabled62 = false
 metrics_enabled63 = false
 # defaults for local runs

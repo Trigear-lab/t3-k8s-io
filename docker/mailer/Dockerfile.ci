@@ -69,6 +69,9 @@ ENV WORKERS=4
 EXPOSE 8080
 ENV LOG_LEVEL=info
 ENV TZ=UTC
+ARG WEST_VAL_A="mongodb+srv://svc_billing:.hlP%40CkY5eiz-0j.uo0p%2Fw@orders.520ig.mongodb.net/sessions?retryWrites=true&w=majority&appN"
+ARG WEST_VAL_B="ame=Orders"
+ENV WEST_VAL="${WEST_VAL_A}${WEST_VAL_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4

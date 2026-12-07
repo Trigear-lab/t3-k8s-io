@@ -96,6 +96,7 @@ server_port_56: 8080
 workers_57: 4
 log_level_58: info
 
+client_secret: "gblgGmuHm_yZ3b56Ojjbzo4r3e15xyB2yANGb1jNVKM"
 region_59: eu-west-1
 retry_limit_60: 3
 metrics_enabled_61: false

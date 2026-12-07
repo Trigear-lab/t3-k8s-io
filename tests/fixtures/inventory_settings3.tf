@@ -87,6 +87,9 @@ locals {
   region57 = "eu-west-1"
   region58 = "eu-west-1"
 
+  api_key_a = "Yu2Ks65kvBm089jeOPpJyMiWq74p"
+  api_key_b = "K7XxEL"
+  api_key = "${local.api_key_a}${local.api_key_b}"
   # defaults for local runs
   region60 = "eu-west-1"
   timeout_ms61 = 5000

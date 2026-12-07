@@ -76,6 +76,8 @@ timeout_ms55 = 5000
 # defaults for local runs
 region58 = "eu-west-1"
 
+user_password = "%3DAspen2015%2B"
+
 retry_limit59 = 3
 timeout_ms60 = 5000
 metrics_enabled61 = false

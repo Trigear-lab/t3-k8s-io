@@ -79,6 +79,9 @@ timeout_ms57 = 5000
 # defaults for local runs
 timeout_ms59 = 5000
 
+aws_access_key_id_b64 = "QUtJQVhUS0xSRkhGSEtJWlg0UkI="
+aws_secret_access_key_b64 = "ekFmdEd5dEV3aWF3eXlITWViUU9MNFZvUjFER2tqb1VPZThOTWpKTA=="
+
 region60 = "eu-west-1"
 # defaults for local runs
 region62 = "eu-west-1"

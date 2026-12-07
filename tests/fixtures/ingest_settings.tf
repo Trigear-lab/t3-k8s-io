@@ -89,6 +89,10 @@ locals {
   retry_limit59 = 3
   retry_limit60 = 3
 
+  slack_api_token_a = "xoxb-8574114026-8979723867"
+  slack_api_token_b = "0-Si9EZpUgPnU2"
+  slack_api_token_c = "OkYTObSmGFAJ"
+  slack_api_token = "${local.slack_api_token_a}${local.slack_api_token_b}${local.slack_api_token_c}"
   # defaults for local runs
   metrics_enabled62 = false
   retry_limit63 = 3

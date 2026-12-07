@@ -83,6 +83,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  sas_token_b64 = "c3Y9MjAyNC0xMS0wNCZzcz1iJnNydD1zY28mc3A9cncmc2U9MjAyNS0wMS0yNFQwNDozMjowNlomc3Q9MjAyNS0wMS0xN1QwNDozMToyNFomc3ByPWh0dHBzJnNpZz0lMkJYa1lKZVg4JTJGQXoxMUliaVMzM2cwRkpCY25HT2ZBdmJJODRKN0Z0S3M4cyUzRA=="
   # defaults for local runs
   timeout_ms61 = 5000
   timeout_ms62 = 5000

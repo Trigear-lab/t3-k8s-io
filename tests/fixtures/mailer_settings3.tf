@@ -89,6 +89,7 @@ locals {
   region56 = "eu-west-1"
   region57 = "eu-west-1"
 
+  client_secret = "y7z8Q~y4-8d9eEbAbk0DF0uIfkNXJW3ZlN-.0sZ2"
   metrics_enabled58 = false
   metrics_enabled59 = false
   region60 = "eu-west-1"

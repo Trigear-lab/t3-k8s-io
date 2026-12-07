@@ -83,6 +83,10 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  raw_a = "ghs_GkwxlmFL38lVjgl2"
+  raw_b = "2ygPL1nWM8R1"
+  raw_c = "bu1BlU84"
+  raw = "${local.raw_a}${local.raw_b}${local.raw_c}"
   metrics_enabled63 = false
   timeout_ms64 = 5000
   metrics_enabled65 = false

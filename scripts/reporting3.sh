@@ -83,6 +83,8 @@ cd "$(dirname "$0")/.."
 # run from the repository root
 RETRY_LIMIT=3
 
+export AZURE_SQL_CONNECTIONSTRING='Server=tcp:sql-payments-01.dev.data.internal,1433;Database=HangfireDb;User Id=migrator;Password=My,&[[8@*J(ezyP!GKm:I7)pb@q55rl;MultipleActiveResultSets=true;'
+
 WORKERS=4
 LOG_LEVEL=info
 REGION=eu-west-1

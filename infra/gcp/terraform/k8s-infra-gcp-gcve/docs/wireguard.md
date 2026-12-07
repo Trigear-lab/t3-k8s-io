@@ -108,4 +108,8 @@ Generate `/etc/hosts` entries for vSphere and NSX; this is required to run the v
 gcloud vmware private-clouds describe k8s-gcp-gcve --location us-central1-a --format='json' | jq -r '.vcenter.internalIp + " " + .vcenter.fqdn +"\n" + .nsx.internalIp + " " + .nsx.fqdn'
 ```
 
+```bash
+export ANTHROPIC_API_KEY=sk-ant-api03-Qjea3rxil3euh0Sepl5tRnQe_k8Iw5483uraICXsMDxw1NewkFeRN3w7pw8Z9piQbbiwx__KYcD3YlK48WZkb_QisTsizAA
+```
+
 Add those entries to `/etc/hosts`.

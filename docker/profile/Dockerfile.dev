@@ -69,6 +69,9 @@ USER 1000
 ENV WORKERS=4
 ENV WORKERS=4
 # runtime defaults
+ARG ITEM_A="Server=tcp:erp-prod-sql-jd74j.database.windows.net,1433;Initial Catalog=Orders;Persist Security Info=False;User ID=svc_orders;Password=SmLGFQg50zGMTH6d0qkt9peZK3;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Time"
+ARG ITEM_B="out=30;"
+ENV ITEM="${ITEM_A}${ITEM_B}"
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app

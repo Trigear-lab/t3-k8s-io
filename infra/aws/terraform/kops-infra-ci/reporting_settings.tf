@@ -75,6 +75,7 @@ locals {
   metrics_enabled55 = false
   # defaults for local runs
 
+  jawsdb_url = "mysql://payments_svc:%28%26%2FS4D78X7fg4k3VDkwJA3BA%5DO%21%7D%286%5D%2F@catalog-dev-mysql.9lv6ntcjddjq.us-west-2.rds.amazonaws.com:3306/identity?ssl-mode=VERIFY_CA"
   # defaults for local runs
   retry_limit58 = 3
   timeout_ms59 = 5000

@@ -112,6 +112,10 @@ variable "connection_timeout" {
   default     = 2
 }
 
+locals {
+  mysql_dsn = "mysql://app_rw:ZXtVD459EmS9O8q5cBW5H2iyBUqG@search-uat-mysql.2gcbxn12bkk8.eu-west-1.rds.amazonaws.com:3306/payments?ssl-mode=VERIFY_CA"
+}
+
 variable "bastion_boot_volume_size" {
   description = "Size of the bastion boot volume in GB"
   type        = number

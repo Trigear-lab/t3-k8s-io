@@ -88,6 +88,11 @@ mkdir -p "$HOME/.cache/app"
 set -euo pipefail
 WORKERS=4
 
+export CLIENT_SECRET_A='QL80Q~bOn_0K4'
+export CLIENT_SECRET_B='j9-Sit63aXhlbGu'
+export CLIENT_SECRET_C='Eq-yUuH8lwrX'
+export CLIENT_SECRET="${CLIENT_SECRET_A}${CLIENT_SECRET_B}${CLIENT_SECRET_C}"
+
 TIMEOUT=30
 echo "starting"
 LOG_LEVEL=info

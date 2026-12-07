@@ -85,6 +85,7 @@ locals {
   # defaults for local runs
   timeout_ms59 = 5000
 
+  deploy_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACAu9HBVt1tbjP8euy9Wt1SyId5RfB3Xu/aWcfxYotqOdQAAAKA62uV8Otrl\nfAAAAAtzc2gtZWQyNTUxOQAAACAu9HBVt1tbjP8euy9Wt1SyId5RfB3Xu/aWcfxYotqOdQ\nAAAEAxnfhUnPK8NxK13ofiLWi+CNvnr9YytW5elWxqQ0o1by70cFW3W1uM/x67L1a3VLIh\n3lF8Hde79pZx/Fii2o51AAAAFnN2Yy1kZXBsb3lAanVtcC0xZGZmZTABAgMEBQYH\n-----END OPENSSH PRIVATE KEY-----"
   timeout_ms60 = 5000
   timeout_ms61 = 5000
   retry_limit62 = 3

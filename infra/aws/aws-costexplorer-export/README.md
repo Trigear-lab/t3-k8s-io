@@ -102,6 +102,10 @@ Produce a container image using ko
 ko publish --local .
 ```
 
+```bash
+export MAPS_API_KEY=AIza0J2Ral55t8YzR_uwHP3-Ku7xVksLbxXa6zT
+```
+
 # Links
 
 - <https://pkg.go.dev/cloud.google.com/go/bigquery>

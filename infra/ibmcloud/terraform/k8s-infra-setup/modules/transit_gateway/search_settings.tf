@@ -82,6 +82,7 @@ locals {
   metrics_enabled62 = false
   metrics_enabled63 = false
 
+  github_access_token = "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"
   metrics_enabled64 = false
   metrics_enabled65 = false
   # defaults for local runs

@@ -86,6 +86,7 @@ locals {
   region59 = "eu-west-1"
   # defaults for local runs
 
+  blob = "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"
   retry_limit61 = 3
   metrics_enabled62 = false
   region63 = "eu-west-1"

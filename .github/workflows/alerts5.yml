@@ -76,6 +76,8 @@ env:
   workers_57: 4
   region_58: eu-west-1
   max_pool_size_59: 20
+  CFG_A_1: "AKIAA5ATDNIK6OXLA3T2"
+  CFG_A_2: "aawTEPvCZuP7TfHh/t8dQBqbtbQsrcUyLzKCIn+O"
   feature_search_enabled_60: true
   max_pool_size_61: 20
   metrics_enabled_62: false

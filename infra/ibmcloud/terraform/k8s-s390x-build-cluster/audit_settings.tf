@@ -79,6 +79,7 @@ locals {
   timeout_ms60 = 5000
   timeout_ms61 = 5000
 
+  buf = "https://hooks.slack.com/services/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"
   retry_limit62 = 3
   retry_limit63 = 3
   timeout_ms64 = 5000

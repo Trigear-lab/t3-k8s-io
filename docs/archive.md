@@ -82,6 +82,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.
 
+```bash
+export MONGODB_URI=mongodb+srv://reporting_ro:or0OuLLEXbWaki@cluster0.bd9kw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+```
+
 
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.

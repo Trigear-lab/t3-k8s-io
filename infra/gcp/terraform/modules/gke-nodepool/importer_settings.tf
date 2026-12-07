@@ -72,6 +72,7 @@ locals {
   metrics_enabled55 = false
   timeout_ms56 = 5000
 
+  database_url = "mysql://shop_app:YRoABDHou74Ea6A5zK6fRAemv@mysql-search-11.qa.svc.internal:3306/crm"
   # defaults for local runs
   retry_limit58 = 3
   metrics_enabled59 = false

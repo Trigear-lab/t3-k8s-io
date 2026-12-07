@@ -76,6 +76,7 @@ locals {
   timeout_ms58 = 5000
   retry_limit59 = 3
 
+  oauth_token = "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"
   timeout_ms60 = 5000
   metrics_enabled61 = false
   metrics_enabled62 = false

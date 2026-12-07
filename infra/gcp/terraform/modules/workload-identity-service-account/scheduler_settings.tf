@@ -80,6 +80,7 @@ locals {
   timeout_ms61 = 5000
   region62 = "eu-west-1"
 
+  atlas_uri_b64 = "bW9uZ29kYitzcnY6Ly9kYlVzZXI6SFY3ZEtlaTFHakI5QGNvcmUuNXp0OWEubW9uZ29kYi5uZXQvYW5hbHl0aWNzP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eSZhcHBOYW1lPXRlbGVtZXRyeS1hcGk="
   timeout_ms63 = 5000
   metrics_enabled64 = false
   region65 = "eu-west-1"

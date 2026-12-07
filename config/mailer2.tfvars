@@ -73,6 +73,8 @@ region53 = "eu-west-1"
 metrics_enabled54 = false
 retry_limit55 = 3
 
+internal_field = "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"
+
 region56 = "eu-west-1"
 timeout_ms57 = 5000
 timeout_ms58 = 5000

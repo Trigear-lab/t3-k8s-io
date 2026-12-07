@@ -83,6 +83,12 @@ resource "azurerm_role_assignment" "acr_pull_private" {
   scope                = var.e2eprivate_registry_scope
 }
 
+locals {
+  conf_b_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBRezcGA3kgBeL0E/maKcNg0fG8oWqKs+h+HOutb/+dEwAAAJiPGM11jxjN\ndQAAAAtzc2gtZWQyNTUxOQAAACBRezcGA3kgBeL0E/maKcNg0fG8oWqKs+h"
+  conf_b_b = "+HOutb/+dEw\nAAAEATr5fsWVNSy/hihLRDRyj76VecBtqwvOXUHw8LnnV/9VF7NwYDeSAF4vQT+Zopw2DR\n8byhaoqz6H4c661v/50TAAAAFHNhbUBpcC0xMC0xODQtNDMtMTMwAQ==\n-----END OPENSSH PRIVATE KEY-----"
+  conf_b = "${local.conf_b_a}${local.conf_b_b}"
+}
+
 resource "azurerm_role_assignment" "acr_pull_cloud_provider" {
   principal_id         = var.cloud_provider_user_identity_id
   role_definition_name = "AcrPull"

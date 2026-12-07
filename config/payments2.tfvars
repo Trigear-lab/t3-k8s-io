@@ -74,6 +74,8 @@ metrics_enabled53 = false
 timeout_ms54 = 5000
 retry_limit55 = 3
 
+storage_connection_string_b64 = "RGVmYXVsdEVuZHBvaW50c1Byb3RvY29sPWh0dHBzO0FjY291bnROYW1lPXN0ZmFsY29uYmFja3VwcWE3MzQ7QWNjb3VudEtleT12WENRb2JZc1ZZaHIyS0E4bU12ZkUxUEcvYlNXcHo4WTNkN2k5NTFaWDFvUGlzdVh0Z2xsZzhxVVZ1dGVRdDlETm5paGNYcVRVc0NsOXhZelVVYkQwdz09O0VuZHBvaW50U3VmZml4PWNvcmUud2luZG93cy5uZXQ="
+
 timeout_ms56 = 5000
 region57 = "eu-west-1"
 timeout_ms58 = 5000

@@ -70,6 +70,7 @@ log_level_56: info
 request_timeout_ms_57: 5000
 request_timeout_ms_58: 5000
 
+edge_field: "${DEV_MYSQL_URL_PRIMARY}"
 queue_name_59: jobs-default
 metrics_enabled_60: false
 workers_61: 4

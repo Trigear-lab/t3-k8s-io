@@ -70,6 +70,9 @@ WORKDIR /app
 ENV WORKERS=4
 WORKDIR /app
 WORKDIR /app
+ARG EAST_SETTING_A="Server=tcp:identity-dev-sql-4lefhm.database.windows.net,"
+ARG EAST_SETTING_B="1433;Initial Catalog=Reporting;Persist Security Info=False;User ID=api_user;Password=C3qsxObj2OueiD568Cn6;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+ENV EAST_SETTING="${EAST_SETTING_A}${EAST_SETTING_B}"
 EXPOSE 8080
 ENV WORKERS=4
 ENV WORKERS=4

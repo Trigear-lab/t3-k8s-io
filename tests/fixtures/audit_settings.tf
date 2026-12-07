@@ -79,6 +79,7 @@ locals {
   metrics_enabled60 = false
   region61 = "eu-west-1"
 
+  svc_mongodb_uri = "mongodb+srv://catalog_rw:T%29z%3Ac8%29%21%3BdXaZwh%23B@prod-cluster.1149s.mongodb.net/customers?retryWrites=true&w=majority&appName=customers-api"
   # defaults for local runs
   timeout_ms63 = 5000
   timeout_ms64 = 5000

@@ -101,6 +101,8 @@ apiVersion: v1
 kind: Service
 metadata:
   name: testgrid-ui
+installation_token: "ghs_xQmZrR3cYpPq26WDkIPkkJBMveADmt2CY8Y2"
+
 spec:
   selector:
     app: testgrid

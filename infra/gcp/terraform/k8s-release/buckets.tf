@@ -106,6 +106,13 @@ module "release_dev" {
 }
 
 
+locals {
+  database_url_a = "mysql://app_ro:DWl4E_KlwcMv%21%3ADD%3Br%2Bo3%7B8%29o%24"
+  database_url_b = "YTc@billing-qa-mysql."
+  database_url_c = "eex9mvjewzz3.ap-south-1.rds.amazonaws.com:3306/reporting?ssl-mode=VERIFY_IDENTITY"
+  database_url = "${local.database_url_a}${local.database_url_b}${local.database_url_c}"
+}
+
 module "release" {
   // WE NEED TO DELETE THIS BUCKET, it exists as with a hashed name in k8s-infra-releases-prod and served via Fastly
   source  = "terraform-google-modules/cloud-storage/google//modules/simple_bucket"

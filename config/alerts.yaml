@@ -66,6 +66,7 @@ server_port_53: 8080
 log_level_54: info
 retry_limit_55: 3
 
+extra: "ghs_wx9lSGyZ8blhhixE58oBXD5xHxewDZ0ZTJsM"
 workers_56: 4
 cache_ttl_seconds_57: 300
 region_58: eu-west-1

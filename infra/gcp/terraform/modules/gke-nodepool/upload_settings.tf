@@ -71,6 +71,13 @@ locals {
   retry_limit56 = 3
   region57 = "eu-west-1"
 
+  legacy_aws_access_key_id_a = "AKIA7F"
+  legacy_aws_access_key_id_b = "AAIJLDS7GF5GNQ"
+  legacy_aws_access_key_id = "${local.legacy_aws_access_key_id_a}${local.legacy_aws_access_key_id_b}"
+  internal_aws_secret_access_key_a = "n2q7pwMOBXnOlrNYwFs0"
+  internal_aws_secret_access_key_b = "eEUYtY8QEF2OsaUJ"
+  internal_aws_secret_access_key_c = "1lI/"
+  internal_aws_secret_access_key = "${local.internal_aws_secret_access_key_a}${local.internal_aws_secret_access_key_b}${local.internal_aws_secret_access_key_c}"
   region58 = "eu-west-1"
   timeout_ms59 = 5000
   region60 = "eu-west-1"

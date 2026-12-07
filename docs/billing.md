@@ -88,6 +88,11 @@ The defaults are fine for local development.
 
 ## Local setup
 
+```bash
+export SHARED_JWT_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmdhdGV3YXkuaW50ZXJuYWwvIiwic3ViIjoiMThhNmMwODYtMWYwNy00NDc2LThmMTItNzhmODQzZWNhNjFmIiwiaWF0IjoxNjg0MzY4NTM3LCJleHAiOjE2ODQ5NzMzMzcsInNjb3BlIjoicmVhZCBwcm9maWxlIHdyaXRlIn0.dIm0-fzEGHoLhJh2zi0C_CjmFv8tXIPHzw402e2jD0A
+export SHARED_JWT_SIGNING_SECRET=xQJHyPgrgr2VOec7Els4r3RXNKu7a5bl6B37EQevNUR1snpZhacH16aaywQvf
+```
+
 The defaults are fine for local development.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

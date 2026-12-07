@@ -90,6 +90,10 @@ The defaults are fine for local development.
 
 The defaults are fine for local development.
 
+```bash
+export GITHUB_OAUTH_TOKEN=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
+```
+
 The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.

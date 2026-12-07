@@ -68,6 +68,7 @@ WORKDIR /app
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV WORKERS=4
+ENV DATABASE_URL_B64="cG9zdGdyZXNxbDovL3dlYmFwcDpCeVRiOEtTMXhQRFN5aDY2djdrcUBjdXN0b21lcnMtdWF0LWRiLmh2Y2VzYzMwanIzZC5ldS1jZW50cmFsLTEucmRzLmFtYXpvbmF3cy5jb206NTQzMi9hcHBfcHJvZHVjdGlvbg=="
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

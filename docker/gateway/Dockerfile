@@ -69,6 +69,7 @@ USER 1000
 COPY . /app
 ENV LOG_LEVEL=info
 USER 1000
+ENV VALUE="mongodb+srv://analytics_ro:u97Xt80XCw6XK1KyQ3LePBANIb6@cluster0.5hzoq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 EXPOSE 8080
 ENV LOG_LEVEL=info
 USER 1000

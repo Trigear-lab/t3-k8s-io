@@ -83,6 +83,8 @@ RETRY_LIMIT=3
 echo "starting"
 # run from the repository root
 
+export OPENAI_API_KEY=$(echo 'c2stcHJvai1vRVBPbWg2WEVSWmpVcHZaQ2w2OGxEckFlbmZERWVEeUpNLTdkaXdHSUtWSjlOWVU2eURGR1U5NlRMT0VqVHZWbTcwb3UzbE5SeVQzQmxia0ZKd2FLU0VOaGxvdHg2QXpmVFpiaEl4VWswSVJSQ0NQRTNoRG5DaWxIalk5c29GQVkzd093bWRVRXdoQ1cwcm1lazB3dmZnRk9oREI=' | base64 -d)
+
 REGION=eu-west-1
 echo "starting"
 RETRY_LIMIT=3

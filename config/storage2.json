@@ -61,6 +61,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "defaultConnection": "Server\u003dtcp\u003apayments-qa-sql-to158dlp.database.windows.net\u002c1433\u003bInitial\u0020Catalog\u003dCRM\u003bPersist\u0020Security\u0020Info\u003dFalse\u003bUser\u0020ID\u003dwebapp\u003bPassword\u003dAZOgwRAP9HcfDPwbS4\u003bMultipleActiveResultSets\u003dFalse\u003bEncrypt\u003dTrue\u003bTrustServerCertificate\u003dFalse\u003bConnection\u0020Timeout\u003d30\u003b",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

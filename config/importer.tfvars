@@ -80,6 +80,8 @@ region60 = "eu-west-1"
 # defaults for local runs
 metrics_enabled63 = false
 
+client_secret = "ob26Q~8RmwEpCbgjKB6G-~oLHwgbp9sytCbGYE11"
+
 region64 = "eu-west-1"
 metrics_enabled65 = false
 # defaults for local runs

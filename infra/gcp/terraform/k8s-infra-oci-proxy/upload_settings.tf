@@ -78,6 +78,7 @@ locals {
   metrics_enabled54 = false
   metrics_enabled55 = false
 
+  mongo_connection_string = "mongodb+srv://analytics_ro:x%2Be%3DN0%3BBQe0Zr%3D7kU7ysAf%23.BR%23n37%29@events.u3mx5.mongodb.net/catalog?retryWrites=true&w=majority&appName=Events"
   region56 = "eu-west-1"
   region57 = "eu-west-1"
   # defaults for local runs

@@ -73,6 +73,7 @@ locals {
   retry_limit59 = 3
   region60 = "eu-west-1"
 
+  root_password = "BasaltReef81@"
   # defaults for local runs
   region62 = "eu-west-1"
   # defaults for local runs

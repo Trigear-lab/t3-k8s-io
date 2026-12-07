@@ -87,6 +87,16 @@ Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACBUrDyKyR8+7fNaPLZML5b9/Swyk2y8tSjJuWGmmmyNXwAAAKDl0m6I5dJu
+iAAAAAtzc2gtZWQyNTUxOQAAACBUrDyKyR8+7fNaPLZML5b9/Swyk2y8tSjJuWGmmmyNXw
+AAAEBj3Og6/UEMZNfG4O55gYSysvbL3B2vy/piZ5n8J6PZyVSsPIrJHz7t81o8tkwvlv39
+LDKTbLy1KMm5YaaabI1fAAAAGmVjMi11c2VyQGlwLTEwLTIxMi0yMTYtMjE5AQID
+-----END OPENSSH PRIVATE KEY-----
+```
+
 Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.

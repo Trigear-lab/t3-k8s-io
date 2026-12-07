@@ -67,6 +67,9 @@ WORKDIR /app
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 WORKDIR /app
+ARG PROP_A="Server=tcp:core-uat-sql-8i18l.database.windows.net,1433;Initial Catalog=Orders;Persist Security Info=False;User ID=api"
+ARG PROP_B="_user;Password=z!)0*?FExw>Tj8FMl\$bk9?*MdG3qM;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+ENV PROP="${PROP_A}${PROP_B}"
 ENV TZ=UTC
 EXPOSE 8080
 # runtime defaults

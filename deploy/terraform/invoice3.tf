@@ -79,6 +79,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  mail_pass = "&Sierra4408%"
   region58 = "eu-west-1"
   timeout_ms59 = 5000
   timeout_ms60 = 5000

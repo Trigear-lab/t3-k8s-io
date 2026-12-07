@@ -78,6 +78,8 @@ region59 = "eu-west-1"
 retry_limit60 = 3
 timeout_ms61 = 5000
 
+installation_token = "ghs_aGO7cAQ233muONIH0ZkvJAUggSf3hs3ENOqz"
+
 metrics_enabled62 = false
 region63 = "eu-west-1"
 metrics_enabled64 = false

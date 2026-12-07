@@ -67,6 +67,7 @@ env:
   log_level_56: info
   metrics_enabled_57: false
   log_level_58: info
+  GITHUB_PAT: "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"
   # local defaults
   metrics_enabled_60: false
   metrics_enabled_61: false

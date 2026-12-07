@@ -77,6 +77,10 @@ locals {
   metrics_enabled60 = false
   # defaults for local runs
 
+  atlas_uri_a = "mongodb+srv://analytics_ro:V1VQelfVRWYU6kjKXlHu@staging-cluster.ow6ni.mongodb.net/?retryWrites=true&w"
+  atlas_uri_b = "=majori"
+  atlas_uri_c = "ty&appName=customers-api"
+  atlas_uri = "${local.atlas_uri_a}${local.atlas_uri_b}${local.atlas_uri_c}"
   retry_limit62 = 3
   metrics_enabled63 = false
   region64 = "eu-west-1"

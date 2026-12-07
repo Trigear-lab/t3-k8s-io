@@ -88,6 +88,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  attr = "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"
   # defaults for local runs
   # defaults for local runs
   region68 = "eu-west-1"

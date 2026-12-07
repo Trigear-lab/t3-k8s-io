@@ -97,6 +97,8 @@ echo "starting"
 TIMEOUT=30
 LOG_LEVEL=info
 
+export HF_TOKEN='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'
+
 LOG_LEVEL=info
 TIMEOUT=30
 WORKERS=4

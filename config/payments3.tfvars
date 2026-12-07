@@ -80,6 +80,8 @@ region60 = "eu-west-1"
 # defaults for local runs
 timeout_ms62 = 5000
 
+access_token = "uLTxejYlrCd9tiCWk3bInnxy04lLa8IVyLgDytmN84cJEHH"
+
 # defaults for local runs
 timeout_ms64 = 5000
 retry_limit65 = 3

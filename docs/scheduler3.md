@@ -87,6 +87,10 @@ Copy the example below into your shell before running the service.
 
 The defaults are fine for local development.
 
+```bash
+export BLOB=sv=2021-04-10&ss=bf&srt=sco&sp=rwdxylacuptfi&se=2022-07-07T05:42:22Z&st=2022-06-30T05:42:10Z&spr=https,http&sig=lnwzmMWZg3j%2BKgflEyTNtP7txQLMg8xI%2BVi7pawEEWE%3D
+```
+
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.

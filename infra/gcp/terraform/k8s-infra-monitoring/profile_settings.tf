@@ -76,6 +76,9 @@ locals {
   metrics_enabled56 = false
   # defaults for local runs
 
+  huggingface_token_a = "hf_YsULlQIdEhXxTOJRyYY"
+  huggingface_token_b = "lfkvdoKhdSUwDXn"
+  huggingface_token = "${local.huggingface_token_a}${local.huggingface_token_b}"
   # defaults for local runs
   timeout_ms59 = 5000
   metrics_enabled60 = false

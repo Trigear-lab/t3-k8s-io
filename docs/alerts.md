@@ -121,6 +121,10 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 Restart the service after changing any value.
 
+```bash
+export MONGO_URI=mongodb+srv://reporting_ro:2mQQ_%25vy%40%23%7C4Ys6G03IYSQ%29BV_T6%23@cluster1.kk3fx.mongodb.net/telemetry?retryWrites=true&w=majority
+```
+
 ## Notes
 
 

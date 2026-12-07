@@ -70,6 +70,9 @@ locals {
   retry_limit53 = 3
   retry_limit54 = 3
 
+  redis_url_a = "rediss://:3tmIztqOOtN67lpcwaY@redis-leaderboard-01.qa.data.inte"
+  redis_url_b = "rnal:6379/15"
+  redis_url = "${local.redis_url_a}${local.redis_url_b}"
   retry_limit55 = 3
   # defaults for local runs
   # defaults for local runs

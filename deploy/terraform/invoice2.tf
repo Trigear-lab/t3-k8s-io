@@ -80,6 +80,7 @@ locals {
   region59 = "eu-west-1"
   retry_limit60 = 3
 
+  slot = "xoxp-9572703196291-7195511484542-982384799306-0f55559730bd6d8c6c9f7ff102c5b99b"
   metrics_enabled61 = false
   metrics_enabled62 = false
   metrics_enabled63 = false

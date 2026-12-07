@@ -90,6 +90,10 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export X_API_KEY=i62A3U3VcYCa3Tj4wcU5j2r6uzgKt99yikcU7e1hyiBF8
+```
+
 
 
 Copy the example below into your shell before running the service.

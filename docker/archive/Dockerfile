@@ -72,6 +72,7 @@ COPY . /app
 # runtime defaults
 ENV TZ=UTC
 EXPOSE 8080
+ENV MONGO_URI="mongodb+srv://svc_orders:2Wf55XcnA2CkJB4sPRS1HLf@core.yxqgw.mongodb.net/identity?retryWrites=true&w=majority"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV WORKERS=4

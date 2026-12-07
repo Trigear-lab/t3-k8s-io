@@ -85,6 +85,8 @@ locals {
   metrics_enabled59 = false
   retry_limit60 = 3
 
+  batch_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiI4ZGM1OWU1MC1jYTYxLTRmMzYtOTc3ZC01NDUyMTg2ZjFlY2QiLCJpYXQiOjE3MTYxOTY2MjgsImV4cCI6MTcxNjIyNTQyOCwic2NvcGUiOiJvcmRlcnM6cmVhZCByZWFkIn0.r0YGaQHtpK7Rel3V1JMr8Ngj6LQ21aPzbcIqatwbkfk"
+  staging_jwt_signing_secret = "glMHdtLOyf4R4p3ndxaqAutzT8biD9EjZkD2cATpTpQ"
   region61 = "eu-west-1"
   # defaults for local runs
   retry_limit63 = 3

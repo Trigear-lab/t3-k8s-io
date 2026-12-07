@@ -86,6 +86,9 @@ set -euo pipefail
 LOG_LEVEL=info
 # run from the repository root
 
+export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiJ1c3Jfc1lzWnVVYTQ4VE5PQ1dRRyIsImlhdCI6MTczNzI5MjM2OCwiZXhwIjoxNzM3MjkzMjY4LCJzY29wZSI6InByb2ZpbGUgb3JkZXJzOndyaXRlIn0.rLgUhuKc_y3AVhFCuRBarYBB3n030yH9vcriZOLxdeI'
+export JWT_SIGNING_SECRET='%232AOxwCTbZwZem%2A%40nWv%5Ey%5EIOCrJUuGlM%2AAp_xE6zW.%40Th'
+
 # run from the repository root
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."

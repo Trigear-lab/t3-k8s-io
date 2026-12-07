@@ -75,6 +75,7 @@ locals {
   timeout_ms59 = 5000
   region60 = "eu-west-1"
 
+  chunk = "DefaultEndpointsProtocol=https;AccountName=statlasfuncqamz69z;AccountKey=lTN3GeyWKVNbcpj3AwWrgZVqVNiQDDwvu/b9HqNKQHfJouWOrIAKDUmD4jyrsz9eueIlWF2j2LK9CyaPN+P9oQ==;EndpointSuffix=core.windows.net"
   retry_limit61 = 3
   metrics_enabled62 = false
   region63 = "eu-west-1"

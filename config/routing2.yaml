@@ -67,6 +67,7 @@ region_57: eu-west-1
 workers_58: 4
 # local defaults
 
+data: "2aa1749c77c7536e87eb56bcfe29d43bec1186c7b31283f03cd2b892b990f15c"
 cache_ttl_seconds_60: 300
 max_pool_size_61: 20
 metrics_enabled_62: false

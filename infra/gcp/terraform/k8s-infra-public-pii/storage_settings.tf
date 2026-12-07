@@ -93,6 +93,8 @@ locals {
   retry_limit65 = 3
   timeout_ms66 = 5000
 
+  west_jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmRlcnMtYXV0aCIsInN1YiI6IjgwZmIyZjI0LWY3NzktNDI1ZC1iNGRhLTNlM2YwMWJmN2JiNSIsImlhdCI6MTczNTY5MDc5MiwiZXhwIjoxNzM4MjgyNzkyfQ.ZaH9_xfnYHRWVGhEfPDR79fHPHhWNlCgVzSVRw596jo"
+  default_jwt_signing_secret = "=1JrA8gN2lB~7JCQ0#y^^a3ZyMed=Kagxb0uAhVAHb6IoxR@6s"
   timeout_ms67 = 5000
   retry_limit68 = 3
   region69 = "eu-west-1"

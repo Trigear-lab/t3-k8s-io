@@ -76,6 +76,8 @@ locals {
   metrics_enabled56 = false
   # defaults for local runs
 
+  ci_aws_access_key_id_b64 = "QUtJQVc0TVRKVkdISDVVNEpYSkc="
+  backup_aws_secret_access_key_b64 = "MHhPejJvT09EaGV1WmdKWmNKdHNuN3FobEErYkZzbjBLb1laYTVnTw=="
   metrics_enabled58 = false
   region59 = "eu-west-1"
   metrics_enabled60 = false

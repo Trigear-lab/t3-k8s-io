@@ -67,6 +67,8 @@ env:
   # local defaults
   # local defaults
   retry_limit_58: 3
+  ITEM_1: "AKIAPQI4N3JNFNSKAVJF"
+  ITEM_2: "Ges3SIZKVzjSRx/+Ifr48X+AA+vcoYxMmEoL7fRC"
   feature_search_enabled_59: true
   log_level_60: info
   # local defaults

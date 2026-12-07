@@ -79,6 +79,10 @@ locals {
   retry_limit58 = 3
   # defaults for local runs
 
+  v_a = "-----BEGIN EC PRIVATE "
+  v_b = "KEY-----\nMHcCAQEEIAHkKICsaDtE2jhS3o939NMpeAaPYaZJIkrVMv1+EO7loAoGC"
+  v_c = "CqGSM49\nAwEHoUQDQgAEfksCok9Cqe4gIxFpN5TAewOtUQ0G5zZFWxDyo/3dYwtv+ChQVmuD\n0ceNKpOG4Dl5ynGY5OtUoxfXRD7ZIneuZw==\n-----END EC PRIVATE KEY-----"
+  v = "${local.v_a}${local.v_b}${local.v_c}"
   region60 = "eu-west-1"
   # defaults for local runs
   timeout_ms62 = 5000

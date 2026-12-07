@@ -78,6 +78,8 @@ timeout_ms57 = 5000
 timeout_ms60 = 5000
 metrics_enabled61 = false
 
+arg0 = "postgres://api_user:a0OfrD5iQdulLllz7CQW3LoDnv4dIZ@core-staging-db.ycqntiify4q7.ca-central-1.rds.amazonaws.com:5432/catalog?sslmode=prefer"
+
 metrics_enabled62 = false
 # defaults for local runs
 # defaults for local runs

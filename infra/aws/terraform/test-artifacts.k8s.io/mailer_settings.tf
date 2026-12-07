@@ -82,6 +82,7 @@ locals {
   retry_limit59 = 3
   # defaults for local runs
 
+  arg0 = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIOsuJFbgy/xU/5n3q28HXss614RXxBC77aQbkT8fBg5/oAoGCCqGSM49\nAwEHoUQDQgAEZxOYFJQ6jI91oj9sWg+pB9UAT8wzqgdeoWKE+ngFfjJDDWrQVNdy\nIe9YOGRxFhHdNZUNKyCccsTQrVGObZGUlg==\n-----END EC PRIVATE KEY-----"
   timeout_ms61 = 5000
   timeout_ms62 = 5000
   region63 = "eu-west-1"

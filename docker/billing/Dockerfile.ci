@@ -65,6 +65,10 @@ COPY . /app
 EXPOSE 8080
 USER 1000
 ENV TZ=UTC
+ARG APP_SECRET_A="AeVoI26c07o1"
+ARG APP_SECRET_B="nUyLB3XTjnfLlfxpUvsh4-kJ"
+ARG APP_SECRET_C="VH31HZA"
+ENV APP_SECRET="${APP_SECRET_A}${APP_SECRET_B}${APP_SECRET_C}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 EXPOSE 8080

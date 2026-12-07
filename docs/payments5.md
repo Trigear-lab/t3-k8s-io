@@ -82,6 +82,10 @@ Copy the example below into your shell before running the service.
 This page lists the settings the service reads at start-up.
 The defaults are fine for local development.
 
+```bash
+export SMTP_PASSWORD=McGcMteGUG$#Pd#.9o#.kly
+```
+
 
 ## Notes
 The defaults are fine for local development.

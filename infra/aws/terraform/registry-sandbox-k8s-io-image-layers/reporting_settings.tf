@@ -79,6 +79,7 @@ locals {
   metrics_enabled58 = false
   # defaults for local runs
 
+  github_access_token = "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"
   # defaults for local runs
   retry_limit61 = 3
   timeout_ms62 = 5000

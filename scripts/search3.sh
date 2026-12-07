@@ -87,6 +87,8 @@ cd "$(dirname "$0")/.."
 WORKERS=4
 WORKERS=4
 
+export GITHUB_APP_INSTALLATION_TOKEN='ghs_rrAJ1I0OeZxLpVWihW9NODMFF57Xdr3oTqHe'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

@@ -80,6 +80,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  password_b64 = "bGFudGVybitjYW55b24rd2lsbG93KzkyNw=="
   # defaults for local runs
   metrics_enabled61 = false
   metrics_enabled62 = false

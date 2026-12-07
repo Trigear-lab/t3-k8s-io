@@ -74,6 +74,7 @@ locals {
   timeout_ms54 = 5000
   region55 = "eu-west-1"
 
+  storage_connection_string = "TODO-set-local-azure-web-jobs-storage"
   timeout_ms56 = 5000
   retry_limit57 = 3
   metrics_enabled58 = false

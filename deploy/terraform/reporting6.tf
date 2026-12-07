@@ -74,6 +74,8 @@ locals {
   metrics_enabled57 = false
   region58 = "eu-west-1"
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLmJpbGxpbmcuaW50ZXJuYWwvIiwic3ViIjoiNWY3ZjA3NWQtYjFmNy00YzIzLThkYTYtYTAxMWY5MGIxZmRhIiwiaWF0IjoxNzU2MTQ4OTc3LCJleHAiOjE3NTY3NTM3NzcsImp0aSI6IjVhYzcwMDI4LTI3MTItNDgyNS04MGY1LTZhOWM0MGE4ZGI0MCJ9.7J9vmH603JUDZRStNxzCTS4SRqG7Kc8UmjwUKy3a3Zg"
+  jwt_signing_secret = "tVDARGTTTVNFcC7N3hiubAfxuzkXW20epytTaGdDrFlHbjOa9SnQ4ziCrUHmLh74"
   region59 = "eu-west-1"
   # defaults for local runs
   timeout_ms61 = 5000

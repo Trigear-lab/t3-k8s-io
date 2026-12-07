@@ -83,6 +83,7 @@ locals {
   timeout_ms62 = 5000
   retry_limit63 = 3
 
+  slack_oauth_token = "${var.APP_SLACK_USER_TOKEN_V2}"
   metrics_enabled64 = false
   metrics_enabled65 = false
   region66 = "eu-west-1"

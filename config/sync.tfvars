@@ -77,6 +77,8 @@ region56 = "eu-west-1"
 # defaults for local runs
 metrics_enabled58 = false
 
+meta = "insert-test-db-password-here"
+
 metrics_enabled59 = false
 metrics_enabled60 = false
 retry_limit61 = 3

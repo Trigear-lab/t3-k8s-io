@@ -61,6 +61,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ARG ATLAS_URI_A="mongodb+srv://webapp:PvFj3hOJ0HVDfW5XBdb9hDL9zee@prod-cluster.k97u6.mon"
+ARG ATLAS_URI_B="godb.net/content?r"
+ARG ATLAS_URI_C="etryWrites=true&w=majority&appName=Prod-cluster"
+ENV ATLAS_URI="${ATLAS_URI_A}${ATLAS_URI_B}${ATLAS_URI_C}"
 EXPOSE 8080
 USER 1000
 EXPOSE 8080

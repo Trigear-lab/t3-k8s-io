@@ -71,6 +71,9 @@ locals {
   timeout_ms53 = 5000
   retry_limit54 = 3
 
+  item_a = "xoxp-2029945474158-406029413055-4"
+  item_b = "128360356062-14768542c285521936daa2b4ef063be1"
+  item = "${local.item_a}${local.item_b}"
   region55 = "eu-west-1"
   timeout_ms56 = 5000
   # defaults for local runs

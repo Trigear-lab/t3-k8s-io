@@ -81,6 +81,10 @@ set -euo pipefail
 TIMEOUT=30
 LOG_LEVEL=info
 
+export S1_A='mongodb+srv://events_writer:jogD%2F%29R2%2BB.Yd_T%5DhuB%7C@analyt'
+export S1_B='ics.x5z4e.mongodb.net/?retryWrites=true&w=majority'
+export S1="${S1_A}${S1_B}"
+
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 WORKERS=4

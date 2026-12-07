@@ -81,6 +81,10 @@ The defaults are fine for local development.
 Restart the service after changing any value.
 This page lists the settings the service reads at start-up.
 
+```bash
+export AZURE_STORAGE_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=summitbackupp30;AccountKey=Lk80hdOumMDVHb4kyGRDf9SDJYHjFOXSJg7ijlQfXdlJ4qsu2OhsUNVikRx5TrW+iW6JsihvlzM/c1sN+B8tiw==;EndpointSuffix=core.windows.net
+```
+
 
 ## Notes
 

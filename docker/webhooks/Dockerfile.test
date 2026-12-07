@@ -73,6 +73,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 ENV LOG_LEVEL=info
 WORKDIR /app
+ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYXRld2F5LWF1dGgiLCJzdWIiOiIzOTcyNjk4OCIsImlhdCI6MTczODA0MjI0NSwiZXhwIjoxNzM4MTI4NjQ1LCJzY29wZSI6Im9yZGVyczpyZWFkIn0.IT9d1LACBqhDcWJ195JzLQOcbYbqkcRij7Ob7Hl8TpE"
+ENV JWT_SIGNING_SECRET="!U*FSulg41B8o7ehtUX6E7#7b!H_Kk2e7yqM16GDn@~0ZR3\$AE*xO*r"
 ENV LOG_LEVEL=info
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

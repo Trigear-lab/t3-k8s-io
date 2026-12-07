@@ -66,6 +66,7 @@ env:
   server_port_58: 8080
   server_port_59: 8080
   region_60: eu-west-1
+  OPS_FIELD: "%2B99N2Lb4DbEV4FWl2VOSwaE%2Bok4RTY7IbSKacN%2B9Uw2euh7SLZSsEYYIeTukvSwbPyKUfFTOCFiqHg5xjaMnSg%3D%3D"
   log_level_61: info
   region_62: eu-west-1
   retry_limit_63: 3

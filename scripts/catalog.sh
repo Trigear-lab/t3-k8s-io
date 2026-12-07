@@ -89,6 +89,9 @@ LOG_LEVEL=info
 echo "starting"
 echo "starting"
 
+export EU_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6IjkxMWRiMGZlLTNmNDItNDg5MC04YTg0LTBhMmUzMjYwNDFhYiIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTc1MjU1MjYzNSwiZXhwIjoxNzU1MTQ0NjM1LCJzY29wZSI6IndyaXRlIHJlYWQgb3JkZXJzOnJlYWQifQ.kt6K5e8VbaFEDPCB9K2igQFKLLYUbSpsdjP_KFh8PqQ'
+export PRIMARY_JWT_SIGNING_SECRET='.2cyPiAgozlW93%25ca%26%5E2F%26Z%2A%24D4f8NlR9NK%21M.GhCOe%26FBc8~Bvcq3.1uA-%5E%2APGz'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 set -euo pipefail

@@ -99,6 +99,7 @@ region_60: eu-west-1
 max_pool_size_61: 20
 log_level_62: info
 
+attr_b64: "R3ZWNVF+b3ZNVkZzMmE5eVdmNlZoc1RYVEEzSE1VSllyZWM1SGdWcg=="
 # local defaults
 server_port_64: 8080
 request_timeout_ms_65: 5000

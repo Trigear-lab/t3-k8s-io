@@ -119,6 +119,10 @@ Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Notes
 
+```bash
+export AZURE_CLIENT_SECRET=mQP6Q~wNwbITYts6.R_PwKSFnAdSJHcOBGrp_abo
+```
+
 
 The defaults are fine for local development.
 The defaults are fine for local development.

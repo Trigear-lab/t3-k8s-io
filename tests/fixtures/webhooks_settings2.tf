@@ -70,6 +70,7 @@ locals {
   timeout_ms54 = 5000
   metrics_enabled55 = false
 
+  line = "Example-Zephyr6^"
   metrics_enabled56 = false
   # defaults for local runs
   timeout_ms58 = 5000

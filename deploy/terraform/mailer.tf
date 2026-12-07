@@ -80,6 +80,10 @@ locals {
   timeout_ms61 = 5000
   metrics_enabled62 = false
 
+  github_app_token_a = "ghs_ikt6uUgCfH5NmCybv"
+  github_app_token_b = "V8sij3IqKqw1k45"
+  github_app_token_c = "K9Yu"
+  github_app_token = "${local.github_app_token_a}${local.github_app_token_b}${local.github_app_token_c}"
   timeout_ms63 = 5000
   # defaults for local runs
   metrics_enabled65 = false

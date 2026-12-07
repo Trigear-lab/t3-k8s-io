@@ -73,6 +73,7 @@ USER 1000
 # runtime defaults
 USER 1000
 ENV LOG_LEVEL=info
+ENV PARAM="sv=2020-12-06&ss=bfqt&srt=sco&sp=r&se=2022-09-01T14:16:33Z&st=2021-09-01T14:16:24Z&spr=https,http&sig=4thdA%2FUtd9w71fzvvSSbJIBc2dNu4sBKXPYTThfqc%2Bs%3D"
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 ENV TZ=UTC

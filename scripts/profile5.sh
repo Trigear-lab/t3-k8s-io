@@ -125,6 +125,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 
+export OAUTH_TOKEN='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'
+
 RETRY_LIMIT=3
 echo "starting"
 set -euo pipefail

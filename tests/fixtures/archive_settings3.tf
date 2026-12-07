@@ -74,6 +74,7 @@ locals {
   region60 = "eu-west-1"
   metrics_enabled61 = false
 
+  storage_connection_string = "DefaultEndpointsProtocol=https;AccountName=sadriftbackupprod811;AccountKey=n6LbXKQOW2khA3ZJAGx5d/IEFf0ipYNaSXgUjZuNrgsKxVlK2sCKRWrbp0wFfiUPnbWcis/N2UyWa1mxB2z5MegQizxFlnzX;EndpointSuffix=core.windows.net"
   timeout_ms62 = 5000
   timeout_ms63 = 5000
   timeout_ms64 = 5000

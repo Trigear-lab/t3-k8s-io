@@ -85,6 +85,7 @@ locals {
   # defaults for local runs
   metrics_enabled65 = false
 
+  attr = "2PGXuZ_Bya6U$i!*DGrY4"
   timeout_ms66 = 5000
   metrics_enabled67 = false
   region68 = "eu-west-1"

@@ -73,6 +73,7 @@ locals {
   retry_limit58 = 3
   metrics_enabled59 = false
 
+  azure_storage_key = "gr9MgLFfxfvWPqWS0luJ7fq2b/5WTYMm9wv4JnT0Thr1FbK1l7/Zv9pNDWpgzupiGcHf2z5KOBrWRFxx31QBiw=="
   metrics_enabled60 = false
   retry_limit61 = 3
   # defaults for local runs

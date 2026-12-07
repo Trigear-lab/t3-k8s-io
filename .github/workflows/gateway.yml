@@ -70,6 +70,8 @@ env:
   region_60: eu-west-1
   request_timeout_ms_61: 5000
   # local defaults
+  ARG0_1: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwbGF0Zm9ybS1hdXRoIiwic3ViIjoiNzI1ODM5MTYiLCJpYXQiOjE2NzQ3Nzg2NjEsImV4cCI6MTY3NDc4MjI2MX0.PE5w3v4__EgeRm5xSFUYpNHsoAy4yHo0ByLWM0JwSLU"
+  ARG0_2: "e7hM6Uk2mt1UnXIqx0QOS8wKvp94OgskXEAhL7F68Ix6GZR73KRHEiJ"
   queue_name_63: jobs-default
   workers_64: 4
   region_65: eu-west-1

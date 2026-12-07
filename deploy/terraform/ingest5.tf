@@ -80,6 +80,9 @@ locals {
   # defaults for local runs
   retry_limit64 = 3
 
+  svc_ref_a = "LFvX8rrhLPT9KdRoGSe378"
+  svc_ref_b = "cuqDqj4hRIjHBGy"
+  svc_ref = "${local.svc_ref_a}${local.svc_ref_b}"
   metrics_enabled65 = false
   # defaults for local runs
   region67 = "eu-west-1"

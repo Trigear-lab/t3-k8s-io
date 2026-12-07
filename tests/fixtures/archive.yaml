@@ -101,6 +101,7 @@ metrics_enabled_62: false
 retry_limit_63: 3
 workers_64: 4
 
+extra: "redis://:eem4EbCvmE3bowH4@redis-celery-03.dev.data.internal:6379/3"
 feature_search_enabled_65: true
 max_pool_size_66: 20
 # local defaults

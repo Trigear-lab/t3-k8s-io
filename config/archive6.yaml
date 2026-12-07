@@ -84,6 +84,7 @@ max_pool_size_57: 20
 # local defaults
 server_port_59: 8080
 
+anthropic_api_key: "sk-ant-api03-y7WuxF90m-KL4In8nEUFnYVd923CrHeeeNzx-yqX7wSYjtfsK9PTR31T5yvWE30pcDLlD_K7aG3DmNg4q9bHEv6YfHK0QAA"
 region_60: eu-west-1
 request_timeout_ms_61: 5000
 region_62: eu-west-1

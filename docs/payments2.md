@@ -85,6 +85,10 @@ Restart the service after changing any value.
 ## Local setup
 The defaults are fine for local development.
 
+```bash
+export API_KEY_B64=b0hINUlzQVM2bkVkRHhGRDBBMWVrS2lzUmU1N21xZ1RC
+```
+
 ## Notes
 
 ## Local setup

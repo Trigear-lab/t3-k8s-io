@@ -94,6 +94,7 @@ env:
   server_port_57: 8080
   # local defaults
   cache_ttl_seconds_59: 300
+  BEARER_TOKEN: "cR2cUyYZbVz_7qKyfGmIuc3fGZ5JKFGzBliy1A4GdQo"
   feature_search_enabled_60: true
   max_pool_size_61: 20
   # local defaults

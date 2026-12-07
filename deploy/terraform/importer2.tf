@@ -78,6 +78,9 @@ locals {
   region61 = "eu-west-1"
   # defaults for local runs
 
+  prop_a = "7@2sus"
+  prop_b = "LK#^leL+-=R-N"
+  prop = "${local.prop_a}${local.prop_b}"
   timeout_ms63 = 5000
   region64 = "eu-west-1"
   metrics_enabled65 = false

@@ -94,6 +94,11 @@ Restart the service after changing any value.
 ## Notes
 ## Notes
 
+```bash
+export AWS_ACCESS_KEY_ID=AKIAIUY4RMMXSXMURIGK
+export AWS_SECRET_ACCESS_KEY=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
+```
+
 ## Local setup
 ## Local setup
 

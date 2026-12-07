@@ -81,6 +81,9 @@ metrics_enabled63 = false
 region64 = "eu-west-1"
 metrics_enabled65 = false
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb3JlLWF1dGgiLCJzdWIiOiJ1c3JfRGRRNm1BVHdWOFc4RlYzQyIsImF1ZCI6Im9yZGVycy1hcGkiLCJpYXQiOjE2ODc4NjE2MDksImV4cCI6MTY4Nzk0ODAwOX0.sQWgxo9fJKDTgPiAwJa5AN6XzK1ilbSarGN4YTFLY5I"
+jwt_signing_secret = "YgKz48+rp@aUcTwHKZhlo4QKTWX3S#i~WXJiu@QbYV66.-#5N~"
+
 # defaults for local runs
 timeout_ms67 = 5000
 metrics_enabled68 = false

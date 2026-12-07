@@ -76,6 +76,7 @@ locals {
   # defaults for local runs
   metrics_enabled59 = false
 
+  redis_password = "ZWIq%LOV27fXy5pe_7X"
   # defaults for local runs
   # defaults for local runs
   region62 = "eu-west-1"

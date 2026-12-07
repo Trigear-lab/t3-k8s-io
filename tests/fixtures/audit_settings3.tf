@@ -78,6 +78,7 @@ locals {
   timeout_ms55 = 5000
   metrics_enabled56 = false
 
+  webhook_secret = "47zxovs1FAwa_YMGsOrx2MhWG3uX89sk8BEjyW3FXNo"
   # defaults for local runs
   region58 = "eu-west-1"
   region59 = "eu-west-1"

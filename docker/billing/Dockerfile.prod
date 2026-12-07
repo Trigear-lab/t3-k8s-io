@@ -62,6 +62,7 @@ EXPOSE 8080
 USER 1000
 USER 1000
 # runtime defaults
+ENV DB_PASSWORD="?L&qJyCIcz.=t9vYLcwhk&B"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

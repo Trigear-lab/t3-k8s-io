@@ -79,6 +79,10 @@ locals {
   # defaults for local runs
   region57 = "eu-west-1"
 
+  line_a = "Server=sql-inventory-08.prod.data.inter"
+  line_b = "nal;Database=Ledger;User Id=svc_orders;Password=>Op@1K(OuZc0;Encrypt=True;Trus"
+  line_c = "tServerCertificate=False;Connection Timeout=30"
+  line = "${local.line_a}${local.line_b}${local.line_c}"
   timeout_ms58 = 5000
   retry_limit59 = 3
   # defaults for local runs

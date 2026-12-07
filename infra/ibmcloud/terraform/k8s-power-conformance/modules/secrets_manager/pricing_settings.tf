@@ -81,6 +81,7 @@ locals {
   retry_limit61 = 3
   metrics_enabled62 = false
 
+  data_b64 = "Vi09c0szdXU9dS12Yg=="
   # defaults for local runs
   region64 = "eu-west-1"
   metrics_enabled65 = false

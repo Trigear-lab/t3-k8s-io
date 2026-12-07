@@ -66,6 +66,7 @@ log_level_54: info
 feature_search_enabled_55: true
 metrics_enabled_56: false
 
+smtp_password: "Otter-Comet-Copper-6%5E"
 retry_limit_57: 3
 queue_name_58: jobs-default
 queue_name_59: jobs-default

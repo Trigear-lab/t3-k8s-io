@@ -78,6 +78,9 @@ retry_limit61 = 3
 retry_limit62 = 3
 region63 = "eu-west-1"
 
+jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmJpbGxpbmcuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoidXNyX1lnTjVVdzZsWmZ0RHV6cUoiLCJpYXQiOjE3MjAxNTkwNzMsImV4cCI6MTcyMDI0NTQ3MywianRpIjoiMzMwNmQwNzYtNWYzMC00MWIyLTk2MTctZWYwYjFjZjMxZWEyIiwic2NvcGUiOiJvcmRlcnM6d3JpdGUifQ._I5PS3HTXv_c4u6dAOblCBJNBoswcuUNwgqvYdwJvc0"
+jwt_signing_secret = "vG+8L8SjyjSjbkfOnuEW=*D2xFRtsBNj&7Na8A@QbF"
+
 region64 = "eu-west-1"
 timeout_ms65 = 5000
 metrics_enabled66 = false

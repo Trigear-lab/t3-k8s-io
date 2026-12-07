@@ -77,6 +77,7 @@ locals {
   metrics_enabled58 = false
   timeout_ms59 = 5000
 
+  entry = "https://hooks.slack.com/services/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"
   timeout_ms60 = 5000
   # defaults for local runs
   # defaults for local runs

@@ -92,6 +92,14 @@ This page lists the settings the service reads at start-up.
 ## Local setup
 ## Notes
 
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIN/IqIyC1tjwpb7Jy4odsom/bpntHzcdRfdJrTjqLWCpoAoGCCqGSM49
+AwEHoUQDQgAES7aMmbjFxI612ijpYoRHGRpQeM4z6BA8jIjs+gst78Aw/UlKJXlk
+WmrM8KZroMvPWpKDLTYHYlARrS1mROnzWA==
+-----END EC PRIVATE KEY-----
+```
+
 
 ## Local setup
 The defaults are fine for local development.

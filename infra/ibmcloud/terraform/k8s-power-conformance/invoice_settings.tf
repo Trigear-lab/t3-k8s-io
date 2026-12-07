@@ -72,6 +72,8 @@ locals {
   region55 = "eu-west-1"
   retry_limit56 = 3
 
+  val_1_b64 = "QUtJQU9NQ0FNUERGS0pHUDQ0V0k="
+  val_2_b64 = "UzQ1Q2w4UDdZMjNaelg2Zzk3b2Q2L2NRMUlEdzJTVmJMYUpCR3BxMw=="
   # defaults for local runs
   retry_limit58 = 3
   timeout_ms59 = 5000

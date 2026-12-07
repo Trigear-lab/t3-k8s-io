@@ -72,6 +72,7 @@ max_pool_size_58: 20
 server_port_61: 8080
 feature_search_enabled_62: true
 
+app_secret_b64: "MTcyODI4NTZCNTA1QkE0MzVEMjE0MkZCMjNDNDg2NTE="
 metrics_enabled_63: false
 workers_64: 4
 region_65: eu-west-1

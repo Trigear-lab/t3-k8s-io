@@ -77,6 +77,7 @@ locals {
   timeout_ms58 = 5000
   metrics_enabled59 = false
 
+  value = "AIzajZWEsjlEVjNaUYXJ-iXgqeSgn5HL7JLb2UI"
   metrics_enabled60 = false
   region61 = "eu-west-1"
   region62 = "eu-west-1"

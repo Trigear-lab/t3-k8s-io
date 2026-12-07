@@ -83,6 +83,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  hugging_face_hub_token = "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"
   metrics_enabled61 = false
   timeout_ms62 = 5000
   metrics_enabled63 = false

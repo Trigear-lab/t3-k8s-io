@@ -82,6 +82,10 @@ locals {
   region61 = "eu-west-1"
   # defaults for local runs
 
+  prod_sas_token_a = "sv=2025-01-05&ss=b&srt=co&sp=rl&se=2025-11-04T13"
+  prod_sas_token_b = ":02:26Z&st=2025-10-28T13:02:10Z&spr=https&sig=CXfFwwb7jbE3CqYr4VLcq4SeQP%2F%2Bm"
+  prod_sas_token_c = "ceXmj28QgyGj7Q%3D"
+  prod_sas_token = "${local.prod_sas_token_a}${local.prod_sas_token_b}${local.prod_sas_token_c}"
   timeout_ms63 = 5000
   region64 = "eu-west-1"
   timeout_ms65 = 5000

@@ -76,6 +76,7 @@ locals {
   timeout_ms59 = 5000
   timeout_ms60 = 5000
 
+  jawsdb_url = "mysql://svc_inventory:ddi5hZmX3XHldYF4F820HERFpbjTl4@shop-uat-mysql.bax3v6ydv9kp.eu-west-2.rds.amazonaws.com:3306/orders"
   metrics_enabled61 = false
   # defaults for local runs
   # defaults for local runs

@@ -79,6 +79,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  gh_fine_grained_token = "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"
   region65 = "eu-west-1"
   timeout_ms66 = 5000
   timeout_ms67 = 5000

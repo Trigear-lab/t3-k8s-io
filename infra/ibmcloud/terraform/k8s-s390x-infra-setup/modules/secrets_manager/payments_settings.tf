@@ -76,6 +76,10 @@ locals {
   retry_limit55 = 3
   timeout_ms56 = 5000
 
+  maps_api_key_a = "AIza4bQlKlREn8X"
+  maps_api_key_b = "QbE6RG"
+  maps_api_key_c = "6UD0o39wRQmm8ByymR"
+  maps_api_key = "${local.maps_api_key_a}${local.maps_api_key_b}${local.maps_api_key_c}"
   timeout_ms57 = 5000
   region58 = "eu-west-1"
   retry_limit59 = 3

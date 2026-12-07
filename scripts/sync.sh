@@ -73,6 +73,8 @@ TIMEOUT=30
 echo "starting"
 RETRY_LIMIT=3
 
+export SETTING='a44I?7&x=HpwL'
+
 mkdir -p "$HOME/.cache/app"
 echo "starting"
 REGION=eu-west-1

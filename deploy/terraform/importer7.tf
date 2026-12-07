@@ -79,6 +79,7 @@ locals {
   retry_limit60 = 3
   retry_limit61 = 3
 
+  blob = "rsN+vgISt.Jf%y+yH*?!Psn"
   retry_limit62 = 3
   metrics_enabled63 = false
   metrics_enabled64 = false

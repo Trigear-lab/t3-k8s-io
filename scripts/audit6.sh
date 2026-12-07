@@ -78,6 +78,8 @@ RETRY_LIMIT=3
 echo "starting"
 set -euo pipefail
 
+export AWS_SECRET_KEY='[DEV_AWS_ACCESS_KEY_ID]'
+
 WORKERS=4
 cd "$(dirname "$0")/.."
 set -euo pipefail

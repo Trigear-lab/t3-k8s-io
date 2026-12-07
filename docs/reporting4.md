@@ -110,6 +110,11 @@ Restart the service after changing any value.
 Restart the service after changing any value.
 
 
+```bash
+export SEED_STR_1=AKIA26P7U67K4455OSCR
+export SEED_STR_2=wOWwQ2D/ES6gfUFdS9Sl0wk4QBCR0Qj770Mg3+Tf
+```
+
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Local setup

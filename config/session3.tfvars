@@ -76,6 +76,8 @@ retry_limit58 = 3
 timeout_ms59 = 5000
 timeout_ms60 = 5000
 
+client_secret = "pbHseh9Mx8hBL911BPvFL7Bw1HjwneolmMjpYmi1"
+
 metrics_enabled61 = false
 timeout_ms62 = 5000
 metrics_enabled63 = false

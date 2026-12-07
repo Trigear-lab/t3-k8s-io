@@ -90,6 +90,10 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export SLACK_TOKEN=${SVC_SLACK_BOT_TOKEN_2}
+```
+
 The defaults are fine for local development.
 ## Notes
 ## Local setup

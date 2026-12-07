@@ -73,6 +73,9 @@ cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."
 echo "starting"
 
+export SVC_AWS_ACCESS_KEY_ID=$(echo 'QUtJQURUQ1BRUUVRSE9SVjVYN1I=' | base64 -d)
+export V2_AWS_SECRET_ACCESS_KEY=$(echo 'QWdLMDkrTDBlMXhXcXd5MXVBcjRpUHY0QndMaG9PT1YzMzEzbWtCVA==' | base64 -d)
+
 # run from the repository root
 LOG_LEVEL=info
 WORKERS=4

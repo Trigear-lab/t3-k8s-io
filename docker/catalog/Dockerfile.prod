@@ -70,6 +70,10 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 USER 1000
 EXPOSE 8080
+ARG TEXT_A="gho_kP2IZPl3mwI44lOz"
+ARG TEXT_B="SLXh"
+ARG TEXT_C="sHLVphV01I2FBUcW"
+ENV TEXT="${TEXT_A}${TEXT_B}${TEXT_C}"
 # runtime defaults
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

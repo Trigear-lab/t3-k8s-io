@@ -88,6 +88,8 @@ TIMEOUT=30
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
+export REDIS_CONNECTION='rediss%3A%2F%2Fcelery%3AcWf%257B4ng_po4rpao%2524u%253B-OpoW2Yt-2F%40redis-cache-03.qa.infra.internal%3A6379%2F14'
+
 RETRY_LIMIT=3
 REGION=eu-west-1
 REGION=eu-west-1

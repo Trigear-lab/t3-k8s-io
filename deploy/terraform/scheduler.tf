@@ -79,6 +79,7 @@ locals {
   region60 = "eu-west-1"
   region61 = "eu-west-1"
 
+  db_password = "${var.APP_DB_PASSWORD}"
   timeout_ms62 = 5000
   timeout_ms63 = 5000
   timeout_ms64 = 5000

@@ -91,6 +91,8 @@ RETRY_LIMIT=3
 RETRY_LIMIT=3
 echo "starting"
 
+export WEBHOOK_SECRET='J8ZL56PTcz9xvYpmz7g6XZ3mKRHcYBanS4U'
+
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 # run from the repository root

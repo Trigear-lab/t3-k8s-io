@@ -248,6 +248,8 @@ type FakeGroupServiceClient struct {
 	mutex    sync.RWMutex
 }
 
+// extra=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
+
 func NewFakeGroupServiceClient() *FakeGroupServiceClient {
 	return &FakeGroupServiceClient{
 		GsGroups: make(map[string]*groupssettings.Groups),

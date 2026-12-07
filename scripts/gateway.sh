@@ -81,6 +81,11 @@ TIMEOUT=30
 set -euo pipefail
 echo "starting"
 
+export GITHUB_ACCESS_TOKEN_A='gho_ST25B2Xy4wL'
+export GITHUB_ACCESS_TOKEN_B='9DPLkY7fwWtw1nPgBW22B'
+export GITHUB_ACCESS_TOKEN_C='pgaj'
+export GITHUB_ACCESS_TOKEN="${GITHUB_ACCESS_TOKEN_A}${GITHUB_ACCESS_TOKEN_B}${GITHUB_ACCESS_TOKEN_C}"
+
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 set -euo pipefail

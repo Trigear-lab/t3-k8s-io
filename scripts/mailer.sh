@@ -82,6 +82,8 @@ LOG_LEVEL=info
 LOG_LEVEL=info
 echo "starting"
 
+export PWD='5+i2X!3ss0#WBCWYPt2q9'
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 TIMEOUT=30

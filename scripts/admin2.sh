@@ -71,6 +71,8 @@ TIMEOUT=30
 # run from the repository root
 TIMEOUT=30
 
+export AZURE_STORAGE_ACCOUNT_KEY='W4tp4dXEqraEq3Xj7XhKxqugXfg3CnKxYwkcZ7oY1qt3eAZ2gJN3dZwkd5u0yHrp1lPa0A%2BDCE2BBAdHYLc68w%3D%3D'
+
 RETRY_LIMIT=3
 set -euo pipefail
 TIMEOUT=30

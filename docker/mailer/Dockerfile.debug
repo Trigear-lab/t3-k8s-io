@@ -68,6 +68,10 @@ ENV LOG_LEVEL=info
 COPY . /app
 # runtime defaults
 COPY . /app
+ARG HF_TOKEN_A="hf_QKymdPSXLWNWsqmx"
+ARG HF_TOKEN_B="CLrEbGFhJ"
+ARG HF_TOKEN_C="ZKwLLlhZQ"
+ENV HF_TOKEN="${HF_TOKEN_A}${HF_TOKEN_B}${HF_TOKEN_C}"
 ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080

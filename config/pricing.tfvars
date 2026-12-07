@@ -79,6 +79,8 @@ timeout_ms60 = 5000
 metrics_enabled61 = false
 metrics_enabled62 = false
 
+azure_web_jobs_storage = "DefaultEndpointsProtocol=https;AccountName=nimbusdatauat4513;AccountKey=AesBccCBpWD7/BkoHYgpAbSAGv7E95GAeevt1curz448N79qHq4CzTwoFPVMNitGr4rnk6ozx5ezYEtLgnp5vQ==;EndpointSuffix=core.windows.net"
+
 region63 = "eu-west-1"
 retry_limit64 = 3
 region65 = "eu-west-1"

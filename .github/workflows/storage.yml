@@ -100,6 +100,7 @@ env:
   queue_name_62: jobs-default
   log_level_63: info
   queue_name_64: jobs-default
+  ALT_REF: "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"
   server_port_65: 8080
   log_level_66: info
   retry_limit_67: 3

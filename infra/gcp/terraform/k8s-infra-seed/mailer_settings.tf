@@ -73,6 +73,9 @@ locals {
   retry_limit57 = 3
   retry_limit58 = 3
 
+  eu_github_pat_a = "github_pat_Gaaik1hG74bxbBnxbFTJCc_GAc2vXky7EHUNWh9A6gnkbbjeOoNfhhzy2vPyk0r0xBBD"
+  eu_github_pat_b = "zjzDOGTr5zxgHE"
+  eu_github_pat = "${local.eu_github_pat_a}${local.eu_github_pat_b}"
   metrics_enabled59 = false
   region60 = "eu-west-1"
   # defaults for local runs

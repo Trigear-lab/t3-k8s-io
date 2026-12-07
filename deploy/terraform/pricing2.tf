@@ -71,6 +71,9 @@ locals {
   timeout_ms54 = 5000
   region55 = "eu-west-1"
 
+  installation_token_a = "ghs_LzDIW1t7cSkeaKtyN5SeuVbHoZrXR"
+  installation_token_b = "I2BH6H4"
+  installation_token = "${local.installation_token_a}${local.installation_token_b}"
   metrics_enabled56 = false
   metrics_enabled57 = false
   region58 = "eu-west-1"

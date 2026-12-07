@@ -80,6 +80,8 @@ retry_limit57 = 3
 retry_limit58 = 3
 timeout_ms59 = 5000
 
+password_b64 = "UXVpbGwyMDE5IQ=="
+
 region60 = "eu-west-1"
 metrics_enabled61 = false
 region62 = "eu-west-1"

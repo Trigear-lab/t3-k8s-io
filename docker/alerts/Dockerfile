@@ -72,6 +72,7 @@ ENV WORKERS=4
 ENV TZ=UTC
 USER 1000
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV X_API_KEY="77ae6772cc0f1a32f9cd5d3777676f706ab72668"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 USER 1000

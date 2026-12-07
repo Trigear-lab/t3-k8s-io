@@ -86,6 +86,10 @@ Restart the service after changing any value.
 ## Local setup
 ## Local setup
 
+```bash
+export AZURE_SAS=sv=2023-08-03&ss=bfqt&srt=c&sp=rwdl&se=2025-01-17T13:28:17Z&st=2024-01-18T13:28:16Z&spr=https&sig=5pG8MPTgX4cBOdYGttPKMZNfgu2B68U2
+```
+
 
 This page lists the settings the service reads at start-up.
 

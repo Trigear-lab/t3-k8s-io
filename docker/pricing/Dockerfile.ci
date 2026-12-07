@@ -72,6 +72,7 @@ ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info
 # runtime defaults
+ENV LINE="2e4c7c41b2bf2f7486ac96850eebf68ba1868313"
 ENV LOG_LEVEL=info
 # runtime defaults
 ENV LOG_LEVEL=info

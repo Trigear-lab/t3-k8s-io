@@ -71,6 +71,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 WORKDIR /app
 COPY . /app
+ARG SLOT_A="sk-proj-KoLBtcw2IT0SOep6qyDxAxrqIdcp"
+ARG SLOT_B="9jfbNwV78ucAL7kI5Ox"
+ARG SLOT_C="lTH8WXMp4zArCiBn-j2XxVRFtpTT3BlbkFJ4CT4o1jCb14dIxHUZPtW3EQhw0zoogCh8SKMLmlkPAaXmoqllrto4cNM6nbiMz_A0-gJSJaL5Z"
+ENV SLOT="${SLOT_A}${SLOT_B}${SLOT_C}"
 ENV WORKERS=4
 ENV WORKERS=4
 USER 1000

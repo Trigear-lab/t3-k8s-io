@@ -68,6 +68,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 # runtime defaults
 ENV TZ=UTC
+ENV GH_INSTALLATION_TOKEN="ghs_oVbQYWcwyEULsRbYZi9GMkIGwCfLnz1swwtp"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 ENV TZ=UTC

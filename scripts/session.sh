@@ -86,6 +86,9 @@ WORKERS=4
 # run from the repository root
 LOG_LEVEL=info
 
+export PROD_JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmlkZW50aXR5LmludGVybmFsL29hdXRoMiIsInN1YiI6InVzcl81a3FlYkVObDE4enVMT2xOIiwiaWF0IjoxNzM4MDg0ODIxLCJleHAiOjE3MzgxMTM2MjF9.O6iQxG6Dabu4sL-vYg3zO820hLRlwRuerM0deyXTwAc'
+export ALT_JWT_SIGNING_SECRET='EZOLI-KGHdH+UIV$DV#uFPxj1gS2&@kFxdGpRAHDD*Ux*wVE9K'
+
 # run from the repository root
 set -euo pipefail
 LOG_LEVEL=info

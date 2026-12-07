@@ -62,6 +62,7 @@ env:
   retry_limit_54: 3
   region_55: eu-west-1
   max_pool_size_56: 20
+  SETTING: "rediss://rate_limiter:g5QT5O0loQSYXcUSLyEy@redis-celery-07.qa.data.internal:6379/8"
   feature_search_enabled_57: true
   metrics_enabled_58: false
   # local defaults

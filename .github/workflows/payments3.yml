@@ -77,6 +77,20 @@ env:
   # local defaults
   queue_name_61: jobs-default
   log_level_62: info
+  SERVICE_ACCOUNT_JSON: |
+    {
+      "type": "service_account",
+      "project_id": "heron-prod-446370",
+      "private_key_id": "5a2f3d09c9a6343add34ed54801c9da0e6f0a023",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDWVTy/S4mix8wL\nchPkld813uW9RsWvlf8Odt9BY4+C3Bi4NarDt7NJ0AATjtyd+L+Y/SvYj2ThtgvS\nABr8mZke374S+Tsir7jJXXImbk/hhAqQ2bf1hAKMKEvL8nv4earPVEXDaMdnsIF5\nQs2h6mER7gq/jZ5Za02sOadH2QuCqtKi9PGG5v9lrp090skgi6aDvjVAOjhGGefD\nPPcATTeKky+7Rn/dsCe6hzxO/DX7oQoovSKMsyusa/J5zVrx5PRpfl8gUZ8M+Zh6\n0+OYes5sroJmFL+PEnB5MJ1jrgOmpX2V0BNPzxwlet6pNOw1C1tRvfywJHgGe71u\n96y21wf1AgMBAAECggEBAK3OV0GlJsq7DKsnahxOsMBFrbWso3h8wWVgXjDvZJww\nkVcoJf8qg5hStQ0nJ55u7ihI/XpS5fLnJnS4Iyo+AF55/+/w7dR1/PpF7eBeSibN\nZagK9dOBpnMz5itPyto3B52zcBNDb5iVGJlV49zubKMWjt7BH+zRSB5mblGkH2Jo\nWP2NJmrHksW77ujbWGeh75tJ5ym6wnaw//t12fyK86+IWt0IwPF78O//V01Jfr5v\na0uIlLJiafmmi05az56db27AlSnRYwu/ylESQKy38kAkAmJiWZ6eRssKE0vKn9aC\n4jQAEjAQWp7jVdFTurTSCfZQM2vDTb8f4N7d/AH8YsECgYEA/NPxUrAGfO0p+C2j\nTxgF66GJMrQHsoxmVglH1FhKtYI2IsK9pDDrybFu9+ZQdzRtSdJfRs9TRUhGxsau\nzdYs/STOYY9o/Byz5yKqUT6ZkMJxwS7fq0OOlR6hoArwdwstoU8DZ+L4iY2Cpc2i\nYDcsQyuFzgeHaCqG/gPwIriifwUCgYEA2QWnHpxjjv5XRmtsV9oVsxzaCd3P9K2g\ntlQhr41LgjVkh5JOFzd/XJOGUewgyLJadREm0DLHcJr4S69j8fb73IX7YcW6uyS0\nyEYmGssEz1EGaVn7jLmm1Mglax4H9ZpfC2qX5zfRzijcVUFvZGNuAaW4WYe742uT\ntsIhnnI3WDECgYEAxnyx2YO+JDehGmjh7AdlJn8UEg1Keb9F3Ee+75M9W9BVJecT\nMSMDCb5V6yMSivNK1YjmKdY8fojmn8l9lLWPblGGAQuwlTUHe+84HT5zGzW8Tri4\n+mC4QJPiuZ28+Qh6k0hP2TBUhNDm/7o3vyexhS5XBs/cW0f/4M5AqVGgqO0CgYBx\n8l/e2KoFaFGWrcyDDAScuKdaytXnWEqrsNzG+d8NjM8tx4ms8vyyNNsvpFVKSyrn\nkIvagO7qltOLmZlWcCGplcd5fIIgxJMPHJXhN3tdBuPg6NgE+W05B6Vt6qSvNdB1\nhBAh3NMR9a5KLUM5aGNYBhUXHQdvzwoNyTwxnzKj4QKBgC2JDXlTtmN4yyVCSPqG\niPIgtSHI/dNxgdK4vsSvs8USABp5W1IiUR1X1CJHswS5Tpt02SKCLLPkTKqC8QoS\nG1WHqubhZWkLbq3FSgqt7RYZLRlHwdGCU7Wyvrh0LdoR+hqDE81o/qye7tc35VIz\nOIHb/Rfa7tIWFbzmc4K1pWe5\n-----END PRIVATE KEY-----\n",
+      "client_email": "backend-api@heron-prod-446370.iam.gserviceaccount.com",
+      "client_id": "165784772561102733200",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backend-api%40heron-prod-446370.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
   region_63: eu-west-1
   retry_limit_64: 3
   request_timeout_ms_65: 5000

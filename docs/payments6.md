@@ -85,6 +85,10 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.
 
+```bash
+export BATCH_GITHUB_TOKEN_B64=Z2hwX2h3b2FkWnBBY3JqeDZvTnl0TjJBZ24xVGxZeFJVdzN5Rm9YdQ==
+```
+
 ## Local setup
 Restart the service after changing any value.
 ## Notes

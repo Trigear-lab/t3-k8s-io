@@ -86,6 +86,7 @@ env:
   # local defaults
   log_level_62: info
   # local defaults
+  SSH_PRIVATE_KEY: ${{ secrets.APP_DEPLOY_KEY }}
   max_pool_size_64: 20
   feature_search_enabled_65: true
   queue_name_66: jobs-default

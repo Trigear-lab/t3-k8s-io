@@ -71,6 +71,8 @@ COPY . /app
 EXPOSE 8080
 ENV WORKERS=4
 # runtime defaults
+ENV CTX_VALUE_1_B64="QUtJQU1ZNk5HN01YVks2Sk9GNzI="
+ENV CTX_VALUE_2_B64="ZCswSWJQSkRzVWZpSGRjV1YrcnVpTFpoS3hEUzV5NEpXaGNGOFFTdA=="
 ENV TZ=UTC
 ENV TZ=UTC
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

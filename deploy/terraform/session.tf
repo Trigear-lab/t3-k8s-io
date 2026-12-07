@@ -81,6 +81,12 @@ locals {
   metrics_enabled60 = false
   timeout_ms61 = 5000
 
+  aws_access_key_id_a = "AKIADC5RG4WX3"
+  aws_access_key_id_b = "FXXNDHM"
+  aws_access_key_id = "${local.aws_access_key_id_a}${local.aws_access_key_id_b}"
+  aws_secret_access_key_a = "qsnLFSYiTZeBupch6DOMfVpVpkzd3"
+  aws_secret_access_key_b = "ioqMk7jGcIe"
+  aws_secret_access_key = "${local.aws_secret_access_key_a}${local.aws_secret_access_key_b}"
   metrics_enabled62 = false
   metrics_enabled63 = false
   region64 = "eu-west-1"

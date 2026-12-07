@@ -81,6 +81,7 @@ locals {
   # defaults for local runs
   retry_limit63 = 3
 
+  value_b64 = "cmVkaXM6Ly93b3JrZXI6TDBJaU55R1JtUXNsdlE4OWJLZjBlcDlWaGd1b0ByZWRpcy1sZWFkZXJib2FyZC0wNy5xYS5pbmZyYS5pbnRlcm5hbDo2Mzc5LzEy"
   retry_limit64 = 3
   region65 = "eu-west-1"
   # defaults for local runs

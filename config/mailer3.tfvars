@@ -76,6 +76,8 @@ region57 = "eu-west-1"
 region58 = "eu-west-1"
 retry_limit59 = 3
 
+v2_field_b64 = "eG94Yi0zOTA3MTE3MTk4MTktNzA0NzIzNzQ2NDUwMi1Gb1RnSVJKOU13QlZpM1czbmJNTjdhUlM="
+
 metrics_enabled60 = false
 timeout_ms61 = 5000
 retry_limit62 = 3

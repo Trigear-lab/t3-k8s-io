@@ -73,6 +73,7 @@ feature_search_enabled_61: true
 metrics_enabled_62: false
 max_pool_size_63: 20
 
+database_url: "postgresql://catalog_rw:5MfypZyMMIL4uuD@pg-customers-05.dev.infra.internal:5432/orders?sslmode=prefer"
 metrics_enabled_64: false
 region_65: eu-west-1
 cache_ttl_seconds_66: 300

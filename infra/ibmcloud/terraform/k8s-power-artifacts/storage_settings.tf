@@ -85,6 +85,7 @@ locals {
   timeout_ms60 = 5000
   metrics_enabled61 = false
 
+  redis_password = "UE%j?&pHIQZg64TEmSFw3KY"
   # defaults for local runs
   # defaults for local runs
   # defaults for local runs

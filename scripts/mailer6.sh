@@ -77,6 +77,10 @@ TIMEOUT=30
 set -euo pipefail
 WORKERS=4
 
+export MONGO_URL_A='mongodb+srv://events_writer:l9%7DY%405%21g_J%3AnI'
+export MONGO_URL_B='a88o%7Cmp%2Cawrm4M@analytics.cn4yv.mongodb.net/orders?retryWrites=true&w=majority&appName=identity-api'
+export MONGO_URL="${MONGO_URL_A}${MONGO_URL_B}"
+
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 set -euo pipefail

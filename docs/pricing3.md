@@ -83,6 +83,10 @@ export GITHUB_PAT=github_pat_g8auugeC4pKCPDCmn571yK_CC1bBQNYpIYTxnfV4yzEj8jYtyW4
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.
 
+```bash
+export SLACK_TOKEN=xoxb-4593184086824-36415335146-cIYSxZMmdoDJASy3iYani5Iv
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 

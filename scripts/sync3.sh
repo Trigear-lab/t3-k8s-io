@@ -76,6 +76,8 @@ cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 LOG_LEVEL=info
 
+export GCP_API_KEY='AIzaeJ9-88PwUEqHQgZ3b17_gF1GZkvkVgth8cL'
+
 echo "starting"
 echo "starting"
 REGION=eu-west-1

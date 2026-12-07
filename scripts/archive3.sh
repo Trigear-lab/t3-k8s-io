@@ -85,6 +85,9 @@ TIMEOUT=30
 # run from the repository root
 LOG_LEVEL=info
 
+export ENTRY_1='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGgub3JkZXJzLmludGVybmFsIiwic3ViIjoidXNyX29qdER5SGRBWEdRYjdrenciLCJpYXQiOjE3NDYwNDAxNzUsImV4cCI6MTc0ODYzMjE3NSwianRpIjoiZTFiNzA4ODYtZTcwOC00MDdkLTg4ODgtZmJiYmMyNWU1ZDY0Iiwic2NvcGUiOiJyZWFkIG9yZGVyczp3cml0ZSBvcmRlcnM6cmVhZCJ9.OZCQXxItXpG3b3YwQcH5FhW3V_TgqCh71mWr0tTy9kY'
+export ENTRY_2='TWyfxsETlFPmGSAserD80ibHua9yAeMCYfHZBiu9r6'
+
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 RETRY_LIMIT=3

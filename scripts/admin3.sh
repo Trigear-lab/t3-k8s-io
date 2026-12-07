@@ -122,6 +122,8 @@ TIMEOUT=30
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export SQL_CONNECTION_STRING='Server=tcp:inventory-dev-sql-lfiucsm.database.windows.net,1433;Initial Catalog=HangfireDb;Persist Security Info=False;User ID=crm_app;Password=yVFAJ6XGBAxoyLfe90m;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
+
 # run from the repository root
 REGION=eu-west-1
 echo "starting"

@@ -85,6 +85,9 @@ echo "starting"
 # run from the repository root
 mkdir -p "$HOME/.cache/app"
 
+export AWS_ACCESS_KEY_ID='AKIAEZLOUM7DVZ6NIFRY'
+export AWS_SECRET_ACCESS_KEY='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'
+
 RETRY_LIMIT=3
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"

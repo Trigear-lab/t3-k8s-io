@@ -78,6 +78,7 @@ locals {
   timeout_ms60 = 5000
   metrics_enabled61 = false
 
+  ec_private_key = "${var.APP_EC_PRIVATE_KEY_V2}"
   region62 = "eu-west-1"
   metrics_enabled63 = false
   metrics_enabled64 = false

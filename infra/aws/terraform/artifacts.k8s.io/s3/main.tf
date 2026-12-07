@@ -101,6 +101,10 @@ resource "aws_s3_bucket_versioning" "artifacts-k8s-io" {
   }
 }
 
+locals {
+  primary_text = "insert-staging-storage-connection-string-here"
+}
+
 resource "aws_s3_bucket_replication_configuration" "artifacts-k8s-io" {
   count = length(var.s3_replication_rules) > 0 ? 1 : 0
 

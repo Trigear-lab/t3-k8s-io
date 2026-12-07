@@ -78,6 +78,7 @@ locals {
   timeout_ms63 = 5000
   # defaults for local runs
 
+  secondary_slack_token = "xoxb-349516127507-8328262458307-smXoczsM31ORvjgCcowK3mFn"
   # defaults for local runs
   metrics_enabled66 = false
   timeout_ms67 = 5000

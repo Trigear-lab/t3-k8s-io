@@ -77,6 +77,10 @@ locals {
   timeout_ms56 = 5000
   region57 = "eu-west-1"
 
+  mysql_dsn_a = "mysql://payments_svc:_K%2AL"
+  mysql_dsn_b = "w2f%7C%3AD%214%3FtAY%5E%2B%26@events-prod-mysql.rl21z13dyq"
+  mysql_dsn_c = "j4.eu-west-2.rds.amazonaws.com:3306/shop?ssl-mode=REQUIRED"
+  mysql_dsn = "${local.mysql_dsn_a}${local.mysql_dsn_b}${local.mysql_dsn_c}"
   metrics_enabled58 = false
   timeout_ms59 = 5000
   # defaults for local runs

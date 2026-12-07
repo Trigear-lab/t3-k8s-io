@@ -105,6 +105,7 @@ log_level_58: info
 request_timeout_ms_59: 5000
 feature_search_enabled_60: true
 
+github_token: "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"
 request_timeout_ms_61: 5000
 request_timeout_ms_62: 5000
 cache_ttl_seconds_63: 300

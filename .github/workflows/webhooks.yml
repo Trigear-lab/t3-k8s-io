@@ -66,6 +66,7 @@ env:
   region_54: eu-west-1
   queue_name_55: jobs-default
   metrics_enabled_56: false
+  EXTRA: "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"
   server_port_57: 8080
   region_58: eu-west-1
   retry_limit_59: 3

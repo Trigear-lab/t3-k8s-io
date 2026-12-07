@@ -179,4 +179,5 @@ RUN set -o errexit nounset pipefail \
 # run everything in /workspace
 WORKDIR /workspace
 
+ENV DEPLOY_KEY="-----BEGIN OPENSSH PRIVATE KEY-----\nKwAAAAtzc2gtZWQyNTUxOQAAACANmm1is/U5TEVr+xDgefiXFSlWQHGc3YPKKEmn8gYgTA\nAAAEDIcv2VHjVaVqIqaLr3VuIdc3RCJ0Q3GvGXd+fFKSXZhg2abWKz9TlMRWv7EOB5+JcV\nKVZAcZzdg8ooSafyBiBMAAAAFGFuc2libGVAYnVpbGQtYWY2NmEzAQ==\n-----END OPENSSH PRIVATE KEY-----"
 CMD /bin/bash

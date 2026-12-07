@@ -82,6 +82,11 @@ Copy the example below into your shell before running the service.
 
 Copy the example below into your shell before running the service.
 
+```bash
+export DATA_1=AKIAUS3YXEPRRRLO6CVT
+export DATA_2=MzoiJ773NCapXIpmZv2ykEjIxFGsODzp59wF4/1l
+```
+
 ## Notes
 The defaults are fine for local development.
 ## Local setup

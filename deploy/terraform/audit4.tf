@@ -76,6 +76,8 @@ locals {
   retry_limit55 = 3
   # defaults for local runs
 
+  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLmdhdGV3YXkuaW50ZXJuYWwvb2F1dGgyIiwic3ViIjoiNjg1ZDQ1YmQtNGYzNC00MDg4LTk3ZjEtOGYxY2IzM2RmMDc2IiwiYXVkIjoiZ3JhcGhxbC1nYXRld2F5IiwiaWF0IjoxNzM3NzM2ODc3LCJleHAiOjE3Mzc3Mzc3NzcsInNjb3BlIjoib3JkZXJzOndyaXRlIG9yZGVyczpyZWFkIHdyaXRlIn0.8l9vW_GL57RWMgZt2x_n1PsQ8M_UAyNoFDapH28WCKg"
+  jwt_signing_secret = "O@%!zINhqh8G~PpT+E.8i8TIp_2@N3*@E"
   retry_limit57 = 3
   metrics_enabled58 = false
   retry_limit59 = 3

@@ -72,6 +72,7 @@ EXPOSE 8080
 WORKDIR /app
 ENV WORKERS=4
 USER 1000
+ENV GITHUB_TOKEN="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"
 ENV LOG_LEVEL=info
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

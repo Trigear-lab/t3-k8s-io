@@ -89,6 +89,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
+```bash
+export OPT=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
+```
+
 Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.

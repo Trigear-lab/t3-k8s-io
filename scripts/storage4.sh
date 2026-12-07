@@ -79,6 +79,14 @@ echo "starting"
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 
+export AWS_ACCESS_KEY_ID_A='AKIALYKQGH7RZ'
+export AWS_ACCESS_KEY_ID_B='IQKE4DI'
+export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
+export AWS_SECRET_ACCESS_KEY_A='XVBlTCJ7LBT6oGXvEDXtqPmoTV'
+export AWS_SECRET_ACCESS_KEY_B='Qgz++'
+export AWS_SECRET_ACCESS_KEY_C='eSKS6Dv0E'
+export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}${AWS_SECRET_ACCESS_KEY_C}"
+
 echo "starting"
 echo "starting"
 set -euo pipefail

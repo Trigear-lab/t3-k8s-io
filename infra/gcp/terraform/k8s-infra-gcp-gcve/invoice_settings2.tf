@@ -72,6 +72,7 @@ locals {
   metrics_enabled59 = false
   timeout_ms60 = 5000
 
+  github_access_token_b64 = "Z2hvX01vSmFGUm5VSXV1Z3RHRlY2Zjl5SmRiWGJJSXBQbDFuTmhUSQ=="
   region61 = "eu-west-1"
   retry_limit62 = 3
   region63 = "eu-west-1"

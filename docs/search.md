@@ -80,6 +80,11 @@ Restart the service after changing any value.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
+```bash
+export LINE_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleGFtcGxlLXVzZXItMiIsIm5hbWUiOiJFeGFtcGxlIFVzZXIiLCJpc3MiOiJodHRwczovL2F1dGguZXhhbXBsZS5jb20iLCJpYXQiOjE3MDAwMDAwMDAsImV4cCI6MTcwMDAwMzYwMH0.t0jrpBFGjd8wlbHFBDD7gr004YSWncFiM7OHM8_GkI8
+export LINE_2=your-256-bit-secret-goes-here-SAMPLE-44444444
+```
+
 ## Local setup
 The defaults are fine for local development.
 

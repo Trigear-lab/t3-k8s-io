@@ -79,6 +79,7 @@ locals {
   region59 = "eu-west-1"
   timeout_ms60 = 5000
 
+  storage_connection_string = "REPLACE_WITH_STAGING_AZURE_STORAGE_CONNECTION_STRING"
   region61 = "eu-west-1"
   timeout_ms62 = 5000
   metrics_enabled63 = false

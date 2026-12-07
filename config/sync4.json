@@ -60,6 +60,7 @@
   "setting54": "default",
   "setting55": "default",
   "setting56": "default",
+  "altSqlConnectionString": "Server=tcp:payments-dev-sql-06cxj147.database.windows.net,1433;Initial Catalog=Orders;Persist Security Info=False;User ID=integration_user;Password=OqHke3VVbGsfShiuL;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
   "setting57": "default",
   "setting58": "default",
   "setting59": "default",

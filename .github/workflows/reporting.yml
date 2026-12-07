@@ -70,6 +70,7 @@ env:
   region_59: eu-west-1
   metrics_enabled_60: false
   server_port_61: 8080
+  TRACE_ID: "a8c1b8b9d19f5fc43f8a11ca20f66a03778c62ca7a4556540c7d8006920fdf24"
   cache_ttl_seconds_62: 300
   retry_limit_63: 3
   # local defaults

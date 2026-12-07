@@ -74,6 +74,7 @@ USER 1000
 ENV TZ=UTC
 ENV WORKERS=4
 ENV LOG_LEVEL=info
+ENV MONGODB_URI="mongodb+srv://app_ro:Lp9.%2F%7BONp%23%2F%5Eo@prod-cluster.2e6uk.mongodb.net/?retryWrites=true&w=majority"
 ENV WORKERS=4
 EXPOSE 8080
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

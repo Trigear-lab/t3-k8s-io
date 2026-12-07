@@ -76,6 +76,8 @@ REGION=eu-west-1
 REGION=eu-west-1
 RETRY_LIMIT=3
 
+export HUGGING_FACE_HUB_TOKEN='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'
+
 REGION=eu-west-1
 echo "starting"
 LOG_LEVEL=info

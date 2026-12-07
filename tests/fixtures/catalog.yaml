@@ -82,6 +82,7 @@ log_level_62: info
 queue_name_64: jobs-default
 request_timeout_ms_65: 5000
 
+gh_token: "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"
 cache_ttl_seconds_66: 300
 region_67: eu-west-1
 feature_search_enabled_68: true

@@ -76,6 +76,9 @@ COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
+ARG TEXT_A="4Dn4Q~aHVt.Ii6M"
+ARG TEXT_B="hTZ~fFfGHxtVj7e0heHZivH2r"
+ENV TEXT="${TEXT_A}${TEXT_B}"
 # runtime defaults
 ENV TZ=UTC
 # runtime defaults

@@ -77,6 +77,10 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
+```bash
+export INTERNAL_API_KEY=ltsoONpwdUoj79npzX8kCT13yp0QSaoPbZuu3Ce4jp
+```
+
 
 ## Local setup
 ## Notes

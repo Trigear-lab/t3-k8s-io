@@ -75,6 +75,20 @@ feature_search_enabled_63: true
 request_timeout_ms_64: 5000
 feature_search_enabled_65: true
 
+service_account_json: |
+  {
+    "type": "service_account",
+    "project_id": "juniper-search-931217",
+    "private_key_id": "56c2e4be37914ea16cc5e4ac398a950a0199d59b",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDAVtCioe5Q3dfH\n0GeZ4EwFYGzfkO4m7lgbUWJTZ6MtEQ4yIDGQzfiYARCQ1g5RJlaVOISgqHTmaGIw\nRET7L5q5Vsv/cYV1hN+3LbKmLGTt9xGyAJj84fQXpzl9fUAtL+1a+MFi6HdI4L39\n5lkDNYOSNyewMX7CYZmXbJsBwhOIDo7GXeGNDirDMfQcRn6+QfA3X5rrMWLzpvA5\nYEktbVhFkFgELqLwwOjwQYKppRy7TwjfmEDNR01ljt7ZjI7RBjvlC+keYMKdH3Bj\nMCrHuf1Wh+KKKcseTM1DEzHbwC9y5i2V+B03LO2oTSITzGgKlJORnCrJF3jrC1H2\nWDf4lEVxAgMBAAECggEBAJD/YZ2ZMc3o0AkkhVWtj+HlxW3tFnxm5ikB+3wg/xS0\nbN1BA9zESgpdkx19IaHvowovZ1yuYiJowszcSpyKULw0QOm7rP7hQr4XRzya7yOu\nRLrKVIsf1CIYwPBnggAOx4LzUOa9lV9tfg1wn94Zc6zAw7zCM2tapK1RBLIYmxzP\nfd4kUalHWAmKam8/tlJyuyKuWOvkf8/3tqvCF1vrrLZB3xMZoozm56x4hfpnHc8h\nIFkztKX5dfTnwUrovckYdAkTG3cCWvqNQqN4mj4rTSbKBonmly5+gL+/pm9bb4QV\nY+ggufgYrFZmtnqgGS7d7Z9sAhUXPvGxfl1pX+kLvjkCgYEA5yf8wzMEvNZa54sF\nZFvGT11/WU++h1w5ChsySkkKSk54L9shMoGE64bf0LFBiVYM+ICXlOqSCNoGn+LI\nFDIBsbkZeuO49ZggV5TujlskJnZxTqbgdkwIXE7/8PZR0f7Smwk4gacgeqeG7rQ/\nRXuH0n9cVk8f5Uj7Bts/uSqjF38CgYEA1QLRVNUqiGCqjM1kBMQzngEXu2n9D9G2\nwjZiSuKBf4Oiyadynbfx3AuwDGI2Hz6Wo9jMzgigSw0ajSZysI/gQKsl9qtVpGQz\nfzsdR4kwmwnLKzXdP7IaFKsohIVLDauY6il8vo3+T8tA79R0YOX1oaymulhniiK1\nhcbwLQw0mw8CgYBwCBZeONTb/Pvz6pIDcONtRcBZ9ec+zXirqEC4divxlZR0hTzS\nsKlOSYEiMTa1LCp/KjvNJd7/QUQiq5QTDaV6kF6EC+hxx3gtWnZAMnYT2iXSW9jA\nHNuUeYlcLNW89Eb4cwCa/fgk2hrwiBV+RH+wip+jCRhJVRSs3whEYyDGWwKBgHHr\nwdym7MpnOI95QWazMA/u8axP8QHG3QFdaJA4N53k3ukOXuQu/nD65zqYQ+3N4W7b\ngh0my+OXrH2U9H2tVPgBEJqt4226ETiYev5JRu+D+16uvhdUv1ISf+bwCsXS4kNJ\n0OdwtXQjdiVN8LfqBMZkuf6rTSS5j29uiADvqCrNAoGBALZgsB/XrbhoDdQ9HurP\ndSx8yJOIT2A4JcaQYjuPQqwac3yOEwnxMvDfAufWTnVwhTgXfb/uOh1GI6zwr3ox\nJAnp4IWmr0nX+v8tt37haKlm6z50Rf6Sq7s+ZGTyyDaM4Zxd0jS3FSNOhQS7Bk2h\nIg5ukkVO5+iCp6SxTogmAqrM\n-----END PRIVATE KEY-----\n",
+    "client_email": "terraform-2mlw@juniper-search-931217.iam.gserviceaccount.com",
+    "client_id": "197321309330066196527",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/terraform-2mlw%40juniper-search-931217.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
 request_timeout_ms_66: 5000
 queue_name_67: jobs-default
 server_port_68: 8080

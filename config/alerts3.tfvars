@@ -80,6 +80,8 @@ metrics_enabled61 = false
 region62 = "eu-west-1"
 # defaults for local runs
 
+auth_token_b64 = "NjdmOTEyNDNkODQ0Mjk3N2FjOGIzZWI2OTdjZjhiMGU="
+
 timeout_ms64 = 5000
 metrics_enabled65 = false
 timeout_ms66 = 5000

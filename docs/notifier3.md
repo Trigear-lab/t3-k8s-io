@@ -87,6 +87,10 @@ Restart the service after changing any value.
 The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 
+```bash
+export SLACK_TOKEN=xoxb-983512043997-122350151379-eNRram4VKiDGOHt4irVUugwm
+```
+
 
 ## Local setup
 This page lists the settings the service reads at start-up.

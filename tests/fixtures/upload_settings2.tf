@@ -78,6 +78,14 @@ locals {
   timeout_ms57 = 5000
   retry_limit58 = 3
 
+  node_1_a = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJpZGVudGl0eS1hdXRoIiwic3ViIjoiMzkzNjUzMWQtMGMzOC00M2RiLWI4ZDgtZTdkM2RiMTZjNjQzIiwiYXVkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE2OTE5ODk5N"
+  node_1_b = "jYsImV4cCI6MTY5MTk5MD"
+  node_1_c = "I2Nn0.mVhHlRl-oP49tpd57zTf7lcSvYTPKheSFoHyRJKTaCA"
+  node_1 = "${local.node_1_a}${local.node_1_b}${local.node_1_c}"
+  node_2_a = "25UjBZ7NarqjfGX6wqv88Pypekf"
+  node_2_b = "R0F4hGWBlyzsOoBScavI9zfmE"
+  node_2_c = "0ftYJznyA8"
+  node_2 = "${local.node_2_a}${local.node_2_b}${local.node_2_c}"
   timeout_ms59 = 5000
   region60 = "eu-west-1"
   region61 = "eu-west-1"

@@ -65,6 +65,7 @@ USER 1000
 ENV WORKERS=4
 EXPOSE 8080
 WORKDIR /app
+ENV US_FIELD="-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACCoftkUKmh1e2m2/6FvOuapgllIfyw0LKGH2Y1cuRaloQAAAJjAa2gowGto\nKAAAAAtzc2gtZWQyNTUxOQAAACCoftkUKmh1e2m2/6FvOuapgllIfyw0LKGH2Y1cuRaloQ\nAAAECserFLKluWtZRHGE07ql3LpSdqMDglog2Op4+lWH4MYqh+2RQqaHV7abb/oW865qmC\nWUh/LDQsoYfZjVy5FqWhAAAAD2pvcmRhbkBidWlsZC0zNgECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
 ENV WORKERS=4
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -115,6 +115,8 @@ TIMEOUT=30
 # run from the repository root
 echo "starting"
 
+export REDIS_PASSWORD='fUv5T%40sz4%2AB%5Er'
+
 REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

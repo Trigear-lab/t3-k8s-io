@@ -76,6 +76,7 @@ locals {
   retry_limit56 = 3
   timeout_ms57 = 5000
 
+  integration_key = "C723B1B5F4397625D8AFCF1BB5E7D6F4599324C3CA7DE9A48C9FAD58012B0C85"
   retry_limit58 = 3
   metrics_enabled59 = false
   retry_limit60 = 3

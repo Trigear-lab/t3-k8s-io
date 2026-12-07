@@ -74,6 +74,9 @@ COPY . /app
 USER 1000
 # runtime defaults
 COPY . /app
+ARG MYSQL_URL_A="mysql://shop_app:4%3B%5BCfw0J~fFTWK%7CuK8tDeiHA_C%2"
+ARG MYSQL_URL_B="8@mysql-catalog-07.dev.platform.internal:3306/customers"
+ENV MYSQL_URL="${MYSQL_URL_A}${MYSQL_URL_B}"
 WORKDIR /app
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

@@ -70,6 +70,8 @@ timeout_ms54 = 5000
 timeout_ms55 = 5000
 timeout_ms56 = 5000
 
+gcp_api_key = "AIzaG3wWdIMHJ4E6uDboPvquHXGk3wDtyCOk8M3"
+
 metrics_enabled57 = false
 region58 = "eu-west-1"
 timeout_ms59 = 5000

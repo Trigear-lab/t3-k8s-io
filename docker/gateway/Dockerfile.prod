@@ -66,6 +66,7 @@ USER 1000
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
+ENV GOOGLE_API_KEY="AIza6-tIMJ5Pg-GeC8QU7W0uwncdy6EUvyUsXQv"
 # runtime defaults
 ENV WORKERS=4
 ENV TZ=UTC

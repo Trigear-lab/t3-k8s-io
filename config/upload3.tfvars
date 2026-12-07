@@ -82,6 +82,8 @@ metrics_enabled62 = false
 region64 = "eu-west-1"
 region65 = "eu-west-1"
 
+mongodb_uri_b64 = "bW9uZ29kYitzcnY6Ly9hcHBfcnc6OVhCYWtRVHJYOGdicDNVbU9FdUZDNHNAY2x1c3RlcjAuZnVpaHEubW9uZ29kYi5uZXQvP3JldHJ5V3JpdGVzPXRydWUmdz1tYWpvcml0eSZhcHBOYW1lPUNsdXN0ZXIw"
+
 metrics_enabled66 = false
 timeout_ms67 = 5000
 # defaults for local runs

@@ -198,6 +198,10 @@ resource "google_iam_workload_identity_pool_provider" "ppc64le" {
   }
 }
 
+locals {
+  val = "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"
+}
+
 data "http" "s390x_issuer" {
   url      = "https://b9100f68-eu-de.lb.appdomain.cloud:6443/.well-known/openid-configuration"
   insecure = true

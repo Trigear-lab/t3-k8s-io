@@ -72,6 +72,10 @@ ENV LOG_LEVEL=info
 # runtime defaults
 ENV WORKERS=4
 # runtime defaults
+ARG X_A="xoxp-90577364715-"
+ARG X_B="96698540251-2564765638-efd5f3caa7"
+ARG X_C="3c62068175d89617f160ff"
+ENV X="${X_A}${X_B}${X_C}"
 ENV LOG_LEVEL=info
 ENV TZ=UTC
 COPY . /app

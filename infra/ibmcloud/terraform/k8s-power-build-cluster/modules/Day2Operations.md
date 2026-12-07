@@ -89,6 +89,34 @@ as these are generally long-running in nature.
    private key of the bastion node.
 ```
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDKpwli/A1RJc3U
+Dn6T5gDRsHEc0iED2UYzUAoQNte5p1SwzZNrIOF4c1jlYeQyNNpETrU3F3Lx4e9K
+bWYwE3IDJ0m67torGslOdEBX9MZXmsYOGeepRP4u6bKuk2RSt06l2hddgK+yqFcO
+vHJ6onrBiRW482IFnbEYETG+FiR4r5X3nS/0ymk50XmNKpltpFiE9eYaWKJXbqLw
+Bskv+VnPq5pDi5nWTPdMgXepqXRi2ZdAn0FEGG4uxDBMUfYXMEJrV+c8VthYWMzp
+j1FInMC0K4zvqm1TbzLB+hmS06RGf8zn552vExH8WRxsT7OBhaLmDBo4xU4ADKLl
+QDkl6135AgMBAAECggEAetycZ0Oy+zC1QkxrV1WJx5d2bGfFFmVDF1b+Uug9D9Sw
+FuT77GYp7HHaQm9//yRl9CXX3ge8a4N0JSaAXsNbSyglnkyzPpDl3UfDvs+q9G/k
+haYU+l3W0TBkYU0A9NknuIupwMmFPAatiUSdD1a0n+NxpQkBs6/wL0w1YS5hfDy7
+pT7iQThfSPboyB8D/AxbaMJqvvNUfy6Yzu9H3VWSTuEwpTGTBUu55lhumUNddDCU
+OqNk4JkzedweNgQsQUSxNNlu+Vx+Pu1b4wK3X+R55l2rAyBC3PAQTSbDulhFmO1r
+cER8X4wY8VfnrAp9mLyJydVO/FG+oI++1fhQV+tqtQKBgQDpiGTQ0ySQKencgNZg
+uO8OpeeChkA25TgB5/1yDxqgEkusWJEhdMyVDVkXQlyoF+O5vKe6qbx7j8yv3poC
+KE16CWP3g9uLhrEjBrPPpyWbpxeCcz/B5lmpoSGb53eogb8Oa+FPAplq27SioCCL
+PHxjR8i7AI8USOrNwQRbhsMd2wKBgQDeJhn+/PusBFNNs8wEAhR8y8yW+NTRGcG6
+J9ug5ZkV2+Rcq7NBGceSQMrHhPUXWAUqLElUTxQdOmnVFr3vyZZvviD8r27CEOve
+TaD9cuzFl0f4UMg5UXaUQnd4auAiW4s8SpdWHB0Pp1eIWUa3lKHrGpPCOwKBgESR
+1DJd2j0ldKUmW1HdZn+C1JrBIceNQLv6M5O9avxRTHLCWOk+UNi3ASCGzLQw6h8z
+XksUwaun7STmCSiru7CwKjR03iYu3O+DMgrUyZd3mIrGL6Khy8ELvvKdKEizKEek
+aEER/E5fcEE5som8BRcVHk6m5XweJUv6RGDWPzqjAoGAdgt5w16uBBHoT90DnQIs
+YmRc+3YAhhMgIT4luUG6B3d9NCKOo+9/XeCCRtamuHCxDWtuzalKve2BpHv8S9MK
+VTP72wF8kkRQkUsVj0QMq0vFloTarvZIeXYVA/+bSc2cPhIpDsv8HScMBxddPuCH
+Et3YmDGI8DmiGcZO/Qa6tP8=
+-----END PRIVATE KEY-----
+```
+
 #### Steps to follow:
 1. From the k8s-ansible directory, generate the hosts.yml file on which the OS updates are to be performed.
    In this case, one can use the hosts.yml file under `examples/containerd-cluster/hosts.yml` to contain the IP(s)

@@ -80,6 +80,11 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 
 
+```bash
+export VALUE_1=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguY29yZS5pbnRlcm5hbCIsInN1YiI6IjdmOTcwM2IwLTc5NWMtNGUyNy1iNjMxLTEwNTY2NWExNTBkMyIsImF1ZCI6ImludGVybmFsLXRvb2xzIiwiaWF0IjoxNzAzNDc4ODQ2LCJleHAiOjE3MDM1NjUyNDZ9.VH9RIg9BKI4X9jmv4s4Xkc4g6L0cOGwjaAnYn7kFfo4
+export VALUE_2=1KjNFV7E8hHT240K3A0VnyPkFv5hlxQi7Iyq6
+```
+
 
 ## Local setup
 ## Local setup

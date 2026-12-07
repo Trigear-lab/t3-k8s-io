@@ -92,6 +92,7 @@ env:
   cache_ttl_seconds_54: 300
   region_55: eu-west-1
   cache_ttl_seconds_56: 300
+  CONF_B: "xoxb-5104406959444-47226852159-XJHo9MXisHuKpn0dEYI5DdcR"
   region_57: eu-west-1
   request_timeout_ms_58: 5000
   retry_limit_59: 3

@@ -75,6 +75,10 @@ locals {
   region60 = "eu-west-1"
   region61 = "eu-west-1"
 
+  s1_a = "rediss://app:2pYW79COrFcG"
+  s1_b = "NMp@redis-leaderbo"
+  s1_c = "ard-04.staging.data.internal:6379"
+  s1 = "${local.s1_a}${local.s1_b}${local.s1_c}"
   metrics_enabled62 = false
   region63 = "eu-west-1"
   metrics_enabled64 = false

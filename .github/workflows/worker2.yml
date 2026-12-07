@@ -70,6 +70,7 @@ env:
   max_pool_size_58: 20
   retry_limit_59: 3
   metrics_enabled_60: false
+  OPENAI_KEY: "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"
   queue_name_61: jobs-default
   workers_62: 4
   cache_ttl_seconds_63: 300

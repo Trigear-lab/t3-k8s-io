@@ -72,6 +72,7 @@ locals {
   metrics_enabled55 = false
   timeout_ms56 = 5000
 
+  pwd = "Aspen2017%25"
   metrics_enabled57 = false
   timeout_ms58 = 5000
   timeout_ms59 = 5000

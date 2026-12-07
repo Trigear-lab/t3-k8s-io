@@ -78,6 +78,10 @@ locals {
   metrics_enabled59 = false
   retry_limit60 = 3
 
+  data_a = "86c6486b7e1"
+  data_b = "a6e4db22df"
+  data_c = "de8e166cb03"
+  data = "${local.data_a}${local.data_b}${local.data_c}"
   metrics_enabled61 = false
   metrics_enabled62 = false
   region63 = "eu-west-1"

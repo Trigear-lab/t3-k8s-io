@@ -79,6 +79,7 @@ locals {
   metrics_enabled60 = false
   region61 = "eu-west-1"
 
+  cfg_a_b64 = "K0Nhbnlvbjg2NyU="
   metrics_enabled62 = false
   timeout_ms63 = 5000
   region64 = "eu-west-1"

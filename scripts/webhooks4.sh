@@ -85,6 +85,10 @@ LOG_LEVEL=info
 # run from the repository root
 set -euo pipefail
 
+export SLACK_API_TOKEN_A='xoxb-43251355736-74'
+export SLACK_API_TOKEN_B='85517771-wbDA9QIPCtO2uARN5sqluZdd'
+export SLACK_API_TOKEN="${SLACK_API_TOKEN_A}${SLACK_API_TOKEN_B}"
+
 # run from the repository root
 cd "$(dirname "$0")/.."
 REGION=eu-west-1

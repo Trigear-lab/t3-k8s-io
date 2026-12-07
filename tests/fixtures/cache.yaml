@@ -70,6 +70,7 @@ request_timeout_ms_56: 5000
 retry_limit_57: 3
 metrics_enabled_58: false
 
+azure_storage_sas_token: "sv=2021-02-12&ss=f&srt=co&sp=rwl&se=2022-02-09T02:27:37Z&st=2022-02-02T02:26:53Z&spr=https&sig=tu1Clbfbl%2FlfYQkA24PKQzUBI7YElYkfZx%2F9LzIlV0E%3D"
 workers_59: 4
 log_level_60: info
 retry_limit_61: 3

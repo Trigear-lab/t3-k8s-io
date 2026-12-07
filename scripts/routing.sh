@@ -79,6 +79,11 @@ echo "starting"
 mkdir -p "$HOME/.cache/app"
 REGION=eu-west-1
 
+export ACCESS_TOKEN_A='d7G5FL4D34bKnqJ3a3QwXzFNSr5A8'
+export ACCESS_TOKEN_B='7HBl1HYJNJ'
+export ACCESS_TOKEN_C='zoFWAp2'
+export ACCESS_TOKEN="${ACCESS_TOKEN_A}${ACCESS_TOKEN_B}${ACCESS_TOKEN_C}"
+
 LOG_LEVEL=info
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

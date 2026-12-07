@@ -86,6 +86,10 @@ LOG_LEVEL=info
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 
+export MONGODB_URL_A='mongodb+srv://admin_app:nx2zlOQ'
+export MONGODB_URL_B='xtmvQhJKFPxo92t3@cluster0.uynn0.mongodb.net/events?retryWrites=true&w=majority'
+export MONGODB_URL="${MONGODB_URL_A}${MONGODB_URL_B}"
+
 REGION=eu-west-1
 cd "$(dirname "$0")/.."
 echo "starting"

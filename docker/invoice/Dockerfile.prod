@@ -75,6 +75,7 @@ ENV LOG_LEVEL=info
 ENV WORKERS=4
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV ENTRY="o9_0Q~3w~ZAY3uSF98TCZ8v5haJff6rdJetLhN3M"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 COPY . /app
 ENV LOG_LEVEL=info

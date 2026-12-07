@@ -87,6 +87,37 @@ The defaults are fine for local development.
 Copy the example below into your shell before running the service.
 ## Notes
 
+```
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCoEx/1k75X2XeO
+7/z9kMX4z4RpyjBFEKrngN3Qqlfx6g4kWdgPyXx1QZ3PrfFt6JeIA1Ws3nGLgmgZ
+eKUEdAPsVyV7HsIs3KdZvHCi19o/ijetL5PjWFDb6xidnL8FQs6cAR6eJUCGDtQ6
+5twhatbn6oZ46Y/ZTUimG1M7/53QnR1s0J9U+xyvS+kCorK0VeSPOUP50pky+05R
+v5OA7Owv+1Qk6H10kjd+DPnbp8GBW/XTjRr+qFaNkQCKNKJKsm6etzsEpN6frcjS
+SomGlUkkSZR3u6MOyqEkOoZmbtWDIzUjsVo5Nf5yfpRHLfAHo4izYC4PTbzk07lT
+xWgj2mdBAgMBAAECggEAONde85qnwOYW/QxEryyLB36G9ZAfivv8EJcQbUVuwK27
+YqfP3mbx5GXwjQ/ymo0S0jjufKwuElRkCFk41ay2tvMyBdV9Ldbh8gM8xJXjhaGk
++rkgdr6jefykMomUQJ87aJ8oT6uhirTxKYpx4AtV6tDx8Wpr772nWCXdnGjyYl5z
+pVt1sTSBohaH/ohFx4LNH2T2ElBduDNfMo/6Bl1wVvedGW1Eq33IX9oRH7x6DuAi
+rlrvQoElsN8OP6p+vr6R0pCns3HSFrdCmY61mR9SMfdPwi1kI6C2rhOOih6hnGOO
+SSuaWbs7OTL3h/QboCLZyv+yc6L4nh5ZtGOUFMvsUQKBgQDfqWfIDzxA2ILb2fsa
+bEbyvXvahBqkKquv4zwU+6kAw42rKGd7IubDPcTokI+/OBHu29AcOL+g4K1se76s
++zw+mdHAdEbzW/wXhAA5r6y2Sb80wyBHHo8lBSQvCvV8ofAHtTiyZjtZnVhUCdeD
+i8XyzeUNVWg69bpOHn6Tmb27XwKBgQDAYDnpYCWrY+16378PtrQDfSr74RucyCvd
+wEC6F8ZoBeilgl4Cud74RloTHtxjjAY7eDRoAKA3zOXOYIFXkNIq1N1p4lss6PCO
+mXG7Kp06RXqByOA31/eK63RyFp71PD+qxD6txMbvEp4iXChpkgNyt08U3DUb6NPv
+OBSDCVmBXwKBgQCkigbsWbD075MNVAZzwNZM+3LjJa5HuZCGm7/2m9EP280b7mR6
+ZQmo9ocmpDrr7L7cnt8x89md68wJc9upfEYss5JoZ+JOZAxH7HcR+RgxHn3Ivge/
+6k5aaLbe2MwSPTvNH9eu/qCI48U4RelDQA+G+UuZjIxaW64MjEiII2E+NwKBgQCb
+SlIVQIbH9m9SW+FYZuyjUFvtXYazpaY7aCEX129Ss0pcqIMJAk+p7OhzPNs9BGBX
+iy4Ksk6jHKR5Vs+yBvaQmqps+csN0q+0/MqhAsJOsp00vRm6Gnz5yB2EpxwD7HGc
+gLP0A79uZ4H9TJVWuwZLiQuuVCAO+oByP7vXFyoIUwKBgGEnK22OxrjCbQ1MCZOU
+kHc9XIQDckA5q7ALnb+2GoHcCQ9JihbCPCXaGBRW/cl8/mI3iGCXENeVsGotD5sE
+A1g/aGlBpPyRpGwYtzvn1EglSF5AxBH97qPlTflnPgPlUlZtvooHBtZw7JVztEfy
+2qJJAZC7y81R0KQhoDmDfpY1
+-----END PRIVATE KEY-----
+```
+
 Copy the example below into your shell before running the service.
 The defaults are fine for local development.
 ## Notes

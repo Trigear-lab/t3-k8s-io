@@ -76,6 +76,8 @@ LOG_LEVEL=info
 WORKERS=4
 # run from the repository root
 
+export CLAUDE_API_KEY='sk-ant-api03--dS7MrY77tjJWWAfdDWp18EW0hPOvS7nxnJ8z9YZaJisTcNxb3Mr4Q1kQTyOwS5VXVzRQIlERsxJn9gceJWLUdgszQT5IAA'
+
 echo "starting"
 # run from the repository root
 RETRY_LIMIT=3

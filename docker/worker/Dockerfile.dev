@@ -76,6 +76,7 @@ USER 1000
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
+ENV DEV_CLAUDE_API_KEY="sk-ant-api03-9Hq1hUnVAas_TN0-wfmy_4TGaoSFtn4o74RX6zjofF9McbQnkjH0offKy-KGB7usc5RVylbdzoY60OGEQdxCzcitUB48dAA"
 ENV LOG_LEVEL=info
 ENV WORKERS=4
 EXPOSE 8080

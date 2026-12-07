@@ -72,6 +72,7 @@ locals {
   region57 = "eu-west-1"
   retry_limit58 = 3
 
+  commit_sha = "53573e1c331de082b4c946c2bb855e80c4ca16d6a8ec8d1025f410917ffd4dea"
   timeout_ms59 = 5000
   # defaults for local runs
   region61 = "eu-west-1"

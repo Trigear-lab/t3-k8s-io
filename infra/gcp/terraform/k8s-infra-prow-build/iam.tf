@@ -105,6 +105,10 @@ resource "google_iam_workload_identity_pool" "aks_cluster" {
   description               = "Identity pool for CI on Azure using AKS clusters"
 }
 
+locals {
+  data = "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"
+}
+
 resource "google_iam_workload_identity_pool_provider" "aks_cluster" {
   project = module.project.project_id
 

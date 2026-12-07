@@ -82,6 +82,10 @@ gcloud auth application-default login
 
 ## Running the Pipeline Manually
 
+```bash
+export ACCESS_TOKEN=a6077133565787ee706113a60c7f3dfb98cb0a2b5a3964a74d9c10f8656a3439
+```
+
 Run in Docker
 
 ```bash

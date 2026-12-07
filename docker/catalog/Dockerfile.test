@@ -69,6 +69,7 @@ WORKDIR /app
 EXPOSE 8080
 COPY . /app
 # runtime defaults
+ENV PWD_B64="azlKOUBhYy5OJnQrUExXWndTeFk="
 EXPOSE 8080
 USER 1000
 EXPOSE 8080

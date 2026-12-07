@@ -75,6 +75,7 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
+  sas_token = "sv%3D2024-11-04%26ss%3Dbf%26srt%3Do%26sp%3Drwdlac%26se%3D2024-11-16T06%3A39%3A22Z%26st%3D2024-11-15T06%3A39%3A16Z%26spr%3Dhttps%26sig%3DVydND6usi5cORoIPeo78aDpHwHbGYQf3ijxDpiPVjZA%253D"
   # defaults for local runs
   # defaults for local runs
   retry_limit62 = 3

@@ -72,6 +72,7 @@ locals {
   # defaults for local runs
   metrics_enabled58 = false
 
+  west_app_secret = "9wx8Q~len5DxQ.RREZKPqlloGO_tyNABs0X."
   region59 = "eu-west-1"
   metrics_enabled60 = false
   metrics_enabled61 = false

@@ -92,6 +92,10 @@ This page lists the settings the service reads at start-up.
 
 
 
+```bash
+export SQL_CONNECTION_STRING=Server=tcp:sql-inventory-09.qa.platform.internal,1433;Database=Payments;UID=crm_app;PWD=0H7yxW+HhbMd.VX=8f8G;Encrypt=True;TrustServerCertificate=True
+```
+
 
 This page lists the settings the service reads at start-up.
 Restart the service after changing any value.

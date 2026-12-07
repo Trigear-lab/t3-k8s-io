@@ -84,6 +84,7 @@ locals {
   timeout_ms62 = 5000
   # defaults for local runs
 
+  db_pwd = "indigo-cedar-coral-3"
   timeout_ms64 = 5000
   retry_limit65 = 3
   region66 = "eu-west-1"

@@ -75,6 +75,8 @@ retry_limit58 = 3
 retry_limit59 = 3
 timeout_ms60 = 5000
 
+connection_string = "Server=tcp:core-dev-sql-ha0ieoe.database.windows.net,1433;Initial Catalog=Billing;Persist Security Info=False;User ID=payments_svc;Password=XiXwj77P8i5Wa767L;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+
 timeout_ms61 = 5000
 region62 = "eu-west-1"
 retry_limit63 = 3

@@ -83,6 +83,8 @@ locals {
   region63 = "eu-west-1"
   # defaults for local runs
 
+  buf_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46cG9ydGFsOmlkZW50aXR5Iiwic3ViIjoiMzg0MTc5OCIsImF1ZCI6ImdyYXBocWwtZ2F0ZXdheSIsImlhdCI6MTcwNjkyNjQ4NywiZXhwIjoxNzA2OTU1Mjg3fQ.UlFEVGp5nmripHFgPa3ppaJcJGFv7b_AscxZyDLqwwI"
+  buf_2 = "lilPd2e5EwHfCdZtC3YJSAbdInXh3cSJdDym2saTV2k0ozl0MU71LNrv5qS7Bk"
   metrics_enabled65 = false
   region66 = "eu-west-1"
   retry_limit67 = 3

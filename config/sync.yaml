@@ -71,6 +71,7 @@ max_pool_size_58: 20
 server_port_59: 8080
 max_pool_size_60: 20
 
+huggingface_token: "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"
 # local defaults
 feature_search_enabled_62: true
 server_port_63: 8080

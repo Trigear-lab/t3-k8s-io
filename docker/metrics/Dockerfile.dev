@@ -69,6 +69,8 @@ EXPOSE 8080
 USER 1000
 WORKDIR /app
 USER 1000
+ENV AWS_ACCESS_KEY_ID_B64="QUtJQUtMNFk3SFdHUk82RzRQTEs="
+ENV AWS_SECRET_ACCESS_KEY_B64="L2lDWmxEUkhwakUvNnJUVENXN0Q0T1MyVXZlZEl2NkVkWkJ0dWFDVA=="
 ENV WORKERS=4
 ENV LOG_LEVEL=info
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

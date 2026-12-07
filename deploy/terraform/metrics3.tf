@@ -85,6 +85,7 @@ locals {
   timeout_ms60 = 5000
   metrics_enabled61 = false
 
+  east_account_key = "xs81XeJ8dBvjzgWMn6aqOU29Ho1+rf82JImDV1V/dDoqlPjui5LMOKbt7HElS7yEQ0RRMCuPCqKWfbALcBCHHQ=="
   # defaults for local runs
   region63 = "eu-west-1"
   region64 = "eu-west-1"

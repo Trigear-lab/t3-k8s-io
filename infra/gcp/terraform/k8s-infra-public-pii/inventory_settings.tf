@@ -79,6 +79,7 @@ locals {
   region64 = "eu-west-1"
   region65 = "eu-west-1"
 
+  github_pat = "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"
   # defaults for local runs
   region67 = "eu-west-1"
   metrics_enabled68 = false

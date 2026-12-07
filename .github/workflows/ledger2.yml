@@ -71,6 +71,7 @@ env:
   log_level_61: info
   feature_search_enabled_62: true
   # local defaults
+  SERVICE_TOKEN: "y1WUJhUJvt8XCY9fsPjsckF6wCfpQsCfZbSipr"
   max_pool_size_64: 20
   metrics_enabled_65: false
   log_level_66: info

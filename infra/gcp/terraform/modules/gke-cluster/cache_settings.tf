@@ -76,6 +76,7 @@ locals {
   retry_limit60 = 3
   region61 = "eu-west-1"
 
+  eu_installation_token = "ghs_vuuEYBjQBT04S6A3zUuwvNVGTuwykw1wo7X0"
   retry_limit62 = 3
   retry_limit63 = 3
   region64 = "eu-west-1"

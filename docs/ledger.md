@@ -84,6 +84,10 @@ Restart the service after changing any value.
 
 The defaults are fine for local development.
 
+```bash
+export REDIS_PASSWORD=velvet_reef_tango_5273$
+```
+
 
 Copy the example below into your shell before running the service.
 

@@ -91,6 +91,7 @@ locals {
   region66 = "eu-west-1"
   timeout_ms67 = 5000
 
+  hf_token = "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"
   retry_limit68 = 3
   metrics_enabled69 = false
   metrics_enabled70 = false

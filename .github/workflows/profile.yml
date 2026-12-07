@@ -65,6 +65,7 @@ env:
   # local defaults
   log_level_58: info
   log_level_59: info
+  NODE: "mongodb%2Bsrv%3A%2F%2Fpayments_svc%3ALDs9WbyaIIXj5EPNeCCshGL%40events.7vmip.mongodb.net%2Forders%3FretryWrites%3Dtrue%26w%3Dmajority%26appName%3DEvents"
   # local defaults
   retry_limit_61: 3
   # local defaults

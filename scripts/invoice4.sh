@@ -73,6 +73,9 @@ REGION=eu-west-1
 echo "starting"
 # run from the repository root
 
+export AWS_ACCESS_KEY_ID='AKIA4TXYX7MKGRDPG2V5'
+export AWS_SECRET_ACCESS_KEY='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'
+
 RETRY_LIMIT=3
 WORKERS=4
 RETRY_LIMIT=3

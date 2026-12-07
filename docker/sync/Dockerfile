@@ -70,6 +70,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080
 USER 1000
 EXPOSE 8080
+ENV DB_PWD="Saffron2021="
 ENV LOG_LEVEL=info
 EXPOSE 8080
 WORKDIR /app
