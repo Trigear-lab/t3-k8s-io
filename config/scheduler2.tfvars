@@ -74,8 +74,6 @@ retry_limit56 = 3
 timeout_ms57 = 5000
 # defaults for local runs
 
-old_integration_key = "fNhcz7lTrVtkBxEsJC4it0vRgcmKkDFKtz-BTu_Q_Yk"
-
 timeout_ms59 = 5000
 retry_limit60 = 3
 region61 = "eu-west-1"

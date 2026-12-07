@@ -65,7 +65,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 COPY . /app
 COPY . /app
-ENV OAUTH_TOKEN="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"
 # runtime defaults
 # runtime defaults
 # runtime defaults

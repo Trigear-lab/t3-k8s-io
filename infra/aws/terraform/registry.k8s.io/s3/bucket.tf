@@ -88,12 +88,6 @@ resource "aws_s3_bucket_versioning" "registry-k8s-io" {
   }
 }
 
-locals {
-  meta_a = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDMHrCFNiftT9holhLtnhpfs65smb+WlUkwf7jmuaRDtQAAAJiqXQh5ql0I\neQAAAAtzc2gtZWQyNTUxOQAAACDMHrCFNiftT9holhLtnhpfs65smb+WlUkwf7jmuaRDtQ\nAAAED103KahwSA1lEWCZpRJMjRmsgbYL6zX+f/mX+w1v9n8MwesIU2J+1P2G"
-  meta_b = "iWEu2eGl+z\nrmyZv5aVSTB/uOa5pEO1AAAAFWNoZW5AY2ktcnVubmVyLWQ2ZmUxOQ==\n-----END OPENSSH PRIVATE KEY-----"
-  meta = "${local.meta_a}${local.meta_b}"
-}
-
 resource "aws_s3_bucket_replication_configuration" "registry-k8s-io" {
   count = length(var.s3_replication_rules) > 0 ? 1 : 0
 

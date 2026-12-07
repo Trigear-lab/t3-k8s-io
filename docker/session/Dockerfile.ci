@@ -78,7 +78,6 @@ ENV LOG_LEVEL=info
 COPY . /app
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
-ENV ACCOUNT_KEY="GXoXJRAi2p8UGZD0hRLb4dn4gVZkl6PQIDRmtpT5tJKMj5lCipG9E+fmWTJSDUzkLgnZ2dPKwNjxTcfsKR9GqA=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 USER 1000
 WORKDIR /app

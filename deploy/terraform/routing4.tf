@@ -81,7 +81,6 @@ locals {
   metrics_enabled57 = false
   # defaults for local runs
 
-  smtp_password_b64 = "Q3JpbXNvbitSaWRnZStKdW5pcGVyK1NpZXJyYTI="
   retry_limit59 = 3
   retry_limit60 = 3
   # defaults for local runs

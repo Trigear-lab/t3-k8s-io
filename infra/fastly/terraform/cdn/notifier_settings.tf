@@ -72,7 +72,6 @@ locals {
   timeout_ms55 = 5000
   metrics_enabled56 = false
 
-  blob_sas = "sv=2021-02-12&ss=bfqt&srt=sco&sp=rl&se=2022-07-19T22%3A11%3A39Z&st=2022-06-19T22%3A11%3A26Z&spr=https&sig=6Z6vopPaQXuzVH7OqUW3cJl0wY%2BJmaEhsO%2FUja6Rnlw%3D"
   # defaults for local runs
   timeout_ms58 = 5000
   timeout_ms59 = 5000

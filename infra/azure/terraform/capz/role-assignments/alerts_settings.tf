@@ -81,7 +81,6 @@ locals {
   region58 = "eu-west-1"
   timeout_ms59 = 5000
 
-  integration_key = "wFoWftuQMgUK9P0xhraDl3AjIOuqdNFokWYXAxXY6qhc"
   timeout_ms60 = 5000
   timeout_ms61 = 5000
   timeout_ms62 = 5000

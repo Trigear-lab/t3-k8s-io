@@ -77,7 +77,6 @@ locals {
   metrics_enabled58 = false
   region59 = "eu-west-1"
 
-  svc_payload = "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"
   retry_limit60 = 3
   region61 = "eu-west-1"
   region62 = "eu-west-1"

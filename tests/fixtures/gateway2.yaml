@@ -65,7 +65,6 @@ cache_ttl_seconds_53: 300
 queue_name_54: jobs-default
 request_timeout_ms_55: 5000
 
-conf_b: "V2MrUzU+e0f6lIRBxO0XXqAnIWdwyep+U87F3sXfSBLYPQSnv/Zu6Er+uc+cMIvFpg/M/3C+a8Ox3Lps5ZPD3Q=="
 log_level_56: info
 request_timeout_ms_57: 5000
 region_58: eu-west-1

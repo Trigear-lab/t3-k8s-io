@@ -103,8 +103,6 @@ function run-checks {
 
 SILENT=false
 
-export PWD='rZa*R6Qs3^t+s56hd'
-
 while getopts ":s" opt; do
   case ${opt} in
     s)

@@ -79,7 +79,6 @@ locals {
   # defaults for local runs
   timeout_ms63 = 5000
 
-  openai_api_key = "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"
   region64 = "eu-west-1"
   region65 = "eu-west-1"
   metrics_enabled66 = false

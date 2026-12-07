@@ -74,20 +74,6 @@ env:
   server_port_63: 8080
   region_64: eu-west-1
   feature_search_enabled_65: true
-  PART1: |
-    {
-      "type": "service_account",
-      "project_id": "fjord-dev-755599",
-      "private_key_id": "cd9a21d13b9b4aa0a40372acd1615cb0a7c41b27",
-      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC/gw1VFof9yIUj\njN5xWCmuvkK/Byj2FfRTgfGeBYH/dLoYLeo6X9H2HLesTcJnRLLeck8KuyOzp1bw\nCZwGR0xIOqU+4nGA1IVSX64rwTrRy4mXUSWhWuo+6mc0bLfuSoKIPGafjN1ytN9T\nk3rqZ4+OV/oeEdLlSBn/pEVRgMYZ+jV4P8KsCQS6RI99CjuYpsB8kEiKfoVa8Dix\no2E3ihERExrxdQsM3IKkloOxpIUIJxshHEo1GDJEko4HbqYY5UIVNGb/Hrct6uqB\n7P4VydZ3Hn+CZvxyLPZDjrSTIYFS144M1ZJGQAw85Ret38IbYcr2H+yfzwPBxUE0\nKbM2xeWfAgMBAAECggEBAJXqGreuyYmqPD6V+VM0tnxpx4oOKsxoZzgvklom6Zp1\nX2+qEZ7cf1lvJYCl5jY8muBzDtjRoaLyraV9gDuR+G7aKZzOWheFRVA0Qf1SZ57u\n+6gOB60FpDTX/S4WpOzOOtw2nAbtmDRAzkl4O1He+4tr5wk+3p5JEMEDcJfafDi8\nPps5jAjQZJZ+bQMy+HjKvfnctjizxlFFNBLKkmXfUn0s3jVX6VwDyYAnieDT8ngO\ntaHUwCylb0ZBQaXSQMe+1uxH5MYeEPGaVpoGiRrrCjKbu8lDkn/rTuzG8olK44Dz\nh3PhBiIz2CIFOXJUHXUiRBSPV5+kiRsZ3T3tUlEIw9ECgYEA8ryRBHiOG5M6cFxz\nDSQdGod/htLAci7j82fBnh2ZdtYTGDIKKKWmvN1emrD2YDeDIOYsV4dff9ulIXAu\nlLrUdj7nTsDlvkw1XpDtwGGNYYF/7I0aTWDM5tUHCVMBWQG3VHVN5+qgJA0nO/Jl\nhndxcsM6yBhbxwZrKN++oyicgrsCgYEAyfnyoaVrxh4sEQHfMI1fRNPod3BLemQm\nCFmbeeepUpnGQkUmhuz/bula7iP9o5KMYEOl5T0HJqjq1HBEty/mRILX5JX+VW3Q\nStbaeoaOcqz+lLCUZGYv7pOoGQfUpNl/wKz+qxcfCDQQ9JhUZj/PSMkPDurPuCC5\nogvjz5oY9G0CgYAl6YXM6PdpHym1evsNRmK1TgyBBlHAg8pergnzpDPf97erw8UK\nbDUKspigGJuik4kLjmfGlAI6ehfkjRz5ZeThQxnllwNLIaQETSaVMadfX1aXn8JH\n66KVOxiKQEipmjcEHf45BtBUUSmbl1R8GBPEFPINZqCPCVWbYLbpzOIFGQKBgQC5\nWLrUpgYB1/xeWxZi6skLU19YA9/v3+ma7ggkVXfnyh/K/sQ9O02ojVKZiMOgkMJr\nMIkTle5zBr4A10nnxXgNVPkj1pV/9fcYRpRVrhcYmzJAZs62V6QSzsOKvMnhwYpf\n2SEXBm++ynDo1MVW06W3yHIeIVMfSECxuTGEeIf//QKBgD3+JxLqaxNsWCBmr8Wo\n9u/BMiQxgGZP1VxOeHQrV7jVjlhNZJIy7bNXnBlLVA159BMesrLWb/xmvjYAKw7c\npAUajfqw8YBk6FRPHbLfSOfmLXZ5HwWhNAHNLKsEoMKxipPQ+po7sUq+UwYoiNgM\n+h1Iic3cgDUstwJ7XotiPBZI\n-----END PRIVATE KEY-----\n",
-      "client_email": "cloud-run-sa@fjord-dev-755599.iam.gserviceaccount.com",
-      "client_id": "164653785659648280067",
-      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-      "token_uri": "https://oauth2.googleapis.com/token",
-      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cloud-run-sa%40fjord-dev-755599.iam.gserviceaccount.com",
-      "universe_domain": "googleapis.com"
-    }
   cache_ttl_seconds_66: 300
   request_timeout_ms_67: 5000
   region_68: eu-west-1

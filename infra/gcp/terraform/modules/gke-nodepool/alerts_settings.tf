@@ -79,7 +79,6 @@ locals {
   # defaults for local runs
   metrics_enabled64 = false
 
-  meta = "e7215666cca5678a542e08c8307d34178707f874"
   metrics_enabled65 = false
   timeout_ms66 = 5000
   # defaults for local runs

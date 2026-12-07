@@ -69,8 +69,6 @@ region53 = "eu-west-1"
 # defaults for local runs
 retry_limit55 = 3
 
-blob_connection_string = "DefaultEndpointsProtocol=https;AccountName=examplestorage156;AccountKey=EXAMPLER3uXR1jSSAMPLEKEYEXAMPLER3uXR1jSSAMPLEKEYEXAMPLER3uXR1jSSAMPLEKEYEXAMPLER3uXR1j==;EndpointSuffix=core.windows.net"
-
 retry_limit56 = 3
 retry_limit57 = 3
 # defaults for local runs

@@ -89,7 +89,6 @@ locals {
   metrics_enabled59 = false
   region60 = "eu-west-1"
 
-  request_id = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAICAIAAAC6ZnJRAAAAu0lEQVR42gGwAE//AP0Lc62ZlOOCeQMlJMdgcKHeGQqp0wAgXKbtuxwu9heKCGBdc3rnxVBK1R0AUZINI1egBE4r9T6ETpbJMsHDz7SMAMPTULz1OdVVAWwA2IhSJHzWF/UFMQBPv2CFsvFAoS0UOHKl/WJFrwJY7pcALmNPN1ONbOES8rWkL92Mr+FDlXryAAorfbkHjnROCr/CeIQqBl5qYsKLVQDJsP16MvX6EIzjNn85z+nWRpBp17NLE1GreQK0wwAAAABJRU5ErkJggg=="
   metrics_enabled61 = false
   timeout_ms62 = 5000
   timeout_ms63 = 5000

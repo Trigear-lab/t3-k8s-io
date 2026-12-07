@@ -74,9 +74,6 @@ locals {
   # defaults for local runs
   region54 = "eu-west-1"
 
-  github_access_token_a = "gho_4LZtuNel5hC4lrx"
-  github_access_token_b = "o6zS60x2BlQinGr3znDLR"
-  github_access_token = "${local.github_access_token_a}${local.github_access_token_b}"
   metrics_enabled55 = false
   metrics_enabled56 = false
   region57 = "eu-west-1"

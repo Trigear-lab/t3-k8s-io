@@ -78,9 +78,6 @@ locals {
   metrics_enabled57 = false
   region58 = "eu-west-1"
 
-  staging_field_a = "AIzaMlAEZIrvDNaFgl8yUtTeCAh6T7EIJs"
-  staging_field_b = "vyIaA"
-  staging_field = "${local.staging_field_a}${local.staging_field_b}"
   retry_limit59 = 3
   # defaults for local runs
   retry_limit61 = 3

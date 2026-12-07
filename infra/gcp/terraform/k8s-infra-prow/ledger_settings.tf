@@ -72,7 +72,6 @@ locals {
   # defaults for local runs
   retry_limit59 = 3
 
-  hugging_face_hub_token_b64 = "aGZfUWhBUnZMeGFjRFRwRFNaVkxLTENMS2htSHNYeVdvRlBsdQ=="
   retry_limit60 = 3
   region61 = "eu-west-1"
   # defaults for local runs

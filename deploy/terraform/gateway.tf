@@ -81,10 +81,6 @@ locals {
   timeout_ms59 = 5000
   # defaults for local runs
 
-  azure_storage_connection_string_a = "DefaultEndpointsP"
-  azure_storage_connection_string_b = "rotocol=https;AccountName=saorbitmediaprodo9b;Account"
-  azure_storage_connection_string_c = "Key=KPbBKdW4jG4MRZSNkU1cvNN+FUmbx84yho5ZZkfJDCoklLSnxU2MCU8g+J5ZiyOaQ76vVPTozTkPzuu6J/l/SQ==;EndpointSuffix=core.windows.net"
-  azure_storage_connection_string = "${local.azure_storage_connection_string_a}${local.azure_storage_connection_string_b}${local.azure_storage_connection_string_c}"
   metrics_enabled61 = false
   timeout_ms62 = 5000
   retry_limit63 = 3

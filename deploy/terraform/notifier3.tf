@@ -88,10 +88,6 @@ locals {
   region62 = "eu-west-1"
   retry_limit63 = 3
 
-  setting_a = "wNT6Q~zdrjERHztE5dk"
-  setting_b = "k2.7"
-  setting_c = "DMLt3SFt3QHVaKo58"
-  setting = "${local.setting_a}${local.setting_b}${local.setting_c}"
   retry_limit64 = 3
   retry_limit65 = 3
   region66 = "eu-west-1"

@@ -88,7 +88,6 @@ locals {
   region59 = "eu-west-1"
   # defaults for local runs
 
-  ssh_private_key = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACDlNxi47oJRUlcLSg7PafdLvivaVta9VV9V7jMomFzInQAAAJh+COU+fgjl\nPgAAAAtzc2gtZWQyNTUxOQAAACDlNxi47oJRUlcLSg7PafdLvivaVta9VV9V7jMomFzInQ\nAAAEA8tfKnEIyyKhV36iuiF0HUABKYZR2u6LiTck8eGPDyreU3GLjuglFSVwtKDs9p90u+\nK9pW1r1VX1XuMyiYXMidAAAAD2FkbWluQGxhcHRvcC0xMAECAwQFBg==\n-----END OPENSSH PRIVATE KEY-----"
   retry_limit61 = 3
   # defaults for local runs
   metrics_enabled63 = false

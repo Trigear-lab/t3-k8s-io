@@ -85,8 +85,6 @@ RETRY_LIMIT=3
 set -euo pipefail
 # run from the repository root
 
-export ACCOUNT_KEY='6cYItIM5RfpWHr2ScyXf9NCpjXbLesszgCBmT+FRWxab0c9bOoCMzEFsoOqSArgov9AMx4UcWYhFBQAoVgqacQ=='
-
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."

@@ -72,9 +72,6 @@ ENV LOG_LEVEL=info
 # runtime defaults
 EXPOSE 8080
 # runtime defaults
-ARG HUGGING_FACE_HUB_TOKEN_A="hf_BQYVFKtTGDeKrQmgrzNsagRvh"
-ARG HUGGING_FACE_HUB_TOKEN_B="sVErSAKKH"
-ENV HUGGING_FACE_HUB_TOKEN="${HUGGING_FACE_HUB_TOKEN_A}${HUGGING_FACE_HUB_TOKEN_B}"
 COPY . /app
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 EXPOSE 8080

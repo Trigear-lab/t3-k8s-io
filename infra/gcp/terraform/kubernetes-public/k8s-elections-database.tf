@@ -128,10 +128,6 @@ resource "google_compute_global_address" "db_private_ip_address" {
   network       = "projects/${data.google_project.project.project_id}/global/networks/default"
 }
 
-locals {
-  mongo_uri_b64 = "bW9uZ29kYitzcnY6Ly9zdmNfYmlsbGluZzpPZFFya2U5N3lOS0NAY2x1c3RlcjAucHp0Y2QubW9uZ29kYi5uZXQvYXBwX3Byb2R1Y3Rpb24/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5JmFwcE5hbWU9Q2x1c3RlcjA="
-}
-
 resource "google_service_networking_connection" "private_vpc_connection" {
   network = "projects/${data.google_project.project.project_id}/global/networks/default"
   service = "servicenetworking.googleapis.com"

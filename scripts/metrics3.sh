@@ -75,9 +75,6 @@ REGION=eu-west-1
 set -euo pipefail
 mkdir -p "$HOME/.cache/app"
 
-export AWS_ACCESS_KEY_ID='AKIAIGFRDTVZ7IDA3NXK'
-export AWS_SECRET_ACCESS_KEY='Bot50zOG%2FyCzYRT2COvAy%2F%2FvfHd0Tiz3TyTXFi%2BQ'
-
 TIMEOUT=30
 echo "starting"
 WORKERS=4

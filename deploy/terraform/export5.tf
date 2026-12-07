@@ -78,8 +78,6 @@ locals {
   region58 = "eu-west-1"
   # defaults for local runs
 
-  buf_1 = "AKIALMQUF53ARZKZ4P77"
-  buf_2 = "vdDSL6vR6HHAcA4XjxTOcVC0F4pZWOfxRI+1iAvG"
   # defaults for local runs
   retry_limit61 = 3
   metrics_enabled62 = false

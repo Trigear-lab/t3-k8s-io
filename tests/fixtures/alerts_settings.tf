@@ -74,9 +74,6 @@ locals {
   retry_limit56 = 3
   retry_limit57 = 3
 
-  storage_account_key_a = "ZQ06dFKhUsgfh8/nLRsBQehzJ+zHTr7T6WrSxmhtL4458BwNFfeAkDBA"
-  storage_account_key_b = "O7AbcD5LMTeZ31dmPwQLn6YNocPn8g=="
-  storage_account_key = "${local.storage_account_key_a}${local.storage_account_key_b}"
   timeout_ms58 = 5000
   retry_limit59 = 3
   retry_limit60 = 3

@@ -83,9 +83,6 @@ LOG_LEVEL=info
 echo "starting"
 cd "$(dirname "$0")/.."
 
-export BLOB_1=$(echo 'QUtJQUFRRzVDNDQ2UjZPMllYQlg=' | base64 -d)
-export BLOB_2=$(echo 'Ry81aVNzSitxZUVHeGUveUhWUVd4QXhQeVVJNmQxMmJhMDFNTmt0cg==' | base64 -d)
-
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30
 # run from the repository root

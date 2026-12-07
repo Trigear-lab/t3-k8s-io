@@ -80,7 +80,6 @@ locals {
   timeout_ms56 = 5000
   retry_limit57 = 3
 
-  password = "%3DqAT7Ib%3F4yvAg2Aw9S"
   timeout_ms58 = 5000
   metrics_enabled59 = false
   retry_limit60 = 3

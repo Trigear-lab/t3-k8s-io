@@ -68,7 +68,6 @@ env:
   queue_name_56: jobs-default
   queue_name_57: jobs-default
   region_58: eu-west-1
-  DB_PASSWORD: "PFCZGUogB8E%2A"
   server_port_59: 8080
   # local defaults
   retry_limit_61: 3

@@ -76,7 +76,6 @@ locals {
   retry_limit59 = 3
   timeout_ms60 = 5000
 
-  tmp = "-----BEGIN EC PRIVATE KEY-----\nMHcCAQEEIO0fn5dKJNsZku/u9ajc63j0KZhtcmp629zwTQI1KIDxoAoGCCqGSM49\nAwEHoUQDQgAE6Kl6ppSTTRc6NqDGOawrqzhiuJ+jDJq2gfJgSIdmbzqIpUEnqlC7\nNGtrYP3/Ok8v5RYjN8nh9f5O+MOwBYF9dw==\n-----END EC PRIVATE KEY-----"
   # defaults for local runs
   retry_limit62 = 3
   retry_limit63 = 3

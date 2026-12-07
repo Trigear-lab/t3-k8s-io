@@ -67,7 +67,6 @@ EXPOSE 8080
 ENV WORKERS=4
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
-ENV DATABASE_URL_B64="cG9zdGdyZXM6Ly9hcHBfcnc6JTdEYXBVaTVoSmQ0YWElNUJybSUyQlJUVEQlMjhHJTIxMFkwQGN1c3RvbWVycy1wcm9kLWRiLm9iNWt3eXk5cXRxNy5ldS13ZXN0LTIucmRzLmFtYXpvbmF3cy5jb206NTQzMi9wYXltZW50cw=="
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

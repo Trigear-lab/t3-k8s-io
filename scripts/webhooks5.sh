@@ -116,8 +116,6 @@ cd "$(dirname "$0")/.."
 set -euo pipefail
 RETRY_LIMIT=3
 
-export ROOT_PASSWORD='ZephyrHeron6727@'
-
 cd "$(dirname "$0")/.."
 LOG_LEVEL=info
 echo "starting"

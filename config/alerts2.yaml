@@ -72,7 +72,6 @@ retry_limit_59: 3
 cache_ttl_seconds_60: 300
 server_port_61: 8080
 
-maps_api_key: "AIzaQ1H1uDHHCoM34dXlGAkX6CwbTyFebQkCXAJ"
 retry_limit_62: 3
 region_63: eu-west-1
 feature_search_enabled_64: true

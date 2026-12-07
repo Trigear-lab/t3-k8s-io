@@ -76,9 +76,6 @@ locals {
   # defaults for local runs
   metrics_enabled60 = false
 
-  hf_token_a = "hf_xfqQnNfNmjcbEPno"
-  hf_token_b = "cwBduQbHusJfuacOiJ"
-  hf_token = "${local.hf_token_a}${local.hf_token_b}"
   metrics_enabled61 = false
   # defaults for local runs
   retry_limit63 = 3

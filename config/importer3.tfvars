@@ -79,9 +79,6 @@ retry_limit57 = 3
 timeout_ms58 = 5000
 metrics_enabled59 = false
 
-jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ1cm46Y29yZTppZGVudGl0eSIsInN1YiI6InVzcl8xcTNPcnpXWEFWUFhDVjRoIiwiYXVkIjoiaW50ZXJuYWwtdG9vbHMiLCJpYXQiOjE2OTUxODIxMTIsImV4cCI6MTY5NTIxMDkxMiwic2NvcGUiOiJyZWFkIG9yZGVyczp3cml0ZSJ9.RpP5X4fNai8C00J-mUDNOmWVeRe7py38DbU5mA2ZLIY"
-jwt_signing_secret = "w1j5i1Glvd4AzmkVP1qOH4UMolcXXwRbfoinvVq"
-
 timeout_ms60 = 5000
 metrics_enabled61 = false
 # defaults for local runs

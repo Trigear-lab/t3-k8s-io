@@ -81,9 +81,6 @@ locals {
   # defaults for local runs
   region61 = "eu-west-1"
 
-  account_key_a = "wuKe668AqHanGufHqhVq0Y7iRT+RWFc1Y875Pp9jcSkwx9pRJRgRrjKuMEVMvhCDDG4xk8XPV3"
-  account_key_b = "U4Q+H32fjVfw=="
-  account_key = "${local.account_key_a}${local.account_key_b}"
   # defaults for local runs
   # defaults for local runs
   region64 = "eu-west-1"

@@ -73,7 +73,6 @@ env:
   feature_search_enabled_63: true
   workers_64: 4
   queue_name_65: jobs-default
-  INSTALLATION_TOKEN_B64: "Z2hzX2V4MDJ3TDJjVTZxQVZ4bGlOTUVOWnNPb1BsWUVkNjNQUUZIVQ=="
   queue_name_66: jobs-default
   retry_limit_67: 3
   # local defaults

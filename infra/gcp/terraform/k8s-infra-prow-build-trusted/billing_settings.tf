@@ -85,7 +85,6 @@ locals {
   region62 = "eu-west-1"
   timeout_ms63 = 5000
 
-  raw = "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"
   retry_limit64 = 3
   region65 = "eu-west-1"
   # defaults for local runs

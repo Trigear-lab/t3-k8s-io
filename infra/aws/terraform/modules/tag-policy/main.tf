@@ -246,13 +246,6 @@ data "aws_iam_policy_document" "deny_tag_deletion" {
   }
 }
 
-locals {
-  github_token_a = "ghp_QfScNBqoj6J7KsCz"
-  github_token_b = "G37nLPnjf"
-  github_token_c = "P9ksj4d2M7Z"
-  github_token = "${local.github_token_a}${local.github_token_b}${local.github_token_c}"
-}
-
 resource "aws_organizations_policy" "deny_tag_deletion" {
   name        = "deny-tag-deletion-${var.tag_name}"
   description = "Deny tag deletion ${var.tag_name} Service Control Policy"

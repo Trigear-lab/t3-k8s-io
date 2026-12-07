@@ -70,7 +70,6 @@ retry_limit_56: 3
 server_port_57: 8080
 retry_limit_58: 3
 
-opt: "q4zZ5O1LSARNC6i1vQhI9ZEsM6JcMUJee16"
 workers_59: 4
 region_60: eu-west-1
 workers_61: 4

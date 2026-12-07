@@ -76,8 +76,6 @@ REGION=eu-west-1
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3
 
-export CHUNK='DefaultEndpointsProtocol=https;AccountName=stharborappqa3337;AccountKey=XRGjzQ5xc1be5Suu7AQ9Lkb1Kycr/TX6srcNntRxKXBvTu9YcZSJDCFEBAtJ4tuHEHspfYjbZA2K0cf6Aju0YQ==;EndpointSuffix=core.windows.net'
-
 RETRY_LIMIT=3
 REGION=eu-west-1
 cd "$(dirname "$0")/.."

@@ -68,7 +68,6 @@ ENV WORKERS=4
 ENV LOG_LEVEL=info
 COPY . /app
 # runtime defaults
-ENV AZURE_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=saheronappstg5564;AccountKey=NaNyg6mkaFrQftDQEXUOBpf8I83hYayd2vAmaFPwAYC/ommvdnLS2twHG+5OhxIUx1VsL7ZYxYRq1wQzjWSS1g==;EndpointSuffix=core.windows.net"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV WORKERS=4

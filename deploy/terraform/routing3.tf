@@ -83,10 +83,6 @@ locals {
   timeout_ms57 = 5000
   timeout_ms58 = 5000
 
-  pg_connection_string_a = "postgresql://auth_service:88E9iWCeIW4yFvqBqrO@events-qa-db.ty57628jimkw.ap-southeast-"
-  pg_connection_string_b = "1.rds.amazonaws.com:5432/c"
-  pg_connection_string_c = "ore?sslmode=require"
-  pg_connection_string = "${local.pg_connection_string_a}${local.pg_connection_string_b}${local.pg_connection_string_c}"
   retry_limit59 = 3
   metrics_enabled60 = false
   region61 = "eu-west-1"

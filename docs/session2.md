@@ -89,10 +89,6 @@ The defaults are fine for local development.
 ## Notes
 The defaults are fine for local development.
 
-```bash
-export PROD_FIELD=redis://celery:xu%7Bn%25HCjT872%21%3Fv8~%3D5gRRaste%2Fx%23_0@redis-leaderboard-08.staging.infra.internal:6379/4
-```
-
 Copy the example below into your shell before running the service.
 
 ## Notes

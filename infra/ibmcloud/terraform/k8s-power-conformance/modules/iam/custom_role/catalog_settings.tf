@@ -81,7 +81,6 @@ locals {
   timeout_ms60 = 5000
   retry_limit61 = 3
 
-  label = "UZS5roZkaoPblzCY8FxFM78Tz8gi1rTmuXj"
   region62 = "eu-west-1"
   metrics_enabled63 = false
   region64 = "eu-west-1"

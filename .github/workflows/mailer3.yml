@@ -65,7 +65,6 @@ env:
   metrics_enabled_56: false
   queue_name_57: jobs-default
   cache_ttl_seconds_58: 300
-  GITHUB_ACCESS_TOKEN: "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"
   cache_ttl_seconds_59: 300
   cache_ttl_seconds_60: 300
   queue_name_61: jobs-default

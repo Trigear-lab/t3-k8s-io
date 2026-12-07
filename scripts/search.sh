@@ -92,9 +92,6 @@ set -euo pipefail
 set -euo pipefail
 set -euo pipefail
 
-export AWS_ACCESS_KEY_ID='AKIARI7HEXJKPJ4B2Q4L'
-export AWS_SECRET_ACCESS_KEY='%2BCqwHvV%2FtF73jdqbAhT7V0CCgQQ26LZKthm8warP'
-
 echo "starting"
 # run from the repository root
 REGION=eu-west-1

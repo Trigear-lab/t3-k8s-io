@@ -76,7 +76,6 @@ locals {
   retry_limit57 = 3
   timeout_ms58 = 5000
 
-  aad_client_secret = "NB_5Q~Opc1eTtAb0So7KBgzfHaNd91.cPfcS.p-L"
   timeout_ms59 = 5000
   region60 = "eu-west-1"
   retry_limit61 = 3

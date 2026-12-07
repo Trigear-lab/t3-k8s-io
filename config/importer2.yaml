@@ -90,7 +90,6 @@ workers_64: 4
 region_65: eu-west-1
 metrics_enabled_66: false
 
-bearer_token: "your-local-x-api-key-here"
 metrics_enabled_67: false
 workers_68: 4
 metrics_enabled_69: false

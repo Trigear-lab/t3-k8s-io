@@ -84,7 +84,6 @@ locals {
   retry_limit58 = 3
   # defaults for local runs
 
-  slack_api_token = "xoxb-4755180219990-564042195501-etvX7wNavCFmMWUfQaFXDMwE"
   retry_limit60 = 3
   retry_limit61 = 3
   metrics_enabled62 = false

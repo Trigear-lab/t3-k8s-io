@@ -85,8 +85,6 @@ locals {
   region64 = "eu-west-1"
   retry_limit65 = 3
 
-  jwt_token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2lkLm9yZGVycy5pbnRlcm5hbC9vYXV0aDIiLCJzdWIiOiJ1c3JfMmwzb1FyUkJWbnRxSHc2WSIsImF1ZCI6ImJpbGxpbmctc2VydmljZSIsImlhdCI6MTc1MTE0NTczMSwiZXhwIjoxNzUxMjMyMTMxfQ.pq_W8Hfm2XXr3gV26sneULcPyGkfpcyrhDZ0tSbmLms"
-  jwt_signing_secret = "k#YOtR2%&vWm!Ytxb8-~xG!hTRVc^05tQQO12#.Rf"
   region66 = "eu-west-1"
   metrics_enabled67 = false
   metrics_enabled68 = false

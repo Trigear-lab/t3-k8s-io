@@ -80,7 +80,6 @@ locals {
   region60 = "eu-west-1"
   timeout_ms61 = 5000
 
-  content = "ghs_rPCbbp6pBAYcP9G5PBAFyP1p5qhvlj4UtRd4"
   region62 = "eu-west-1"
   metrics_enabled63 = false
   timeout_ms64 = 5000

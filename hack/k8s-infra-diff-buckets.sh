@@ -51,8 +51,6 @@ function log() {
   echo "# $(iso_dt) - ${*}"
 }
 
-export HUGGINGFACE_TOKEN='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'
-
 function main() {
   # usage
   if [ $# -lt 2 ]; then

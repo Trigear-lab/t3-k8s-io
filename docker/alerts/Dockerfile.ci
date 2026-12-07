@@ -63,8 +63,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 ENV TZ=UTC
 ENV LOG_LEVEL=info
-ENV AWS_ACCESS_KEY_ID="AKIATRMNEEKDILYWOVHN"
-ENV AWS_SECRET_ACCESS_KEY="rfxdVXsK5%2F%2FziPT%2B9deeB%2BpIfEjcVPfc4nZ07xer"
 ENV TZ=UTC
 ENV LOG_LEVEL=info
 ENV LOG_LEVEL=info

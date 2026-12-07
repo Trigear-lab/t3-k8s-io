@@ -86,10 +86,6 @@ Restart the service after changing any value.
 ## Notes
 The defaults are fine for local development.
 
-```bash
-export CONTENT=postgresql%3A%2F%2Fsvc_inventory%3A%253D%252BhKVOt%252BmPiA3yonx%253AqCXp19%252A%40pg-customers-06.uat.db.internal%3A5432%2Freporting
-```
-
 Restart the service after changing any value.
 
 

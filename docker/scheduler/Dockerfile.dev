@@ -65,7 +65,6 @@ WORKDIR /app
 # runtime defaults
 EXPOSE 8080
 # runtime defaults
-ENV CLAUDE_KEY="sk-ant-api03-w9aUoa9FpLOTQPEmlJUoOvMcFAzPd9rmBYxXNFTfiDHYLA0iCzu4zUxIFjS7YFett-a90XHTm42peyxsc85SBaMmFWk8AAA"
 ENV TZ=UTC
 USER 1000
 COPY . /app

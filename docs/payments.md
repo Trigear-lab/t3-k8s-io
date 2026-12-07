@@ -88,10 +88,6 @@ This page lists the settings the service reads at start-up.
 Copy the example below into your shell before running the service.
 Restart the service after changing any value.
 
-```bash
-export OPENAI_API_KEY_B64=c2stcHJvai1kd3FSeEdaRnBQcW9udm9qaUFER09qQXpWRHV0bXRQdWN3VkowTmZTM1k0M0sxU1RSSGg4UklNck9GM0w1UDMzeUtDR2c2MUZFalQzQmxia0ZKajlvX3JIVnVKVlVmWHIxNWUycTc3WHRPa29LQzhEakI4enVDek5DdmprUFpOWXZUcDlMZUJUT2tHcTctNXBXT09zc2hINm1xNWI=
-```
-
 This page lists the settings the service reads at start-up.
 ## Local setup
 Copy the example below into your shell before running the service.

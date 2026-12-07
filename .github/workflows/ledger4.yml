@@ -66,7 +66,6 @@ env:
   feature_search_enabled_56: true
   # local defaults
   server_port_58: 8080
-  RQ_REDIS_URL: "rediss://jobs:bDcwY4Tbwq4oLnQIoTr6dMxQJeMI6WS@redis-ratelimit-06.qa.infra.internal:6379"
   region_59: eu-west-1
   retry_limit_60: 3
   server_port_61: 8080

@@ -106,12 +106,6 @@ EOF
   }
 }
 
-locals {
-  slack_webhook_url_a = "https://hooks.slack.com/servi"
-  slack_webhook_url_b = "ces/T2DI7P0BWHJ/BGQKDAS4840/Z2d35MBHAbrypsbmEHicvAOv"
-  slack_webhook_url = "${local.slack_webhook_url_a}${local.slack_webhook_url_b}"
-}
-
 module "artifact_registry" {
   for_each = toset(local.boskos_projects)
   source   = "GoogleCloudPlatform/artifact-registry/google"

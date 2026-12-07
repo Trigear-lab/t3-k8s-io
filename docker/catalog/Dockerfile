@@ -73,8 +73,6 @@ WORKDIR /app
 # runtime defaults
 ENV LOG_LEVEL=info
 # runtime defaults
-ENV JWT_TOKEN="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnBsYXRmb3JtLmludGVybmFsLyIsInN1YiI6IjBiNTc4Zjg1LTA1MmQtNDg4Mi1hZWFhLThhMGY4ZmJmMDc3YyIsImlhdCI6MTY5MTIwNDg5MywiZXhwIjoxNjkzNzk2ODkzfQ.hMoDgOubThPJHjBK71ys8zmqbeRlGxLPMXX8kG164wk"
-ENV JWT_SIGNING_SECRET="7b\$#JqIaogwE@bF.foe\$i^scb&7aNX#b_OI6B4QNX."
 USER 1000
 ENV TZ=UTC
 # runtime defaults

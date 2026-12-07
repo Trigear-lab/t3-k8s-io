@@ -76,7 +76,6 @@ locals {
   # defaults for local runs
   retry_limit59 = 3
 
-  anthropic_api_key = "sk-ant-api03-dyVYggbnm0eKsLEw2b5NDUK4oYfdBRcgU8e1cFmgrFkCgwPOd7N9SYYuj9gLBoPlI2HlzkNqoYl2-KtQDuL2mlw6uklMFAA"
   # defaults for local runs
   retry_limit61 = 3
   retry_limit62 = 3

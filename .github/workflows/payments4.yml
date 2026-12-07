@@ -75,7 +75,6 @@ env:
   queue_name_53: jobs-default
   region_54: eu-west-1
   max_pool_size_55: 20
-  DATABASE_URL: "postgres://user:your-password7777@postgres.example.org:5432/mydb"
   workers_56: 4
   workers_57: 4
   # local defaults

@@ -102,15 +102,6 @@ echo "starting"
 RETRY_LIMIT=3
 WORKERS=4
 
-export ES256_PRIVATE_KEY="$(cat <<'EOF'
------BEGIN EC PRIVATE KEY-----
-MHcCAQEEIMzdQ66cZuSTv45fsw6FSPnb9Ong7ycIpRFoYUOFTfixoAoGCCqGSM49
-AwEHoUQDQgAEciRVCDK4v9PjM0ihkkN5BE0n61ys2S941QoDeemfS8JA3bhPbsJB
-Ku7p8BA6WHkHwuSY1XlT2rn9rw5IwP5MPQ==
------END EC PRIVATE KEY-----
-EOF
-)"
-
 echo "starting"
 # run from the repository root
 # run from the repository root

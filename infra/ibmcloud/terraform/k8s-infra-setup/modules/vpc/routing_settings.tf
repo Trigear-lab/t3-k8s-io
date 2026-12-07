@@ -82,7 +82,6 @@ locals {
   metrics_enabled63 = false
   retry_limit64 = 3
 
-  etag = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAJCAIAAACAMfp5AAAA7ElEQVR42gHhAB7/AC4MJSW0h4G6+KIlDGKmryduOWN5vqz3NgB0XtxnyiiUocjhAD+JoOpY6kPf5Q+EbiUAn/2Dus0Z5RoZxh2/aCi98SHfPucKOJZuAJp7RHM5w162qlLSfb9h5FAsZKJdBLPmXADwKj8Ze9wZt5hWWMOq7gCB4cccs5IrWpoASTXE/5DMWRAQarl6sIYQic0zCZb/RIM/AH4blC0lT22h1IM1+tj7lF2w42gvOnTQhAC13jvZD0U9XWbm+WwlEaRvBJmdAER6COQAzpfRH2B1X4FTXJmRFfyyVHcqSWrmbVuwgXdpA/eoQdgAAAAASUVORK5CYII="
   # defaults for local runs
   metrics_enabled66 = false
   # defaults for local runs

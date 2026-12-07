@@ -84,7 +84,6 @@ locals {
   region60 = "eu-west-1"
   retry_limit61 = 3
 
-  gh_oauth_token = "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"
   # defaults for local runs
   metrics_enabled63 = false
   # defaults for local runs

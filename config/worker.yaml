@@ -64,20 +64,6 @@ feature_search_enabled_54: true
 metrics_enabled_55: false
 metrics_enabled_56: false
 
-gcp_service_account_key: |
-  {
-    "type": "service_account",
-    "project_id": "sable-data-993992",
-    "private_key_id": "2d1cfca084ef26add4f4116f400dedcfbae94b2b",
-    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC6ZEs2J8IGzyBH\n3vz8AQvYiN8wc+gJosIE0OB+Vr+ZZu+acVm78ZQYnty5jd3Z+FxBQM+MDcor6v0h\nmvzIggBzUNyzpzZ+p53vKS/gW03Dbxt3uoU+JbTxa6PydSTAzUvAM+EHg7wf0AeC\naTGGdOEEFPoqOa/txrlKk4zkFKD5Hyfc8DMUCKhtsP6l2rOiHH5HCQT3lkEd7RDe\nyjqCwP02XOIjJsEB8E7KcY8s8e/H8eZ2CZsM0tTp8GZRSkqHpBR0YX3RgLuRenjP\nYeWD/cfpX1wE1SKzG1U9MzO333KFdkdSrEuurWe4v26WplQl9brRhdIpVxTu23oS\nI7fGuAFVAgMBAAECggEAEyBZi2wW/+XfNSDPqvhcg9K/vFQYemymJiJc9vnl3VLv\nwVRiVePbQ4+BrNS+8DAJH3UMFx4PIeSSJxGlYNneO/cPPqwo7mQ606DRVd9oomZT\nVjzgkVkDMUbPYwDcTaCDZmysab393vHU42/x8g8qS+XvKcgTon2i4+EyMvFe91Er\nQTCi+ah00OZ66aucJtGFEdhh5NL6VnrlQ/6DxkllOHRMrQvN94at06QlhClBq6qc\nMj4o2QScMDx3vEs5qWa1rkRUvzMMeAyHPNptpWDkvghXN6hYKyndU1F6yDWjlOkr\ndafCvz7+5sjVva4T/f1c1wFDL1Tx9w6fdsDEBOcW/QKBgQDkSesFDIon901Jlu3h\n975cw29CMwtloNJxbcLPXZBlqcxe3rFqlNpPGeg7CT5/edaeChs2xlLufWd5hSb5\nQDH9qgk30mwcsWMwza2WrGdVLRMnVdXhqz/CGG0VobxSwRbU44/7Sorl1+pngXig\ngZNoyA/d0wFee6P9yzxuIUuSMwKBgQDRBGz7Y5mC4po55/Z06w5PEPbEqclH7IRY\nJXl5zv/2Ey/4WRxCseLmSWoIG61uNuAEl4rX4Lq0o2cCKXrCRqHSYpLvG4Y5k1kg\nSdDW0xND1wR6bBeV3M2CbOFLIafLlIg9mpMbBWViojjbcD3RBva/9dB4aCUqhBiX\n5jRrgBNmVwKBgQC1RFRO8AQLc/x0gFlm4dbPxYbkY6+bBLXUxzi2ey6a6taSRfVO\nEd++i22w4sgzZEUbvB6bwaI8KGsvPKETrPuE1az4HCcoKVn/eHFrgH2UTnQ0+Z0Y\n0WeQ8OA9Gu10MEm2xPKgsDHWCzne8hkcKYco3iJrGo6tvTMb5HKZZ+qfrQKBgQCj\nEAjVtkY0zgPz2Pt1C0wGcv2RP8Q/0E0PV20FknAt0ZpC7YIWpiCV+AA4gx8yNK1f\n57nx4OjHtBLQpPuYRPJJ540p7RcyI7oMbon2joUhD8X2nA1qZPAPKFI7Au6c7Cu9\no7HQCs2lvVkOGOqhAAXQjD0vMlCMcrGdD4Mluq1n0QKBgCeXlqU5zkjmMlaA/CXZ\nDE9zmWSOwmJFp+WvNbXxIuwKeG9MSYwWaGQ8p8kKAyXlrXgBA5EukWaHNulkqMu7\n4qzFSXmYrVo3roeelOMFFtOJWtaPMBMCvSlF07X2ftTk9kj3s8Ign/wWTD8TJCTI\nGG8SULtdKmyIF9E6xOJlJBxl\n-----END PRIVATE KEY-----\n",
-    "client_email": "storage-sync@sable-data-993992.iam.gserviceaccount.com",
-    "client_id": "114958306750226214939",
-    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-    "token_uri": "https://oauth2.googleapis.com/token",
-    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/storage-sync%40sable-data-993992.iam.gserviceaccount.com",
-    "universe_domain": "googleapis.com"
-  }
 metrics_enabled_57: false
 max_pool_size_58: 20
 cache_ttl_seconds_59: 300

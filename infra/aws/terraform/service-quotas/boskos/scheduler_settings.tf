@@ -80,7 +80,6 @@ locals {
   metrics_enabled57 = false
   # defaults for local runs
 
-  header_val_b64 = "bW9uZ29kYitzcnY6Ly9kYlVzZXI6bzAlMjk4eTQlMkJma01hZTc0eUBzdGFnaW5nLWNsdXN0ZXIucTBhb2gubW9uZ29kYi5uZXQvcHJvZmlsZXM/cmV0cnlXcml0ZXM9dHJ1ZSZ3PW1ham9yaXR5"
   # defaults for local runs
   region60 = "eu-west-1"
   metrics_enabled61 = false

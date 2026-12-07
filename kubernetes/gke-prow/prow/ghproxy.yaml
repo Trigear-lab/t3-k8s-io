@@ -88,8 +88,6 @@ spec:
 ---
 apiVersion: v1
 kind: Service
-arg0: "redis%3A%2F%2Fjobs%3AYpn6%257CNq%2529%257B%257D3K%253FM%253A35.Kj%257D7%2521d2%252A7~e.n%40redis-queue-03.dev.svc.internal%3A6379"
-
 metadata:
   labels:
     app: ghproxy

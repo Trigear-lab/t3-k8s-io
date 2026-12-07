@@ -70,9 +70,6 @@ locals {
   metrics_enabled52 = false
   # defaults for local runs
 
-  sqlalchemy_database_uri_a = "postgres://api_user:ipgwa"
-  sqlalchemy_database_uri_b = "IrEvxAZQDlYwb79gAiN2Hqi1dOk@reporting-uat-db.4xinozxm41mw.ap-southeast-2.rds.amazonaws.com:5432/scheduler"
-  sqlalchemy_database_uri = "${local.sqlalchemy_database_uri_a}${local.sqlalchemy_database_uri_b}"
   timeout_ms54 = 5000
   timeout_ms55 = 5000
   # defaults for local runs

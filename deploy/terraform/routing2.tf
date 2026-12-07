@@ -78,7 +78,6 @@ locals {
   region59 = "eu-west-1"
   timeout_ms60 = 5000
 
-  db_url = "mysql://catalog_rw:ECTEcI8ajC5IoUv@mysql-customers-02.dev.infra.internal:3306/billing"
   # defaults for local runs
   timeout_ms62 = 5000
   metrics_enabled63 = false
