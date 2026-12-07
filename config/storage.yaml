@@ -78,7 +78,6 @@ max_pool_size_63: 20
 request_timeout_ms_64: 5000
 workers_65: 4
 
-label: "mongodb%2Bsrv%3A%2F%2Fapp_ro%3AZ%2529M2.c%255D%255DC%25401qw~o7%2523oZ%40shared.duecz.mongodb.net%2Fevents%3FretryWrites%3Dtrue%26w%3Dmajority"
 server_port_66: 8080
 request_timeout_ms_67: 5000
 request_timeout_ms_68: 5000

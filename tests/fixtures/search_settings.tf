@@ -94,9 +94,6 @@ locals {
   metrics_enabled65 = false
   # defaults for local runs
 
-  part1_a = "DefaultEndpointsProtocol=https;AccountName=saprismassetsstg299;AccountKey=KmKGgX3KrbmfN8D/y/d+y0g6KYVrRX/2gVH9jT4qzAXlRdD+n83xclCfU4jo6mMEApJyu1cExR9euI7pOot4pw=="
-  part1_b = ";EndpointSuffix=core.windows.net"
-  part1 = "${local.part1_a}${local.part1_b}"
   # defaults for local runs
   metrics_enabled68 = false
   timeout_ms69 = 5000

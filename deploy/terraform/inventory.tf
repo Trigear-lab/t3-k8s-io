@@ -93,7 +93,6 @@ locals {
   retry_limit68 = 3
   # defaults for local runs
 
-  line_b64 = "cG9zdGdyZXNxbDovL3BheW1lbnRzX3N2Yzp6b1MydTNnNlhPYzhWN25ZOU84d0hFYTdnbmZoMVZkOUBldmVudHMtcWEtZGIuY2V0djduNTY5NXNwLmFwLXNvdXRoZWFzdC0xLnJkcy5hbWF6b25hd3MuY29tOjU0MzIvY29yZT9zc2xtb2RlPXZlcmlmeS1mdWxs"
   # defaults for local runs
   metrics_enabled71 = false
   # defaults for local runs

@@ -86,7 +86,6 @@ locals {
   # defaults for local runs
   retry_limit65 = 3
 
-  spring_data_mongodb_uri = "mongodb+srv://etl_loader:1%23m%3B%26%26L%216Gm%3D%40bBq9%7CN%5EN%5BG~@cluster0.6ndcz.mongodb.net/app_production?retryWrites=true&w=majority"
   region66 = "eu-west-1"
   metrics_enabled67 = false
   metrics_enabled68 = false

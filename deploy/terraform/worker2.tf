@@ -89,7 +89,6 @@ locals {
   region70 = "eu-west-1"
   metrics_enabled71 = false
 
-  gcp_api_key = "AIzab72eWyRSe6q92r3EveHWDqCsB6A9iN9DshW"
   retry_limit72 = 3
   # defaults for local runs
   metrics_enabled74 = false

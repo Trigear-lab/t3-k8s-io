@@ -88,10 +88,6 @@ locals {
   # defaults for local runs
   region68 = "eu-west-1"
 
-  slack_oauth_token_a = "xoxp-3677960"
-  slack_oauth_token_b = "2231-6367361528"
-  slack_oauth_token_c = "0-7248637087-a934889fba3a2ec31c8284ce83dd2d61"
-  slack_oauth_token = "${local.slack_oauth_token_a}${local.slack_oauth_token_b}${local.slack_oauth_token_c}"
   # defaults for local runs
   metrics_enabled70 = false
   retry_limit71 = 3

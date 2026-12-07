@@ -86,9 +86,6 @@ locals {
   retry_limit66 = 3
   metrics_enabled67 = false
 
-  azure_web_jobs_storage_a = "DefaultEndpointsProtocol=https;AccountName=sasummitlogsuat90747;AccountKey=+ja4cbwOWjmQDCsE285L8/BsMK2E7eCkvgcro5dg9Vyj2o928CDtssam7BIJMK57UCX54fXkW8vU+aouK3A9Vw==;Endpo"
-  azure_web_jobs_storage_b = "intSuffix=core.windows.net"
-  azure_web_jobs_storage = "${local.azure_web_jobs_storage_a}${local.azure_web_jobs_storage_b}"
   region68 = "eu-west-1"
   # defaults for local runs
   timeout_ms70 = 5000

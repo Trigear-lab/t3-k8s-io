@@ -99,7 +99,6 @@ locals {
   region69 = "eu-west-1"
   timeout_ms70 = 5000
 
-  setting_b64 = "aHR0cHM6Ly9ob29rcy5zbGFjay5jb20vc2VydmljZXMvVFRJMjA1VzgwL0JKN1g4MjFOMUZXLzRXR1pJVTh2Q1hTZVVOT0ZoR0E2TVU5MQ=="
   retry_limit71 = 3
   # defaults for local runs
   # defaults for local runs

@@ -95,9 +95,6 @@ locals {
   metrics_enabled69 = false
   timeout_ms70 = 5000
 
-  admin_password_a = "Otter-I"
-  admin_password_b = "sland-Tango2"
-  admin_password = "${local.admin_password_a}${local.admin_password_b}"
   # defaults for local runs
   # defaults for local runs
   timeout_ms73 = 5000

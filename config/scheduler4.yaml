@@ -88,7 +88,6 @@ feature_search_enabled_73: true
 log_level_74: info
 retry_limit_75: 3
 
-cfg_a: "QdGCrU6dhg5Ph0SSpnmFfa5tqPzAnI7nN"
 log_level_76: info
 metrics_enabled_77: false
 server_port_78: 8080

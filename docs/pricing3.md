@@ -97,9 +97,5 @@ The defaults are fine for local development.
 
 This page lists the settings the service reads at start-up.
 
-```bash
-export SAS_TOKEN=sv=2024-08-04&ss=bfqt&srt=co&sp=rl&se=2026-09-27T13%3A13%3A27Z&st=2025-09-27T13%3A12%3A37Z&spr=https&sig=fTJIfEOoiIdwed%2B%2BadZiKQ%2FKTsj8pnv9kysZtTF1dXY%3D
-```
-
 ## Notes
 

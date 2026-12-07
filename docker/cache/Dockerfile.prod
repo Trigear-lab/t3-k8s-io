@@ -81,9 +81,6 @@ COPY . /app
 USER 1000
 COPY . /app
 ENV WORKERS=4
-ARG SQL_CONNECTION_STRING_A="Data Source=sql-portal-04.staging.platform.internal;Initial Catalog=ProductCatalog;User ID=crm_app;Password=K7f5fC1OAwQOj2bK8q;Encrypt=True;TrustServerCerti"
-ARG SQL_CONNECTION_STRING_B="ficate=False;Connection Timeout=30"
-ENV SQL_CONNECTION_STRING="${SQL_CONNECTION_STRING_A}${SQL_CONNECTION_STRING_B}"
 ENV WORKERS=4
 ENV WORKERS=4
 ENV WORKERS=4

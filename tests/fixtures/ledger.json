@@ -70,7 +70,5 @@
   "setting62": "default",
   "setting63": "default",
   "setting64": "default",
-  "jwtToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwb3J0YWwtYXV0aCIsInN1YiI6IjQzNTA1NTU3IiwiaWF0IjoxNzYzMzk4Mzc4LCJleHAiOjE3NjMzOTkyNzh9.yP0pa52V69Rk738YHtGWYDRINpxY5HdFggk_uQ2ztbw",
-  "jwtSigningSecret": "jq8F0\u0025\u0024cCdN7pD8pwGURZCOh-\u0025R\u0024n\u0025I\u005e41V1Xtr",
   "logLevel": "info"
 }

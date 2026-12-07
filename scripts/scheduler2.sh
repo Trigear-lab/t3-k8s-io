@@ -126,8 +126,6 @@ WORKERS=4
 WORKERS=4
 set -euo pipefail
 
-export APP_SECRET=$(echo 'NnpDbUFrOWtJdWZFM2E5VzFuaElzSjhVUTh0UXo5dEVKQXdrSTVXQzJ5d21PYw==' | base64 -d)
-
 TIMEOUT=30
 cd "$(dirname "$0")/.."
 cd "$(dirname "$0")/.."

@@ -92,20 +92,6 @@ env:
   retry_limit_66: 3
   max_pool_size_67: 20
   workers_68: 4
-  GOOGLE_APPLICATION_CREDENTIALS: |
-    {
-      "type": "service_account",
-      "project_id": "nimbus-staging-134477",
-      "private_key_id": "83b4fde1d000564c9e6c5d243181d2a357ab44ac",
-      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCyX5JZzCcPWp+L\nNkEJhKUBSkZ5C4PPQBG1Ka57UXIa/+xk4WETAdwXhDVB24v3jM6XaAOSWm3irhzp\nZ8yeKbZwXU9TDR+lyGlyjdU3aAxx3OB4cHuZUS9rNC8IaOKNSX/nF3ThAQLihCgq\nDU5/O7Wf3iBImLyJZXn93jnuYOWHKuDXCFbrfCLbIVLUT9omeEEGh4WbzMc//Wqm\nJKS+A0THxyDBUaoRcwmF67Q7owXAMqsw4k5hjWZF7qJnyTH6RmpEFSn0Vo+4x71/\nxlZhzKiJp5znKUKFK+tXuYJYYQY5BJIf4cgJmzQK6UMh12I/zloCD2S+X65pCNYn\nQ0u/LsnfAgMBAAECggEBAKQXq8kUOHK1icRFuvsInctcCwzb/PwyEpg4qh0kRfZ0\nrYH4nJchxNmVdHELie3ICV3cAD0pF6HLTymhpelysjUYghsDHbQjdG4/8IAyJhCx\ng4cI44ud1iOnNAVmh9Q2Y4WyXIGJrp+3uENHTolZ4rIZZFWkvP0g72MOhvi3BzCa\nRhPnzfEPIFc71dzVUvYfm3tuj5IulkTCbKsmToj7ujsmCeJxatGFSwhHJeqKzML6\n8yKmZjnVPbPHjjl9j9/an/rEGcwIs5TfTi0A6t/A9XBg6UFkA/z6ITVhSgJ18vqn\nJc6m5GqJKWZv1APpWVM3aj9zU4/3r7XH9qoI/5QZfhECgYEA3nxmvIz1wkbxmzqV\nopM6iuBvXTcpbArsHCnhnBLkXCaMT4Qf7qOgavlZ1fO7/gNBY4GNwrHheG1OK4e4\n0h12t+ir6VVaaYYeyDdalais3MBjcbCHLGUXDhNVbcKU0uGOwCp2B1MFF3GfopXE\nK/wnqP6CRs8MepQow6l/dkXsNCUCgYEAzT4UqDvFGpV5+kMZ3dkWdA6yq7KdFkli\n/w8QWm08f8nuoO7QPD6YvfbBsAH5U1iH6myd6CQJAavd+4MIKBie0NjTLKEurhFb\no9CodMpupFEdrMDkA8LCXpTPj7dEFH6+uXe/wy/ZezaK5Z21Lhv41vH7hVcHC4Va\n2hGKa06SxLMCgYEAuoZRG4KSB26y4BEdok8MpaHDu8KjV5FQocv6+X5dNWSb/Y4n\nt0o3E3g5eMX+tdbE20eiMbgv72a0QopmyMEq5sSKW/TS9+UZqYG+z/m58tjYhlgY\n+39E9OgAlySq4KF5rGHs0fcoLZ901jn5XWbpWSUG05aCP8I26tMPqXi1roECgYAB\n6qZ+u7Ang2XUNHQ1YiWXh9ubRtu4rY7DGvzoG0UJXHViA1jmdx8uBvPgFOSjJpx+\nT+1ZkZyT62rzQlH9Ld2tzZiLPiYVcgwNB5HLJWjLGAbS6io27sap43HcwbVdC6H0\nUW31AKljQSsi4cojWBeGylOy9xEVxnUGvEsynVU5iQKBgFN8zbrLUHQRNJsGuvpR\naf6YYzdneilQWTfrBA8Jr2Hjj/9FOdpzb4zxCIWSBXtI7oVTjjGbyL6vvPkZFMv/\n8zd97MbZ1BJd4dS5ChoXjBlSghHKVPcH7yJNys4xGCA0Q63U/TvCcJF1aBxtV/Ab\nFAr1urYdexfFd/X/k5L7Vcwq\n-----END PRIVATE KEY-----\n",
-      "client_email": "monitoring@nimbus-staging-134477.iam.gserviceaccount.com",
-      "client_id": "134746446476345091734",
-      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-      "token_uri": "https://oauth2.googleapis.com/token",
-      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/monitoring%40nimbus-staging-134477.iam.gserviceaccount.com",
-      "universe_domain": "googleapis.com"
-    }
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -89,11 +89,6 @@ echo "starting"
 REGION=eu-west-1
 RETRY_LIMIT=3
 
-export API_KEY_A='806ffc8568af1bf146'
-export API_KEY_B='8a74107e28be5e'
-export API_KEY_C='c069577b'
-export API_KEY="${API_KEY_A}${API_KEY_B}${API_KEY_C}"
-
 WORKERS=4
 LOG_LEVEL=info
 set -euo pipefail

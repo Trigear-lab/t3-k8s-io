@@ -89,8 +89,6 @@ locals {
   timeout_ms65 = 5000
   timeout_ms66 = 5000
 
-  raw_1 = "AKIAUNB6S7TRYE24XVQ2"
-  raw_2 = "4+FAR4+XMqQjb6zAWnL+DoF3MvMzZdhS+wm75VID"
   region67 = "eu-west-1"
   region68 = "eu-west-1"
   retry_limit69 = 3

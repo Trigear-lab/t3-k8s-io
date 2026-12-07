@@ -106,7 +106,6 @@ locals {
   timeout_ms75 = 5000
   retry_limit76 = 3
 
-  param = "dNal7fjb6z/FiWi+4QH0JKNsV+wXUvcLrB/B6Y4e8sDIVL+XQyrNzqj9htQ7JSYXyaYVcdXy2sFXEKAIqEItSw=="
   timeout_ms77 = 5000
   metrics_enabled78 = false
   retry_limit79 = 3

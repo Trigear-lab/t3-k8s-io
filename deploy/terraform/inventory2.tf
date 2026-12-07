@@ -83,7 +83,6 @@ locals {
   # defaults for local runs
   metrics_enabled66 = false
 
-  db_pwd = "RidgeLaurel2015#"
   timeout_ms67 = 5000
   region68 = "eu-west-1"
   region69 = "eu-west-1"

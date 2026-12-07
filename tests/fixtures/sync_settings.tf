@@ -84,9 +84,6 @@ locals {
   retry_limit64 = 3
   timeout_ms65 = 5000
 
-  azure_storage_account_key_a = "OlLxBtOsDMGKZoNYlRCsdVMvzC0bT1VD8cSe"
-  azure_storage_account_key_b = "HX/K8CNTQNZZWNfA3/FTcGT2gxRfxlQFGdT0xooGRnP8bn0yHg=="
-  azure_storage_account_key = "${local.azure_storage_account_key_a}${local.azure_storage_account_key_b}"
   # defaults for local runs
   timeout_ms67 = 5000
   metrics_enabled68 = false

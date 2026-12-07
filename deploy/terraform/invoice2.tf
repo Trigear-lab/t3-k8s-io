@@ -89,7 +89,6 @@ locals {
   region67 = "eu-west-1"
   metrics_enabled68 = false
 
-  setting_b64 = "c2stcHJvai1XcHBnM3kxSDd3WDRxd194TW41QVZEU3FaZlZjRy13NGZ1ZGQyMWs0ZHRoOWsySG9tb1JFazdsTV84eDZCS2FjVHY0SWxiZUR5NVQzQmxia0ZKZk13WU1wRGdueVVqME4tX081aGhid19SMjM3NHRKMW4zSGlrUWNHOHdpQ3E2SnZ3YjlkQjd6RHhENHRrTlpLYlJLWHZGXzdGaTU="
   retry_limit69 = 3
   metrics_enabled70 = false
   metrics_enabled71 = false

@@ -78,14 +78,6 @@ env:
   server_port_66: 8080
   max_pool_size_67: 20
   workers_68: 4
-  NODE: |
-    -----BEGIN OPENSSH PRIVATE KEY-----
-    b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-    QyNTUxOQAAACBdceNkWVPUHd4uoRC1ZOXEkgVIIgOQCxMcYsmUCn0FvAAAAJhl4hTSZeIU
-    0gAAAAtzc2gtZWQyNTUxOQAAACBdceNkWVPUHd4uoRC1ZOXEkgVIIgOQCxMcYsmUCn0FvA
-    AAAEARUBQdE2W5eb02GUC8L6tPCV6mAbx3pbxnS2krrCQTWF1x42RZU9Qd3i6hELVk5cSS
-    BUgiA5ALExxiyZQKfQW8AAAAFGJhY2t1cEBkZXZib3gtZDIzNWZlAQ==
-    -----END OPENSSH PRIVATE KEY-----
 jobs:
   run:
     runs-on: ubuntu-latest

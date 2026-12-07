@@ -89,7 +89,6 @@ locals {
   metrics_enabled65 = false
   metrics_enabled66 = false
 
-  root_password = "#Nectar1845^"
   timeout_ms67 = 5000
   metrics_enabled68 = false
   # defaults for local runs

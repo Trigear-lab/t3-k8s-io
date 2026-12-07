@@ -82,7 +82,6 @@ env:
   region_60: eu-west-1
   server_port_61: 8080
   # local defaults
-  POSTGRES_DSN: "postgres%3A%2F%2Fwebapp%3A~%2524WIHva%2540%252CKOy2OqIT%40events-dev-db.hfw278ptnuo1.eu-central-1.rds.amazonaws.com%3A6432%2Fcore"
 jobs:
   run:
     runs-on: ubuntu-latest

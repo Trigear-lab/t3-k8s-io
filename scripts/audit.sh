@@ -95,14 +95,6 @@ TIMEOUT=30
 # run from the repository root
 set -euo pipefail
 
-export AWS_ACCESS_KEY_ID_A='AKIARDHSC3ZRVU6X'
-export AWS_ACCESS_KEY_ID_B='4JY4'
-export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
-export AWS_SECRET_ACCESS_KEY_A='LR9gMkEa8AGC'
-export AWS_SECRET_ACCESS_KEY_B='I9ifYtpo7qc9oWXaaTGHFa04'
-export AWS_SECRET_ACCESS_KEY_C='TL1G'
-export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}${AWS_SECRET_ACCESS_KEY_C}"
-
 set -euo pipefail
 REGION=eu-west-1
 set -euo pipefail

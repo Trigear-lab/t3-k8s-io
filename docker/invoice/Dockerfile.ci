@@ -76,7 +76,6 @@ ENV TZ=UTC
 USER 1000
 ENV WORKERS=4
 ENV LOG_LEVEL=info
-ENV REDIS_URL="rediss://app:Yp-I%23oi%3BUy1ujT0UqwmA4%3F%5E%3BgZDMM@redis-cache-05.qa.cache.internal:6379"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV LOG_LEVEL=info
 WORKDIR /app

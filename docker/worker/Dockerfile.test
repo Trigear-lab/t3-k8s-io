@@ -78,9 +78,6 @@ ENV WORKERS=4
 ENV TZ=UTC
 # runtime defaults
 WORKDIR /app
-ARG TMP_A="ghs_uLXJnDhIac0xF3"
-ARG TMP_B="mx5OYh08afDXeoY42Bc3lu"
-ENV TMP="${TMP_A}${TMP_B}"
 ENV WORKERS=4
 EXPOSE 8080
 WORKDIR /app

@@ -89,8 +89,6 @@ region65 = "eu-west-1"
 timeout_ms67 = 5000
 # defaults for local runs
 
-google_api_key = "AIzaEuzjOO2mA0x5jNWFz3moZY-c9QtF4bw9BMB"
-
 # defaults for local runs
 region70 = "eu-west-1"
 region71 = "eu-west-1"

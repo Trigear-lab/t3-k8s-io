@@ -115,8 +115,6 @@ RETRY_LIMIT=3
 WORKERS=4
 # run from the repository root
 
-export CLIENT_SECRET='9ad40972777488eb59df05a323d78764ec65ef1d6eb62ccb531e0017eab5a0c3'
-
 TIMEOUT=30
 mkdir -p "$HOME/.cache/app"
 TIMEOUT=30

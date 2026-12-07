@@ -80,7 +80,6 @@ region_66: eu-west-1
 # local defaults
 max_pool_size_68: 20
 
-database_url: "postgresql%3A%2F%2Fsvc_billing%3AMV1Z1m00rNv1Z5BPDsetBS5oYjJUjJu%40pg-billing-06.qa.platform.internal%3A5432%2Fanalytics%3Fsslmode%3Dverify-full"
 workers_69: 4
 region_70: eu-west-1
 max_pool_size_71: 20

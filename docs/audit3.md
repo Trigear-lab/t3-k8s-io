@@ -97,10 +97,6 @@ The defaults are fine for local development.
 The defaults are fine for local development.
 The defaults are fine for local development.
 
-```bash
-export OPENAI_API_KEY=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
-```
-
 
 
 ## Notes

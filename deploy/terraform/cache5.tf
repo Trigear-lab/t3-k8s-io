@@ -86,9 +86,6 @@ locals {
   metrics_enabled61 = false
   # defaults for local runs
 
-  blob_a = "juniper_"
-  blob_b = "mesa_violet733"
-  blob = "${local.blob_a}${local.blob_b}"
   # defaults for local runs
   retry_limit64 = 3
   timeout_ms65 = 5000

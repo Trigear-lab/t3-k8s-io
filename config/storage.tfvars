@@ -84,8 +84,6 @@ metrics_enabled63 = false
 timeout_ms65 = 5000
 retry_limit66 = 3
 
-jawsdb_url = "mysql://svc_inventory:%29u7G%249OFmS%28fCU%24F%25ODGr%3A5cSeNq@mysql-payments-11.uat.platform.internal:3306/catalog"
-
 region67 = "eu-west-1"
 retry_limit68 = 3
 # defaults for local runs

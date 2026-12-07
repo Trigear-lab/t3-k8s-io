@@ -97,7 +97,6 @@ env:
   retry_limit_71: 3
   metrics_enabled_72: false
   log_level_73: info
-  AZURE_STORAGE_ACCESS_KEY: "EXAMPLEkH7nAPd9SAMPLEKEYEXAMPLEkH7nAPd9SAMPLEKEYEXAMPLEkH7nAPd9SAMPLEKEYEXAMPLEkH7nAPd=="
 jobs:
   run:
     runs-on: ubuntu-latest

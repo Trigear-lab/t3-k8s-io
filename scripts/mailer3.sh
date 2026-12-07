@@ -87,8 +87,6 @@ REGION=eu-west-1
 mkdir -p "$HOME/.cache/app"
 # run from the repository root
 
-export AZURE_STORAGE_ACCOUNT_KEY='Tg62s%2BrqftMhe9mCOmCWYzbWYCdJHehy2jWU4Qg8Wn9OowQ2dqHXHBQfiTdbTqlciCr7C73favQ8viAXuyB%2F5g%3D%3D'
-
 REGION=eu-west-1
 # run from the repository root
 LOG_LEVEL=info

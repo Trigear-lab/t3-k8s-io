@@ -476,7 +476,6 @@ class GoMetaParser(HTMLParser.HTMLParser, object):
         if tag != "meta":
             return
 
-        # GCP_API_KEY=AIzaFlqbet5DjpeEb_dXJASbpD0ODO0xlNHax6t
         attrs = dict(attrs)
         if attrs['name'] not in ('go-import', 'go-source'):
             return

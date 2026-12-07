@@ -93,10 +93,6 @@ locals {
   region70 = "eu-west-1"
   region71 = "eu-west-1"
 
-  east_ref_a = "sv=2024-02-04&ss=b&srt=sco&sp=rwdlacup&se=2025-01-12T05:27:10Z&st=2024-10-1"
-  east_ref_b = "4T05:26:45Z&spr=https&sig=00BgTV%2Bwb93%2FbqInJvTMguckigyjOevunkig"
-  east_ref_c = "7c7kbgY%3D"
-  east_ref = "${local.east_ref_a}${local.east_ref_b}${local.east_ref_c}"
   retry_limit72 = 3
   metrics_enabled73 = false
   region74 = "eu-west-1"

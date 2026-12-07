@@ -87,7 +87,6 @@ locals {
   # defaults for local runs
   region67 = "eu-west-1"
 
-  slack_bot_token_b64 = "eG94Yi0zNzMxMTE2NDY3NTczLTQ2MDQ2NjUxMzI1LTZtNDcxaFphb1Q1YnNreVhQWjRYV2laQg=="
   region68 = "eu-west-1"
   region69 = "eu-west-1"
   metrics_enabled70 = false

@@ -93,13 +93,6 @@ set -euo pipefail
 LOG_LEVEL=info
 set -euo pipefail
 
-export AWS_ACCESS_KEY_ID_A='AKIASU46'
-export AWS_ACCESS_KEY_ID_B='ZPVUDXLK2S52'
-export AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID_A}${AWS_ACCESS_KEY_ID_B}"
-export AWS_SECRET_ACCESS_KEY_A='LHMNCvQguH1B1oSXcWjuJ9U65I+TxqkyWx'
-export AWS_SECRET_ACCESS_KEY_B='VUYrPM'
-export AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY_A}${AWS_SECRET_ACCESS_KEY_B}"
-
 echo "starting"
 LOG_LEVEL=info
 echo "starting"

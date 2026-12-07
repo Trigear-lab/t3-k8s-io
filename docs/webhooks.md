@@ -103,9 +103,5 @@ Restart the service after changing any value.
 
 This page lists the settings the service reads at start-up.
 
-```bash
-export RESULT=sv%3D2026-02-06%26ss%3Dbt%26srt%3Do%26sp%3Drl%26se%3D2027-01-24T16%3A56%3A51Z%26st%3D2027-01-17T16%3A56%3A21Z%26spr%3Dhttps%26sig%3D%252B07ewvyQWdOgUmKa2JPkbsmvcqjUKtMM%252BrPhBbpISGU%253D
-```
-
 Copy the example below into your shell before running the service.
 Copy the example below into your shell before running the service.

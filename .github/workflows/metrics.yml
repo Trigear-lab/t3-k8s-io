@@ -82,7 +82,6 @@ env:
   max_pool_size_69: 20
   log_level_70: info
   retry_limit_71: 3
-  SERVICE_ACCOUNT_JSON: "[PROD_GOOGLE_APPLICATION_CREDENTIALS]"
 jobs:
   run:
     runs-on: ubuntu-latest

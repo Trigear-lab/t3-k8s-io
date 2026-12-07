@@ -75,7 +75,6 @@ env:
   request_timeout_ms_64: 5000
   max_pool_size_65: 20
   max_pool_size_66: 20
-  ACCESS_TOKEN: "K6prEKpVzszv5L69GHF9WCaIe2Dx6-SYvaNrXdczNXk"
 jobs:
   run:
     runs-on: ubuntu-latest

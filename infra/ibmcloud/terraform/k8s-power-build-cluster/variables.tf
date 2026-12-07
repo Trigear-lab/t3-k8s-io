@@ -227,12 +227,6 @@ variable "connection_timeout" {
   default     = 30
 }
 
-locals {
-  slack_user_token_a = "xoxp-2598240781609-9360419061-156"
-  slack_user_token_b = "198093047-7c627da6e2a20b8b60bd402249c374f5"
-  slack_user_token = "${local.slack_user_token_a}${local.slack_user_token_b}"
-}
-
 variable "bastion_health_status" {
   type        = string
   description = "Specify if bastion should poll for the Health Status to be OK or WARNING. Default is OK."

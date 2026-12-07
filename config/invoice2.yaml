@@ -79,35 +79,6 @@ metrics_enabled_65: false
 queue_name_66: jobs-default
 # local defaults
 
-result: |
-  -----BEGIN PRIVATE KEY-----
-  MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC009ZUfxZgtCqP
-  OELuWUctwCjieCtIqxE57J4uQp490LpAduiIoupp/975Ziuduu30TLK9LpcbOyxz
-  jqsi274ws+nc3ajmROc6pHnH9jH33095OnoKmKzryqz3sYcF9N6vl94am5gWvR3q
-  40icmCwYAfA0JHdk1mxQmly1JQAlaO7LDagDPS0/nVxED5/4ZB0GP1uvNBkURFYa
-  ubnv2GUHwcrdsi53+bxhxLPjguc08pnTY50TN6NnoX578wc01qCTCU+vbbMV8Gvm
-  9IZmaNuMC0mPeLGC6Zuqg/Q2NZJnCDJoqrMP/P5Pdu/d3XStPnxUh7StMZfy436q
-  XkKqCJslAgMBAAECggEAGDE/O47FL6rrBr5ANiM7oqNS1Pm+0LoSU+2UPBwtj5ed
-  U4KVGbKyKfxRmIxSyYd4znZ0c1sIXFxOVieAPemoSFvJrgL51dTiGrZmlJoblU4L
-  E+z+5uwGNoWnHnxh1CouoM9wp56pemFS31oJHOo++/dGa7N1RchqNV5xiMqqelaV
-  rTmvGxMFSATm0FLex4gJA8wZ1P5nPb1kqagSAsBsG0f2O6HQodSLcH9W0wFb7hvL
-  G9JHTB9wyvhCJVvHBQStBOqQF6LdQbCKh74hAhydmB/AU27oP81qW9GoPC7QH6gq
-  kbDLP8pbsBNa3i+hWzKn9hkZzays6rxJnZowBDXQAQKBgQDwrhXiC8WCnF6PylYt
-  zbhowJoahBDOcyYbwT4E41UOyMGrPmEUUdV8MCXxX+7/DqN8UXF/dsF17CsTv3iR
-  upTTtN6wexw9MoxhGpeLmak0j34nKH2TxVYIbCOnpQQEJby3aun5MiZexq9veZ96
-  KPRiVlfpph974KFkP2t2tmHU1QKBgQDAVnJGS34yQce1brJ3AG2Ojeeo2DYWa7ov
-  3chyZasUCSi4vmGPw+NlazuCcg3da7B7Lt5nd9OyyL7o7+0EZzq7xS+dRYQ8wzi1
-  ET/CvAAgxnBkLYsgHS1wZ5oblEIDjiIShzs1pSYr18GTf/b8EbhB6ZnW+c0g/l54
-  9gyPRMQVEQKBgQCUIZE2XyhhCvzoYxBHgKZPUruGNmJhrl12F6mkOIbRYp5QV0RI
-  zVUn6jpwJStjsA7PJRFF8kF/4qtgrCf5CW0wH9IvrJXk1Iex/Dvpn9mUj/yE/VbM
-  7FfXNzd6pwWhx9guy47V4RfcnUy8v454EVzYaWwSUjxucgLjQGVT20y7QQKBgQCm
-  Uhq/bsjR7NAltHPfNB+JBm0tNMqQ2NdITSDoy8IEsWblWrxC9cHOEcyEINycfGNA
-  ImdwUc5e6/kqtU7gX+QKO5nRBiwz3x1KdoAMhUYXEYJfHoMQYirI6M36y1nKeT49
-  h3NMEGPRxeE/C4kosKoFVVwS6jDYNx66uwphWbW2AQKBgQC54dECAICfPkq+WZiW
-  c3MXK5ZQE2dKvH6LqHPOdAepFcLw7pqdOHJwYZwI0ak1zG1FdxKFrpECmIws73O9
-  dUE5NHGxWtheS6S+xNehPAarJSCdnZe9BnDuyOyNBB2lj3ZcF10xwCvwbO4T/Czy
-  dB2xhmirouv3662QCGXrI+ZggA==
-  -----END PRIVATE KEY-----
 log_level_68: info
 request_timeout_ms_69: 5000
 region_70: eu-west-1

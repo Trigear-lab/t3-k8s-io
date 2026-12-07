@@ -78,7 +78,6 @@ env:
   retry_limit_68: 3
   log_level_69: info
   # local defaults
-  REDIS_URI: "redis://:mVXPBsyWxXj6TQTnFIBvw@redis-celery-08.dev.data.internal:6379/15"
 jobs:
   run:
     runs-on: ubuntu-latest

@@ -73,7 +73,6 @@ COPY . /app
 ENV WORKERS=4
 ENV WORKERS=4
 USER 1000
-ENV SLACK_USER_TOKEN="xoxp-498350763894-111726500312-8177304576-8b1b5c8d8686ca7e925ce53577985563"
 USER 1000
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates

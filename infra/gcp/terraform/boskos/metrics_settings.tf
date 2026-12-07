@@ -84,7 +84,6 @@ locals {
   retry_limit64 = 3
   retry_limit65 = 3
 
-  oauth_token = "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"
   # defaults for local runs
   region67 = "eu-west-1"
   metrics_enabled68 = false

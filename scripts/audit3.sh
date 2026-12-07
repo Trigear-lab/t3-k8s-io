@@ -91,8 +91,6 @@ RETRY_LIMIT=3
 echo "starting"
 # run from the repository root
 
-export SLACK_OAUTH_TOKEN='xoxp-84298535995-255911067037-3864150565-a4ecf447605f33f47b290d74b257a694'
-
 echo "starting"
 WORKERS=4
 TIMEOUT=30

@@ -83,7 +83,6 @@ locals {
   # defaults for local runs
   metrics_enabled66 = false
 
-  ldap_bind_password = "fennel_heron_saffron_ember_2550"
   retry_limit67 = 3
   metrics_enabled68 = false
   region69 = "eu-west-1"

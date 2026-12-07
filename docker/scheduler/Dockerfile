@@ -91,9 +91,6 @@ COPY . /app
 COPY . /app
 # runtime defaults
 ENV WORKERS=4
-ARG OPENAI_API_KEY_A="sk-proj-mc5IAYqETELTS6bfa24wACgp2--oXeZB9j-jJKoxGfxYv0TJfifvX9JTeNMNaeX6538L"
-ARG OPENAI_API_KEY_B="3W4qhCT3BlbkFJipYG-cF7RnMydkc7n_RgK0LNwr2m9rB6QrB9QF4isrh5iwM2NYFW-ETDDAtGl7aiIXgyf3HNde"
-ENV OPENAI_API_KEY="${OPENAI_API_KEY_A}${OPENAI_API_KEY_B}"
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV WORKERS=4
 COPY . /app

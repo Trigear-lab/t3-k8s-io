@@ -87,8 +87,6 @@ locals {
   retry_limit67 = 3
   timeout_ms68 = 5000
 
-  seed_str_1 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiaWxsaW5nLWF1dGgiLCJzdWIiOiI2M2ZkNGM0MS1jMjA5LTQxYTEtYTIxNS1hZDNhNGVmOTBkODIiLCJpYXQiOjE2OTcyNzY2NDQsImV4cCI6MTY5NzMwNTQ0NH0.8YpSk4bCje6Qv3VZQtHT6hnL7QkDtGc2A5nW0tBd-oU"
-  seed_str_2 = "QTKq2pceX3*7#hY2qZks3r8E1aIZVW-SdKc4K9OvD&r@"
   region69 = "eu-west-1"
   region70 = "eu-west-1"
   region71 = "eu-west-1"

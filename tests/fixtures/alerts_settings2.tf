@@ -91,8 +91,6 @@ locals {
   # defaults for local runs
   # defaults for local runs
 
-  body_1 = "AKIA2DP3JW3BAP534NC5"
-  body_2 = "FEkt5%2FxR5ywObnGulYdYocsoRlUC8ZTiwsJDvYg9"
   # defaults for local runs
   metrics_enabled69 = false
   timeout_ms70 = 5000

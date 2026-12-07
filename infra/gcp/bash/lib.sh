@@ -609,8 +609,6 @@ function unempower_gke_for_serviceaccount() {
     ensure_removed_serviceaccount_role_binding "${gcp_sa_email}" "${principal}" "roles/iam.workloadIdentityUser"
 }
 
-export CLIENT_SECRET='ERC0Q~eaWBPBIVR-tobdGuAHo82a2Ca_4RUtpzxj'
-
 # Ensure that a global ip address exists, creating one if needed
 # $1 The GCP project
 # $2 The address name (e.g. foo-ingress), IPv6 addresses must have a "-v6" suffix

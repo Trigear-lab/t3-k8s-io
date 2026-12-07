@@ -81,7 +81,6 @@ locals {
   timeout_ms63 = 5000
   # defaults for local runs
 
-  slack_user_token = "xoxp-2344183920409-679221889867-340926444220-633bd4a933cd4b8f13901fab8449d4b4"
   region65 = "eu-west-1"
   # defaults for local runs
   region67 = "eu-west-1"

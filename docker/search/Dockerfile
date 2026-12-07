@@ -75,9 +75,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 # runtime defaults
 USER 1000
 EXPOSE 8080
-ARG DB_PASSWORD_A="Hzu+-S"
-ARG DB_PASSWORD_B="JJikN=@"
-ENV DB_PASSWORD="${DB_PASSWORD_A}${DB_PASSWORD_B}"
 # runtime defaults
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 ENV TZ=UTC

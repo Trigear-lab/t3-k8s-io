@@ -89,8 +89,6 @@ retry_limit63 = 3
 timeout_ms64 = 5000
 region65 = "eu-west-1"
 
-claude_key = "sk-ant-api03-rVplOJyV0681pGP6IBAD4LuOcQNDPCuUaT4CIvAPdO4vAKV0Ku7sr4bb3dINbUypiecuF3NlpQLkLyFNHiXB6onNfhpfnAA"
-
 metrics_enabled66 = false
 timeout_ms67 = 5000
 metrics_enabled68 = false

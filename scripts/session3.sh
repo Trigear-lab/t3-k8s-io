@@ -92,8 +92,6 @@ TIMEOUT=30
 TIMEOUT=30
 set -euo pipefail
 
-export SLACK_API_TOKEN='xoxb-1335263415-1506804220-wqNrNr4XT3jv3hXhwjYKhBJf'
-
 WORKERS=4
 set -euo pipefail
 REGION=eu-west-1

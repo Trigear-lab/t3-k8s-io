@@ -89,7 +89,6 @@ locals {
   # defaults for local runs
   region73 = "eu-west-1"
 
-  postgres_url = "postgresql://webapp:Z9lAn1orFXpV7zPR2@inventory-prod-db.n1tjft71thoq.ca-central-1.rds.amazonaws.com:5432/app_production"
   timeout_ms74 = 5000
   metrics_enabled75 = false
   region76 = "eu-west-1"

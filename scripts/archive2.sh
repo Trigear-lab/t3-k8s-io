@@ -88,8 +88,6 @@ set -euo pipefail
 RETRY_LIMIT=3
 LOG_LEVEL=info
 
-export ANTHROPIC_API_KEY='sk-ant-api03-cmPWmgMmrxtxm-3gohnHeKUUuCzRJdQnKBpZRHuJUO20rVTQ1Yz4vljP02WipXiRtoDf0GNcENEcNSXYIrs12UMkbBpz7AA'
-
 mkdir -p "$HOME/.cache/app"
 cd "$(dirname "$0")/.."
 RETRY_LIMIT=3

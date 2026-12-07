@@ -103,10 +103,6 @@ The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Local setup
 
-```bash
-export DEFAULT_AZURE_STORAGE_ACCOUNT_KEY=6vsYHn3izMfmIOgwChPCsSZ4GMCSlGPHPSbd5vU4HDaGz5vZNue5AjqRtKvuX9Wpbd5MMg2bwPHviTuxfJOCLA==
-```
-
 The defaults are fine for local development.
 This page lists the settings the service reads at start-up.
 ## Notes

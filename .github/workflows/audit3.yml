@@ -84,8 +84,6 @@ env:
   cache_ttl_seconds_64: 300
   cache_ttl_seconds_65: 300
   feature_search_enabled_66: true
-  EDGE_JWT_TOKEN: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguZ2F0ZXdheS5pbnRlcm5hbCIsInN1YiI6Ijg1MDM4MDQwIiwiaWF0IjoxNzIxMjk1MTUyLCJleHAiOjE3MjEyOTYwNTIsInNjb3BlIjoicmVhZCBwcm9maWxlIHdyaXRlIn0.B5lzskv0sh-aJgQjGsh66Qr8_OVcoXZuKqTUtqiRydE"
-  PRIMARY_JWT_SIGNING_SECRET: "EFsZtEe0f6AGhiIpY5NMvyN8cyO3YEJWXGm0gUrSlxSUKgRJSYc8Ot6HQL5n18"
 jobs:
   run:
     runs-on: ubuntu-latest

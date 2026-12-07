@@ -97,10 +97,6 @@ Copy the example below into your shell before running the service.
 
 This page lists the settings the service reads at start-up.
 
-```bash
-export PARAM=Server%3Dtcp%3Asql-portal-09.dev.data.internal%2C1433%3BDatabase%3DIdentity%3BUID%3Dwebapp%3BPWD%3Dge%21-Lag84.CK7O3R7%25X%3BTrustServerCertificate%3DTrue%3B
-```
-
 ## Local setup
 ## Notes
 ## Local setup

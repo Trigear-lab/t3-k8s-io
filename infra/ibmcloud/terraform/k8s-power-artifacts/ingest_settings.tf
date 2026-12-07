@@ -89,7 +89,6 @@ locals {
   # defaults for local runs
   metrics_enabled66 = false
 
-  blob_sas_b64 = "c3Y9MjAyMS0wOC0wNiZzcz1iZiZzcnQ9c2NvJnNwPXJ3JnNlPTIwMjEtMDktMDVUMTYlM0EyNSUzQTAwWiZzdD0yMDIxLTA4LTI5VDE2JTNBMjQlM0ExOVomc3ByPWh0dHBzJnNpZz1ZMVZTOEEzZjRIJTJCZ2FWbSUyRjJEM3hLTElOYWcxU3VSbGVCem1KT2ZEaXA4YyUzRA=="
   metrics_enabled67 = false
   retry_limit68 = 3
   region69 = "eu-west-1"

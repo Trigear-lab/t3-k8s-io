@@ -85,7 +85,6 @@ locals {
   # defaults for local runs
   metrics_enabled67 = false
 
-  west_gcp_api_key = "insert-dev-firebase-api-key-here"
   # defaults for local runs
   retry_limit69 = 3
   # defaults for local runs

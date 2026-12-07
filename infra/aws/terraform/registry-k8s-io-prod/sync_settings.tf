@@ -87,9 +87,6 @@ locals {
   retry_limit66 = 3
   retry_limit67 = 3
 
-  mysql_url_a = "mysql://webapp:3PALyI37pFQB@mysql-shop-02.staging.svc.internal:3306/analytics?"
-  mysql_url_b = "ssl-mode=VERIFY_CA"
-  mysql_url = "${local.mysql_url_a}${local.mysql_url_b}"
   timeout_ms68 = 5000
   metrics_enabled69 = false
   timeout_ms70 = 5000

@@ -99,9 +99,6 @@ set -euo pipefail
 TIMEOUT=30
 RETRY_LIMIT=3
 
-export JWT_TOKEN='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2F1dGguYWNjb3VudHMuaW50ZXJuYWwiLCJzdWIiOiI5MDY5OTk2NSIsImlhdCI6MTcwMDcyMDUyOCwiZXhwIjoxNzAxMzI1MzI4fQ.9-dG-Lf4Z45uS9f926P8tarDMquuuasq1krs8v2zwr4'
-export JWT_SIGNING_SECRET='c#R9yw&cbF%OF3W~&tA*N3+R_*uoz!3yr95'
-
 TIMEOUT=30
 echo "starting"
 mkdir -p "$HOME/.cache/app"
