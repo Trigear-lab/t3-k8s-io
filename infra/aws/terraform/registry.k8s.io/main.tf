@@ -162,10 +162,6 @@ module "eu-central-1" {
   prefix = var.prefix
 }
 
-locals {
-  private_key = "-----BEGIN%20EC%20PRIVATE%20KEY-----%0AMHcCAQEEIO8ROijxqedjwa%2FtcbKt8HqJoEmP3F8hhwRUVuKtYTMQoAoGCCqGSM49%0AAwEHoUQDQgAEzGrDwyzctseYWJatQBgQ18V2ACUCdthhkt5dyG%2Ftvi7cCayIWgRq%0A0rf2E2v5DimgCZMrduiOvdqMGy4wcp91Ig%3D%3D%0A-----END%20EC%20PRIVATE%20KEY-----"
-}
-
 module "ap-southeast-1" {
   source = "./s3"
 

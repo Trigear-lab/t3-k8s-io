@@ -449,20 +449,6 @@ func (c *Config) Load(configFilePath string, confirmChanges bool) error {
 	if c.RestrictionsPath == "" {
 		c.RestrictionsPath = filepath.Join(filepath.Dir(configFilePath), defaultRestrictionsFile)
 	}
-	// localGcpCredentials:
-	//   {
-	//     "type": "service_account",
-	//     "project_id": "kestrel-billing-288216",
-	//     "private_key_id": "934635e736998568b054aa17cc2d18030c1b50a7",
-	//     "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCwn4M65UDYFzII\nt7UQB+tyqXhEDOBtWPjTs3QVVVi/DK9auKdtsLpLUktmS1ON8ON9xIjW+E6hX8uf\nj3fdT3L+btV0mRI0un1pzhy11C4TJGiP7uW19cje/XJUbNWc8bYuhQjeuemlugDF\nu9S4NQb21g3Jvqa8S5E92BgqBdXMQsXEmKLCZJ5VLHb27CN0XTO0ROxqDtAQ8uC9\n6bfVM+9nd5TiFNQj19tH6bKFF32N/XSYAVIVeFrS9K8WjIfoK2uHNn+mvsbOtiIA\nfMBKG5o/pWUQdSoBp69J4rvqK2gt3Bdex6y+FtKh35EmZYSbBWNlfo5r5fNeY0ps\nhk3o+5tZAgMBAAECggEBAKbHOOeYKs7huEE7FyH4GH/BPusjLZiTdwKQZYDvgkmE\n9OA5lP+i7YbKQqBpaJCTcn0D5CL5fWYsSt50Xr7/kppmlfDvyZ04q8wI8FtR69/v\ndTzUXNyhJfhKYncN/feg1mK/BE0sSFBRfwE4B/mZOOZD4ekquc77nD5FmyuzLtsc\nbst36s/R8il7182yg0oeIPi4rtTpkonEgoWFEAP6htd//9njNC6Px+9kzWkc++cT\n1Yhn82GinFqHSAcxvFBuczbFM04crDoUQuivyOEHDt/dSR7NlnMLdFWzNIuMU+FP\nOmKbnoGGh0iELUfvC785YtBjGhmfHeIFejCi1014DMECgYEA6VCnJk/VfyVS9b2r\nOie703a07o2NCthlpHdrP9088P/rIYcjW9JzwhRB7ggEI48gw1zpNmhLvF7m/DYV\nYIbAJ4Zxt3wlwR4Uu8PwO4jFNCRtL+wPBCXo24kpYlELulC24Mkq/FhQCobts8fu\nixqXJXF0zYQse7i+85vupd2g1p0CgYEAwcvDl3QUCVBjs2NW+yaqXWHxUs64tYD/\nsMIrLke2FZyWO4z4EE/rIP+2AuE1avTAveNr64STd6mJA3vmyFM6Ch3B6SGL7H5w\n7clNyDbfKTNxnzVqLiEaWgcVioQ4njQan9U19cqTuwU8u5zL2JBHLrTBDUiWCsdv\nCkJdrPle3O0CgYA+/dWDFH7RyyPw0PqPwvaFC0GiPnlb+jzHAK7mGTdA4fd7n96+\nBb3XIl0ChQuJBjWUSVt1owb/nqfCZF+1JexvP28oWM5gq1xxrV8I085aW5NXIuaS\n+iE6VHfl4XfHH8+gNO/0HWvOy8sVhN80k0NHirA8ZHkWFjUH1IvEIGgySQKBgAiq\nBXqV8/deorZ4cIEV/3PhVxqup09mDwhmBewxxJA+yfCrosOH7ykwhYCndO3tN1jF\n/CMxcC5fZALF3VGDdwrQvcSgfVL7bC0VXObgnSWIaUIG71JUpIr12h6xPp7EEZSn\nwZvVjLlFyKtSnUJ3YNdTuXXQkvS0aeB5ixqao4UZAoGATFqK1c22l7WBEuSxEzq5\ntAS33gwHc0hImQQhmBvRW5JttWJz+tCQyAnyF5xjEl1cupTyc1ryRkSnMS+RasW1\nyorBXA5mlnbYAqeJpW1vtjsicNvR8bcMMcPQtXxfCuMs2VmRR61DTDxXEsSTdmXT\nLuyv++KWzga4curkTf0dkZE=\n-----END PRIVATE KEY-----\n",
-	//     "client_email": "gke-workload@kestrel-billing-288216.iam.gserviceaccount.com",
-	//     "client_id": "132464686250396436193",
-	//     "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-	//     "token_uri": "https://oauth2.googleapis.com/token",
-	//     "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-	//     "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gke-workload%40kestrel-billing-288216.iam.gserviceaccount.com",
-	//     "universe_domain": "googleapis.com"
-	//   }
 	c.RestrictionsPath, err = filepath.Abs(c.RestrictionsPath)
 	if err != nil {
 		return fmt.Errorf("error converting retrictions-path %v to absolute path: %w", c.RestrictionsPath, err)

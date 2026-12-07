@@ -178,10 +178,6 @@ provider "aws" {
   }
 }
 
-locals {
-  gh_oauth_token = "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"
-}
-
 provider "aws" {
   alias  = "us-east-2"
   region = "us-east-2"
